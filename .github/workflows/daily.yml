@@ -32,10 +32,8 @@ jobs:
           import json
           d = json.load(open('data.json'))
           print('generatedAt', d['generatedAt'])
-          print('matches   ', d['matches']['asOf'], len(d['matches']['items']))
-          print('goods     ', d['goods'].get('asOf'), len(d['goods']['items']))
-          print('gold      ', d['gold'].get('asOf'), len(d['gold']['items']))
-          print('news      ', len(d['news'].get('cpa', [])), len(d['news'].get('mn', [])))
+          for k, v in d.get('sections', {}).items():
+              print('  %-10s asOf=%s items=%d %s' % (k, v.get('asOf'), len(v.get('items', [])), v.get('error', '')))
           PY
       - name: Keep the generated data in the repo (also keeps the schedule alive)
         run: |
