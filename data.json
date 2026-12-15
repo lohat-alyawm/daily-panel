@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:45:21+02:00",
+  "generatedAt": "2026-12-15T15:46:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -94,52 +94,14 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-15",
-      "updated": "15:45",
-      "source": "Google News",
-      "items": [
-        {
-          "title": "«سيرا» تستعرض نموذجا يرصد مشكلات الكهرباء ويعالجها نيابة عن المستهلك",
-          "src": "جريدة الرياض",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Pb1RhMlg4M29SbjQ0amlfeG5haGtMeXZRMWw1enlxN0dYVFF4WklRMmRucTBzbFBTLVVQX1BrdHNCZ05KY1hr?oc=5",
-          "date": "Tue, 15 Dec 2026 13:08:13 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تسترجع 5 آلاف ريال لمستهلك بظفار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOR2g4ckpfdHdwb2p2ek9EczBiNmRvMDhSajFGb1FZczBYX3JpOTJuel9TaDZMamd0NHdvU0F1RU5EOWI1bERjeHJHSTlQcmhYeThkTk5JdkNVRTYtTnhRMVk4Q25HNzNHZWNia1ZNZVROczVyc3FHQVZBYWItd2JudkpocW16cVhJLUlVVExYRXNrV0V2ZEVUS0txbzU2RzN4VlhCNGllaXdPZHQ4bU00aWFlTTk5dmNRd1VnWDVITXNnOFpiYVBMUzBwQ2ppbGd4WWlWTE0wYlM3Rml4S1ZPYUU3eG5KVzd6LXhFcWdRdE9ILWFySkJoNXhydzZQNG80dTRuVFNwbnJ1SEcyZ25FOGRUaXhWejBIb2NtdVpjdGYtUU1rR2RWcWViLWNGa3kwSlJvQld2X1hkTWM1cjdjQUo1dDZVWkwtMWlIVWFMSUJMNGNfOHZuZ2wzaEgwS0pYcUF5NDJiM0JpeVZwRkRLVXpDQW02Y1lRUVZMeVdzS09CUVplV1E?oc=5",
-          "date": "Tue, 15 Dec 2026 12:35:05 GMT"
-        },
-        {
-          "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41VFQzbEJweVUybVFocE5Jc05UY0RLQXNleWV3aExadkJxcWxaZWxhbHllTmhwWU1USTBzcXhlV05UQTU0bUF4NmwwQzdXcU5yMExlUQ?oc=5",
-          "date": "Tue, 15 Dec 2026 11:29:00 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تستدعي 21 دراجة هوندا لخلل في المقود - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
-          "date": "Tue, 15 Dec 2026 11:26:15 GMT"
-        },
-        {
-          "title": "حملات رقابية للتموين لضبط الأسعار ومنع الاحتكار فى الأسواق",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPejV5TzRiRXpMc2Z2YkhNWEpzREh2SE1CZHlFRmFqMXRTb2lFeVkzUGRYbDJwTkdqeDB1UzdCWndzWlRlVHpFS3MyNU9XNDdFRnVDN3hQY0Z6Q1BjQ19HNXBfaWlSTUJzdUFNMThmLURTVW55WDdJMzBOalA1dVA1Ullmak4xSFVmelVlWEkwdjJjU0JiTjF2cm02TFRVUVllNlNCSFhlUzhJY01DdFZMaFZVWHZBUUl2U2k0YjBaX2FzSUxBZDh4YVFyQzJRSEM5TjdET3Q1R2NvNHFzTThTeDFnaE9ncjVkbllSdUdQTWtRbzFBaEJnVTcydENxbDhmM2R4Yi1SRm0weG1rbHFZSFVvMnJMQlEzOGItaEdoUUNoMXlneVExY1ZHZXJYTVFSLW1PWml5T0NYd3NNZjJidXVvdmFZLWRtMWMwRjVGQ3ZUcmtjRGptV1FiX1JfbndTNWY3d3lRMzFRRXVwQkJlb3YwdjgwOEhtR3BMN1d2VTVGSnlpVG0xQWpJRk9tcU5Pb3FrUk1QQ3Y2bWtrYmc5TlJNaGNtaGV2eW5CbVlDSEhLVDAydjM2dzd4SkMxd3NQRXBYUU9VdmJzWFZBcncxbHJlNWM3MGEzMHZhSXVrODViWXVsekdHTDdxbG1vU2lzMDIzTV93?oc=5",
-          "date": "Tue, 15 Dec 2026 09:38:00 GMT"
-        },
-        {
-          "title": "اقتصادية النواب تبحث تقليص زمن شكاوى حماية المستهلك إلى 5 أيام وتطالب بخطة للتحديث",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVGxCY2RBTTZ3bE0xTU1Wdlo4N2thTUdSamxFRjF3Rm1CejEyZ0UtOHBYcG1pZVZfQmJOMHJpVlh4a3FZd25rUC1vQ1luUEhUOU9ydzhTeWJCUnd0NmVXN1FiSG9POGxSbW5jbkprWTkzbllCTFVkY2IxVWpKZVcyY0xKWVMwOV93dVVrNXlBN1YwVU5EanRwUTNPSzRKcE56STVLOURFWGdkTE5hX091UXJGMXdyNUx4X0tYUmhHeDlBOVRHTXV6MVFQUWtlaHR4UU9GOUhHbjhmckFOS3lpUjU0Q19tMDYxYjBEZ0k0UFV1UmdsT1E4d0xiUlhGb0wwSkVSc1RNMzByTlhsS3dTZG0zS1huMkhtTmdqTnB3clFVVFdEUHVpMXFWWWNFM1dja0ZGZUkxanF6bTdPa1VNbnk2aXBqUzZRUG9DNGRSZ3liNzMzbzQ2a0hvay1LdlljUURaSk50dC10YnNHRHc?oc=5",
-          "date": "Tue, 15 Dec 2026 09:16:15 GMT"
-        }
-      ]
+      "asOf": null,
+      "items": [],
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "15:45",
-      "source": "Google News · البكالوريا معلّمة",
+      "updated": "15:46",
+      "source": "Google News",
       "items": [
         {
           "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
@@ -181,7 +143,7 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "15:45",
+      "updated": "15:46",
       "source": "Google News",
       "items": [
         {
@@ -195,6 +157,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcUs3dUMxdnJHTWFXcmNTSXVlRWdVbU9PNThGSXJscW1yRlZ5VFlBMlNvdEpMbVJOTVJOZkdWcnZJdWZFSWViZUc0ZXN3TFg2akpFSE1wdTh0ZGFtRzU3UXFJQVVlMzNvNXY2YkxDX2NDYmdWUzdHc1pESXBWalJDeFdhSlQwT3JLa1hFb3RNOENlRjg0SENsWHJmdlo4cEdnMWZkLWNpTTBzZnNlSGlnYjMwdlFJanRTNDNDcXZhdmN6SzhHX0V4ejJqREZrNEdMd2ZrMVNrQ1htSDJ4YkZQWkI3VGxXemo5VGROc3oxMmdBOWx6eHU0MWxucTMzbnI2WXNJMlVMM3VueEp0dlBBZ0Y2R0RFTFlJcG8xSFljUGRZaUtoYWhLZDVvS252R181dXZGbm5sbEF0QWZKc2IyelFzWXNSUlpMbzlWZEttTWFyWnpJNXVOOXpnV3JaZFdCdHlRSWR4RWJhRmRNYmY3MkhKblZER28?oc=5",
           "date": "Tue, 15 Dec 2026 13:24:14 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد مشروعات جامعة مدينة السادات الأهلية ويبحث تطوير التعليم الجامعي",
+          "src": "دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKb1I0WmZYQi1RX0pxcGZEdHk2Z0NSUkxnaGxCcFVaVUFHU3pLWC1WcEs5TGRTekVkZ09wZjZTRl9zcHN4cnp0NEtjTVRnV1NnT2c?oc=5",
+          "date": "Tue, 15 Dec 2026 13:09:35 GMT"
         },
         {
           "title": "الموافقة على معادلة درجة البكالوريوس التي تمنحها هندسة المنوفية الأهلية",
@@ -213,12 +181,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPaEVHS1ZlaGtVVEZMQTUtRjJmU0hPRnNQTlB0NmVIcGlfS2ZVWVgwV3dGSmxZMTVDSEUxeV9PSEZteXA2aHB3ODViQTlUQnpsT2RReURPaEFoOHNCcGlfYXZ0RmVCZl9aRjdnaGxERHJqd3hRTnFPeFkyWlhqUWhXeUt2N2Exc0lyUzU5WU1RSVBOQ203UnEzRVZ1bmpmc2szRUNTVmlmZUFfSDNaYnJ3MktUWEtScWt4UF9xajFicnhjRW94a2tFMFQwaXhaeEJSUjRTeS14WXl1eVdzRkRQNTBXRjVMTWhRbXh1QkFhczAyWGdhb29NbWdQMnV4bmJNZ2Z6a2w4bk1JUlVPWk5manNkQUxmQVNhcWFPOEZudjRwVU9VQTNpbGEzeEtYMkZXM2pmLXFxeE1wUjhZdFVPWnpmYnRjcE9zLU9wTzhFRVh6ZWVlZk1QMUdiSzk5alZETkx0NnBOSmhVekNLdEVidmRpYnZvejAwS3BqeTlB?oc=5",
           "date": "Tue, 15 Dec 2026 12:12:06 GMT"
-        },
-        {
-          "title": "ضبط سائق سيارة نقل لتركيب كشاف شديد الإضاءة وإعاقة الرؤية بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wTGFfeUN5RkY4SlZtajMzM0lXNGVuNkx0aHhvZEh2OWlWNkpzLVVQNkFvb1QwQ3NjMmJDcjdyUkdmaXdiWDlKSHdqNlJzY3NFX0NQMXFrMUNTeVJ5alR3?oc=5",
-          "date": "Tue, 15 Dec 2026 11:22:00 GMT"
         }
       ]
     },
