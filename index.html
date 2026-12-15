@@ -134,6 +134,7 @@
     <div class="box">
       <h2>تثبيت اللوحة</h2>
       <ol id="install-steps"></ol>
+      <button class="close" id="install-copy" type="button" style="background:#e7efeb;color:var(--accent);margin-bottom:8px">انسخ لينك اللوحة</button>
       <button class="close" id="install-close" type="button">تمام</button>
     </div>
   </div>
@@ -484,14 +485,22 @@
   window.addEventListener("beforeinstallprompt", function(e){
     e.preventDefault(); deferredPrompt = e;          // keep it, the button is already on screen
     window.__bip = true;                             // تشخيص: كروم شايف الصفحة قابلة للتثبيت
+    if (!$("install-help").hidden) upgradeInstallHelp();
   });
   window.addEventListener("appinstalled", function(){
     deferredPrompt = null;
     document.body.classList.add("standalone");
   });
 
+  function isCustomTab(){
+    var ua = navigator.userAgent || "";
+    if (!/Android/.test(ua)) return false;
+    if (/; wv\)/.test(ua)) return false;                       // WebView مش custom tab
+    return (document.referrer || "").indexOf("android-app://") === 0;   // اتفتحت من تطبيق تاني
+  }
   function installSteps(){
     var ua = navigator.userAgent || "";
+    if (isCustomTab()) return ["الصفحة دي مفتوحة جوه تاب من تطبيق تاني، والتثبيت مش شغال فيه. افتح تطبيق كروم نفسه، الصق لينك اللوحة في الشريط، وبعدين النقط الثلاث ← «تثبيت التطبيق»."];
     var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     var iOSBrowser = iOS && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
     // المتصفح الداخلي (فيسبوك، انستجرام، واتساب، تيك توك…) مالوش «إضافة للشاشة»
@@ -516,6 +525,28 @@
   if (navigator.getInstalledRelatedApps) {
     navigator.getInstalledRelatedApps().then(function(list){ if (list && list.length) markInstalled(); }).catch(function(){});
   }
+  function upgradeInstallHelp(){
+    var ol = $("install-steps"), box = ol.parentNode;
+    ol.innerHTML = "";
+    var li = document.createElement("li");
+    li.textContent = "المتصفح بقى جاهز للتثبيت دلوقتي.";
+    ol.appendChild(li);
+    var btn = document.getElementById("install-now");
+    if (!btn){
+      btn = document.createElement("button");
+      btn.id = "install-now"; btn.className = "close"; btn.type = "button";
+      btn.textContent = "ثبّت دلوقتي";
+      btn.addEventListener("click", function(){
+        if (!deferredPrompt) return;
+        try {
+          var pr = deferredPrompt.prompt();
+          if (pr && pr.catch) pr.catch(function(){});
+          deferredPrompt.userChoice.then(function(){ deferredPrompt = null; $("install-help").hidden = true; }).catch(function(){});
+        } catch (e) { deferredPrompt = null; }
+      });
+      box.insertBefore(btn, document.getElementById("install-close"));
+    }
+  }
   function showInstallHelp(){
     var ol = $("install-steps");
     ol.innerHTML = "";
@@ -535,10 +566,22 @@
     }
     showInstallHelp();                                // no prompt available: show the steps instead
   });
+  $("install-copy").addEventListener("click", function(){
+    var link = location.origin + location.pathname;
+    var done = function(){ this.textContent = "اتنسخ — الصقه في كروم"; };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ $("install-copy").textContent = "اتنسخ — الصقه في كروم"; }).catch(function(){});
+    } else {
+      var ta = document.createElement("textarea"); ta.value = link; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); $("install-copy").textContent = "اتنسخ — الصقه في كروم"; } catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
   $("install-close").addEventListener("click", function(){ $("install-help").hidden = true; });
   $("install-help").addEventListener("click", function(e){ if (e.target === this) this.hidden = true; });
   if ("serviceWorker" in navigator) {
-    window.addEventListener("load", function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); });
+    // من غير انتظار load: عايزين الـ worker يتحكم في الصفحة من أول زيارة
+    navigator.serviceWorker.register("sw.js", {scope: "./"}).catch(function(){});
   }
 
   var h = (location.hash||"").replace("#","");
