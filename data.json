@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:34:57+02:00",
+  "generatedAt": "2026-12-15T18:03:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -18,22 +18,10 @@
           "comp": "الدوري المصري"
         },
         {
-          "t": "19:30",
+          "t": "19:00",
           "home": "الأهلي",
           "away": "الاتفاق",
           "comp": "الدوري السعودي للمحترفين"
-        },
-        {
-          "t": "20:00",
-          "home": "زامورا",
-          "away": "ريال بيتيس",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "20:00",
-          "home": "سي إي يوروبا",
-          "away": "مالاجا",
-          "comp": "كأس ملك إسبانيا"
         },
         {
           "t": "20:00",
@@ -46,6 +34,18 @@
           "home": "القناة",
           "away": "الاتحاد السكندري",
           "comp": "الدوري المصري"
+        },
+        {
+          "t": "20:00",
+          "home": "زامورا",
+          "away": "ريال بيتيس",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
+          "home": "سي إي يوروبا",
+          "away": "مالاجا",
+          "comp": "كأس ملك إسبانيا"
         },
         {
           "t": "22:00",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "17:35",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
         {
@@ -132,15 +132,9 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "17:35",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
-        {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT"
-        },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
@@ -170,14 +164,26 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZUJkV19nbXhQb25ZTDBlZm1sak9BdWIzS0swWEE2MTN0bk1ZWmtIU2pGRmkxM2lJc0JzT2QzTHdtTmpkanU4bnU0THZOLUZObDFZbmhvTmFMZWlZdS1vWklDTDMtclpISXY0?oc=5",
           "date": "Tue, 15 Dec 2026 11:29:50 GMT"
+        },
+        {
+          "title": "وزيرا التعليم العالي والتخطيط يبحثان إطلاق صندوق لدعم الابتكار وريادة الأعمال.. صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxPaWxPVzVRWVhTMHZ4RlRvcEVGdmZQYVpBOUpZNjhmU3BFTUxUOWVwRkxpUUVyblJFZ3FaeDV2SE9SZGxzOUk5cGoyQnRhSlZxWHdWSVVXOTY0Tmprb25tbUlRMXZJdjBKcDEzUWxUaTIwMmhveDRjN3B6RFJPeG1OWEMtM3NKM3dLNmozX1pzbTd3YXk4Y1V1LTlIanZsYVZVc0ZwMzVwdjU1OHZtR2pSWEJmeVJzTEpoZVJVLWVWUmVaT1RwTzlId3RLa3p6N0lYUUp6RFJYaTJKeDJGTWVUNVJTdVBMVVdtaUZRR1hmeDhlYnVLT1VOTHZRZEpVdFIySjZ0SVdjQms1aDVJSXE0dmpNcG9rMDh3WloxdkRJcENMZ2lpZmZsUXdyblJjODI4TUtEa2k1aERDVjgyUFRfa3FvOVhaOEZyclREakJfMUd4MzMzMS1Va0duTllxNU9acXVVOFppOFc1VTNvLWxfWUliaHpSb2h3SkR4dkRSQ3BDZGJZR1RDNkQ5eDVRQm5jQ1o4WjNTR0lESWo1bUx3M1VEOTlNY2huUEFQejF6UU9sYlV5ZDU4d0F6N1ZDa0FWbm9EZjdZRVF5b0YtMi1FRVdRVFF3R1VsSTM3LWFGMi1PamJLb01SVEgxTzYyUU1Kc1AtNThfbHRnanNpVk1jakkwTGhPSUxLZmU4UnhKODREeG15SEdGQkF3MC0tT3hSUFk2NXlfdlJDT3JhUE96ZjFxZXdwYUUwQmIwSkpPaVltaThUOUdlTlNzQXVxUi1vSFlKVlY1NjZUSldtS1JyemItRk5zNUpCLUdxUjhDTnhrNElsby1tZGh4U1AzekJKR1d5U2d2QmpNQVQ3MHp2T2dSMWp3VGZlektPNEdoTEp4TkhkMG80Q20xMEQydk5OTDJuOUw5NlVQQU5XMkF1Wkx0ak01RHRjQ2fSAc8FQVVfeXFMTmdXQWI0S0psOFpHVml2YzgtanZmZExBcUNwX05OZjI5VHc0a0RCODhLcFMzZEFwNld6TWh4QkphZ2pSWEx0VjRxenluQ19yRjUzZG9YYTNXUkJRQlI5UGt0ZUVXN1FwZ1lvLWxqMkNhY1g5U19CTThDNDd1bV9HV1FtM3V0UVktaVRTZnRLWHNGcWtUbEl5MVlQMHRXZ3laMnZQUmp6cFBNOG1IcjF6UW1PYl9CQ2U3VzF5cklzM0RPZTItcXZiVmowV0ZPMW5qTWVZMnktSG01S19kTTNOaVJYdnFod0RvekFxLVREYy1SbThlZzlyX21KVVNXNFpwSnY3TDVwWkUxWmZoelZEQUJxN3A0M3pGdkU0aEVZb3l1cjRzc1MybGk2eHhZQkZQRGpDSGlHWUFqRTlKSDZKTl9iUVB4MmNrYXRWc2Q5aExlWU55UERVdXQ3dk5LRFVSSTh4a3Y3MTl3MHlfOF90VFhUcGFiSXR2bERmeDRaSjExOXJUV0JLbENOTHUzcV9jQXMxd2ZockNtSUJIMnJHQTFsTlRtd0RYY3IzRlhjSlpMY3FTZS0tYjlYMGRhSzFWdlI5UXE0c3NRR2lOZ1phUWZYMzZZSGZHbW8xeXJCWGpmeFZSMHpXbE5JVEdwQ0p4R19yc1B6SVhaTmJnaEd0S1k1QlFscktHcG1ENDVyOXB6TDlLWU5FT2R6R0RkV2VUNXRCamlKUDROaFQ2UW8tOTJiXzdyMVJEaDNOci1uSV94MkVPUFhqemdKX0FXT09uRDF1b0RWV1hJMnNzX3VrcGJ4MWFaS1FGdkd6U2tZYTFaZkJ4RVVzeUx2Q1Q1NmRKQ3UwbHZGb2lrekZjT1VPSFhEdlNJT3BEV1Q1Q3h0bV9RY2cwUlByYlNiV1JBWHhJblZvTk9fTC1SUGFMQW9aeVhlWWdSS1V4OUZJcm5VR1U?oc=5",
+          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "17:35",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يرفع درجة الاستعداد القصوى لمواجهة التقلبات الجوية غدا",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91alhLRmxibU5WSldIWDMxT19JV2JMOS1OQWx3anJDSVk1N2w5LWJfSE5zSGJDWXlJUHJua1lyb2ZYMEM2cG9iWm5sRHROaWUwWWU0TUxLNHljR2VJ?oc=5",
+          "date": "Tue, 15 Dec 2026 15:52:48 GMT"
+        },
         {
           "title": "تموين المنوفية يطارد سيارة محملة بالدقيق البلدي المدعم بأشمون ويضبط 9 أجولة قبل تهريبها",
           "src": "صدى البلد",
@@ -207,29 +213,23 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmU3d1FLRHNUZmNKQkhSalBpUkhnUV9XWFVqRzU5ZHhqRVBGNUFLUU1YaGZobFdiLXJHQV80OHNXTHpGWHdCZ1VXcXdkR0FtZ1hzMVJuQ25EWks2V0JCcTl2eVYyb19qanBBcldyR0tRMUx2SGxfWkgwaWNnckJuQlJBMndESld2N081Q1BWYmNBTHYxVTBudWFWZUpzN2w4WEgxQlhwaw?oc=5",
           "date": "Tue, 15 Dec 2026 14:17:45 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة اليوم الثلاثاء 15-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPd2lreEtWYkdiZ1dKTmNWWnVaam9veHNNd21MajV6MzBNTnFNeUtfLVFfZ04wenpHQjdxZmppZzlBU1hqamJfcnl4MWZQeUtMaGdoai14Rm5RVVhoUy1iWXI2ckhBYUxvSERIeUhEWFNWZ2FsZVh2N2s1Qllvd0R4X1NkM2ZIbXpUMUFKOW02Q2kzMXljVm13ZEZDU005UU0wMnNTLW9ScDRFU0ViUU8yTDd6elZ4c1IzRzBGZlB1am5PaUJQQ0lVam9GNXNlWlMtUklTMUlZOGtHRUpTXzB2UlR3cVBNZlJnVUItWDlRejRVbEl1OW9qSlQ0aEozYjE1T1dYUGZENjhIbGt2cHlfSEpSZEdrUlA1aVlUS0dFTjZKMUxnaFJTTlZyWmJ6aGRWaHZ3RXNaRzVoQzRoMjlxZXhXMnA2bEF0QnFWeWRwOFVtV3ZqdXNISEhib0NQVXh6VS1sNkd2MUZia3I2SXBpUEpJNWYtdlg1OHJETTNjN2NMVTJIbnRaVHExb3RRN2YzdkVqdExwdDRGOWk1dU9IdVFRRFF1VXdXZXZpRnU5c3hxVS13cHdfcGhFajNfcW1vWnBoWDlLU2N4aHNYeGRDOElIN3M0a1MtSHfSAdQDQVVfeXFMTkphQ0NTSldWaS1zZ0J2V3pTa3pCbGc4UHJvTXNmMXRaQUhDRGZkS3FxTlNLSVdNZWg2VklWVVIzaWlPLVJBVXZCd0dNMENvdzc2bTIzV2JSQXFNYkppd2N2LWpTYmdHRU51Q0Qyb0Y0Y2tXQk53dy1lTXNKTGdtUFItbjFBNVJYa19CN3FrMFotd2ZfVEFGeDdqeHNhRy1tZ0lxNXF3VldiV1hQRDd4SUR6d09LUTlFamRkQ3puMXNhbXh0Wm5FZmg2bHFGNzFRZFVwX2QwV1Z1MmhxMi1RcFIyRmZZa0NVUnlBUGQ0dnRXVE5qZ0Zwa2t6cUFpVTJtMVRRYmdtUXRQYVY3cXpicVh4SklQdzQzbGdnOTdDQVA5N09FSUVuOXRIRzFLNUtWM0pVdFo4ZTVkR3VHcFdzQ25WM1VKZXRibUVEY2RyYVhTWDRWS1RTOHUzN192OFpUTUgzYWp0UUtFelpEa3c2UzRGN0VhVFNYaVNENEt5UExtMDU1c0VOaVZkX1RsbDIxZlN4UnlLLVFmSmpuSmd3SGVxQjZZVVUxbnB5UkktRjNJYzUwQmRXakRuOWxGMndtanRCdHRNa3gxdkhyWnJZeTZfWTZ1?oc=5",
-          "date": "Tue, 15 Dec 2026 14:07:15 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "5:15 م",
+      "updated": "6:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6686.0,
-          "bid": 6663.0
+          "ask": 6680.0,
+          "bid": 6657.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5850.0,
-          "bid": 5830.0
+          "ask": 5845.0,
+          "bid": 5825.0
         },
         {
           "k": "عيار ١٨",
