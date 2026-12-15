@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:03:38+02:00",
+  "generatedAt": "2026-12-15T19:03:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "18:00",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "18:03",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "18:03",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
+          "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
@@ -164,25 +170,37 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZUJkV19nbXhQb25ZTDBlZm1sak9BdWIzS0swWEE2MTN0bk1ZWmtIU2pGRmkxM2lJc0JzT2QzTHdtTmpkanU4bnU0THZOLUZObDFZbmhvTmFMZWlZdS1vWklDTDMtclpISXY0?oc=5",
           "date": "Tue, 15 Dec 2026 11:29:50 GMT"
-        },
-        {
-          "title": "وزيرا التعليم العالي والتخطيط يبحثان إطلاق صندوق لدعم الابتكار وريادة الأعمال.. صور",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxPaWxPVzVRWVhTMHZ4RlRvcEVGdmZQYVpBOUpZNjhmU3BFTUxUOWVwRkxpUUVyblJFZ3FaeDV2SE9SZGxzOUk5cGoyQnRhSlZxWHdWSVVXOTY0Tmprb25tbUlRMXZJdjBKcDEzUWxUaTIwMmhveDRjN3B6RFJPeG1OWEMtM3NKM3dLNmozX1pzbTd3YXk4Y1V1LTlIanZsYVZVc0ZwMzVwdjU1OHZtR2pSWEJmeVJzTEpoZVJVLWVWUmVaT1RwTzlId3RLa3p6N0lYUUp6RFJYaTJKeDJGTWVUNVJTdVBMVVdtaUZRR1hmeDhlYnVLT1VOTHZRZEpVdFIySjZ0SVdjQms1aDVJSXE0dmpNcG9rMDh3WloxdkRJcENMZ2lpZmZsUXdyblJjODI4TUtEa2k1aERDVjgyUFRfa3FvOVhaOEZyclREakJfMUd4MzMzMS1Va0duTllxNU9acXVVOFppOFc1VTNvLWxfWUliaHpSb2h3SkR4dkRSQ3BDZGJZR1RDNkQ5eDVRQm5jQ1o4WjNTR0lESWo1bUx3M1VEOTlNY2huUEFQejF6UU9sYlV5ZDU4d0F6N1ZDa0FWbm9EZjdZRVF5b0YtMi1FRVdRVFF3R1VsSTM3LWFGMi1PamJLb01SVEgxTzYyUU1Kc1AtNThfbHRnanNpVk1jakkwTGhPSUxLZmU4UnhKODREeG15SEdGQkF3MC0tT3hSUFk2NXlfdlJDT3JhUE96ZjFxZXdwYUUwQmIwSkpPaVltaThUOUdlTlNzQXVxUi1vSFlKVlY1NjZUSldtS1JyemItRk5zNUpCLUdxUjhDTnhrNElsby1tZGh4U1AzekJKR1d5U2d2QmpNQVQ3MHp2T2dSMWp3VGZlektPNEdoTEp4TkhkMG80Q20xMEQydk5OTDJuOUw5NlVQQU5XMkF1Wkx0ak01RHRjQ2fSAc8FQVVfeXFMTmdXQWI0S0psOFpHVml2YzgtanZmZExBcUNwX05OZjI5VHc0a0RCODhLcFMzZEFwNld6TWh4QkphZ2pSWEx0VjRxenluQ19yRjUzZG9YYTNXUkJRQlI5UGt0ZUVXN1FwZ1lvLWxqMkNhY1g5U19CTThDNDd1bV9HV1FtM3V0UVktaVRTZnRLWHNGcWtUbEl5MVlQMHRXZ3laMnZQUmp6cFBNOG1IcjF6UW1PYl9CQ2U3VzF5cklzM0RPZTItcXZiVmowV0ZPMW5qTWVZMnktSG01S19kTTNOaVJYdnFod0RvekFxLVREYy1SbThlZzlyX21KVVNXNFpwSnY3TDVwWkUxWmZoelZEQUJxN3A0M3pGdkU0aEVZb3l1cjRzc1MybGk2eHhZQkZQRGpDSGlHWUFqRTlKSDZKTl9iUVB4MmNrYXRWc2Q5aExlWU55UERVdXQ3dk5LRFVSSTh4a3Y3MTl3MHlfOF90VFhUcGFiSXR2bERmeDRaSjExOXJUV0JLbENOTHUzcV9jQXMxd2ZockNtSUJIMnJHQTFsTlRtd0RYY3IzRlhjSlpMY3FTZS0tYjlYMGRhSzFWdlI5UXE0c3NRR2lOZ1phUWZYMzZZSGZHbW8xeXJCWGpmeFZSMHpXbE5JVEdwQ0p4R19yc1B6SVhaTmJnaEd0S1k1QlFscktHcG1ENDVyOXB6TDlLWU5FT2R6R0RkV2VUNXRCamlKUDROaFQ2UW8tOTJiXzdyMVJEaDNOci1uSV94MkVPUFhqemdKX0FXT09uRDF1b0RWV1hJMnNzX3VrcGJ4MWFaS1FGdkd6U2tZYTFaZkJ4RVVzeUx2Q1Q1NmRKQ3UwbHZGb2lrekZjT1VPSFhEdlNJT3BEV1Q1Q3h0bV9RY2cwUlByYlNiV1JBWHhJblZvTk9fTC1SUGFMQW9aeVhlWWdSS1V4OUZJcm5VR1U?oc=5",
-          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "18:03",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يرفع درجة الاستعداد القصوى لمواجهة التقلبات الجوية غدا",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91alhLRmxibU5WSldIWDMxT19JV2JMOS1OQWx3anJDSVk1N2w5LWJfSE5zSGJDWXlJUHJua1lyb2ZYMEM2cG9iWm5sRHROaWUwWWU0TUxLNHljR2VJ?oc=5",
-          "date": "Tue, 15 Dec 2026 15:52:48 GMT"
+          "title": "برد قارس وانخفاض ملحوظ فى درجات الحرارة.. أجواء شديدة البرودة بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQVGhacks2eHA3Snp4dEdlaHNfMHFaLUg5NTNhMXJ0ZENIVUZhTkd2OGdsVnFDWGJUSnFsV2FJSVN5Z3IzMVJKNWhqWkxIQnZJZUhROGIwWHE1cjE3QjlDZmRrY2EtRUwwTGJUQVYyeVU0RThCcG5wTzZyd21mX2ZJZlBKVUhzM1N5R0ZMQmcxcUlWYkhrdkRCYzJPcS01YlpCcXU2d3l0dmNHUW80ZkFxWlFiZXdnY0k4YjlLMlhxTFB2LWRsMWRaclBjVzBqNWJvaVBrSGVQZ3NIbmxjcm1ybFNpaWk1TTVZVjdjNHBhYjNNTUZBSks1cHNFOF93S280Z3daOXZkZU9QRlBEUjNtZmNjUURNbVNsMngtSTg5UHNIYjhHOE4zMEljejkzcDJrZFQ0c3VuVXZhZjRMT0JLWi1WeVRjdERLcG9felJId0E1YTlqZ2VtOEF1V2VpSXJXQndneGo1QWg0VFZnNDQzZUZvN2QxSDE5RHlSUmVmdlg1dE5EOElFNnNPQ1dCcXF1am84MVoxb18xZGZxMDhtMmpJWHlSNUg5eFlNZjQxcUdkcjUtY3lqbC1rWXlrTE5KUVdoZnFaU3czbmRpLVZYWlFlT29hN3ZLWnpkbmFwR3BrLXVCX2dwRlFrWWdSb0l0QkJNbXVBWdIB8gNBVV95cUxQZmY1QU9lWDZzR0xTMGtvZEpFaUF4QjhqaVFYbk55WEZOZkVIZGozTVNaYkVCemU5X3pOM3RvbkItaFBpRS1HS25faWtkdEV1UktILURnMms1elJvdWFvQzVNalNKUV96RElSc0NPRHlaOVJ4RVZFcy1kdThXOXA4T09HTWM4dHRndUNhVEF0NGwyb1dmLWltTlIwVDNydTlGT0I5OGY2Ui12bTlTWVFpV0huRzFOVTYyVXBPd2VQeV9WaE02bUVyR2k1ZzVSV2JiX3lxWVBKbUpwQXZyUElzYXdKLWxkTEtGQUNLb2l1WDVVLTg1Ujl1UjVGQUNCV0s5dzQtQTNUbnNPRlBoUHZMSExPNUJyRHlsZFBBTUFGaXloeko5Z0lKREdKdDVmT2FBdVdEdTN6WmlCY25GcXR5VF9rUFVtNk03NFd0YUpWdmpERkludkczNWNVZnpnb3VSSzlGSVN4MDVFTlItZ2tPU0JPZDA3THdpdFNMdnQ3SWNlekZkaEs0VTdkQ0VQTHRBS1MyajIwZ0lLeTVIbDdEUGZMTlgzdXppMk0tcm5CcGRydXd6ZVFVTzNoa3ZaanRBNnZSd2NTaXFnNElxXzBNVDYtMVVuWTFNZ3VmSHM5SW56eHUxUUtLdXktcm41aEhZR1E?oc=5",
+          "date": "Tue, 15 Dec 2026 16:58:00 GMT"
+        },
+        {
+          "title": "مطاردة لسيارة محملة بالدقيق المدعم في أشمون بالمنوفية.. والتحفظ على 9 أجولة",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04cXhya0ExRTFZLUlaQ1BRWWtsbkRLQnVhR0N2ZmlLM1U0QjBvQnAwUURleGQtQ1pzamo5YXJTeGdkSjFiWmZkNER3THJGTk5vRTM1S0pjZHNncDQ3QVpZ?oc=5",
+          "date": "Tue, 15 Dec 2026 16:39:00 GMT"
+        },
+        {
+          "title": "حكاية 4 أشقاء حاصرهم الفقر وتلوث البحر الفرعوني بالمنوفية: \"لا صنعة ولا زواج\" -صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNVFpoeThTNE0wZFVaLXByWlItd0NraXY3aEs1Ri1YX1JfdzlwcDVPb1JvekNud0w5UWdWM0RDTjVJV0sxd3BiSk9BWXE3YlhFc1ZUeTlLMkZnaHo0UkRtTF9jZTNKSG5DYTdBUFo0MzdtOUJIbEl0Qkh3UkpyVklSeWlaQWswei16Z3p6SEloTE1MYktYZ2Zzd3NYblloV245SkxOdElIem1tREMwWUtsajlnaFkyaElPTUtCd1dNVjdwRlZFNzFKRTZfX3BzMGgyZzRscld0S3djWURNb2xQWllDemphZjBKRWZsSlQxbDZSRXo4RzhObkczYmpmWTlHbXktVGlLNFlXb1d1cklTTXQxWEVmaWFBN1pUbjdjWV9lS3paNjNjcTNDMzlicVJuZjlRZ1hqMTRpb2xFQTVYMjdPZ1U2NHhRVU42VmxtX1NRa2J4NnlrVUUxZThlcE5TT1pzY1hfVVFuWXN6TXN0a1JBVUNGVmJMaEgyREM3MVN5aXBBM2VZbUJOWm9xdDlCaXctQWExNGtBd1RkVDJnMXZhZzlvZlBmakVlaC1yTHVCQ1k3Yi05LTFWTzlsdDNfQmk1bVRQUzNvdmhrdnpXSXVSUlFIdVozcHhNTnVHMWd2c2xpMmpVRy1La3k5ZDd4VFhhdDZHU1dTNFBOMk1Ram1kdlQwYWQzakIzZkZ0SjYwZFJYWUpRVjhZRldtX1g4OHV6NTJRTWtZYlQzMy12SHpRcnFHSEc2STFEc1pFNUlzZjk3UDNQRk05ZjNHRXNu0gGQBUFVX3lxTE1aSlB2UThYZEYyQ3B1V2RTNEN1a3FDQ19abjVCOHkxU21ERFhRaVI3U1lHWXliOXY2WGRNdUQyMmwyMXNPZTBQdVkxRW9rclpGOGxwN3NpbzZ4UTBQZnJLRlZrOTkyRTFYSWVDZjFPOUxPal9nV3FfWkxnLVNFclRTV2xXM05LV18tV0xNbEVkTmtuUWZIa0M2N1dMcGlaejdsWlk3LUJjVFJfMDdQYVhnYXJ2TG9lWFlpVVZzV3phUjJJX2RraWdkTmxJbEpfRnIyYnpIdWRoTlR5ZkVJbzl4S3Q2ZmlOeFZnZWFfMTZqYmU2aTJGaVlKYm53MVVHY1FCWnFsWUNKbnFOVHBiM01XM3pyUDVRT25ZSW95QXp4NmprczA5M0czRlhoU2FVdXE1TVRlUDRva0h0QU1mSVFjclhTQ1JEYWEyeUtjMU5YYURCM3VTUm9MYzJBZzJyNnVwUzFIRXZieV90R1dRSGFLZFpqOFViWHB1Ym9RS1dzRjdlenlXODRlQ0hqb2Z5MEVEWnJwRUM4Rm1nTGNqdnI0Mk1JVXFvdUVNU2JfRE1xOGgyZ0JfMEhqWmxlOVpZclY5Z1BLVEpTZkZ2RGlma0lNRzhTSXY2LUFtcEhsS1VXUEpNRElwNjNPbXBrRFJyMUhyUXZYeE1vMUFxbkg0QnZKMENQckFOZU1nQUZ2MXB5Wmp1aUdrb3RsazdTZDNvc2hJeW16VloxZ3U1MkMtOWJaV2d1dmJFeDNnN1NkSnJwaWU3dk1qb2ZSbThNdUEzblBLM0xadUZjUkt5OHBlNzRBSXJhUk5XT2pTam9fM3BoUHJXZlBZdmxEWEY0MW5vbE9sdWwyUW05UFVVZzUxNVVS?oc=5",
+          "date": "Tue, 15 Dec 2026 16:09:44 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يشدد برفع درجة الاستعداد القصوى بكافة القطاعات والمرافق الحيوية لمواجهة التقلبات الجوية المتوقعة غداً",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SNlB6SUg3eVpsR2ZlVWRHM3Y0VGpSV1lIYlZmVFBna2w3cWxVZHpGV21rUkZyT0hnbkNOTWZObWxLaC1QZ1RJ?oc=5",
+          "date": "Tue, 15 Dec 2026 16:05:00 GMT"
         },
         {
           "title": "تموين المنوفية يطارد سيارة محملة بالدقيق البلدي المدعم بأشمون ويضبط 9 أجولة قبل تهريبها",
@@ -195,41 +213,23 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxORV9aR3VPSnR3V08wZkl6UzdzRTVjbEY3SFg4MkJhNFh4ekxhSjl3a0JtbjZ3cVF1WmRjVjJWZG51WUpPa01JLVY4Q2sweFk3dWdheXJwc1VQNm42RUVBRkl1Rl9sYU54SU5FbHBpWkk3b0F4SDhJMW5WZ1J6STd4a2puNUZtQkNUUXBFRS1mcE5aaXVscUpsZUZJRjNCX0VHZDBCU3Jqd1EyYU9GUnR2NkxxYVc5NmhrTjJRS2FnZTBWVjhiTXVzRVNQVVdyUVJkSGNPSG9kaXFFajg3d0ZQRDl2NVFVb3JhQkpVOExpMXV6aUQ4cF9lUnBWNTl2VHR3UEJJd1RIV214aXppbzBXVVp1LUVaYUI0V3p1ZHBoN0hDYml2T3lNQVFzeUJHMWdpMy1UVkpoR2JWQzdTbXZta1l0aTRNYUd2SXFycXhvLVJmMHRWRmY5bWZ2Um52dlBtdDU2alBvS2VHdnFGVXFsRmNaeUJWS2c?oc=5",
           "date": "Tue, 15 Dec 2026 15:16:56 GMT"
-        },
-        {
-          "title": "مصرع طالب إثر سقوطه من الطابق الثاني في قرية العجايزة بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNemNyTllCVU4wSkNWRDlxdGFHbTJHbFVIS1QxWnFzZ19rZGpmV0xFQnpCUm1NQmVudjlieVJfZndXVHZIYlI0TUpsWWFNM3NhcnhOdmExRERqcGFGNkdwZXBPLXRkMnZpOWNHMDluSWZYSlQxMUdDbFNWRklaTHNjckNZTWFwN1AxYVVXRE5qa0RON1IzTWZ3aFBlUVRPSHVHZFZabmt3cjJpR3EzWTV3cldIcmQ1X21pTDdsNnRGV2ZJQkg3MUNFakc2dGt0SENHMjZyVGpCM21FMkxvVDMtQjBjNUNzZ1FDVjRfck1ObEVxR3RBUDRSRklwMjBKd2Uta1Q3VkNiUjZLdWtjYVhnbE4tbmJ5SjdNYmhIOE4xeXNfeURxTVR4cHpUTHh4ZEp3bFNXa1BoSTB1WFZURzVSZTFQVGNCQXQ5M25ER1pHVWo0QW1Xb2J6MWpMankxOUVzSHdzVC1zLWZQSU5vb2l5ck9SZFVxaFFMS0FnNEkxU2F6SWgyTFYySGNZNjh1LTR4RENGTTUxZUJqZlFyWnlSY1RsU1ljQW9UaDZQU0o3WmRiWnVmUDNYdDhRTmYydHA3UndsU0VybXRmY1VEYmh6UThLNktiT0g5d0NNTGlZLUFja21tQlFxR21DRmlxc09pTGtqMzNjazczWEFaX0VPbXJPZVVvSHdhTjhpTXFBd2NodktHMzgzNzQ3ZnpTV28xbE9ubDFyRVVuelMwRHfSAbMEQVVfeXFMTkRfcWt2ZERMbEQ1bmgxMDBmLXAwVXVUYjV0anBKeHFPLXd6eE5HMERhM3pvQUpfUWFBSms5aDRRZGpIQ3Bpb0N3VXNiZGY4U3ZUcnhXVk9DUEVqcWhxUGQxUXZYSjlJQTU4RTl1aXd5Zmw5ZU96QnlKQkZjeDE5Q0YtcjRPck5pTW01Zm9yX2djWjM4RG1yd0lUMk5zS216RHBrUlRCYTRWcVVqcl93bFdNcWlMcTRZV1dPeE5GcmhSRTBjMmU2eUFvdEFWNGdfb2U5cmszQkQxXzlfT29vZXE2MHNCWHBtbHRld2NHY25td2x4QlFiZWViODhfdVZUV3lRNWIyczJ6ZlpwRTdrOTR1WjlZSEc4MXFtelhoSUFtN2V4blJ2eXRINV9NWHU0Y3R3NXhLMDJweFFLdVkyQmVSczhsU3J1bEJmN0lDLTVQWlVjdkU5LXNrdUttMURneHJ0cXRtdkgzTEFNOVJLNTFDMGljQ0h5TzZWN0ptcUhCZmJybmFaYTEya0JzMFU3aFJrVDc2b3Q0WG5MaHZIZ2x5Y01WNExyZ2ZRSGFRR1dkejI5aDdmcUVBX3R1TVNPTFVyQmpVR3d3ZzMtSHlqVDRkX2xCT05wQ2c0dlEzSUhJdUdLZWEtN0R3bkFVZTBwSjlpOGpCenJ3Y3RXR0JXa2NqbFNEUEpnR01GcllfQXZvcEhGWTlnZ2dwVGc3U09JWjl1LXdXSVhmbVBGb2N5cWF5YmM?oc=5",
-          "date": "Tue, 15 Dec 2026 14:49:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ومستشار الرئيس يبحثان تعزيز التعاون وتطوير المنظومة التعليمية والخدمية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNEVqV1FaeVFjbVBWVDdTUlE0dzdYOTJhaVd6dGtIZDFnb2N6WWItZUhYNVo3dnpMZlRhVVZEbGRUSkhOSElpRVI1b2UweEZ1c0tnaEw3NVBodFcxS2o4?oc=5",
-          "date": "Tue, 15 Dec 2026 14:35:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ومستشار رئيس الجمهورية يشهدان اجتماع مجلس أمناء جامعة السادات الأهلية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmU3d1FLRHNUZmNKQkhSalBpUkhnUV9XWFVqRzU5ZHhqRVBGNUFLUU1YaGZobFdiLXJHQV80OHNXTHpGWHdCZ1VXcXdkR0FtZ1hzMVJuQ25EWks2V0JCcTl2eVYyb19qanBBcldyR0tRMUx2SGxfWkgwaWNnckJuQlJBMndESld2N081Q1BWYmNBTHYxVTBudWFWZUpzN2w4WEgxQlhwaw?oc=5",
-          "date": "Tue, 15 Dec 2026 14:17:45 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "6:00 م",
+      "updated": "6:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6680.0,
-          "bid": 6657.0
+          "ask": 6686.0,
+          "bid": 6663.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5845.0,
-          "bid": 5825.0
+          "ask": 5850.0,
+          "bid": 5830.0
         },
         {
           "k": "عيار ١٨",
