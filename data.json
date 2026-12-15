@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:16:27+02:00",
+  "generatedAt": "2026-12-15T22:03:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "21:15",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,21 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "21:16",
+      "updated": "22:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "شارك ما يقرب من 110,000 شخص في التعرف على قوانين حماية المستهلك.",
+          "src": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFlEUnlmOHk3RW05aldEN3NOSjlsaUgxLXRhdmNGWDh5TTFSRDBIY2E3ZjVNaENqcGlFbHB0S3A2ZzktRDZEaGk0MVpOdFhOUXlVTDRaWkZJNDFVS3FrTWFQNkZkcHdVZXRIQVRnRmNVUFBoQmVEVjhMa3hBbHd3amd2Rmlxdm5IcmtwRWFuOG9NbnU5U0tWVzVnX0s?oc=5",
+          "date": "Tue, 15 Dec 2026 19:30:48 GMT"
+        },
+        {
+          "title": "حماية المستهلك ببركاء تطلق حملة رقابية على محال قطع غيار المركبات - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNQ3ExbmlIZEZrQURLRklDT2VFN3hOeHlMV0dVUzREYzJiZ2ZVdXBxZWRIMERFcUxvSjFnUEl1SWpIOG0tdFdYaDFrd1Q1Q2RPeUpCdC0yWWZmOXBWMC1ldFNidjEtekVjUVlUNC15b3JIZ2VVN0REajQ2aV9zbF8tSUFmUHE0bHdfcndnVnB2S1dGa2dOX1d1N1VnYUhuTHJmYTlOMEo5X2d4UHAwVGNFRlhyeUVLM1ZNWjZub05RNW1CRnBBNUNzb3h6T242TWtLU0tSWDdqajhLQ3dzVGpXdHdnUlhPQXo1X3dfMXRjNlk3dWk5UG9fMXZhNG05TXl5T1ZVQkJMSUh3aXROS0dQZ0N3dTVnRi1aMFo3ekdrTy1LeEdic3lFZnVoMGNzTF91TmlHOTZyTkhRMVRkOVRsS242TldOVXFVa3I3MTZkYVJkY3ZVc2dYendPYXN2NWN4cEJaRHB6d3AyN0xYenJyQ0JPLVl2OTkyUDFQVkFMcGszZzhDUnhVdzd6a0kzZlFScTh6OExWLTRGbVJTVFpfbUdEbEpJREFfamNzRE80Sk1TLTV1OHdFajNFMXFPUVJCSHJibFd3?oc=5",
+          "date": "Tue, 15 Dec 2026 16:22:45 GMT"
+        },
         {
           "title": "الجولة النهائية من مسابقة الإبداع الإعلامي \"حماية حقوق المستهلك\".",
           "src": "Vietnam.vn",
@@ -115,24 +127,12 @@
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Pb1RhMlg4M29SbjQ0amlfeG5haGtMeXZRMWw1enlxN0dYVFF4WklRMmRucTBzbFBTLVVQX1BrdHNCZ05KY1hr?oc=5",
           "date": "Tue, 15 Dec 2026 13:37:41 GMT"
-        },
-        {
-          "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41VFQzbEJweVUybVFocE5Jc05UY0RLQXNleWV3aExadkJxcWxaZWxhbHllTmhwWU1USTBzcXhlV05UQTU0bUF4NmwwQzdXcU5yMExlUQ?oc=5",
-          "date": "Tue, 15 Dec 2026 11:29:00 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تستدعي 21 دراجة هوندا لخلل في المقود - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
-          "date": "Tue, 15 Dec 2026 11:27:11 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "21:16",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
         {
@@ -140,6 +140,13 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -164,20 +171,38 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
           "date": "Tue, 15 Dec 2026 11:51:00 GMT"
-        },
-        {
-          "title": "وزيرا التعليم العالي والتخطيط يبحثان إطلاق صندوق لدعم الابتكار وريادة الأعمال.. صور",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxPaWxPVzVRWVhTMHZ4RlRvcEVGdmZQYVpBOUpZNjhmU3BFTUxUOWVwRkxpUUVyblJFZ3FaeDV2SE9SZGxzOUk5cGoyQnRhSlZxWHdWSVVXOTY0Tmprb25tbUlRMXZJdjBKcDEzUWxUaTIwMmhveDRjN3B6RFJPeG1OWEMtM3NKM3dLNmozX1pzbTd3YXk4Y1V1LTlIanZsYVZVc0ZwMzVwdjU1OHZtR2pSWEJmeVJzTEpoZVJVLWVWUmVaT1RwTzlId3RLa3p6N0lYUUp6RFJYaTJKeDJGTWVUNVJTdVBMVVdtaUZRR1hmeDhlYnVLT1VOTHZRZEpVdFIySjZ0SVdjQms1aDVJSXE0dmpNcG9rMDh3WloxdkRJcENMZ2lpZmZsUXdyblJjODI4TUtEa2k1aERDVjgyUFRfa3FvOVhaOEZyclREakJfMUd4MzMzMS1Va0duTllxNU9acXVVOFppOFc1VTNvLWxfWUliaHpSb2h3SkR4dkRSQ3BDZGJZR1RDNkQ5eDVRQm5jQ1o4WjNTR0lESWo1bUx3M1VEOTlNY2huUEFQejF6UU9sYlV5ZDU4d0F6N1ZDa0FWbm9EZjdZRVF5b0YtMi1FRVdRVFF3R1VsSTM3LWFGMi1PamJLb01SVEgxTzYyUU1Kc1AtNThfbHRnanNpVk1jakkwTGhPSUxLZmU4UnhKODREeG15SEdGQkF3MC0tT3hSUFk2NXlfdlJDT3JhUE96ZjFxZXdwYUUwQmIwSkpPaVltaThUOUdlTlNzQXVxUi1vSFlKVlY1NjZUSldtS1JyemItRk5zNUpCLUdxUjhDTnhrNElsby1tZGh4U1AzekJKR1d5U2d2QmpNQVQ3MHp2T2dSMWp3VGZlektPNEdoTEp4TkhkMG80Q20xMEQydk5OTDJuOUw5NlVQQU5XMkF1Wkx0ak01RHRjQ2fSAc8FQVVfeXFMTmdXQWI0S0psOFpHVml2YzgtanZmZExBcUNwX05OZjI5VHc0a0RCODhLcFMzZEFwNld6TWh4QkphZ2pSWEx0VjRxenluQ19yRjUzZG9YYTNXUkJRQlI5UGt0ZUVXN1FwZ1lvLWxqMkNhY1g5U19CTThDNDd1bV9HV1FtM3V0UVktaVRTZnRLWHNGcWtUbEl5MVlQMHRXZ3laMnZQUmp6cFBNOG1IcjF6UW1PYl9CQ2U3VzF5cklzM0RPZTItcXZiVmowV0ZPMW5qTWVZMnktSG01S19kTTNOaVJYdnFod0RvekFxLVREYy1SbThlZzlyX21KVVNXNFpwSnY3TDVwWkUxWmZoelZEQUJxN3A0M3pGdkU0aEVZb3l1cjRzc1MybGk2eHhZQkZQRGpDSGlHWUFqRTlKSDZKTl9iUVB4MmNrYXRWc2Q5aExlWU55UERVdXQ3dk5LRFVSSTh4a3Y3MTl3MHlfOF90VFhUcGFiSXR2bERmeDRaSjExOXJUV0JLbENOTHUzcV9jQXMxd2ZockNtSUJIMnJHQTFsTlRtd0RYY3IzRlhjSlpMY3FTZS0tYjlYMGRhSzFWdlI5UXE0c3NRR2lOZ1phUWZYMzZZSGZHbW8xeXJCWGpmeFZSMHpXbE5JVEdwQ0p4R19yc1B6SVhaTmJnaEd0S1k1QlFscktHcG1ENDVyOXB6TDlLWU5FT2R6R0RkV2VUNXRCamlKUDROaFQ2UW8tOTJiXzdyMVJEaDNOci1uSV94MkVPUFhqemdKX0FXT09uRDF1b0RWV1hJMnNzX3VrcGJ4MWFaS1FGdkd6U2tZYTFaZkJ4RVVzeUx2Q1Q1NmRKQ3UwbHZGb2lrekZjT1VPSFhEdlNJT3BEV1Q1Q3h0bV9RY2cwUlByYlNiV1JBWHhJblZvTk9fTC1SUGFMQW9aeVhlWWdSS1V4OUZJcm5VR1U?oc=5",
-          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "21:16",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
+          "date": "Tue, 15 Dec 2026 19:41:00 GMT"
+        },
+        {
+          "title": "السيطرة على حريق داخل محل أدوات كهربائية في المنوفية| فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FczZhVE5aMmhSdzRpakx0TFVHbTNseXZTS3ZpMndVTEVMdU1VS0FFNDJfN29UZTY1aVlBMFBxOUJDRUhtZzVZYmE0NA?oc=5",
+          "date": "Tue, 15 Dec 2026 19:34:31 GMT"
+        },
+        {
+          "title": "السيطرة على حريق هائل داخل مول للأجهزة الكهربائية بالمنوفية دون إصابات",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZFVnQ0hDOTB1aEs1elV2Ul9sTjhidEJTcm9fUTdiTnhkWHpJenFQcGU4Z2FzRFV5N0xfa2o1Q1hfX3N1WGRFNEtWSlVUM3g1NzZ0M21vbFkwdFhR?oc=5",
+          "date": "Tue, 15 Dec 2026 19:21:43 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام، استحداث إدارات متخصصة وإعادة تنظيم منظومة العمل",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ub09pTy1xaGk1OW5FLUVfTzRIRXA5czE2VEFPS1NLZi1QU3RvOGM0c0hlcHdIV2ZRMGhkYmhEbVc4TERYaFZr?oc=5",
+          "date": "Tue, 15 Dec 2026 19:13:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يعتمد إعادة هيكلة إدارات الديوان العام ويستحدث إدارات تخصصية لتعزيز كفاءة الأداء",
           "src": "بوابة الأهرام",
@@ -189,52 +214,28 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
           "date": "Tue, 15 Dec 2026 18:47:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام.. استحداث إدارات وتطوير العمل الإدارى",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNZ3FHWG9XMHFXZE5mUjdHbURXQ0pKNVlUM3AydVl5WWtlcUx2bTVkY2xMeUZ6TjF3UEdDQ1dZUzB5alJ2VlIwbDJNbU5SSFhERGtpM0JFQzUta2RoN19FM1pFdW80bjNaNmxUdGxINUVwMHlrYU1EbjB2ZXZ3OUpMSUY1MVVGcnhXNFJMa0UyMEpvSzVnYmt6T0hxSjk0SkRtTTlaWFFzMHE2ai1hWHphZEwxb0RSTjY5OERpd1FvWEUyUTJZaVpnZUpyZXFqRWFCTmJQOHRZNndJbzJLQzNGN3ZRVGdyZ3VLeE5WMmMtUUVBaWs1V3ZPbGtKV0lDd3NidVBuSU1MY3NSYW9OeFZEOXdkaFBuekpkZGFILUtXdVYydHJJWWU4TjdKN25HRFlvRXpoMWJ3bVVNWXZUeC1SLThDYnllRW1rNzlfYmF2RUZqRzRENmVUTWJhdndsNlNEclcwWEVEUUtIUVNGV005MFZmOHlseUFDSnE1QWxsN1RSbjVJejc0MFpyTGR3eDBVX09DSzVEQTZuZFhvV0JMLTlmTnpTUnpWZ1V1bGJuSDlMRzZJSEtVbEhXVUQyVXBGaG9yWVBCd2p2SU8wNzJYMXFIYURKTjNibl9iS2VadDJ2a0FaRFByaWFQSTBHS0g0OGcyZmtJaS1DSE9TQ3JxWjJYQVcxS1ZfbGU3dlJ6OWRNNjBVYWVKZ2c1LVlWUS1ya0dZeXpYQ0V2bnBMdkZvM0h0dWYxVFcwam0yT2xTONIBugRBVV95cUxQZVZEOFdMV0RFUHBYa0lyTXVDQVY4bk44bWlxNHNWenR6akpjUmlEcTZXS0pzTFBmQUctNVVmMG95MXQzSGcxU1BRcS04SEI1VDJ2Y0RNOG80dURKcHU5NW5HQkpkVjFYLWtYUzI0MmJUY2JoVTJXNWMzTWxrUndlbTBIMmRqT1piN3pIZ1hDeC1nSlZLaW9xRFloMzY2WEpiSVVtcm5lOEpvQXNDS1FpdHk5aU51MlRUU0tjdkpjWUc4R2hWUnFnTlZ6VGwtUnlJZnRoNVZmSEJBbHd4Y2JrLUw5MXRVbWtDVWdXemtqLXp1UENzbHk2MXN5aVhzRy01R1JQYzc3ejhFMTVudFFYMms0Y1Brbi1oZGlDQ2xub0UwYk1HLVBWOUZyQzNReFM1WXhXZnRXRGFwMjNtT2o0NXdvbHBrRmFacWlMaXItMFRPR01Lc2h2QUliX3NqaWxlS1ItbFV5YmlHTUdMcUoxcHE3YUJySXFsQWpCRzhJWVZiQWd0TWFtcXFqZkFod3VLNVRRcU5RSmpWcXhMaGh6Vk5OQ25hR185WmFvcXVGR3J2N09pR1ZyWUhvR2hNRDl1OXRWNUxJMEJtTDJQLTItcTNZMXo3Tld1MElTWEQxNExuanVOMW0zTVE3RE1FM2tvRUlPMHBXNmE3LTdtX3hqSXk1Rlo3Yk5tSkkzZ2Vjd2tpNFltVzFjekFuUHpFeURUQUhsUEtyc01wYXQ4ZlB4TE5lUVFuelRMVEE?oc=5",
-          "date": "Tue, 15 Dec 2026 18:44:00 GMT"
-        },
-        {
-          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CV1Z3N0hSOFNDa1lEUlFyMTJKYzVPNlY1MGZ4OWVHQktYUFVwREg1cEdGRDA3S3d3Qk1pVWh3Y1p4RkFMNjBDckJqOFlmVmphVDdn?oc=5",
-          "date": "Tue, 15 Dec 2026 18:43:14 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعيد هيكلة الديوان العام ويستحدث إدارات متخصصة لتعزيز كفاءة العمل",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KMDhoLWcxUmpwOTZaS29HUzVFQTl0QnZyc1JsNXRvTmFqWHg4MEU3ejRzd0pSZ2lKRjBoWHc4WS1BQVlCSGEzb2hMZ2Y?oc=5",
-          "date": "Tue, 15 Dec 2026 18:31:00 GMT"
-        },
-        {
-          "title": "إصابة 9 أشخاص في تصادم ميكروباص وربع نقل على الطريق الإقليمي بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiTG5od0tTLTEyNFpDVldaWVdmMGtvb2ozQkdwdjQyMzdNR2w5YnhTSWVybU5tUFJoLTltTFZBSkdFMDl2eWJz?oc=5",
-          "date": "Tue, 15 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "9:00 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6703.0,
-          "bid": 6680.0
+          "ask": 6697.0,
+          "bid": 6674.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5865.0,
-          "bid": 5845.0
+          "ask": 5860.0,
+          "bid": 5840.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5027.0,
-          "bid": 5010.0
+          "ask": 5023.0,
+          "bid": 5006.0
         }
       ]
     },
