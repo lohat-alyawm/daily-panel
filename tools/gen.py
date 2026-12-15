@@ -181,7 +181,10 @@ def build_feed(query, n=6):
         for sep in (" - ", " | "):
             if src and title.endswith(sep + src):
                 title = title[: -len(sep + src)]
-        items.append({"title": re.sub(r"\s+", " ", title).strip(), "src": src, "url": it.findtext("link") or "",
+        title = re.sub(r"\s+", " ", title).strip()
+        if len(title) > 120:                      # some feeds put the whole article in the title
+            title = title[:117].rstrip() + "…"
+        items.append({"title": title, "src": src, "url": it.findtext("link") or "",
                       "date": it.findtext("pubDate") or ""})
     return {"asOf": None, "source": "Google News", "items": items}
 
