@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:03:55+02:00",
+  "generatedAt": "2026-12-15T23:03:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "22:00",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي"
+          "value": "9° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "22:03",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQdUdCME1EVjNtaWFOQ25Qa3ozUXhaekhHeTJ0TjdDd00wbldQU0k2NTZlSDBVaEVhY1ZYMjh0MXE5YXgzQnZaZ0ZmQmxlR2Q1dTM3NjhuUl9FcTAtU1UxYnljWEJxQmw4Ui01QjBUbUtvQ1RZYUx0Uk5wMl92N0VlUmJMZDN1REJ6cUItS3Q5MjRpVl9QbkdZdlFGNGJ5VW5SMndSQTJKc3dGX2l2aVVWdXZJZTlpNWMzdTFsbTEzb1B0V1JxOVQ2eWVlZGlWSUExV054WFo2UjRRczh2VGdBTXJBdmFmaDdodFV1T3B5QW5NWWMtNlU0RlNTZnp2R1A3OHU5dXNfdy1QQ21Nb2F0MjFhMlhULXhWV2Uyd25WVDZkTWJYYWQtUWUzTVYyc3BCbE84cDc2enZHY0ZINW5fUWJhM19fN3lfREcwM3R3cnZ0dGx2WEJ0NnZXeXFQU2U1c0RpLTRsbTVNSE50VGxzVzdob3ZlOTEtVzgzaFAxR3RSRmk5VE90VF9mTXE2b1A1MjRkc2l1Q1BEb1I0MW9nYzVPdS1mQ3gyTG1ieFh6UWNpeGNZUWZ2MUNQc2VCUkhhNG9BR194aXZ2cGtIeUJONmN4eG1Jdw?oc=5",
+          "date": "Tue, 15 Dec 2026 20:24:54 GMT"
+        },
         {
           "title": "شارك ما يقرب من 110,000 شخص في التعرف على قوانين حماية المستهلك.",
           "src": "Vietnam.vn",
@@ -117,12 +123,6 @@
           "date": "Tue, 15 Dec 2026 15:06:00 GMT"
         },
         {
-          "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQdUdCME1EVjNtaWFOQ25Qa3ozUXhaekhHeTJ0TjdDd00wbldQU0k2NTZlSDBVaEVhY1ZYMjh0MXE5YXgzQnZaZ0ZmQmxlR2Q1dTM3NjhuUl9FcTAtU1UxYnljWEJxQmw4Ui01QjBUbUtvQ1RZYUx0Uk5wMl92N0VlUmJMZDN1REJ6cUItS3Q5MjRpVl9QbkdZdlFGNGJ5VW5SMndSQTJKc3dGX2l2aVVWdXZJZTlpNWMzdTFsbTEzb1B0V1JxOVQ2eWVlZGlWSUExV054WFo2UjRRczh2VGdBTXJBdmFmaDdodFV1T3B5QW5NWWMtNlU0RlNTZnp2R1A3OHU5dXNfdy1QQ21Nb2F0MjFhMlhULXhWV2Uyd25WVDZkTWJYYWQtUWUzTVYyc3BCbE84cDc2enZHY0ZINW5fUWJhM19fN3lfREcwM3R3cnZ0dGx2WEJ0NnZXeXFQU2U1c0RpLTRsbTVNSE50VGxzVzdob3ZlOTEtVzgzaFAxR3RSRmk5VE90VF9mTXE2b1A1MjRkc2l1Q1BEb1I0MW9nYzVPdS1mQ3gyTG1ieFh6UWNpeGNZUWZ2MUNQc2VCUkhhNG9BR194aXZ2cGtIeUJONmN4eG1Jdw?oc=5",
-          "date": "Tue, 15 Dec 2026 14:37:24 GMT"
-        },
-        {
           "title": "«سيرا» تستعرض نموذجا يرصد مشكلات الكهرباء ويعالجها نيابة عن المستهلك",
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Pb1RhMlg4M29SbjQ0amlfeG5haGtMeXZRMWw1enlxN0dYVFF4WklRMmRucTBzbFBTLVVQX1BrdHNCZ05KY1hr?oc=5",
@@ -132,21 +132,20 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "22:04",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
+          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
+        },
         {
           "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
-        },
-        {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -176,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "22:04",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
+          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
+        },
         {
           "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
           "src": "الهيئة الوطنية للإعلام",
@@ -208,34 +213,28 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
           "date": "Tue, 15 Dec 2026 19:09:00 GMT"
-        },
-        {
-          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
-          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "9:30 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6697.0,
-          "bid": 6674.0
+          "ask": 6691.0,
+          "bid": 6668.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5860.0,
-          "bid": 5840.0
+          "ask": 5855.0,
+          "bid": 5835.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5023.0,
-          "bid": 5006.0
+          "ask": 5019.0,
+          "bid": 5002.0
         }
       ]
     },
