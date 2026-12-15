@@ -15,7 +15,7 @@ Sources
   gold    : eg-pricey.com/prices/gold-21|24|18 (iSagha + Egyptian banks)
   goods   : eg-pricey.com/food (national averages from IDSC government data)
 """
-import json, re, sys, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -200,10 +200,25 @@ def news_meta(items, source):
             "items": news_strip(items)}
 
 
+def feed_xml(url, tries=3):
+    """Google News answers 429 when several feeds are pulled back to back; back off and retry."""
+    last = None
+    for i in range(tries):
+        try:
+            return fetch(url)
+        except Exception as e:
+            last = e
+            if "429" not in str(e):
+                break
+            time.sleep(3 + i * 4)
+    raise last
+
+
 def build_feed(query, n=6, source="Google News"):
     """Google News RSS gives relevance order, not newest first — so sort by pubDate."""
     url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=ar&gl=EG&ceid=EG:ar"
-    root = ET.fromstring(fetch(url))
+    time.sleep(1.2)
+    root = ET.fromstring(feed_xml(url))
     items = []
     for it in root.iter("item"):
         title = it.findtext("title") or ""
@@ -303,13 +318,29 @@ SECTIONS = [
 
 
 def main():
+    out = sys.argv[1] if len(sys.argv) > 1 else "data.json"
+    prev = {}
+    if os.path.exists(out):
+        try:
+            with open(out, encoding="utf-8") as f:
+                prev = json.load(f).get("sections", {})
+        except Exception:
+            prev = {}
     data = {"generatedAt": datetime.now(CAIRO).isoformat(timespec="seconds"), "sections": {}}
     for key, fn in SECTIONS:
         try:
-            data["sections"][key] = fn()
+            sec = fn()
+            if not sec.get("items"):
+                raise ValueError("section returned no items")
+            data["sections"][key] = sec
         except Exception as e:
-            data["sections"][key] = {"asOf": None, "items": [], "error": "%s: %s" % (type(e).__name__, e)}
-    out = sys.argv[1] if len(sys.argv) > 1 else "data.json"
+            old = prev.get(key) or {}
+            if old.get("items"):                 # keep the last good data, with its own old timestamps
+                keep = dict(old)
+                keep["carried"] = "%s: %s" % (type(e).__name__, e)
+                data["sections"][key] = keep
+            else:
+                data["sections"][key] = {"asOf": None, "items": [], "error": "%s: %s" % (type(e).__name__, e)}
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     print(json.dumps({k: len(v.get("items", [])) for k, v in data["sections"].items()}, ensure_ascii=False))
