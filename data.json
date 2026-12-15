@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:53:40+02:00",
+  "generatedAt": "2026-12-15T17:01:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -75,7 +75,7 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -95,7 +95,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "16:53",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -138,7 +138,7 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "16:53",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -172,16 +172,16 @@
           "date": "Tue, 15 Dec 2026 11:29:50 GMT"
         },
         {
-          "title": "وزير التعليم يطلق مسابقة لاختيار فريق مصر للأولمبياد الدولي للرياضيات 2027",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bkVWZURVTlFEY3RJMFZsVDZKM3Rrb3liTTFRc3RNMklmTWo3TkRFS29PRzZmblJEWWJTbmdON3RLbTE4a19rNGs3YjZucGQxM0dv?oc=5",
-          "date": "Tue, 15 Dec 2026 09:46:50 GMT"
+          "title": "قنصوة ورستم يبحثان تنفيذ توصيات منتدى مصر 2026 وتعزيز تمويل الابتكار | مصراوي",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQUTZ1T0lzUXJYT1dscXZ5MnpMVzhtTWRVNXVHeEcydzRJWXNuNy1IY05nUnh6MV9jOUFLeFQ2a2p3d2UtaXV4ZzJtV2RFeUdxcnhhZnlQVWlpdTE5TDZDLU00RFBoQ3RncGx4MWFMOW1tZUVoSjdjVDc3cVhFZnZoRmUtcmVPbEdtYUZrV2x3VGk1V1IydjFidVY4QWxLbTBEcEwxYWN2aDBpNzdVRjFkY2FhdWo0SzdOczFHam5ZQ000eWdPWjhNSTlreFZVNXRaZkpGYmpQQW93YW9vSDBkQXpGNXZ4T0Zta2UySUpORG0yUm1Mbnp5Qm9IOGxJNUlwbzhHX0JxdnVsMWRpMWdGN0VCajdjT042cVZuVkJNcll3UXVhYlZ2RXJxSTBieUpiaFFpWVhVbjZFOGFhaXBJRWd6cGJPMFloTlJVZjFCbWcxbWJmd1dEcTdDTll2V05hN3gzZnJMWnBMZ3U5S0VyQVEtSEZqUGM1YjVjTlN4Qk9ZUV8yWmQ5UjV2UmlqdGxOSWVNR3F1RmQxTzJ0RzlRakZhZ280aFhNRmdrSDlfQ2JoZ0F4cUJaZF9pUXBPX0ZTdmR0ZTExajJUUzhZS1M0NWpLOUFqSU1GVDY5dDJVMTk5YlBXenN5ZzhtWDBmMHVUU2s5RW1RVGdJcVVER1RqdTFNeVdjSm9RZHBDRFZSTGNhbW1xYkx2dkhCOURGd0VZVnA2TnJCdk1LNjk0ZlJKdWpoc1dMMHFMVXJ2TWNzc0NqbVhOWWR1M2dDNFdRZ0h3YVlOeDk2N2ZCT04wUi1ZXzZ0V2Y3Q05GN2locWlPbW1tTW5SUUdNb0F5RjloRkZEVUFUeWhYRUZGcEtPVmNwUWNaMEcyU2R6YnlBUW5JWXQ0WmRQNndITkt6R203WTZ6?oc=5",
+          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "16:53",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -224,23 +224,23 @@
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "4:30 م",
+      "updated": "4:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6686.0,
-          "bid": 6663.0
+          "ask": 6691.0,
+          "bid": 6668.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5850.0,
-          "bid": 5830.0
+          "ask": 5855.0,
+          "bid": 5835.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5014.0,
-          "bid": 4997.0
+          "ask": 5019.0,
+          "bid": 5002.0
         }
       ]
     },
