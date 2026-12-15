@@ -1,4 +1,4 @@
-const SHELL = 'dash-shell-v1';
+const SHELL = 'dash-shell-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -10,11 +10,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin === location.origin && url.pathname.endsWith('data.json')) {
-    e.respondWith(fetch(req).then(r => { caches.open(SHELL).then(c => c.put(req, r.clone())); return r; })
-      .catch(() => caches.match(req)));
-    return;
-  }
+  // data.json is generated data: never serve it from the cache, so a stale copy
+  // can't be shown as current. The page handles its own loading and errors.
+  if (url.pathname.endsWith('data.json')) return;
   if (url.origin === location.origin) {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
       if (r.ok) caches.open(SHELL).then(c => c.put(req, r.clone()));
