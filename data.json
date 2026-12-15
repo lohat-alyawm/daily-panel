@@ -1,102 +1,102 @@
 {
-  "generatedAt": "2026-12-15T23:04:29+02:00",
+  "generatedAt": "2026-12-16T00:03:47+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "FilGoal",
       "items": [
         {
-          "t": "16:50",
-          "home": "الحزم",
-          "away": "القادسية",
+          "t": "16:30",
+          "home": "الفتح",
+          "away": "الخلود",
+          "comp": "الدوري السعودي للمحترفين"
+        },
+        {
+          "t": "16:45",
+          "home": "الشباب",
+          "away": "نيوم",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "17:00",
-          "home": "الجونة",
-          "away": "أبو قير للأسمدة",
+          "home": "المقاولون العرب",
+          "away": "مودرن سبورت",
           "comp": "الدوري المصري"
         },
         {
-          "t": "19:00",
-          "home": "الأهلي",
-          "away": "الاتفاق",
+          "t": "19:30",
+          "home": "الفيحاء",
+          "away": "النصر",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "20:00",
-          "home": "وادي دجلة",
-          "away": "سيراميكا كليوباترا",
+          "home": "جيرونا",
+          "away": "ديبورتيفو ألافيس",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
+          "home": "سي دي كاستيون",
+          "away": "ألباسيتي",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
+          "home": "المصري",
+          "away": "غزل المحلة",
           "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
-          "home": "القناة",
-          "away": "الاتحاد السكندري",
+          "home": "الشرقية إنبي",
+          "away": "طلائع الجيش",
           "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
-          "home": "زامورا",
-          "away": "ريال بيتيس",
+          "home": "ريوس",
+          "away": "ريال سوسيداد",
           "comp": "كأس ملك إسبانيا"
         },
         {
-          "t": "20:00",
-          "home": "سي إي يوروبا",
-          "away": "مالاجا",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "22:00",
-          "home": "أنتيكيرا",
-          "away": "فياريال",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "22:00",
-          "home": "كارتاجينا",
-          "away": "إشبيلية",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "22:00",
-          "home": "ريال سرقسطة",
-          "away": "برشلونة",
-          "comp": "كأس ملك إسبانيا"
+          "t": "21:30",
+          "home": "كريستال بالاس",
+          "away": "سندرلاند",
+          "comp": "كأس الرابطة الإنجليزية"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-15",
-      "updated": "23:00",
+      "asOf": "2026-12-16",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · صافي تقريبًا"
+          "value": "9° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "19° / 9°"
+          "value": "18° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 9° · غايم"
+          "value": "20° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "23:04",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
-          "title": "المواصفات والجودة: أصدرنا نحو 10 آلاف مواصفة قياسية لحماية المستهلك",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Qkk2MktiQk5COFRCVWhhLXdhQTBWQ3MxUEd2MXNxYlVvUklJWU41X082TTVWSlZ3MUlDdlFCT0NiNWsz?oc=5",
-          "date": "Tue, 15 Dec 2026 20:51:21 GMT"
+          "title": "كلارنا توافق على دفع 16 مليون دولار لتسوية قضية حماية المستهلك مع لجنة التجارة الفيدرالية",
+          "src": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keEdPb3BzUGlvb3dKM2FNV0lnTlFLWDBOVkFwQ2k4SHdXQlY0NkJYby1zMFFGN1FJTlNRb2V3NV81cXRqdHlaX0x3S2NMRkZTOEhkU3JXSUhnOFBsZ1UwZlZReVMyWFQzUVRMaHlvb20?oc=5",
+          "date": "Tue, 15 Dec 2026 21:26:00 GMT"
         },
         {
           "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
@@ -132,20 +132,21 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "23:04",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
-        {
-          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
-          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
-        },
         {
           "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -175,14 +176,32 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "23:04",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
+          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
+        },
         {
           "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
           "date": "Tue, 15 Dec 2026 19:41:00 GMT"
+        },
+        {
+          "title": "السيطرة على حريق داخل محل أدوات كهربائية في المنوفية| فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FczZhVE5aMmhSdzRpakx0TFVHbTNseXZTS3ZpMndVTEVMdU1VS0FFNDJfN29UZTY1aVlBMFBxOUJDRUhtZzVZYmE0NA?oc=5",
+          "date": "Tue, 15 Dec 2026 19:34:31 GMT"
+        },
+        {
+          "title": "السيطرة على حريق هائل داخل مول للأجهزة الكهربائية بالمنوفية دون إصابات",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZFVnQ0hDOTB1aEs1elV2Ul9sTjhidEJTcm9fUTdiTnhkWHpJenFQcGU4Z2FzRFV5N0xfa2o1Q1hfX3N1WGRFNEtWSlVUM3g1NzZ0M21vbFkwdFhR?oc=5",
+          "date": "Tue, 15 Dec 2026 19:21:43 GMT"
         },
         {
           "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام، استحداث إدارات متخصصة وإعادة تنظيم منظومة العمل",
@@ -195,36 +214,18 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
           "date": "Tue, 15 Dec 2026 19:09:00 GMT"
-        },
-        {
-          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
-          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام.. استحداث إدارات وتطوير العمل الإدارى",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNZ3FHWG9XMHFXZE5mUjdHbURXQ0pKNVlUM3AydVl5WWtlcUx2bTVkY2xMeUZ6TjF3UEdDQ1dZUzB5alJ2VlIwbDJNbU5SSFhERGtpM0JFQzUta2RoN19FM1pFdW80bjNaNmxUdGxINUVwMHlrYU1EbjB2ZXZ3OUpMSUY1MVVGcnhXNFJMa0UyMEpvSzVnYmt6T0hxSjk0SkRtTTlaWFFzMHE2ai1hWHphZEwxb0RSTjY5OERpd1FvWEUyUTJZaVpnZUpyZXFqRWFCTmJQOHRZNndJbzJLQzNGN3ZRVGdyZ3VLeE5WMmMtUUVBaWs1V3ZPbGtKV0lDd3NidVBuSU1MY3NSYW9OeFZEOXdkaFBuekpkZGFILUtXdVYydHJJWWU4TjdKN25HRFlvRXpoMWJ3bVVNWXZUeC1SLThDYnllRW1rNzlfYmF2RUZqRzRENmVUTWJhdndsNlNEclcwWEVEUUtIUVNGV005MFZmOHlseUFDSnE1QWxsN1RSbjVJejc0MFpyTGR3eDBVX09DSzVEQTZuZFhvV0JMLTlmTnpTUnpWZ1V1bGJuSDlMRzZJSEtVbEhXVUQyVXBGaG9yWVBCd2p2SU8wNzJYMXFIYURKTjNibl9iS2VadDJ2a0FaRFByaWFQSTBHS0g0OGcyZmtJaS1DSE9TQ3JxWjJYQVcxS1ZfbGU3dlJ6OWRNNjBVYWVKZ2c1LVlWUS1ya0dZeXpYQ0V2bnBMdkZvM0h0dWYxVFcwam0yT2xTONIBugRBVV95cUxQZVZEOFdMV0RFUHBYa0lyTXVDQVY4bk44bWlxNHNWenR6akpjUmlEcTZXS0pzTFBmQUctNVVmMG95MXQzSGcxU1BRcS04SEI1VDJ2Y0RNOG80dURKcHU5NW5HQkpkVjFYLWtYUzI0MmJUY2JoVTJXNWMzTWxrUndlbTBIMmRqT1piN3pIZ1hDeC1nSlZLaW9xRFloMzY2WEpiSVVtcm5lOEpvQXNDS1FpdHk5aU51MlRUU0tjdkpjWUc4R2hWUnFnTlZ6VGwtUnlJZnRoNVZmSEJBbHd4Y2JrLUw5MXRVbWtDVWdXemtqLXp1UENzbHk2MXN5aVhzRy01R1JQYzc3ejhFMTVudFFYMms0Y1Brbi1oZGlDQ2xub0UwYk1HLVBWOUZyQzNReFM1WXhXZnRXRGFwMjNtT2o0NXdvbHBrRmFacWlMaXItMFRPR01Lc2h2QUliX3NqaWxlS1ItbFV5YmlHTUdMcUoxcHE3YUJySXFsQWpCRzhJWVZiQWd0TWFtcXFqZkFod3VLNVRRcU5RSmpWcXhMaGh6Vk5OQ25hR185WmFvcXVGR3J2N09pR1ZyWUhvR2hNRDl1OXRWNUxJMEJtTDJQLTItcTNZMXo3Tld1MElTWEQxNExuanVOMW0zTVE3RE1FM2tvRUlPMHBXNmE3LTdtX3hqSXk1Rlo3Yk5tSkkzZ2Vjd2tpNFltVzFjekFuUHpFeURUQUhsUEtyc01wYXQ4ZlB4TE5lUVFuelRMVEE?oc=5",
-          "date": "Tue, 15 Dec 2026 18:44:00 GMT"
-        },
-        {
-          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CV1Z3N0hSOFNDa1lEUlFyMTJKYzVPNlY1MGZ4OWVHQktYUFVwREg1cEdGRDA3S3d3Qk1pVWh3Y1p4RkFMNjBDckJqOFlmVmphVDdn?oc=5",
-          "date": "Tue, 15 Dec 2026 18:43:14 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "10:30 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6691.0,
-          "bid": 6668.0
+          "ask": 6686.0,
+          "bid": 6663.0
         },
         {
           "k": "عيار ٢١",
