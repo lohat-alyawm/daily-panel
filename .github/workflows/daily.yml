@@ -8,26 +8,46 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  refresh:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Regenerate data.json from live sources
+      - name: Regenerate data.json from the live dated sources
         run: python tools/gen.py data.json
-      - name: Commit when the data changed
+      - name: Show what the refresh produced
         run: |
-          git config user.name "lohat-alyawm"
-          git config user.email "hvgpor@mail.instinct.com"
-          git add data.json
-          if git diff --cached --quiet; then
-            echo "no change today"
-          else
-            git commit -m "data refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push
-          fi
+          python - <<'PY'
+          import json
+          d = json.load(open('data.json'))
+          print('generatedAt', d['generatedAt'])
+          print('matches   ', d['matches']['asOf'], len(d['matches']['items']))
+          print('goods     ', d['goods'].get('asOf'), len(d['goods']['items']))
+          print('gold      ', d['gold'].get('asOf'), len(d['gold']['items']))
+          print('news      ', len(d['news'].get('cpa', [])), len(d['news'].get('mn', [])))
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
