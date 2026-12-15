@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:03:38+02:00",
+  "generatedAt": "2026-12-15T21:03:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "20:00",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "20:03",
+      "updated": "21:03",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Tue, 15 Dec 2026 13:37:41 GMT"
         },
         {
-          "title": "«حماية المستهلك» تسترجع 5 آلاف ريال لمستهلك بظفار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOR2g4ckpfdHdwb2p2ek9EczBiNmRvMDhSajFGb1FZczBYX3JpOTJuel9TaDZMamd0NHdvU0F1RU5EOWI1bERjeHJHSTlQcmhYeThkTk5JdkNVRTYtTnhRMVk4Q25HNzNHZWNia1ZNZVROczVyc3FHQVZBYWItd2JudkpocW16cVhJLUlVVExYRXNrV0V2ZEVUS0txbzU2RzN4VlhCNGllaXdPZHQ4bU00aWFlTTk5dmNRd1VnWDVITXNnOFpiYVBMUzBwQ2ppbGd4WWlWTE0wYlM3Rml4S1ZPYUU3eG5KVzd6LXhFcWdRdE9ILWFySkJoNXhydzZQNG80dTRuVFNwbnJ1SEcyZ25FOGRUaXhWejBIb2NtdVpjdGYtUU1rR2RWcWViLWNGa3kwSlJvQld2X1hkTWM1cjdjQUo1dDZVWkwtMWlIVWFMSUJMNGNfOHZuZ2wzaEgwS0pYcUF5NDJiM0JpeVZwRkRLVXpDQW02Y1lRUVZMeVdzS09CUVplV1E?oc=5",
-          "date": "Tue, 15 Dec 2026 12:35:05 GMT"
-        },
-        {
           "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41VFQzbEJweVUybVFocE5Jc05UY0RLQXNleWV3aExadkJxcWxaZWxhbHllTmhwWU1USTBzcXhlV05UQTU0bUF4NmwwQzdXcU5yMExlUQ?oc=5",
           "date": "Tue, 15 Dec 2026 11:29:00 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» تستدعي 21 دراجة هوندا لخلل في المقود - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
+          "date": "Tue, 15 Dec 2026 11:27:11 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "20:03",
+      "updated": "21:03",
       "source": "Google News",
       "items": [
         {
@@ -140,13 +140,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
-        },
-        {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -171,71 +164,77 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
           "date": "Tue, 15 Dec 2026 11:51:00 GMT"
+        },
+        {
+          "title": "وزيرا التعليم العالي والتخطيط يبحثان إطلاق صندوق لدعم الابتكار وريادة الأعمال.. صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxPaWxPVzVRWVhTMHZ4RlRvcEVGdmZQYVpBOUpZNjhmU3BFTUxUOWVwRkxpUUVyblJFZ3FaeDV2SE9SZGxzOUk5cGoyQnRhSlZxWHdWSVVXOTY0Tmprb25tbUlRMXZJdjBKcDEzUWxUaTIwMmhveDRjN3B6RFJPeG1OWEMtM3NKM3dLNmozX1pzbTd3YXk4Y1V1LTlIanZsYVZVc0ZwMzVwdjU1OHZtR2pSWEJmeVJzTEpoZVJVLWVWUmVaT1RwTzlId3RLa3p6N0lYUUp6RFJYaTJKeDJGTWVUNVJTdVBMVVdtaUZRR1hmeDhlYnVLT1VOTHZRZEpVdFIySjZ0SVdjQms1aDVJSXE0dmpNcG9rMDh3WloxdkRJcENMZ2lpZmZsUXdyblJjODI4TUtEa2k1aERDVjgyUFRfa3FvOVhaOEZyclREakJfMUd4MzMzMS1Va0duTllxNU9acXVVOFppOFc1VTNvLWxfWUliaHpSb2h3SkR4dkRSQ3BDZGJZR1RDNkQ5eDVRQm5jQ1o4WjNTR0lESWo1bUx3M1VEOTlNY2huUEFQejF6UU9sYlV5ZDU4d0F6N1ZDa0FWbm9EZjdZRVF5b0YtMi1FRVdRVFF3R1VsSTM3LWFGMi1PamJLb01SVEgxTzYyUU1Kc1AtNThfbHRnanNpVk1jakkwTGhPSUxLZmU4UnhKODREeG15SEdGQkF3MC0tT3hSUFk2NXlfdlJDT3JhUE96ZjFxZXdwYUUwQmIwSkpPaVltaThUOUdlTlNzQXVxUi1vSFlKVlY1NjZUSldtS1JyemItRk5zNUpCLUdxUjhDTnhrNElsby1tZGh4U1AzekJKR1d5U2d2QmpNQVQ3MHp2T2dSMWp3VGZlektPNEdoTEp4TkhkMG80Q20xMEQydk5OTDJuOUw5NlVQQU5XMkF1Wkx0ak01RHRjQ2fSAc8FQVVfeXFMTmdXQWI0S0psOFpHVml2YzgtanZmZExBcUNwX05OZjI5VHc0a0RCODhLcFMzZEFwNld6TWh4QkphZ2pSWEx0VjRxenluQ19yRjUzZG9YYTNXUkJRQlI5UGt0ZUVXN1FwZ1lvLWxqMkNhY1g5U19CTThDNDd1bV9HV1FtM3V0UVktaVRTZnRLWHNGcWtUbEl5MVlQMHRXZ3laMnZQUmp6cFBNOG1IcjF6UW1PYl9CQ2U3VzF5cklzM0RPZTItcXZiVmowV0ZPMW5qTWVZMnktSG01S19kTTNOaVJYdnFod0RvekFxLVREYy1SbThlZzlyX21KVVNXNFpwSnY3TDVwWkUxWmZoelZEQUJxN3A0M3pGdkU0aEVZb3l1cjRzc1MybGk2eHhZQkZQRGpDSGlHWUFqRTlKSDZKTl9iUVB4MmNrYXRWc2Q5aExlWU55UERVdXQ3dk5LRFVSSTh4a3Y3MTl3MHlfOF90VFhUcGFiSXR2bERmeDRaSjExOXJUV0JLbENOTHUzcV9jQXMxd2ZockNtSUJIMnJHQTFsTlRtd0RYY3IzRlhjSlpMY3FTZS0tYjlYMGRhSzFWdlI5UXE0c3NRR2lOZ1phUWZYMzZZSGZHbW8xeXJCWGpmeFZSMHpXbE5JVEdwQ0p4R19yc1B6SVhaTmJnaEd0S1k1QlFscktHcG1ENDVyOXB6TDlLWU5FT2R6R0RkV2VUNXRCamlKUDROaFQ2UW8tOTJiXzdyMVJEaDNOci1uSV94MkVPUFhqemdKX0FXT09uRDF1b0RWV1hJMnNzX3VrcGJ4MWFaS1FGdkd6U2tZYTFaZkJ4RVVzeUx2Q1Q1NmRKQ3UwbHZGb2lrekZjT1VPSFhEdlNJT3BEV1Q1Q3h0bV9RY2cwUlByYlNiV1JBWHhJblZvTk9fTC1SUGFMQW9aeVhlWWdSS1V4OUZJcm5VR1U?oc=5",
+          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "20:03",
+      "updated": "21:03",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يعتمد إعادة هيكلة إدارات الديوان العام لتطوير الأداء الحكومي",
-          "src": "دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4NzE1TnRmbG1DZGxrcHRiV21sVWZLVXFoN2VoUFFPdmVjTmgtdU44cEV0OHZvVnp0THpjOXoyVlBubFhDZ2lMbW9uQm9Vd2dCOEE?oc=5",
-          "date": "Tue, 15 Dec 2026 17:59:30 GMT"
+          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
+          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
         },
         {
-          "title": "استحداث إدارة للرصد الميداني.. محافظ المنوفية يعيد هيكلة الديوان العام ويطور منظومة العمل الإداري",
+          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام.. استحداث إدارات وتطوير العمل الإدارى",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNZ3FHWG9XMHFXZE5mUjdHbURXQ0pKNVlUM3AydVl5WWtlcUx2bTVkY2xMeUZ6TjF3UEdDQ1dZUzB5alJ2VlIwbDJNbU5SSFhERGtpM0JFQzUta2RoN19FM1pFdW80bjNaNmxUdGxINUVwMHlrYU1EbjB2ZXZ3OUpMSUY1MVVGcnhXNFJMa0UyMEpvSzVnYmt6T0hxSjk0SkRtTTlaWFFzMHE2ai1hWHphZEwxb0RSTjY5OERpd1FvWEUyUTJZaVpnZUpyZXFqRWFCTmJQOHRZNndJbzJLQzNGN3ZRVGdyZ3VLeE5WMmMtUUVBaWs1V3ZPbGtKV0lDd3NidVBuSU1MY3NSYW9OeFZEOXdkaFBuekpkZGFILUtXdVYydHJJWWU4TjdKN25HRFlvRXpoMWJ3bVVNWXZUeC1SLThDYnllRW1rNzlfYmF2RUZqRzRENmVUTWJhdndsNlNEclcwWEVEUUtIUVNGV005MFZmOHlseUFDSnE1QWxsN1RSbjVJejc0MFpyTGR3eDBVX09DSzVEQTZuZFhvV0JMLTlmTnpTUnpWZ1V1bGJuSDlMRzZJSEtVbEhXVUQyVXBGaG9yWVBCd2p2SU8wNzJYMXFIYURKTjNibl9iS2VadDJ2a0FaRFByaWFQSTBHS0g0OGcyZmtJaS1DSE9TQ3JxWjJYQVcxS1ZfbGU3dlJ6OWRNNjBVYWVKZ2c1LVlWUS1ya0dZeXpYQ0V2bnBMdkZvM0h0dWYxVFcwam0yT2xTONIBugRBVV95cUxQZVZEOFdMV0RFUHBYa0lyTXVDQVY4bk44bWlxNHNWenR6akpjUmlEcTZXS0pzTFBmQUctNVVmMG95MXQzSGcxU1BRcS04SEI1VDJ2Y0RNOG80dURKcHU5NW5HQkpkVjFYLWtYUzI0MmJUY2JoVTJXNWMzTWxrUndlbTBIMmRqT1piN3pIZ1hDeC1nSlZLaW9xRFloMzY2WEpiSVVtcm5lOEpvQXNDS1FpdHk5aU51MlRUU0tjdkpjWUc4R2hWUnFnTlZ6VGwtUnlJZnRoNVZmSEJBbHd4Y2JrLUw5MXRVbWtDVWdXemtqLXp1UENzbHk2MXN5aVhzRy01R1JQYzc3ejhFMTVudFFYMms0Y1Brbi1oZGlDQ2xub0UwYk1HLVBWOUZyQzNReFM1WXhXZnRXRGFwMjNtT2o0NXdvbHBrRmFacWlMaXItMFRPR01Lc2h2QUliX3NqaWxlS1ItbFV5YmlHTUdMcUoxcHE3YUJySXFsQWpCRzhJWVZiQWd0TWFtcXFqZkFod3VLNVRRcU5RSmpWcXhMaGh6Vk5OQ25hR185WmFvcXVGR3J2N09pR1ZyWUhvR2hNRDl1OXRWNUxJMEJtTDJQLTItcTNZMXo3Tld1MElTWEQxNExuanVOMW0zTVE3RE1FM2tvRUlPMHBXNmE3LTdtX3hqSXk1Rlo3Yk5tSkkzZ2Vjd2tpNFltVzFjekFuUHpFeURUQUhsUEtyc01wYXQ4ZlB4TE5lUVFuelRMVEE?oc=5",
+          "date": "Tue, 15 Dec 2026 18:44:00 GMT"
+        },
+        {
+          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
           "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvbGVSSkljbWVPWl9DdTRWLXlBZWhfZHBJcGRwQ1UwbDhlR3Q4Y3RMOUZ3WXRfbnY5SXZlVWcwdjZpQ0ctRXNuSkJUd3FmbmVGMmpz?oc=5",
-          "date": "Tue, 15 Dec 2026 17:56:57 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CV1Z3N0hSOFNDa1lEUlFyMTJKYzVPNlY1MGZ4OWVHQktYUFVwREg1cEdGRDA3S3d3Qk1pVWh3Y1p4RkFMNjBDckJqOFlmVmphVDdn?oc=5",
+          "date": "Tue, 15 Dec 2026 18:43:14 GMT"
         },
         {
-          "title": "خروج 8 مصابين من المستشفى في حادث تصادم ميكروباص وربع نقل بالطريق الإقليمي بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3NDRlNzdhaHQ1TUdCalZRa3V4d00zdDZDODVScExvNTVvSFNBT1pKQWtZRHBHeHVSUThPTVAyRWd6RmZ6Q1E?oc=5",
-          "date": "Tue, 15 Dec 2026 17:33:01 GMT"
+          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQMVVGVmt0Nmk5U05XcWtPU2thV3haYldfeUtUTXhaVnJKRjNXbW1aMzQ1cGdKbUVGT1YwOUR2LTBJd0FmTnYyTmFsc3lxcU1ENmVIWC1haWliSjZUbVdUTnczdUE0WGdxWHZfZTZsVTZ5X2hTZEtnM1RKTl9BMldWbk9DZ2ItZU90R3RGYllCT0pkdEdFRzFERks3QWR4UTJGdVp3Tm5rLXlFaVMzNzJscUNfMVhRUnpvR3VEZ0F0alZRZ3Z0dHhNTk9lTHN1WU00Sk1WS29zd1Y5ZGlpa3NKdVBPeHcyM2d6WWpNWHB3UWV1cV9WSDE1WXhzck5tck1QcXdocmlsYWZNTnppLUM3MUE1Z0ExMEVTbVEyeTEtSi1WVzlReVVvMWJ5RE56ZW1wUkppMEZtU05ReWk1SVR1REtjcEo5S2dOd2IxYmZ1VGN6Ykcyc2RJX3B4bkdTSzllTDJHWTc0dTg3cWxTQ053ckoybVNWUTQ4TUNvMFlEQ0NtclVNck5FOWgtNm9TVnNUY2xha3JxZ1d3NkZETklQUk1TMXZYT3FUdy1sc0RvUThtS3M2SmxYdWhkQTVudVBUZGNJbHFYLTdTenNNVWVOVk9idURqR3lHQXdHZ0UwaUNQellqVlpiWg?oc=5",
+          "date": "Tue, 15 Dec 2026 18:41:38 GMT"
         },
         {
-          "title": "اعترافات مثيرة فى جريمة الكوم الأخضر.. زوجة تتخلص من صديق زوجها بمياه مسمومة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNSDVkNkgxbkFCaVBFSmttcVdhd2l6VHc5UnR1N0l3TmYyNDhmVGlKNmR4UDFZUWZrSjNwaGstNGlsOGZsRDBZbFh2d0I1SFE4QmRIZTFBVGM5WDJSTF82VmhSb1c0WGFVNW9TcTVIYmZjSGw2NmlDNkNqRGlHYzlFb2tGMnpVVkdta3l4TkhkUHJJZF9XSG5oaUZIUUJSTGV0enpBMW9hTFlLTXRTbXZtc05yMU9PV3NBSFBWa2dFNVRTQVRqVTFoMGFEZ0drdUFrNExxUkp3MEZEQ0xqUHlhbEJtWk1lTVR3eTlTYzlZVEJYbFNNOFJKdzdHdWZyTUtzN3NDdnVJVTRzMmJYQWJLNDFuV2EtYXJtV2VJc3VEdFhDRkhLb0dGSDV1Y2NDREJ6dkNHd0VPSTg5b2RTdHVoUEYxZkNMVFJLT3h0ekhBaW9fQ192YjJIYmZBZjFQX3hjWmVGbDhEUVJEOG9GclZjdjBUTlZfUWtuM1R4blljX2ZZdmp0ZlEyZno4bXlSYk9vbEt5XzdST0NmM2ZFNFIwZWF4RFkxU3FOT1hTVExrM0VSQjJvVHhyY2hDMlRCMGhCaUg2U2ViSVVxcFlycDN4VHREZDM1Wm_SAdIDQVVfeXFMTlFKdUp3Mk9GVFA5YTBSRXk5akt1NkhMT1psTVRKTUV4aV9JZjZIM2h3b1hnYWd3Tjl6MUpfVUx1TDBGMjhjZ1o5M3Zfd2xoc05hZW0yNW9xb2pCaDNCQzZrcHdqRC1ocDBsbkk2RW1reHlySEhLZHF0MEpKZVdsbE8yTXVfVmxWb2lFUGRDUzlLb3hSQW1yN2l2TXNMMnh2cGNzZnA4a2NsdjJMWnlmOGpNa3hQVHNRbUtDUXNBY3YxMTFyNGN5RWYzTzltU09OWlhOV19aZ2xTVmJVbEVneXR2QmpaVWFVWXFZSUE2d2lhZGFxTnNIWEVSbVNVeHlnaUxOZURpQncxMEtDeXFkaGs1c2ZaajJLczluQUlWTXR1MjJEcHJHVTYzamhKY2VMT2FreTQxOEwxMDNuZjhZNHVWejllaHhHN1luN1V6RTNUWS1TSlR4MjNwVXE2RlVvazcyR2NGX1FmQVRISk1naXNxWWtaYzBndWhtTW53eG5QLVlUeHhlMWd5aC1scVRZYVhCVmRoY294d2ZsNjJCWDhxN0ZGTkpnWV82NHhnT1RhVDlMb1EtNzRzTTZyMGpWNmVwOGowLUFRODd3SnAtOVRuZw?oc=5",
-          "date": "Tue, 15 Dec 2026 17:12:00 GMT"
+          "title": "نشوب حريق في محل للأجهزه الكهربائية داخل مول تجاري بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOaVBDUVNvTzVUR3ZnXzNCdm50OTROZXpHMUxDWHNVQnpPUndmWnlCLWd5YVdWeHFVcDJBblAyMkVCS0dYS19GUDR2eWJ1SXktbVZLc3RkWjVZMDZZLVBVUVVLVWFBd282MmVvLXJlSnlVSXRKZmhlUnh4TDhDVktXaTVyYnhER3BfOHdwT2xUeEtoalZuLWNzcV9SWllWYTU4QkxSTjRKSEctVzNOTWdMT09XWkxvT2xqS1BRQ3B0VXNSY01RRHNYM3JXc2xqZWt6WHppUXVXbXJoV1pUMUZGX2V3dUZPZ3V3WmFadk9LZU0yUWg5QkMwV2l0OGw5MDVCbFJKY3llZUs1dTFTYURmTHdTXzJiQXpGVFBsU294S3E3ZW83cjJoT0J1Sy1vZHg4YzJ2T0Y4TlJkaVByQXhybkYwNUIxTHNXNmJsakdqekI1alYteHhNdDB5aFNiamU2OUprWkxiV2Fwd3JhaUJpeWxYN01fdGJzMVZuNEl0UmpSM1VwbWN4bzBIU3FmeHJpdlYxQTNXMkVoby05eWdRUTZDYWVhQnpDNjhuR2RFTjZmOC01U1pReGE1aTRuY05mUDZXZlZKVEVQWXhSZnUtLVFkREtRQjZEcHBuVzl1NVVJQkRLTFFNU01WSXBGOWpBOEJjQ3F2WGJPTmhRbnQ0VmJ3?oc=5",
+          "date": "Tue, 15 Dec 2026 18:41:32 GMT"
         },
         {
-          "title": "إصابة 9 أشخاص فى تصادم على الطريق الإقليمى بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxORjJrR0RnZTFRYUVmY2FpcEZXcElTM1lzdWpsOHRVSzRFcGtweWROb01XMWxzN3ZCamI4cTlEdkRMRmlNbVRkU3paRVV2MGNrYTZfU1BqUW5zaWQ2bllmQVNId1lhOC1YdjMzdVFGVGtHSlFMMHRROGRDNHNQTjdWX1lOa29VSUJjVEV0ZU0zbHBHV24tTnFPY0tZODhxd2NhU1VkLWJRc2o5TFg3c1FERC1DRjdURW51UVpPYnRWTlQwcVhlNllqb1FOelMyd0pfWGhOVkVXbjZURC1odkRfVG9SOW9fQWQ0Y0pHQXhtcUJpOTE5NFhudjhmN2FubnBWYTVsS0tUeXN6UWVtTzBhbmd6SFltMHFGYzlWV0pqbmVTRWZseFJMamVFc2tURG5IR05IYWtaRU4wbDFrSmJsSzAyWUFxRC03WnNsN3VfdjdYOU81azJGTXBEbVJmYzZkcnVRTGNWMmQtbUV4ZHNnY1ZETVI2RnFSVW05QzZOemhqSC1tei13dmZQRDR6UUU1eG5pN3lqc1ZYWjY4TzRNSDRLN3pZTE1JWjJ1eHVXTk9RdF9PV0N5UFB0V2J3T1XSAboDQVVfeXFMT202dmF5MHB2V0F0LUhFSU9pZHh2bTNCMGVhS1ZFc0QyOGZ3LXFSc25XeEp6TVpCVk5vcVJpalh4V2hub0gwc3pKRWg2TlhtMExTaUcxZjNTUDJfQldZYUQwQkkxU29FZ1hmdXYtd1I1Yk5LQjZlUnZ2ZmdnSW5Ib3R4eEJoRkV1aVdLUW5ZeGNWMUY0dE9Qa1dmMkU1eG45TUJCelh1cHpKT05NdEE1RUZiWnN1RHN3aUd3ZHB2cEIwLUpQRnR1a0VoUEVkUkhSSkEyQ1VFRUJfUi1rYm16STBMb1RUY1ZEaFVJTElKT0lRYlFnMkUwck1VZ3dZZDFEYjhHY2tSVUx4MS1SR2JhSDZDbldyQlR6dURSSzJUUVVLbEtGb29ieUVCRVhHUjJvRG9jXzQxajFHREpPSG85TVc4aEx1SHgyRm9VU1B6R2lzV1paOXR3bDF2R0JNc282VzVlbGRuN056eGdJZlkzQkNDWFV4MzFkZ29xRzBFZFZFeGo5VWpNckJJOVBHWlplNlJmSzVKd05DU0tfZGZ5RVpVUnAwQWdQS0w2VWg5X3pEczloeDBRNjhRQQ?oc=5",
-          "date": "Tue, 15 Dec 2026 16:59:00 GMT"
-        },
-        {
-          "title": "برد قارس وانخفاض ملحوظ فى درجات الحرارة.. أجواء شديدة البرودة بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQVGhacks2eHA3Snp4dEdlaHNfMHFaLUg5NTNhMXJ0ZENIVUZhTkd2OGdsVnFDWGJUSnFsV2FJSVN5Z3IzMVJKNWhqWkxIQnZJZUhROGIwWHE1cjE3QjlDZmRrY2EtRUwwTGJUQVYyeVU0RThCcG5wTzZyd21mX2ZJZlBKVUhzM1N5R0ZMQmcxcUlWYkhrdkRCYzJPcS01YlpCcXU2d3l0dmNHUW80ZkFxWlFiZXdnY0k4YjlLMlhxTFB2LWRsMWRaclBjVzBqNWJvaVBrSGVQZ3NIbmxjcm1ybFNpaWk1TTVZVjdjNHBhYjNNTUZBSks1cHNFOF93S280Z3daOXZkZU9QRlBEUjNtZmNjUURNbVNsMngtSTg5UHNIYjhHOE4zMEljejkzcDJrZFQ0c3VuVXZhZjRMT0JLWi1WeVRjdERLcG9felJId0E1YTlqZ2VtOEF1V2VpSXJXQndneGo1QWg0VFZnNDQzZUZvN2QxSDE5RHlSUmVmdlg1dE5EOElFNnNPQ1dCcXF1am84MVoxb18xZGZxMDhtMmpJWHlSNUg5eFlNZjQxcUdkcjUtY3lqbC1rWXlrTE5KUVdoZnFaU3czbmRpLVZYWlFlT29hN3ZLWnpkbmFwR3BrLXVCX2dwRlFrWWdSb0l0QkJNbXVBWdIB8gNBVV95cUxQZmY1QU9lWDZzR0xTMGtvZEpFaUF4QjhqaVFYbk55WEZOZkVIZGozTVNaYkVCemU5X3pOM3RvbkItaFBpRS1HS25faWtkdEV1UktILURnMms1elJvdWFvQzVNalNKUV96RElSc0NPRHlaOVJ4RVZFcy1kdThXOXA4T09HTWM4dHRndUNhVEF0NGwyb1dmLWltTlIwVDNydTlGT0I5OGY2Ui12bTlTWVFpV0huRzFOVTYyVXBPd2VQeV9WaE02bUVyR2k1ZzVSV2JiX3lxWVBKbUpwQXZyUElzYXdKLWxkTEtGQUNLb2l1WDVVLTg1Ujl1UjVGQUNCV0s5dzQtQTNUbnNPRlBoUHZMSExPNUJyRHlsZFBBTUFGaXloeko5Z0lKREdKdDVmT2FBdVdEdTN6WmlCY25GcXR5VF9rUFVtNk03NFd0YUpWdmpERkludkczNWNVZnpnb3VSSzlGSVN4MDVFTlItZ2tPU0JPZDA3THdpdFNMdnQ3SWNlekZkaEs0VTdkQ0VQTHRBS1MyajIwZ0lLeTVIbDdEUGZMTlgzdXppMk0tcm5CcGRydXd6ZVFVTzNoa3ZaanRBNnZSd2NTaXFnNElxXzBNVDYtMVVuWTFNZ3VmSHM5SW56eHUxUUtLdXktcm41aEhZR1E?oc=5",
-          "date": "Tue, 15 Dec 2026 16:58:00 GMT"
+          "title": "إصابة 9 أشخاص في تصادم ميكروباص وربع نقل على الطريق الإقليمي بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNRGoybTVuWjV2cnV1dUVBTkg1NDVUMFJ0UnhabklHQVhNTWN3OFdmVkY3c2h2NmNrb05PajVpaTJMV3YxRnRnRnBYSzdGNGgxcEV3bktqdE44UHIxNDBKN0lHV1I3b2dncnNzRXd1UXJ1T1hOdnM1OW5lVnNkdWZvTEJiRTFnUUl5d3F3MnZ5SksyU2ZYclowa2RCQ3J3bG45MElXZEtpa3JBUkJITXBpTFY4Ri1kTGpzMGVoaFJKNUw2b043TTdBRFhVcTAta0oxaDZfbGFvekxQQUZwbDFGWTBkaXNyczFjRjgwblMzWEhtSHZQclZpY2NCU2JmZmF2X1BFYVBGdkFoMG1VSjBVYkpBdkt2NTJFd2dDcW9XYk5PVFRDU2RyX1k4Mnk4d09YUThGVmpBRnY5RGlXTFJfbFlmWDdZc1VKcUlsRzlpc1l5dEVXVEFrbTZ6V21sTWptdmptX2VmUkRwU1lvcDU5U1VyOXlkeE9xa2tXRnZXODBvNWlEdlZCaGVBa1NobVdIY2Q4YVNjRmI3dWRPMVpueWlidGZlSzRLU2Y2cEVVeHFnWmRNamJQZ1l5THpKN0hLVFpRNXMzVVc4YU9jVE92UnpLVXJkay1YUFg4bmdjZjNLV1VUNkdxSllncUZXU2NSVUFvYU5tZDJYSHBaYjRZdnNrNThuZ0dHYktSXzBWaHNFc2wtYVNfaHVtUGpMZDRBQjhzcHhBQWgzV0dGMEFDQU5ULUFPS3gtVHd0cC1KdTBQV0RwM3UzclFwanBWMWQ5bXZvY185RlHSAd4EQVVfeXFMT0lGb3hLclh3SFRrcjhsRjFqZ0xZbmZOeU02aHdQTWVWLUVDU1pDSXpsMl9Td3BMZEh3SF9PaG9Ja1ZWTnEtYUlVLTBNaGFhQ2ctY21reGctSFBERWk0Nk9ld19sT0ZfUExSU3BSLUNGdnNCM1JZTGlpLTFyN0hzTUtzTXFzaTk5MHVoaUJTWnRTakJhdWJxZDFwZ3FKS1BzLVIwZm5ELUtYdURlT0lWQ1dYMjYtZ2EzN1RlSzd0ZnZMeUtvVGlXdDk0akVwOVpNdjV5Z1EwalNnWE81SVNYaFJsWmhEemFURUVPRHVLMGU3NE5DSDNPZkh4VFZvRWtnaktBU1RCZEUwcWN1SjEwVmQ1dDNXN0N0RHVxYVRvaEFMZ2dwdnQyUDRQNXQ1Z2JBZm91c0lUOVRVX3pyMEgwelpReVl2aXFDVFpnRFVLTThqbjFqUC1rUmtNQkl6VFN2VGxnNFQzVVNZQXhLbEhGMEpVdnZGSlVyUXRFb0FuWi1ieDVKRjlrUUlhcWZHR3VnT2VhTmhOZzQzbUwxMUZOS1JqZDFGUVNhV25ILWt5dFhpa0tRU3QwVk1McV94TVc4a01nQllfZnFNNjk4T25sRkZsaHZNZzVuVXBLQUFpVTVadTVVVC1JbzdRQVRsbW10WFVsVEdGWm1DRHNrNXlldklUQjZLNTY5TTlZQzFrRG9zN241Z0M3RGd1Y0YtNHY0cWc5Q3RMR2VfVnh5a0Z3YnNKOVZMcHZQUmwzUDBPTmNmVGNNdDd6b2h5RlBUS0lQOWZ3NXN3dTBqeTNtbkNn?oc=5",
+          "date": "Tue, 15 Dec 2026 18:34:48 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "7:15 م",
+      "updated": "8:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6691.0,
-          "bid": 6668.0
+          "ask": 6703.0,
+          "bid": 6680.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5855.0,
-          "bid": 5835.0
+          "ask": 5875.0,
+          "bid": 5855.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5019.0,
-          "bid": 5002.0
+          "ask": 5023.0,
+          "bid": 5006.0
         }
       ]
     },
