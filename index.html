@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>لوحة اليوم</title>
 <meta name="theme-color" content="#0f4d3f">
-<meta name="description" content="لوحة يومية: الساعة والتاريخ، مواقيت الصلاة في شبين الكوم، أخبار جهاز حماية المستهلك والمنوفية، والأسعار.">
+<meta name="description" content="لوحة يومية: الساعة والتاريخ، مواقيت الصلاة في شبين الكوم، الجو، المباريات، أخبار حماية المستهلك والمنوفية، والأسعار.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,7 +14,7 @@
 <style>
   :root{
     --bg:#f5f3ee; --card:#ffffff; --ink:#1c1e1c; --muted:#6d716c; --line:#e5e0d6;
-    --accent:#0f4d3f; --accent-soft:#e7efeb; --gold:#8a6a2f; --warn:#8a3b2f;
+    --accent:#0f4d3f; --accent-soft:#e7efeb; --warn:#8a3b2f;
     --r:16px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -39,7 +39,6 @@
     border-radius:10px;padding:6px 10px;font:inherit;font-size:12.5px;cursor:pointer;
     display:inline-flex;align-items:center;gap:6px;
   }
-  .btn:active{transform:scale(.98)}
   .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
   .btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
   section{display:none;padding-top:12px}
@@ -60,7 +59,6 @@
   ul.news li:first-child{border-top:0;padding-top:0}
   ul.news li:last-child{padding-bottom:0}
   ul.news a{color:var(--ink);text-decoration:none;font-size:14.5px;display:block}
-  ul.news a:active{opacity:.6}
   .meta{font-size:11.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap}
   .match{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);align-items:center}
   .match:first-of-type{border-top:0;padding-top:0}
@@ -80,11 +78,12 @@
   .price .v{font-variant-numeric:tabular-nums;font-weight:600}
   .price .v span{font-size:11.5px;color:var(--muted);font-weight:400;margin-inline-start:3px}
   .note{font-size:11.5px;color:var(--muted);margin-top:10px;padding-top:9px;border-top:1px dashed var(--line)}
+  .note > span, .note > .badge{margin-inline-start:5px}
+  .note.empty{border-top:0;margin-top:0;padding-top:0}
   .skeleton{color:var(--muted);font-size:13px;padding:6px 0}
+  .err{color:var(--warn);font-size:12.5px}
   .badge{background:#f6e9e4;color:var(--warn);border-radius:6px;padding:1px 7px;font-size:11px;white-space:nowrap;margin-inline:5px}
   .chg{font-size:11px;color:var(--muted);margin-inline-start:7px;letter-spacing:.3px}
-  .note > span, .note > .badge{margin-inline-start:5px}
-  .err{color:var(--warn);font-size:12.5px}
   nav.tabs{
     position:fixed;inset-inline:0;bottom:0;z-index:6;
     background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
@@ -100,10 +99,7 @@
   nav.tabs button.on{color:var(--accent)}
   .install{display:none;margin:10px 0 0}
   .install.show{display:block}
-  @media (min-width:760px){
-    .clock{font-size:64px}
-    body{font-size:16.5px}
-  }
+  @media (min-width:760px){ .clock{font-size:64px} body{font-size:16.5px} }
 </style>
 </head>
 <body>
@@ -122,7 +118,6 @@
     ثبّت اللوحة على الشاشة
   </button>
 
-  <!-- الرئيسية -->
   <section id="tab-home" class="on">
     <div class="card hero">
       <div class="clock" id="clock" dir="ltr">—</div>
@@ -135,53 +130,12 @@
         <span class="val" id="np-val" dir="ltr">—</span>
       </div>
     </div>
-
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>مباريات اليوم</h2>
-      <div id="matches"><div class="skeleton">بتحمّل…</div></div>
-      <div class="note" id="matches-note"></div>
-    </div>
-
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><path d="M4 5h11l5 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M14 5v6h6"/></svg>أخبار جهاز حماية المستهلك</h2>
-      <ul class="news" id="cpa-news"><li class="skeleton">بتحمّل…</li></ul>
-    </div>
+    <div id="cards-home"></div>
   </section>
 
-  <!-- الصلاة -->
-  <section id="tab-prayer">
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/></svg>مواقيت الصلاة — شبين الكوم</h2>
-      <table class="times" id="ptable"><tr><td class="skeleton">بتحمّل…</td></tr></table>
-      <div class="note" id="pnote">طريقة الحساب: الهيئة المصرية العامة للمساحة. المصدر: Aladhan.</div>
-    </div>
-  </section>
-
-  <!-- المنوفية -->
-  <section id="tab-menoufia">
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>أخبار المنوفية</h2>
-      <ul class="news" id="mn-news"><li class="skeleton">بتحمّل…</li></ul>
-    </div>
-  </section>
-
-  <!-- الأسعار -->
-  <section id="tab-prices">
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/></svg>الدهب</h2>
-      <div id="gold"><div class="skeleton">بتحمّل…</div></div>
-      <div class="note">أسعار الصاغة من غير مصنعية. السبوت العالمي للاسترشاد بس.</div>
-    </div>
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><path d="M4 8h12l-3.2-3.2"/><path d="M20 16H8l3.2 3.2"/></svg>الدولار والعملات</h2>
-      <div id="fx"><div class="skeleton">بتحمّل…</div></div>
-    </div>
-    <div class="card">
-      <h2><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>أسعار السلع</h2>
-      <div id="goods"><div class="skeleton">بتحمّل…</div></div>
-      <div class="note" id="goods-note"></div>
-    </div>
-  </section>
+  <section id="tab-prayer"><div id="cards-prayer"></div></section>
+  <section id="tab-menoufia"><div id="cards-menoufia"></div></section>
+  <section id="tab-prices"><div id="cards-prices"></div></section>
 </div>
 
 <nav class="tabs">
@@ -205,131 +159,51 @@
 (function(){
   "use strict";
   var TZ = "Africa/Cairo";
-  var LAT = 30.5553, LON = 31.0106;           // شبين الكوم
-  var CACHE_KEY = "dash.v1";
+  var LAT = 30.5553, LON = 31.0106;          // شبين الكوم
   var nf = new Intl.NumberFormat("ar-EG");
-  var state = { local:null, timings:null, prayerAsOf:null, fx:null, gold:null, news:null, errors:[] };
+  var state = { local:null, timings:null, prayerAsOf:null, fx:null, gold:null, errors:[] };
 
+  /* ---------- أيقونات ---------- */
+  var ICON = {
+    clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    cloud:'<path d="M7 18h10a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.5 1.5A3.5 3.5 0 0 0 7 18z"/>',
+    news:'<path d="M4 5h11l5 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M14 5v6h6"/>',
+    mosque:'<path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/>',
+    pin:'<path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>',
+    coin:'<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/>',
+    fx:'<path d="M4 8h12l-3.2-3.2"/><path d="M20 16H8l3.2 3.2"/>',
+    bag:'<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+    book:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 3v18"/>'
+  };
+
+  /* ---------- الأقسام: كل قسم سطر هنا + دالة عرض ----------
+     لإضافة قسم جديد: ضيف سطر في SECTIONS (و مفتاحه في data.json)،
+     ولو محتاج شكل عرض جديد ضيف دالة في RENDER. الخطوات في docs/adding-a-section.md */
+  var SECTIONS = [
+    { key:"matches", tab:"home",    title:"مباريات اليوم",              icon:"clock",  kind:"matches" },
+    { key:"weather", tab:"home",    title:"الجو في شبين الكوم",          icon:"cloud",  kind:"rows"    },
+    { key:"cpa",     tab:"home",    title:"أخبار جهاز حماية المستهلك",   icon:"news",   kind:"news"    },
+    { key:"education", tab:"home",  title:"التعليم والبكالوريا",         icon:"book",   kind:"news"    },
+    { key:"prayer",  tab:"prayer",  title:"مواقيت الصلاة — شبين الكوم",  icon:"mosque", kind:"prayer", live:true },
+    { key:"mn",      tab:"menoufia",title:"أخبار المنوفية",              icon:"pin",    kind:"news"    },
+    { key:"gold",    tab:"prices",  title:"الدهب",                       icon:"coin",   kind:"gold"    },
+    { key:"fx",      tab:"prices",  title:"الدولار والعملات",            icon:"fx",     kind:"fx",     live:true },
+    { key:"goods",   tab:"prices",  title:"أسعار السلع",                 icon:"bag",    kind:"goods"   }
+  ];
+
+  /* ---------- مساعدات ---------- */
   function $(id){ return document.getElementById(id); }
   function num(n, d){ return new Intl.NumberFormat("ar-EG", d==null?{}:{minimumFractionDigits:d,maximumFractionDigits:d}).format(n); }
-  function pad2(n){ return (n<10?"0":"")+n; }
   function two(n){ return new Intl.NumberFormat("ar-EG",{minimumIntegerDigits:2,useGrouping:false}).format(n); }
+  function pad2(n){ return (n<10?"0":"")+n; }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); }
+  function sec(key){ return (state.local && state.local.sections) ? state.local.sections[key] : null; }
 
-  // ---------- الوقت والتاريخ ----------
   function cairoParts(){
-    var f = new Intl.DateTimeFormat("en-GB", {timeZone:TZ, hour12:false, hour:"2-digit", minute:"2-digit", second:"2-digit", year:"numeric", month:"2-digit", day:"2-digit", weekday:"short"});
+    var f = new Intl.DateTimeFormat("en-GB", {timeZone:TZ, hour12:false, hour:"2-digit", minute:"2-digit", second:"2-digit", year:"numeric", month:"2-digit", day:"2-digit"});
     var o = {}; f.formatToParts(new Date()).forEach(function(p){ o[p.type]=p.value; });
     return {h:+o.hour%24, m:+o.minute, s:+o.second, y:+o.year, mo:+o.month, d:+o.day};
   }
-  function tickClock(){
-    var p = cairoParts();
-    var ap = p.h >= 12 ? "م" : "ص";
-    var hh = p.h % 12 === 0 ? 12 : p.h % 12;
-    $("clock").innerHTML = "<span>"+num(hh)+":"+two(p.m)+"</span><small>"+ap+"</small>";
-    var g = new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, weekday:"long", day:"numeric", month:"long", year:"numeric"}).format(new Date());
-    var h = new Intl.DateTimeFormat("ar-EG-u-ca-islamic-umalqura", {timeZone:TZ, day:"numeric", month:"long", year:"numeric"}).format(new Date());
-    $("gdate").textContent = g;
-    $("hdate").textContent = h.replace(/\s*هـ\s*$/, "") + " هـ";
-    paintNextPrayer(p);
-  }
-  var PRAYERS = [["Fajr","الفجر"],["Sunrise","الشروق"],["Dhuhr","الظهر"],["Asr","العصر"],["Maghrib","المغرب"],["Isha","العشاء"]];
-  function toMin(t){ var a = String(t||"").split(":"); return (+a[0])*60 + (+a[1]); }
-  function dur(mins){
-    if (mins < 0) mins = 0;
-    var h = Math.floor(mins/60), m = Math.round(mins%60);
-    return (h>0 ? num(h)+":"+two(m) : num(m)+" د");
-  }
-  function paintNextPrayer(p){
-    if (!state.timings) { $("np-label").textContent = "الصلاة الجاية"; $("np-val").textContent = "—"; return; }
-    var nowMin = p.h*60 + p.m + p.s/60, next = null;
-    for (var i=0;i<PRAYERS.length;i++){
-      var t = state.timings[PRAYERS[i][0]];
-      if (t && toMin(t) > nowMin) { next = [PRAYERS[i][1], t, toMin(t)]; break; }
-    }
-    if (!next) { $("np-label").textContent = "فجر بكرة"; $("np-val").textContent = state.timings.Fajr || "—"; return; }
-    $("np-label").textContent = next[0] + " " + toClock12(next[1]);
-    $("np-val").textContent = "بعد " + dur(next[2] - nowMin);
-  }
-  function toClock12(t){
-    var m = toMin(t), h = Math.floor(m/60), mm = m%60, ap = h>=12?"م":"ص", hh = h%12===0?12:h%12;
-    return num(hh)+":"+two(mm)+" "+ap;
-  }
-
-  // ---------- شبكة ----------
-  function withTimeout(url, ms){
-    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
-    var to = ctl ? setTimeout(function(){ ctl.abort(); }, ms||9000) : null;
-    return fetch(url, ctl ? {signal:ctl.signal, cache:"no-store"} : {cache:"no-store"}).then(function(r){
-      if (to) clearTimeout(to);
-      if (!r.ok) throw new Error("HTTP "+r.status);
-      return r;
-    }, function(e){ if (to) clearTimeout(to); throw e; });
-  }
-  function getJSON(url, ms){ return withTimeout(url, ms).then(function(r){ return r.json(); }); }
-  function getText(url, ms){ return withTimeout(url, ms).then(function(r){ return r.text(); }); }
-
-  var PROXY = "https://api.allorigins.win/raw?url=";
-  function newsFeed(q){
-    var rss = "https://news.google.com/rss/search?q=" + encodeURIComponent(q) + "&hl=ar&gl=EG&ceid=EG:ar";
-    return getText(PROXY + encodeURIComponent(rss), 14000).then(function(xml){
-      var doc = new DOMParser().parseFromString(xml, "text/xml");
-      var items = [].slice.call(doc.querySelectorAll("item")).slice(0,5);
-      return items.map(function(it){
-        var t = (it.querySelector("title")||{}).textContent || "";
-        var src = (it.querySelector("source")||{}).textContent || "";
-        t = t.replace(new RegExp("\\s*-\\s*"+src.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*$"), "");
-        return { title:t, src:src, url:(it.querySelector("link")||{}).textContent||"", date:(it.querySelector("pubDate")||{}).textContent||"" };
-      });
-    });
-  }
-
-  // ---------- تحميل ----------
-  function loadPrayer(){
-    var p = cairoParts();
-    var ds = pad2(p.d)+"-"+pad2(p.mo)+"-"+p.y;
-    var url = "https://api.aladhan.com/v1/timings/"+ds+"?latitude="+LAT+"&longitude="+LON+"&method=5&school=0";
-    return getJSON(url, 10000).then(function(j){
-      var t = j && j.data && j.data.timings;
-      if (!t) throw new Error("bad prayer payload");
-      state.timings = t;
-      state.prayerAsOf = (j.data.date && j.data.date.gregorian) ? (j.data.date.gregorian.date.split("-").reverse().join("-")) : todayCairo();
-      paintPrayerTable(); paintNextPrayer(cairoParts());
-    });
-  }
-  function loadFX(){
-    return getJSON("https://open.er-api.com/v6/latest/EGP", 10000).then(function(j){
-      if (!j || !j.rates) throw new Error("bad fx payload");
-      state.fx = { rates:j.rates, at:j.time_last_update_utc };
-      paintFX();
-    });
-  }
-  function loadGold(){
-    return getJSON("https://api.gold-api.com/price/XAU", 10000).then(function(j){
-      if (!j || !j.price) throw new Error("bad gold payload");
-      state.gold = { usd:j.price, at:j.updatedAt };
-      paintGold();
-    });
-  }
-  function loadNews(){
-    if (state.news && (state.news.cpa || state.news.mn)) {
-      paintNews("cpa-news", state.news.cpa || null);
-      paintNews("mn-news", state.news.mn || null);
-      return Promise.resolve();
-    }
-    return Promise.all([
-      newsFeed('"حماية المستهلك"').then(function(x){ state.cpa = x; paintNews("cpa-news", x); }, function(e){ paintNews("cpa-news", null, e); }),
-      newsFeed('"المنوفية"').then(function(x){ state.mn = x; paintNews("mn-news", x); }, function(e){ paintNews("mn-news", null, e); })
-    ]);
-  }
-  function loadLocal(){
-    return getJSON("data.json?ts="+Date.now(), 8000).then(function(j){
-      state.local = j;
-      state.news = j.news || null;
-      paintMatches(); paintGoods(); paintGold();
-    }, function(e){ state.local = null; paintMatches(); paintGoods(); });
-  }
-
-  // ---------- تواريخ الأقسام ----------
   function todayCairo(){ var p = cairoParts(); return p.y + "-" + pad2(p.mo) + "-" + pad2(p.d); }
   function daysOld(iso){
     if (!iso) return null;
@@ -343,140 +217,229 @@
     if (isNaN(d)) return "";
     return new Intl.DateTimeFormat("ar-EG", {day:"numeric", month:"long"}).format(d);
   }
-  function sectionLine(el, when, extra, warn){
-    var h = when ? '<span>'+when+'</span>' : '';
-    if (warn) h += '<span class="badge">'+warn+'</span>';
+  function relDate(s){
+    var d = new Date(s); if (isNaN(d)) return "";
+    return new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"}).format(d);
+  }
+  function toMin(t){ var a = String(t||"").split(":"); return (+a[0])*60 + (+a[1]); }
+  function toClock12(t){
+    var m = toMin(t), h = Math.floor(m/60), mm = m%60, ap = h>=12?"م":"ص", hh = h%12===0?12:h%12;
+    return num(hh)+":"+two(mm)+" "+ap;
+  }
+  function dur(mins){
+    if (mins < 0) mins = 0;
+    var h = Math.floor(mins/60), m = Math.round(mins%60);
+    return (h>0 ? num(h)+":"+two(m) : num(m)+" د");
+  }
+  function body(key){ return $("body-"+key); }
+  function noteEl(key){ return $("note-"+key); }
+  function setNote(key, when, extra, warn){
+    var el = noteEl(key); if (!el) return;
+    var h = when ? '<span>'+esc(when)+'</span>' : '';
+    if (warn) h += '<span class="badge">'+esc(warn)+'</span>';
     if (extra) h += '<span>· '+esc(extra)+'</span>';
-    $(el).innerHTML = h;
+    el.innerHTML = h;
+    el.classList.toggle("empty", !h);
   }
 
-  // ---------- رسم ----------
-  function paintPrayerTable(){
+  /* ---------- الوقت والتاريخ ---------- */
+  var PRAYERS = [["Fajr","الفجر"],["Sunrise","الشروق"],["Dhuhr","الظهر"],["Asr","العصر"],["Maghrib","المغرب"],["Isha","العشاء"]];
+  function tickClock(){
+    var p = cairoParts(), ap = p.h >= 12 ? "م" : "ص", hh = p.h % 12 === 0 ? 12 : p.h % 12;
+    $("clock").innerHTML = "<span>"+num(hh)+":"+two(p.m)+"</span><small>"+ap+"</small>";
+    $("gdate").textContent = new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, weekday:"long", day:"numeric", month:"long", year:"numeric"}).format(new Date());
+    var hj = new Intl.DateTimeFormat("ar-EG-u-ca-islamic-umalqura", {timeZone:TZ, day:"numeric", month:"long", year:"numeric"}).format(new Date());
+    $("hdate").textContent = hj.replace(/\s*هـ\s*$/, "") + " هـ";
+    paintNextPrayer(p);
+  }
+  function paintNextPrayer(p){
+    if (!state.timings) { $("np-label").textContent = "الصلاة الجاية"; $("np-val").textContent = "—"; return; }
+    var nowMin = p.h*60 + p.m + p.s/60, next = null;
+    for (var i=0;i<PRAYERS.length;i++){
+      var t = state.timings[PRAYERS[i][0]];
+      if (t && toMin(t) > nowMin) { next = [PRAYERS[i][1], t, toMin(t)]; break; }
+    }
+    if (!next) { $("np-label").textContent = "فجر بكرة"; $("np-val").textContent = state.timings.Fajr || "—"; return; }
+    $("np-label").textContent = next[0] + " " + toClock12(next[1]);
+    $("np-val").textContent = "بعد " + dur(next[2] - nowMin);
+  }
+
+  /* ---------- شبكة ---------- */
+  function withTimeout(url, ms){
+    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var to = ctl ? setTimeout(function(){ ctl.abort(); }, ms||9000) : null;
+    return fetch(url, ctl ? {signal:ctl.signal, cache:"no-store"} : {cache:"no-store"}).then(function(r){
+      if (to) clearTimeout(to);
+      if (!r.ok) throw new Error("HTTP "+r.status);
+      return r;
+    }, function(e){ if (to) clearTimeout(to); throw e; });
+  }
+  function getJSON(url, ms){ return withTimeout(url, ms).then(function(r){ return r.json(); }); }
+
+  function loadPrayer(){
+    var p = cairoParts(), ds = pad2(p.d)+"-"+pad2(p.mo)+"-"+p.y;
+    return getJSON("https://api.aladhan.com/v1/timings/"+ds+"?latitude="+LAT+"&longitude="+LON+"&method=5&school=0", 10000).then(function(j){
+      var t = j && j.data && j.data.timings;
+      if (!t) throw new Error("bad prayer payload");
+      state.timings = t;
+      state.prayerAsOf = (j.data.date && j.data.date.gregorian) ? j.data.date.gregorian.date.split("-").reverse().join("-") : todayCairo();
+      renderOne("prayer"); paintNextPrayer(cairoParts());
+    });
+  }
+  function loadFX(){
+    return getJSON("https://open.er-api.com/v6/latest/EGP", 10000).then(function(j){
+      if (!j || !j.rates) throw new Error("bad fx payload");
+      state.fx = { rates:j.rates, at:j.time_last_update_utc };
+      renderOne("fx");
+    });
+  }
+  function loadGoldSpot(){
+    return getJSON("https://api.gold-api.com/price/XAU", 10000).then(function(j){
+      if (!j || !j.price) throw new Error("bad gold payload");
+      state.gold = { usd:j.price, at:j.updatedAt };
+      renderOne("gold");
+    });
+  }
+  function loadLocal(){
+    return getJSON("data.json?ts="+Date.now(), 9000).then(function(j){
+      state.local = j; render();
+    }, function(e){ state.local = null; render(); throw e; });
+  }
+
+  /* ---------- دالة عرض لكل نوع ---------- */
+  var RENDER = {};
+
+  RENDER.matches = function(s){
+    var d = sec(s.key);
+    if (!d || !d.items || !d.items.length){ body(s.key).innerHTML = '<div class="err">تعذر تحميل المباريات</div>'; setNote(s.key,""); return; }
+    body(s.key).innerHTML = d.items.map(function(m){
+      return '<div class="match"><div class="t">'+(m.t?toClock12(m.t):"")+'</div><div><div class="teams">'+esc(m.home)+' × '+esc(m.away)+'</div><div class="comp">'+esc(m.comp||"")+(m.ch?' · '+esc(m.ch):'')+'</div></div></div>';
+    }).join("");
+    var old = daysOld(d.asOf);
+    setNote(s.key, old === 0 ? "جدول اليوم " + dateAr(d.asOf) : "جدول يوم " + dateAr(d.asOf), d.source, old !== 0 ? "مش جدول النهاردة" : null);
+  };
+
+  RENDER.news = function(s){
+    var d = sec(s.key);
+    if (!d || !d.items || !d.items.length){ body(s.key).innerHTML = '<div class="err">مش قادر أجيب الأخبار دلوقتي. جرّب تحديث.</div>'; setNote(s.key,""); return; }
+    body(s.key).innerHTML = '<ul class="news">' + d.items.map(function(it){
+      return '<li><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a><div class="meta"><span>'+esc(it.src||"")+'</span>'+(it.date?'<span>·</span><span>'+relDate(it.date)+'</span>':'')+'</div></li>';
+    }).join("") + '</ul>';
+    setNote(s.key, "", d.source);
+  };
+
+  RENDER.rows = function(s){
+    var d = sec(s.key);
+    if (!d || !d.items || !d.items.length){ body(s.key).innerHTML = '<div class="err">مفيش بيانات</div>'; setNote(s.key,""); return; }
+    body(s.key).innerHTML = d.items.map(function(x){
+      return '<div class="price"><span class="n">'+esc(x.label)+'</span><span class="v">'+esc(x.value)+(x.unit?' <span>'+esc(x.unit)+'</span>':'')+'</span></div>';
+    }).join("");
+    var old = daysOld(d.asOf);
+    setNote(s.key, (d.updated ? "تحديث " + d.updated : "") + (d.asOf ? (d.updated ? " · " : "") + "بيانات " + dateAr(d.asOf) : ""), d.source, old !== null && old > 0 ? "مش بيانات النهاردة" : null);
+  };
+
+  RENDER.prayer = function(s){
+    if (!state.timings){ body(s.key).innerHTML = '<div class="skeleton">بتحمّل…</div>'; setNote(s.key,""); return; }
     var p = cairoParts(), nowMin = p.h*60+p.m, rows = "", marked = false;
     PRAYERS.forEach(function(pr){
       var t = state.timings[pr[0]]; if (!t) return;
-      var m = toMin(t), isNext = false;
-      if (!marked && m > nowMin) { isNext = true; marked = true; }
+      var isNext = false;
+      if (!marked && toMin(t) > nowMin) { isNext = true; marked = true; }
       rows += '<tr'+(isNext?' class="now"':'')+'><td>'+pr[1]+'</td><td class="v" dir="ltr">'+t+'</td></tr>';
     });
-    $("ptable").innerHTML = rows || '<tr><td class="err">تعذر تحميل المواقيت</td></tr>';
-    if (state.prayerAsOf) {
-      var old = daysOld(state.prayerAsOf);
-      sectionLine("pnote", "مواقيت يوم " + dateAr(state.prayerAsOf),
-        "شبين الكوم · الهيئة المصرية العامة للمساحة · Aladhan",
-        old !== null && old > 0 ? "المواقيت مش لليوم" : null);
-    }
-  }
-  function paintFX(){
-    var order = [["USD","دولار"],["EUR","يورو"],["GBP","جنيه إسترليني"],["SAR","ريال سعودي"],["AED","درهم"]];
-    var r = state.fx && state.fx.rates, html = "";
-    if (!r) { $("fx").innerHTML = '<div class="err">تعذر تحميل الأسعار</div>'; return; }
+    body(s.key).innerHTML = '<table class="times">'+rows+'</table>';
+    var old = daysOld(state.prayerAsOf);
+    setNote(s.key, "مواقيت يوم " + dateAr(state.prayerAsOf), "شبين الكوم · الهيئة المصرية العامة للمساحة · Aladhan", old !== null && old > 0 ? "المواقيت مش لليوم" : null);
+  };
+
+  RENDER.fx = function(s){
+    if (!state.fx){ body(s.key).innerHTML = '<div class="skeleton">بتحمّل…</div>'; setNote(s.key,""); return; }
+    var order = [["USD","دولار"],["EUR","يورو"],["GBP","جنيه إسترليني"],["SAR","ريال سعودي"],["AED","درهم"]], html = "";
     order.forEach(function(o){
-      var per = r[o[0]] ? 1/r[o[0]] : null;
+      var per = state.fx.rates[o[0]] ? 1/state.fx.rates[o[0]] : null;
       if (!per) return;
       html += '<div class="price"><span class="n">'+o[1]+'</span><span class="v">'+num(per,2)+' <span>جنيه</span></span></div>';
     });
-    var d = state.fx && state.fx.at ? new Date(state.fx.at) : null;
+    body(s.key).innerHTML = html;
+    var d = state.fx.at ? new Date(state.fx.at) : null;
     var when = d && !isNaN(d) ? "تحديث " + new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, day:"numeric", month:"long", hour:"2-digit", minute:"2-digit"}).format(d) : "";
-    html += '<div class="note">' + (when ? esc(when) + ' · ' : '') + 'متوسط سوق (مش سعر بنك) · exchangerate-api</div>';
-    $("fx").innerHTML = html;
-  }
-  function paintGold(){
-    var g = state.local && state.local.gold, html = "";
-    if (g && g.items && g.items.length){
-      g.items.forEach(function(x){
+    setNote(s.key, when, "متوسط سوق (مش سعر بنك) · exchangerate-api");
+  };
+
+  RENDER.gold = function(s){
+    var d = sec(s.key), html = "";
+    if (d && d.items && d.items.length){
+      d.items.forEach(function(x){
         var v = [];
         if (x.ask != null) v.push('بيع ' + num(x.ask,0));
         if (x.bid != null) v.push('شراء ' + num(x.bid,0));
         html += '<div class="price"><span class="n">'+esc(x.k)+'</span><span class="v">'+v.join(' · ')+' <span>جنيه/جرام</span></span></div>';
       });
-      var old = daysOld(g.asOf);
-      var bits = [];
-      if (g.updated) bits.push('آخر تحديث ' + g.updated);
-      if (g.asOf) bits.push('بيانات ' + dateAr(g.asOf));
-      if (g.source) bits.push(g.source);
-      html += '<div class="note"><span>'+esc(bits.join(' · '))+'</span>' +
-        (old !== null && old > 0 ? ' <span class="badge">مش بيانات النهاردة</span>' : '') + '</div>';
+      var old = daysOld(d.asOf);
+      setNote(s.key, (d.updated ? 'آخر تحديث ' + d.updated : '') + (d.asOf ? (d.updated ? ' · ' : '') + 'بيانات ' + dateAr(d.asOf) : ''), d.source, old !== null && old > 0 ? "مش بيانات النهاردة" : null);
     } else {
-      html += '<div class="err">تعذر تحميل أسعار الدهب المصري</div>';
+      html = '<div class="err">تعذر تحميل أسعار الدهب المصري</div>';
+      setNote(s.key, "", "");
     }
     if (state.gold && state.fx && state.fx.rates && state.fx.rates.USD){
       var egp = 1/state.fx.rates.USD, gram24 = state.gold.usd/31.1034768*egp;
       var at = state.gold.at ? new Date(state.gold.at) : null;
       var t = at && !isNaN(at) ? new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, hour:"2-digit", minute:"2-digit"}).format(at) : "";
-      html += '<div class="price" style="border-top:1px dashed var(--line);margin-top:6px;padding-top:9px">' +
-        '<span class="n">السبوت العالمي (محوّل)</span>' +
-        '<span class="v">'+num(state.gold.usd,0)+' <span>دولار/أونصة</span> · '+num(gram24,0)+' <span>جنيه/جرام ٢٤</span></span></div>' +
-        '<div class="note" style="border-top:0;padding-top:2px;margin-top:2px">' +
-        (t ? 'تحديث ' + t + ' · ' : '') + 'gold-api · مش سعر الصاغة</div>';
+      html += '<div class="price" style="border-top:1px dashed var(--line);margin-top:6px;padding-top:9px"><span class="n">السبوت العالمي (محوّل)</span><span class="v">'+num(state.gold.usd,0)+' <span>دولار/أونصة</span> · '+num(gram24,0)+' <span>جنيه/جرام ٢٤</span></span></div>' +
+        '<div class="note" style="border-top:0;padding-top:2px;margin-top:2px">' + (t ? 'تحديث ' + t + ' · ' : '') + 'gold-api · مش سعر الصاغة</div>';
     }
-    $("gold").innerHTML = html;
-  }
-  function paintNews(id, items, err){
-    var el = $(id);
-    if (!items || !items.length) { el.innerHTML = '<li class="err">' + (err ? "مش قادر أجيب الأخبار دلوقتي. جرّب تحديث." : "مفيش أخبار جديدة") + '</li>'; return; }
-    el.innerHTML = items.map(function(it){
-      return '<li><a href="'+it.url+'" target="_blank" rel="noopener">'+esc(it.title)+'</a><div class="meta"><span>'+esc(it.src)+'</span>'+(it.date?'<span>·</span><span>'+relDate(it.date)+'</span>':'')+'</div></li>';
-    }).join("");
-  }
-  function paintMatches(){
-    var sec = state.local && state.local.matches;
-    if (!sec || !sec.items || !sec.items.length){ $("matches").innerHTML = '<div class="err">تعذر تحميل المباريات</div>'; sectionLine("matches-note", ""); return; }
-    $("matches").innerHTML = sec.items.map(function(m){
-      var tt = m.t ? toClock12(m.t) : "";
-      return '<div class="match"><div class="t">'+tt+'</div><div><div class="teams">'+esc(m.home)+' × '+esc(m.away)+'</div><div class="comp">'+esc(m.comp||"")+(m.ch?' · '+esc(m.ch):'')+'</div></div></div>';
-    }).join("");
-    var old = daysOld(sec.asOf);
-    sectionLine("matches-note", old === 0 ? "جدول اليوم " + dateAr(sec.asOf) : "جدول يوم " + dateAr(sec.asOf),
-      sec.source, old !== 0 ? "مش جدول النهاردة" : null);
-  }
-  function paintGoods(){
-    var g = state.local && state.local.goods;
-    if (!g || !g.items || !g.items.length){ $("goods").innerHTML = '<div class="err">تعذر تحميل أسعار السلع</div>'; sectionLine("goods-note", ""); return; }
-    $("goods").innerHTML = g.items.map(function(x){
+    body(s.key).innerHTML = html;
+  };
+
+  RENDER.goods = function(s){
+    var d = sec(s.key);
+    if (!d || !d.items || !d.items.length){ body(s.key).innerHTML = '<div class="err">تعذر تحميل أسعار السلع</div>'; setNote(s.key,""); return; }
+    body(s.key).innerHTML = d.items.map(function(x){
       var chg = (typeof x.chg === "number") ? '<span class="chg">'+(x.chg>0?'▲':'▼')+' '+num(Math.abs(x.chg),2)+'%</span>' : '';
       return '<div class="price"><span class="n">'+esc(x.name)+(x.unit?' <span style="font-size:11px">/ '+esc(x.unit)+'</span>':'')+chg+'</span><span class="v">'+num(x.price,2)+' <span>جنيه</span></span></div>';
     }).join("");
-    var old = daysOld(g.asOf);
-    sectionLine("goods-note", (g.asOf ? "بيانات يوم " + dateAr(g.asOf) : ""),
-      (g.scope || "") + (g.source ? " · " + g.source : ""),
-      old !== null && old > 2 ? "الأسعار قديمة" : null);
+    var old = daysOld(d.asOf);
+    setNote(s.key, d.asOf ? "بيانات يوم " + dateAr(d.asOf) : "", (d.scope||"") + (d.source ? " · " + d.source : ""), old !== null && old > 2 ? "الأسعار قديمة" : null);
+  };
+
+  /* ---------- بناء الكروت من SECTIONS ---------- */
+  function buildCards(){
+    SECTIONS.forEach(function(s){
+      var host = $("cards-"+s.tab); if (!host) return;
+      var card = document.createElement("div");
+      card.className = "card"; card.id = "card-"+s.key;
+      card.innerHTML = '<h2><svg viewBox="0 0 24 24">'+(ICON[s.icon]||ICON.news)+'</svg>'+esc(s.title)+'</h2>' +
+        '<div id="body-'+s.key+'"><div class="skeleton">بتحمّل…</div></div>' +
+        '<div class="note empty" id="note-'+s.key+'"></div>';
+      host.appendChild(card);
+    });
   }
-  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); }
-  function relDate(s){
-    var d = new Date(s); if (isNaN(d)) return "";
-    return new Intl.DateTimeFormat("ar-EG", {timeZone:TZ, day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"}).format(d);
+  function renderOne(key){
+    for (var i=0;i<SECTIONS.length;i++) if (SECTIONS[i].key===key){ RENDER[SECTIONS[i].kind](SECTIONS[i]); return; }
+  }
+  function render(){ SECTIONS.forEach(function(s){ RENDER[s.kind](s); }); }
+
+  /* ---------- التحديث ---------- */
+  var busy = false;
+  function refresh(){
+    if (busy) return; busy = true;
+    var btn = $("refresh"); btn.disabled = true; stamp("بيحدّث…");
+    state.errors = [];
+    var jobs = [loadPrayer(), loadFX(), loadGoldSpot(), loadLocal()];
+    Promise.all(jobs.map(function(p){ return p.catch(function(e){ state.errors.push(String(e && e.message || e)); }); })).then(function(){
+      var t = cairoParts(), ok = state.errors.length === 0;
+      stamp((ok ? "آخر تحديث " : "تحديث ناقص ") + num(t.h%12===0?12:t.h%12)+":"+two(t.m)+" "+(t.h>=12?"م":"ص"));
+      busy = false; btn.disabled = false;
+    });
   }
   function stamp(txt, warn){
     var el = $("stamp"); el.textContent = txt; el.style.color = warn ? "var(--warn)" : "var(--muted)";
   }
 
-  // ---------- دورة التحديث ----------
-  var busy = false;
-  function refresh(){
-    if (busy) return; busy = true;
-    var btn = $("refresh"); btn.disabled = true;
-    stamp("بيحدّث…");
-    state.errors = [];
-    var jobs = [loadPrayer(), loadFX().then(loadGold), loadLocal().then(loadNews)];
-    Promise.all(jobs.map(function(p){ return p.catch(function(e){ state.errors.push(String(e && e.message || e)); }); }))
-      .then(function(){
-        var t = cairoParts();
-        var ok = state.errors.length === 0;
-        stamp((ok ? "آخر تحديث " : "تحديث ناقص ") + num(t.h%12===0?12:t.h%12)+":"+two(t.m)+" "+(t.h>=12?"م":"ص"));
-        busy = false; btn.disabled = false;
-        try { localStorage.setItem(CACHE_KEY, JSON.stringify({at:Date.now(), timings:state.timings})); } catch(e){}
-      });
-  }
-
-  // ---------- تبويبات ----------
+  /* ---------- تبويبات ---------- */
   function showTab(name){
-    ["home","prayer","menoufia","prices"].forEach(function(n){
-      $("tab-"+n).classList.toggle("on", n===name);
-    });
-    [].forEach.call(document.querySelectorAll("nav.tabs button"), function(b){
-      b.classList.toggle("on", b.getAttribute("data-tab")===name);
-    });
+    ["home","prayer","menoufia","prices"].forEach(function(n){ var el=$("tab-"+n); if (el) el.classList.toggle("on", n===name); });
+    [].forEach.call(document.querySelectorAll("nav.tabs button"), function(b){ b.classList.toggle("on", b.getAttribute("data-tab")===name); });
     window.scrollTo({top:0});
     history.replaceState(null, "", "#"+name);
   }
@@ -485,7 +448,7 @@
   });
   $("refresh").addEventListener("click", refresh);
 
-  // ---------- التثبيت (PWA) ----------
+  /* ---------- التثبيت ---------- */
   var deferredPrompt = null;
   window.addEventListener("beforeinstallprompt", function(e){
     e.preventDefault(); deferredPrompt = e; $("install").classList.add("show");
@@ -496,12 +459,12 @@
     deferredPrompt.userChoice.then(function(){ deferredPrompt = null; $("install").classList.remove("show"); });
   });
   window.addEventListener("appinstalled", function(){ $("install").classList.remove("show"); });
-
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); });
   }
 
   var h = (location.hash||"").replace("#","");
+  buildCards();
   showTab(["home","prayer","menoufia","prices"].indexOf(h)>=0 ? h : "home");
   tickClock(); setInterval(tickClock, 1000);
   refresh();

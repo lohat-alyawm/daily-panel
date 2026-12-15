@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """Build data.json for the dashboard from dated public sources.
 
-Every section records the date its own numbers belong to (asOf), never the
-time the job ran, so the page can label stale data instead of relabelling it.
+Section-driven: every section is one entry in SECTIONS with its own fetch/parse
+function, and the page renders whatever sections the data carries (see
+docs/adding-a-section.md). Each section records the date its own numbers belong
+to (asOf), never the time the job ran, so the page can label stale data instead
+of relabelling it as today.
 
 Sources
-  matches : filgoal.com/matches?date=YYYY-MM-DD  (JSON-LD SportsEvent list, stable URL)
-            + filgoal.com daily "مواعيد مباريات اليوم" article for broadcasters (optional)
-  goods   : eg-pricey.com/food  (national averages from IDSC government data)
-  gold    : eg-pricey.com/prices/gold-21 and /gold-24 (iSagha + Egyptian banks, retail basis)
-  news    : news.google.com RSS search (CPA, Menoufia)
+  matches : filgoal.com/matches?date=YYYY-MM-DD  (JSON-LD SportsEvent list)
+            + the day's filgoal article for broadcasters, only where stated
+  weather : api.open-meteo.com for Shebin El Kom (current + today's high/low)
+  cpa/mn  : news.google.com RSS search
+  gold    : eg-pricey.com/prices/gold-21|24|18 (iSagha + Egyptian banks)
+  goods   : eg-pricey.com/food (national averages from IDSC government data)
 """
 import json, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -19,6 +23,7 @@ CAIRO = timezone(timedelta(hours=2))
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) Chrome/131 Mobile", "Accept-Language": "ar,en;q=0.8"}
 AR_MONTHS = {"يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "مايو": 5, "يونيو": 6,
              "يوليو": 7, "أغسطس": 8, "سبتمبر": 9, "أكتوبر": 10, "نوفمبر": 11, "ديسمبر": 12}
+LAT, LON = 30.5553, 31.0106  # شبين الكوم
 
 
 def fetch(url, timeout=35):
@@ -44,7 +49,6 @@ def flat(html):
 
 
 def ar_date(text, default_year=None):
-    """First Arabic day+month in the text; the year when printed, else default_year/now."""
     m = re.search(r"(\d{1,2})\s+(%s)(?:\s+(\d{4}))?" % "|".join(AR_MONTHS), text)
     if not m:
         return None
@@ -98,11 +102,10 @@ def filgoal_matches(day):
         seen.add(key)
         out.append({"t": start[11:16], "home": home, "away": away, "comp": comp})
     out.sort(key=lambda x: x["t"])
-    picked = [m for m in out if any(p in m["comp"] for p in PREFERRED)] or out
-    return picked[:10]
+    return [m for m in out if any(p in m["comp"] for p in PREFERRED)] or out
 
 
-def filgoal_channels(day):
+def filgoal_channels():
     """Broadcasters, only where the day's article states them explicitly."""
     try:
         home = fetch("https://www.filgoal.com/")
@@ -119,30 +122,124 @@ def filgoal_channels(day):
             if not m:
                 continue
             ch = re.sub(r"\s*(HD|hd)\s*$", "", m.group(4)).strip(" .")
-            if not ch:
-                continue
-            out[(m.group(1).strip(), m.group(2).strip())] = ch
+            if ch:
+                out[(m.group(1).strip(), m.group(2).strip())] = ch
         return out
     except Exception:
         return {}
 
 
+def build_matches():
+    day = datetime.now(CAIRO).strftime("%Y-%m-%d")
+    items = filgoal_matches(day)[:10]
+    chans = filgoal_channels()
+    for m in items:
+        ch = chans.get((m["home"], m["away"]))
+        if ch:
+            m["ch"] = ch
+    return {"asOf": day, "source": "FilGoal", "items": items}
+
+
+# ---------------- weather ----------------
+WMO = {0: "صافي", 1: "صافي تقريبًا", 2: "غيوم متفرقة", 3: "غايم", 45: "شبورة", 48: "شبورة متجمدة",
+       51: "رذاذ خفيف", 53: "رذاذ", 55: "رذاذ غزير", 61: "مطر خفيف", 63: "مطر", 65: "مطر غزير",
+       71: "تلج خفيف", 73: "تلج", 75: "تلج غزير", 80: "زخات مطر", 81: "زخات قوية", 82: "زخات عنيفة",
+       95: "رعد", 96: "رعد وحبات تلج", 99: "رعد قوي وحبات تلج"}
+
+
+def build_weather():
+    """Shebin El Kom: current condition, today's and tomorrow's high/low."""
+    geo = json.loads(fetch("https://geocoding-api.open-meteo.com/v1/search?name="
+                           + urllib.parse.quote("شبين الكوم") + "&count=1&language=ar&format=json"))
+    res = (geo.get("results") or [None])[0]
+    if not res:
+        raise RuntimeError("could not resolve Shebin El Kom")
+    lat, lon, place = res["latitude"], res["longitude"], res["name"]
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s"
+           "&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code"
+           "&daily=temperature_2m_max,temperature_2m_min,weather_code"
+           "&timezone=Africa%%2FCairo&forecast_days=2" % (lat, lon))
+    j = json.loads(fetch(url, 25))
+    cur, day = j["current"], j["daily"]
+    items = [
+        {"label": "دلوقتي", "value": "%d° · %s" % (round(cur["temperature_2m"]), WMO.get(int(cur["weather_code"]), "—"))},
+        {"label": "النهاردة (عظمى / صغرى)", "value": "%d° / %d°" % (round(day["temperature_2m_max"][0]), round(day["temperature_2m_min"][0]))},
+        {"label": "بكرة (عظمى / صغرى)", "value": "%d° / %d° · %s" % (round(day["temperature_2m_max"][1]), round(day["temperature_2m_min"][1]), WMO.get(int(day["weather_code"][1]), "—"))},
+    ]
+    return {"asOf": cur["time"][:10], "updated": cur["time"][11:16],
+            "source": "Open-Meteo · " + place, "place": place, "items": items}
+
+
+# ---------------- news feeds ----------------
+def build_feed(query, n=6):
+    url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=ar&gl=EG&ceid=EG:ar"
+    root = ET.fromstring(fetch(url))
+    items = []
+    for it in list(root.iter("item"))[:n]:
+        title = it.findtext("title") or ""
+        src = it.findtext("source") or ""
+        for sep in (" - ", " | "):
+            if src and title.endswith(sep + src):
+                title = title[: -len(sep + src)]
+        items.append({"title": re.sub(r"\s+", " ", title).strip(), "src": src, "url": it.findtext("link") or "",
+                      "date": it.findtext("pubDate") or ""})
+    return {"asOf": None, "source": "Google News", "items": items}
+
+
+
+# ---------------- education ----------------
+def build_education():
+    """Bakalorya headlines first, then general education news; no duplicates."""
+    bak = build_feed('"البكالوريا المصرية"', 5)["items"]
+    bak.sort(key=lambda it: 0 if "البكالوريا" in it["title"] else 1)
+    edu = build_feed('"التعليم" مصر', 4)["items"]
+    seen, items = set(), []
+    for it in bak + edu:
+        k = re.sub(r"\s+", " ", it["title"])[:48]
+        if k in seen:
+            continue
+        seen.add(k)
+        items.append(it)
+    return {"asOf": None, "source": "Google News · البكالوريا الأول", "items": items[:6]}
+
+
+# ---------------- gold ----------------
+def build_gold():
+    items, updated, as_of = [], None, None
+    for karat, slug in (("٢٤", "gold-24"), ("٢١", "gold-21"), ("١٨", "gold-18")):
+        try:
+            html_raw = fetch("https://eg-pricey.com/prices/%s/" % slug)
+        except Exception:
+            continue
+        t = flat(html_raw)
+        m = re.search(r"آخر تحديث \|([\d:]+ [صم])", t)
+        if m and not updated:
+            updated = m.group(1)
+        if not as_of:
+            end = re.search(r"إلى\s+(\d{1,2})\s+(%s)\s+(\d{4})" % "|".join(AR_MONTHS), t)
+            if end:
+                as_of = "%04d-%02d-%02d" % (int(end.group(3)), AR_MONTHS[end.group(2)], int(end.group(1)))
+        sell = re.search(r"\|(\d[\d,]*)\|ج\.م/جرام\|تشتري بـ", t)
+        buy = re.search(r"تبيع بـ\|\s*\|(\d[\d,]*)\|", t)
+        if sell:
+            items.append({"k": "عيار " + karat,
+                          "ask": float(sell.group(1).replace(",", "")),
+                          "bid": float(buy.group(1).replace(",", "")) if buy else None})
+    return {"asOf": as_of, "updated": updated, "source": "iSagha والبنوك المصرية", "items": items}
+
+
 # ---------------- goods ----------------
-def goods():
-    html = fetch("https://eg-pricey.com/food/")
-    t = flat(html)
+def build_goods():
+    t = flat(fetch("https://eg-pricey.com/food/"))
     i = t.find("الأصل|السعر|مقارنة بالأمس|الوحدة")
     block = t[i:i + 4000] if i >= 0 else t
     rows = re.findall(r"\|([\u0600-\u06FF][^|]{1,24})\|([\d.,]+)\|(▲|▼)\|([\d.]+)%\|(?:ارتفاع|انخفاض) [\d.]+% عن الأمس\|([^|]{1,12})", block)
-    items = []
-    for name, price, arrow, pct, unit in rows:
-        chg = float(pct) * (1 if arrow == "▲" else -1)
-        items.append({"name": name.strip(), "price": float(price.replace(",", "")),
-                      "chg": chg, "unit": unit.replace("ج.م/", "").strip()})
-    if not items:  # the short list without units
+    items = [{"name": n.strip(), "price": float(p.replace(",", "")),
+              "chg": float(c) * (1 if a == "▲" else -1), "unit": u.replace("ج.م/", "").strip()}
+             for n, p, a, c, u in rows]
+    if not items:
         rows2 = re.findall(r"\|([\u0600-\u06FF][^|]{1,24})\|(?:▲|▼)\|([\d.]+)%\|(?:ارتفاع|انخفاض) [\d.]+% عن الأمس\|([\d.,]+)", block)
         items = [{"name": n.strip(), "price": float(p.replace(",", "")), "chg": float(c), "unit": ""} for n, c, p in rows2]
-    # the government data day is printed on the item pages, not on the list
     data_day = None
     try:
         data_day = ar_date(flat(fetch("https://eg-pricey.com/prices/rice/")).split("بيانات يوم")[-1][:60])
@@ -152,84 +249,30 @@ def goods():
             "scope": "متوسط وطني — مش سعر شبين الكوم", "items": items[:12]}
 
 
-# ---------------- gold (Egypt retail basis) ----------------
-def gold():
-    items, updated, source, as_of = [], None, "iSagha والبنوك المصرية", None
-    html_raw = ""
-    for karat, slug in (("٢٤", "gold-24"), ("٢١", "gold-21"), ("١٨", "gold-18")):
-        try:
-            html_raw = fetch("https://eg-pricey.com/prices/%s/" % slug)
-            t = flat(html_raw)
-        except Exception:
-            continue
-        m = re.search(r"آخر تحديث \|([\d:]+ [صم])", t)
-        if m and not updated:
-            updated = m.group(1)
-        if not as_of:
-            # the page's own "today": end of the chart range "من X إلى Y"
-            end = re.search(r"إلى\s+(\d{1,2})\s+(%s)\s+(\d{4})" % "|".join(AR_MONTHS), t)
-            if end:
-                as_of = "%04d-%02d-%02d" % (int(end.group(3)), AR_MONTHS[end.group(2)], int(end.group(1)))
-            else:
-                meta = re.search(r'property="article:modified_time" content="(\d{4}-\d{2}-\d{2})', html_raw or "")
-                as_of = meta.group(1) if meta else None
-        sell = re.search(r"\|(\d[\d,]*)\|ج\.م/جرام\|تشتري بـ", t)
-        buy = re.search(r"تبيع بـ\|\s*\|(\d[\d,]*)\|", t)
-        if sell:
-            items.append({"k": "عيار " + karat,
-                          "ask": float(sell.group(1).replace(",", "")),
-                          "bid": float(buy.group(1).replace(",", "")) if buy else None})
-    return {"asOf": as_of, "updated": updated, "source": source, "items": items}
-
-
-# ---------------- news ----------------
-def feed(q, n=6):
-    url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=ar&gl=EG&ceid=EG:ar"
-    root = ET.fromstring(fetch(url))
-    out = []
-    for it in list(root.iter("item"))[:n]:
-        title = it.findtext("title") or ""
-        src = it.findtext("source") or ""
-        for sep in (" - ", " | "):
-            if src and title.endswith(sep + src):
-                title = title[: -len(sep + src)]
-        out.append({"title": title.strip(), "src": src, "url": it.findtext("link") or "",
-                    "date": it.findtext("pubDate") or ""})
-    return out
+# ---------------- registry ----------------
+# Adding a section = one line here with its own fetch/parse function.
+SECTIONS = [
+    ("matches", build_matches),
+    ("weather", build_weather),
+    ("cpa", lambda: build_feed('"حماية المستهلك"', 6)),
+    ("education", build_education),
+    ("mn", lambda: build_feed('"المنوفية"', 6)),
+    ("gold", build_gold),
+    ("goods", build_goods),
+]
 
 
 def main():
-    today = datetime.now(CAIRO).strftime("%Y-%m-%d")
-    data = {"generatedAt": datetime.now(CAIRO).isoformat(timespec="seconds")}
-
-    ms = filgoal_matches(today)
-    chans = filgoal_channels(today)
-    for m in ms:
-        ch = chans.get((m["home"], m["away"]))
-        if ch:
-            m["ch"] = ch
-    data["matches"] = {"asOf": today, "source": "FilGoal", "items": ms}
-
-    for key, fn in (("goods", goods), ("gold", gold)):
+    data = {"generatedAt": datetime.now(CAIRO).isoformat(timespec="seconds"), "sections": {}}
+    for key, fn in SECTIONS:
         try:
-            data[key] = fn()
+            data["sections"][key] = fn()
         except Exception as e:
-            data[key] = {"asOf": None, "error": "%s: %s" % (type(e).__name__, e), "items": []}
-
-    data["news"] = {}
-    for key, q in (("cpa", '"حماية المستهلك"'), ("mn", '"المنوفية"')):
-        try:
-            data["news"][key] = feed(q)
-        except Exception as e:
-            data["news"][key] = []
-            data["news"].setdefault("errors", {})[key] = str(e)[:120]
-
+            data["sections"][key] = {"asOf": None, "items": [], "error": "%s: %s" % (type(e).__name__, e)}
     out = sys.argv[1] if len(sys.argv) > 1 else "data.json"
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    print(json.dumps({k: (len(v.get("items", [])) if isinstance(v, dict) and "items" in v else
-                          (sum(len(x) for x in v.values()) if isinstance(v, dict) else v))
-                      for k, v in data.items() if k != "generatedAt"}, ensure_ascii=False))
+    print(json.dumps({k: len(v.get("items", [])) for k, v in data["sections"].items()}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
