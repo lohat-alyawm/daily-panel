@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:01:04+02:00",
+  "generatedAt": "2026-12-15T17:21:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -75,13 +75,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "17:00",
+      "updated": "17:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -95,9 +95,15 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "17:01",
+      "updated": "17:21",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"حماية المستهلك\" يواصل ضرباته لبارونات السلع المغشوشة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OcVE1UEMxMm14LXRhczZHSERaU1ozTlFjVVo1OFg3MnZqWXhlSTk1d2dUWjlIeU5BUUVpSk9tZ2NkNy1BN2I1OHRSNWJnbEJ5eTZYTWcxaV9nMDRBM0Nv?oc=5",
+          "date": "Tue, 15 Dec 2026 15:06:00 GMT"
+        },
         {
           "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -127,20 +133,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
           "date": "Tue, 15 Dec 2026 11:26:15 GMT"
-        },
-        {
-          "title": "حملات رقابية للتموين لضبط الأسعار ومنع الاحتكار فى الأسواق",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPejV5TzRiRXpMc2Z2YkhNWEpzREh2SE1CZHlFRmFqMXRTb2lFeVkzUGRYbDJwTkdqeDB1UzdCWndzWlRlVHpFS3MyNU9XNDdFRnVDN3hQY0Z6Q1BjQ19HNXBfaWlSTUJzdUFNMThmLURTVW55WDdJMzBOalA1dVA1Ullmak4xSFVmelVlWEkwdjJjU0JiTjF2cm02TFRVUVllNlNCSFhlUzhJY01DdFZMaFZVWHZBUUl2U2k0YjBaX2FzSUxBZDh4YVFyQzJRSEM5TjdET3Q1R2NvNHFzTThTeDFnaE9ncjVkbllSdUdQTWtRbzFBaEJnVTcydENxbDhmM2R4Yi1SRm0weG1rbHFZSFVvMnJMQlEzOGItaEdoUUNoMXlneVExY1ZHZXJYTVFSLW1PWml5T0NYd3NNZjJidXVvdmFZLWRtMWMwRjVGQ3ZUcmtjRGptV1FiX1JfbndTNWY3d3lRMzFRRXVwQkJlb3YwdjgwOEhtR3BMN1d2VTVGSnlpVG0xQWpJRk9tcU5Pb3FrUk1QQ3Y2bWtrYmc5TlJNaGNtaGV2eW5CbVlDSEhLVDAydjM2dzd4SkMxd3NQRXBYUU9VdmJzWFZBcncxbHJlNWM3MGEzMHZhSXVrODViWXVsekdHTDdxbG1vU2lzMDIzTV93?oc=5",
-          "date": "Tue, 15 Dec 2026 09:38:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "17:01",
+      "updated": "17:21",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT"
+        },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
@@ -170,20 +176,26 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZUJkV19nbXhQb25ZTDBlZm1sak9BdWIzS0swWEE2MTN0bk1ZWmtIU2pGRmkxM2lJc0JzT2QzTHdtTmpkanU4bnU0THZOLUZObDFZbmhvTmFMZWlZdS1vWklDTDMtclpISXY0?oc=5",
           "date": "Tue, 15 Dec 2026 11:29:50 GMT"
-        },
-        {
-          "title": "قنصوة ورستم يبحثان تنفيذ توصيات منتدى مصر 2026 وتعزيز تمويل الابتكار | مصراوي",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQUTZ1T0lzUXJYT1dscXZ5MnpMVzhtTWRVNXVHeEcydzRJWXNuNy1IY05nUnh6MV9jOUFLeFQ2a2p3d2UtaXV4ZzJtV2RFeUdxcnhhZnlQVWlpdTE5TDZDLU00RFBoQ3RncGx4MWFMOW1tZUVoSjdjVDc3cVhFZnZoRmUtcmVPbEdtYUZrV2x3VGk1V1IydjFidVY4QWxLbTBEcEwxYWN2aDBpNzdVRjFkY2FhdWo0SzdOczFHam5ZQ000eWdPWjhNSTlreFZVNXRaZkpGYmpQQW93YW9vSDBkQXpGNXZ4T0Zta2UySUpORG0yUm1Mbnp5Qm9IOGxJNUlwbzhHX0JxdnVsMWRpMWdGN0VCajdjT042cVZuVkJNcll3UXVhYlZ2RXJxSTBieUpiaFFpWVhVbjZFOGFhaXBJRWd6cGJPMFloTlJVZjFCbWcxbWJmd1dEcTdDTll2V05hN3gzZnJMWnBMZ3U5S0VyQVEtSEZqUGM1YjVjTlN4Qk9ZUV8yWmQ5UjV2UmlqdGxOSWVNR3F1RmQxTzJ0RzlRakZhZ280aFhNRmdrSDlfQ2JoZ0F4cUJaZF9pUXBPX0ZTdmR0ZTExajJUUzhZS1M0NWpLOUFqSU1GVDY5dDJVMTk5YlBXenN5ZzhtWDBmMHVUU2s5RW1RVGdJcVVER1RqdTFNeVdjSm9RZHBDRFZSTGNhbW1xYkx2dkhCOURGd0VZVnA2TnJCdk1LNjk0ZlJKdWpoc1dMMHFMVXJ2TWNzc0NqbVhOWWR1M2dDNFdRZ0h3YVlOeDk2N2ZCT04wUi1ZXzZ0V2Y3Q05GN2locWlPbW1tTW5SUUdNb0F5RjloRkZEVUFUeWhYRUZGcEtPVmNwUWNaMEcyU2R6YnlBUW5JWXQ0WmRQNndITkt6R203WTZ6?oc=5",
-          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "17:01",
+      "updated": "17:21",
       "source": "Google News",
       "items": [
+        {
+          "title": "القاصد: موافقة رئيس الوزراء على رعاية احتفال جامعة المنوفية باليوبيل الذهبي",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxORV9aR3VPSnR3V08wZkl6UzdzRTVjbEY3SFg4MkJhNFh4ekxhSjl3a0JtbjZ3cVF1WmRjVjJWZG51WUpPa01JLVY4Q2sweFk3dWdheXJwc1VQNm42RUVBRkl1Rl9sYU54SU5FbHBpWkk3b0F4SDhJMW5WZ1J6STd4a2puNUZtQkNUUXBFRS1mcE5aaXVscUpsZUZJRjNCX0VHZDBCU3Jqd1EyYU9GUnR2NkxxYVc5NmhrTjJRS2FnZTBWVjhiTXVzRVNQVVdyUVJkSGNPSG9kaXFFajg3d0ZQRDl2NVFVb3JhQkpVOExpMXV6aUQ4cF9lUnBWNTl2VHR3UEJJd1RIV214aXppbzBXVVp1LUVaYUI0V3p1ZHBoN0hDYml2T3lNQVFzeUJHMWdpMy1UVkpoR2JWQzdTbXZta1l0aTRNYUd2SXFycXhvLVJmMHRWRmY5bWZ2Um52dlBtdDU2alBvS2VHdnFGVXFsRmNaeUJWS2c?oc=5",
+          "date": "Tue, 15 Dec 2026 15:16:56 GMT"
+        },
+        {
+          "title": "مصرع طالب إثر سقوطه من الطابق الثاني في قرية العجايزة بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNemNyTllCVU4wSkNWRDlxdGFHbTJHbFVIS1QxWnFzZ19rZGpmV0xFQnpCUm1NQmVudjlieVJfZndXVHZIYlI0TUpsWWFNM3NhcnhOdmExRERqcGFGNkdwZXBPLXRkMnZpOWNHMDluSWZYSlQxMUdDbFNWRklaTHNjckNZTWFwN1AxYVVXRE5qa0RON1IzTWZ3aFBlUVRPSHVHZFZabmt3cjJpR3EzWTV3cldIcmQ1X21pTDdsNnRGV2ZJQkg3MUNFakc2dGt0SENHMjZyVGpCM21FMkxvVDMtQjBjNUNzZ1FDVjRfck1ObEVxR3RBUDRSRklwMjBKd2Uta1Q3VkNiUjZLdWtjYVhnbE4tbmJ5SjdNYmhIOE4xeXNfeURxTVR4cHpUTHh4ZEp3bFNXa1BoSTB1WFZURzVSZTFQVGNCQXQ5M25ER1pHVWo0QW1Xb2J6MWpMankxOUVzSHdzVC1zLWZQSU5vb2l5ck9SZFVxaFFMS0FnNEkxU2F6SWgyTFYySGNZNjh1LTR4RENGTTUxZUJqZlFyWnlSY1RsU1ljQW9UaDZQU0o3WmRiWnVmUDNYdDhRTmYydHA3UndsU0VybXRmY1VEYmh6UThLNktiT0g5d0NNTGlZLUFja21tQlFxR21DRmlxc09pTGtqMzNjazczWEFaX0VPbXJPZVVvSHdhTjhpTXFBd2NodktHMzgzNzQ3ZnpTV28xbE9ubDFyRVVuelMwRHfSAbMEQVVfeXFMTkRfcWt2ZERMbEQ1bmgxMDBmLXAwVXVUYjV0anBKeHFPLXd6eE5HMERhM3pvQUpfUWFBSms5aDRRZGpIQ3Bpb0N3VXNiZGY4U3ZUcnhXVk9DUEVqcWhxUGQxUXZYSjlJQTU4RTl1aXd5Zmw5ZU96QnlKQkZjeDE5Q0YtcjRPck5pTW01Zm9yX2djWjM4RG1yd0lUMk5zS216RHBrUlRCYTRWcVVqcl93bFdNcWlMcTRZV1dPeE5GcmhSRTBjMmU2eUFvdEFWNGdfb2U5cmszQkQxXzlfT29vZXE2MHNCWHBtbHRld2NHY25td2x4QlFiZWViODhfdVZUV3lRNWIyczJ6ZlpwRTdrOTR1WjlZSEc4MXFtelhoSUFtN2V4blJ2eXRINV9NWHU0Y3R3NXhLMDJweFFLdVkyQmVSczhsU3J1bEJmN0lDLTVQWlVjdkU5LXNrdUttMURneHJ0cXRtdkgzTEFNOVJLNTFDMGljQ0h5TzZWN0ptcUhCZmJybmFaYTEya0JzMFU3aFJrVDc2b3Q0WG5MaHZIZ2x5Y01WNExyZ2ZRSGFRR1dkejI5aDdmcUVBX3R1TVNPTFVyQmpVR3d3ZzMtSHlqVDRkX2xCT05wQ2c0dlEzSUhJdUdLZWEtN0R3bkFVZTBwSjlpOGpCenJ3Y3RXR0JXa2NqbFNEUEpnR01GcllfQXZvcEhGWTlnZ2dwVGc3U09JWjl1LXdXSVhmbVBGb2N5cWF5YmM?oc=5",
+          "date": "Tue, 15 Dec 2026 14:49:00 GMT"
+        },
         {
           "title": "محافظ المنوفية ومستشار الرئيس يبحثان تعزيز التعاون وتطوير المنظومة التعليمية والخدمية",
           "src": "المصري اليوم",
@@ -207,40 +219,28 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub0w3dzljNkwtdHNpUGdYT3J1THZCT1FWMHFzcHY1SHVtVjEzbUx1RW96Rl9ZZG1sQ3lDbXVQd0hUWE5zcjNrcEhPejNKeW8zcmNIZnhtd041Smx4TWU0?oc=5",
           "date": "Tue, 15 Dec 2026 14:05:00 GMT"
-        },
-        {
-          "title": "أسعار الخضروات والفاكهة اليوم الثلاثاء 15-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOOHJmdDFSQjdDU010YjFONWZoWjN4czZRUHFpQTJOaWtXaHNGbFVwRWE2c015MHk5M0wtbExNYnZMbDdHWngxSnkxdXRTQVpSLWt5cU9BYjRDTS1FTDQ0TWh2MFBlYlBqcjItcWVxMi11eDlMTzZaUFdhQjRhTV9NWThfanpUakdwTjJEWWFfRGNHN1J3VXFNX2VWc0VRMnpwdDNjSXd5MHRoRDZocjQ4Vm5ZV2dtaTdDRG5xR2laLUtNTGtwWElURlExaWp1V1ZtWDdUSFZ4VkpQaUZPa1JJVWlNS2ZvZUpIOC1JQTJJTXo4RVd0NnR3bzN6ZXExaXJ5cFBET05Sa0t6c2hiVVZiZThKM00yM0lZeUtyRzliZm1rSmNnN2dkZkhNNnpuRFBSVGtXTFlmY2VJb0loMm5VWmFKYW5BQndPaEJqZlMteTJlRHlHRER6WXJLZV9rdTVVRnFDczZJRFEycGdTZ3daNEpHQ3pfR2tKOVFFZzE1dFRZalQxbnJPelBNdzZqTFcta2VxVF9zVkYyeU1tdng1dlBRSVRBUGw5V2FZaDJGVFhfZWczeTRfcUY0WUdPNHROTkNvdjViNVRLX2dHdHEtU0xn0gHMA0FVX3lxTE1UOFAyN0N2Y3dub3NjRkpqYXFPVUZxSXg1QUYxTDZIQnZmZWdJaTNXUVJ4S09nQ2VEWm9pWTZPRzZGcGctVC1xQ2dKbXQtRmNnQzNzNnE1ZzRsbTNwQURJd25sdW5FazNmdlQyZE1TS2Fiakt2NG1uSWRqY1VmTldJZ1V1SDg5Q3ExakFsTXljTXNoNzE1Z1l4ZEpoYk1fMnZFLTdFeEdqWVBIV1RqX1pVSWV2cjlrS21WZlhEWDVhd1dzcjJpY3lweXJZUm5TSTNaTXF0R1pxWEp3N3M2NHB1OHFmQktleUN2RFFXaEVoMVBXbkZ0Q3NLcE0zZ2FDWXo5a3YtMXhLdGNPZTBTU3RrOTBoOXRPWDNYUG5mRC1BZmowT2F2YjdhT0stNl9WWFhVR3JCVWdsMEdRclhYTFo1aTBqSzNlNjgwVDczUm9qaGtSTjBVV1VqMGlKSndLTmU1ZndPQzE0dElFam16REJRbC1pNE5wS3oxLV94RzgzZEQwckZVeGkzM2NNRE5jcHE5dlotMXA1RWtTRlhVTTJKaDZKbUM1SW53SHBoUC1ZNlZwZzBPQVJScVNibUYwS0U0UkJBTVZTVVZFcDk?oc=5",
-          "date": "Tue, 15 Dec 2026 14:02:47 GMT"
-        },
-        {
-          "title": "إصابة أب ونجله في انقلاب دراجة نارية أعلى نزلة كوبري جيهان بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kb1F5M3p6MmVSM0ljUGlZanBBMUljY1VDRHNFaFlKZjFlYkt1UER6SkE1NDg4YVRPdzVOVzFLQmxpand4UElnQ2VZcl9tTjVuckgzckhQaDFLUXpmQ2Fr?oc=5",
-          "date": "Tue, 15 Dec 2026 13:47:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "4:45 م",
+      "updated": "5:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6691.0,
-          "bid": 6668.0
+          "ask": 6686.0,
+          "bid": 6663.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5855.0,
-          "bid": 5835.0
+          "ask": 5850.0,
+          "bid": 5830.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5019.0,
-          "bid": 5002.0
+          "ask": 5014.0,
+          "bid": 4997.0
         }
       ]
     },
