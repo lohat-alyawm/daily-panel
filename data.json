@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:00:32+02:00",
+  "generatedAt": "2026-12-15T16:02:23+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -95,7 +95,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "16:00",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -138,7 +138,7 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "16:00",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -181,7 +181,7 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "16:00",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -224,23 +224,23 @@
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "3:45 م",
+      "updated": "4:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6691.0,
-          "bid": 6668.0
+          "ask": 6686.0,
+          "bid": 6663.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5855.0,
-          "bid": 5835.0
+          "ask": 5850.0,
+          "bid": 5830.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5019.0,
-          "bid": 5002.0
+          "ask": 5014.0,
+          "bid": 4997.0
         }
       ]
     },
