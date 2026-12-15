@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:03:39+02:00",
+  "generatedAt": "2026-12-16T01:12:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "01:03",
+      "updated": "01:12",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "01:03",
+      "updated": "01:12",
       "source": "Google News",
       "items": [
         {
@@ -175,14 +175,32 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "01:03",
+      "updated": "01:12",
       "source": "Google News",
       "items": [
+        {
+          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
+          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
+        },
         {
           "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
           "date": "Tue, 15 Dec 2026 19:41:00 GMT"
+        },
+        {
+          "title": "السيطرة على حريق داخل محل أدوات كهربائية في المنوفية| فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FczZhVE5aMmhSdzRpakx0TFVHbTNseXZTS3ZpMndVTEVMdU1VS0FFNDJfN29UZTY1aVlBMFBxOUJDRUhtZzVZYmE0NA?oc=5",
+          "date": "Tue, 15 Dec 2026 19:34:31 GMT"
+        },
+        {
+          "title": "السيطرة على حريق هائل داخل مول للأجهزة الكهربائية بالمنوفية دون إصابات",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZFVnQ0hDOTB1aEs1elV2Ul9sTjhidEJTcm9fUTdiTnhkWHpJenFQcGU4Z2FzRFV5N0xfa2o1Q1hfX3N1WGRFNEtWSlVUM3g1NzZ0M21vbFkwdFhR?oc=5",
+          "date": "Tue, 15 Dec 2026 19:21:43 GMT"
         },
         {
           "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام، استحداث إدارات متخصصة وإعادة تنظيم منظومة العمل",
@@ -195,30 +213,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
           "date": "Tue, 15 Dec 2026 19:09:00 GMT"
-        },
-        {
-          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
-          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام.. استحداث إدارات وتطوير العمل الإدارى",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNZ3FHWG9XMHFXZE5mUjdHbURXQ0pKNVlUM3AydVl5WWtlcUx2bTVkY2xMeUZ6TjF3UEdDQ1dZUzB5alJ2VlIwbDJNbU5SSFhERGtpM0JFQzUta2RoN19FM1pFdW80bjNaNmxUdGxINUVwMHlrYU1EbjB2ZXZ3OUpMSUY1MVVGcnhXNFJMa0UyMEpvSzVnYmt6T0hxSjk0SkRtTTlaWFFzMHE2ai1hWHphZEwxb0RSTjY5OERpd1FvWEUyUTJZaVpnZUpyZXFqRWFCTmJQOHRZNndJbzJLQzNGN3ZRVGdyZ3VLeE5WMmMtUUVBaWs1V3ZPbGtKV0lDd3NidVBuSU1MY3NSYW9OeFZEOXdkaFBuekpkZGFILUtXdVYydHJJWWU4TjdKN25HRFlvRXpoMWJ3bVVNWXZUeC1SLThDYnllRW1rNzlfYmF2RUZqRzRENmVUTWJhdndsNlNEclcwWEVEUUtIUVNGV005MFZmOHlseUFDSnE1QWxsN1RSbjVJejc0MFpyTGR3eDBVX09DSzVEQTZuZFhvV0JMLTlmTnpTUnpWZ1V1bGJuSDlMRzZJSEtVbEhXVUQyVXBGaG9yWVBCd2p2SU8wNzJYMXFIYURKTjNibl9iS2VadDJ2a0FaRFByaWFQSTBHS0g0OGcyZmtJaS1DSE9TQ3JxWjJYQVcxS1ZfbGU3dlJ6OWRNNjBVYWVKZ2c1LVlWUS1ya0dZeXpYQ0V2bnBMdkZvM0h0dWYxVFcwam0yT2xTONIBugRBVV95cUxQZVZEOFdMV0RFUHBYa0lyTXVDQVY4bk44bWlxNHNWenR6akpjUmlEcTZXS0pzTFBmQUctNVVmMG95MXQzSGcxU1BRcS04SEI1VDJ2Y0RNOG80dURKcHU5NW5HQkpkVjFYLWtYUzI0MmJUY2JoVTJXNWMzTWxrUndlbTBIMmRqT1piN3pIZ1hDeC1nSlZLaW9xRFloMzY2WEpiSVVtcm5lOEpvQXNDS1FpdHk5aU51MlRUU0tjdkpjWUc4R2hWUnFnTlZ6VGwtUnlJZnRoNVZmSEJBbHd4Y2JrLUw5MXRVbWtDVWdXemtqLXp1UENzbHk2MXN5aVhzRy01R1JQYzc3ejhFMTVudFFYMms0Y1Brbi1oZGlDQ2xub0UwYk1HLVBWOUZyQzNReFM1WXhXZnRXRGFwMjNtT2o0NXdvbHBrRmFacWlMaXItMFRPR01Lc2h2QUliX3NqaWxlS1ItbFV5YmlHTUdMcUoxcHE3YUJySXFsQWpCRzhJWVZiQWd0TWFtcXFqZkFod3VLNVRRcU5RSmpWcXhMaGh6Vk5OQ25hR185WmFvcXVGR3J2N09pR1ZyWUhvR2hNRDl1OXRWNUxJMEJtTDJQLTItcTNZMXo3Tld1MElTWEQxNExuanVOMW0zTVE3RE1FM2tvRUlPMHBXNmE3LTdtX3hqSXk1Rlo3Yk5tSkkzZ2Vjd2tpNFltVzFjekFuUHpFeURUQUhsUEtyc01wYXQ4ZlB4TE5lUVFuelRMVEE?oc=5",
-          "date": "Tue, 15 Dec 2026 18:44:00 GMT"
-        },
-        {
-          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CV1Z3N0hSOFNDa1lEUlFyMTJKYzVPNlY1MGZ4OWVHQktYUFVwREg1cEdGRDA3S3d3Qk1pVWh3Y1p4RkFMNjBDckJqOFlmVmphVDdn?oc=5",
-          "date": "Tue, 15 Dec 2026 18:43:14 GMT"
         }
       ]
     },
     "gold": {
-      "asOf": "2026-12-15",
-      "updated": "12:00 ص",
+      "asOf": "2026-12-16",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
