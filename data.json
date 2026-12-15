@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:47:36+02:00",
+  "generatedAt": "2026-12-15T16:00:32+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -75,7 +75,7 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -95,7 +95,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "15:47",
+      "updated": "16:00",
       "source": "Google News",
       "items": [
         {
@@ -109,6 +109,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOR2g4ckpfdHdwb2p2ek9EczBiNmRvMDhSajFGb1FZczBYX3JpOTJuel9TaDZMamd0NHdvU0F1RU5EOWI1bERjeHJHSTlQcmhYeThkTk5JdkNVRTYtTnhRMVk4Q25HNzNHZWNia1ZNZVROczVyc3FHQVZBYWItd2JudkpocW16cVhJLUlVVExYRXNrV0V2ZEVUS0txbzU2RzN4VlhCNGllaXdPZHQ4bU00aWFlTTk5dmNRd1VnWDVITXNnOFpiYVBMUzBwQ2ppbGd4WWlWTE0wYlM3Rml4S1ZPYUU3eG5KVzd6LXhFcWdRdE9ILWFySkJoNXhydzZQNG80dTRuVFNwbnJ1SEcyZ25FOGRUaXhWejBIb2NtdVpjdGYtUU1rR2RWcWViLWNGa3kwSlJvQld2X1hkTWM1cjdjQUo1dDZVWkwtMWlIVWFMSUJMNGNfOHZuZ2wzaEgwS0pYcUF5NDJiM0JpeVZwRkRLVXpDQW02Y1lRUVZMeVdzS09CUVplV1E?oc=5",
           "date": "Tue, 15 Dec 2026 12:35:05 GMT"
+        },
+        {
+          "title": "مطالبات بتدخل حكومي للحد من ارتفاع الأسعار وحماية القدرة الشرائية للمواطنين",
+          "src": "موقع عمان نت",
+          "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOUmxIY25jaGZkRDliYXpOWFlUVHUzTnFRcHRNQVE1TDFYQlM1VnNSeGxWclpuQkFMa3FsSGRhZ0ItUW9ua0NyOFZGOFo5U0hPcnhzeFQ5cnlFS2lDamJEakJWWVJfeXhnOWtFVEViT24zRVR4S3FjUTBXcHQyWEE1b09VUHBDLV90ZnBQNU1WblJkTjQtSmp5SHNMZXljUXY2MDNtTndTQWx4MW9nUkV0dEZYS3NwcFQ3Nkd2VzVZOWRGRkVrUU1JZVlrQ2RMbXZleG8yU3RJMjN5MW5TdEpIREJpVWhVYXlSc2Z4MGtacnU4X2ZodlpmeEFORUkyUURxOHNYM0hWc29Wbi0tODlyc2hRSzRWMTRCeGFNUVB4NG9aMjVTdk5HMEhoZlpvX1RUVUtwZW1ETUI5bUtaSm5pR2pIdFhfLWh2Sk40YTZQQ3BnUmRHcVdGNG9vaUhCSjVOQzMxNGN0WERRTl94bFhQcjYyQ1NqWm1IY3gwaFgtZzBySDBobjdWUmlVbHlUamNmUi1mTmVmX1pkYzhWY190S3RTdXFWTVp4ZXFQZjRQOFNXVGp3dHhmSV93QUVGYnZHeFhHN3cxcVVFcHU1ZlVxdC1lQTBIbkM0N0tKenZkWkVvWmZLMHJFakhWYVNnSnYySGxySjVwTFFSdnRsSmtkd2w0UzJUN3I5dUExMFdBQ0duWE5XVEdKUm03UER6Tlo2VkpVY0E2eWs3LUJVcm9GTWxXNnltNEI2RGRzV1NCSHhTaFFhb0luMzRIT3lOUXFKWXFlUWZtRmY0djl5bGxOVDM1bEJ1U0hnOVhZczdodkFSTnc0NnFJWEFMNERsUQ?oc=5",
+          "date": "Tue, 15 Dec 2026 11:58:29 GMT"
         },
         {
           "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
@@ -127,26 +133,19 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPejV5TzRiRXpMc2Z2YkhNWEpzREh2SE1CZHlFRmFqMXRTb2lFeVkzUGRYbDJwTkdqeDB1UzdCWndzWlRlVHpFS3MyNU9XNDdFRnVDN3hQY0Z6Q1BjQ19HNXBfaWlSTUJzdUFNMThmLURTVW55WDdJMzBOalA1dVA1Ullmak4xSFVmelVlWEkwdjJjU0JiTjF2cm02TFRVUVllNlNCSFhlUzhJY01DdFZMaFZVWHZBUUl2U2k0YjBaX2FzSUxBZDh4YVFyQzJRSEM5TjdET3Q1R2NvNHFzTThTeDFnaE9ncjVkbllSdUdQTWtRbzFBaEJnVTcydENxbDhmM2R4Yi1SRm0weG1rbHFZSFVvMnJMQlEzOGItaEdoUUNoMXlneVExY1ZHZXJYTVFSLW1PWml5T0NYd3NNZjJidXVvdmFZLWRtMWMwRjVGQ3ZUcmtjRGptV1FiX1JfbndTNWY3d3lRMzFRRXVwQkJlb3YwdjgwOEhtR3BMN1d2VTVGSnlpVG0xQWpJRk9tcU5Pb3FrUk1QQ3Y2bWtrYmc5TlJNaGNtaGV2eW5CbVlDSEhLVDAydjM2dzd4SkMxd3NQRXBYUU9VdmJzWFZBcncxbHJlNWM3MGEzMHZhSXVrODViWXVsekdHTDdxbG1vU2lzMDIzTV93?oc=5",
           "date": "Tue, 15 Dec 2026 09:38:00 GMT"
-        },
-        {
-          "title": "اقتصادية النواب تبحث تقليص زمن شكاوى حماية المستهلك إلى 5 أيام وتطالب بخطة للتحديث",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVGxCY2RBTTZ3bE0xTU1Wdlo4N2thTUdSamxFRjF3Rm1CejEyZ0UtOHBYcG1pZVZfQmJOMHJpVlh4a3FZd25rUC1vQ1luUEhUOU9ydzhTeWJCUnd0NmVXN1FiSG9POGxSbW5jbkprWTkzbllCTFVkY2IxVWpKZVcyY0xKWVMwOV93dVVrNXlBN1YwVU5EanRwUTNPSzRKcE56STVLOURFWGdkTE5hX091UXJGMXdyNUx4X0tYUmhHeDlBOVRHTXV6MVFQUWtlaHR4UU9GOUhHbjhmckFOS3lpUjU0Q19tMDYxYjBEZ0k0UFV1UmdsT1E4d0xiUlhGb0wwSkVSc1RNMzByTlhsS3dTZG0zS1huMkhtTmdqTnB3clFVVFdEUHVpMXFWWWNFM1dja0ZGZUkxanF6bTdPa1VNbnk2aXBqUzZRUG9DNGRSZ3liNzMzbzQ2a0hvay1LdlljUURaSk50dC10YnNHRHc?oc=5",
-          "date": "Tue, 15 Dec 2026 09:16:15 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "15:47",
+      "updated": "16:00",
       "source": "Google News",
       "items": [
         {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT"
         },
         {
           "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
@@ -182,9 +181,15 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "15:47",
+      "updated": "16:00",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة أب ونجله في انقلاب دراجة نارية أعلى نزلة كوبري جيهان بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kb1F5M3p6MmVSM0ljUGlZanBBMUljY1VDRHNFaFlKZjFlYkt1UER6SkE1NDg4YVRPdzVOVzFLQmxpand4UElnQ2VZcl9tTjVuckgzckhQaDFLUXpmQ2Fr?oc=5",
+          "date": "Tue, 15 Dec 2026 13:47:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يستقبل مستشار رئيس الجمهورية للتنمية المحلية",
           "src": "الهيئة الوطنية للإعلام",
@@ -214,12 +219,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSGhZZmhRVEhqejl2Rlp5empwUFczb0NtM09OdkxOZDU4ZWtkUGttU1Z2VlZndGo0SnUyMG8yX2dYTFZPUDl1dTV4aG9HT3NBME5yRExKTFAtcDhL?oc=5",
           "date": "Tue, 15 Dec 2026 12:13:40 GMT"
-        },
-        {
-          "title": "طالبتان من المنوفية يحصدان المركز الثاني عالميًا في مسابقة المشروعات العلمية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPaEVHS1ZlaGtVVEZMQTUtRjJmU0hPRnNQTlB0NmVIcGlfS2ZVWVgwV3dGSmxZMTVDSEUxeV9PSEZteXA2aHB3ODViQTlUQnpsT2RReURPaEFoOHNCcGlfYXZ0RmVCZl9aRjdnaGxERHJqd3hRTnFPeFkyWlhqUWhXeUt2N2Exc0lyUzU5WU1RSVBOQ203UnEzRVZ1bmpmc2szRUNTVmlmZUFfSDNaYnJ3MktUWEtScWt4UF9xajFicnhjRW94a2tFMFQwaXhaeEJSUjRTeS14WXl1eVdzRkRQNTBXRjVMTWhRbXh1QkFhczAyWGdhb29NbWdQMnV4bmJNZ2Z6a2w4bk1JUlVPWk5manNkQUxmQVNhcWFPOEZudjRwVU9VQTNpbGEzeEtYMkZXM2pmLXFxeE1wUjhZdFVPWnpmYnRjcE9zLU9wTzhFRVh6ZWVlZk1QMUdiSzk5alZETkx0NnBOSmhVekNLdEVidmRpYnZvejAwS3BqeTlB?oc=5",
-          "date": "Tue, 15 Dec 2026 12:12:06 GMT"
         }
       ]
     },
