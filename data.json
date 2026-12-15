@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:02:23+02:00",
+  "generatedAt": "2026-12-15T16:53:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -28,6 +28,18 @@
         },
         {
           "t": "20:00",
+          "home": "زامورا",
+          "away": "ريال بيتيس",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
+          "home": "سي إي يوروبا",
+          "away": "مالاجا",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
           "home": "وادي دجلة",
           "away": "سيراميكا كليوباترا",
           "comp": "الدوري المصري",
@@ -39,18 +51,6 @@
           "away": "الاتحاد السكندري",
           "comp": "الدوري المصري",
           "ch": "أون سبورت"
-        },
-        {
-          "t": "20:00",
-          "home": "سي إي يوروبا",
-          "away": "مالاجا",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "20:00",
-          "home": "زامورا",
-          "away": "ريال بيتيس",
-          "comp": "كأس ملك إسبانيا"
         },
         {
           "t": "22:00",
@@ -75,13 +75,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "16° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -95,9 +95,15 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "16:02",
+      "updated": "16:53",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQdUdCME1EVjNtaWFOQ25Qa3ozUXhaekhHeTJ0TjdDd00wbldQU0k2NTZlSDBVaEVhY1ZYMjh0MXE5YXgzQnZaZ0ZmQmxlR2Q1dTM3NjhuUl9FcTAtU1UxYnljWEJxQmw4Ui01QjBUbUtvQ1RZYUx0Uk5wMl92N0VlUmJMZDN1REJ6cUItS3Q5MjRpVl9QbkdZdlFGNGJ5VW5SMndSQTJKc3dGX2l2aVVWdXZJZTlpNWMzdTFsbTEzb1B0V1JxOVQ2eWVlZGlWSUExV054WFo2UjRRczh2VGdBTXJBdmFmaDdodFV1T3B5QW5NWWMtNlU0RlNTZnp2R1A3OHU5dXNfdy1QQ21Nb2F0MjFhMlhULXhWV2Uyd25WVDZkTWJYYWQtUWUzTVYyc3BCbE84cDc2enZHY0ZINW5fUWJhM19fN3lfREcwM3R3cnZ0dGx2WEJ0NnZXeXFQU2U1c0RpLTRsbTVNSE50VGxzVzdob3ZlOTEtVzgzaFAxR3RSRmk5VE90VF9mTXE2b1A1MjRkc2l1Q1BEb1I0MW9nYzVPdS1mQ3gyTG1ieFh6UWNpeGNZUWZ2MUNQc2VCUkhhNG9BR194aXZ2cGtIeUJONmN4eG1Jdw?oc=5",
+          "date": "Tue, 15 Dec 2026 14:37:24 GMT"
+        },
         {
           "title": "«سيرا» تستعرض نموذجا يرصد مشكلات الكهرباء ويعالجها نيابة عن المستهلك",
           "src": "جريدة الرياض",
@@ -109,12 +115,6 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOR2g4ckpfdHdwb2p2ek9EczBiNmRvMDhSajFGb1FZczBYX3JpOTJuel9TaDZMamd0NHdvU0F1RU5EOWI1bERjeHJHSTlQcmhYeThkTk5JdkNVRTYtTnhRMVk4Q25HNzNHZWNia1ZNZVROczVyc3FHQVZBYWItd2JudkpocW16cVhJLUlVVExYRXNrV0V2ZEVUS0txbzU2RzN4VlhCNGllaXdPZHQ4bU00aWFlTTk5dmNRd1VnWDVITXNnOFpiYVBMUzBwQ2ppbGd4WWlWTE0wYlM3Rml4S1ZPYUU3eG5KVzd6LXhFcWdRdE9ILWFySkJoNXhydzZQNG80dTRuVFNwbnJ1SEcyZ25FOGRUaXhWejBIb2NtdVpjdGYtUU1rR2RWcWViLWNGa3kwSlJvQld2X1hkTWM1cjdjQUo1dDZVWkwtMWlIVWFMSUJMNGNfOHZuZ2wzaEgwS0pYcUF5NDJiM0JpeVZwRkRLVXpDQW02Y1lRUVZMeVdzS09CUVplV1E?oc=5",
           "date": "Tue, 15 Dec 2026 12:35:05 GMT"
-        },
-        {
-          "title": "مطالبات بتدخل حكومي للحد من ارتفاع الأسعار وحماية القدرة الشرائية للمواطنين",
-          "src": "موقع عمان نت",
-          "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOUmxIY25jaGZkRDliYXpOWFlUVHUzTnFRcHRNQVE1TDFYQlM1VnNSeGxWclpuQkFMa3FsSGRhZ0ItUW9ua0NyOFZGOFo5U0hPcnhzeFQ5cnlFS2lDamJEakJWWVJfeXhnOWtFVEViT24zRVR4S3FjUTBXcHQyWEE1b09VUHBDLV90ZnBQNU1WblJkTjQtSmp5SHNMZXljUXY2MDNtTndTQWx4MW9nUkV0dEZYS3NwcFQ3Nkd2VzVZOWRGRkVrUU1JZVlrQ2RMbXZleG8yU3RJMjN5MW5TdEpIREJpVWhVYXlSc2Z4MGtacnU4X2ZodlpmeEFORUkyUURxOHNYM0hWc29Wbi0tODlyc2hRSzRWMTRCeGFNUVB4NG9aMjVTdk5HMEhoZlpvX1RUVUtwZW1ETUI5bUtaSm5pR2pIdFhfLWh2Sk40YTZQQ3BnUmRHcVdGNG9vaUhCSjVOQzMxNGN0WERRTl94bFhQcjYyQ1NqWm1IY3gwaFgtZzBySDBobjdWUmlVbHlUamNmUi1mTmVmX1pkYzhWY190S3RTdXFWTVp4ZXFQZjRQOFNXVGp3dHhmSV93QUVGYnZHeFhHN3cxcVVFcHU1ZlVxdC1lQTBIbkM0N0tKenZkWkVvWmZLMHJFakhWYVNnSnYySGxySjVwTFFSdnRsSmtkd2w0UzJUN3I5dUExMFdBQ0duWE5XVEdKUm03UER6Tlo2VkpVY0E2eWs3LUJVcm9GTWxXNnltNEI2RGRzV1NCSHhTaFFhb0luMzRIT3lOUXFKWXFlUWZtRmY0djl5bGxOVDM1bEJ1U0hnOVhZczdodkFSTnc0NnFJWEFMNERsUQ?oc=5",
-          "date": "Tue, 15 Dec 2026 11:58:29 GMT"
         },
         {
           "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
@@ -138,14 +138,14 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "16:02",
+      "updated": "16:53",
       "source": "Google News",
       "items": [
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT"
+          "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
+          "date": "Tue, 15 Dec 2026 12:18:31 GMT"
         },
         {
           "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
@@ -181,50 +181,50 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "16:02",
+      "updated": "16:53",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية ومستشار الرئيس يبحثان تعزيز التعاون وتطوير المنظومة التعليمية والخدمية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNEVqV1FaeVFjbVBWVDdTUlE0dzdYOTJhaVd6dGtIZDFnb2N6WWItZUhYNVo3dnpMZlRhVVZEbGRUSkhOSElpRVI1b2UweEZ1c0tnaEw3NVBodFcxS2o4?oc=5",
+          "date": "Tue, 15 Dec 2026 14:35:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية ومستشار رئيس الجمهورية يشهدان اجتماع مجلس أمناء جامعة السادات الأهلية",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmU3d1FLRHNUZmNKQkhSalBpUkhnUV9XWFVqRzU5ZHhqRVBGNUFLUU1YaGZobFdiLXJHQV80OHNXTHpGWHdCZ1VXcXdkR0FtZ1hzMVJuQ25EWks2V0JCcTl2eVYyb19qanBBcldyR0tRMUx2SGxfWkgwaWNnckJuQlJBMndESld2N081Q1BWYmNBTHYxVTBudWFWZUpzN2w4WEgxQlhwaw?oc=5",
+          "date": "Tue, 15 Dec 2026 14:17:45 GMT"
+        },
+        {
+          "title": "أسعار الخضراوات والفاكهة اليوم الثلاثاء 15-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPd2lreEtWYkdiZ1dKTmNWWnVaam9veHNNd21MajV6MzBNTnFNeUtfLVFfZ04wenpHQjdxZmppZzlBU1hqamJfcnl4MWZQeUtMaGdoai14Rm5RVVhoUy1iWXI2ckhBYUxvSERIeUhEWFNWZ2FsZVh2N2s1Qllvd0R4X1NkM2ZIbXpUMUFKOW02Q2kzMXljVm13ZEZDU005UU0wMnNTLW9ScDRFU0ViUU8yTDd6elZ4c1IzRzBGZlB1am5PaUJQQ0lVam9GNXNlWlMtUklTMUlZOGtHRUpTXzB2UlR3cVBNZlJnVUItWDlRejRVbEl1OW9qSlQ0aEozYjE1T1dYUGZENjhIbGt2cHlfSEpSZEdrUlA1aVlUS0dFTjZKMUxnaFJTTlZyWmJ6aGRWaHZ3RXNaRzVoQzRoMjlxZXhXMnA2bEF0QnFWeWRwOFVtV3ZqdXNISEhib0NQVXh6VS1sNkd2MUZia3I2SXBpUEpJNWYtdlg1OHJETTNjN2NMVTJIbnRaVHExb3RRN2YzdkVqdExwdDRGOWk1dU9IdVFRRFF1VXdXZXZpRnU5c3hxVS13cHdfcGhFajNfcW1vWnBoWDlLU2N4aHNYeGRDOElIN3M0a1MtSHfSAdQDQVVfeXFMTkphQ0NTSldWaS1zZ0J2V3pTa3pCbGc4UHJvTXNmMXRaQUhDRGZkS3FxTlNLSVdNZWg2VklWVVIzaWlPLVJBVXZCd0dNMENvdzc2bTIzV2JSQXFNYkppd2N2LWpTYmdHRU51Q0Qyb0Y0Y2tXQk53dy1lTXNKTGdtUFItbjFBNVJYa19CN3FrMFotd2ZfVEFGeDdqeHNhRy1tZ0lxNXF3VldiV1hQRDd4SUR6d09LUTlFamRkQ3puMXNhbXh0Wm5FZmg2bHFGNzFRZFVwX2QwV1Z1MmhxMi1RcFIyRmZZa0NVUnlBUGQ0dnRXVE5qZ0Zwa2t6cUFpVTJtMVRRYmdtUXRQYVY3cXpicVh4SklQdzQzbGdnOTdDQVA5N09FSUVuOXRIRzFLNUtWM0pVdFo4ZTVkR3VHcFdzQ25WM1VKZXRibUVEY2RyYVhTWDRWS1RTOHUzN192OFpUTUgzYWp0UUtFelpEa3c2UzRGN0VhVFNYaVNENEt5UExtMDU1c0VOaVZkX1RsbDIxZlN4UnlLLVFmSmpuSmd3SGVxQjZZVVUxbnB5UkktRjNJYzUwQmRXakRuOWxGMndtanRCdHRNa3gxdkhyWnJZeTZfWTZ1?oc=5",
+          "date": "Tue, 15 Dec 2026 14:07:15 GMT"
+        },
+        {
+          "title": "4 طلاب يمثلون «المنوفية الأزهرية» في نهائي مسابقة «رواد العربية»",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub0w3dzljNkwtdHNpUGdYT3J1THZCT1FWMHFzcHY1SHVtVjEzbUx1RW96Rl9ZZG1sQ3lDbXVQd0hUWE5zcjNrcEhPejNKeW8zcmNIZnhtd041Smx4TWU0?oc=5",
+          "date": "Tue, 15 Dec 2026 14:05:00 GMT"
+        },
+        {
+          "title": "أسعار الخضروات والفاكهة اليوم الثلاثاء 15-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOOHJmdDFSQjdDU010YjFONWZoWjN4czZRUHFpQTJOaWtXaHNGbFVwRWE2c015MHk5M0wtbExNYnZMbDdHWngxSnkxdXRTQVpSLWt5cU9BYjRDTS1FTDQ0TWh2MFBlYlBqcjItcWVxMi11eDlMTzZaUFdhQjRhTV9NWThfanpUakdwTjJEWWFfRGNHN1J3VXFNX2VWc0VRMnpwdDNjSXd5MHRoRDZocjQ4Vm5ZV2dtaTdDRG5xR2laLUtNTGtwWElURlExaWp1V1ZtWDdUSFZ4VkpQaUZPa1JJVWlNS2ZvZUpIOC1JQTJJTXo4RVd0NnR3bzN6ZXExaXJ5cFBET05Sa0t6c2hiVVZiZThKM00yM0lZeUtyRzliZm1rSmNnN2dkZkhNNnpuRFBSVGtXTFlmY2VJb0loMm5VWmFKYW5BQndPaEJqZlMteTJlRHlHRER6WXJLZV9rdTVVRnFDczZJRFEycGdTZ3daNEpHQ3pfR2tKOVFFZzE1dFRZalQxbnJPelBNdzZqTFcta2VxVF9zVkYyeU1tdng1dlBRSVRBUGw5V2FZaDJGVFhfZWczeTRfcUY0WUdPNHROTkNvdjViNVRLX2dHdHEtU0xn0gHMA0FVX3lxTE1UOFAyN0N2Y3dub3NjRkpqYXFPVUZxSXg1QUYxTDZIQnZmZWdJaTNXUVJ4S09nQ2VEWm9pWTZPRzZGcGctVC1xQ2dKbXQtRmNnQzNzNnE1ZzRsbTNwQURJd25sdW5FazNmdlQyZE1TS2Fiakt2NG1uSWRqY1VmTldJZ1V1SDg5Q3ExakFsTXljTXNoNzE1Z1l4ZEpoYk1fMnZFLTdFeEdqWVBIV1RqX1pVSWV2cjlrS21WZlhEWDVhd1dzcjJpY3lweXJZUm5TSTNaTXF0R1pxWEp3N3M2NHB1OHFmQktleUN2RFFXaEVoMVBXbkZ0Q3NLcE0zZ2FDWXo5a3YtMXhLdGNPZTBTU3RrOTBoOXRPWDNYUG5mRC1BZmowT2F2YjdhT0stNl9WWFhVR3JCVWdsMEdRclhYTFo1aTBqSzNlNjgwVDczUm9qaGtSTjBVV1VqMGlKSndLTmU1ZndPQzE0dElFam16REJRbC1pNE5wS3oxLV94RzgzZEQwckZVeGkzM2NNRE5jcHE5dlotMXA1RWtTRlhVTTJKaDZKbUM1SW53SHBoUC1ZNlZwZzBPQVJScVNibUYwS0U0UkJBTVZTVVZFcDk?oc=5",
+          "date": "Tue, 15 Dec 2026 14:02:47 GMT"
+        },
         {
           "title": "إصابة أب ونجله في انقلاب دراجة نارية أعلى نزلة كوبري جيهان بالمنوفية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kb1F5M3p6MmVSM0ljUGlZanBBMUljY1VDRHNFaFlKZjFlYkt1UER6SkE1NDg4YVRPdzVOVzFLQmxpand4UElnQ2VZcl9tTjVuckgzckhQaDFLUXpmQ2Fr?oc=5",
           "date": "Tue, 15 Dec 2026 13:47:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يستقبل مستشار رئيس الجمهورية للتنمية المحلية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPU3pBTXcyRHlqa1hOM2R2ajFNcUJ0NlZlc1ZTVVJrdnRtbjRTQXJ5b3NoTVI2QXdWUG85SnRrQUVLeE5aeXpKM3FWM1ZRM1BER2o5QkhsVHA4bjY1QS1YaFdkd1ltazVkVmxQVU44NHpaOFhLZnZtaUh6MFpNc3NDTDdrS1N2Q2wteXpjaUhmNHVBM1FwREsyR1JkWEVVV0E5bllnaTdHLUQ4VWNSeDhhTkk5bFdEN183R25Ba2E0V3REazcxUXp5U05Qemp6SU1XQnFFQXZOOFd6R3lBcy1LcW5XNGhGT2tTcDBaazZPM3paV0YzZkRVSUU5aXRKNC1wU0RWanRHcjBXWDZ1Z0pPaHhTS0tVSVpINkVDS3FIS1dFX0xIUTgyc2dIX2VOV0NXbjFLMVhGQU5PM1N3ZXZ6X2kxSDJfT0hBVm1ldWRab1laVnRSbGhqR1RjcFVtQlBteFlKanNOcUlPT3YwZlJtelRkazlaNXpDY0Y2ZlNaQndBclY0bENid1JFd0FWOUJKUW1HVGtzY2Z4VFA2UVNpN20zMDVvYkdNUnVpQnVTUFMwbXo4bzN5bEJKbWlEOUU0Nm5vTzQ0NW9tSXMwYWtrc09aaHJCNVk1TlZrQWFiNFplWmRwbFJYenlPaW5KNm1nRWlZSU4xcURIUHNpdFZ0MUwxcmwtdXNUdXZmZXNCano?oc=5",
-          "date": "Tue, 15 Dec 2026 13:32:00 GMT"
-        },
-        {
-          "title": "«صحة المنوفية» تراجع جاهزية وحدات الرعاية الأولية لاعتماد «المرحلة الثالثة»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcUs3dUMxdnJHTWFXcmNTSXVlRWdVbU9PNThGSXJscW1yRlZ5VFlBMlNvdEpMbVJOTVJOZkdWcnZJdWZFSWViZUc0ZXN3TFg2akpFSE1wdTh0ZGFtRzU3UXFJQVVlMzNvNXY2YkxDX2NDYmdWUzdHc1pESXBWalJDeFdhSlQwT3JLa1hFb3RNOENlRjg0SENsWHJmdlo4cEdnMWZkLWNpTTBzZnNlSGlnYjMwdlFJanRTNDNDcXZhdmN6SzhHX0V4ejJqREZrNEdMd2ZrMVNrQ1htSDJ4YkZQWkI3VGxXemo5VGROc3oxMmdBOWx6eHU0MWxucTMzbnI2WXNJMlVMM3VueEp0dlBBZ0Y2R0RFTFlJcG8xSFljUGRZaUtoYWhLZDVvS252R181dXZGbm5sbEF0QWZKc2IyelFzWXNSUlpMbzlWZEttTWFyWnpJNXVOOXpnV3JaZFdCdHlRSWR4RWJhRmRNYmY3MkhKblZER28?oc=5",
-          "date": "Tue, 15 Dec 2026 13:24:14 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد مشروعات جامعة مدينة السادات الأهلية ويبحث تطوير التعليم الجامعي",
-          "src": "دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKb1I0WmZYQi1RX0pxcGZEdHk2Z0NSUkxnaGxCcFVaVUFHU3pLWC1WcEs5TGRTekVkZ09wZjZTRl9zcHN4cnp0NEtjTVRnV1NnT2c?oc=5",
-          "date": "Tue, 15 Dec 2026 13:09:35 GMT"
-        },
-        {
-          "title": "الموافقة على معادلة درجة البكالوريوس التي تمنحها هندسة المنوفية الأهلية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVkxFVlppQlZnUTBQZlJCczNvV0Q1QWZkbUNCaVFWeHdJbFcyX09FU0lOY0sxZXFDTkx1T01vZTgwcHRwaDRibmRfNkw0Z21PampYN3BKd0hwdmhhTnFSb01TMEhkQTdYZDBTRmE3dExSUExwWXQzV2xqMjZhWFROQlZ5RU9YNDlIMGlQRHEyT0xyUUx4eEJwaXVEQmM4YXRYZ0FEYUpwS1c4cVJoREprUmZLWlJ5Y2IwSlVOTnhPdWRIa1YyQTh0NjQ4dmJCUjZJVS1UNGQ4WFlFa0F5X1BIRlI4XzBuUmkwbkc2NnZ6aTg2NmhyUW1sRmdKRHVqLWlwS3kya1ZybnVuQkFxVjRkMzl3TGFjZlZJMEEzTjZqOGRiTlVLQ0pIWWNXOFlnWkg0ZFFxblRUeWUyOUlYZVlvUy1QSkgxWDNDMHkwWEE4SERXVWVWdlptdDd4TTloTzFQMEFrSVFYODh5XzNwVFB4cHh5T0prUklVeUR4ckh3?oc=5",
-          "date": "Tue, 15 Dec 2026 12:42:11 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتدخل لعلاج طالب بعد استغاثة والده",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSGhZZmhRVEhqejl2Rlp5empwUFczb0NtM09OdkxOZDU4ZWtkUGttU1Z2VlZndGo0SnUyMG8yX2dYTFZPUDl1dTV4aG9HT3NBME5yRExKTFAtcDhL?oc=5",
-          "date": "Tue, 15 Dec 2026 12:13:40 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "4:00 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
