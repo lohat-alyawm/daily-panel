@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -37,6 +37,17 @@ jobs:
           print('gold      ', d['gold'].get('asOf'), len(d['gold']['items']))
           print('news      ', len(d['news'].get('cpa', [])), len(d['news'].get('mn', [])))
           PY
+      - name: Keep the generated data in the repo (also keeps the schedule alive)
+        run: |
+          git config user.name "lohat-alyawm"
+          git config user.email "hvgpor@mail.instinct.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "data refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
