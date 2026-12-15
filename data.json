@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:21:43+02:00",
+  "generatedAt": "2026-12-15T20:03:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "19:15",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "11° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "19:21",
+      "updated": "20:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "19:21",
+      "updated": "20:03",
       "source": "Google News",
       "items": [
         {
@@ -140,6 +140,13 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -164,20 +171,32 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
           "date": "Tue, 15 Dec 2026 11:51:00 GMT"
-        },
-        {
-          "title": "وزير التربية والتعليم ومحافظ الفيوم يواصلان جولتهما التفقدية بزيارة مدرستي مصر الرسمية المتميزة لغات والفيوم الثانوية…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZUJkV19nbXhQb25ZTDBlZm1sak9BdWIzS0swWEE2MTN0bk1ZWmtIU2pGRmkxM2lJc0JzT2QzTHdtTmpkanU4bnU0THZOLUZObDFZbmhvTmFMZWlZdS1vWklDTDMtclpISXY0?oc=5",
-          "date": "Tue, 15 Dec 2026 11:29:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "19:21",
+      "updated": "20:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يعتمد إعادة هيكلة إدارات الديوان العام لتطوير الأداء الحكومي",
+          "src": "دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4NzE1TnRmbG1DZGxrcHRiV21sVWZLVXFoN2VoUFFPdmVjTmgtdU44cEV0OHZvVnp0THpjOXoyVlBubFhDZ2lMbW9uQm9Vd2dCOEE?oc=5",
+          "date": "Tue, 15 Dec 2026 17:59:30 GMT"
+        },
+        {
+          "title": "استحداث إدارة للرصد الميداني.. محافظ المنوفية يعيد هيكلة الديوان العام ويطور منظومة العمل الإداري",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvbGVSSkljbWVPWl9DdTRWLXlBZWhfZHBJcGRwQ1UwbDhlR3Q4Y3RMOUZ3WXRfbnY5SXZlVWcwdjZpQ0ctRXNuSkJUd3FmbmVGMmpz?oc=5",
+          "date": "Tue, 15 Dec 2026 17:56:57 GMT"
+        },
+        {
+          "title": "خروج 8 مصابين من المستشفى في حادث تصادم ميكروباص وربع نقل بالطريق الإقليمي بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3NDRlNzdhaHQ1TUdCalZRa3V4d00zdDZDODVScExvNTVvSFNBT1pKQWtZRHBHeHVSUThPTVAyRWd6RmZ6Q1E?oc=5",
+          "date": "Tue, 15 Dec 2026 17:33:01 GMT"
+        },
         {
           "title": "اعترافات مثيرة فى جريمة الكوم الأخضر.. زوجة تتخلص من صديق زوجها بمياه مسمومة",
           "src": "اليوم السابع",
@@ -195,30 +214,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQVGhacks2eHA3Snp4dEdlaHNfMHFaLUg5NTNhMXJ0ZENIVUZhTkd2OGdsVnFDWGJUSnFsV2FJSVN5Z3IzMVJKNWhqWkxIQnZJZUhROGIwWHE1cjE3QjlDZmRrY2EtRUwwTGJUQVYyeVU0RThCcG5wTzZyd21mX2ZJZlBKVUhzM1N5R0ZMQmcxcUlWYkhrdkRCYzJPcS01YlpCcXU2d3l0dmNHUW80ZkFxWlFiZXdnY0k4YjlLMlhxTFB2LWRsMWRaclBjVzBqNWJvaVBrSGVQZ3NIbmxjcm1ybFNpaWk1TTVZVjdjNHBhYjNNTUZBSks1cHNFOF93S280Z3daOXZkZU9QRlBEUjNtZmNjUURNbVNsMngtSTg5UHNIYjhHOE4zMEljejkzcDJrZFQ0c3VuVXZhZjRMT0JLWi1WeVRjdERLcG9felJId0E1YTlqZ2VtOEF1V2VpSXJXQndneGo1QWg0VFZnNDQzZUZvN2QxSDE5RHlSUmVmdlg1dE5EOElFNnNPQ1dCcXF1am84MVoxb18xZGZxMDhtMmpJWHlSNUg5eFlNZjQxcUdkcjUtY3lqbC1rWXlrTE5KUVdoZnFaU3czbmRpLVZYWlFlT29hN3ZLWnpkbmFwR3BrLXVCX2dwRlFrWWdSb0l0QkJNbXVBWdIB8gNBVV95cUxQZmY1QU9lWDZzR0xTMGtvZEpFaUF4QjhqaVFYbk55WEZOZkVIZGozTVNaYkVCemU5X3pOM3RvbkItaFBpRS1HS25faWtkdEV1UktILURnMms1elJvdWFvQzVNalNKUV96RElSc0NPRHlaOVJ4RVZFcy1kdThXOXA4T09HTWM4dHRndUNhVEF0NGwyb1dmLWltTlIwVDNydTlGT0I5OGY2Ui12bTlTWVFpV0huRzFOVTYyVXBPd2VQeV9WaE02bUVyR2k1ZzVSV2JiX3lxWVBKbUpwQXZyUElzYXdKLWxkTEtGQUNLb2l1WDVVLTg1Ujl1UjVGQUNCV0s5dzQtQTNUbnNPRlBoUHZMSExPNUJyRHlsZFBBTUFGaXloeko5Z0lKREdKdDVmT2FBdVdEdTN6WmlCY25GcXR5VF9rUFVtNk03NFd0YUpWdmpERkludkczNWNVZnpnb3VSSzlGSVN4MDVFTlItZ2tPU0JPZDA3THdpdFNMdnQ3SWNlekZkaEs0VTdkQ0VQTHRBS1MyajIwZ0lLeTVIbDdEUGZMTlgzdXppMk0tcm5CcGRydXd6ZVFVTzNoa3ZaanRBNnZSd2NTaXFnNElxXzBNVDYtMVVuWTFNZ3VmSHM5SW56eHUxUUtLdXktcm41aEhZR1E?oc=5",
           "date": "Tue, 15 Dec 2026 16:58:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ومستشار رئيس الجمهورية يشهدان اجتماع مجلس أمناء جامعة السادات الأهلية",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxPNlRwbU5JNGNDRDJvejNiazJadmdaY3l3elZBVEx5dG9VTUVVaF9OM3lhc3k5djJMekg1dWRRM0hIS3ZxN1BOZDBUclR3Wk4tcy1jZWQ0M2ZueE9jQVYybHNST3pDVEhtWXJYSDhDX3FHWExZcW5zeGVvdUxxTXl0ZjhUYUV0N0pJN3JuajJQUW5HS3hOMHFza08xRzZXTkdKclZXR181ekpqVnRTb082Z1NMcW16SENzdk93WGlIZEFWd05vazl4MTg0S2EyTUVVVnhqZVY4ZzRhY3RjeXZ2SlhTNUxqZGRZLU5obU5LQzM2MlczR3AwblpUUGxaZ3l6VWZzcmU1REE2ZVdMclhPa1pBaDhVUEk5UDBZaEdfczAyZ2N4YU80SGVIcDlmbUUyTkV3Z2xIdnlJdjY0UVdkYVlvX0FRY25JOE1PSjVuNDJGX1hmM3d6Z3dEWFlMWWo3Ny04cE5XMUJ0TTBndHRBc3NaR3ctYTZEYXBzcS1waEszdEpyeV9DOXRoZVN5RGZGVVdZM1IzOU1uOGd1RVZQNTJlY2tzaFByZUpuSjBQc0VFVnlKc3F0VE4zOHhIcHZ1Q0RhcFZIYVVGX3J1eV9zTUlyVGJfMlJsc2hEUUVveUxZNmFZVHJfRGhfNGNsbWpOZzZlRTJSR0p5WUNjc0FWUWczdE5abEtCTkpZYlRlOTRTck9tWks5MVFJYjFGUUxLTTBObnJBTF9sRVYzcndQNzZtMzZhdnV1YUVtdHlkazFQTlNnWXVqU09FLVl1amtlS0pyOGRNVGY5Y1VHdW0wdlNGeUMxa1k2dkJVZ0lMNEVXNTREanExLXN5cHF5bGMtb3J1OTRrS0lsalh1eVJBMnY1UTVMeURmZEJWVm11eS0wUWVuVnV6aGtzOE1wZUk?oc=5",
-          "date": "Tue, 15 Dec 2026 16:41:21 GMT"
-        },
-        {
-          "title": "مطاردة لسيارة محملة بالدقيق المدعم في أشمون بالمنوفية.. والتحفظ على 9 أجولة",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04cXhya0ExRTFZLUlaQ1BRWWtsbkRLQnVhR0N2ZmlLM1U0QjBvQnAwUURleGQtQ1pzamo5YXJTeGdkSjFiWmZkNER3THJGTk5vRTM1S0pjZHNncDQ3QVpZ?oc=5",
-          "date": "Tue, 15 Dec 2026 16:39:00 GMT"
-        },
-        {
-          "title": "إصابة 9 أشخاص في تصادم ميكروباص وسيارة ربع نقل بالطريق الإقليمي بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Cb0xhOGppSG94UzNjTDJnNW5HZ2lEbUNTX2d1QkRaUEk1cG5VVS1RT000MUNNM2ItRUJ6S29JaGpfeExnS3c?oc=5",
-          "date": "Tue, 15 Dec 2026 16:28:20 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "7:00 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
