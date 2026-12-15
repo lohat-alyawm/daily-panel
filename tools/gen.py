@@ -171,11 +171,41 @@ def build_weather():
 
 
 # ---------------- news feeds ----------------
-def build_feed(query, n=6):
+def news_dt(pub):
+    """pubDate (RFC 822, usually GMT) -> datetime in Cairo, or None."""
+    from email.utils import parsedate_to_datetime
+    try:
+        d = parsedate_to_datetime(pub or "")
+        if d is None:
+            return None
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.astimezone(CAIRO)
+    except Exception:
+        return None
+
+
+def news_strip(items):
+    """drop the internal datetime key before writing json"""
+    return [{k: v for k, v in it.items() if k != "_dt"} for it in items]
+
+
+def news_meta(items, source):
+    """asOf = the newest item's own date; updated = when we fetched."""
+    dts = [it["_dt"] for it in items if it.get("_dt")]
+    newest = max(dts) if dts else None
+    return {"asOf": newest.strftime("%Y-%m-%d") if newest else None,
+            "updated": datetime.now(CAIRO).strftime("%H:%M"),
+            "source": source,
+            "items": news_strip(items)}
+
+
+def build_feed(query, n=6, source="Google News"):
+    """Google News RSS gives relevance order, not newest first — so sort by pubDate."""
     url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=ar&gl=EG&ceid=EG:ar"
     root = ET.fromstring(fetch(url))
     items = []
-    for it in list(root.iter("item"))[:n]:
+    for it in root.iter("item"):
         title = it.findtext("title") or ""
         src = it.findtext("source") or ""
         for sep in (" - ", " | "):
@@ -184,26 +214,33 @@ def build_feed(query, n=6):
         title = re.sub(r"\s+", " ", title).strip()
         if len(title) > 120:                      # some feeds put the whole article in the title
             title = title[:117].rstrip() + "…"
+        dt = news_dt(it.findtext("pubDate"))
+        if dt is None:                            # undated item: cannot be sorted honestly
+            continue
         items.append({"title": title, "src": src, "url": it.findtext("link") or "",
-                      "date": it.findtext("pubDate") or ""})
-    return {"asOf": None, "source": "Google News", "items": items}
-
+                      "date": it.findtext("pubDate") or "", "_dt": dt})
+    items.sort(key=lambda it: it["_dt"], reverse=True)   # newest first
+    return news_meta(items[:n], source)
 
 
 # ---------------- education ----------------
 def build_education():
-    """Bakalorya headlines first, then general education news; no duplicates."""
-    bak = build_feed('"البكالوريا المصرية"', 5)["items"]
-    bak.sort(key=lambda it: 0 if "البكالوريا" in it["title"] else 1)
-    edu = build_feed('"التعليم" مصر', 4)["items"]
-    seen, items = set(), []
-    for it in bak + edu:
-        k = re.sub(r"\s+", " ", it["title"])[:48]
-        if k in seen:
-            continue
-        seen.add(k)
-        items.append(it)
-    return {"asOf": None, "source": "Google News · البكالوريا الأول", "items": items[:6]}
+    """Education news newest first; Bakalorya items are tagged so they stay recognisable."""
+    merged, seen = [], set()
+    for query, tag, n in (('"البكالوريا المصرية"', "بكالوريا", 8), ('"التعليم" مصر', "", 6)):
+        feed = build_feed(query, n)
+        for it in feed["items"]:
+            k = re.sub(r"\s+", " ", it["title"])[:48]
+            if k in seen:
+                continue
+            seen.add(k)
+            it = dict(it)
+            if tag and "البكالوريا" in it["title"]:
+                it["tag"] = tag
+            it["_dt"] = news_dt(it.get("date"))
+            merged.append(it)
+    merged.sort(key=lambda it: it["_dt"] or datetime(1970, 1, 1, tzinfo=CAIRO), reverse=True)
+    return news_meta(merged[:6], "Google News")
 
 
 # ---------------- gold ----------------

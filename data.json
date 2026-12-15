@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:34:43+02:00",
+  "generatedAt": "2026-12-15T15:45:21+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -75,7 +75,7 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "15:30",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -94,68 +94,70 @@
       ]
     },
     "cpa": {
-      "asOf": null,
+      "asOf": "2026-12-15",
+      "updated": "15:45",
       "source": "Google News",
       "items": [
         {
-          "title": "متحدث حماية المستهلك: مناقشات لإلزام المصنعين بتدوين سعر البيع النهائي على المنتجات",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMivAVBVV95cUxNREMzZ3NBbjllLXY1ZFg4dm9zc240QklMSlpJdlBqLU0wTllpVURYYWdfZUhyV3B6bkFGQVdwSkJjcHR6ajJCZy0xNmcwV2tnZWIxWXNuMTJUMERFS1poQXBvWGdkLWJ0UFNMeGt6MHdKV3p4MVdhY3pSNXdwQ19mb1diZHFsb0ZuRWlsb3FfUHh0c3Q0YVlOSHl1dDVUdXd4Q0Zybk1yRnFrd1RTZjlfeDZSZWl1bTYxQ20tb1JvYzlGLUFnSTBLdGQzVEF6d3dmYi1yZ082SHhRdkExc2l6WURBcmxyUHRZUDBaZnN5Zm9FZTVWVnQtY3ZZTC1XVGlnTW1aYUNLRzllVGhJUV84eFFFZURtRDh0aERIcWU4dzRLdjRXV2hQOVNVRDBJY3BqNlJIRmNVSXpkR2VVLS0yd0ZJNGhoVmt1NUIyMjFwci00ODUwX3Z2b0hrZWtEb2J6WmR6OUFBa3hFVmxoQ1VuYU9SVERTMWFhUFA5cGhnNmZTNk1UQ1BYN0lfcjhwdXc1OGZKMmZ0bWZqbHEwTGpBR1Z6Z2tjajc4UnNmUVM1Qi1MQ2JicE5lVjNqWHNidm5OYUo3RE9WMFpSY1lSRkJLTmdtN1ZxMVNXemVTcUxhQUJhNWo3MmtXb3hTOUsyczRHVlU0eG5janUzbDd0LWdnOHFTQWJjQ2c3QzRtSElUT3M3RFE3NlBvekU3dk0ybDRsWWpCLTZIRDFLUkM5NS1CYV9oQ0lwV2t1UEtkeDlMUHlRRmszd3NDeHZyRFJFalJwemR6ZDdLVkhsMkpiaGpheTdxY2pETTRrOEdXYUNpdnBFbkdjVGl1cmo5c3JDN18tTkNteW9yTkVhRWpkZzJDRWM3UFZDb1JEWVdFODdvM3pjcnZlQURZdlRGZUx2M1FYR1VjUnl1WjRMYVdm0gHCBUFVX3lxTE1kLWQwOGlCTnFZVWZtd056Um9DUzJYalBtSFBaQ1J6eFljVnV1Ylc0Z0o1ZnJuQUdpcW1WXzZGVWFONTFlYXFNN1Njck9YR19rbjFFS2VJRU9tdWlpeWZvUUxNaHIybDFwaHNscS1tVUVJSVZ1R0F0NXRmU0pUQVp5a1pvX1A0NWE2U3dEbWNicFpHZl9YSDhtdzRTdUpLZ0lLRngxRlo0M2djSUItOXJQaThxaTdIUlliNGNOS2V2WlM4c2VVQ2dWUElBek9UVDR1N3BuNV9temFyT3ZqYjFjUTRBWHl3S1M2dnVFVkh2Yjk2RVVaaW9oNUh1U0xqb0MycmhCNHEzY1plWUxMMDN3Ykx5Z3JtZy1tODIyZDRNRVVHWURMcFYyTktyOGxwT2RwcC1zZkZYelhIb1lUMUFZODR0VWpTLUxZQmxzM1I1Zmt1UjZvRnp0WEgwVDdJaXRJNHpNZEN2X3dQOFVhN3VMc1IxaF9yVHFlWllJUXlkYVNmb1QyeEMwUVdFSzFsNTJOOGlHRGg2TERCX2FEbzZVQ0Iyc0VvOEtSZl9iYnhDXzhPS2M0cFAtUmNNYlExa1k2dmVNS0RQaTJ6SWVQLXM5RVY2UVctQnUwX0FZQ0lYbTVfX3lUZEhmeWllaGNhQ2dYczl4cFl0TU5zRzZYbkR2STZzVll6ZjM1RW9Rd25PXzRTd18tUkRDMDRoeDB3ZTNqaGJLYlozS2hlWk84SjhOU2ItazNyQUJLOHE5dWZvWTFmWkotSTJ5dXBJWnhvMEp2RUhxWUdDSHdhVFhRdmtZaHdpOFRtaHRoa2ZXaDFUcGhHdGlGQXNFemdyQVdManF5UnZLVnlueE1RUHJEU3JVTmxyQ205YnZGOW56RXMwUmtDWm9lQVYzSTloNjBDMndvMFVla3hnVTljXzlxSzdwR0E?oc=5",
-          "date": "Mon, 14 Dec 2026 20:22:00 GMT"
+          "title": "«سيرا» تستعرض نموذجا يرصد مشكلات الكهرباء ويعالجها نيابة عن المستهلك",
+          "src": "جريدة الرياض",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Pb1RhMlg4M29SbjQ0amlfeG5haGtMeXZRMWw1enlxN0dYVFF4WklRMmRucTBzbFBTLVVQX1BrdHNCZ05KY1hr?oc=5",
+          "date": "Tue, 15 Dec 2026 13:08:13 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» تسترجع 5 آلاف ريال لمستهلك بظفار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOR2g4ckpfdHdwb2p2ek9EczBiNmRvMDhSajFGb1FZczBYX3JpOTJuel9TaDZMamd0NHdvU0F1RU5EOWI1bERjeHJHSTlQcmhYeThkTk5JdkNVRTYtTnhRMVk4Q25HNzNHZWNia1ZNZVROczVyc3FHQVZBYWItd2JudkpocW16cVhJLUlVVExYRXNrV0V2ZEVUS0txbzU2RzN4VlhCNGllaXdPZHQ4bU00aWFlTTk5dmNRd1VnWDVITXNnOFpiYVBMUzBwQ2ppbGd4WWlWTE0wYlM3Rml4S1ZPYUU3eG5KVzd6LXhFcWdRdE9ILWFySkJoNXhydzZQNG80dTRuVFNwbnJ1SEcyZ25FOGRUaXhWejBIb2NtdVpjdGYtUU1rR2RWcWViLWNGa3kwSlJvQld2X1hkTWM1cjdjQUo1dDZVWkwtMWlIVWFMSUJMNGNfOHZuZ2wzaEgwS0pYcUF5NDJiM0JpeVZwRkRLVXpDQW02Y1lRUVZMeVdzS09CUVplV1E?oc=5",
+          "date": "Tue, 15 Dec 2026 12:35:05 GMT"
+        },
+        {
+          "title": "حماية المستهلك: ضبط 56 طن تمر وملوخية وبامية مجهولة المصدر قبل طرحها بأسواق دمنهور",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41VFQzbEJweVUybVFocE5Jc05UY0RLQXNleWV3aExadkJxcWxaZWxhbHllTmhwWU1USTBzcXhlV05UQTU0bUF4NmwwQzdXcU5yMExlUQ?oc=5",
+          "date": "Tue, 15 Dec 2026 11:29:00 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» تستدعي 21 دراجة هوندا لخلل في المقود - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
+          "date": "Tue, 15 Dec 2026 11:26:15 GMT"
+        },
+        {
+          "title": "حملات رقابية للتموين لضبط الأسعار ومنع الاحتكار فى الأسواق",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPejV5TzRiRXpMc2Z2YkhNWEpzREh2SE1CZHlFRmFqMXRTb2lFeVkzUGRYbDJwTkdqeDB1UzdCWndzWlRlVHpFS3MyNU9XNDdFRnVDN3hQY0Z6Q1BjQ19HNXBfaWlSTUJzdUFNMThmLURTVW55WDdJMzBOalA1dVA1Ullmak4xSFVmelVlWEkwdjJjU0JiTjF2cm02TFRVUVllNlNCSFhlUzhJY01DdFZMaFZVWHZBUUl2U2k0YjBaX2FzSUxBZDh4YVFyQzJRSEM5TjdET3Q1R2NvNHFzTThTeDFnaE9ncjVkbllSdUdQTWtRbzFBaEJnVTcydENxbDhmM2R4Yi1SRm0weG1rbHFZSFVvMnJMQlEzOGItaEdoUUNoMXlneVExY1ZHZXJYTVFSLW1PWml5T0NYd3NNZjJidXVvdmFZLWRtMWMwRjVGQ3ZUcmtjRGptV1FiX1JfbndTNWY3d3lRMzFRRXVwQkJlb3YwdjgwOEhtR3BMN1d2VTVGSnlpVG0xQWpJRk9tcU5Pb3FrUk1QQ3Y2bWtrYmc5TlJNaGNtaGV2eW5CbVlDSEhLVDAydjM2dzd4SkMxd3NQRXBYUU9VdmJzWFZBcncxbHJlNWM3MGEzMHZhSXVrODViWXVsekdHTDdxbG1vU2lzMDIzTV93?oc=5",
+          "date": "Tue, 15 Dec 2026 09:38:00 GMT"
         },
         {
           "title": "اقتصادية النواب تبحث تقليص زمن شكاوى حماية المستهلك إلى 5 أيام وتطالب بخطة للتحديث",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVGxCY2RBTTZ3bE0xTU1Wdlo4N2thTUdSamxFRjF3Rm1CejEyZ0UtOHBYcG1pZVZfQmJOMHJpVlh4a3FZd25rUC1vQ1luUEhUOU9ydzhTeWJCUnd0NmVXN1FiSG9POGxSbW5jbkprWTkzbllCTFVkY2IxVWpKZVcyY0xKWVMwOV93dVVrNXlBN1YwVU5EanRwUTNPSzRKcE56STVLOURFWGdkTE5hX091UXJGMXdyNUx4X0tYUmhHeDlBOVRHTXV6MVFQUWtlaHR4UU9GOUhHbjhmckFOS3lpUjU0Q19tMDYxYjBEZ0k0UFV1UmdsT1E4d0xiUlhGb0wwSkVSc1RNMzByTlhsS3dTZG0zS1huMkhtTmdqTnB3clFVVFdEUHVpMXFWWWNFM1dja0ZGZUkxanF6bTdPa1VNbnk2aXBqUzZRUG9DNGRSZ3liNzMzbzQ2a0hvay1LdlljUURaSk50dC10YnNHRHc?oc=5",
           "date": "Tue, 15 Dec 2026 09:16:15 GMT"
-        },
-        {
-          "title": "عقوبة تصل إلى 5 سنوات حبس و3 ملايين جنيه غرامة.. أرقام الإبلاغ عن احتكار أسطوانات البوتاجاز",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kd0pGbC1FMDY2ZG1MSHYyaDFQUW1RMnJUdkthLTlaaHlGTjRHdVExMXFjdmdWV0NOR0ZfVHBGMWI4RTRDU3E0OXhKZ2FvX29hRDVEenhPQ1lCUF9m?oc=5",
-          "date": "Tue, 15 Dec 2026 08:07:59 GMT"
-        },
-        {
-          "title": "جهاز حماية المستهلك يضبط مصنعًا لمنتجات الحلوى غير مرخص بطنطا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcFU0T1JFclVwS0pES0dfSHRyTXFQQTdva3N1UkZrS0NSOE5MdWJyUlZxdW9CT1hQUUY0RTl1MXB3NDJFVWtpdHpnX3JZNlVZaUhCYmx0REdpLUtUMWdzTE5XMXlNdTNEaHctRlpYalA4dHFHRXRvaDJfMW80eXB0R2FDVU43WHhuc3VRMzk1TUhLUVhuZU9ZNW5sc0FzcEk5Tkl0ekFscXV0cjQxUkpxc2R1MjdIWHdVdjZ4ci1qTnNLdHY1YVRVdlRCZkxjODZCQXZ6eWRjLXR0NEFBVEtUclpOMmhHSVFiX3BRVWtZdndmbXcyOWdnSUxWLTRWemtiTDBmb19tdF9peVItcUVTYko0LS0wZDlKcnF6aldIbWFQZGtPQjlxWE5PTWhnc0d5TF9FU05OajhWeGVMYjk4QzUyR3NOMHpzTEtaazJHVG8tTW82TUtTd2ljZlprQzB1MjE3QTc0QkxreFZoc29fVUl5Y1lYUDBma21qY0k3LXV4ZWxDVnN2bHJuTDlDTVFmSkVGZGs0M3lKS25WSUZiMVhldE1KRnREMGRxblE3UERTQ3FpSTA2M2plWVRHX2Z4SmFPMXQzQTQteHI2QVd5S2xLLWd4Z1BkS1oyR3A3anU0ZmFFcW5VTFZDVUFtZjgwY0MwM0l5UVdnUTBuZk9sSktUelpTUkXSAYIEQVVfeXFMUGlNc01sYVQ1UjFPbFlhdUpjRlF6LWdrTW9oQjhJRTJaMW9SaXRpMDc5aUdRV0lhUlVCTncyRWRCQVJxWnpzdGV6bTlvQll0M29NOUVrckhkT0hKdEcwOVc5ZVpSR2hndkFqemFWUnNOdC1xak1hZnd5d2tPc1l2NUh4TmZrU3dQbDlkaVRjcUt4ck5sQU81RkNVTDVNZ1dHbDlTT3dlQjJ2T004cGo4dEtVbEh1bC1aZWdkQ3ZPclJSTVh4cHhnM2hwTmRHQU9zNDZvMzJHeUhTaEZodFJEd1NIYjNDNXQ5azBHYzR4QjhBby1vdk1TZmV1YkgzZEx3TkhOd3g5U2ZYWDJGYjdObUk0SDl6NFJUUlhfUEE1OTF6NnA3TXdzemVybmJBRERaZVA1bkp3SlYxSzNmdTJ1akI2WXl6QWdTNDh4dmlXS0ctQkNuN0NSWlJYODlfYUhWRVhxWlBpMnZCUW9OMjJveVZPLVZEN0FiZm5uSVQzaG5WOE9Lb2xiQWVDV08zUU1HVU9KbW9GdmhNM0d3Rlo4NmpSc1FnRGZLZmJBckxiM2UxNjluZzdQdTIxbE0tbTFYMk5zZm11UnZ5cWtiWjJFaDhiaU5mU0lVMVpRc2pVLXRSMUZMYnpJWEVuTEVTMng3enpaRkhBX1Q2aU91ejFPYXZoZw?oc=5",
-          "date": "Mon, 14 Dec 2026 14:44:00 GMT"
-        },
-        {
-          "title": "ضبط 10 آلاف قطعة حلوى مشبك داخل مصنع غير مرخص في طنطا",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNaThtOG5ZVFllU1lwRE02VUg1YUstd2lPN3VINDJXZ3pVa21URVdoSzRvNmNRM3N2QVp4QTlXRXIyV19ma1JlNFUxM3hCeXJZVktKR3J2clFjbTNtSXpocUdwWVhWeVQwVWo5bG9HMmdQUzlMeFl6Y1ZQa1lmVm9jZnF2QlJYdUNXSzhQNnhHNmF5ZDJ5OVNxalJQMVJtaEp5S2xKRng3UnRpdHNyVDBKNUpmMkVudzBBWHQ2c1A5NE9ka1ZhcFJ6RDdveThxRHBKekVkaEdaYm8xQ0hHZFhmNzBDVTk4Y19uSGI1bDRGQWJ0VkxoYklJSlJkX0VtcTY4RHNNY0xCSHBKN1NaZ1RnbEhKb0R2SlFvTENUM2hRREJWY0dXZm5vSjd2dDhUdUZhbkJ5TmI3UEotLUF0dDc3NlZjRjRMRXA2anNDcVRQTDZWX0F4YzlTcENUNFo0OUFIQzZBbWR4NVlEVFpKSGgtVjdhSXNDTEUxVkFnZjljTFB6QnV6bUItcjB1YVkxVjhiMS1reFA1aW5YZWxPUWFtajhReGV1S01hNUtKRkpVSDFZaERvZ0o3VkRDb1NSbS15U1h1dm9nSDTSAc4DQVVfeXFMUDJqYXRBa0Q2cC13UEpjWU5xQTd3elR1dXBzWDlPVjZuT0w4TFJTT2dTcjZyYnFrTFZ0LTlBN04zempjdi1Eek5mTnQ3THYxeVdwZ2o5TXJqdlUwSW02MW1DbDhHNWpFMEdJRXZINFViWE13SEZVUmlGX193N3MzczBuX25xUVEwTE53QjJtbEVyMmRSQjVydkd6NzVYU1VRQkNncDlCdmJ4bV9HTkxnUVN1OTBKc0hvTFdQLTVYU25XNUlqNVBYOGwtZVhrQmJYdmtNOWlyRk05Wktxc1NnNnJWWFBhemx5cGFxenZ2Ulc3Ri1ONjBHZnhOalBiRFBCd1JOenkyT3RwWDl0Tmd2OUw4RmxoQ04wSUg5c2VveklyVkx0eW5xazZwdlZiaFlYbHdIZTRMbEw3REhpWmdzTFVOZFNXYjl2cFNETnVybWsteU9HcHZXVlUtWW5aTWxPd0xSUklMZnIwZFFoczdadU83QzRkRjZjUl8tcFI1R05aQ2lteF9mNWNiX1BUUmZwcEhrRzJUUnoySlFjcGtURlIzS3ItQy1hTnFRdTBYajlUN1p1VTFCb2NWNXJqdHlNTVBoOEctdlY0RVV5V21R?oc=5",
-          "date": "Mon, 14 Dec 2026 14:20:13 GMT"
-        },
-        {
-          "title": "ضبط مصنع حلوى غير مرخص بطنطا والتحفظ على 10 آلاف قطعة مشبك",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92ZV81U1h2T0JfNVhvaVZhUEJrZGV5bEdpNnh1MkdGVTREYWN4amhlY0Q4dHU3cG9vMFYyZmFIbTNFM1lMMEtn?oc=5",
-          "date": "Mon, 14 Dec 2026 14:33:00 GMT"
         }
       ]
     },
     "education": {
-      "asOf": null,
-      "source": "Google News · البكالوريا الأول",
+      "asOf": "2026-12-15",
+      "updated": "15:45",
+      "source": "Google News · البكالوريا معلّمة",
       "items": [
         {
-          "title": "التعليم تستعد لطرح النماذج الاسترشادية لطلاب شهادة البكالوريا المصرية",
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+        },
+        {
+          "title": "النائبة مروة حسان: تعديلات قانون التعليم خطوة لإنصاف المعلم ودعم قدراته المهنية",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQ0Z6eTEwRVNTVkdnR3A5anhpMkc3RGlzSjh4VWI4T21SY0dEbGdGQkJ6TmotRWlqUlB3Y0RmcDFTTWlWT0tOaXUzdTI5Uk02S005RjZmeGdVbGNwSUMycHN5MTJka3RSMGFydXdYVV95aUZKQzRDQUJqZ1V0RDZ0NW9sWWEzTU82MVNCaG5NR1B6MXBJbzlJcHVLMDJoTkNkV2R4MVF0SHpJbHVZM3B5VmtPQi1UTkNLd1dhamRreDE2NWVxWGVfZDVPUllTc29fajVWYXNWRmhKWjNIN3loSlR4QVBLWlBLY3hzc3hmMjI2VzRXWi04ZnE5em5XUmdyT05sV3lxejdISkdhYV9HTTlsaUVTNUFMZEtaZFUyV1A0ZU1SMFlST0NReVVuQ2p2YUMtM2E3N0NONkV3OERrcw?oc=5",
+          "date": "Tue, 15 Dec 2026 11:55:58 GMT"
+        },
+        {
+          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxQMUE4UGtMRHJrNW5wVXFLbjR6UGJ6bjVWdmh1MVVSajBNUHlkOEJyWnprN2d6OENIXzVBeE5FRU1DQzJaZmFPcTlLOFFsNXpoOENIMDlwRnZXR0gyX2NzYW5FSXdva3Z6VU1waDdLU3RacU1DWHJ6THRJSTJOOG5yVlZsaUZFbDZoSV9mcm03QTRIU210bUVVaFRmaC1CRzI1bmg4Q0hvM0NudkdLWnMtY3ZYU285SWE1eTM0bjlVYU9JbHIxTmhaZlRkaER3bFZmMzlrVE5hYlZ4SVZMNDM5cnZZSmFNV0V4SDNXNUJRV2ptdGVCTXB1R1Btemt3dlBSWWhjaEw1WGVfZ09ua1pLZlBkQzdpNWtXUXRxUVZXcWhXcUg1WTNPSW5zcTA5aHE4NFR1QUh5TlhvQld6OVpnNDBmRkhOTWRkd0tENFo0bHRkLVpSek5jUTlSSE1wZUlaTk5PQVU1UlJ0Zjg1RjFSNXhxb2xXZjhKQ1BGamhYcjVJaVI4Yk5kaXBIaU5sVTJrWlBYcGp4RjhzeGlRZUhTSGxFVTJqSFBmalQ2WDdscHdiNjNhcGZuRHhxNXhkTUhzRTljUnlESlVxVWU0UW51bGt6VS1JNlB5WHBSQkIzbC10ZEw2cFpCbUZXQkNkUlNhX3d0M1c5UEFGZ3VUQlRhT3ZHdUNVaTMzZjFoUEFjU09QV1FDWUE0SWlEbWhXLW1zR1QtXzdqWV9NaUdIaDhkUXVaSU9BTVhEdGN3UGItdTJjR2lwNFVDcVNTa1Jpd9IByARBVV95cUxNeGp0dHVPT21TQkVyRmtXeDE4ZjE1VGcxRVB2by1SV3AyR1BZajNYS09YXzNuX3FjQXVrcnBmMFVpcFE0VjZqYWY5VUlxeVhGTnZqS1J3UnRvb0tnSmxQeWNfclRrTEZCcm5PdGJ0ZkdXWW9nODZQdXg4ajBJR0d6VDdDQ0NVcEJRZW1aYW13eDNBOVM0aVA5VFBQVnpWbUdtTzNVVDAxVkdEUXBNVGxVdDRjdlJRUzV0c0NVSHQ2cmcta2dibTRFNGtwclB4czI2d0RRbnJpUy1rQk12RTJfUXlyWmtZUGR6akFlWVg0cnhDVXhEdTRMT1BJc1E2QWs3ZVdEY01xcGhCbXBDUW1SYWhZY1VwOXUwZndxNDBZN09vNUNjTlFhMHhETWFCZV9hVUxJNTlhX1ZoXzZIWEc1Z1Z5bkdIcGVnTlJFY1dLN05qYW5QRWUwZl9KUnVYWFZjazA4cXd5akVJaWJXY3NYajZQOGI3eld6czAxMEFUeTFzb3o3OURWd3hNeWdBQUpqb2R1NjViRGpyekpHcklkSW9tM1FmZ2FTZzNVaWlmRUdfS2N1ck9Uek5ZRDRUdjZndk5lM1lWY3M1ZmVBdVIxZ1hHWV8yTGRlTk50b1oyQkUwUHV4c2RTUmhPU3o5dExQVDUyTGg1elJwQS1BWlY0VXNjY3lKT25MOVVRdnREU2wySWRJZFhqY0xiUTNQQkMwRzJOVUMzaGp6ZTBuMmtfd0ZDeTBYLTlNaW9qOXIteHNIaHcxZ0czaQ?oc=5",
-          "date": "Mon, 14 Dec 2026 05:00:00 GMT"
-        },
-        {
-          "title": "التعليم: تجهيز النماذج الاسترشادية الخاصة بامتحانات البكالوريا المصرية استعدادا لإتاحتها للطلاب",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9faDBHVHdRTnQyMjRWR1ZrVHVrY201WTU3OGZObUMzalU5NDlOcHRlanduQTk5amtQZ3J1VVl1aEdmNGhjaDdJ?oc=5",
-          "date": "Mon, 14 Dec 2026 09:26:00 GMT"
-        },
-        {
-          "title": "أبحاث البكالوريا.. مشروع بحثي لكل مادة و10 أسئلة يختار منها الطلاب «تفاصيل»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRGQtc2hIbzVORElPYU13Zld3Ulg3MU5TdW0zM19MMGlITGFGQWpndlNOcmxNclpxOVpVZGNTT29XaHJaUHlVazJ5akI1QnFTTHBXbDE0ZEg5S0tOU05Z?oc=5",
-          "date": "Sat, 12 Dec 2026 20:20:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
+          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
         },
         {
           "title": "وزير التربية والتعليم ومحافظ الفيوم يواصلان جولتهما التفقدية بزيارة مدرستي مصر الرسمية المتميزة لغات والفيوم الثانوية…",
@@ -164,40 +166,47 @@
           "date": "Tue, 15 Dec 2026 11:29:50 GMT"
         },
         {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+          "title": "وزير التعليم يطلق مسابقة لاختيار فريق مصر للأولمبياد الدولي للرياضيات 2027",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bkVWZURVTlFEY3RJMFZsVDZKM3Rrb3liTTFRc3RNMklmTWo3TkRFS29PRzZmblJEWWJTbmdON3RLbTE4a19rNGs3YjZucGQxM0dv?oc=5",
+          "date": "Tue, 15 Dec 2026 09:46:50 GMT"
         },
         {
-          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
-          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
+          "title": "«التعليم العالي» و«التخطيط» توحدان الجهود لبناء اقتصاد المعرفة وتحويل مصر إلى مركز إقليمي للابتكار",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14N2RXX2c4aDk3OHFmLUxYV1diQXJKajQxeDVYVWFmWEwwMF9DN282UDV0WVlyMzdKdVNqZFhJS1JyaHdWTWhmU0hJLUxxVzhXRDFN?oc=5",
+          "date": "Tue, 15 Dec 2026 08:47:26 GMT"
         }
       ]
     },
     "mn": {
-      "asOf": null,
+      "asOf": "2026-12-15",
+      "updated": "15:45",
       "source": "Google News",
       "items": [
         {
-          "title": "«إجراءات رادعة للمخالفين».. محافظ المنوفية يتابع إزالة التعديات على الأراضي الزراعية وأملاك الدولة",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVWWlJWFlHRktoNU05cnJvUWpxVnd6cWNoZVhHS1pOVmhrWnhUdWYwam5zR0hqMFRlVVc1ZUFtMGNGQmczQXNVR2Zndjhnd3BPeExTVFlDR2xqb01nbXg0?oc=5",
-          "date": "Mon, 14 Dec 2026 14:57:00 GMT"
+          "title": "محافظ المنوفية يستقبل مستشار رئيس الجمهورية للتنمية المحلية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPU3pBTXcyRHlqa1hOM2R2ajFNcUJ0NlZlc1ZTVVJrdnRtbjRTQXJ5b3NoTVI2QXdWUG85SnRrQUVLeE5aeXpKM3FWM1ZRM1BER2o5QkhsVHA4bjY1QS1YaFdkd1ltazVkVmxQVU44NHpaOFhLZnZtaUh6MFpNc3NDTDdrS1N2Q2wteXpjaUhmNHVBM1FwREsyR1JkWEVVV0E5bllnaTdHLUQ4VWNSeDhhTkk5bFdEN183R25Ba2E0V3REazcxUXp5U05Qemp6SU1XQnFFQXZOOFd6R3lBcy1LcW5XNGhGT2tTcDBaazZPM3paV0YzZkRVSUU5aXRKNC1wU0RWanRHcjBXWDZ1Z0pPaHhTS0tVSVpINkVDS3FIS1dFX0xIUTgyc2dIX2VOV0NXbjFLMVhGQU5PM1N3ZXZ6X2kxSDJfT0hBVm1ldWRab1laVnRSbGhqR1RjcFVtQlBteFlKanNOcUlPT3YwZlJtelRkazlaNXpDY0Y2ZlNaQndBclY0bENid1JFd0FWOUJKUW1HVGtzY2Z4VFA2UVNpN20zMDVvYkdNUnVpQnVTUFMwbXo4bzN5bEJKbWlEOUU0Nm5vTzQ0NW9tSXMwYWtrc09aaHJCNVk1TlZrQWFiNFplWmRwbFJYenlPaW5KNm1nRWlZSU4xcURIUHNpdFZ0MUwxcmwtdXNUdXZmZXNCano?oc=5",
+          "date": "Tue, 15 Dec 2026 13:32:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتابع جهود التعامل الفوري مع التعديات على الأراضي الزراعية",
+          "title": "«صحة المنوفية» تراجع جاهزية وحدات الرعاية الأولية لاعتماد «المرحلة الثالثة»",
           "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPQUhOMThaa1Z3RjdrdUt2XzR6dHRCYjg2MWd1ZGNfczdGdldjUnpGTVJONmZ5Q2F5c21Tc0lJZjBuXzdQSVBvdVFzQ21kNmNueUloYlhEQTE4Tzg5amIzY01QdTE2SU9HelBpTjFnOHVmUUFvZ05iRFoxUG1fV19IUEMyLW81d0g3MzdKTVhEME1VelltN0pXZEM3S3ZXZEZ5WVkyZHVLZnlZLS1aeUVmOFNybGN4RWJMWnN6RjloWGJXbV8tbm5wa2xTV2tSVzM4Y1pGNmRQUGprMi1DUmNzT2hkczNkZUZaMTZzdXVQNEFveXZHQzNuRnRuZ3BPZ1VmeW1kNkJ1cUFpMTZCQzA1WjNhMFEyUGNGMzFTaFBYem5jZnF3UzFadWsxY0VZNFpSOXUwTzByS0pONjh5Zk8wcGQ2Zl9fdTdDMjRNc3kyYWRlcFdmTEFmYTBUM19NLW94TnRTeWlJMGw1cC12OVdvTHpsa0liNTBZWHRId19n?oc=5",
-          "date": "Mon, 14 Dec 2026 13:19:29 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcUs3dUMxdnJHTWFXcmNTSXVlRWdVbU9PNThGSXJscW1yRlZ5VFlBMlNvdEpMbVJOTVJOZkdWcnZJdWZFSWViZUc0ZXN3TFg2akpFSE1wdTh0ZGFtRzU3UXFJQVVlMzNvNXY2YkxDX2NDYmdWUzdHc1pESXBWalJDeFdhSlQwT3JLa1hFb3RNOENlRjg0SENsWHJmdlo4cEdnMWZkLWNpTTBzZnNlSGlnYjMwdlFJanRTNDNDcXZhdmN6SzhHX0V4ejJqREZrNEdMd2ZrMVNrQ1htSDJ4YkZQWkI3VGxXemo5VGROc3oxMmdBOWx6eHU0MWxucTMzbnI2WXNJMlVMM3VueEp0dlBBZ0Y2R0RFTFlJcG8xSFljUGRZaUtoYWhLZDVvS252R181dXZGbm5sbEF0QWZKc2IyelFzWXNSUlpMbzlWZEttTWFyWnpJNXVOOXpnV3JaZFdCdHlRSWR4RWJhRmRNYmY3MkhKblZER28?oc=5",
+          "date": "Tue, 15 Dec 2026 13:24:14 GMT"
         },
         {
-          "title": "إزالة تعديات ومتغيرات مكانية في السادات ومنوف وبركة السبع والباجور بالمنوفية | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mcWZCaXFHXzJEVWU4SjlRQkpyWThHZ1NuWVkwbXBWQks2VVQ0dTZ4bndpT1BJVWR3RUlRaHc3UTUxX2c3MlBmd28xcTQzTFFGM1RKU29R?oc=5",
-          "date": "Mon, 14 Dec 2026 13:19:00 GMT"
+          "title": "الموافقة على معادلة درجة البكالوريوس التي تمنحها هندسة المنوفية الأهلية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVkxFVlppQlZnUTBQZlJCczNvV0Q1QWZkbUNCaVFWeHdJbFcyX09FU0lOY0sxZXFDTkx1T01vZTgwcHRwaDRibmRfNkw0Z21PampYN3BKd0hwdmhhTnFSb01TMEhkQTdYZDBTRmE3dExSUExwWXQzV2xqMjZhWFROQlZ5RU9YNDlIMGlQRHEyT0xyUUx4eEJwaXVEQmM4YXRYZ0FEYUpwS1c4cVJoREprUmZLWlJ5Y2IwSlVOTnhPdWRIa1YyQTh0NjQ4dmJCUjZJVS1UNGQ4WFlFa0F5X1BIRlI4XzBuUmkwbkc2NnZ6aTg2NmhyUW1sRmdKRHVqLWlwS3kya1ZybnVuQkFxVjRkMzl3TGFjZlZJMEEzTjZqOGRiTlVLQ0pIWWNXOFlnWkg0ZFFxblRUeWUyOUlYZVlvUy1QSkgxWDNDMHkwWEE4SERXVWVWdlptdDd4TTloTzFQMEFrSVFYODh5XzNwVFB4cHh5T0prUklVeUR4ckh3?oc=5",
+          "date": "Tue, 15 Dec 2026 12:42:11 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتدخل لعلاج طالب بعد استغاثة والده",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSGhZZmhRVEhqejl2Rlp5empwUFczb0NtM09OdkxOZDU4ZWtkUGttU1Z2VlZndGo0SnUyMG8yX2dYTFZPUDl1dTV4aG9HT3NBME5yRExKTFAtcDhL?oc=5",
+          "date": "Tue, 15 Dec 2026 12:13:40 GMT"
         },
         {
           "title": "طالبتان من المنوفية يحصدان المركز الثاني عالميًا في مسابقة المشروعات العلمية",
@@ -206,16 +215,10 @@
           "date": "Tue, 15 Dec 2026 12:12:06 GMT"
         },
         {
-          "title": "طالبتان من المنوفية تحصدان المركز الثاني بمسابقة «WISPO 2026» العالمية بإندونيسيا",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FT1NIUjdmMG9BNVU2T0lIMk1PM0dvclJ6QWZ3akVHU2FRUkRfeWxBd2NxcDhKc080QVdJVndYOTVqVENMSHk0?oc=5",
-          "date": "Mon, 14 Dec 2026 12:09:00 GMT"
-        },
-        {
-          "title": "طالبتان من المنوفية تحصدان المركز الثاني عالميا في مسابقة علوم بإندونيسيا",
+          "title": "ضبط سائق سيارة نقل لتركيب كشاف شديد الإضاءة وإعاقة الرؤية بالمنوفية",
           "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XWjE4NUhmcnhGZXhqa0lsVXhvUnlvLVAzWVViNF9FWXZ2Q0lHU0Jad0J3UVhIUXJpWkdYcUNtY3U5MHFKcmpDVmpXcy0zUk9nQnpHY2h1Z2tCOTI4dUE0?oc=5",
-          "date": "Mon, 14 Dec 2026 16:01:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wTGFfeUN5RkY4SlZtajMzM0lXNGVuNkx0aHhvZEh2OWlWNkpzLVVQNkFvb1QwQ3NjMmJDcjdyUkdmaXdiWDlKSHdqNlJzY3NFX0NQMXFrMUNTeVJ5alR3?oc=5",
+          "date": "Tue, 15 Dec 2026 11:22:00 GMT"
         }
       ]
     },
