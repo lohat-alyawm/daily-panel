@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:03:37+02:00",
+  "generatedAt": "2026-12-15T21:16:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "21:00",
+      "updated": "21:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "21:03",
+      "updated": "21:16",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "21:03",
+      "updated": "21:16",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "21:03",
+      "updated": "21:16",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يعتمد إعادة هيكلة إدارات الديوان العام ويستحدث إدارات تخصصية لتعزيز كفاءة الأداء",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
+          "date": "Tue, 15 Dec 2026 19:09:00 GMT"
+        },
         {
           "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
           "src": "صدى البلد",
@@ -197,28 +203,22 @@
           "date": "Tue, 15 Dec 2026 18:43:14 GMT"
         },
         {
-          "title": "السيطره علي حريق محل للأجهزه الكهربائية بمول في المنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQMVVGVmt0Nmk5U05XcWtPU2thV3haYldfeUtUTXhaVnJKRjNXbW1aMzQ1cGdKbUVGT1YwOUR2LTBJd0FmTnYyTmFsc3lxcU1ENmVIWC1haWliSjZUbVdUTnczdUE0WGdxWHZfZTZsVTZ5X2hTZEtnM1RKTl9BMldWbk9DZ2ItZU90R3RGYllCT0pkdEdFRzFERks3QWR4UTJGdVp3Tm5rLXlFaVMzNzJscUNfMVhRUnpvR3VEZ0F0alZRZ3Z0dHhNTk9lTHN1WU00Sk1WS29zd1Y5ZGlpa3NKdVBPeHcyM2d6WWpNWHB3UWV1cV9WSDE1WXhzck5tck1QcXdocmlsYWZNTnppLUM3MUE1Z0ExMEVTbVEyeTEtSi1WVzlReVVvMWJ5RE56ZW1wUkppMEZtU05ReWk1SVR1REtjcEo5S2dOd2IxYmZ1VGN6Ykcyc2RJX3B4bkdTSzllTDJHWTc0dTg3cWxTQ053ckoybVNWUTQ4TUNvMFlEQ0NtclVNck5FOWgtNm9TVnNUY2xha3JxZ1d3NkZETklQUk1TMXZYT3FUdy1sc0RvUThtS3M2SmxYdWhkQTVudVBUZGNJbHFYLTdTenNNVWVOVk9idURqR3lHQXdHZ0UwaUNQellqVlpiWg?oc=5",
-          "date": "Tue, 15 Dec 2026 18:41:38 GMT"
-        },
-        {
-          "title": "نشوب حريق في محل للأجهزه الكهربائية داخل مول تجاري بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOaVBDUVNvTzVUR3ZnXzNCdm50OTROZXpHMUxDWHNVQnpPUndmWnlCLWd5YVdWeHFVcDJBblAyMkVCS0dYS19GUDR2eWJ1SXktbVZLc3RkWjVZMDZZLVBVUVVLVWFBd282MmVvLXJlSnlVSXRKZmhlUnh4TDhDVktXaTVyYnhER3BfOHdwT2xUeEtoalZuLWNzcV9SWllWYTU4QkxSTjRKSEctVzNOTWdMT09XWkxvT2xqS1BRQ3B0VXNSY01RRHNYM3JXc2xqZWt6WHppUXVXbXJoV1pUMUZGX2V3dUZPZ3V3WmFadk9LZU0yUWg5QkMwV2l0OGw5MDVCbFJKY3llZUs1dTFTYURmTHdTXzJiQXpGVFBsU294S3E3ZW83cjJoT0J1Sy1vZHg4YzJ2T0Y4TlJkaVByQXhybkYwNUIxTHNXNmJsakdqekI1alYteHhNdDB5aFNiamU2OUprWkxiV2Fwd3JhaUJpeWxYN01fdGJzMVZuNEl0UmpSM1VwbWN4bzBIU3FmeHJpdlYxQTNXMkVoby05eWdRUTZDYWVhQnpDNjhuR2RFTjZmOC01U1pReGE1aTRuY05mUDZXZlZKVEVQWXhSZnUtLVFkREtRQjZEcHBuVzl1NVVJQkRLTFFNU01WSXBGOWpBOEJjQ3F2WGJPTmhRbnQ0VmJ3?oc=5",
-          "date": "Tue, 15 Dec 2026 18:41:32 GMT"
+          "title": "محافظ المنوفية يعيد هيكلة الديوان العام ويستحدث إدارات متخصصة لتعزيز كفاءة العمل",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KMDhoLWcxUmpwOTZaS29HUzVFQTl0QnZyc1JsNXRvTmFqWHg4MEU3ejRzd0pSZ2lKRjBoWHc4WS1BQVlCSGEzb2hMZ2Y?oc=5",
+          "date": "Tue, 15 Dec 2026 18:31:00 GMT"
         },
         {
           "title": "إصابة 9 أشخاص في تصادم ميكروباص وربع نقل على الطريق الإقليمي بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNRGoybTVuWjV2cnV1dUVBTkg1NDVUMFJ0UnhabklHQVhNTWN3OFdmVkY3c2h2NmNrb05PajVpaTJMV3YxRnRnRnBYSzdGNGgxcEV3bktqdE44UHIxNDBKN0lHV1I3b2dncnNzRXd1UXJ1T1hOdnM1OW5lVnNkdWZvTEJiRTFnUUl5d3F3MnZ5SksyU2ZYclowa2RCQ3J3bG45MElXZEtpa3JBUkJITXBpTFY4Ri1kTGpzMGVoaFJKNUw2b043TTdBRFhVcTAta0oxaDZfbGFvekxQQUZwbDFGWTBkaXNyczFjRjgwblMzWEhtSHZQclZpY2NCU2JmZmF2X1BFYVBGdkFoMG1VSjBVYkpBdkt2NTJFd2dDcW9XYk5PVFRDU2RyX1k4Mnk4d09YUThGVmpBRnY5RGlXTFJfbFlmWDdZc1VKcUlsRzlpc1l5dEVXVEFrbTZ6V21sTWptdmptX2VmUkRwU1lvcDU5U1VyOXlkeE9xa2tXRnZXODBvNWlEdlZCaGVBa1NobVdIY2Q4YVNjRmI3dWRPMVpueWlidGZlSzRLU2Y2cEVVeHFnWmRNamJQZ1l5THpKN0hLVFpRNXMzVVc4YU9jVE92UnpLVXJkay1YUFg4bmdjZjNLV1VUNkdxSllncUZXU2NSVUFvYU5tZDJYSHBaYjRZdnNrNThuZ0dHYktSXzBWaHNFc2wtYVNfaHVtUGpMZDRBQjhzcHhBQWgzV0dGMEFDQU5ULUFPS3gtVHd0cC1KdTBQV0RwM3UzclFwanBWMWQ5bXZvY185RlHSAd4EQVVfeXFMT0lGb3hLclh3SFRrcjhsRjFqZ0xZbmZOeU02aHdQTWVWLUVDU1pDSXpsMl9Td3BMZEh3SF9PaG9Ja1ZWTnEtYUlVLTBNaGFhQ2ctY21reGctSFBERWk0Nk9ld19sT0ZfUExSU3BSLUNGdnNCM1JZTGlpLTFyN0hzTUtzTXFzaTk5MHVoaUJTWnRTakJhdWJxZDFwZ3FKS1BzLVIwZm5ELUtYdURlT0lWQ1dYMjYtZ2EzN1RlSzd0ZnZMeUtvVGlXdDk0akVwOVpNdjV5Z1EwalNnWE81SVNYaFJsWmhEemFURUVPRHVLMGU3NE5DSDNPZkh4VFZvRWtnaktBU1RCZEUwcWN1SjEwVmQ1dDNXN0N0RHVxYVRvaEFMZ2dwdnQyUDRQNXQ1Z2JBZm91c0lUOVRVX3pyMEgwelpReVl2aXFDVFpnRFVLTThqbjFqUC1rUmtNQkl6VFN2VGxnNFQzVVNZQXhLbEhGMEpVdnZGSlVyUXRFb0FuWi1ieDVKRjlrUUlhcWZHR3VnT2VhTmhOZzQzbUwxMUZOS1JqZDFGUVNhV25ILWt5dFhpa0tRU3QwVk1McV94TVc4a01nQllfZnFNNjk4T25sRkZsaHZNZzVuVXBLQUFpVTVadTVVVC1JbzdRQVRsbW10WFVsVEdGWm1DRHNrNXlldklUQjZLNTY5TTlZQzFrRG9zN241Z0M3RGd1Y0YtNHY0cWc5Q3RMR2VfVnh5a0Z3YnNKOVZMcHZQUmwzUDBPTmNmVGNNdDd6b2h5RlBUS0lQOWZ3NXN3dTBqeTNtbkNn?oc=5",
-          "date": "Tue, 15 Dec 2026 18:34:48 GMT"
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiTG5od0tTLTEyNFpDVldaWVdmMGtvb2ozQkdwdjQyMzdNR2w5YnhTSWVybU5tUFJoLTltTFZBSkdFMDl2eWJz?oc=5",
+          "date": "Tue, 15 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-15",
-      "updated": "8:45 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -228,13 +228,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5875.0,
-          "bid": 5855.0
+          "ask": 5865.0,
+          "bid": 5845.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5023.0,
-          "bid": 5006.0
+          "ask": 5027.0,
+          "bid": 5010.0
         }
       ]
     },
