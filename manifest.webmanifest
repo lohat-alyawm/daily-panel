@@ -33,5 +33,12 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "id": "/daily-panel/",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://lohat-alyawm.github.io/daily-panel/manifest.webmanifest"
+    }
   ]
 }

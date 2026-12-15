@@ -483,6 +483,7 @@
 
   window.addEventListener("beforeinstallprompt", function(e){
     e.preventDefault(); deferredPrompt = e;          // keep it, the button is already on screen
+    window.__bip = true;                             // تشخيص: كروم شايف الصفحة قابلة للتثبيت
   });
   window.addEventListener("appinstalled", function(){
     deferredPrompt = null;
@@ -508,6 +509,12 @@
                                     "لو مش لاقيها، اللوحة بتفتح عادي من المتصفح زي أي صفحة."];
     return ["اللوحة بتفتح عادي من المتصفح زي أي صفحة.",
             "لو متصفحك بيدعم التثبيت، هتلاقي «تثبيت» أو «إضافة إلى الشاشة الرئيسية» في قائمته."];
+  }
+  function markInstalled(){
+    document.body.classList.add("standalone");
+  }
+  if (navigator.getInstalledRelatedApps) {
+    navigator.getInstalledRelatedApps().then(function(list){ if (list && list.length) markInstalled(); }).catch(function(){});
   }
   function showInstallHelp(){
     var ol = $("install-steps");
