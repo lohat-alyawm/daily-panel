@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:21:10+02:00",
+  "generatedAt": "2026-12-15T17:34:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-15",
@@ -9,22 +9,19 @@
           "t": "16:50",
           "home": "الحزم",
           "away": "القادسية",
-          "comp": "الدوري السعودي للمحترفين",
-          "ch": "ثمانية"
+          "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "17:00",
           "home": "الجونة",
           "away": "أبو قير للأسمدة",
-          "comp": "الدوري المصري",
-          "ch": "أون سبورت"
+          "comp": "الدوري المصري"
         },
         {
           "t": "19:30",
           "home": "الأهلي",
           "away": "الاتفاق",
-          "comp": "الدوري السعودي للمحترفين",
-          "ch": "ثمانية"
+          "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "20:00",
@@ -42,15 +39,13 @@
           "t": "20:00",
           "home": "وادي دجلة",
           "away": "سيراميكا كليوباترا",
-          "comp": "الدوري المصري",
-          "ch": "أون سبورت ماكس"
+          "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
           "home": "القناة",
           "away": "الاتحاد السكندري",
-          "comp": "الدوري المصري",
-          "ch": "أون سبورت"
+          "comp": "الدوري المصري"
         },
         {
           "t": "22:00",
@@ -68,20 +63,19 @@
           "t": "22:00",
           "home": "ريال سرقسطة",
           "away": "برشلونة",
-          "comp": "كأس ملك إسبانيا",
-          "ch": "شاهد"
+          "comp": "كأس ملك إسبانيا"
         }
       ]
     },
     "weather": {
       "asOf": "2026-12-15",
-      "updated": "17:15",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -95,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "17:21",
+      "updated": "17:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجولة النهائية من مسابقة الإبداع الإعلامي \"حماية حقوق المستهلك\".",
+          "src": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGhWVlZDWmhYS2NMSVdYN1hWZ1Rkemdkck11MU1qZFpaMkcxMkNYTmNIaU5rOXdvdUtKRHgtYlJBRzVsMTFiWnNKazAydTZ4Vjl5RmQ4V0lGeUUyZWhsQjBoX3VKMHFHWjE1ZVQtdElpaXQ4R28zTHl1NkY0bkdiR2FUQzFHZXNtTFdUVHZMV1k0WXBYbWJjdm5iNkxJU2ZF?oc=5",
+          "date": "Tue, 15 Dec 2026 15:21:28 GMT"
+        },
         {
           "title": "\"حماية المستهلك\" يواصل ضرباته لبارونات السلع المغشوشة",
           "src": "بوابة الأهرام",
@@ -127,18 +127,12 @@
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41VFQzbEJweVUybVFocE5Jc05UY0RLQXNleWV3aExadkJxcWxaZWxhbHllTmhwWU1USTBzcXhlV05UQTU0bUF4NmwwQzdXcU5yMExlUQ?oc=5",
           "date": "Tue, 15 Dec 2026 11:29:00 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تستدعي 21 دراجة هوندا لخلل في المقود - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGtvUHJVMkNheW9DMEZPUFk1UlN5OVVYQnZPRlZCZW9rY1FQMG5WTkV6ZkZLSnExbFhGTllNbU1sUE1TUzZlNkF3NElHem9jNHl2N29BaS1vQVNQbDhoOHZrQ0xfNWt3WC1DVWlVb2NQRGZDd203eGdWSGVvcmxkVy1SVXVWeTVSUnpFbmNxXzY5ZnY1ODhDc0FHcEYxV1kzeDY4ZTNGb1RyVGtTTU5rLUZ3SVV2SWtFTjdqR0dfblRYYzkwV09EZVQzMGdmZFVLU1N6OWl4U195UERyeGVjMUpReWRESGVoY3NFSzdjSEhZSUJka2lKRjNVTXdfTDVNbnZQemlFTFJZbWJ5WlVINWFxN3JiaWRQWVNfVEU0TVZ0c2czOHN5TFhvNVZIWDVYRE9ERTNSYUJyTUt3bXJqaUd0djBpb1YxOW1sYi1WeVJIYjZGR1QtZTc2UDRaOS1LaFRzMlJtV3lHLUlVdWVKaVduMEFKWjYyakNiNE1GZWg2WE5Tc2w1dDlfV0pJSDJMRjhTYWZLUkl1MzY2aDVhRg?oc=5",
-          "date": "Tue, 15 Dec 2026 11:26:15 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-15",
-      "updated": "17:21",
+      "updated": "17:35",
       "source": "Google News",
       "items": [
         {
@@ -181,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-15",
-      "updated": "17:21",
+      "updated": "17:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين المنوفية يطارد سيارة محملة بالدقيق البلدي المدعم بأشمون ويضبط 9 أجولة قبل تهريبها",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41MkNmQXZRcXkybHFaY3hBQUhiYlh3b3pkZVNQVDBpcklmRklSbzFYLTg4UFhxQ3hFZ2w4anBBeFg1NFJIc2Jn?oc=5",
+          "date": "Tue, 15 Dec 2026 15:28:00 GMT"
+        },
         {
           "title": "القاصد: موافقة رئيس الوزراء على رعاية احتفال جامعة المنوفية باليوبيل الذهبي",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -213,12 +213,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPd2lreEtWYkdiZ1dKTmNWWnVaam9veHNNd21MajV6MzBNTnFNeUtfLVFfZ04wenpHQjdxZmppZzlBU1hqamJfcnl4MWZQeUtMaGdoai14Rm5RVVhoUy1iWXI2ckhBYUxvSERIeUhEWFNWZ2FsZVh2N2s1Qllvd0R4X1NkM2ZIbXpUMUFKOW02Q2kzMXljVm13ZEZDU005UU0wMnNTLW9ScDRFU0ViUU8yTDd6elZ4c1IzRzBGZlB1am5PaUJQQ0lVam9GNXNlWlMtUklTMUlZOGtHRUpTXzB2UlR3cVBNZlJnVUItWDlRejRVbEl1OW9qSlQ0aEozYjE1T1dYUGZENjhIbGt2cHlfSEpSZEdrUlA1aVlUS0dFTjZKMUxnaFJTTlZyWmJ6aGRWaHZ3RXNaRzVoQzRoMjlxZXhXMnA2bEF0QnFWeWRwOFVtV3ZqdXNISEhib0NQVXh6VS1sNkd2MUZia3I2SXBpUEpJNWYtdlg1OHJETTNjN2NMVTJIbnRaVHExb3RRN2YzdkVqdExwdDRGOWk1dU9IdVFRRFF1VXdXZXZpRnU5c3hxVS13cHdfcGhFajNfcW1vWnBoWDlLU2N4aHNYeGRDOElIN3M0a1MtSHfSAdQDQVVfeXFMTkphQ0NTSldWaS1zZ0J2V3pTa3pCbGc4UHJvTXNmMXRaQUhDRGZkS3FxTlNLSVdNZWg2VklWVVIzaWlPLVJBVXZCd0dNMENvdzc2bTIzV2JSQXFNYkppd2N2LWpTYmdHRU51Q0Qyb0Y0Y2tXQk53dy1lTXNKTGdtUFItbjFBNVJYa19CN3FrMFotd2ZfVEFGeDdqeHNhRy1tZ0lxNXF3VldiV1hQRDd4SUR6d09LUTlFamRkQ3puMXNhbXh0Wm5FZmg2bHFGNzFRZFVwX2QwV1Z1MmhxMi1RcFIyRmZZa0NVUnlBUGQ0dnRXVE5qZ0Zwa2t6cUFpVTJtMVRRYmdtUXRQYVY3cXpicVh4SklQdzQzbGdnOTdDQVA5N09FSUVuOXRIRzFLNUtWM0pVdFo4ZTVkR3VHcFdzQ25WM1VKZXRibUVEY2RyYVhTWDRWS1RTOHUzN192OFpUTUgzYWp0UUtFelpEa3c2UzRGN0VhVFNYaVNENEt5UExtMDU1c0VOaVZkX1RsbDIxZlN4UnlLLVFmSmpuSmd3SGVxQjZZVVUxbnB5UkktRjNJYzUwQmRXakRuOWxGMndtanRCdHRNa3gxdkhyWnJZeTZfWTZ1?oc=5",
           "date": "Tue, 15 Dec 2026 14:07:15 GMT"
-        },
-        {
-          "title": "4 طلاب يمثلون «المنوفية الأزهرية» في نهائي مسابقة «رواد العربية»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub0w3dzljNkwtdHNpUGdYT3J1THZCT1FWMHFzcHY1SHVtVjEzbUx1RW96Rl9ZZG1sQ3lDbXVQd0hUWE5zcjNrcEhPejNKeW8zcmNIZnhtd041Smx4TWU0?oc=5",
-          "date": "Tue, 15 Dec 2026 14:05:00 GMT"
         }
       ]
     },
