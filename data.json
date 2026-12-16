@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:52:07+02:00",
+  "generatedAt": "2026-12-16T16:01:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
         {
@@ -185,10 +185,22 @@
           "date": "Wed, 16 Dec 2026 13:35:24 GMT"
         },
         {
+          "title": "مرور المنوفية يشن حملات مكثفة بشوارع شبين الكوم لضبط المخالفات المرورية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWRWF4ZjdDY2lYNklmLV9JTUp0Y2llN2FSbTY0YV9pZy13dmlObk1wM3ZWckMtRHRxOVZISzRNa2tNSkJxc2dfNkJ3ZnFVUGhpOG9Oel84VDF2SDBv?oc=5",
+          "date": "Wed, 16 Dec 2026 13:28:31 GMT"
+        },
+        {
           "title": "محافظ المنوفية يعقد اجتماعاً مع مديري العموم لتحديد آليات المهام الفترة القادم",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOLW5zb2FFU0M1cUFjbjhjUXhUcnItcElJNHhHWl9jQ1REV3c3YjN1TTVCQ0EzakExV3hoOXBpcUc3MllGaXlkSDJ5ZUlUWGxrX2U5a082c3IxMmtfaExWdVgwUzVsRGxWOXdJVm5hczFRSnkwODlvM2ZzSGJGd184bGFTcHlRV2xVR3dIQjg1anNZNWVVS3lGcnUwdDhxRkhsTXNZS2k5bDkwNUZPZDNvRC1vRDh2U1Y0ZERINFRhcXVXQ1RYWFBsNUUyLTJBMUVCWXBLRFZfNWVQU0E5ZmRSRmZUTlRYdzRCeDZuSzRYTkRNb3V6RW8wZHI1Tk1xVllYTVQ4aGRzZlB3Ym1oekFackVoWDl0VVItNXgteXlVQWo3Y1hwWmhoNmZYUkhsV1ZTTHlfUGtsdWpWUHZOR2w4SVpkSkFzbEpOdEZRV1pWWjFZX3NjcExsazhRSElrWUswbWhFZmNqMXVsR1ZZd0psdFFfWjdNY1dZZTJkT0thaWJaZDdreFFUSDhpQWk3QXBhTEhWTExmN1Y1U0gxTUJLNDhlcVRFS0RzcjFnM1Q2bDRMX0ltTnlDd05uaGJ1LUxJNm1VNEpvQlhLR1RlcjU4V09EOHpxTzhnbDNrcS1OcnREV2pwem90SVpLNGRCNHBEd0hITjV6M2VoX08tNXRGQUpNVWhiZTJueWhaWnZIVTJiQmZCU0ZWSUpuX2x1TGlmdzYwMzlMamRCaHp2OFRFalpfTHFpMmtXaFp4bHVKYVhJa01ncXBad0RnMDdFNFdKcTZMR1dvYXBSdmw5RWIxdTBzQWNTUjM2M0Rld01nNG1naUVBc3pyTENMb29OU1NNVVJsanVxakZvQXB6Ync?oc=5",
           "date": "Wed, 16 Dec 2026 13:16:00 GMT"
+        },
+        {
+          "title": "تنظيم معرض للملابس الجديدة لدعم 150 أسرة بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N3N3M1hfYjdFVy1Da0dnVjhBUW1XYkNpRUkxYkxNNGJwLWxHcHM2alJqLU1yZ0JQU2EzSHJ4Z3NtcHVFNUpuZWlKQ2hfeXBOVWlJb0YtZ0lQNjN0?oc=5",
+          "date": "Wed, 16 Dec 2026 12:43:51 GMT"
         },
         {
           "title": "محافظ المنوفية يطلق \"خارطة طريق\" الأداء التنفيذي الجديد بديوان عام المحافظة",
@@ -201,18 +213,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNRFVJa2FaaExnNV9QRVMzaVJyQ25YeXg1UW9kRDlBS0MwYkhnSkhfdEJUNVU3YVVCR0ZKYXN1bUxialh3UC05TGh0UW5vQVpPSXhBOEctRWJscEFSUjhVVHRvUENJQ291V2Q5MEhWaWVaRkFzRXgxd0lJZUEtSXJhYmhmQXFjS21lZXV0VmpJXzdiS2RGWjdtOTY2Ry1kaXZaSEozMVdVWkFoOFY3WWNYTHJVd1N2Wi1XMnFCaEhxRWIyLXZDSHVQdVgxVGd2bnNPMXJHa21sZTBqOXFEV094Szc5OEoxcjh3R0Vjd09YNkxwSTdZakJwUFdRUG5KN056ellsM3JMRHpQcGJrOVlGZjhwd0p1TE5TOHNxVTFVNU5rZmt3OV9jY3Z0MUE1V3lXNFBoRHJMbFA0eFRDTWlmZEVZNTFmeC16emM3Yl9qVXFoWHBHUkVFbzhEZDNvcHRYME5DZktXcWVJU044TjVhU3ZPMF9iaU1mWW5xODlmSWw2NFQ3NFh4OEQ3bFdCa2gwV05iWmN5eXp4Skt5d2tOYnNqbkRWeE0wN1ozdERnc0sxMjNXN0liOS1kUkl6VnJZUXZteHNjZ2hXUUZqakh2TVBxc01lVzlYUDFuc0tsekdyZG5oSHMyM0NSMTc4UVllUVVHM2pCc3NMY1BzWWZ2bmIyLUtmeV85Q3hVVzZCdkRpSml1dU5V0gGSBEFVX3lxTE95U2pYZV82TzZNdTlUakpVZUNqaGJheU55MFBVMlp1VmRfNlFSc0loQnBiMXZpYi15eXQwUElkdF9Wd1VsLTNONG9YWmxIcHB6UVk3SHBHalpFLXgtcXVKZG16dXV3VjdiZnZIbG9HRHFCUmhXOWowUEJ3WkxSMmFROHpkbFNuNWlzX2l2SXR1d19XYkdPajhaMGVybWVBbHl2blFyZjJnR2FfWXpGX2lZX3dsNXlwNklKaXpEa2IyYlZZWjJHZDJmeDZaUkphNHo3VjJQUFlSYTgwYnZ1eUxTM19URmRNWDVwR29seEtSdXJ2MVBuX2hnQmlNWFYyXzkzTmpEWFo1em5BMEdVZlhQS28wa1p1b2NxQ2dfd0t4UHFGdi1UMkNpeXpWek9xa2ZfWW82UUgwOGdZelpER0JuTDZDbUVWajY3aVBzcW5LRHQ2WGFEcHF4SFIxRzRuVzF2ck1MMndUczBzbHVwanplQVB1dDVta2pYalZJXy1WRzdiQnZFeFJ4NW80MmJOMXVYQkpyNmpjdWg4ZVA4OTlHVENuY0dYV1hYaWJqd2lhSlNYTmdkRUk2dXZwWVl3S2FkcEZfWnJuM01sU1l3WkJMSmZmdy1kN0FjVUxXMFczZk9vZXJ1RW9xQkFicm1tNXBqTF9NQkE0UWJIQUl4ZTJWS1U1NjI2RGtsRE1LUnE1QTNn?oc=5",
           "date": "Wed, 16 Dec 2026 11:34:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بتفعيل الاختصاصات وتسريع إنجاز الملفات",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNWFY5ZGpfUE9jTlVWVzlMd0xVS1oyQlBuUm1zSVB2S1pDOENKX1RzOV9oams2Rk91SWNLWDhYS3ppMnlpaFAyOFlwRmw5WTJ6M2otUllKNV9rcU8xMGh0QlFRbUdzeEJ4M1M5TW9pcVIyZENrNWw0UnNIOGNRZDEyMEFhSHNPVkxqa3lOX0xwVl9ncUhNNEVtc3NCVHZUc0p2YUJ6QkdpQ1VURzBOWHBJUXVHdTgtLTRtNG1ldXlkYkRWeGhiZnRQZjFWSW1pWTdYTFNLVGNEZ2VlMFJlN2xaVjNVT0lBWWFuNnJMaFBjT2R6SWhmNlFoa0lLeExWSVM2ZWRUcnN2bkF5ZGZwUUZ4RlFSSS0wdUx2ZklBMjhRb3M5UEZ3TnZSRDdKY2s2MmRpMFQwYk5UNldJOE96dVdUdW9NNThlT0hQVlNQQ1ptSVJ0T0o2emZ0SWZhLUV3cHY5LUQyVWJWdnpjUXh1SmViNkh5ZmpGTy1nWVRJS2MtSThYc0s0WUQxN0drV3JpcHFscUVTcjR4b01DWUN6Vm9mc3VwbjZTMkRVN1ZXN3J0MWd1czNkZkRmc0lCNnYybGEycm5PeTc5WFUzTTN6Mk1paTl1S01vaC1iYlFOc2dwUmZHSXRmOWVIQmpQMGVkQVNSalhxV2dFclhzQUtj0gH3A0FVX3lxTE11UmRLdUtjV3RRb3F0YVJmOWJ0UXpYSExkVUgyb0lqMzJYQzdwWFNNeUZlTUxRQzVsb2JCZ09OODZGSTVEeUxhQ1oyM3VHOEtMOGdxeFI3WEJGajFvOG9lV0FiWG13Y2lZNlVMQlNNVTdQZnk1UTNoWi1pRm1OeWc4ODk5WDNhNFFRRlRGOFR5a1V6Skw4dXFER1FteGM1b05XTTVqaFc0MTM4QkdTQnJKUThpVzZ0XzExb19SSGlPdVhnSW1xRGpKVGh1YVIxUUhWVUNjOWlxR3pfYkVkdUpmM0RTMW5xZFl6NnVsVlJ0MTc1clB2eHZ0Y3FfZWJoNlBYMktVTGJ2bFpkamFPUUpVWkJoQnF5aVJaTFFUaGdSZTVZS3RFbWpyM0NxekNJN1JDQUdlYnJfa2ZtSklFdGJQYWNLVVFhWGVLWjFfenZRWW1qa1liNDN5Y0EzMGR5NUUxTXJVc1h6b3FOZWJrVkV1clhFa3A4MnF5ZjFkY2RDZFJKR3R6T3VXR000WFZNVW9BYTFTbDRVVk9OdzNySFhQZEpvT1VPRXVUTE1GZmxoYWJ3b3kxT25aZFFLOERlank2SVBCcDRlVHYtaEFaTWg1c3FjUTN0TjZvUzFiLWV1d0h6c0xuSTV5NmJ6MDZMRTRDQlRmLXhz?oc=5",
-          "date": "Wed, 16 Dec 2026 11:33:00 GMT"
-        },
-        {
-          "title": "الخولي يشهد افتتاح المعرض المحلي لـ ISEF",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNm1CVEcwZldWQzZuWmdkX1lWZ0dMVDNnTWtqQTRMcHFuWmZkOGQ5T2MzMkttbnJhUU1tWWR6NHA0QWlnbVNaVG82Z3J2cW9qeXYw?oc=5",
-          "date": "Wed, 16 Dec 2026 11:18:09 GMT"
         }
       ]
     },
