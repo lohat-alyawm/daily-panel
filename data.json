@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:03:40+02:00",
+  "generatedAt": "2026-12-16T11:47:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,15 +83,21 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · غايم"
+          "value": "20° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "11:03",
+      "updated": "11:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط قضايا مخابز سياحية ومدعمة ونحو 7 أطنان دقيق في حملات تموينية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOSzFGNndEdzUyTENaUGdyeldYeHFteDBaQ2JHWXlXRVB4TXdDZGxZa0dINFFqN045WFIxd29vNXRmT2w0ZnAyZFFRdmhOc2dqYWJQMHF0SGNvNm9YS2RiNzRZLVdMak9EUXI2eThOMFd1NllxX0xnVDVjeUhvQzhuQ0Fna3l5VGVGNGFfOXBoZktkV0x6UGg3UkR2T1ZjdUFVY0lNakd4ZUJDZlZlMDhwbHBLWnVwSFczWFpPU3BZSk9CT2R3OTVBQV93VTVkOGNYVThTVHhXSVRXMDdQSXJJR19fVENLQWx0Y0ZpY0ktMG1fanZNMjRKSG52bXY3RkR3QjUyTHFxR0FxYndiMDJxdUNZTmVVcXJRenlST3V6TWJvejJrckxldmY0bkZCVW5ydEl0TkRSSzZVeFBjaU9ZVjBCSWVscFNSdEFOQVdOQWdQdFF0ZENsa0RLVEVUVUlBM2xBQVA1cWJicWl5emRadWxMUElDek5zeHQ5SzBaXzM0QTRIOXoyeXg4S2tCUkZha0Nlalo3bFRtNWk1RjUwNnpVdVhfTXJV0gGjA0FVX3lxTE1KTHpucW05RU80WXpIdDZTblFmZUpJajBPdTJJQVpLN0JodXduM3BoX01HQXhaQTljOHVsSjZtdTlibGZmQmtBT2NtUHhHeDBfZkxadVlLcjdKY2dLNmdGWnNCRFk5NHVMRXo3ZFFCbG5fNEhFZU9oSFZkY0w5eWNkUmFmcjlnbGJYTVJpeEJnU19RWnV2Mlp6ZGRFOFJ5cU5hS21ZQ09YZ1FHdWl6SVdBZzlPWERpSzhXU2I3RnFJSFhTYWcxb1dxTjRidnZ4OFBHSXd4d21mSUk3NjI5eFpkczdYVmN6eGVUY3VFTUxPbnpxemJLWVU4dmVQQnhSUjVWelpDSl9CMHRxb184Rlp1dFlfX3NMUHJTVmZPNTJYNzVUMDFPZU5SSkdIY3hVeU5ZMm1JNUV0QjdzMGZZREFsZGhWcm93RW1CSXVKZmVtRWtuT1R1eF8yNDQxdHZEUG5YVHVzWWM0ZC1zaEhWM0NsbDd2eXBlWVFWUkpVZE1SbzlwSnlUXzFWZVRjMHJIS1pBZHBlWlJnNVNhNE10ZnFJSzNZ?oc=5",
+          "date": "Wed, 16 Dec 2026 09:27:00 GMT"
+        },
         {
           "title": "«حماية المستهلك» تنفذ قرابة 400 ألف زيارة تفتيشية حتى نوفمبر الماضي",
           "src": "Shabiba",
@@ -121,20 +127,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNQ3ExbmlIZEZrQURLRklDT2VFN3hOeHlMV0dVUzREYzJiZ2ZVdXBxZWRIMERFcUxvSjFnUEl1SWpIOG0tdFdYaDFrd1Q1Q2RPeUpCdC0yWWZmOXBWMC1ldFNidjEtekVjUVlUNC15b3JIZ2VVN0REajQ2aV9zbF8tSUFmUHE0bHdfcndnVnB2S1dGa2dOX1d1N1VnYUhuTHJmYTlOMEo5X2d4UHAwVGNFRlhyeUVLM1ZNWjZub05RNW1CRnBBNUNzb3h6T242TWtLU0tSWDdqajhLQ3dzVGpXdHdnUlhPQXo1X3dfMXRjNlk3dWk5UG9fMXZhNG05TXl5T1ZVQkJMSUh3aXROS0dQZ0N3dTVnRi1aMFo3ekdrTy1LeEdic3lFZnVoMGNzTF91TmlHOTZyTkhRMVRkOVRsS242TldOVXFVa3I3MTZkYVJkY3ZVc2dYendPYXN2NWN4cEJaRHB6d3AyN0xYenJyQ0JPLVl2OTkyUDFQVkFMcGszZzhDUnhVdzd6a0kzZlFScTh6OExWLTRGbVJTVFpfbUdEbEpJREFfamNzRE80Sk1TLTV1OHdFajNFMXFPUVJCSHJibFd3?oc=5",
           "date": "Tue, 15 Dec 2026 16:22:45 GMT"
-        },
-        {
-          "title": "الجولة النهائية من مسابقة الإبداع الإعلامي \"حماية حقوق المستهلك\".",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGhWVlZDWmhYS2NMSVdYN1hWZ1Rkemdkck11MU1qZFpaMkcxMkNYTmNIaU5rOXdvdUtKRHgtYlJBRzVsMTFiWnNKazAydTZ4Vjl5RmQ4V0lGeUUyZWhsQjBoX3VKMHFHWjE1ZVQtdElpaXQ4R28zTHl1NkY0bkdiR2FUQzFHZXNtTFdUVHZMV1k0WXBYbWJjdm5iNkxJU2ZF?oc=5",
-          "date": "Tue, 15 Dec 2026 15:21:28 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "11:03",
+      "updated": "11:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "«التعليم العالي»: مد التقديم لبرنامج المشروعات البحثية المشتركة بين مصر والصين حتى 23 ديسمبر",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93VF9iSUlBanhqSUNxaXhUTFBlNDFiVUpJcHdGTjdNNmlleEtfOWotVXVDdW5LWWtqbGxTdER3STBlVnhwSDNjWFJLMl8wMXF3S0VF?oc=5",
+          "date": "Wed, 16 Dec 2026 09:13:20 GMT"
+        },
         {
           "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
           "src": "Masrawy",
@@ -164,20 +170,32 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
-        },
-        {
-          "title": "النائبة مروة حسان: تعديلات قانون التعليم خطوة لإنصاف المعلم ودعم قدراته المهنية",
-          "src": "موقع مصر الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQ0Z6eTEwRVNTVkdnR3A5anhpMkc3RGlzSjh4VWI4T21SY0dEbGdGQkJ6TmotRWlqUlB3Y0RmcDFTTWlWT0tOaXUzdTI5Uk02S005RjZmeGdVbGNwSUMycHN5MTJka3RSMGFydXdYVV95aUZKQzRDQUJqZ1V0RDZ0NW9sWWEzTU82MVNCaG5NR1B6MXBJbzlJcHVLMDJoTkNkV2R4MVF0SHpJbHVZM3B5VmtPQi1UTkNLd1dhamRreDE2NWVxWGVfZDVPUllTc29fajVWYXNWRmhKWjNIN3loSlR4QVBLWlBLY3hzc3hmMjI2VzRXWi04ZnE5em5XUmdyT05sV3lxejdISkdhYV9HTTlsaUVTNUFMZEtaZFUyV1A0ZU1SMFlST0NReVVuQ2p2YUMtM2E3N0NONkV3OERrcw?oc=5",
-          "date": "Tue, 15 Dec 2026 11:55:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "11:03",
+      "updated": "11:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يوجه بتكثيف جهود التوظيف وتأهيل الشباب لسوق العمل | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pX0hYR0g0bU5YbXJnZGoza0VUZGtsTU5HWUpyM2xuYVZvSWZxTUlkWlF1ZVd1UThzYUthRkNHOTMzbWpDWDhZNG05UWQ2RHFzOHltaWVB?oc=5",
+          "date": "Wed, 16 Dec 2026 09:42:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي مدير العمل الجديد ويكرم السابق.. وتوجيهات حاسمة لملف التشغيل",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sN2gxNU92UUkyTUJMdHphLXpvWVF3Y05EOGw0SDZaZS1Na00wRmZoYlAwYklDQ0x0NGpmZE9GV21oS0xkOEdhWUwzM1JZQQ?oc=5",
+          "date": "Wed, 16 Dec 2026 09:23:13 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد ويكرم السابق تقديراً لجهوده",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUhyaTRDa0EwbS02MzdHOWRBVGJnVS0tYmRjNUgxS0R2QUYzWVhKTDVHcDF3UkZwUHRSREd3bTY4bHhMLU1LOUp2eWRRaGNsSXdkbi1Db25RVFBFVXdrZHk4Q2xoVXNEU19zTGx0VzhoQTBpM0VRUGs2ZGN3cm4zdzJOa2pXeWZsVTZrYmhOTW90Ul9Sd2dTdmtXTE9EQUgtZlJ4bVZidw?oc=5",
+          "date": "Wed, 16 Dec 2026 09:12:31 GMT"
+        },
         {
           "title": "محافظ المنوفية يهنئ مدير مديرية العمل الجديد ويكرم سلفه تقديرًا لجهوده",
           "src": "اليوم السابع",
@@ -191,34 +209,16 @@
           "date": "Wed, 16 Dec 2026 08:49:15 GMT"
         },
         {
-          "title": "بدء أولى جلسات محاكمة سيدة قطعت أذن محام بأسنانها في المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJTXJxY2h6ckQzX1QtTmkyaHdnblNjR2V0N0NoTzA2d1BiQ3diNGV3ZE5zbjBselJXR2ZRUTg2OURReEdtZHhuSFN2WUlDTTg1ZTJB?oc=5",
-          "date": "Wed, 16 Dec 2026 08:44:14 GMT"
-        },
-        {
           "title": "سقطت عليه قطعة من لودر.. مصرع شاب من المنوفية خلال عمله في صيانة المعدات الثقيلة بالقليوبية",
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FY2hHZjdwdXpxbnZWbDM4ZmVNbjJwUk40Q0xMbWRaUjk4X3AwUVNXUEYzbWs0N0JVSjlFNFMwMVNfdF81X2FPeHZtZkdMUWVKN0Ew?oc=5",
           "date": "Wed, 16 Dec 2026 08:43:15 GMT"
-        },
-        {
-          "title": "«أشمون» تضرب مخالفات البناء في المهد.. إزالة تعدٍ على الأراضي الزراعية بـ«شنواي»",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNSHhLMTdtMjJ0LUhhQ0poZVVfZmFtaWlTNGlpenRBM3NmSVZZcXRWekEtbTg1SmVXT1N4UXNwNURQME81ZzVuU2RzYWFjXzV3WW1sZTVpc2VpdVBILTgzSU1EUmkza29XclFybmlWR2pGa1lfMTZFdkF5NkxuOURXR2VzMGlRbFlQMHV0OGFpamN3Zzc5MjVtMDFSQzVqa2NpV3JHQ21XMXB1U01NSS16OHQ4QlVRVkktZWh4N3hEQXVHNEhrcHBxNDJIOWdINTNSa2wwdmFWZ3dwSnUtbC04SXdUMk5lQVJRcEZNX2V3UHdvaUFMUXQxZG9nc1lUcXZMUE1PZFlobXNXNXBPZ0lWUUFMTklJNU9yN19HSGJnQnZnaEdhbWt4WTlQSEp5LVZBR0JzYmQ1WGhpMUNMaEhrS29NVTFWVmRyNHNyRU5PY2hSX3c4aFU3aHNNUDdCMU4zMXk2OG1SZmtINVBxWTZRM0FKUVJJWndSWF9F?oc=5",
-          "date": "Wed, 16 Dec 2026 08:20:14 GMT"
-        },
-        {
-          "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IMC00blI2THFfdnl3ZHQ1V0YxTlRfNllYd1JodnUtVDJWYW56YmhBNnFBZ09JTkFwbGIyUlNITEtmeGRDaV9XTVNocjdVU0cyVnZr?oc=5",
-          "date": "Wed, 16 Dec 2026 05:34:09 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "10:45 ص",
+      "updated": "11:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
