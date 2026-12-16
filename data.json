@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:37:42+02:00",
+  "generatedAt": "2026-12-16T18:01:13+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "17:37",
+      "updated": "18:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك يطلق شهادة صديق المستهلك أول يناير لتكريم التجار الملتزمين",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xRl9GN082Z0FnUEdSM0Y2b04tMkpMVjRJZ2dCWTItYVN1NmtrdE1hUlB0NGlsUUcxd3RxQV9ZZ2dpczIzNnVjcExVLThNU3BwaEpF?oc=5",
+          "date": "Wed, 16 Dec 2026 15:42:56 GMT"
+        },
         {
           "title": "«حماية المستهلك» تسترجع 9000 ريال عُماني لصالح مستهلك - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -121,20 +127,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQdUdCME1EVjNtaWFOQ25Qa3ozUXhaekhHeTJ0TjdDd00wbldQU0k2NTZlSDBVaEVhY1ZYMjh0MXE5YXgzQnZaZ0ZmQmxlR2Q1dTM3NjhuUl9FcTAtU1UxYnljWEJxQmw4Ui01QjBUbUtvQ1RZYUx0Uk5wMl92N0VlUmJMZDN1REJ6cUItS3Q5MjRpVl9QbkdZdlFGNGJ5VW5SMndSQTJKc3dGX2l2aVVWdXZJZTlpNWMzdTFsbTEzb1B0V1JxOVQ2eWVlZGlWSUExV054WFo2UjRRczh2VGdBTXJBdmFmaDdodFV1T3B5QW5NWWMtNlU0RlNTZnp2R1A3OHU5dXNfdy1QQ21Nb2F0MjFhMlhULXhWV2Uyd25WVDZkTWJYYWQtUWUzTVYyc3BCbE84cDc2enZHY0ZINW5fUWJhM19fN3lfREcwM3R3cnZ0dGx2WEJ0NnZXeXFQU2U1c0RpLTRsbTVNSE50VGxzVzdob3ZlOTEtVzgzaFAxR3RSRmk5VE90VF9mTXE2b1A1MjRkc2l1Q1BEb1I0MW9nYzVPdS1mQ3gyTG1ieFh6UWNpeGNZUWZ2MUNQc2VCUkhhNG9BR194aXZ2cGtIeUJONmN4eG1Jdw?oc=5",
           "date": "Wed, 16 Dec 2026 02:25:31 GMT"
-        },
-        {
-          "title": "كلارنا توافق على دفع 16 مليون دولار لتسوية قضية حماية المستهلك مع لجنة التجارة الفيدرالية",
-          "src": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keEdPb3BzUGlvb3dKM2FNV0lnTlFLWDBOVkFwQ2k4SHdXQlY0NkJYby1zMFFGN1FJTlNRb2V3NV81cXRqdHlaX0x3S2NMRkZTOEhkU3JXSUhnOFBsZ1UwZlZReVMyWFQzUVRMaHlvb20?oc=5",
-          "date": "Tue, 15 Dec 2026 21:26:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "17:37",
+      "updated": "18:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "بيان صادر عن وزارة التربية والتعليم والتعليم الفني: في أقل من عامين ..\"آبي توشيكو\" عضو مجلس النواب اليابانى ووزيرة ال…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxQa04zQUY5aHhmMXA5ZXlaTUlhVGdwNlN2dGVHMDA2SUxNYmtCSVhLNzhfYWpCWC00d3RLR2V5LXRzYlZMcUtvNTJaTTZHYlpmOG80M21TSlAtbEN2bVNtOGYyQzc0VjBtcXUwZndLV2xDQlR4VVFFRG9DeEQ3aGdmTUlGRXhHWDBaeVlkTjhpUUtTblRDcUd6cDZ1YjZZQXE5LVZZUGlCMkVrU3AxQUNWZkxoVGRYQVB2bTZzN3JMWVBsN2x2TnBqX0lrNlctaFFHOTk2a19YNVJ3T2lpNEVxZFBrWjJ1WVVNQTVOazZSZVlZbzN4ODR0RDM0RGY3VkRpSUdySEN2S1dJQmlfazF1N21VWWFBT0U3SDZTbmRHa2RXcV9aYTlBUU1ac282bzNHZFlZNDdkRzlTUi1GOWxHQ1NLVkpDeWZKOThwTTFFWVdYOVJPNktvQVlLcDFsQXBCb3ViNnFOY2E1LWc2cEE5RWpGdWQwbkdFOFhUeW5HVkJiLUp4OWZWNWFTZmNiUGJoX2M5NzJId29XSkRtZzVFSWczcEp3SV9LNDB1NE43cXpLMEJraDM5TEsxM3NoZmVzczNHRW1Fd1UxVmpvQ2hDakk1LXhCcTYwNVAydTZlOHk1MFI2UnlFckZ0NjIwc1lTSUdZWXRYR3NBVVp1M204dnp0Q2ZQYnBBTXNxYTg5bnplWV9SUmZ3bmJZVE1QMEhOQURTdlMwaklNVUZmakUtb2d5aUJKVUVldjM0TDB1ZHU4OVpiRTZIaFM0bnFvMEhLM3VfTGtmT3NmTGxKd1hCSTAwNXhvS2luSzRiekcwRUc2X0hNaXFnVDJha2VLcHpFOTBmNXJ4TWh1ZmNVYTZCS0d5VmhlQQ?oc=5",
+          "date": "Wed, 16 Dec 2026 15:29:28 GMT"
+        },
         {
           "title": "مسؤولة يابانية تشيد بتجربة مصر في تطوير التعليم الفني والتكنولوجي",
           "src": "القاهرة 24",
@@ -160,12 +166,6 @@
           "date": "Wed, 16 Dec 2026 13:11:00 GMT"
         },
         {
-          "title": "بين وزارة التعليم والمحافظين.. حقيقة تعطيل الدراسة في مصر بسبب الطقس",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqYnJVTUtZb0k1dHdlWnFHeV9GRko1R2RpOG43OEdqa2FVZkFXS3J6SmlsZVltZ1VHNDFseUFIdGVja3VXNjhRZEpqRG5UaElRMmZZ?oc=5",
-          "date": "Wed, 16 Dec 2026 12:47:24 GMT"
-        },
-        {
           "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "17:37",
+      "updated": "18:01",
       "source": "Google News",
       "items": [
         {
@@ -203,43 +203,38 @@
           "date": "Wed, 16 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "بيت التمويل الكويتي – مصر ينظم ندوة للتوعية بالشمول المالي لذوي الهمم بجامعة المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zMDByRlJUWXdKOFpqVWJvbFpEREU2NlF0VzVMcEVkYWVnWHpNRmR6bXVZOENIRWs1ZDZaUUhuM2RBd2hkV2FvTWZWYjY3RXdIQU5n?oc=5",
-          "date": "Wed, 16 Dec 2026 14:52:19 GMT"
+          "title": "«دور الكيانات الشبابية في خدمة المجتمع» لقاء تثقيفي في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xVllXZlloSHA4TkZxTWFPemJhMFVQMlpFZHFrNThHcTJLVmt0aE9RR3dtcm53UUE4ZWd6THhycnJyNWp3ZkI2X1MyOE5oSDZJcHNtY0hXQURpTklE?oc=5",
+          "date": "Wed, 16 Dec 2026 14:47:10 GMT"
         },
         {
-          "title": "​\"لا تهاون مع المقصرين\".. تحرك تنفيذي موسع بالمنوفية لمراجعة ملفات البناء والنظافة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMHI5YThqcXJfNkN5LW9uLXZOdlFLTTJnOVJNYmhNNnQxUG9xMXBpcGZrTVdoMER1T1JmTjRxOTZkcHJfQTU0bTQ1WlU0dw?oc=5",
-          "date": "Wed, 16 Dec 2026 14:41:27 GMT"
+          "title": "مصرع سائق دراجة بخارية في حادث تصادم مروع بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSkJEbUVHR0NwM2RJRjRuTlNDY1hSNTlFaFJBcWl0bkNPZ1RuOWNMMVRxRFRYVEFoQldWZFBiXzk5d1ZEVlZ3NnFiek9lTE9XN2VPV0ZTV2x1WWhq?oc=5",
+          "date": "Wed, 16 Dec 2026 14:43:01 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "5:00 م",
+      "updated": "5:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6634.0,
-          "bid": 6611.0
+          "ask": 6623.0,
+          "bid": 6600.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5805.0,
-          "bid": 5785.0
-        },
-        {
-          "k": "عيار ١٨",
-          "ask": 4976.0,
-          "bid": 4959.0
+          "ask": 5795.0,
+          "bid": 5775.0
         }
       ]
     },
     "goods": {
-      "asOf": "2026-12-14",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
