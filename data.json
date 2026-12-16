@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:03:35+02:00",
+  "generatedAt": "2026-12-16T10:52:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "10:03",
+      "updated": "10:52",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "10:03",
+      "updated": "10:52",
       "source": "Google News",
       "items": [
         {
@@ -154,13 +154,6 @@
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
-        },
-        {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
@@ -171,14 +164,32 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+        },
+        {
+          "title": "النائبة مروة حسان: تعديلات قانون التعليم خطوة لإنصاف المعلم ودعم قدراته المهنية",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQ0Z6eTEwRVNTVkdnR3A5anhpMkc3RGlzSjh4VWI4T21SY0dEbGdGQkJ6TmotRWlqUlB3Y0RmcDFTTWlWT0tOaXUzdTI5Uk02S005RjZmeGdVbGNwSUMycHN5MTJka3RSMGFydXdYVV95aUZKQzRDQUJqZ1V0RDZ0NW9sWWEzTU82MVNCaG5NR1B6MXBJbzlJcHVLMDJoTkNkV2R4MVF0SHpJbHVZM3B5VmtPQi1UTkNLd1dhamRreDE2NWVxWGVfZDVPUllTc29fajVWYXNWRmhKWjNIN3loSlR4QVBLWlBLY3hzc3hmMjI2VzRXWi04ZnE5em5XUmdyT05sV3lxejdISkdhYV9HTTlsaUVTNUFMZEtaZFUyV1A0ZU1SMFlST0NReVVuQ2p2YUMtM2E3N0NONkV3OERrcw?oc=5",
+          "date": "Tue, 15 Dec 2026 11:55:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "10:03",
+      "updated": "10:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "بدء أولى جلسات محاكمة سيدة قطعت أذن محام بأسنانها في المنوفية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJTXJxY2h6ckQzX1QtTmkyaHdnblNjR2V0N0NoTzA2d1BiQ3diNGV3ZE5zbjBselJXR2ZRUTg2OURReEdtZHhuSFN2WUlDTTg1ZTJB?oc=5",
+          "date": "Wed, 16 Dec 2026 08:44:14 GMT"
+        },
+        {
+          "title": "سقطت عليه قطعة من لودر.. مصرع شاب من المنوفية خلال عمله في صيانة المعدات الثقيلة بالقليوبية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FY2hHZjdwdXpxbnZWbDM4ZmVNbjJwUk40Q0xMbWRaUjk4X3AwUVNXUEYzbWs0N0JVSjlFNFMwMVNfdF81X2FPeHZtZkdMUWVKN0Ew?oc=5",
+          "date": "Wed, 16 Dec 2026 08:43:15 GMT"
+        },
         {
           "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
           "src": "شبكة تواصل الإخبارية",
@@ -192,22 +203,10 @@
           "date": "Wed, 16 Dec 2026 04:40:00 GMT"
         },
         {
-          "title": "حقيقة تعطيل الدراسة اليوم في المنوفية بعد تحذيرات الأرصاد",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpWmFFWUZubXFQWDQxeVZuTF91ejRiVWd6T293aVEtTVdzSF84WU9KdnIycW56d1lPTmFpSkFXMzZySVEzejFz?oc=5",
-          "date": "Wed, 16 Dec 2026 02:45:00 GMT"
-        },
-        {
           "title": "بعد صرخة الأب التي هزت مصر، عميد طب المنوفية يستقبل والد الطفل محمد ويوجه بتوفير الرعاية الطبية المتكاملة",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xeU5FXzB5NWp2dmZyaGZKNnZjUDlGNGYxUWR2bGFDcktJdzNJaUlVd0FZbVVzWHhVYTNmS0hkUjd2SktWTFVz?oc=5",
           "date": "Wed, 16 Dec 2026 02:20:00 GMT"
-        },
-        {
-          "title": "خريطة قطع المياه اليوم عن 18 قرية بالمنوفية بسبب الصيانة الدورية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03VW5URlpiZlVELUR1dXJaN2JJX0lVTks0Q1RmRVJoY0h3d3NqRkJ5Tzk3eHBPbHlsTEVtbGE0UEZTLUtSSEtsUEJCaHBVMjc5aW9SMTduYnVBZmNQ?oc=5",
-          "date": "Wed, 16 Dec 2026 01:29:24 GMT"
         },
         {
           "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
@@ -219,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "9:45 ص",
+      "updated": "10:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
