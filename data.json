@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:54:08+02:00",
+  "generatedAt": "2026-12-16T10:03:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "09:54",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "09:54",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
         {
@@ -176,15 +176,9 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "09:54",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
-        {
-          "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpdEVmanVlQkNkQnZnUGlDQmR3TTlHbldQRDVDeFBnekQ4aWp6VER5YTlEYlpHd1B2dTlnOEFMN1U5RUd4SHc?oc=5",
-          "date": "Wed, 16 Dec 2026 05:34:41 GMT"
-        },
         {
           "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
           "src": "شبكة تواصل الإخبارية",
@@ -214,6 +208,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03VW5URlpiZlVELUR1dXJaN2JJX0lVTks0Q1RmRVJoY0h3d3NqRkJ5Tzk3eHBPbHlsTEVtbGE0UEZTLUtSSEtsUEJCaHBVMjc5aW9SMTduYnVBZmNQ?oc=5",
           "date": "Wed, 16 Dec 2026 01:29:24 GMT"
+        },
+        {
+          "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FeUpWdzcwUlk2dGFxaFJvdmx1ZTdRdFlHanY2UzNCYVFYd2tnSXpVVXZ4VUE3dE5YZXRxejExMlR3RFJnd2JWUHpsbVJ6YmJ2LVZjdTBUNWNZV25HUzhr?oc=5",
+          "date": "Wed, 16 Dec 2026 00:53:00 GMT"
         }
       ]
     },
