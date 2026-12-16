@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:01:11+02:00",
+  "generatedAt": "2026-12-16T17:37:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,27 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "مسؤولة يابانية تشيد بتجربة مصر في تطوير التعليم الفني والتكنولوجي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kaUNwbFFsZE5uNnR3R2lQeGdJVzN1cWhQQzRWU2Ezcm53RldFdUpZNjh1enZHcDQzbGkxWkFxd1drNldwUXc?oc=5",
+          "date": "Wed, 16 Dec 2026 15:28:31 GMT"
+        },
+        {
+          "title": "وزيرة التعليم اليابانية السابقة تزور مصر للمرة الثانية خلال أقل من عامين.. وتشيد بتجربة مدارس WE",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSlFqdFZyUHJFOFhhSWdQWi1IeTFjcktrZFkyaFljNW9HMkEwTkJXWEFxR0JIcnlrLTFSTHFIOUM0dTFyNGUzQUZ5SHBCOTZNbFBr?oc=5",
+          "date": "Wed, 16 Dec 2026 15:23:41 GMT"
+        },
+        {
+          "title": "في أقل من عامين ..\"آبي توشيكو\" عضو مجلس النواب اليابانى ووزيرة التعليم السابقة تزور مصر للمرة الثانية بطلب من سيادتها…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxNQncwZzZYTEk0dEFvR2VfV0xIZVdHTHBEdEphelVrOXoxeVVvSGp1bWllUVBBS3JKVmxsb1hBSEZpYS0tWllNUVdqX253amF5Y0RDVE9jaXc1ZVBiaTU1WVlnOTVYcTJLOHZJdm03S2JQWUE1VWl2Z21leG1NOG42NklzR3BMcDl6eHotTXJZN1p6Z3pIUll2d05pS21Bc0Z6aDFaVktHdU8tRnpCMGVzVHRuYllaNm83a0lySWo2bGozZEhqUGVIUlV1VTVGeTh0TjBjYUhxdFFhcGhTQW04cndhcUVubHVkZVVpa1RjOVBaX1FkazNheWNPbGFkc2F1NGszblV0SzdQcG8zQXhidXQ4NVdBZms2VXpiaHB6YUpWWVpPZE9UMk1GcDF5ckl4dnNMaDczQ2JHU0VlMzhYN0Z4dDFfNjJXWHduY3I1dFkxY2Z2eU1hNk1pOE82c0g4LWhyM1FGcTZJUTRkdGZhZFl3bDR6ZGhLMzhaT2FoMkNRamplNFJnUGQ2SnZuX0NNTE15eXF6MHBJOHRfWHc5ejA5X2F5S0hFZ0VvQm5oTXhvc2J5Wk5fWUNxV1ExU3p3RWlGZjVvbG92RzhhWkRMdHpNRmoycE1DSzhVQWdsV2NRWVd2bHRqa25XUS1OWjFuWHluZ3ZhRmVfdVYzeG04dW03WVJSdFBkc0MyWUhLbXN3U3Y1ektvM0t1a21qclNYQURjWDFGWFhYbEw4RUlIenhIVDlpNHpXYnBjaDJ2anhhT1JrSDRySXJVRTlfdFQwazA4S2hCd3p0ODhFejQ4aGYtRmVHbFdHQnVTc2JuQXBNYjBiZmtseFJ3UGpwdGRFUFZ5WVNFb2hKdGst?oc=5",
+          "date": "Wed, 16 Dec 2026 15:18:17 GMT"
+        },
         {
           "title": "تعاون «جودة التعليم والاعتماد» و«فولبرايت مصر» لتطوير التعليم قبل الجامعي",
           "src": "المصري اليوم",
@@ -148,36 +166,42 @@
           "date": "Wed, 16 Dec 2026 12:47:24 GMT"
         },
         {
-          "title": "«التعليم العالي»: مد التقديم لبرنامج المشروعات البحثية المشتركة بين مصر والصين حتى 23 ديسمبر",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VjNYZERmRTNGZ0FFYmlsVXNvbG5aa05PeThWazQ2am0zaHhPcE55VzgxS2ZPNjNUYnhFOXdpcVZLQ2ZFekdrbmRuaW56c3ZlcS1uX25VZ1dJajNxNzIw?oc=5",
-          "date": "Wed, 16 Dec 2026 09:02:00 GMT"
-        },
-        {
-          "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQTVk2T3JfaktfQjNSZUlsdUpoT211YkdKcGlnMm0wZExJemVfYllrb1pFd0NHTWVkS0pWdTFyejM2REJoNklGNVAzRy1PSHB5TUEwZnoxd3ZiRUFXQXYtM1FiLWdhSEdSVXp3amZfRlRqREhyakdnY1A0U3NsUFNoM2JGUXdjTVBtWTB0ekg3TnBiajdQTUctcnJseWc1bFkzVEljTVJkdnB4TTNQV1BCcHNGNzBOOVc0VmJZSTBaOEk4NWNlbEtlS1Vrd2JreWlsQ3hKTGdtY1VVeHRZMGx6dnl5dlZBWVZDY1VGRExTME9mWnIzM3JCb3dPei1NdXJoREJYTE5sdDNsYmVIQXlUdW5GWDlydGU3NlNVbUx3ckVPMHk5NUVsZVVmbldBTjc5bFFmSWg2MDdWRzVxdXcwVTRJcW4teGh4THFaanlQX21fMjBJdTVnd2czVGozcS1NTTV5TlpGa183VkdxSjEyNzRpemhSb1hWR20zSWlRYVM1RE1lc25LWVg2cHJYbTNnaUxIZ3pxX1JiamZVUkxzUXhVYVRCc0JtMGxhaUFuNzlDUVA3ek50TEdPQXhhYnV4YVFmbExtcGg0VE5Yd21vNXk3SzJSOEZzYzhUZXZualhmc0dibXk2TkRqUjVrS0kwSmtJNzdYcnBGdW1ERDFKQk5rMEkzUWttcmRLT1RiTjRIaXlmQW1MSTFTN2g5a2YxWGxLR19zYm9mT0dzelB1MlNta184Q2JMNFV4SEVRWVBteF8yY3VfZkdKRXBmQnBFRWhYNHhmcUhwbFhSOHfSAeMEQVVfeXFMTV8xeWNTV0NUMVZ5LWM3VmlDQ3ZnMTN0eFFwVVV1RmxJM3VlbS0wNjlEd25ON0F3d2NPSEZMYXpHVGh4amEzMWRfVlo5VHdBc2o0b0FDZzFqYVFrdk0ybUVmcmJLUU03UENSTEtkSWNrLVBGVS0wZ05wemFrU2FhT3ZYb2VjTWxONXNWMXRvY1BqS2lHU2dPX3BHOGY3a1VVbjlQZnVJaVdkOHFMSTdzdUZaNENxSS1zWXlxOXVrQmxzMnhPUDkwMmtna2xlZUhGRzg0VkNjTXR0eTJaWHd2d1lDc0lWanltUmFIS3BfM3pwUUhBYjEwaEpEUXhTWHdNZEpwZUxHWUZ5XzBqZVd4bXBNSkRLX09JdGFZZU5ObkdZdHdmY2t1MUJhcFdCU0lDMDVka1diRDVGUzlJT0hadE8zLUkxXzhfNzZrQnJ3ZU9saDJVTVZwWXY0cGNwRndJcEFHUXJSUVZ5cW9tYTFkYWVOSXBwUXBlZldpZnNoMFZnbWphS051cFg2eW8yaXVXLXNUZ21EdnNwa0h2aWZpLVE0ejA2TEhDWGQ1NHZtZmpqdzJ1bHpfQlh1RnNzWHQ2Unp0V2gtQ0g3ZlRVaVVSZjl0WjByNGpDeVdjM29MNUJ4SWhaUTN5V09WWVRLY1h3Tmo3VktCbTd1d1k3LVdnWlM0SmpaenRVd1VZeVU0TGkzWmVJRld3enZvYVRSajY0NE5jbTVWdmN6NW5CVlhvcmlVX0lvUG4wM09xTW1QTXlZcmJfMWVGb3FYeXdvOWIzWXdVdzBNWHZvLXZ3NTk2WjhsVkk?oc=5",
-          "date": "Tue, 15 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
-          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
-        },
-        {
-          "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
-          "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب محافظ المنوفية يعقد اجتماعاً تنسيقياً برؤساء الوحدات المحلية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQdVZZZjBaUngzVDFSUlJaZGdVX2xnSWc2Wk11b1diVlliS0hPNkFqU3JNRXE3R3pidjFjSU03WXNrWjlwelV3RV9KbllkMVZHS1h2bUtBUnZYS0RQSThsTE8zekVsSkl3aXhRY0pFdl9BemMxVzFERzBBc0VuTFNNRmVyTFlIeFQ0OWotNERmQWhXTkJZODk0N0V1a3ZLY2tNYkNMS2RidEIxNVAwbEpIUHo0ejVHdkdMVjFBcmVHR21PUW1uZy1BSEVFdTBwbGNwOVh4RURSdk1RdkFvM1RxdU51YnNua0VrMWNtSkhDUl9pX0NaNXJuWURTVWc2a2FTd25ES1dYSEZnaG1zZHBDRHRFXzVDbzRTRGhKVUd4TmtyNUE4bkxDQTdURmRjcTdsQ3F0YTliMEJUYXB0cm5jSldfMHRWbUxWOThDeTdnOVA3WGs3c3hsZUFONTJ0NjJMcTZpdG5oeVpaZktkZ0JCY2h3SUx1SC1QWU5qejVR?oc=5",
+          "date": "Wed, 16 Dec 2026 15:06:23 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي بالمواطنين ويصرف مساعدة مالية عاجلة لطفل",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kdzJkNlFzM2Q3Zm5Jd2Rlcnl0LXVGWkhXVHZnUzZ6ZEtDVUp4N3N4SUlRdC01S3RUM1o5anZwRlFMaUVyYTJvMEQ3X09GbTB3RFU4TS1mdHhsZmF2?oc=5",
+          "date": "Wed, 16 Dec 2026 15:06:19 GMT"
+        },
+        {
+          "title": "إعلام المنوفية يناقش دور الكيانات الشبابية في دعم المبادرات التطوعية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPMV9ZbjNGRXQ0M3NxTFJOOGVUQmVuV1kxN0RsUHdpUGp5amxBMmJSUHN0enYyQVp2ZlBGWFZWanE5dmhIbmJlek9PT2FmRVBMeVN4QTI3T0p0SnU0TWhlZ19Nb0lLZ0RSckR3OFVuTFV3ZHU0Wlk1Z1E4Sl9pbEJlWUcyV00ySnl2NW5SRy1qajdsWG9nM3R0c3JkdmliX2o5bUpSaGZnY3RtLTgzRmxBY2J3eUNzTTVEeHFkbjJZTEJNREFLM1JVWThJZ0p5ZnFwLVJPUkJLZ042LWpQSWprN2RkSHp4MlRHQ0xtOUN5blJ5dHd4WU54bmtkNDlOQlFZdmFXUl96OXNnQVppSl82LURFX2pCWXN3YmRUX3AyRmoxOVQ1VEROZXZkSnVIUzJPU0pfMFJuTmdWVDVibkhsZWVHcFhkMkptdzBTaU5CbnRMb3N1MjVFRWQwVHJ5Q2NzWHJBcVppenNHbnJLQWx0M1h1UUZKTzhLVWhLd25B?oc=5",
+          "date": "Wed, 16 Dec 2026 15:04:26 GMT"
+        },
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الأربعاء 16 -12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPaENyX2p4eGpPeVRqbURuZWVQZHJ3ZXpSMXR6VG90cFFDSHJhd3NwU3MxMXNRMDNCZ3F0V3d3dUJaQlBTNUVZRVdyeFc5cEFQelBHcGRyM0gtbWZQNlduQXNxUDZJMnUyWmlhRlI1UDhrUzk3X3B3VmZ2OUxRMnNVRWN2Ylp5Z2h0THdQN2lvYzFDS0ZQa00wTUFkMDJNZ1hvNWZCVVhzOVJsX3VSTTVsUnN1OTlKVDE4akE4eHBneGJpVVpKOVd1N1dIX1hPcld2UUV5RHR1cHlGa01IMklPN3ZCeVV5b3BMOGNFdkFhSEdFUjdTMEZ6aGtBZ3R0a0ZzaVZYVy1aX1FYODFvelRKMWJLdzBHb2xab3RxVzRva0VIUE5YQzNVUFl3eTZheG54Rng1QUtHRXBjbS1YRVB6Nk1tc1VWMDNTb3RNbkYwYmh4ckpSRHdkb3BqcVdCSm82ZndsY0lPUnl5R0Nha0lfblcyN085NkZyZHdMaUt4Ni1xc0tzUnR6Qm0xa1RHelpqRmh3LXJLSWVzcU45ZFMyUjMwRXhmcVlYZkItQzJHSW01TjUwa3BhWGZR0gG0A0FVX3lxTE5TZU0zdkZyUi1YNm5XbndFVWQ2aDV0WFNlNklFQ29OeTlQTlRjQ2FCeFlmZF8tSU80Zi1obUpaQVBBMXdQX3FYZUJNN1U2LUZNaTR4NGdfaDZJbDJEMmxLVnlVN0pLeWdfcEdjdDg4UjV3YXc1UDVlNmVqdnlYbjN1U01Md0tJSDdrUXVqbDZnR3BZOWRmbmNjMFQ3UVJFUmZ1bTh6eWN0RGdsMFdQdUpOLXNsVFo3eEJZV0FrUHRsdG1mSzlMR21UcU83QWc0VV9wcy1sREV6OTZBcm9TMUw5LXhZcVEzM1pkdG05ZlBHOUgxbVBsaXdpNzgzZ2RRYlhHd0xaSkpKYU9IRDR2dU1HaVRxa0F1czhfOWN5NjVqY2g2Y3dvay1QQlBCTjQtQnJjRHJzbjBOS1BCZkt0ckV3YXpFN1NQckFHdzBwSUdCTkpnNFlMRHQta3VqRGFiU3MtaVM5RDJZUHJhWGxJTWY3Yk9icHVSS3NHSTJxMDJ6d2tPZ2xQcjRuM3J3akdaaGxkS1loUFBLcDA2YnY0OGNQWG4tdDdoc0lCOW9IRWlZSWFrSFk?oc=5",
+          "date": "Wed, 16 Dec 2026 15:00:00 GMT"
+        },
         {
           "title": "بيت التمويل الكويتي – مصر ينظم ندوة للتوعية بالشمول المالي لذوي الهمم بجامعة المنوفية",
           "src": "شبكة تواصل الإخبارية",
@@ -185,56 +209,32 @@
           "date": "Wed, 16 Dec 2026 14:52:19 GMT"
         },
         {
-          "title": "«دور الكيانات الشبابية في خدمة المجتمع» لقاء تثقيفي في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xVllXZlloSHA4TkZxTWFPemJhMFVQMlpFZHFrNThHcTJLVmt0aE9RR3dtcm53UUE4ZWd6THhycnJyNWp3ZkI2X1MyOE5oSDZJcHNtY0hXQURpTklE?oc=5",
-          "date": "Wed, 16 Dec 2026 14:47:10 GMT"
-        },
-        {
-          "title": "إعلام المنوفية ينظم لقاءً تثقيفيًا حول دور الكيانات الشبابية في دعم المبادرات التطوعية",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIaEhxTW5PQWFEOXZwbWpDQzVSNFlBSFpDb3Y1dTJUa2JjLWhZeE93NzcwR3BKc2puUmxYSkR2Q3hCSmpoQjhrYkNJbXZ4dw?oc=5",
-          "date": "Wed, 16 Dec 2026 14:46:06 GMT"
-        },
-        {
           "title": "​\"لا تهاون مع المقصرين\".. تحرك تنفيذي موسع بالمنوفية لمراجعة ملفات البناء والنظافة",
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMHI5YThqcXJfNkN5LW9uLXZOdlFLTTJnOVJNYmhNNnQxUG9xMXBpcGZrTVdoMER1T1JmTjRxOTZkcHJfQTU0bTQ1WlU0dw?oc=5",
           "date": "Wed, 16 Dec 2026 14:41:27 GMT"
-        },
-        {
-          "title": "اجتماع هام لمحافظ المنوفية مع مديري عموم ومديري الإدارات",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4RTB2VUZGWUJZMllsSTlKR1kyTW1RZjhuOHI1OVhxdm0wV0pPczRWM0hwSEJNNEdkdnM1UlNfZ0pWZll6c2dfMEt4SktzeHNWVWRF?oc=5",
-          "date": "Wed, 16 Dec 2026 14:40:08 GMT"
-        },
-        {
-          "title": "«نفسي أموت».. كلمات طفل المنوفية تبكي والده داخل المستشفى الجامعي بشبين الكوم (فيديو)",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ubnZpY2Fnd1ZoUUd2T1BoNk9vQkV5VW9lOVZkUW5BNDdKTDVEeks4algxVlhtSWxoSnlodnhiUEl2d2Y4MXFR?oc=5",
-          "date": "Wed, 16 Dec 2026 14:40:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "4:45 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6634.0,
+          "bid": 6611.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5805.0,
+          "bid": 5785.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4976.0,
+          "bid": 4959.0
         }
       ]
     },
