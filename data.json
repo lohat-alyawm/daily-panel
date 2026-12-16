@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:01:05+02:00",
+  "generatedAt": "2026-12-16T15:52:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "ننشر تفاصيل مشروع قانون تنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOVk5YaF9hclRSSFRoV2dPUnJUZkpLTXpHUU41bVNRMjVGazN0R19qeXdJbVJQUlVmdmtxcXVhcGlCbDhjX1otbnlwYmRtYWZUX2UyVHFWeWhScllwUnlIUnY3UmxnTmdfSjZXaEEtLWpaUmttTkRBb1ZxeGJXa2hXYi1XMmdWVGZpc0J4NW9VanU5SHo1dkNGZGl0NVFlRVpyR2Zpdm9oaEs1WFFIbXlHSVk4cnYtX0NlalhUdzY1SW9xZTRlUzB4Zm5HOXJGVlUxdWlVSkgwMGJ1M0RHLTVfU1dVc1p3bTg2V3BGMi1CN09XQVg1WFRScjBRQWRMb2RiOTJFRWxlWjVVNmtFaTlDbG5jeFNqdmRTWHRyZ0NTVXpSV3BBa09SdUdHQjNSdXJ3b0xBWVZybjFMeXNIdlQtd1EyenJTN1FyQnpoTFdDNEJFZTJpeWM0MG5peEotR01LcFpkUmRsbm1Pb0ExUldLVktNb1lQNG9JN2I3VkVUTUpXOFZGOWxFdDljbFl0QmJHYTdiWWR4YXNxREtmSFMwWTI1aHpRajJaZjdRRWJyUkU4VHlfSUxzRG5fdWNrTmxjalpORUJqNTVSYm83QkhWdUM1QXJXSmZPUmlfdGxQSlFCSXM5X3FQWkZmVW9lRlNhQ2lMeS0xRk8wbklfX1lyT3ZqZnJIQVVXSVBEODd3X1hFTHh4T3FjNHdQM1paSnhGd2MwTVRBVlZsbS1GdlNmeng1NlROVE3SAbIEQVVfeXFMTzkzQ3EwdGxnYk1ad2VLTkdfaDRIWEN4QUhzYWl2UXZHaV80ZHJ2WnVqUkV0WWt6dlVTQWl2Um5LZldHMllYMjUzQVdheXdWaGlwbDVwQnN5Z0JjUzk0ZHVFTkRBNWJIUlFrMThlNE9fNF9paU03Y2sycFJNOUNVRFExeE56WmVicEdYdVNhWnNFVV9NVmlRSFpZOWZCeGZCejNsa19odkF3RHRNZHdSV2FkUGZCa1JtR2t6U2wzQmw3aXRfNGpEOHNvRmpjS1QxZEhJdnNvNHpHdXNjRWFNX0JoTTRheDlyQmFWaS04UW1WWnlFU1J3NDVTLUl0SmV0Tzhia2FoS2QzUGFwTUs0aDhvR3c2Y1BpQnUyZU9XbFRfNXFWSVRsbUo4aF9Xc2NVQ1NRSmttd0NHcjBGN1FuYWU1YU1PbmEyaUNFRjFYaVB5c0h0WGlEVEN5MURrUEQzbVlGZjYtSjRlbkNKR1hsYjBnS1VOMzN1anhnbGF1VHhGQUtPOGpydmUyWWVSYlZjTDBXSVlXQnBIazdSTzZyX2JoRnc3TlBOTlpLemYtNUJlak5Wbk1HNlVIdXRwaVE3cWg3MGVmVlNPR0pseFp2Z3Z3ZEtfcXV2ZVNDT1RwaU8tMmR1TWxfVE5TNnlWMzNHY25TR01BVWVYRlFHNXd6MnEwRUx5RUZ6S3dpTjhnN0xSYnNtNE1Ea3pFUUtwdVUzMU5FOUhtVlk0VmI1Ti13OVBEUQ?oc=5",
+          "date": "Wed, 16 Dec 2026 13:48:48 GMT"
+        },
         {
           "title": "ضبط قضايا مخابز سياحية ومدعمة ونحو 7 أطنان دقيق في حملات تموينية",
           "src": "اليوم السابع",
@@ -121,31 +127,25 @@
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFlEUnlmOHk3RW05aldEN3NOSjlsaUgxLXRhdmNGWDh5TTFSRDBIY2E3ZjVNaENqcGlFbHB0S3A2ZzktRDZEaGk0MVpOdFhOUXlVTDRaWkZJNDFVS3FrTWFQNkZkcHdVZXRIQVRnRmNVUFBoQmVEVjhMa3hBbHd3amd2Rmlxdm5IcmtwRWFuOG9NbnU5U0tWVzVnX0s?oc=5",
           "date": "Tue, 15 Dec 2026 19:30:48 GMT"
-        },
-        {
-          "title": "حماية المستهلك ببركاء تطلق حملة رقابية على محال قطع غيار المركبات - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNQ3ExbmlIZEZrQURLRklDT2VFN3hOeHlMV0dVUzREYzJiZ2ZVdXBxZWRIMERFcUxvSjFnUEl1SWpIOG0tdFdYaDFrd1Q1Q2RPeUpCdC0yWWZmOXBWMC1ldFNidjEtekVjUVlUNC15b3JIZ2VVN0REajQ2aV9zbF8tSUFmUHE0bHdfcndnVnB2S1dGa2dOX1d1N1VnYUhuTHJmYTlOMEo5X2d4UHAwVGNFRlhyeUVLM1ZNWjZub05RNW1CRnBBNUNzb3h6T242TWtLU0tSWDdqajhLQ3dzVGpXdHdnUlhPQXo1X3dfMXRjNlk3dWk5UG9fMXZhNG05TXl5T1ZVQkJMSUh3aXROS0dQZ0N3dTVnRi1aMFo3ekdrTy1LeEdic3lFZnVoMGNzTF91TmlHOTZyTkhRMVRkOVRsS242TldOVXFVa3I3MTZkYVJkY3ZVc2dYendPYXN2NWN4cEJaRHB6d3AyN0xYenJyQ0JPLVl2OTkyUDFQVkFMcGszZzhDUnhVdzd6a0kzZlFScTh6OExWLTRGbVJTVFpfbUdEbEpJREFfamNzRE80Sk1TLTV1OHdFajNFMXFPUVJCSHJibFd3?oc=5",
-          "date": "Tue, 15 Dec 2026 16:22:45 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "تعاون «جودة التعليم والاعتماد» و«فولبرايت مصر» لتطوير التعليم قبل الجامعي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZF90OTZRTnVTZTNoWUNtVml4bnc3LWZBNGNoVUo2RWc4MjlGX0NoM19QX0hmRnU3d09QUWZsWUhubUs1NzVNLV9Ua1Zlbk1VVmRLZ1ljUldOU01MSWxj?oc=5",
+          "date": "Wed, 16 Dec 2026 13:11:00 GMT"
+        },
         {
           "title": "بين وزارة التعليم والمحافظين.. حقيقة تعطيل الدراسة في مصر بسبب الطقس",
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqYnJVTUtZb0k1dHdlWnFHeV9GRko1R2RpOG43OEdqa2FVZkFXS3J6SmlsZVltZ1VHNDFseUFIdGVja3VXNjhRZEpqRG5UaElRMmZZ?oc=5",
           "date": "Wed, 16 Dec 2026 12:47:24 GMT"
-        },
-        {
-          "title": "تعاون بين «جودة التعليم والاعتماد» و«فولبرايت مصر» لتطوير التعليم قبل الجامعى",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQcGpWWUFNVktTcUVQaDlha1FyRnMwY0JSWkU1cnZuZXRDU0JLWWk1NzVOMGZqUGxleVBQVmUzQmdQMXVfNE5iNDlpdW1pM1pyZDRYNkRYVXpzVVl3V3AxZXItc19jY19uYVNjc1A4QTF0SDR3NG0yRVI4U1lsY04tS2l1SVB5LUdGTkZfcWIzMjdvWUxvd29ib0wzRlJQRnFWLXRqVktpOFhIM3pMWWpPckRNTWNNT212NDJDZHU0S1JZS0JuY2QtZlYzSWJLbVlUZHdYNmh0OGpFQjdrdXhtM3U5dXBJWlZ4MXIzR0F4V3BFQVZPWC1lTXdETUlVWlhSdkFNOEFvOTQ0QzJZeFpqQUdDVWlSNVpQSGs4ekUzTnFYNVpwWEZVdDJqS3U5U1JvOUxVVjB5RDhyMkR3WncwTUlWWnlib0dTZUlhck5ZWncxb1FNQ3FYZ1BLeFZUa2kxRV82Y3NDckJtVHgyOFUwVmhwalo2VXBVcGV6ckNacV9pZk0wMFhucWU2dW0zN2R2b29neDFNaHJjYU85NXA0NkdqNUQyY1A1MVFVRjVQOW9lbXU5SnBUejR0c2FZZERnTkhGYWMyWFF2MnVRVDk3QlNWSVpaSWk5S1pBTEZqUXNqVUJJRXFhQmZGSy1CeVFlYWZvX0MtMk5WU2k3bkMxNE9nWkpDTUNNZjVwZW42NTQyTURySk1iY3lnb3ZadXNVQjFjcXNZc3RtVnUyTVpBcExUbkFxQXhjWTBHNmlLZnBVbDUzeTVj0gHCBEFVX3lxTFA3OUFlZWNDeTctUVRUT05WUEdhaGVDckdGUWVwOE5JWWVEcnRYUDhwWm1nRHdHSDBYd1ppU1M4djM2WnNpUHF1SHUwTnUwclp6TU5wcERWX3U1MDBoY1BVbHhVN29lSC1hcHRXQ2VwWmYxbG92N3ZpTWh2MUFSUndGWXpDS2tNWmFvTGNEdXBDQ0xaWFF2SFZ4THMxYmYxZWZPb1ZhRWdYUXFCQndmMS1SS0dYYzlmWWNLYmllSlJsWGktR2h0QmphVlN5ZXJnT0drb0RBaGRKSWFzX0tIYXk3bnk4X0s3WmR0SVV5WmFEQmJHdDNLcEhFajQ5TGdldTJ5UnFOT2JlaDhPd0JHc3ZaeVhBUFNabVpIdzhqSmVFWXJRbEFRZm85X0VMem5mNlJVUUM3bEpWTFlSMmlkSXJIcGdCOVlHM2lZRnd5WmV3dmZsWFNjMUNPbEtZRURJMGtqd2c5cy11YU9TdTMwdkVkRjZTX0tkRnFreG53VElRbTAxU3pWVjhhSzFqaVVrX2JnQmpRR1kyejhRUG9KVXo3cTRqSVlCZzk3RUgyY3hjMXd3V1oyM25jSmZ0d2VpUkREd2FKeFh0dEwwb0otUExHYjFNWTBLWTNseU1sdlhqUDZDM0h5cnpkdzBMZjVjblozZExOYTVnRzJ1SGFfaEFmR3dBdEZjVXFKRjV5U25XOUlpd3B3SklzdlhPcnZkUkVGdmFtOFRwOE1OMGtveUlyZnZqclhVRUlGMXU4cUpjY0h3?oc=5",
-          "date": "Wed, 16 Dec 2026 10:37:00 GMT"
         },
         {
           "title": "«التعليم العالي»: مد التقديم لبرنامج المشروعات البحثية المشتركة بين مصر والصين حتى 23 ديسمبر",
@@ -175,26 +175,26 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
         {
-          "title": "تنظيم معرض للملابس الجديدة لدعم 150 أسرة بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N3N3M1hfYjdFVy1Da0dnVjhBUW1XYkNpRUkxYkxNNGJwLWxHcHM2alJqLU1yZ0JQU2EzSHJ4Z3NtcHVFNUpuZWlKQ2hfeXBOVWlJb0YtZ0lQNjN0?oc=5",
-          "date": "Wed, 16 Dec 2026 12:43:51 GMT"
+          "title": "قصة معاناة أب بالمنوفية لإنقاذ ابنه من مرض \"الذئبة الحمراء\":باع أثاث منزله ويستعد لبيع البيت -صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxNeGVITDROb2hFM2dEUDBuNGlwTGo3ZC01NUxFRXZ0Z0pfWTB6S0t5RXl6NW5BVXc4TzdlSjBDa0ZsZ0dGcmw3SFp2aFVNVFBTMzZXSjFIZDJIdXZDVGFqSUpXUlJLdTRQOUxjczF2ZFFhb2dyYjNBWVhSaTJMLWFJS0dnTUlzZE5NTkFrT0QxREpsZkY5Vks3Zzl5Ql9fMXV5OHd0bWg5OGdIM01xaDBlMnhlMzh6Tk5LZE11MkFQZlI5cDFrd205bFhHeUlyZmdIR0tFcVVxSnJqbzQyZkRGZU1ETDJLTWhCbUdKRGFvdlQtT2J6NTE3OTlfX2VYTklEQVpvalZ5X3BaakZnTzJrYVFOWWNkYjFIMUZDSWtxa2ZXZlBVTGFxM2YtcGZ2YVVudXFaVll1Uk9yZ2xXU2dfVS1nMUVwX0hXMV8xR1RPelFxeXdQTDRSNWM0MjZWbkMyUi1VOUhlc2puZjhhYmc3Z3Itdnp3WVp1aFhwS3paT2NJY3FJQlVBSTNpbmZPbWUzX0ZCdmVWNU4wWDdzb2FRU1I3U3N5SDg5Q0llSzNTY0JWcktiRTJCUjNVUFp6emQ0MEVSNDZCak9wOFBvSkREUnZKOVcxNGtobm5ZbmY1RmJCNnhLMkQ3aWZIc3llaUhXTmptdl95VlZRRGMtZVllZjNKSzU5XzZfZDlkVDRMclB3MG9uQTVDRkRwZG5YNlJwb29vWVh3LTZJdDhDSTk4d0xYa3pZQzJPVHdqT0w4QjBPUk4yS0gzVGUyakx2a3plLWFVMkxsWlJtdlBLV2Z4UHhwUFlFQTI50gGDBkFVX3lxTFBuc1hnZ3RqQUktN3JuVEtRaVhVTkhMd3lRN2ZXNjl2SkZIdENZS213THlac1JkMU9TVS1OYUVGb1JlOFdxS2VQQlhEdGNseUx2cTBkamsyN1ZvRWZ0ZFZyTWtfVXVQUld1RkpCMFpHZ3lCRzI0UDgzZjNBUjc1ajNEelNTYUNEYWswR21zOFRKUlN2b3ozTGpZc1RJR3BZSlY1aDl3ZklpMkEyaWRRMTRZUTJrZUxNX21XUUZCYVU4QjhockRFX0RHSnhFb01IV21qS0d3a1NzSXowRXljdjZkTzh6dHZieExIc3R2Z0ZXTUMzTHZSdWVRRUJpMk5rTU5WNTF0djhzdjhpazVvQVI5aEFaaXI2cVo0bVhiak5sOTk2Tnk0OUpkbERrU3pncmNLLTI1Vmx6MktYYkthY0t0TVZGbGtkTHVzWGFqcGswZUY0ZDFfaGJHVVY1eVM0aTlvbkllUUhwZkp3WlRKX0tDZHNIbGZoT3Vubm15dWZBOUdqbU1tcXRWWWhnWE4tWlh0VmlYaDFPVVo5N2szSHI1TUFHTDFISjUybEtNVW9QREQ0VEJjaUhWTHllNHdRcG40ODhZbUMxZG9ZRzhmUmJkZGRLcGFQUW5lNS03VEswcUZ5ZTJ0RnJvdnVqNlIyanNINTB1QjUyeHJLeWxUeUJzQkZZVWtWeE9RUm4xRFV3bzQybURyMnVmalpIYnRfRTdrbXlGTXAyYzZZbGhsR18zczNVbHZ2aFFuZHItYkE0cWFNUjFScEtxNlQtZnR1UzJteGVoVmZKTWUyYl8xWEhoVGRTc1luVTFmSTZTbUZ4QTNsbTVGcGM3SWMzRERWSjE5SnNaSjdtTTYwQTQzbTNLeXFEOU5rTDVZSjJxRXJ5bkNWVjk1R1M3VmVnakRXTHFDR3BTZDZNOXdrZkR2TUpzb0dmb0VlYjVIeWJneWctUEhDZGZNUGhoWXhGU1NBR014RFJSZnhJdGl4d2pJdXpRY2VSbzVpNGdIdG14eG1wM0Ywcw?oc=5",
+          "date": "Wed, 16 Dec 2026 13:35:24 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يعقد اجتماعاً مع مديري العموم لتحديد آليات المهام الفترة القادم",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOLW5zb2FFU0M1cUFjbjhjUXhUcnItcElJNHhHWl9jQ1REV3c3YjN1TTVCQ0EzakExV3hoOXBpcUc3MllGaXlkSDJ5ZUlUWGxrX2U5a082c3IxMmtfaExWdVgwUzVsRGxWOXdJVm5hczFRSnkwODlvM2ZzSGJGd184bGFTcHlRV2xVR3dIQjg1anNZNWVVS3lGcnUwdDhxRkhsTXNZS2k5bDkwNUZPZDNvRC1vRDh2U1Y0ZERINFRhcXVXQ1RYWFBsNUUyLTJBMUVCWXBLRFZfNWVQU0E5ZmRSRmZUTlRYdzRCeDZuSzRYTkRNb3V6RW8wZHI1Tk1xVllYTVQ4aGRzZlB3Ym1oekFackVoWDl0VVItNXgteXlVQWo3Y1hwWmhoNmZYUkhsV1ZTTHlfUGtsdWpWUHZOR2w4SVpkSkFzbEpOdEZRV1pWWjFZX3NjcExsazhRSElrWUswbWhFZmNqMXVsR1ZZd0psdFFfWjdNY1dZZTJkT0thaWJaZDdreFFUSDhpQWk3QXBhTEhWTExmN1Y1U0gxTUJLNDhlcVRFS0RzcjFnM1Q2bDRMX0ltTnlDd05uaGJ1LUxJNm1VNEpvQlhLR1RlcjU4V09EOHpxTzhnbDNrcS1OcnREV2pwem90SVpLNGRCNHBEd0hITjV6M2VoX08tNXRGQUpNVWhiZTJueWhaWnZIVTJiQmZCU0ZWSUpuX2x1TGlmdzYwMzlMamRCaHp2OFRFalpfTHFpMmtXaFp4bHVKYVhJa01ncXBad0RnMDdFNFdKcTZMR1dvYXBSdmw5RWIxdTBzQWNTUjM2M0Rld01nNG1naUVBc3pyTENMb29OU1NNVVJsanVxakZvQXB6Ync?oc=5",
+          "date": "Wed, 16 Dec 2026 13:16:00 GMT"
         },
         {
           "title": "محافظ المنوفية يطلق \"خارطة طريق\" الأداء التنفيذي الجديد بديوان عام المحافظة",
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LZlhfSlM4OE5JRzd2UlRvRnU2Wl91MGxxZzNuR2lqb2UtYXlaV1BlaElEYXlxaFpIem5ubmdwX0JkOEM2V3RTWEZZLVFXUQ?oc=5",
           "date": "Wed, 16 Dec 2026 11:37:11 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يجتمع بمديري العموم والإدارات لتفعيل الاختصاصات",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPcDVMNGtuS1V1WGhnOGo1RElCUmJnSjRzV0x3S0xlZGxyeU1BakROLURhMElzOVEwb05feEE1cVNrdmhQcUo4blluaEctbF93N3hUdThucTFuY3VaYldNQW9kWHhmWmFBZjE2enVteDBoZlRuZEY2RDNNTUlrNi0ycG9yRUpWbGVKOFFOSVJWaS1ZR2tFRUxqSDd4eVJ0bXpiV0lxMWotQWlRbjU5MlBRd2lLX01ZTFpueE8xNThtT0hHNWIwNU5vaW51WDFZbVI4RnY4OVlKbS05cEhtMXUzVDFUT2tNNHZnX2pRMEdxOHJ3aWQ2WWlKRWcxOEM2NEhGM1JwQmVGTHVVR3dlenpfVGtpTi1PR3hvYjYySFlaNHJSVEFSYktmZmlDQURYSXZBS1NrS3EyZ1Bhdno3bFlSZ0xsWm1SUzdTNWV5WmRsNEpxY0JUbFZYUEcxMVVDUjlTRDdhMDFPbUVYLUpUdVhaUTFMQmZvN3FWdWhwWEozUHdKVmRw?oc=5",
-          "date": "Wed, 16 Dec 2026 11:35:54 GMT"
         },
         {
           "title": "مياه المنوفية تشارك في قوافل توصيل المياه للأسر الأولى بالرعاية",
@@ -209,32 +209,32 @@
           "date": "Wed, 16 Dec 2026 11:33:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد ويكرم السابق تقديراً لجهوده",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxPTEl6cEotN1pEd0FBbkphLV9LeHVaUmFXa18yOHlTcHBvMWN2cUF1NHBnZVVWNW1pQWZUOXJOSmRrQThhNDdjdTUyWGROUlR3X3VRdTdGa0t1ZzNQUmhSWllKc1owNGlmZzNfd1JsWHVVekxzN29jcVgyRGR2V2JEazNzOWZ6eFdxWmJGWVEwd1FyZlZKVTZUUVZ5bTlVbFIzdDVLSF9JRURlMzdjT19ncjJ2YWxaWWFiTWZudVlDazZNUVRQTHo2cURzYXl0QUVwODd2TElFclZWUnB3S0dPb2twRDZKUEYzYmxjN2ZCc1NtZzA2OEdjM3VHSHFVM0VTOWhPR2plSndMQ2JMcDJQTGttRFhVWHNZSFpkeXlwRXpvQU44dDlqUVVsa2oyc1dJV1RUZV9YUktqU0Q0NVk0WmF1a21jQnVwUXBHQzA5enRvaVBlcF9mbnZTcnpkZ0NlTTUwWnZPNFRlRTBHUGhrY3NEN1p6N0xsVWZabFpRemRpM282ckxHcDFLT3Y3TUsyX3NGNE5qOUJaaTVqU2ZvdHBsWjVpWkVJeDc2bmNiWEpZQjRYS3piVVNoMzdqRTB6dHdiWFdKR1hrbEhTZ3RyNzJXc0Y1S0hWcjNqZVhfckZCMllaLTVmQjdMTFhDdGU2bkI5MmJCVVNZUElxSnhITTZ0WG5PMzhQeDFZQ2JoSUR2NkxSa1Bjd2dkYXZfMHhzNTA4a2tPVkpDVjBqVDQ0SFhhdnZJZUc2UkVMQzVYQjlfbWNGY1hOcmZnclVobnVYeDg4REVmVUpYalE?oc=5",
-          "date": "Wed, 16 Dec 2026 11:09:12 GMT"
+          "title": "الخولي يشهد افتتاح المعرض المحلي لـ ISEF",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNm1CVEcwZldWQzZuWmdkX1lWZ0dMVDNnTWtqQTRMcHFuWmZkOGQ5T2MzMkttbnJhUU1tWWR6NHA0QWlnbVNaVG82Z3J2cW9qeXYw?oc=5",
+          "date": "Wed, 16 Dec 2026 11:18:09 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "2:45 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6651.0,
-          "bid": 6628.0
+          "ask": 6623.0,
+          "bid": 6600.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5820.0,
-          "bid": 5800.0
+          "ask": 5795.0,
+          "bid": 5775.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4989.0,
-          "bid": 4972.0
+          "ask": 4967.0,
+          "bid": 4950.0
         }
       ]
     },
