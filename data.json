@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:34:15+02:00",
+  "generatedAt": "2026-12-16T19:01:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "13° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -128,19 +128,14 @@
           "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOSzFGNndEdzUyTENaUGdyeldYeHFteDBaQ2JHWXlXRVB4TXdDZGxZa0dINFFqN045WFIxd29vNXRmT2w0ZnAyZFFRdmhOc2dqYWJQMHF0SGNvNm9YS2RiNzRZLVdMak9EUXI2eThOMFd1NllxX0xnVDVjeUhvQzhuQ0Fna3l5VGVGNGFfOXBoZktkV0x6UGg3UkR2T1ZjdUFVY0lNakd4ZUJDZlZlMDhwbHBLWnVwSFczWFpPU3BZSk9CT2R3OTVBQV93VTVkOGNYVThTVHhXSVRXMDdQSXJJR19fVENLQWx0Y0ZpY0ktMG1fanZNMjRKSG52bXY3RkR3QjUyTHFxR0FxYndiMDJxdUNZTmVVcXJRenlST3V6TWJvejJrckxldmY0bkZCVW5ydEl0TkRSSzZVeFBjaU9ZVjBCSWVscFNSdEFOQVdOQWdQdFF0ZENsa0RLVEVUVUlBM2xBQVA1cWJicWl5emRadWxMUElDek5zeHQ5SzBaXzM0QTRIOXoyeXg4S2tCUkZha0Nlalo3bFRtNWk1RjUwNnpVdVhfTXJV0gGjA0FVX3lxTE1KTHpucW05RU80WXpIdDZTblFmZUpJajBPdTJJQVpLN0JodXduM3BoX01HQXhaQTljOHVsSjZtdTlibGZmQmtBT2NtUHhHeDBfZkxadVlLcjdKY2dLNmdGWnNCRFk5NHVMRXo3ZFFCbG5fNEhFZU9oSFZkY0w5eWNkUmFmcjlnbGJYTVJpeEJnU19RWnV2Mlp6ZGRFOFJ5cU5hS21ZQ09YZ1FHdWl6SVdBZzlPWERpSzhXU2I3RnFJSFhTYWcxb1dxTjRidnZ4OFBHSXd4d21mSUk3NjI5eFpkczdYVmN6eGVUY3VFTUxPbnpxemJLWVU4dmVQQnhSUjVWelpDSl9CMHRxb184Rlp1dFlfX3NMUHJTVmZPNTJYNzVUMDFPZU5SSkdIY3hVeU5ZMm1JNUV0QjdzMGZZREFsZGhWcm93RW1CSXVKZmVtRWtuT1R1eF8yNDQxdHZEUG5YVHVzWWM0ZC1zaEhWM0NsbDd2eXBlWVFWUkpVZE1SbzlwSnlUXzFWZVRjMHJIS1pBZHBlWlJnNVNhNE10ZnFJSzNZ?oc=5",
           "date": "Wed, 16 Dec 2026 09:27:00 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "18:34",
+      "updated": "19:01",
       "source": "Google News",
       "items": [
-        {
-          "title": "في أقل من عامين.. آبي توشيكو وزيرة التعليم اليابانية السابقة تزور مصر للمرة الثانية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QQThWRWZ4RHJ2bW5iT01GZjJaWmE2d21oeF8tdUJWdUJmNlpmVjFvT1FaWTFiNS1FMk1ESGU1QTMxVVVkQTlEcDlDTU1lVGlDRDFIaVZLNkNWRUlF?oc=5",
-          "date": "Wed, 16 Dec 2026 15:50:01 GMT"
-        },
         {
           "title": "وزير التعليم وسفير اليابان يزوران مدرسة WE للتكنولوجيا بمدينة نصر",
           "src": "اليوم السابع",
@@ -170,12 +165,19 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxNQncwZzZYTEk0dEFvR2VfV0xIZVdHTHBEdEphelVrOXoxeVVvSGp1bWllUVBBS3JKVmxsb1hBSEZpYS0tWllNUVdqX253amF5Y0RDVE9jaXc1ZVBiaTU1WVlnOTVYcTJLOHZJdm03S2JQWUE1VWl2Z21leG1NOG42NklzR3BMcDl6eHotTXJZN1p6Z3pIUll2d05pS21Bc0Z6aDFaVktHdU8tRnpCMGVzVHRuYllaNm83a0lySWo2bGozZEhqUGVIUlV1VTVGeTh0TjBjYUhxdFFhcGhTQW04cndhcUVubHVkZVVpa1RjOVBaX1FkazNheWNPbGFkc2F1NGszblV0SzdQcG8zQXhidXQ4NVdBZms2VXpiaHB6YUpWWVpPZE9UMk1GcDF5ckl4dnNMaDczQ2JHU0VlMzhYN0Z4dDFfNjJXWHduY3I1dFkxY2Z2eU1hNk1pOE82c0g4LWhyM1FGcTZJUTRkdGZhZFl3bDR6ZGhLMzhaT2FoMkNRamplNFJnUGQ2SnZuX0NNTE15eXF6MHBJOHRfWHc5ejA5X2F5S0hFZ0VvQm5oTXhvc2J5Wk5fWUNxV1ExU3p3RWlGZjVvbG92RzhhWkRMdHpNRmoycE1DSzhVQWdsV2NRWVd2bHRqa25XUS1OWjFuWHluZ3ZhRmVfdVYzeG04dW03WVJSdFBkc0MyWUhLbXN3U3Y1ektvM0t1a21qclNYQURjWDFGWFhYbEw4RUlIenhIVDlpNHpXYnBjaDJ2anhhT1JrSDRySXJVRTlfdFQwazA4S2hCd3p0ODhFejQ4aGYtRmVHbFdHQnVTc2JuQXBNYjBiZmtseFJ3UGpwdGRFUFZ5WVNFb2hKdGst?oc=5",
           "date": "Wed, 16 Dec 2026 15:18:17 GMT"
+        },
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "18:34",
+      "updated": "19:01",
       "source": "Google News",
       "items": [
         {
@@ -191,6 +193,12 @@
           "date": "Wed, 16 Dec 2026 15:06:23 GMT"
         },
         {
+          "title": "محافظ المنوفية يلتقي بالمواطنين ويصرف مساعدة مالية عاجلة لطفل",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kdzJkNlFzM2Q3Zm5Jd2Rlcnl0LXVGWkhXVHZnUzZ6ZEtDVUp4N3N4SUlRdC01S3RUM1o5anZwRlFMaUVyYTJvMEQ3X09GbTB3RFU4TS1mdHhsZmF2?oc=5",
+          "date": "Wed, 16 Dec 2026 15:06:19 GMT"
+        },
+        {
           "title": "إعلام المنوفية يناقش دور الكيانات الشبابية في دعم المبادرات التطوعية",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPMV9ZbjNGRXQ0M3NxTFJOOGVUQmVuV1kxN0RsUHdpUGp5amxBMmJSUHN0enYyQVp2ZlBGWFZWanE5dmhIbmJlek9PT2FmRVBMeVN4QTI3T0p0SnU0TWhlZ19Nb0lLZ0RSckR3OFVuTFV3ZHU0Wlk1Z1E4Sl9pbEJlWUcyV00ySnl2NW5SRy1qajdsWG9nM3R0c3JkdmliX2o5bUpSaGZnY3RtLTgzRmxBY2J3eUNzTTVEeHFkbjJZTEJNREFLM1JVWThJZ0p5ZnFwLVJPUkJLZ042LWpQSWprN2RkSHp4MlRHQ0xtOUN5blJ5dHd4WU54bmtkNDlOQlFZdmFXUl96OXNnQVppSl82LURFX2pCWXN3YmRUX3AyRmoxOVQ1VEROZXZkSnVIUzJPU0pfMFJuTmdWVDVibkhsZWVHcFhkMkptdzBTaU5CbnRMb3N1MjVFRWQwVHJ5Q2NzWHJBcVppenNHbnJLQWx0M1h1UUZKTzhLVWhLd25B?oc=5",
@@ -203,38 +211,32 @@
           "date": "Wed, 16 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "بيت التمويل الكويتي – مصر ينظم ندوة للتوعية بالشمول المالي لذوي الهمم بجامعة المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zMDByRlJUWXdKOFpqVWJvbFpEREU2NlF0VzVMcEVkYWVnWHpNRmR6bXVZOENIRWs1ZDZaUUhuM2RBd2hkV2FvTWZWYjY3RXdIQU5n?oc=5",
-          "date": "Wed, 16 Dec 2026 14:52:19 GMT"
-        },
-        {
-          "title": "​\"لا تهاون مع المقصرين\".. تحرك تنفيذي موسع بالمنوفية لمراجعة ملفات البناء والنظافة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMHI5YThqcXJfNkN5LW9uLXZOdlFLTTJnOVJNYmhNNnQxUG9xMXBpcGZrTVdoMER1T1JmTjRxOTZkcHJfQTU0bTQ1WlU0dw?oc=5",
-          "date": "Wed, 16 Dec 2026 14:41:27 GMT"
+          "title": "«دور الكيانات الشبابية في خدمة المجتمع» لقاء تثقيفي في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xVllXZlloSHA4TkZxTWFPemJhMFVQMlpFZHFrNThHcTJLVmt0aE9RR3dtcm53UUE4ZWd6THhycnJyNWp3ZkI2X1MyOE5oSDZJcHNtY0hXQURpTklE?oc=5",
+          "date": "Wed, 16 Dec 2026 14:47:10 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "6:00 م",
+      "updated": "6:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6623.0,
-          "bid": 6600.0
+          "ask": 6611.0,
+          "bid": 6588.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5795.0,
-          "bid": 5775.0
+          "ask": 5790.0,
+          "bid": 5770.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4967.0,
-          "bid": 4950.0
+          "ask": 4963.0,
+          "bid": 4946.0
         }
       ]
     },
