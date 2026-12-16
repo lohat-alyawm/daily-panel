@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:45:37+02:00",
+  "generatedAt": "2026-12-16T13:03:34+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "12:45",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "12:45",
+      "updated": "13:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "12:45",
+      "updated": "13:03",
       "source": "Google News",
       "items": [
         {
@@ -146,6 +146,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VjNYZERmRTNGZ0FFYmlsVXNvbG5aa05PeThWazQ2am0zaHhPcE55VzgxS2ZPNjNUYnhFOXdpcVZLQ2ZFekdrbmRuaW56c3ZlcS1uX25VZ1dJajNxNzIw?oc=5",
           "date": "Wed, 16 Dec 2026 09:02:00 GMT"
+        },
+        {
+          "title": "«التعليم العالي»: مد فترة التقدم للنداء التاسع لبرنامج دعم المشروعات بين مصر والصين",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQMHpMWFgwOEpyalVhU2lRNVhIX2ZVdFRkUDVCdzQ1X1luV0FRVmZjeE81RmFVc3hzX3o5bnBfamdPajBfZ3ZLMndkQmlnNGhXaUhCUDFPcTJqNktMcTlqa3RWTXg4MXJwWkQ3V1lIX19mamkxaTlpakY4S0ZBZHBLcUZXYXUzVGE3Wi0yRnU3cldnNUhmTkhXQ0ktdk42MDFGVWFpOFI3alB3NWpWRW5kNGZDbEQ1V3RmWE9VTUJiX0g3Mm5mdHZIQXpCYVJrM3VFczYtWU9tZGpfUUtVTGllTUN0SFBGbnNhakJEWTZwNDZ3aUZUNjFUMFVENllNVV9qTVk3OENDOFFNLXdtR3drWjJkNU5uaXdhOUhyQnNaSy0zY0RZSUVXRHFZMzk5T0xKOTlTaE96VlVJY2ZZSDFVdmNTSVJyZGxqbFFoYWlkRU1seEFjMzZXYWRoX29nWTEzU2l3MkRXTEd3S2tMVlZXb2RZLUJrUkpEZDdKRndHTkhHTWNjZy1lUjVOSWlBeGRhTHlYMXZJLVFvWVd4Y2o3VFFBWmdYWXpMT0l4bUpHUktPb2lqSE5VaHhVemdKcGlpMEVMRk82WF9lR053ZUk0TFl3NTV1NDR1UDhNSnNGdGZhS1VLTV9RcUUzN1djQ1czdThySG9RSy1kUXpuRDZyTGthWmYyMmp2bjVpUW9Vd0xZenN0Ym01Yk5LakQtU0FObXBOZ21UelpuRU41LV9aenFwajM1R1Q0WlY2V0RETGd4SGJZVUx2T0Joc3ZhVHZiV09IR1dONUxjYzFWUzIwc0ROZUctdy1vNGZMYmw0ZTdhbGFFcGlpLTg0WGcyUHM?oc=5",
+          "date": "Wed, 16 Dec 2026 08:53:30 GMT"
         },
         {
           "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
@@ -164,25 +170,19 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
-        },
-        {
-          "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
-          "date": "Tue, 15 Dec 2026 12:18:31 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "12:45",
+      "updated": "13:03",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد ويكرم السابق تقديرًا لجهوده خلال فترة عمله بالمحافظة",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ca2VNcndBR0hka3B0YlhEQ2hNcVVaWGxXOURSSV93MW9HRUhYdk9DeDJIRG00LWk5bTVWdXZXTGxOUVo3MEJ2U0pnLUNlNU1janFn?oc=5",
-          "date": "Wed, 16 Dec 2026 10:28:42 GMT"
+          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد | صور",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOVl1V0hIS1BhM2FsdWlmSDRoN1hiWnB1c2xKUno3MlcxVndTbXZ4M2tZc25sWFBOeUNZTXRINC1YR3dCTl9kQU56Nlo5cFBpb1dsbU1md3BxZzlncWZxdkFfT3F6WGo2RlVTVUJTak0ta0g5dWo4THY1cjBuV3piV1p3VDVmamRWZ3BTM3I5Ylo4NU5MUWstRHNWbXFvTmpzM0V4SmM2aFBWQkJ4YTJzLVFRNjJCUkhzX3U1NWVPSG1TcmQ2VXVOQUIyZ1k4Z0JxQ2NXNEw0NERvdXRJd2lwQ19UM1ZSNnQ5eXVPU1RSLXUwNlFtdkJ0ck84dW1LVVFCbjBjLXNacGg5TlFyRTUybEZrOTZ4TFhEWS1GelZKendrUXpPZlJNUnB5SjFadUFFS1AzcTRxbU9EQ2k0MDc2YXdwS3h3RllrUjZuU1lWaTg0VnYtWG0yQmhZalZqYl81bjhZWGNKclBZNXhIMTJpbTdCM3JCRjA?oc=5",
+          "date": "Wed, 16 Dec 2026 10:49:35 GMT"
         },
         {
           "title": "«مياه المنوفية» ترفع الطوارئ وتدفع بسيارات شفط المياه استعدادًا للأمطار",
@@ -218,23 +218,23 @@
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "12:15 م",
+      "updated": "12:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6669.0,
-          "bid": 6635.0
+          "ask": 6651.0,
+          "bid": 6617.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5830.0,
-          "bid": 5800.0
+          "ask": 5820.0,
+          "bid": 5790.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4997.0,
-          "bid": 4971.0
+          "ask": 4989.0,
+          "bid": 4963.0
         }
       ]
     },
