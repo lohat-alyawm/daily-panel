@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:03:36+02:00",
+  "generatedAt": "2026-12-16T08:49:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غيوم متفرقة"
+          "value": "12° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "08:03",
+      "updated": "08:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تنفذ قرابة 400 ألف زيارة تفتيشية حتى نوفمبر الماضي",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNQktYSkNMaHlFcHBtQ1h0MHVHZkVteXJxSWp4NktFVHBiMjRzREpQSDVPVDNuRmZlNVZDaGxNWGZIMk5oVEpRLWJfMzZMRmJDSVhCb2Zkejd4YjMySWRfc2dMUjljcDFZWlZpRkVnN2lZNDhVdmxxMHRzRDQyZkJ3eG5VZ2lHOVA1MmJncXhoOFFtbWl5b29qdTk0d3lTNGZ2NG1wQUdPU202UzA0Z3cxWVczQk5jRFNOU0ROZGZSYUlLYlRMTWFqbWk4czlXdEo5TV9QcDQydUhXSzIwWGw4U2VrYXpiT0I1SjVSX0NIWU0zeFVPdDloMGdRN3dvMndGbUtkRFF5anJ0cnp4V0RQcVFjVWMyRjBZZEN3T1V0SlhQbWoyVEE3N1NMdnBwSDhFWnNmM0RJcHVWWmtjU3puOUdNZlhTdDU4YlBsWTVKSTdUOHRmbWstSU5iRVRPN0FjLU8ycExNanlYa3hIMTFOYm5YS1pwVl82N21oQXhHZjJuR1NDV1VIOC1zSDhDSW1oRUZhTEpkSUU0SlJ1eHFYMWtjVEFYS3NFenFiSC1FMEw2bHJaWHZ3RXVMZGhzZ1JTdnMtdmE5Q19Kb2JzOWNOVDJnYS1EWnhQQWhObW1Ya2pBalNGeVgxQ3FrOU9hNFNfb3RQS0QzOVVKVW5J?oc=5",
+          "date": "Wed, 16 Dec 2026 06:32:24 GMT"
+        },
         {
           "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -121,18 +127,12 @@
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGhWVlZDWmhYS2NMSVdYN1hWZ1Rkemdkck11MU1qZFpaMkcxMkNYTmNIaU5rOXdvdUtKRHgtYlJBRzVsMTFiWnNKazAydTZ4Vjl5RmQ4V0lGeUUyZWhsQjBoX3VKMHFHWjE1ZVQtdElpaXQ4R28zTHl1NkY0bkdiR2FUQzFHZXNtTFdUVHZMV1k0WXBYbWJjdm5iNkxJU2ZF?oc=5",
           "date": "Tue, 15 Dec 2026 15:21:28 GMT"
-        },
-        {
-          "title": "\"حماية المستهلك\" يواصل ضرباته لبارونات السلع المغشوشة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OcVE1UEMxMm14LXRhczZHSERaU1ozTlFjVVo1OFg3MnZqWXhlSTk1d2dUWjlIeU5BUUVpSk9tZ2NkNy1BN2I1OHRSNWJnbEJ5eTZYTWcxaV9nMDRBM0Nv?oc=5",
-          "date": "Tue, 15 Dec 2026 15:06:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "08:03",
+      "updated": "08:50",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "08:03",
+      "updated": "08:50",
       "source": "Google News",
       "items": [
         {
@@ -203,22 +203,22 @@
           "date": "Wed, 16 Dec 2026 02:20:00 GMT"
         },
         {
+          "title": "خريطة قطع المياه اليوم عن 18 قرية بالمنوفية بسبب الصيانة الدورية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03VW5URlpiZlVELUR1dXJaN2JJX0lVTks0Q1RmRVJoY0h3d3NqRkJ5Tzk3eHBPbHlsTEVtbGE0UEZTLUtSSEtsUEJCaHBVMjc5aW9SMTduYnVBZmNQ?oc=5",
+          "date": "Wed, 16 Dec 2026 01:29:24 GMT"
+        },
+        {
           "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FeUpWdzcwUlk2dGFxaFJvdmx1ZTdRdFlHanY2UzNCYVFYd2tnSXpVVXZ4VUE3dE5YZXRxejExMlR3RFJnd2JWUHpsbVJ6YmJ2LVZjdTBUNWNZV25HUzhr?oc=5",
           "date": "Wed, 16 Dec 2026 00:53:00 GMT"
-        },
-        {
-          "title": "«100 معلم مبدع» ومواهب تستحق الدعم.. تحرك جديد من التعليم لدعم معلمي المنوفية واكتشاف إبداعاتهم",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCSHQ2ODMxTU81VEFmeTNOYVRIN3EzMzMxbTJsTENraHcySFlKN21QdkppR0U2VGtTbjYtUDExWE9uSUtvZG5OMUVxR1BIVHBNakZj?oc=5",
-          "date": "Wed, 16 Dec 2026 00:13:54 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "8:00 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
