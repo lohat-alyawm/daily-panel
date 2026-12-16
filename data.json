@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:45:36+02:00",
+  "generatedAt": "2026-12-16T14:01:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "13:45",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "17° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 10° · غايم"
+          "value": "20° / 9° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "13:45",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
         {
@@ -132,21 +132,9 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "13:45",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
-        {
-          "title": "جودة التعليم وفولبرايت مصر تنفذان مشروعا لتطوير مهارات 475 معلما وقياديا تربويا",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2YmFsLVdNNFRLeTN2SzhhSHBRbC10c0tCczQxMUlDcEhUdGw2WU9mRnBlOHRjSTBWWV9iVjBxTGw5YnlBVk5KRXk2SmtPYTdJQ0Mw?oc=5",
-          "date": "Wed, 16 Dec 2026 11:33:36 GMT"
-        },
-        {
-          "title": "«التعليم العالي»: التوسع في فروع الجامعات المصرية بأفريقيا وآسيا لترسيخ مكانة مصر",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YeXE4bWpPWUgtZTlNMnoyNFRZS0ZlR196ZzR5ZVlCdzJFeEdjVjZKQXRSQ2tia1J6N0VfRTE0Ym1CdTJJLXBFQ2dyM29FSkJwNlRHNm94ZkF3cDRx?oc=5",
-          "date": "Wed, 16 Dec 2026 11:24:10 GMT"
-        },
         {
           "title": "تعاون بين «جودة التعليم والاعتماد» و«فولبرايت مصر» لتطوير التعليم قبل الجامعى",
           "src": "اليوم السابع",
@@ -160,22 +148,34 @@
           "date": "Wed, 16 Dec 2026 09:02:00 GMT"
         },
         {
-          "title": "«التعليم العالي»: مد فترة التقدم للنداء التاسع لبرنامج دعم المشروعات بين مصر والصين",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQMHpMWFgwOEpyalVhU2lRNVhIX2ZVdFRkUDVCdzQ1X1luV0FRVmZjeE81RmFVc3hzX3o5bnBfamdPajBfZ3ZLMndkQmlnNGhXaUhCUDFPcTJqNktMcTlqa3RWTXg4MXJwWkQ3V1lIX19mamkxaTlpakY4S0ZBZHBLcUZXYXUzVGE3Wi0yRnU3cldnNUhmTkhXQ0ktdk42MDFGVWFpOFI3alB3NWpWRW5kNGZDbEQ1V3RmWE9VTUJiX0g3Mm5mdHZIQXpCYVJrM3VFczYtWU9tZGpfUUtVTGllTUN0SFBGbnNhakJEWTZwNDZ3aUZUNjFUMFVENllNVV9qTVk3OENDOFFNLXdtR3drWjJkNU5uaXdhOUhyQnNaSy0zY0RZSUVXRHFZMzk5T0xKOTlTaE96VlVJY2ZZSDFVdmNTSVJyZGxqbFFoYWlkRU1seEFjMzZXYWRoX29nWTEzU2l3MkRXTEd3S2tMVlZXb2RZLUJrUkpEZDdKRndHTkhHTWNjZy1lUjVOSWlBeGRhTHlYMXZJLVFvWVd4Y2o3VFFBWmdYWXpMT0l4bUpHUktPb2lqSE5VaHhVemdKcGlpMEVMRk82WF9lR053ZUk0TFl3NTV1NDR1UDhNSnNGdGZhS1VLTV9RcUUzN1djQ1czdThySG9RSy1kUXpuRDZyTGthWmYyMmp2bjVpUW9Vd0xZenN0Ym01Yk5LakQtU0FObXBOZ21UelpuRU41LV9aenFwajM1R1Q0WlY2V0RETGd4SGJZVUx2T0Joc3ZhVHZiV09IR1dONUxjYzFWUzIwc0ROZUctdy1vNGZMYmw0ZTdhbGFFcGlpLTg0WGcyUHM?oc=5",
-          "date": "Wed, 16 Dec 2026 08:53:30 GMT"
-        },
-        {
           "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQTVk2T3JfaktfQjNSZUlsdUpoT211YkdKcGlnMm0wZExJemVfYllrb1pFd0NHTWVkS0pWdTFyejM2REJoNklGNVAzRy1PSHB5TUEwZnoxd3ZiRUFXQXYtM1FiLWdhSEdSVXp3amZfRlRqREhyakdnY1A0U3NsUFNoM2JGUXdjTVBtWTB0ekg3TnBiajdQTUctcnJseWc1bFkzVEljTVJkdnB4TTNQV1BCcHNGNzBOOVc0VmJZSTBaOEk4NWNlbEtlS1Vrd2JreWlsQ3hKTGdtY1VVeHRZMGx6dnl5dlZBWVZDY1VGRExTME9mWnIzM3JCb3dPei1NdXJoREJYTE5sdDNsYmVIQXlUdW5GWDlydGU3NlNVbUx3ckVPMHk5NUVsZVVmbldBTjc5bFFmSWg2MDdWRzVxdXcwVTRJcW4teGh4THFaanlQX21fMjBJdTVnd2czVGozcS1NTTV5TlpGa183VkdxSjEyNzRpemhSb1hWR20zSWlRYVM1RE1lc25LWVg2cHJYbTNnaUxIZ3pxX1JiamZVUkxzUXhVYVRCc0JtMGxhaUFuNzlDUVA3ek50TEdPQXhhYnV4YVFmbExtcGg0VE5Yd21vNXk3SzJSOEZzYzhUZXZualhmc0dibXk2TkRqUjVrS0kwSmtJNzdYcnBGdW1ERDFKQk5rMEkzUWttcmRLT1RiTjRIaXlmQW1MSTFTN2g5a2YxWGxLR19zYm9mT0dzelB1MlNta184Q2JMNFV4SEVRWVBteF8yY3VfZkdKRXBmQnBFRWhYNHhmcUhwbFhSOHfSAeMEQVVfeXFMTV8xeWNTV0NUMVZ5LWM3VmlDQ3ZnMTN0eFFwVVV1RmxJM3VlbS0wNjlEd25ON0F3d2NPSEZMYXpHVGh4amEzMWRfVlo5VHdBc2o0b0FDZzFqYVFrdk0ybUVmcmJLUU03UENSTEtkSWNrLVBGVS0wZ05wemFrU2FhT3ZYb2VjTWxONXNWMXRvY1BqS2lHU2dPX3BHOGY3a1VVbjlQZnVJaVdkOHFMSTdzdUZaNENxSS1zWXlxOXVrQmxzMnhPUDkwMmtna2xlZUhGRzg0VkNjTXR0eTJaWHd2d1lDc0lWanltUmFIS3BfM3pwUUhBYjEwaEpEUXhTWHdNZEpwZUxHWUZ5XzBqZVd4bXBNSkRLX09JdGFZZU5ObkdZdHdmY2t1MUJhcFdCU0lDMDVka1diRDVGUzlJT0hadE8zLUkxXzhfNzZrQnJ3ZU9saDJVTVZwWXY0cGNwRndJcEFHUXJSUVZ5cW9tYTFkYWVOSXBwUXBlZldpZnNoMFZnbWphS051cFg2eW8yaXVXLXNUZ21EdnNwa0h2aWZpLVE0ejA2TEhDWGQ1NHZtZmpqdzJ1bHpfQlh1RnNzWHQ2Unp0V2gtQ0g3ZlRVaVVSZjl0WjByNGpDeVdjM29MNUJ4SWhaUTN5V09WWVRLY1h3Tmo3VktCbTd1d1k3LVdnWlM0SmpaenRVd1VZeVU0TGkzWmVJRld3enZvYVRSajY0NE5jbTVWdmN6NW5CVlhvcmlVX0lvUG4wM09xTW1QTXlZcmJfMWVGb3FYeXdvOWIzWXdVdzBNWHZvLXZ3NTk2WjhsVkk?oc=5",
           "date": "Tue, 15 Dec 2026 23:00:00 GMT"
+        },
+        {
+          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
+          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
+        },
+        {
+          "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
+          "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
+        {
+          "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
+          "date": "Tue, 15 Dec 2026 12:18:31 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "13:45",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
         {
@@ -203,38 +203,38 @@
           "date": "Wed, 16 Dec 2026 11:33:00 GMT"
         },
         {
+          "title": "الخولي يشهد افتتاح المعرض المحلي لـ ISEF",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNm1CVEcwZldWQzZuWmdkX1lWZ0dMVDNnTWtqQTRMcHFuWmZkOGQ5T2MzMkttbnJhUU1tWWR6NHA0QWlnbVNaVG82Z3J2cW9qeXYw?oc=5",
+          "date": "Wed, 16 Dec 2026 11:18:09 GMT"
+        },
+        {
           "title": "وفاة شاب سقطت عليه كابينة لودر أثناء عمله بالمنوفية",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNUDJCQ2luTTdQODJTVzkxWVZaMXA2YWYyekFTcGpIb09NbGpOOGNlcXdCcmZHV1U1Vk1saF92S3JGY29zSXJiNXE1eVpuYnFSZ3FoUW5fSF8ydlBCNHJ6WC1UWUR3bXU4eFliejZ1OFpfTnIxOFMwUWlZVVlEQVR3NkhIZkdLbHBGRWUzb1RyRmQyQjNTVXhiZlo3LUx4QTZKamFYLXRfc3JPZFNmMkJtOXVueDJQR3RMNDNxbTdhUlZxQnJwaWJaTDU2TGFvVzc3ank4WHU2UUtuWk9vZm1Xa0FRSG9WMFUzYjZCYWpPQnl3Qzd3RnE3YVkxS1hfbGlWLTZuNjdNdEdIMjVYSjA1Z1pQOU5fRk80VlkxNFhsdlBEUkJCc3NHSFppWlhyQlBXemdlMnIzb2JDREc3cGRhQ2tuMTR4V1JsMndVN0dKRGJwaEtBZmZ1N1BCVUE3dUllMDRvVXpHNEJGUmFRZlMzQ3NDSVF1YWYtLWVVckstUWVaLVhRZUhMV21jWklyZElnbWpkeG9henJjQThsQkdVbkN0eHNfQ0dvVklLS0VWemoyRXRrM002b3ZNT0xvc1dOZVZ4MlNQTlVOVmtvQmI0dEdGUFpJcmtyYlVj0gHgA0FVX3lxTFBIejFVMFVmdnJDdTlWVEpLUnFXTGRqbmFOOTJxQWhLaW5TZGw3TWtobWJlSE91VlJ2UmRGWXdCeWtxbExORmJaUVZjS3doNl9QR1h3b1FnUXBiU2lvRWQ5SlM2ZHI4VVZkbklWUXJNZXpyRXo4eHNINmg4NUpHWklzRzR2ZkhCTXRja1ZDVldTbGF4QUlnV3FZT0VKVHBGNlAyQVkxZUZCUXFES0NwVUdaUlpqVUZBSXJORHBLM2pfTHhyMWsyOC1uYmNUalN2NWF6UmwwTHNCZV8tNzJCQ3hzUjc2OHUzZUpFdlJoWVhYSUxfNHdUWkFJR01XWG5IWlFuYzBXYUd4dDRvUU9MdGdJOGJJZFg4YVdJOHJCV1cteDJUQ3JmUWxLbDlSRTVpamJmeEVjeWwxeTdvT2FvRHVYSG85LXhsanBsdk1TWkFDdWxnbnBvX0NMZHBJa0dTZ0FPdzlqTG92ZHk5OWo5QTFUU1ZTcXI3VllOS3Q4Wm5Ub0tBY2VUajFzR1dXREJEMGhHNHk0R1EzN2xYTnltOEVTOFNzSXF6amFhWUV0S21KRzQ0R3Q5c2dfaWtJSnFYaWoyVUZTMWNmZDF1YkItU25kekZLeHo3aUtTcmplV3pjeg?oc=5",
           "date": "Wed, 16 Dec 2026 10:56:36 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد | صور",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOVl1V0hIS1BhM2FsdWlmSDRoN1hiWnB1c2xKUno3MlcxVndTbXZ4M2tZc25sWFBOeUNZTXRINC1YR3dCTl9kQU56Nlo5cFBpb1dsbU1md3BxZzlncWZxdkFfT3F6WGo2RlVTVUJTak0ta0g5dWo4THY1cjBuV3piV1p3VDVmamRWZ3BTM3I5Ylo4NU5MUWstRHNWbXFvTmpzM0V4SmM2aFBWQkJ4YTJzLVFRNjJCUkhzX3U1NWVPSG1TcmQ2VXVOQUIyZ1k4Z0JxQ2NXNEw0NERvdXRJd2lwQ19UM1ZSNnQ5eXVPU1RSLXUwNlFtdkJ0ck84dW1LVVFCbjBjLXNacGg5TlFyRTUybEZrOTZ4TFhEWS1GelZKendrUXpPZlJNUnB5SjFadUFFS1AzcTRxbU9EQ2k0MDc2YXdwS3h3RllrUjZuU1lWaTg0VnYtWG0yQmhZalZqYl81bjhZWGNKclBZNXhIMTJpbTdCM3JCRjA?oc=5",
-          "date": "Wed, 16 Dec 2026 10:49:35 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "1:30 م",
+      "updated": "1:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6646.0,
-          "bid": 6623.0
+          "ask": 6651.0,
+          "bid": 6628.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5815.0,
-          "bid": 5795.0
+          "ask": 5820.0,
+          "bid": 5800.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4984.0,
-          "bid": 4967.0
+          "ask": 4989.0,
+          "bid": 4972.0
         }
       ]
     },
