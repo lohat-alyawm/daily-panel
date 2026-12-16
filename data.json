@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:01:10+02:00",
+  "generatedAt": "2026-12-16T19:29:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "19:00",
+      "updated": "19:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "18:34",
+      "updated": "19:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين",
+          "src": "أموال الغد",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPU19pQ2drTGhZR2VrSmhfNVFrOGF5emxHc3dLdkdIUDFTRkItQWVpYmxXZ19ISWM5cy1Xb1N2dU03Z2FycmQxdHRyNC1oR3lweVdFc1k3Ui1tdWVqT01PellyX2YwQ2hqaEdZOVd1QmlpTndnd3lEcjhVWXlMR3lFMm55aHhObTRyMi16aHlJX3BaN24waEZrVmZLWFRmMURiNkZZcEZkcmwtWHhUYlNrZ3A2SmNBT1ZyUHRJN0hybWpjaHhPb0VyMW15Yk10ZGR5aU9CX1hCSlVyR050LUplbXNvdmxWSHdXR3EwaUJVVC1HSm5lNFhvVXZIMXowem96UmtXd3ZFRFdQaGhQXzBVZndjYXQ1TjA3SHdjb3otTVR1NHZLZTV5QklJSDBrcTM0bzNjUm1TRlN2VG93ZVZ3VFlWcFBSNHJOZ3Zn?oc=5",
+          "date": "Wed, 16 Dec 2026 17:06:35 GMT"
+        },
         {
           "title": "السجينى: التاجر شريك أساسى فى ضبط السوق.. وإطلاق شهادة صديق المستهلك فى يناير",
           "src": "اليوم السابع",
@@ -103,12 +109,6 @@
           "src": "جريدة البورصة",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNGs4UTQ1bFlhTlpTQmJZT2M4RThrY1d6X084OTItUXBLR1lFOGZHMmNwckhaSHMtSlJhOGlDbUxQeG5wTm5OcjYwUlJWcENDRlVlQkFR?oc=5",
           "date": "Wed, 16 Dec 2026 16:20:50 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق شهادة صديق المستهلك أول يناير لتكريم التجار الملتزمين",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xRl9GN082Z0FnUEdSM0Y2b04tMkpMVjRJZ2dCWTItYVN1NmtrdE1hUlB0NGlsUUcxd3RxQV9ZZ2dpczIzNnVjcExVLThNU3BwaEpF?oc=5",
-          "date": "Wed, 16 Dec 2026 15:42:56 GMT"
         },
         {
           "title": "«حماية المستهلك» تسترجع 9000 ريال عُماني لصالح مستهلك - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
@@ -128,14 +128,19 @@
           "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOSzFGNndEdzUyTENaUGdyeldYeHFteDBaQ2JHWXlXRVB4TXdDZGxZa0dINFFqN045WFIxd29vNXRmT2w0ZnAyZFFRdmhOc2dqYWJQMHF0SGNvNm9YS2RiNzRZLVdMak9EUXI2eThOMFd1NllxX0xnVDVjeUhvQzhuQ0Fna3l5VGVGNGFfOXBoZktkV0x6UGg3UkR2T1ZjdUFVY0lNakd4ZUJDZlZlMDhwbHBLWnVwSFczWFpPU3BZSk9CT2R3OTVBQV93VTVkOGNYVThTVHhXSVRXMDdQSXJJR19fVENLQWx0Y0ZpY0ktMG1fanZNMjRKSG52bXY3RkR3QjUyTHFxR0FxYndiMDJxdUNZTmVVcXJRenlST3V6TWJvejJrckxldmY0bkZCVW5ydEl0TkRSSzZVeFBjaU9ZVjBCSWVscFNSdEFOQVdOQWdQdFF0ZENsa0RLVEVUVUlBM2xBQVA1cWJicWl5emRadWxMUElDek5zeHQ5SzBaXzM0QTRIOXoyeXg4S2tCUkZha0Nlalo3bFRtNWk1RjUwNnpVdVhfTXJV0gGjA0FVX3lxTE1KTHpucW05RU80WXpIdDZTblFmZUpJajBPdTJJQVpLN0JodXduM3BoX01HQXhaQTljOHVsSjZtdTlibGZmQmtBT2NtUHhHeDBfZkxadVlLcjdKY2dLNmdGWnNCRFk5NHVMRXo3ZFFCbG5fNEhFZU9oSFZkY0w5eWNkUmFmcjlnbGJYTVJpeEJnU19RWnV2Mlp6ZGRFOFJ5cU5hS21ZQ09YZ1FHdWl6SVdBZzlPWERpSzhXU2I3RnFJSFhTYWcxb1dxTjRidnZ4OFBHSXd4d21mSUk3NjI5eFpkczdYVmN6eGVUY3VFTUxPbnpxemJLWVU4dmVQQnhSUjVWelpDSl9CMHRxb184Rlp1dFlfX3NMUHJTVmZPNTJYNzVUMDFPZU5SSkdIY3hVeU5ZMm1JNUV0QjdzMGZZREFsZGhWcm93RW1CSXVKZmVtRWtuT1R1eF8yNDQxdHZEUG5YVHVzWWM0ZC1zaEhWM0NsbDd2eXBlWVFWUkpVZE1SbzlwSnlUXzFWZVRjMHJIS1pBZHBlWlJnNVNhNE10ZnFJSzNZ?oc=5",
           "date": "Wed, 16 Dec 2026 09:27:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "19:01",
+      "updated": "19:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "في أقل من عامين.. آبي توشيكو وزيرة التعليم اليابانية السابقة تزور مصر للمرة الثانية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QQThWRWZ4RHJ2bW5iT01GZjJaWmE2d21oeF8tdUJWdUJmNlpmVjFvT1FaWTFiNS1FMk1ESGU1QTMxVVVkQTlEcDlDTU1lVGlDRDFIaVZLNkNWRUlF?oc=5",
+          "date": "Wed, 16 Dec 2026 15:50:01 GMT"
+        },
         {
           "title": "وزير التعليم وسفير اليابان يزوران مدرسة WE للتكنولوجيا بمدينة نصر",
           "src": "اليوم السابع",
@@ -165,62 +170,55 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxNQncwZzZYTEk0dEFvR2VfV0xIZVdHTHBEdEphelVrOXoxeVVvSGp1bWllUVBBS3JKVmxsb1hBSEZpYS0tWllNUVdqX253amF5Y0RDVE9jaXc1ZVBiaTU1WVlnOTVYcTJLOHZJdm03S2JQWUE1VWl2Z21leG1NOG42NklzR3BMcDl6eHotTXJZN1p6Z3pIUll2d05pS21Bc0Z6aDFaVktHdU8tRnpCMGVzVHRuYllaNm83a0lySWo2bGozZEhqUGVIUlV1VTVGeTh0TjBjYUhxdFFhcGhTQW04cndhcUVubHVkZVVpa1RjOVBaX1FkazNheWNPbGFkc2F1NGszblV0SzdQcG8zQXhidXQ4NVdBZms2VXpiaHB6YUpWWVpPZE9UMk1GcDF5ckl4dnNMaDczQ2JHU0VlMzhYN0Z4dDFfNjJXWHduY3I1dFkxY2Z2eU1hNk1pOE82c0g4LWhyM1FGcTZJUTRkdGZhZFl3bDR6ZGhLMzhaT2FoMkNRamplNFJnUGQ2SnZuX0NNTE15eXF6MHBJOHRfWHc5ejA5X2F5S0hFZ0VvQm5oTXhvc2J5Wk5fWUNxV1ExU3p3RWlGZjVvbG92RzhhWkRMdHpNRmoycE1DSzhVQWdsV2NRWVd2bHRqa25XUS1OWjFuWHluZ3ZhRmVfdVYzeG04dW03WVJSdFBkc0MyWUhLbXN3U3Y1ektvM0t1a21qclNYQURjWDFGWFhYbEw4RUlIenhIVDlpNHpXYnBjaDJ2anhhT1JrSDRySXJVRTlfdFQwazA4S2hCd3p0ODhFejQ4aGYtRmVHbFdHQnVTc2JuQXBNYjBiZmtseFJ3UGpwdGRFUFZ5WVNFb2hKdGst?oc=5",
           "date": "Wed, 16 Dec 2026 15:18:17 GMT"
-        },
-        {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "19:01",
+      "updated": "19:30",
       "source": "Google News",
       "items": [
         {
-          "title": "بعد إعادة الهيكلة.. محافظ المنوفية يحدد أولويات العمل أمام مديري الإدارات",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LanU2NFBOdGJkRmdfcE16eDhnampSSkR4Yy1vc1hCbXF0SkktREM0dHg0RTRmWjZNUEJMazJJT0twTnliMVY2VnRIYk5janZwNFJJ?oc=5",
-          "date": "Wed, 16 Dec 2026 15:23:41 GMT"
-        },
-        {
-          "title": "نائب محافظ المنوفية يعقد اجتماعاً تنسيقياً برؤساء الوحدات المحلية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQdVZZZjBaUngzVDFSUlJaZGdVX2xnSWc2Wk11b1diVlliS0hPNkFqU3JNRXE3R3pidjFjSU03WXNrWjlwelV3RV9KbllkMVZHS1h2bUtBUnZYS0RQSThsTE8zekVsSkl3aXhRY0pFdl9BemMxVzFERzBBc0VuTFNNRmVyTFlIeFQ0OWotNERmQWhXTkJZODk0N0V1a3ZLY2tNYkNMS2RidEIxNVAwbEpIUHo0ejVHdkdMVjFBcmVHR21PUW1uZy1BSEVFdTBwbGNwOVh4RURSdk1RdkFvM1RxdU51YnNua0VrMWNtSkhDUl9pX0NaNXJuWURTVWc2a2FTd25ES1dYSEZnaG1zZHBDRHRFXzVDbzRTRGhKVUd4TmtyNUE4bkxDQTdURmRjcTdsQ3F0YTliMEJUYXB0cm5jSldfMHRWbUxWOThDeTdnOVA3WGs3c3hsZUFONTJ0NjJMcTZpdG5oeVpaZktkZ0JCY2h3SUx1SC1QWU5qejVR?oc=5",
-          "date": "Wed, 16 Dec 2026 15:06:23 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي بالمواطنين ويصرف مساعدة مالية عاجلة لطفل",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kdzJkNlFzM2Q3Zm5Jd2Rlcnl0LXVGWkhXVHZnUzZ6ZEtDVUp4N3N4SUlRdC01S3RUM1o5anZwRlFMaUVyYTJvMEQ3X09GbTB3RFU4TS1mdHhsZmF2?oc=5",
-          "date": "Wed, 16 Dec 2026 15:06:19 GMT"
-        },
-        {
-          "title": "إعلام المنوفية يناقش دور الكيانات الشبابية في دعم المبادرات التطوعية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPMV9ZbjNGRXQ0M3NxTFJOOGVUQmVuV1kxN0RsUHdpUGp5amxBMmJSUHN0enYyQVp2ZlBGWFZWanE5dmhIbmJlek9PT2FmRVBMeVN4QTI3T0p0SnU0TWhlZ19Nb0lLZ0RSckR3OFVuTFV3ZHU0Wlk1Z1E4Sl9pbEJlWUcyV00ySnl2NW5SRy1qajdsWG9nM3R0c3JkdmliX2o5bUpSaGZnY3RtLTgzRmxBY2J3eUNzTTVEeHFkbjJZTEJNREFLM1JVWThJZ0p5ZnFwLVJPUkJLZ042LWpQSWprN2RkSHp4MlRHQ0xtOUN5blJ5dHd4WU54bmtkNDlOQlFZdmFXUl96OXNnQVppSl82LURFX2pCWXN3YmRUX3AyRmoxOVQ1VEROZXZkSnVIUzJPU0pfMFJuTmdWVDVibkhsZWVHcFhkMkptdzBTaU5CbnRMb3N1MjVFRWQwVHJ5Q2NzWHJBcVppenNHbnJLQWx0M1h1UUZKTzhLVWhLd25B?oc=5",
-          "date": "Wed, 16 Dec 2026 15:04:26 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الأربعاء 16 -12-2026 فى المنوفية",
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسى الأول للعام الدراسى 2026/2027",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPaENyX2p4eGpPeVRqbURuZWVQZHJ3ZXpSMXR6VG90cFFDSHJhd3NwU3MxMXNRMDNCZ3F0V3d3dUJaQlBTNUVZRVdyeFc5cEFQelBHcGRyM0gtbWZQNlduQXNxUDZJMnUyWmlhRlI1UDhrUzk3X3B3VmZ2OUxRMnNVRWN2Ylp5Z2h0THdQN2lvYzFDS0ZQa00wTUFkMDJNZ1hvNWZCVVhzOVJsX3VSTTVsUnN1OTlKVDE4akE4eHBneGJpVVpKOVd1N1dIX1hPcld2UUV5RHR1cHlGa01IMklPN3ZCeVV5b3BMOGNFdkFhSEdFUjdTMEZ6aGtBZ3R0a0ZzaVZYVy1aX1FYODFvelRKMWJLdzBHb2xab3RxVzRva0VIUE5YQzNVUFl3eTZheG54Rng1QUtHRXBjbS1YRVB6Nk1tc1VWMDNTb3RNbkYwYmh4ckpSRHdkb3BqcVdCSm82ZndsY0lPUnl5R0Nha0lfblcyN085NkZyZHdMaUt4Ni1xc0tzUnR6Qm0xa1RHelpqRmh3LXJLSWVzcU45ZFMyUjMwRXhmcVlYZkItQzJHSW01TjUwa3BhWGZR0gG0A0FVX3lxTE5TZU0zdkZyUi1YNm5XbndFVWQ2aDV0WFNlNklFQ29OeTlQTlRjQ2FCeFlmZF8tSU80Zi1obUpaQVBBMXdQX3FYZUJNN1U2LUZNaTR4NGdfaDZJbDJEMmxLVnlVN0pLeWdfcEdjdDg4UjV3YXc1UDVlNmVqdnlYbjN1U01Md0tJSDdrUXVqbDZnR3BZOWRmbmNjMFQ3UVJFUmZ1bTh6eWN0RGdsMFdQdUpOLXNsVFo3eEJZV0FrUHRsdG1mSzlMR21UcU83QWc0VV9wcy1sREV6OTZBcm9TMUw5LXhZcVEzM1pkdG05ZlBHOUgxbVBsaXdpNzgzZ2RRYlhHd0xaSkpKYU9IRDR2dU1HaVRxa0F1czhfOWN5NjVqY2g2Y3dvay1QQlBCTjQtQnJjRHJzbjBOS1BCZkt0ckV3YXpFN1NQckFHdzBwSUdCTkpnNFlMRHQta3VqRGFiU3MtaVM5RDJZUHJhWGxJTWY3Yk9icHVSS3NHSTJxMDJ6d2tPZ2xQcjRuM3J3akdaaGxkS1loUFBLcDA2YnY0OGNQWG4tdDdoc0lCOW9IRWlZSWFrSFk?oc=5",
-          "date": "Wed, 16 Dec 2026 15:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPeWFUal95NS10WExNMFduMFd4RW9TWEtpVXBnb0lEWW1rampCOExzdm1vTlFMMDFqNE4xWWpPMkNnUURub3B2QVdndGxPdTU0ejU2c0hGYmFES3RZR05OZUJtWnVJWG1HS3Bwb1JKLVdoUEJaM2RrcHl6NlM3VnE3V3RHTkZkRGtLRTlmUWRLSHRfOEFoYVppODdOdFRTNEVjZTkxMmJKVEhWUHFmdUJXRjVJY3dQaWZHdUJkTDc2T2sxZzJmT3lQQURvUURTX0sybE5tOFR4YnR0TV9xeWl4UUQwWFRLbkNVR0x2UlR1LVk1Q21MYWxxQm5ZemhseFJCd0N3NWZmUjRUU2NVcldUYUYwdlhCOEQ5Ni02WTRwWlAwc3hqNUd1QjJid2RvSFhBWjBlSGl2SDZvanNlRF8tLWY4TDRHc2lYbi13dVVma3A4MFF5Y0U1Y3VoV0RUSGYtSXRWdzdWUnZQa1ByaVMtUGt2OVRhNlVRM0FhbjMtSHlXbHUwZGMzSVo1ekNjY0hDZGRCMmlkQ0Y2WXQ1YWZ4d3NmbEVwM0FtWlhBeE4zZjZMbnJ2dUFsNl9wMkxnRGtVY180bXZwT1NDN205Qm55TkVRN2JxRmRCTUgtcDhuUi1sUHhzYm4zdTJVSU1RUUJxcm5hZF96RUVsRkZCNXdIdllnYS1jWjJZUEpNTDlYMEtaclVVVkZVcllOVUR6dlBBdUVVN1RHdER1cHJFcllZUUdjeEZOR09TbVEzaTRBOFJCSG50SVpB0gHCBEFVX3lxTE1OellEeXRUYTNEcHJqd1BxOEZyaEpvam1sYkU0UURKT3poTnRXWEJpWVBUQk5NZThZeWh2VjNxOHJ6V0dXYmlVbkdMcU1PZGdKXzRXWHlVM2wwLWpLbFpkMklodThuc201WW83bU0wcFlSMVc5YVZxV2hYMVZ1ak5TRGNlYlkxUDAxQzBoaWpNNHJldzJIVVA1WkdkTmk1NEFheVNaYnVzdFdScHRjaGlvcFZ2OGVKUE51NENGY2FTZTU0OFppY0VTVTd4UHRsOGV2WGtoLW84bklaalFoWjdDM09rdWpEOFNyRWQ5aVdxckNEUllxeHBDcDFwZGtXZzB5d3djMDNQSXZvbFNiLXNaTGZmTl91X3d3N3RLR3Vrd05GZklZenJQNFNJWmR0cGczT3FwWV9WM2trdHhHZnRkSkgzU2FFOHA4M2w5Y3dvWnZJZ2NsRW1lV0xJaUtFS3BNdWRaQldJNW1NVUFoTkh6NEFNQnFicU03cjRzRlNsSEFfeUhEeUtRRVpKT2RMaENfbkp3MGduTzczcUh1aWlsVkdCNC1UNlRRN1dvcC1VdXM5R3IxN1FwcDFZcnpoSTdkRF9HZGRPOUVWZkFrSEJ0Wm1LcndHU0dLVjJ3b2YzSXk5bkoxdE9PSmJKemMyTVJaVmQ3RTNtWFpuMGFEZW5QUWZ2Wld1VHpOdGlfaVotWWdSdzJ4M05TRHNQRmtZT05PRmp0cU9Iak1hNDZDakp6UThwT2xFNmVVMGZILTRUOHFn?oc=5",
+          "date": "Wed, 16 Dec 2026 17:16:00 GMT"
         },
         {
-          "title": "«دور الكيانات الشبابية في خدمة المجتمع» لقاء تثقيفي في المنوفية",
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول ويحدد موعد امتحانات الشهادة الإعدادية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kVE8wWVBKcVM1NC1ZbEJMbFRMazhLVGpmV2Vlc2RMcnUteXRJdkpCeldGN2FjTi1ONjFSN0FpVGhSWkN1Ync?oc=5",
+          "date": "Wed, 16 Dec 2026 17:14:46 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول.. تعرف على المواعيد",
           "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xVllXZlloSHA4TkZxTWFPemJhMFVQMlpFZHFrNThHcTJLVmt0aE9RR3dtcm53UUE4ZWd6THhycnJyNWp3ZkI2X1MyOE5oSDZJcHNtY0hXQURpTklE?oc=5",
-          "date": "Wed, 16 Dec 2026 14:47:10 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZUzJSTmtmUnR2aHA0Tlh6ZlNGVDhGdnRCMDRISVo4dXhtcmpsSUNrRTNGMUhXZVd5RnFJV001akUxb0JMQ3phRDlqZmtqVC03cktUcXVuSG1KMG1v?oc=5",
+          "date": "Wed, 16 Dec 2026 17:08:39 GMT"
+        },
+        {
+          "title": "نائب محافظ المنوفية يعقد اجتماعًا لمتابعة ملفات التصالح وتقنين الأراضي | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQ0ZfLWpBNHlXLWp5Mi1zQnFOWkhKWlpUOUxhS3JZd3VkMFJGUWd6Mkp1bXhRNUZiVzVKQ2txSTJQeTJpbjB2ZXF5ZEZ1akgzV0pFUzFn?oc=5",
+          "date": "Wed, 16 Dec 2026 17:07:00 GMT"
+        },
+        {
+          "title": "نائب محافظ المنوفية يناقش ملفات التصالح وتقنين أراضي الدولة لمتابعة معدلات الإنجاز",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vQ3hxVWRfTjBoVExET0hPTzY1VmkydVgyWmN4N1lMZXdXbXVBZXduTU5hazYyYzUwSTVuUUt3OXAzVlNoNXNON2NjZXV3MTNESFFYTGpHaEpUeHFidC1N?oc=5",
+          "date": "Wed, 16 Dec 2026 17:03:00 GMT"
+        },
+        {
+          "title": "مصرع شاب من المنوفية إثر سقوط جزء من «لودر» عليه أثناء عمله بالقليوبية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0SW5qYXRGak9GeW9HWnc0QzVrYnJzR3FiUXFISlhuSEw1V1lPT3d5MWdMZFVKSWl6NGlrUF96T1M0ZXQ4eXNzM0d5eENoeXlna1pOQmtfQVVyZ0ZHVW1z?oc=5",
+          "date": "Wed, 16 Dec 2026 17:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "6:45 م",
+      "updated": "7:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -230,13 +228,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5790.0,
-          "bid": 5770.0
+          "ask": 5785.0,
+          "bid": 5765.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4963.0,
-          "bid": 4946.0
+          "ask": 4959.0,
+          "bid": 4942.0
         }
       ]
     },
