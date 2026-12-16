@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:39:15+02:00",
+  "generatedAt": "2026-12-16T21:01:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "20:39",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "تحرير 29 محضرا متنوعا خلال حملة لحماية المستهلك وضبط الأسواق في ساقلتة بسوهاج",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNcHdBRWtGSzU3cl9DRERfNGJ1a1ZTMXZvaUpvUUF0X081ajdHQkJfRzBieDVSMFhGeUZ4b1BtYlU5LVBkZVdFR25qd3UwTEpOT3ZFYUtfTGkxc3RMUDM0U2dJd2pSOV9fSU9GTWtpOU1NUDZzVWpVdl9tbnNLOWlrcDdmQ2tIWEpuNW1FWG5JTm9DSGk3aGpzSlFLZ0hOMFNoc1FMNlQtMVpKM2F1Tm81X3N3T0RzemF1djVJWWtkWHF0eVc0RGlSOG9kX19SQ0J1N1dlR01MckNpNFdrSnhVdVdoV1lnQWx1NGtJeklFWHlyZkdMZm51Q1h3cnpzNFBKQ2tPNXJrTjN2VU9ObHE0QjVNRDE0Zy1OSVlzTEota2tkbnd3cDFjVFk0T0RSLXJKWGZwYkxuX1NSWnZOTDliLURiaGVJZEVKaWM5dDF5TmN0RVhac0ctYW9DZTNmckxlSnpPdkpyWFJKaW1EcWRpYTRwLS1IeWFZVTl2c19DS25JZjQtWGJPeVJuWVJUWmZVLTlUem52M282YVlSYjJfeHRwR1RzQm5xVDhPUUVLWmloeHc1c0sxNnBIOTlWdWdxTDZ5WnZzMEV5dklQZ0F4T3lQXzhUOEZGMHJCUjFSMTM2VmFCckl5X3B3OWNCYWhEM2fSAewDQVVfeXFMTkhxYUh0UUR5Y2o2RXJsSWs3NzZrSlRheWJjOE9hc1Nrd3lRMGYtb1E3bmpXUTl0dXcyVDVMN2xOQUpGUUltOEVLTUowSGQ4UjFWX2U0RWw5RjBNczNRN25pcU02bGlFNG00THVIenFnR1RBbi1pUGt2TWtGWXduc2pNMm1CbDlfWVllelc1STM3dnRjSmpHcjhBYkhqRlQyS3FXLVJpR3NNOFphZmpiMHBiTEFRNms3Y2dOcHdEcGVfOXVuT0RaZEdhLVcweU1LZVlOVFJ5M3pyd3BBcnBwUW9DRTZ1UzItV09Vd2t3bHlfR3JzeTJPUkpjYkpHR1FlcFIxRXlXVWpIbm56V19jeWsyQ1VPMGw1OU1GUF8xSEVUTzFvMVJ0S21mQUxqRWQ2WmhZU19mUlZIUUQydzRaWEROWjFXcl9SRUZYLTh1RFNpNDRpcVItTDB4ejY4M3FncmxseV96cVpReTVnckJSNjV4WWJOUE43S0d4dXlxcEtfM1RlcnRRTEQwVTQ0MHhldFVwVTI4akl2SnNfWE1udl9zMkFEZDdBdWF2MUI0c3A4MkJIX0lpYXFrcWVYcW1Nb1VjTDhWZGtoTVJCOVgzOGRvSlBjWGN1UUhaVTF3bE4xYnFCUEtUZkRYN0sw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:00 GMT"
+        },
         {
           "title": "وزير التموين: الحكومة مسؤولة عن تحقيق التوازن بين مصالح المزارع والمصنع والتاجر والمستهلك",
           "src": "جريدة المال",
@@ -105,6 +111,12 @@
           "date": "Wed, 16 Dec 2026 17:06:35 GMT"
         },
         {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
+          "src": "جريدة النهار المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xYXpIYVhNQ0wtOGIzLUd6MXNUd0M5eEUteTVrVWxRYTI3X1NNU3Nxel9KMEI2LVlkZUwtYkdqSGc1X2JJY3hDLXI1R0c?oc=5",
+          "date": "Wed, 16 Dec 2026 16:51:37 GMT"
+        },
+        {
           "title": "السجينى: التاجر شريك أساسى فى ضبط السوق.. وإطلاق شهادة صديق المستهلك فى يناير",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPZ0RscHJtQjRpOUEwT09PclVFVlRCUjZsMjEwdEQ1eDRoaXNlaFp5blREN28wZWlNbGhBOXNaZWVJUlNiLUMwLXJEX0Z0X1A1NEN4R2JGeXZSS2l4S0MzZkh3Z3JSeGtMQ2drVGFha1JQeWVpckNacEtKWFJmUW5SNmFoZGhwYWk5YlgweW1lZ1VfT2ozTEU4amZqTlFHWWE2c05fRkRtODRCMVFweEdXdE14UUNodDFZTFc1WVBVLVdYek1YMk5yVHVyOVlrY1FqR3A1ZHI5dHVCa1JkSlFHQ0ZjbnRHeEh6Q1FBT00yR3c4M3JfZlFKSlBWaVFjU3BuY1BBZTR4RXNyWnltbkFuekJUam1nZ1NDZTBlWWxQZHdyaTFwNk5kWDVOdjdDZGhOVGhxcl9IaGFrUDdJOG9IZzF2YXRQQVZhcmZTRWtfRlNzYktZSk9FT000d2R2TFJiejVrY3RRblNTbzZibWRxaFFsVlFzekZWdEhRQmx1YnF0dFNhRXd2cmtBV3dXbDNCQXJEVnJBV01qS1daci1YZTJjeUZuZGtmUEsyU2lxNV9JUVhZSWFmRHZaTXphVXdjc1NLQ0t4aGdVRGdFdWltRVRSREM2dFRYd0Ftb1U1a9IB2gNBVV95cUxQNkJ5SjhKMFpPbWs0VGJBajdXaDJhRmd3VHVqWVlSQlpYUW1nQkJvcWY1Z3pFLUZZSmVRaW1SREJiek1rT29idWlSVXp1UGR2N2hSaWF6UElpblVGdER1RFh1MWJuRFFEZXJ2amRhalZ5MnNTTE12RllETHBrS0Ric0wtaVdRcVBFTUxRZUswdVZaMHdLNFZyM1RpZTJtWVFLRmxzX1prdWNmMkg1bTlmbmE2V3pjOWE1NEZ1VjJPT0d1S1gwZ1RhYmNDLTVLMzFQNXk2dG9jZFZubUhicVdxRXg5SVZIaDdQQ1ZQUEhMRjdqaUdBZEZ0V01DTGlnaDBrUFprZnRNcjlZSi02elN2alIzdHhSakRaUGswZXJyUFdkUmlQVGpDd2VVZ3Vqci1FUE14ZFNBdVpKRVlhdjNsSmkwa3RUWVJZZXpEeGczOWZ6RlppWWF0UU1Xd3RxbGhZS1pHTm9mQVNYYXdQaTd2SGF2QWlNaXRpcTRkOXNoSVVFNGdTUnR5YXFoN3FlSDVXdGNEbnBUc0htVV9rVzdsd0FkWmxCMjZtb1RzTFdua0FEU1EzWk5iNy0wWHVJMVdSYk1mWVdtbHJfNFp4WXBQOENDREM4VWRUM2c?oc=5",
@@ -115,31 +127,19 @@
           "src": "جريدة البورصة",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNGs4UTQ1bFlhTlpTQmJZT2M4RThrY1d6X084OTItUXBLR1lFOGZHMmNwckhaSHMtSlJhOGlDbUxQeG5wTm5OcjYwUlJWcENDRlVlQkFR?oc=5",
           "date": "Wed, 16 Dec 2026 16:20:50 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تسترجع 9000 ريال عُماني لصالح مستهلك - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPNE5ONEp3Y0dIdWE2UlN1S2t0OHVDRHlHOFRaV0duWXpiVkFpY1hBdjllRzUxWHNabnJERWVrZ1VURHJPMWV4VkhNTUhURFJsWjZUcXp3dF9mMnhkbVZhTEZERzJmcmxfRFlCWExlYmIzSGlRb3NPX2hTYmtKNjBqZDRyZ2VXYzBrX053TGVTazN1aHRlSXZzN0ZoVC1VMUxOT0xFZU1xbVM4R3kwejZDeGx1Z1VXZnc1N1JRQ0R2NFBCTDM0bDN1WHhDMUxzb3lhXy1SVEpjMDlCRGp6T2JtT1NEdGllcUV5WXRNQTZoemhBeDJXeVNVaGN3X3hqNmJTU2E0MnlGT3ZYYVlwM2RoNWx4SERyM0lFUV92UGtsdWFta1R3bnVrZEZudU1HYjJtQ1JsWE9mWFcwaDhNaC1iMG9fcGQ3VkZLdUVMUWc0YXZIT3F5b1VGcExodmh0cDZyY0wtRWNZNHZOS3lnZUNIc3V6SUlwdkhuZTkyM2duN1lVX1Q2Y0xUbHh4WEphMTY4enc?oc=5",
-          "date": "Wed, 16 Dec 2026 14:03:45 GMT"
-        },
-        {
-          "title": "ننشر تفاصيل مشروع قانون تنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOVk5YaF9hclRSSFRoV2dPUnJUZkpLTXpHUU41bVNRMjVGazN0R19qeXdJbVJQUlVmdmtxcXVhcGlCbDhjX1otbnlwYmRtYWZUX2UyVHFWeWhScllwUnlIUnY3UmxnTmdfSjZXaEEtLWpaUmttTkRBb1ZxeGJXa2hXYi1XMmdWVGZpc0J4NW9VanU5SHo1dkNGZGl0NVFlRVpyR2Zpdm9oaEs1WFFIbXlHSVk4cnYtX0NlalhUdzY1SW9xZTRlUzB4Zm5HOXJGVlUxdWlVSkgwMGJ1M0RHLTVfU1dVc1p3bTg2V3BGMi1CN09XQVg1WFRScjBRQWRMb2RiOTJFRWxlWjVVNmtFaTlDbG5jeFNqdmRTWHRyZ0NTVXpSV3BBa09SdUdHQjNSdXJ3b0xBWVZybjFMeXNIdlQtd1EyenJTN1FyQnpoTFdDNEJFZTJpeWM0MG5peEotR01LcFpkUmRsbm1Pb0ExUldLVktNb1lQNG9JN2I3VkVUTUpXOFZGOWxFdDljbFl0QmJHYTdiWWR4YXNxREtmSFMwWTI1aHpRajJaZjdRRWJyUkU4VHlfSUxzRG5fdWNrTmxjalpORUJqNTVSYm83QkhWdUM1QXJXSmZPUmlfdGxQSlFCSXM5X3FQWkZmVW9lRlNhQ2lMeS0xRk8wbklfX1lyT3ZqZnJIQVVXSVBEODd3X1hFTHh4T3FjNHdQM1paSnhGd2MwTVRBVlZsbS1GdlNmeng1NlROVE3SAbIEQVVfeXFMTzkzQ3EwdGxnYk1ad2VLTkdfaDRIWEN4QUhzYWl2UXZHaV80ZHJ2WnVqUkV0WWt6dlVTQWl2Um5LZldHMllYMjUzQVdheXdWaGlwbDVwQnN5Z0JjUzk0ZHVFTkRBNWJIUlFrMThlNE9fNF9paU03Y2sycFJNOUNVRFExeE56WmVicEdYdVNhWnNFVV9NVmlRSFpZOWZCeGZCejNsa19odkF3RHRNZHdSV2FkUGZCa1JtR2t6U2wzQmw3aXRfNGpEOHNvRmpjS1QxZEhJdnNvNHpHdXNjRWFNX0JoTTRheDlyQmFWaS04UW1WWnlFU1J3NDVTLUl0SmV0Tzhia2FoS2QzUGFwTUs0aDhvR3c2Y1BpQnUyZU9XbFRfNXFWSVRsbUo4aF9Xc2NVQ1NRSmttd0NHcjBGN1FuYWU1YU1PbmEyaUNFRjFYaVB5c0h0WGlEVEN5MURrUEQzbVlGZjYtSjRlbkNKR1hsYjBnS1VOMzN1anhnbGF1VHhGQUtPOGpydmUyWWVSYlZjTDBXSVlXQnBIazdSTzZyX2JoRnc3TlBOTlpLemYtNUJlak5Wbk1HNlVIdXRwaVE3cWg3MGVmVlNPR0pseFp2Z3Z3ZEtfcXV2ZVNDT1RwaU8tMmR1TWxfVE5TNnlWMzNHY25TR01BVWVYRlFHNXd6MnEwRUx5RUZ6S3dpTjhnN0xSYnNtNE1Ea3pFUUtwdVUzMU5FOUhtVlk0VmI1Ti13OVBEUQ?oc=5",
-          "date": "Wed, 16 Dec 2026 13:48:48 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "20:39",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
-          "title": "2.8 مليون طالب يدرسون البرمجة.. وزير التعليم يبحث مع وزيرة يابانية سابقة نقل التجربة المصرية لدول أخرى",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9udHZ5Q1JpSjRjNUV0NERybFF2MThoMmt5LWt0RlpWcjVidmZTYUpwRnR1Vm93UnVhR2I2NWp4OUtuci0xY0E?oc=5",
-          "date": "Wed, 16 Dec 2026 18:01:09 GMT"
+          "title": "عبد اللطيف :لتجربة المصرية اليابانية في تطوير التعليم أصبحت محل اهتمام من جانب عدد من الدول",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ndnJGSU1vR1JSZWxPclh2XzJQTXNWdnplaEE1aVZueVNWbE4xZ1h2MG1mTjlBcmZsSEw4SmdmVVN3bGJ5ZU1ISlZHTDFpX3BwSU04?oc=5",
+          "date": "Wed, 16 Dec 2026 18:40:28 GMT"
         },
         {
           "title": "وزير التعليم: 2.8 مليون طالب يدرسون البرمجة على منصة «كيريو» اليابانية",
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "20:39",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
@@ -218,23 +218,23 @@
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "8:00 م",
+      "updated": "8:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6617.0,
-          "bid": 6594.0
+          "ask": 6611.0,
+          "bid": 6588.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5785.0,
-          "bid": 5765.0
+          "ask": 5780.0,
+          "bid": 5760.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4963.0,
-          "bid": 4946.0
+          "ask": 4954.0,
+          "bid": 4937.0
         }
       ]
     },
