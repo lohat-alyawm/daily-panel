@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:03:34+02:00",
+  "generatedAt": "2026-12-16T07:38:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "07:00",
+      "updated": "07:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "07:03",
+      "updated": "07:38",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "07:03",
+      "updated": "07:38",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "07:03",
+      "updated": "07:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IMC00blI2THFfdnl3ZHQ1V0YxTlRfNllYd1JodnUtVDJWYW56YmhBNnFBZ09JTkFwbGIyUlNITEtmeGRDaV9XTVNocjdVU0cyVnZr?oc=5",
+          "date": "Wed, 16 Dec 2026 05:34:09 GMT"
+        },
         {
           "title": "اليوم، قطع المياه عن 18 قرية بالمنوفية",
           "src": "فيتو",
@@ -197,28 +203,22 @@
           "date": "Wed, 16 Dec 2026 02:20:00 GMT"
         },
         {
+          "title": "خريطة قطع المياه اليوم عن 18 قرية بالمنوفية بسبب الصيانة الدورية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03VW5URlpiZlVELUR1dXJaN2JJX0lVTks0Q1RmRVJoY0h3d3NqRkJ5Tzk3eHBPbHlsTEVtbGE0UEZTLUtSSEtsUEJCaHBVMjc5aW9SMTduYnVBZmNQ?oc=5",
+          "date": "Wed, 16 Dec 2026 01:29:24 GMT"
+        },
+        {
           "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FeUpWdzcwUlk2dGFxaFJvdmx1ZTdRdFlHanY2UzNCYVFYd2tnSXpVVXZ4VUE3dE5YZXRxejExMlR3RFJnd2JWUHpsbVJ6YmJ2LVZjdTBUNWNZV25HUzhr?oc=5",
           "date": "Wed, 16 Dec 2026 00:53:00 GMT"
-        },
-        {
-          "title": "«100 معلم مبدع» ومواهب تستحق الدعم.. تحرك جديد من التعليم لدعم معلمي المنوفية واكتشاف إبداعاتهم",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCSHQ2ODMxTU81VEFmeTNOYVRIN3EzMzMxbTJsTENraHcySFlKN21QdkppR0U2VGtTbjYtUDExWE9uSUtvZG5OMUVxR1BIVHBNakZj?oc=5",
-          "date": "Wed, 16 Dec 2026 00:13:54 GMT"
-        },
-        {
-          "title": "إخماد حريق مول للأجهزة الكهربائية بالمنوفية دون إصابات.. وماس كهربائي وراء الواقعة مبدئيًا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bC1idlREWDFvVDV3OC0tMnA0U2VlSmQ1Mm9Dc1dNckUybVRGNmY5eDQ3MTJNR0ZpMVZNVWwxQl81ajZWemlXUFYwRExFY1N6RUthTXBocGhlWXhyWkZJ?oc=5",
-          "date": "Tue, 15 Dec 2026 23:53:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "6:30 ص",
+      "updated": "7:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
