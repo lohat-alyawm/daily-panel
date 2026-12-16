@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:03:48+02:00",
+  "generatedAt": "2026-12-16T04:40:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "04:03",
+      "updated": "04:40",
       "source": "Google News",
       "items": [
         {
@@ -97,12 +97,6 @@
           "src": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keEdPb3BzUGlvb3dKM2FNV0lnTlFLWDBOVkFwQ2k4SHdXQlY0NkJYby1zMFFGN1FJTlNRb2V3NV81cXRqdHlaX0x3S2NMRkZTOEhkU3JXSUhnOFBsZ1UwZlZReVMyWFQzUVRMaHlvb20?oc=5",
           "date": "Tue, 15 Dec 2026 21:26:00 GMT"
-        },
-        {
-          "title": "المواصفات والجودة: أصدرنا نحو 10 آلاف مواصفة قياسية لحماية المستهلك",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Qkk2MktiQk5COFRCVWhhLXdhQTBWQ3MxUEd2MXNxYlVvUklJWU41X082TTVWSlZ3MUlDdlFCT0NiNWsz?oc=5",
-          "date": "Tue, 15 Dec 2026 20:51:21 GMT"
         },
         {
           "title": "«حماية المستهلك» تتخذ إجراءات قانونية ضد مخالفي رفع الأسعار - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
@@ -127,12 +121,18 @@
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGhWVlZDWmhYS2NMSVdYN1hWZ1Rkemdkck11MU1qZFpaMkcxMkNYTmNIaU5rOXdvdUtKRHgtYlJBRzVsMTFiWnNKazAydTZ4Vjl5RmQ4V0lGeUUyZWhsQjBoX3VKMHFHWjE1ZVQtdElpaXQ4R28zTHl1NkY0bkdiR2FUQzFHZXNtTFdUVHZMV1k0WXBYbWJjdm5iNkxJU2ZF?oc=5",
           "date": "Tue, 15 Dec 2026 15:21:28 GMT"
+        },
+        {
+          "title": "\"حماية المستهلك\" يواصل ضرباته لبارونات السلع المغشوشة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OcVE1UEMxMm14LXRhczZHSERaU1ozTlFjVVo1OFg3MnZqWXhlSTk1d2dUWjlIeU5BUUVpSk9tZ2NkNy1BN2I1OHRSNWJnbEJ5eTZYTWcxaV9nMDRBM0Nv?oc=5",
+          "date": "Tue, 15 Dec 2026 15:06:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "04:03",
+      "updated": "04:40",
       "source": "Google News",
       "items": [
         {
@@ -154,6 +154,13 @@
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
         },
         {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
+        },
+        {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
@@ -164,20 +171,20 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
-        },
-        {
-          "title": "النائبة مروة حسان: تعديلات قانون التعليم خطوة لإنصاف المعلم ودعم قدراته المهنية",
-          "src": "موقع مصر الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQ0Z6eTEwRVNTVkdnR3A5anhpMkc3RGlzSjh4VWI4T21SY0dEbGdGQkJ6TmotRWlqUlB3Y0RmcDFTTWlWT0tOaXUzdTI5Uk02S005RjZmeGdVbGNwSUMycHN5MTJka3RSMGFydXdYVV95aUZKQzRDQUJqZ1V0RDZ0NW9sWWEzTU82MVNCaG5NR1B6MXBJbzlJcHVLMDJoTkNkV2R4MVF0SHpJbHVZM3B5VmtPQi1UTkNLd1dhamRreDE2NWVxWGVfZDVPUllTc29fajVWYXNWRmhKWjNIN3loSlR4QVBLWlBLY3hzc3hmMjI2VzRXWi04ZnE5em5XUmdyT05sV3lxejdISkdhYV9HTTlsaUVTNUFMZEtaZFUyV1A0ZU1SMFlST0NReVVuQ2p2YUMtM2E3N0NONkV3OERrcw?oc=5",
-          "date": "Tue, 15 Dec 2026 11:55:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "04:03",
+      "updated": "04:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد صرخة الأب التي هزت مصر، عميد طب المنوفية يستقبل والد الطفل محمد ويوجه بتوفير الرعاية الطبية المتكاملة",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xeU5FXzB5NWp2dmZyaGZKNnZjUDlGNGYxUWR2bGFDcktJdzNJaUlVd0FZbVVzWHhVYTNmS0hkUjd2SktWTFVz?oc=5",
+          "date": "Wed, 16 Dec 2026 02:20:00 GMT"
+        },
         {
           "title": "خريطة قطع المياه اليوم عن 18 قرية بالمنوفية بسبب الصيانة الدورية",
           "src": "الوطن",
@@ -203,12 +210,6 @@
           "date": "Tue, 15 Dec 2026 23:50:00 GMT"
         },
         {
-          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
-          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
-        },
-        {
           "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
@@ -218,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "3:30 ص",
+      "updated": "4:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
