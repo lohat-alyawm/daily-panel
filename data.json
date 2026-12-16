@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:12:33+02:00",
+  "generatedAt": "2026-12-16T02:03:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "01:00",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "9° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "01:12",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
         {
@@ -131,15 +131,28 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-15",
-      "updated": "01:12",
+      "asOf": "2026-12-16",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQTVk2T3JfaktfQjNSZUlsdUpoT211YkdKcGlnMm0wZExJemVfYllrb1pFd0NHTWVkS0pWdTFyejM2REJoNklGNVAzRy1PSHB5TUEwZnoxd3ZiRUFXQXYtM1FiLWdhSEdSVXp3amZfRlRqREhyakdnY1A0U3NsUFNoM2JGUXdjTVBtWTB0ekg3TnBiajdQTUctcnJseWc1bFkzVEljTVJkdnB4TTNQV1BCcHNGNzBOOVc0VmJZSTBaOEk4NWNlbEtlS1Vrd2JreWlsQ3hKTGdtY1VVeHRZMGx6dnl5dlZBWVZDY1VGRExTME9mWnIzM3JCb3dPei1NdXJoREJYTE5sdDNsYmVIQXlUdW5GWDlydGU3NlNVbUx3ckVPMHk5NUVsZVVmbldBTjc5bFFmSWg2MDdWRzVxdXcwVTRJcW4teGh4THFaanlQX21fMjBJdTVnd2czVGozcS1NTTV5TlpGa183VkdxSjEyNzRpemhSb1hWR20zSWlRYVM1RE1lc25LWVg2cHJYbTNnaUxIZ3pxX1JiamZVUkxzUXhVYVRCc0JtMGxhaUFuNzlDUVA3ek50TEdPQXhhYnV4YVFmbExtcGg0VE5Yd21vNXk3SzJSOEZzYzhUZXZualhmc0dibXk2TkRqUjVrS0kwSmtJNzdYcnBGdW1ERDFKQk5rMEkzUWttcmRLT1RiTjRIaXlmQW1MSTFTN2g5a2YxWGxLR19zYm9mT0dzelB1MlNta184Q2JMNFV4SEVRWVBteF8yY3VfZkdKRXBmQnBFRWhYNHhmcUhwbFhSOHfSAeMEQVVfeXFMTV8xeWNTV0NUMVZ5LWM3VmlDQ3ZnMTN0eFFwVVV1RmxJM3VlbS0wNjlEd25ON0F3d2NPSEZMYXpHVGh4amEzMWRfVlo5VHdBc2o0b0FDZzFqYVFrdk0ybUVmcmJLUU03UENSTEtkSWNrLVBGVS0wZ05wemFrU2FhT3ZYb2VjTWxONXNWMXRvY1BqS2lHU2dPX3BHOGY3a1VVbjlQZnVJaVdkOHFMSTdzdUZaNENxSS1zWXlxOXVrQmxzMnhPUDkwMmtna2xlZUhGRzg0VkNjTXR0eTJaWHd2d1lDc0lWanltUmFIS3BfM3pwUUhBYjEwaEpEUXhTWHdNZEpwZUxHWUZ5XzBqZVd4bXBNSkRLX09JdGFZZU5ObkdZdHdmY2t1MUJhcFdCU0lDMDVka1diRDVGUzlJT0hadE8zLUkxXzhfNzZrQnJ3ZU9saDJVTVZwWXY0cGNwRndJcEFHUXJSUVZ5cW9tYTFkYWVOSXBwUXBlZldpZnNoMFZnbWphS051cFg2eW8yaXVXLXNUZ21EdnNwa0h2aWZpLVE0ejA2TEhDWGQ1NHZtZmpqdzJ1bHpfQlh1RnNzWHQ2Unp0V2gtQ0g3ZlRVaVVSZjl0WjByNGpDeVdjM29MNUJ4SWhaUTN5V09WWVRLY1h3Tmo3VktCbTd1d1k3LVdnWlM0SmpaenRVd1VZeVU0TGkzWmVJRld3enZvYVRSajY0NE5jbTVWdmN6NW5CVlhvcmlVX0lvUG4wM09xTW1QTXlZcmJfMWVGb3FYeXdvOWIzWXdVdzBNWHZvLXZ3NTk2WjhsVkk?oc=5",
+          "date": "Tue, 15 Dec 2026 23:00:00 GMT"
+        },
         {
           "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
+        },
+        {
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -158,49 +171,31 @@
           "src": "موقع مصر الإخباري",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQ0Z6eTEwRVNTVkdnR3A5anhpMkc3RGlzSjh4VWI4T21SY0dEbGdGQkJ6TmotRWlqUlB3Y0RmcDFTTWlWT0tOaXUzdTI5Uk02S005RjZmeGdVbGNwSUMycHN5MTJka3RSMGFydXdYVV95aUZKQzRDQUJqZ1V0RDZ0NW9sWWEzTU82MVNCaG5NR1B6MXBJbzlJcHVLMDJoTkNkV2R4MVF0SHpJbHVZM3B5VmtPQi1UTkNLd1dhamRreDE2NWVxWGVfZDVPUllTc29fajVWYXNWRmhKWjNIN3loSlR4QVBLWlBLY3hzc3hmMjI2VzRXWi04ZnE5em5XUmdyT05sV3lxejdISkdhYV9HTTlsaUVTNUFMZEtaZFUyV1A0ZU1SMFlST0NReVVuQ2p2YUMtM2E3N0NONkV3OERrcw?oc=5",
           "date": "Tue, 15 Dec 2026 11:55:58 GMT"
-        },
-        {
-          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
-          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
-        },
-        {
-          "title": "وزيرا التعليم العالي والتخطيط يبحثان إطلاق صندوق لدعم الابتكار وريادة الأعمال.. صور",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxPaWxPVzVRWVhTMHZ4RlRvcEVGdmZQYVpBOUpZNjhmU3BFTUxUOWVwRkxpUUVyblJFZ3FaeDV2SE9SZGxzOUk5cGoyQnRhSlZxWHdWSVVXOTY0Tmprb25tbUlRMXZJdjBKcDEzUWxUaTIwMmhveDRjN3B6RFJPeG1OWEMtM3NKM3dLNmozX1pzbTd3YXk4Y1V1LTlIanZsYVZVc0ZwMzVwdjU1OHZtR2pSWEJmeVJzTEpoZVJVLWVWUmVaT1RwTzlId3RLa3p6N0lYUUp6RFJYaTJKeDJGTWVUNVJTdVBMVVdtaUZRR1hmeDhlYnVLT1VOTHZRZEpVdFIySjZ0SVdjQms1aDVJSXE0dmpNcG9rMDh3WloxdkRJcENMZ2lpZmZsUXdyblJjODI4TUtEa2k1aERDVjgyUFRfa3FvOVhaOEZyclREakJfMUd4MzMzMS1Va0duTllxNU9acXVVOFppOFc1VTNvLWxfWUliaHpSb2h3SkR4dkRSQ3BDZGJZR1RDNkQ5eDVRQm5jQ1o4WjNTR0lESWo1bUx3M1VEOTlNY2huUEFQejF6UU9sYlV5ZDU4d0F6N1ZDa0FWbm9EZjdZRVF5b0YtMi1FRVdRVFF3R1VsSTM3LWFGMi1PamJLb01SVEgxTzYyUU1Kc1AtNThfbHRnanNpVk1jakkwTGhPSUxLZmU4UnhKODREeG15SEdGQkF3MC0tT3hSUFk2NXlfdlJDT3JhUE96ZjFxZXdwYUUwQmIwSkpPaVltaThUOUdlTlNzQXVxUi1vSFlKVlY1NjZUSldtS1JyemItRk5zNUpCLUdxUjhDTnhrNElsby1tZGh4U1AzekJKR1d5U2d2QmpNQVQ3MHp2T2dSMWp3VGZlektPNEdoTEp4TkhkMG80Q20xMEQydk5OTDJuOUw5NlVQQU5XMkF1Wkx0ak01RHRjQ2fSAc8FQVVfeXFMTmdXQWI0S0psOFpHVml2YzgtanZmZExBcUNwX05OZjI5VHc0a0RCODhLcFMzZEFwNld6TWh4QkphZ2pSWEx0VjRxenluQ19yRjUzZG9YYTNXUkJRQlI5UGt0ZUVXN1FwZ1lvLWxqMkNhY1g5U19CTThDNDd1bV9HV1FtM3V0UVktaVRTZnRLWHNGcWtUbEl5MVlQMHRXZ3laMnZQUmp6cFBNOG1IcjF6UW1PYl9CQ2U3VzF5cklzM0RPZTItcXZiVmowV0ZPMW5qTWVZMnktSG01S19kTTNOaVJYdnFod0RvekFxLVREYy1SbThlZzlyX21KVVNXNFpwSnY3TDVwWkUxWmZoelZEQUJxN3A0M3pGdkU0aEVZb3l1cjRzc1MybGk2eHhZQkZQRGpDSGlHWUFqRTlKSDZKTl9iUVB4MmNrYXRWc2Q5aExlWU55UERVdXQ3dk5LRFVSSTh4a3Y3MTl3MHlfOF90VFhUcGFiSXR2bERmeDRaSjExOXJUV0JLbENOTHUzcV9jQXMxd2ZockNtSUJIMnJHQTFsTlRtd0RYY3IzRlhjSlpMY3FTZS0tYjlYMGRhSzFWdlI5UXE0c3NRR2lOZ1phUWZYMzZZSGZHbW8xeXJCWGpmeFZSMHpXbE5JVEdwQ0p4R19yc1B6SVhaTmJnaEd0S1k1QlFscktHcG1ENDVyOXB6TDlLWU5FT2R6R0RkV2VUNXRCamlKUDROaFQ2UW8tOTJiXzdyMVJEaDNOci1uSV94MkVPUFhqemdKX0FXT09uRDF1b0RWV1hJMnNzX3VrcGJ4MWFaS1FGdkd6U2tZYTFaZkJ4RVVzeUx2Q1Q1NmRKQ3UwbHZGb2lrekZjT1VPSFhEdlNJT3BEV1Q1Q3h0bV9RY2cwUlByYlNiV1JBWHhJblZvTk9fTC1SUGFMQW9aeVhlWWdSS1V4OUZJcm5VR1U?oc=5",
-          "date": "Tue, 15 Dec 2026 11:23:56 GMT"
         }
       ]
     },
     "mn": {
-      "asOf": "2026-12-15",
-      "updated": "01:12",
+      "asOf": "2026-12-16",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
         {
-          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
-          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
+          "title": "إخماد حريق مول للأجهزة الكهربائية بالمنوفية دون إصابات.. وماس كهربائي وراء الواقعة مبدئيًا",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bC1idlREWDFvVDV3OC0tMnA0U2VlSmQ1Mm9Dc1dNckUybVRGNmY5eDQ3MTJNR0ZpMVZNVWwxQl81ajZWemlXUFYwRExFY1N6RUthTXBocGhlWXhyWkZJ?oc=5",
+          "date": "Tue, 15 Dec 2026 23:53:00 GMT"
+        },
+        {
+          "title": "تحسبًا لسقوط الأمطار ونشاط الرياح.. محافظ المنوفية يرفع درجة الاستعداد القصوى لمواجهة التقلبات الجوية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CM1U2bERfTTZjeXd1Z0gwWHpNSUhUVzBNdWozUzd6UEdvel9zWGpRVU9OZlVZRm1LRkZib0JhYUhnQ2VfV1lYYjl3SWxXSmtGY1RHNXFiSk9aRTNKXy1J?oc=5",
+          "date": "Tue, 15 Dec 2026 23:50:00 GMT"
         },
         {
           "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
           "date": "Tue, 15 Dec 2026 19:41:00 GMT"
-        },
-        {
-          "title": "السيطرة على حريق داخل محل أدوات كهربائية في المنوفية| فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FczZhVE5aMmhSdzRpakx0TFVHbTNseXZTS3ZpMndVTEVMdU1VS0FFNDJfN29UZTY1aVlBMFBxOUJDRUhtZzVZYmE0NA?oc=5",
-          "date": "Tue, 15 Dec 2026 19:34:31 GMT"
-        },
-        {
-          "title": "السيطرة على حريق هائل داخل مول للأجهزة الكهربائية بالمنوفية دون إصابات",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZFVnQ0hDOTB1aEs1elV2Ul9sTjhidEJTcm9fUTdiTnhkWHpJenFQcGU4Z2FzRFV5N0xfa2o1Q1hfX3N1WGRFNEtWSlVUM3g1NzZ0M21vbFkwdFhR?oc=5",
-          "date": "Tue, 15 Dec 2026 19:21:43 GMT"
         },
         {
           "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام، استحداث إدارات متخصصة وإعادة تنظيم منظومة العمل",
@@ -213,12 +208,18 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
           "date": "Tue, 15 Dec 2026 19:09:00 GMT"
+        },
+        {
+          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
+          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "1:00 ص",
+      "updated": "1:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
