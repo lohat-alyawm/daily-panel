@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:01:04+02:00",
+  "generatedAt": "2026-12-16T21:33:18+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,27 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "21:01",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
+          "date": "Wed, 16 Dec 2026 19:12:00 GMT"
+        },
+        {
+          "title": "لضمان توافر السلع.. وزير التموين يشدد على أهمية التنسيق مع حماية المستهلك| بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaQUJnWVZhdlpMbW5OaXUzZVRpSzFDdjg3RVAtQ2VmUWxhZlgyMjN4Zkdvc0ZGaTUzVUQ5dXBJTF8yQVNMSWNJaTd5TQ?oc=5",
+          "date": "Wed, 16 Dec 2026 19:01:47 GMT"
+        },
+        {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdmJyNF9uTlBkY2tOMmFjdFdDcG1vTjlSRU5sYVhiQzNJWV9lbGdpaXM5MngzcEhrUEVEVkh2Y1A3MHY5QXUxSjdhOVBNOGthMURV?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:43 GMT"
+        },
         {
           "title": "تحرير 29 محضرا متنوعا خلال حملة لحماية المستهلك وضبط الأسواق في ساقلتة بسوهاج",
           "src": "اليوم السابع",
@@ -109,30 +127,12 @@
           "src": "أموال الغد",
           "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPU19pQ2drTGhZR2VrSmhfNVFrOGF5emxHc3dLdkdIUDFTRkItQWVpYmxXZ19ISWM5cy1Xb1N2dU03Z2FycmQxdHRyNC1oR3lweVdFc1k3Ui1tdWVqT01PellyX2YwQ2hqaEdZOVd1QmlpTndnd3lEcjhVWXlMR3lFMm55aHhObTRyMi16aHlJX3BaN24waEZrVmZLWFRmMURiNkZZcEZkcmwtWHhUYlNrZ3A2SmNBT1ZyUHRJN0hybWpjaHhPb0VyMW15Yk10ZGR5aU9CX1hCSlVyR050LUplbXNvdmxWSHdXR3EwaUJVVC1HSm5lNFhvVXZIMXowem96UmtXd3ZFRFdQaGhQXzBVZndjYXQ1TjA3SHdjb3otTVR1NHZLZTV5QklJSDBrcTM0bzNjUm1TRlN2VG93ZVZ3VFlWcFBSNHJOZ3Zn?oc=5",
           "date": "Wed, 16 Dec 2026 17:06:35 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xYXpIYVhNQ0wtOGIzLUd6MXNUd0M5eEUteTVrVWxRYTI3X1NNU3Nxel9KMEI2LVlkZUwtYkdqSGc1X2JJY3hDLXI1R0c?oc=5",
-          "date": "Wed, 16 Dec 2026 16:51:37 GMT"
-        },
-        {
-          "title": "السجينى: التاجر شريك أساسى فى ضبط السوق.. وإطلاق شهادة صديق المستهلك فى يناير",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPZ0RscHJtQjRpOUEwT09PclVFVlRCUjZsMjEwdEQ1eDRoaXNlaFp5blREN28wZWlNbGhBOXNaZWVJUlNiLUMwLXJEX0Z0X1A1NEN4R2JGeXZSS2l4S0MzZkh3Z3JSeGtMQ2drVGFha1JQeWVpckNacEtKWFJmUW5SNmFoZGhwYWk5YlgweW1lZ1VfT2ozTEU4amZqTlFHWWE2c05fRkRtODRCMVFweEdXdE14UUNodDFZTFc1WVBVLVdYek1YMk5yVHVyOVlrY1FqR3A1ZHI5dHVCa1JkSlFHQ0ZjbnRHeEh6Q1FBT00yR3c4M3JfZlFKSlBWaVFjU3BuY1BBZTR4RXNyWnltbkFuekJUam1nZ1NDZTBlWWxQZHdyaTFwNk5kWDVOdjdDZGhOVGhxcl9IaGFrUDdJOG9IZzF2YXRQQVZhcmZTRWtfRlNzYktZSk9FT000d2R2TFJiejVrY3RRblNTbzZibWRxaFFsVlFzekZWdEhRQmx1YnF0dFNhRXd2cmtBV3dXbDNCQXJEVnJBV01qS1daci1YZTJjeUZuZGtmUEsyU2lxNV9JUVhZSWFmRHZaTXphVXdjc1NLQ0t4aGdVRGdFdWltRVRSREM2dFRYd0Ftb1U1a9IB2gNBVV95cUxQNkJ5SjhKMFpPbWs0VGJBajdXaDJhRmd3VHVqWVlSQlpYUW1nQkJvcWY1Z3pFLUZZSmVRaW1SREJiek1rT29idWlSVXp1UGR2N2hSaWF6UElpblVGdER1RFh1MWJuRFFEZXJ2amRhalZ5MnNTTE12RllETHBrS0Ric0wtaVdRcVBFTUxRZUswdVZaMHdLNFZyM1RpZTJtWVFLRmxzX1prdWNmMkg1bTlmbmE2V3pjOWE1NEZ1VjJPT0d1S1gwZ1RhYmNDLTVLMzFQNXk2dG9jZFZubUhicVdxRXg5SVZIaDdQQ1ZQUEhMRjdqaUdBZEZ0V01DTGlnaDBrUFprZnRNcjlZSi02elN2alIzdHhSakRaUGswZXJyUFdkUmlQVGpDd2VVZ3Vqci1FUE14ZFNBdVpKRVlhdjNsSmkwa3RUWVJZZXpEeGczOWZ6RlppWWF0UU1Xd3RxbGhZS1pHTm9mQVNYYXdQaTd2SGF2QWlNaXRpcTRkOXNoSVVFNGdTUnR5YXFoN3FlSDVXdGNEbnBUc0htVV9rVzdsd0FkWmxCMjZtb1RzTFdua0FEU1EzWk5iNy0wWHVJMVdSYk1mWVdtbHJfNFp4WXBQOENDREM4VWRUM2c?oc=5",
-          "date": "Wed, 16 Dec 2026 16:28:00 GMT"
-        },
-        {
-          "title": "إطلاق شهادة «صديق المستهلك» للتجار الملتزمين أول يناير المقبل",
-          "src": "جريدة البورصة",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNGs4UTQ1bFlhTlpTQmJZT2M4RThrY1d6X084OTItUXBLR1lFOGZHMmNwckhaSHMtSlJhOGlDbUxQeG5wTm5OcjYwUlJWcENDRlVlQkFR?oc=5",
-          "date": "Wed, 16 Dec 2026 16:20:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "21:01",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
         {
@@ -142,22 +142,10 @@
           "date": "Wed, 16 Dec 2026 18:40:28 GMT"
         },
         {
-          "title": "وزير التعليم: 2.8 مليون طالب يدرسون البرمجة على منصة «كيريو» اليابانية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNWUVCVXRsZmFxTjBldmtDUUo1dzl6cmxDcUhLN3pZd2ttOE1yWU1DUk9JYTVsWU5INllCa2piQXFWRlFNSU5ORnY2bDlmeno3LXlmZFdTcU9vT2lVYV9CdHNzZDNDc0xqbTJkYkwtTFFOY2Y1YzdTcmp5LXpKelhsUFJGMXFEYnlNX1dHbzZmVy1RcFdGTGozeTl1Q0xlbk1nUlR0NXFWM1h1blNhYTRESFVjc3dQRGowdEwwVWNCOHY0RTJUNTc2UEMycndzUXhEeXhXT005eGVERGVXQmZ6MVhaYjBCWmVCWWQwbTlyMnVvZzQ0dmRkLVR6YlJVR3FyTDFOcTFwalBoSE5fOEtnRzVEUHlKTXlFTFNsSXVtTnFRbGJ3UzNMdzcyTTJab0x2NVlrZmtIa3NTM2hiZll2WUpOdlFycXdvN195ekFGby1yNGR6VlF5MklrOW9WcnduSXhWRXZPY1daNGJweHY1NS1UdGotd2xHWHFJZTBlblg0UW9MTlZEamxXTmVjZ1llMXo0UWxnYVYtbTFJeU5Sc3dTb2lLb3ltbTdqalQzbzYyZHE1bDBqbTU1N1dlelptVXVlR2lTZVpPMGViMEQ4cXc4bmhBV2k2MXhEZW0yUVBvSmhwNTRaUzlHOHp1aXpFUnc5Wng2T2RJdnJNb0QtZW81ak1LdHNjVDBBVnRLaUc?oc=5",
-          "date": "Wed, 16 Dec 2026 16:29:00 GMT"
-        },
-        {
           "title": "في أقل من عامين.. آبي توشيكو وزيرة التعليم اليابانية السابقة تزور مصر للمرة الثانية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QQThWRWZ4RHJ2bW5iT01GZjJaWmE2d21oeF8tdUJWdUJmNlpmVjFvT1FaWTFiNS1FMk1ESGU1QTMxVVVkQTlEcDlDTU1lVGlDRDFIaVZLNkNWRUlF?oc=5",
           "date": "Wed, 16 Dec 2026 15:50:01 GMT"
-        },
-        {
-          "title": "بيان صادر عن وزارة التربية والتعليم والتعليم الفني: في أقل من عامين ..\"آبي توشيكو\" عضو مجلس النواب اليابانى ووزيرة ال…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxQa04zQUY5aHhmMXA5ZXlaTUlhVGdwNlN2dGVHMDA2SUxNYmtCSVhLNzhfYWpCWC00d3RLR2V5LXRzYlZMcUtvNTJaTTZHYlpmOG80M21TSlAtbEN2bVNtOGYyQzc0VjBtcXUwZndLV2xDQlR4VVFFRG9DeEQ3aGdmTUlGRXhHWDBaeVlkTjhpUUtTblRDcUd6cDZ1YjZZQXE5LVZZUGlCMkVrU3AxQUNWZkxoVGRYQVB2bTZzN3JMWVBsN2x2TnBqX0lrNlctaFFHOTk2a19YNVJ3T2lpNEVxZFBrWjJ1WVVNQTVOazZSZVlZbzN4ODR0RDM0RGY3VkRpSUdySEN2S1dJQmlfazF1N21VWWFBT0U3SDZTbmRHa2RXcV9aYTlBUU1ac282bzNHZFlZNDdkRzlTUi1GOWxHQ1NLVkpDeWZKOThwTTFFWVdYOVJPNktvQVlLcDFsQXBCb3ViNnFOY2E1LWc2cEE5RWpGdWQwbkdFOFhUeW5HVkJiLUp4OWZWNWFTZmNiUGJoX2M5NzJId29XSkRtZzVFSWczcEp3SV9LNDB1NE43cXpLMEJraDM5TEsxM3NoZmVzczNHRW1Fd1UxVmpvQ2hDakk1LXhCcTYwNVAydTZlOHk1MFI2UnlFckZ0NjIwc1lTSUdZWXRYR3NBVVp1M204dnp0Q2ZQYnBBTXNxYTg5bnplWV9SUmZ3bmJZVE1QMEhOQURTdlMwaklNVUZmakUtb2d5aUJKVUVldjM0TDB1ZHU4OVpiRTZIaFM0bnFvMEhLM3VfTGtmT3NmTGxKd1hCSTAwNXhvS2luSzRiekcwRUc2X0hNaXFnVDJha2VLcHpFOTBmNXJ4TWh1ZmNVYTZCS0d5VmhlQQ?oc=5",
-          "date": "Wed, 16 Dec 2026 15:29:28 GMT"
         },
         {
           "title": "مسؤولة يابانية تشيد بتجربة مصر في تطوير التعليم الفني والتكنولوجي",
@@ -170,12 +158,24 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSlFqdFZyUHJFOFhhSWdQWi1IeTFjcktrZFkyaFljNW9HMkEwTkJXWEFxR0JIcnlrLTFSTHFIOUM0dTFyNGUzQUZ5SHBCOTZNbFBr?oc=5",
           "date": "Wed, 16 Dec 2026 15:23:41 GMT"
+        },
+        {
+          "title": "في أقل من عامين ..\"آبي توشيكو\" عضو مجلس النواب اليابانى ووزيرة التعليم السابقة تزور مصر للمرة الثانية بطلب من سيادتها…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxNQncwZzZYTEk0dEFvR2VfV0xIZVdHTHBEdEphelVrOXoxeVVvSGp1bWllUVBBS3JKVmxsb1hBSEZpYS0tWllNUVdqX253amF5Y0RDVE9jaXc1ZVBiaTU1WVlnOTVYcTJLOHZJdm03S2JQWUE1VWl2Z21leG1NOG42NklzR3BMcDl6eHotTXJZN1p6Z3pIUll2d05pS21Bc0Z6aDFaVktHdU8tRnpCMGVzVHRuYllaNm83a0lySWo2bGozZEhqUGVIUlV1VTVGeTh0TjBjYUhxdFFhcGhTQW04cndhcUVubHVkZVVpa1RjOVBaX1FkazNheWNPbGFkc2F1NGszblV0SzdQcG8zQXhidXQ4NVdBZms2VXpiaHB6YUpWWVpPZE9UMk1GcDF5ckl4dnNMaDczQ2JHU0VlMzhYN0Z4dDFfNjJXWHduY3I1dFkxY2Z2eU1hNk1pOE82c0g4LWhyM1FGcTZJUTRkdGZhZFl3bDR6ZGhLMzhaT2FoMkNRamplNFJnUGQ2SnZuX0NNTE15eXF6MHBJOHRfWHc5ejA5X2F5S0hFZ0VvQm5oTXhvc2J5Wk5fWUNxV1ExU3p3RWlGZjVvbG92RzhhWkRMdHpNRmoycE1DSzhVQWdsV2NRWVd2bHRqa25XUS1OWjFuWHluZ3ZhRmVfdVYzeG04dW03WVJSdFBkc0MyWUhLbXN3U3Y1ektvM0t1a21qclNYQURjWDFGWFhYbEw4RUlIenhIVDlpNHpXYnBjaDJ2anhhT1JrSDRySXJVRTlfdFQwazA4S2hCd3p0ODhFejQ4aGYtRmVHbFdHQnVTc2JuQXBNYjBiZmtseFJ3UGpwdGRFUFZ5WVNFb2hKdGst?oc=5",
+          "date": "Wed, 16 Dec 2026 15:18:17 GMT"
+        },
+        {
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "21:01",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
         {
@@ -189,6 +189,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNTHpLc1dqYzdKYTZ2R0VDemU4UXN3TVJqamVza29XcXVLZmwzcWQ1aTRHQm5TV0p1ejFkbnJOM3FFcU95LVg1eDlZLWYwOXJFdmRHWDZvRDkwbjhiRHBSRWZGOWlFYjVWang0NmY3RGFCTzhMNWJqUzNZUTA3LXlRa25wQXlzaGpRRE5ZTWlURk1LWWFEY2l5OG1FcE1GajA2bi1yLXphSkhZODFKQ2I5dk5kX1JmUGNOT0FGaUh1ZVhtdjJtT2Vra1laUGs4dFIzRWRnZVZiRkNjNWM0bC12WEVMSHA0M0J1aFdBcHVMNUlGd1NSZHNiWWJrQUlTcVRfaUtRWjlsbVhQOUstSkF6dHVpSzVYS2RicjVvanQ4NmlkLVhLQ2NoYzJkbzBkYTBmaXdya2FYbUxvMkVibjJfV1dpVTdEc0pBVVZTRXNhTHZjcHZDSE9KVzR3VFM5WFVQcmFoemRoYVVidmlIU2xqRVppX2pFajRidTRidGRCeWxsckFfNkx6UENkMzdkX0Q0UWJXclV1d3g5b3Zrelp3QmtZMDhOZUtGUmp3aUVGOEh5eEJxSG81bzlyWENibEhXeEVhWDNGVlN3U2JFTTAzU3VnMW82Q3djTDk0X25qYkxCYTlBY0xjNE1vRkY1UDRldm1CamdGMjZyeFc4SEhGYjJpYnhyUTY1dzFOMUE1ekhXVWlNMG9Pc09tSzJ2SlBzWWtkZU1ZdzFBdnFKSExMR1BB0gG3BEFVX3lxTE1HNDd3RnhxQzdzczYzUGNzSmVwNkNsb0dZUzVNMDZLTlphYUZaRVY1TXJ1UkgxMEhHdTh0dGxsQzRYcWs1d1lWOWItVVhZQURMOWpEcHhMWU9uT0ZKOG42dTI3ZW5NbmlYWkItY1BKUkxlVUxzUmR3SkctYVlnRkw3RU1CVkU0WWtuNmRtOEtETnUwRzhsYXItVnprMklJcGxkdElMY05nUVhMcmwwb1l2NHdBNTVrclpzbzRuQXZtV1FKU0lOMHF2cnpHVmhJZFdrNmFTWm0xS2pidzFkQUk3OEZfUm9EMWNDV3B2M3MzY0dFSXVSNkUwaHhuaThrWHBHcXREMFJ6aEZzU3p5RmdoWnl4eHlhNjB3YVNMaV9LMEdOV3BqQ280a1N0dU5ta3RrVnpUY1F4X0U3aDdlUFc3WDQ5RGxZQndKS0R4UzU4XzdBckZFVzQyVFR1T1Q3ek9NUXEycHFyOW42NnpZcHMxUmtUR053RUNRTmlOWFVZU2Y1Zzh1OFhTLTZNelZJcGhqU1dncXEzX09fUm1iT2x6Q2FCUXdTajMwUlhmTFJRRDFqQnl5RThYQ0lSRGVJczlTQUw2WElNU2xZeWV6WTVvSkxreF9GWDI3V0djeGc3andkT1RuMHJCb05vcWJob3RiRU5mWHhHMEhkWWstQUMySkJucGtwNkdrVmlxTGtuODdjR3JfNnRfY0ZIb3BVMlZqallyUGxWMDVoWlZmeWktSTN0Yy1xaw?oc=5",
           "date": "Wed, 16 Dec 2026 18:09:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول ويشدد برفع درجة الاستعداد بكافة المدارس والإدارات التعليمية",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUDM5bFR3TkpTak5PS0FoNE9WYWViNHp1RDJYUWEydVc0LW95MUFZYVlhRVM3SFB2UmFHQ0lEdloxblk0bVJiZndBSnlIMTBtbUVOd1lnUjRwM09HQU5KQnNsc3dtQ2RGSGFWNmtpMkFUZVlxTTJ6NFlmcmJ5NVROX3dzUEVieWhqc29QaF9ZS2RYdzNLRWxDeUlFQmEzQVFFUWtaTjdzUWVxaWdpNmlNRlQ0SWJkZV9qQ2JSUnFneDczdWd5dldTaVF0NzB1OWlPR0FQMXVLNVIzdjFLeGNtUzhWR1hHRkJuMXpvTWxNUk1lV25fQkNsZlYzMVZnSElxdmVOdHBJMUJlU3paRnpPWmdZSFU4MHZHV0xKYk05ZmhTUmtaLUJvYXpmOF9BdnBySkw4el9uYXBaSTZNNXVjWExzQlA3cklRb1lfd3ZOTTRjb0Jw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:07:10 GMT"
         },
         {
           "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول (صور)",
@@ -207,39 +213,28 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pRmlsTFVicUhEX25CUTI0TEtoX01rNFBjb0VMbHd1WjRDNTMyYWFEbzhtMVhyTTJJRzNNR2I5SXExUFVlNkxBMnZqUlk?oc=5",
           "date": "Wed, 16 Dec 2026 17:47:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول للعام 2026- 2027",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnVxR280RXllbXZYLWZJb09KMzFiRXM1SUhGXzdvS051eFoyTExNQUlhZERKblphakpkdWhCa0ZvUlBVVUpSTWc3RzI4R05US3BpR2V2X1YxQ1ZkcVlDdU1NN2lyNDZXdHNld0JCcXNTSWlhQ0RJbS1UWkI5RUdJWTRrdklxeWY1d1d2WkxnSjFzVVhlYlI4dE8wSTFPSHd5aVZsd1V0MA?oc=5",
-          "date": "Wed, 16 Dec 2026 17:44:15 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "8:45 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6611.0,
-          "bid": 6588.0
+          "ask": 6623.0,
+          "bid": 6600.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5780.0,
-          "bid": 5760.0
-        },
-        {
-          "k": "عيار ١٨",
-          "ask": 4954.0,
-          "bid": 4937.0
+          "ask": 5795.0,
+          "bid": 5775.0
         }
       ]
     },
     "goods": {
-      "asOf": "2026-12-14",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
