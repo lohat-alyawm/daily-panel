@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:03:51+02:00",
+  "generatedAt": "2026-12-16T06:41:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "06:00",
+      "updated": "06:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "06:03",
+      "updated": "06:41",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "06:03",
+      "updated": "06:41",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "06:03",
+      "updated": "06:41",
       "source": "Google News",
       "items": [
         {
@@ -203,16 +203,16 @@
           "date": "Wed, 16 Dec 2026 00:53:00 GMT"
         },
         {
-          "title": "«100 معلم مبدع» ومواهب تستحق الدعم.. تحرك جديد من التعليم لدعم معلمي المنوفية واكتشاف إبداعاتهم",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCSHQ2ODMxTU81VEFmeTNOYVRIN3EzMzMxbTJsTENraHcySFlKN21QdkppR0U2VGtTbjYtUDExWE9uSUtvZG5OMUVxR1BIVHBNakZj?oc=5",
-          "date": "Wed, 16 Dec 2026 00:13:54 GMT"
-        },
-        {
           "title": "إخماد حريق مول للأجهزة الكهربائية بالمنوفية دون إصابات.. وماس كهربائي وراء الواقعة مبدئيًا",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bC1idlREWDFvVDV3OC0tMnA0U2VlSmQ1Mm9Dc1dNckUybVRGNmY5eDQ3MTJNR0ZpMVZNVWwxQl81ajZWemlXUFYwRExFY1N6RUthTXBocGhlWXhyWkZJ?oc=5",
           "date": "Tue, 15 Dec 2026 23:53:00 GMT"
+        },
+        {
+          "title": "تحسبًا لسقوط الأمطار ونشاط الرياح.. محافظ المنوفية يرفع درجة الاستعداد القصوى لمواجهة التقلبات الجوية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CM1U2bERfTTZjeXd1Z0gwWHpNSUhUVzBNdWozUzd6UEdvel9zWGpRVU9OZlVZRm1LRkZib0JhYUhnQ2VfV1lYYjl3SWxXSmtGY1RHNXFiSk9aRTNKXy1J?oc=5",
+          "date": "Tue, 15 Dec 2026 23:50:00 GMT"
         }
       ]
     },
