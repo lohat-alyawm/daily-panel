@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:03:35+02:00",
+  "generatedAt": "2026-12-16T12:45:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "12:00",
+      "updated": "12:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "18° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "12:03",
+      "updated": "12:45",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "12:03",
+      "updated": "12:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "تعاون بين «جودة التعليم والاعتماد» و«فولبرايت مصر» لتطوير التعليم قبل الجامعى",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQcGpWWUFNVktTcUVQaDlha1FyRnMwY0JSWkU1cnZuZXRDU0JLWWk1NzVOMGZqUGxleVBQVmUzQmdQMXVfNE5iNDlpdW1pM1pyZDRYNkRYVXpzVVl3V3AxZXItc19jY19uYVNjc1A4QTF0SDR3NG0yRVI4U1lsY04tS2l1SVB5LUdGTkZfcWIzMjdvWUxvd29ib0wzRlJQRnFWLXRqVktpOFhIM3pMWWpPckRNTWNNT212NDJDZHU0S1JZS0JuY2QtZlYzSWJLbVlUZHdYNmh0OGpFQjdrdXhtM3U5dXBJWlZ4MXIzR0F4V3BFQVZPWC1lTXdETUlVWlhSdkFNOEFvOTQ0QzJZeFpqQUdDVWlSNVpQSGs4ekUzTnFYNVpwWEZVdDJqS3U5U1JvOUxVVjB5RDhyMkR3WncwTUlWWnlib0dTZUlhck5ZWncxb1FNQ3FYZ1BLeFZUa2kxRV82Y3NDckJtVHgyOFUwVmhwalo2VXBVcGV6ckNacV9pZk0wMFhucWU2dW0zN2R2b29neDFNaHJjYU85NXA0NkdqNUQyY1A1MVFVRjVQOW9lbXU5SnBUejR0c2FZZERnTkhGYWMyWFF2MnVRVDk3QlNWSVpaSWk5S1pBTEZqUXNqVUJJRXFhQmZGSy1CeVFlYWZvX0MtMk5WU2k3bkMxNE9nWkpDTUNNZjVwZW42NTQyTURySk1iY3lnb3ZadXNVQjFjcXNZc3RtVnUyTVpBcExUbkFxQXhjWTBHNmlLZnBVbDUzeTVj0gHCBEFVX3lxTFA3OUFlZWNDeTctUVRUT05WUEdhaGVDckdGUWVwOE5JWWVEcnRYUDhwWm1nRHdHSDBYd1ppU1M4djM2WnNpUHF1SHUwTnUwclp6TU5wcERWX3U1MDBoY1BVbHhVN29lSC1hcHRXQ2VwWmYxbG92N3ZpTWh2MUFSUndGWXpDS2tNWmFvTGNEdXBDQ0xaWFF2SFZ4THMxYmYxZWZPb1ZhRWdYUXFCQndmMS1SS0dYYzlmWWNLYmllSlJsWGktR2h0QmphVlN5ZXJnT0drb0RBaGRKSWFzX0tIYXk3bnk4X0s3WmR0SVV5WmFEQmJHdDNLcEhFajQ5TGdldTJ5UnFOT2JlaDhPd0JHc3ZaeVhBUFNabVpIdzhqSmVFWXJRbEFRZm85X0VMem5mNlJVUUM3bEpWTFlSMmlkSXJIcGdCOVlHM2lZRnd5WmV3dmZsWFNjMUNPbEtZRURJMGtqd2c5cy11YU9TdTMwdkVkRjZTX0tkRnFreG53VElRbTAxU3pWVjhhSzFqaVVrX2JnQmpRR1kyejhRUG9KVXo3cTRqSVlCZzk3RUgyY3hjMXd3V1oyM25jSmZ0d2VpUkREd2FKeFh0dEwwb0otUExHYjFNWTBLWTNseU1sdlhqUDZDM0h5cnpkdzBMZjVjblozZExOYTVnRzJ1SGFfaEFmR3dBdEZjVXFKRjV5U25XOUlpd3B3SklzdlhPcnZkUkVGdmFtOFRwOE1OMGtveUlyZnZqclhVRUlGMXU4cUpjY0h3?oc=5",
+          "date": "Wed, 16 Dec 2026 10:37:00 GMT"
+        },
         {
           "title": "«التعليم العالي»: مد التقديم لبرنامج المشروعات البحثية المشتركة بين مصر والصين حتى 23 ديسمبر",
           "src": "المصري اليوم",
@@ -160,13 +166,6 @@
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
-        },
-        {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWWl1a2paMUFhX3VFYjd4eDV5N1JvT3p0VUIzYWtSOEtya3VHYkRPUmdRQXV6QWdDc0tzOWRMNEhPU18xb0xmSHJtZm84NUd0YzloWmJvVUdScXFCMENSXzZmYmZUYzFRMWJoTGlJZXpIVlNXY0p5bk95ZnR4RVBZWDQyazNOQmhoMUhCbEQtZ3NfRm1NXzRzYzlpa2NUQ1BSR2l3ejEtdHFFX0RpRk1yWXdJSllWMUdNbzcyVVQtaTFlQUJCbXYzRGlpd2ZyYUVHc3VaN3BKWTFEN2NmaURUblNKUlpMMmhmY2N4RmlFNG5MMjNwbnVOa0tZVmhodnNqQ1VaQ2JOVWtlUTVfa2VSOUg1SHhiUVFwUldvTFNYQUJqYk5fZTdhSU1lT243ZzZEZEZfVF8yVmRmc1BqZkUtOGJfWWEwS3g2U3B2QUI0TzdnMVlHbVhIRVdkQ3ZJMWhGLXZpWlZNZlVBbjBQUThKcnA1eDdBV1pkb2x4bXNIdkZrc25CSjZ4UkVieVJfTVU5V2Ria0lWTTN5ZFp3NkZqd1ZMVEVzdw?oc=5",
@@ -176,9 +175,27 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "12:03",
+      "updated": "12:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد ويكرم السابق تقديرًا لجهوده خلال فترة عمله بالمحافظة",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ca2VNcndBR0hka3B0YlhEQ2hNcVVaWGxXOURSSV93MW9HRUhYdk9DeDJIRG00LWk5bTVWdXZXTGxOUVo3MEJ2U0pnLUNlNU1janFn?oc=5",
+          "date": "Wed, 16 Dec 2026 10:28:42 GMT"
+        },
+        {
+          "title": "«مياه المنوفية» ترفع الطوارئ وتدفع بسيارات شفط المياه استعدادًا للأمطار",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQWmo3VGE0MUVSNkxyYlNldnhHajFDWG1NVEwxdi1JM0kyX2NrbVV0QWdBZnNNNlU5TTFSNUY4MG9ZUEtfclJZNWVxcHhDanNSMTZtaElrNHh2ZmYyd3FhM1NQSEl5Y0xwLVF5ajhoOXNWWU5YUkdGZ2gzQVFOQ1NENk84Y2NHQTRZLTZXSkJlWnhXRmVXampYeWp0VmZCU1N2S094VVJ3TURBanRpd1dQR2hLOEpOOWlqcFRHWm5aSFNsRHlRRTZWSzdsdE5PVGtTc3N4UGE5MDhoOHdPbll0NGtvNFhkQndQVTVVRUNfZWQyTUt6QTZ4OTFFZnFPZzhCNU9TUUp4X0lqZXYtcF9jdEw2eEVFQ3J0dF9BZURuQVlQV041Yi1BeE5qUTVYOHdsQXgzZTBIdFRtTEx4cEw1eFdXVHkxdnVmemZoUUNHOVQ0MktOOVV5QnhlTE1GMm9KVFV6ck12MjUzN29ueG1kc1dtQzNpdkVDeHo5YmcyTm1lQQ?oc=5",
+          "date": "Wed, 16 Dec 2026 10:24:32 GMT"
+        },
+        {
+          "title": "مياه المنوفية تنفذ قافلة مائية بقرية شما أشمون ضمن مبادرة «كل نقطة بتفرق»",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdFpDQi1iUXRsM2UxSHRzUldlWW1nVXBOQlU4VmVyVFBnQWF5aWpjZHpVT0ktcldiWklaeUpvMjBJYVlXZ1pZdWZWTG9KeC14dUwtRjlaR0VoV1JYVUNVckZaRWVwYmtmTVFQVEVWUzktaUFWQjhGSGprNEs3eEdKMmVFRVl1N1FTZ3A1eGR0MHprSkhaTloxVGRrZGRLZjhKWU8tVzZMX3pxRVpWWmVhNjJfNHQ2c0ZfaURkejAwT3E3VDBHalFIeVJUOUY0WUx4U0pWS3Z4OVMtVmIta2tQdFI4T2o0VzRMNmszaUZ0WnYxZDBxbDRTNmZEbl9tTEd5bTZhbU0taWczV1JManhZNXBUSGJYZ1cybWtFcVVfVFRmV3FEempIeDJfbjRwS1AzTEYxQU9WMy1ocFljeVd3QWRaYkZodHNaNUNhb3EwdWMyLTItSER5UzNSYnZVX1FvdjhMM3RuVVdnRTdiaDZ1eFB6U2FqcGdUcWxUSnY3d0RXVURGRENZQjE5UjZYbGFVekhUU3hKd1FVVlhRdTg2UmVVazNvLTN2bkRNWGJNeDZINGhtLUxDY1VSWFlxMGdUWFVpWmkya3BCYzNHcVBUSW9YZEZTTXJfbHRmZU0tMC1sZGloeGE00gHiA0FVX3lxTFB5d3BSSVB0TVRkTDgtWVUwc3dDSG1tOVk3alpfbTVoOW02NlkyV196OEJwZndwUHZWcmRfVkJUd1dtUTdPTFAxMWFPZk9YV1dlZXdFWlNkV09tU1pOalVkQnVfcXUwbVpNR2RNQlJ1aWhoeWxIcldyenRwQ3VGcFFoRVVsbmRVby1pXzYyZWRsQlRvZmczOTdWc1BQdVE3QkNRRF96SHJXTmpUa1ZnOXNzcUN4OHV6b0liSHJYOTVTWlo0VWZLWHZGaUM5Zm1pcWJDNTZCNnAwSE5JZHlLNGhmQ2xpY0Q0ajBOeGFiR0tBSGZ3ZTIzbXd4c2RXVW9HVnoyUDUtOGpsOUFFUjg0LUxoQ1p3LVFCWHJPcW9mTVZMWDhWRU8wbUJpUXQyVTA0U3BlcEl6YXB6cDZCa2RXOENWQ0lITXNVVjN0MW9rZ205QXUtSmJtZmtTTVNUNWt6R3h3MEhnUzBDUXJiWDhqaE9NUzRYdDFQdGU3M1NpZjBzSVljamFQaEdiSHVMNGJEanE5My14eTNkQjY2c29pNzdQUDlXUEY0WE51aVluWDdJM05vTlVCemZjRmNYR0J2WnFSdU9ZTDU5azZpeHhfVnIzNVBobmdYQWlmSHNIN3pjY2xB?oc=5",
+          "date": "Wed, 16 Dec 2026 09:59:00 GMT"
+        },
         {
           "title": "مياه المنوفية ترفع حالة الطوارئ وتدفع بسيارات الشفط لمواجهة الأمطار",
           "src": "اليوم السابع",
@@ -186,46 +203,28 @@
           "date": "Wed, 16 Dec 2026 09:58:00 GMT"
         },
         {
+          "title": "«مياه المنوفية» ترفع درجة الاستعداد القصوى لمواجهة الأمطار المتوقعة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrWEJSUnhrTDJ1WXdNSWN5Qm5DU1JQX1UwZWVTalZjcHlUZlhXVXBLS1VQTHM4eVBrcDhUM2hETXpRN29aSHZhMzBBZmVYX3BjY2I1cEowa0ZiOTEy?oc=5",
+          "date": "Wed, 16 Dec 2026 09:54:24 GMT"
+        },
+        {
           "title": "محافظ المنوفية يوجه بتكثيف جهود التوظيف وتأهيل الشباب لسوق العمل | صور",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pX0hYR0g0bU5YbXJnZGoza0VUZGtsTU5HWUpyM2xuYVZvSWZxTUlkWlF1ZVd1UThzYUthRkNHOTMzbWpDWDhZNG05UWQ2RHFzOHltaWVB?oc=5",
           "date": "Wed, 16 Dec 2026 09:42:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي مدير العمل الجديد ويكرم السابق.. وتوجيهات حاسمة لملف التشغيل",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sN2gxNU92UUkyTUJMdHphLXpvWVF3Y05EOGw0SDZaZS1Na00wRmZoYlAwYklDQ0x0NGpmZE9GV21oS0xkOEdhWUwzM1JZQQ?oc=5",
-          "date": "Wed, 16 Dec 2026 09:23:13 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي مدير مديرية العمل الجديد ويكرم السابق تقديراً لجهوده",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUhyaTRDa0EwbS02MzdHOWRBVGJnVS0tYmRjNUgxS0R2QUYzWVhKTDVHcDF3UkZwUHRSREd3bTY4bHhMLU1LOUp2eWRRaGNsSXdkbi1Db25RVFBFVXdrZHk4Q2xoVXNEU19zTGx0VzhoQTBpM0VRUGs2ZGN3cm4zdzJOa2pXeWZsVTZrYmhOTW90Ul9Sd2dTdmtXTE9EQUgtZlJ4bVZidw?oc=5",
-          "date": "Wed, 16 Dec 2026 09:12:31 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يهنئ مدير مديرية العمل الجديد ويكرم سلفه تقديرًا لجهوده",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQOGo4RVliZ01Rck1hYXJkM1VhaVF4ZV9yS3pSMldaR25Jdl96cFhQdnBvcnRfd1l5ajZNTDU4MUlzQjFPbTdONU9RSXJqemEtYk1nUU5HNTBOV01KUUlkN3p1VEI3dDNsa1dmaHc0WXgxajJhVFpQakV3Q0JPd0tGeUdfa001M1B3cmVVbVZ1Wlp0X1JWN1cwWXJzVXJWbUJsdTkteGd3SllqWHozYXJwSE5oeHdfVTlra25uVktHcHBneXRVanMzdV9zSG1pYV9Zd1g2ZmJ2ampfYmpJd3lXSHlpbXNpNjR4X3VuZUJjUVhCZ3RSenI5SFJMMFY2dXhjb0lHeDBvOElWYWUzenVaQ3gwdmx5aURBY3ZvMmZHcDNmdWhXMV9NTU82OEM4Y2VNLVJwbVNFZWZ1ZkNkMW1GMWhBQmtrOFJIbmU1emdnT2pVek1DVDFGRGFvZGJMS0p2ZDVCZ1E1MzNQTnJXVlRSd1AtU1FuUG82QnVNTWNfakZIaUhFQjMxYjBDY3hXekR1bkI2UFR6dUhydkF3UVlrQlFuMlJUZmhwUFB2UHNsWUtpMU5mZVhJR091UUdQc0JmS19ZYUY2UmhaZ2lXaWd1UjZVVDlQbTNpN3RkTk4weVpNeU5TNmIyc0ktRVZOOVNtVlhIeGdDV21nX3FFalg5c2JONkVuYXJVdDVISkd5RndGZ1oxQ09F0gGSBEFVX3lxTFA4eG5JaGxtUUdreGhiYkpqMl9Gc0xtUndldWhHSlpDRlFTM1BPTi1mNVZDeGx4dVlaTVA2N0dYSVJjVDQ2UGp6TFJzMl9DMGNnUjVZMDBjSFY5SEtNYXN2OXRMR3hZVUhIMEtlQ0w1RGRsVmxPdkJZOEY2dWMydENMakh2SVVxY0Q5S3BsUDZLOHpDS0t4Z0ZTTHFKN25jcm0zbWNsMXpiMGF5amZ3SzRBaDNLVkZnenNpc2FENzJKUnlXRndyeXZMOUhSQkRENnctU0ZaRjdBV3ZvbUlZU0lqcUVwQWc2ejYzcV9ZcTk5VUdHV1ljaklGczJhbVBNM1dYNlB6dkZiaWV0MFRDM1N0QUNxZ2lpYnFBcjhyYURDSjRYUVoyMTZyakNraFJHbUR6MHJTdFZzS21xZUJscVpGZ09CMTVreGpFck9USkpvS09RNWdvNHVzWUt2X1EtUHpGbEZIbjViUVY2VjFCQWY0aDNGWWUyMmFYelNGTWxQY3ltT2I0ZmVaRVJnTTJqR1ozNDh6dEtiaE9MZFFpLW5wLU1UR1pUS2ZhVFRoc29JZDNmbmFTaUR3enZNWUFrLTYxbllBQldKU2tXbWVSRVM4a1c4ZDdIZkRBMUdULXBiVUo4VEg1aVlPSjJhY0Q5LW1IdmpDQTViYTJsZFVHNms4Z0d2Ujh5M0ZCSFA2UmtvakFR?oc=5",
-          "date": "Wed, 16 Dec 2026 08:55:00 GMT"
-        },
-        {
-          "title": "فرص العمل وتدريب الشباب على رأس توجيهات محافظ المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zN0hlZFdNLUswbmFlM3RQcV9OeVhYREowOFVkOF81LWFUby1yTlV1X0FaRWwxTkt5ZVdqNHBDb0dGRHBBRHlpMHpfbWdWRGVhU3Q0?oc=5",
-          "date": "Wed, 16 Dec 2026 08:49:15 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "11:45 ص",
+      "updated": "12:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6663.0,
-          "bid": 6629.0
+          "ask": 6669.0,
+          "bid": 6635.0
         },
         {
           "k": "عيار ٢١",
