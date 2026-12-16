@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:36:31+02:00",
+  "generatedAt": "2026-12-16T23:34:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -31,18 +31,6 @@
         },
         {
           "t": "20:00",
-          "home": "جيرونا",
-          "away": "ديبورتيفو ألافيس",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "20:00",
-          "home": "سي دي كاستيون",
-          "away": "ألباسيتي",
-          "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "20:00",
           "home": "المصري",
           "away": "غزل المحلة",
           "comp": "الدوري المصري"
@@ -60,6 +48,18 @@
           "comp": "كأس ملك إسبانيا"
         },
         {
+          "t": "20:00",
+          "home": "جيرونا",
+          "away": "ديبورتيفو ألافيس",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
+          "t": "20:00",
+          "home": "سي دي كاستيون",
+          "away": "ألباسيتي",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
           "t": "21:30",
           "home": "كريستال بالاس",
           "away": "سندرلاند",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "22:30",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "22:36",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
+        {
+          "title": "إعلان ممول أو مدفوع.. مشروع قانون لتنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا.. ضرائب على إعلانات الم…",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPS1lNd251Q1g4Vm5OQTJRM2pfakl5Q3d6eWdNTkw2a2FsN0U2SU1TRDBweV9IVlRXM3V5OURxSTg2aVVtMnEwZ2hBcW5oRFB1cUZSVUhhU0pJa3NXMTFiV01uOUNQVG01bFAtb0NHbHNDTXphdE1QVl9fRU9HWkV6TWVjUlh3aTBUZ1hsZFhTQUc1ZjdLT0E0WEUzR0dvRmo5NE9yaWVFUkJFM1pldWtSaFlFcVVTaW1yNFJNXzJldFk2XzRxeDdhMWpYSkRsdXpWb09kV0Uyb3VRdGpGQkF5WkxuZEVYQk4xc2FpNHBqUjRXWTZaeXRWZ0hsQTE5TkpjNjBCYzRFckpxUEVzUV9kTjVBeGpoOW9ONU50SjNZb2s2M1poUXotRURtcC1uMUdkZ09TUTFfS2NrVEQ1WThkLWZCc2FPMThzZUg3XzVjNVlNdHBDLTdWNTRVZzZUS2syZEs0ZVpEa245UnJfeXNrLVNRM3plcTdGWXVVaXJGb0J1RHozQ1dqVkQ2QXptUXRja2VWelhCek1Qd1MyRlIzUTBQRDBPbEJBVUtpcTh0cUx6cFVNYU5WRVl2Rm9xV0g0MG1YOHdzYXZUYnpJdDVENjRreHliZ0l4N0tLUDNXVzFHZWZDY1p0X3dfS2NYaDluT096azczQ3BmOXZUTGFSN3BReGtkc3RJWWtWN1pKY05NUElOYXp6bjRsc1RwRG_SAZoEQVVfeXFMUDlTUHBEenNGZmxtSGtkbTVobWpVS0o2RmhHOUZVekdwOFV2QklWOWMzSktxS0w0ZnB1Q3otOWN6TFFHc1RNWjB6T1ZtZThkbk1nOXZnUVR3VklqaGtTQlJqcDlfT1BBa3dZR3dTRDZyY0dETFNLNWNvTDVrMDBGTVEzNnJDR1lreldqZzZlY2NrTEREU21HQkRTdF9vZnhTRkNJNmtoSGZUWUZKTFRZMHZKWG5NVFZqXy0wMTlKWGZLRnIybHRmQUc0bFNHMGRlaTB0ZzQ2ZG11TDhocjg0ZXpoSklOTUc4Y3JZZnpYM0xpQWJDN2xqc09fY1hJNFN6RS1Cc2ZYVHViRU9waWYtQjVlYVpsaWQyYzRZenRnSmQ0MlpTdDNxaFNKTEYxaU43aUJjeGthdEhNOXFLZ3EwbDY4cDYwcVpINHVPMEE1SjVMWl9laTVVN1o2THhYWWFzRGppUUxFcTNNeWFfUU4zTUtLR1lSREZtbEdaRkROVGF1WHJGXzM1TzhQRy1vYTlYV1VXbDF4Ui1sNVQ1b3lVSUl3d3FVeVgzN0pDNUwtd00wQzgwRGswZ0MtbXNFRmVTRTJJTUl0QmwwaUxHQU9JSUxfM3BNU3RRODBWd1BMUnpGMGwwYjBYQzE4VkpRMFF4UGNSdVlxTWlMelV4UUtxQ2d1eWhlUmw0YzFfWnhHNW9JbVdnQU16M1g5dw?oc=5",
+          "date": "Wed, 16 Dec 2026 21:00:00 GMT"
+        },
         {
           "title": "أول يناير.. إبراهيم السجيني: إطلاق شهادة صديق المستهلك لتحفيز التجار الملتزمين",
           "src": "جريدة حابي",
@@ -105,47 +111,41 @@
           "date": "Wed, 16 Dec 2026 19:59:45 GMT"
         },
         {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
+          "date": "Wed, 16 Dec 2026 19:41:53 GMT"
+        },
+        {
+          "title": "أيمن العشري: تكثيف التعاون مع الحكومة لضبط الأسواق وزيادة المعروض السلعي | أموال الغد",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNb2dybXJkOE16WG80MkJZM1pJdXNSQ0l6WWg3TmFBb2JVQjQyV1NYUFgweEFQNFBZbm9Oa3Q1MHdGd3JIWTk0akVIY05RQXptVk0zMTdBbTFzZzY0S3N4NUp4MmszRXEwSElwbEJST0RzWkc2b1Npc1FMWmtJUWh3YXdMcXFOTmt4Q0hVU0N1Zlh2amVJempla3M0YTVBQzBjRDR6RVlwaVZ3cHpjZml4U21CTUc1aDFUMFlCbnlUMTJlajRib1prYWpPYUVic0dZTHlBczZJbGdPMjlXZGtnN0QzdTlKY3BqRGtSdnNHQ2FmN201WWt4ZWJtYUtnV2pGSy1xVWVZUlJiYUQ4Q0V2MExsZjFsS0cyemFjMVZmN09fdjIzZ1RvY0EtM1FmU2JPZUstRHRZVmk4MnluN01za0RJTWRzaGN2dkxvYnhCMHc3Q3dfbWRvcTNoS0FzZ2FJUklwQTR0dEtVQ0Y4MXVQdVpCTXdQQ0RXVlpELWxMM1FjMXEtRUs0N3J6bG1XUk8za09RbUlaZnBuTkJPdFdCWTlJbTZ5YjRSVWVRdnZucnR4OThMT19JVEhLSkZPalg0eWw4a1poRG5TVy1hb0pzQ1RLUVAzNE0xREd5N3NGZ1pWVkN4U1hoaHJyelRsSmRZQUpETjJBbkw3LWpkTFNPQTR1c2R4blNyTWxnVU5SdGVGbFgzeFJ6LW1tbjFlNWhUZ0ZPakJORDRtTWZEOVRmRERXM0Y4azYwcW1jTDYyS2dYRlgwdmY5ZmtwODRveE1Hd2pnakZmN3dOcjhzVmJRbklKNXRoRzlDN2M2YWtsemFRbWY0dElOU1ZYZjFnZ0JUUHFuS1owN2VWZDlMNjlSR29WVjZ3U3lI?oc=5",
+          "date": "Wed, 16 Dec 2026 19:40:54 GMT"
+        },
+        {
           "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
           "date": "Wed, 16 Dec 2026 19:12:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdmJyNF9uTlBkY2tOMmFjdFdDcG1vTjlSRU5sYVhiQzNJWV9lbGdpaXM5MngzcEhrUEVEVkh2Y1A3MHY5QXUxSjdhOVBNOGthMURV?oc=5",
-          "date": "Wed, 16 Dec 2026 18:56:43 GMT"
-        },
-        {
-          "title": "تحرير 29 محضرا متنوعا خلال حملة لحماية المستهلك وضبط الأسواق في ساقلتة بسوهاج",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNcHdBRWtGSzU3cl9DRERfNGJ1a1ZTMXZvaUpvUUF0X081ajdHQkJfRzBieDVSMFhGeUZ4b1BtYlU5LVBkZVdFR25qd3UwTEpOT3ZFYUtfTGkxc3RMUDM0U2dJd2pSOV9fSU9GTWtpOU1NUDZzVWpVdl9tbnNLOWlrcDdmQ2tIWEpuNW1FWG5JTm9DSGk3aGpzSlFLZ0hOMFNoc1FMNlQtMVpKM2F1Tm81X3N3T0RzemF1djVJWWtkWHF0eVc0RGlSOG9kX19SQ0J1N1dlR01MckNpNFdrSnhVdVdoV1lnQWx1NGtJeklFWHlyZkdMZm51Q1h3cnpzNFBKQ2tPNXJrTjN2VU9ObHE0QjVNRDE0Zy1OSVlzTEota2tkbnd3cDFjVFk0T0RSLXJKWGZwYkxuX1NSWnZOTDliLURiaGVJZEVKaWM5dDF5TmN0RVhac0ctYW9DZTNmckxlSnpPdkpyWFJKaW1EcWRpYTRwLS1IeWFZVTl2c19DS25JZjQtWGJPeVJuWVJUWmZVLTlUem52M282YVlSYjJfeHRwR1RzQm5xVDhPUUVLWmloeHc1c0sxNnBIOTlWdWdxTDZ5WnZzMEV5dklQZ0F4T3lQXzhUOEZGMHJCUjFSMTM2VmFCckl5X3B3OWNCYWhEM2fSAewDQVVfeXFMTkhxYUh0UUR5Y2o2RXJsSWs3NzZrSlRheWJjOE9hc1Nrd3lRMGYtb1E3bmpXUTl0dXcyVDVMN2xOQUpGUUltOEVLTUowSGQ4UjFWX2U0RWw5RjBNczNRN25pcU02bGlFNG00THVIenFnR1RBbi1pUGt2TWtGWXduc2pNMm1CbDlfWVllelc1STM3dnRjSmpHcjhBYkhqRlQyS3FXLVJpR3NNOFphZmpiMHBiTEFRNms3Y2dOcHdEcGVfOXVuT0RaZEdhLVcweU1LZVlOVFJ5M3pyd3BBcnBwUW9DRTZ1UzItV09Vd2t3bHlfR3JzeTJPUkpjYkpHR1FlcFIxRXlXVWpIbm56V19jeWsyQ1VPMGw1OU1GUF8xSEVUTzFvMVJ0S21mQUxqRWQ2WmhZU19mUlZIUUQydzRaWEROWjFXcl9SRUZYLTh1RFNpNDRpcVItTDB4ejY4M3FncmxseV96cVpReTVnckJSNjV4WWJOUE43S0d4dXlxcEtfM1RlcnRRTEQwVTQ0MHhldFVwVTI4akl2SnNfWE1udl9zMkFEZDdBdWF2MUI0c3A4MkJIX0lpYXFrcWVYcW1Nb1VjTDhWZGtoTVJCOVgzOGRvSlBjWGN1UUhaVTF3bE4xYnFCUEtUZkRYN0sw?oc=5",
-          "date": "Wed, 16 Dec 2026 18:56:00 GMT"
-        },
-        {
-          "title": "وزير التموين: الحكومة مسؤولة عن تحقيق التوازن بين مصالح المزارع والمصنع والتاجر والمستهلك",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOb3pjM1R1OTlXTmpZMW1fczlKTENPdjdoeVMzMHE3SDA5ZVZZdEtqaW5CS0JtWk4tZXZCQnZ3WmtCLVZEMDhtbXN0ekdsTGZKZURrZkNUaDgxVmk1VXVWSF84R3JZWlBid3B5QXY4U0dTdlpHV0tGVUlBTVZDalV0ZjQtajJYa0xpVTEySnZucVg0SGRmcTZUREFWRDVaczk0aks5QURDTzFsVjhrRHNzZTlwNUV4M0JPVTVGXzk2ci1OcmZVdU5JOU1uSTF3czJadmwwRnh6R05ocDRjVjJWN3h3ekYtenU5NEo2bTNVY1RLdkR3cU1JRUVmTmNYOEVucXUwMmxWUkJFS3ZfdHp5Yk5rRk53bFpWRHBHd1I2NFlsQWFEQU82RDI3UWhGUi1WcmhDSVFETkJtNll1Nm5QcDJQSmRVM2pBemhUSElkNnRCZUtEMVN6NXpUYm4tcHMyNTZ4RHFmaFNaSHNiblBDRWp2UUZINjFzYW42Z2NR?oc=5",
-          "date": "Wed, 16 Dec 2026 17:46:41 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "22:36",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
         {
-          "title": "وزير التعليم: نتطلع لتعزيز التعاون مع اليابان في مدارس التكنولوجيا التطبيقية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNREd6djhHLVF5NUxGS0F1Z0lYZHNta3YxY1M1SkVCOEVwSmdST1N5LTZaYm9uMTNGRzh4T283S0JoZVVDMmEtenBOOGY4M0JMTXo1MDI5eGFaNkNuUXVKOVJQRWZqaWJaM3VRSFN1dl82RU5wNmt4OVJ4NFl6VlIzTVhYcHY2YkJ5VFMwVXZ3Y1NibGlTQnJTMTdGbUg0cVdhOS15NDFTdkdrVmtYZmZSbUVRLS0zSEJrcm90N0FSV1l6ejNLRTN6cjhzLXYxSld0WV9iY2lUMVZNZW53Z01SZGFCalgwei1la254U0J2RGxyVFk4dFdZQ0dLbzNnZ3ByS045QkxYQVBHMy01MUwyd2JybmJqMlVyck9OVU4wS1ZKNzJ3M25uUlpuRExEcTRvbVNfcXVjUkFEakdFV3M5ZXVsLWwwTWctTHl0NEpHTmxxSmgtVTFHdmd6RE92eWJvRmpXZkV6VEVOdDU2bjNBVUFOdlVqRFVOTTk0bk9ab2Z2aGRSUTQ4QnJXVlR4cVQyazk2WnF6d2hWNFFsck5yZVN4eC1RM3k0MWlKbXpkcUFCRnpMTUtxT1RJQ293cmJ5LWF4aVFMcjZvTnF5anNQRlJxc2RrdEU3M2lTd1lUTDZ6VGlkLWI0TFNPaVNQQ3BGUWJYb0lRVlktZEFfd0VBTEotQW5KeTJ6REllYkxOU0FhY0VDRUUtOU1jOWdxOHRQZVE2VjJDZ3JrZjI5cGl6OXB4MFBVelVxNlZIZXowaWNGMjdVZDJ6U0tTNFZCVFZVaG1heVl2dW9UZnRkWWhWeXFrUGE?oc=5",
-          "date": "Wed, 16 Dec 2026 19:19:43 GMT"
+          "title": "قرار جديد من التعليم العالي بشأن التقدم لبرنامج دعم المشروعات البحثية بين مصر والصين",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNUW54MWdOX0NpOWg3NEVsWFZFUk9waVowZ3hvbDhUUjdiaW9UU29YQzVOT0xDdm83SnVWRlJCQVlXNlhXNVgzY3djeUdOblZrU0xPYlIxcEtkVk8wa2dpaGpaTHJuLXZ6OEJlTWxKc2ZJZ29vSE02RjZ1Y05VdUFZdkMyQjUtZWU4ams5S0VUQUxBWXhGb182UVQzcEh1SGFYZXdJQl9xb05WOUZCQUxEQlpCeXlWLS1RMlZyTVB1Yld0RXhoanZXcVJPbDF1VzlUZG9oZ1lUdzExU2pCdkNncmt4dmhvOVUwdDlfVTFma3dCTkNRUmE5MEhFY3I5RUN0OUhvME9USUFmb3dnTHI2OWVCNnltZ29LeF9DV19tT3ZLblFpLVFiOEFEMjdRVWpQaEFycHJ3R2wwUU02OHpBZXFndHRwTFVQdXlGaldvZXFCWmRLdWlaZVYxOENQUHRDYkhKSmdLaDZVZ2JzQV9aRG5JZWE5cmRDcW9vUXZiS2JPNHR2SENSdlFGbXZWSlRNcGltTVRaOUMtMk9RX3JJV1lwSUU1SGVPTW1ZQnpoaFo3NGFENURZQXVfSXZJWkR1SERvWVl6bTU5Nl8xeUdNZmFaY1RNWlh2WEEybzk3ZS1GdENOMG56UUF5TXNMTmdYSnZkYUNRdzhzSmswZk1NZVljZmR6dDM5NllWcnhueWlMRllIZnl6YS13WUJLVGhGRjRzTVBacGJhcXVtUkNJZGtzX0ZMSVpzTjdYUlNuNU16bmI4RkEtVXhrbEJ2WGxZSjh1Qmt0TW10emVfNi1lQVZtaGowNzloNjhnTUZzTDVHXzg3LVVyZHYtLVBLdWJVcnJCNDZWMWNpaFV5RkHSAd4FQVVfeXFMUGtDcDRhRnFhbUpEX1c1QWlac3ZwY1ozWk4xekMxUHJBeFBtNHNHTjZZaWN0WkRhUmNOb0VrUWNrWEtUMzhZRExxeDhjVFZtaG8zblJEWFJrQlBrLUo0ZXEzN0wyWThRbjA5bFJLOFNad1ByLUxpa1dHeVZUNkFSLXhicmNsMFJzeVZmSXhMQk5DektZVXQxV2ZGNTk2YWV0d1AzZVlxWjQyMm8yWS1jcFRxNVVseDYxMGdMOGNoTnc3SjhxZ2ZPSzZIQjF5NVl0R3ZPamZzOGlaS2hseHNsZzJMZUphMkdqa1hsQTkya25kQmhrZ1h1RHE0Y3VudHBrM0cyX0RsN25IVmJ0b0dudDhpamlDUTRLdk80RkdFTHNpT2NhWEU4ZjFXaUpfWXNkUFZOdnR0azV0NW9TbEw2MHdtbzdROWk5N2ZBRHl3Rkl1S1o4NXczR05VM0J5WHJhU01FT0Z5UGswb3IxeGtwamFSaTJJY2VtWEZHb3FPZ3JVV005bjFnbHF1T3VLRkFYNkJhQzVoR2V2anpQc0Q3Y3V4X2FvUzBXSnRTS3NHaTVRR1VKQS01RXluMzJyak9zLXMydkdJd0MxbVo1b0ZYbFhReV9JS0xiV1VaeFh0RUtvS003MzR0OTk5dzNLV1FkdFVqTUlRdnloanBwZXJEOGwwLUVzRkxJc09fczMyU3VHdGN3SHg4aE0yMVhhWDF5RHV4S0VMdlljTGdfN3JZR3FxTGNwWERZdHlzM0V6S2Q5ejB6eUFSVlhhYWtTMzc2X0xaa09jN1RKcktUVXJOUS1UR215Y3BKTzM3WmJiWXdWTnVUUHZzSHMzNDU1N3MxbzNmQTgzZGh3YmVuaE1LWUtmQTZCVHVsR0FTeHB3dldiQ1pybHlnMFFiSGFaNUZRc0NpdXVQRjdhc3pGakJzYXd4VTZnUWFOZEhqQnFzcnJkMGJrVG80d2xTYmtHbFE?oc=5",
+          "date": "Wed, 16 Dec 2026 20:41:14 GMT"
         },
         {
-          "title": "عبد اللطيف :لتجربة المصرية اليابانية في تطوير التعليم أصبحت محل اهتمام من جانب عدد من الدول",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ndnJGSU1vR1JSZWxPclh2XzJQTXNWdnplaEE1aVZueVNWbE4xZ1h2MG1mTjlBcmZsSEw4SmdmVVN3bGJ5ZU1ISlZHTDFpX3BwSU04?oc=5",
-          "date": "Wed, 16 Dec 2026 18:40:28 GMT"
+          "title": "عبد اللطيف :التجربة المصرية اليابانية في تطوير التعليم أصبحت محل اهتمام من جانب عدد من الدول",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPV3N4Q1hoRXRNc3NrcHJWR0xrNG9xUHN0VkR2SmQzUFQycUVSNlM0a3l5dFJ2Z2hUSjhCWUxPWHZHT1k1NFFHNUJnRW9DQW5DblB1SHZwNmtJZFYxMUVGMll3bHVOUDJHY2ZrWm5IWnVxMHBmMFBGTXVWUHJJbW4xazU1V2ZmMWhqN1B3ZXdwVDFXNW9haWhIRFpOLVBrYjAwbTAwQ2pxMERpVmcxNWZ4NjVzclJUSnJSZVhpLWNuZERnZ1FRODFXNlFFTzlUcFZTdGdVaHFwLWJkNnZ6RnNrNDFnRUk5cVYtMzdCNndRTWZlNlc0OGlGQ1FMbTE3ZGpMb0RlWklTa2F6QzZRY2VBa200YXZKRnRyYmZScUtIaks0eE5QTWxpRFJuOEx4NGxlanFGYjcxZURfS0dtRW92Yw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:44:13 GMT"
         },
         {
           "title": "للمرة الثانية في أقل من عامين.. وزيرة التعليم اليابانية السابقة تزور مصر",
@@ -166,16 +166,16 @@
           "date": "Wed, 16 Dec 2026 15:37:00 GMT"
         },
         {
-          "title": "مسؤولة يابانية تشيد بتجربة مصر في تطوير التعليم الفني والتكنولوجي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kaUNwbFFsZE5uNnR3R2lQeGdJVzN1cWhQQzRWU2Ezcm53RldFdUpZNjh1enZHcDQzbGkxWkFxd1drNldwUXc?oc=5",
-          "date": "Wed, 16 Dec 2026 15:28:31 GMT"
+          "title": "مديرية التربية و التعليم بالبحيرة",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nZjBlaVcyeW4tMG82cmZhazRnblU0cmhUQktlVDAyUU1RZEtwU19IWXVUc3I0RmlGS09WM1pSYl9TR3g2YXRvZ1k3NjVlNWZYTWF6RWR4ajFGREpoaTVobHdKQm1Gb2xaNzRSdlJEWFh4cU0?oc=5",
+          "date": "Wed, 16 Dec 2026 15:32:59 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "22:36",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
         {
@@ -218,23 +218,23 @@
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "10:00 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6640.0,
+          "bid": 6617.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5810.0,
+          "bid": 5790.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4980.0,
+          "bid": 4963.0
         }
       ]
     },
