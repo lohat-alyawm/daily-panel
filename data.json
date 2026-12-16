@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:03:38+02:00",
+  "generatedAt": "2026-12-16T03:03:41+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "02:00",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غيوم متفرقة"
+          "value": "9° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-15",
-      "updated": "02:03",
+      "updated": "03:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "02:03",
+      "updated": "03:03",
       "source": "Google News",
       "items": [
         {
@@ -142,17 +142,16 @@
           "date": "Tue, 15 Dec 2026 23:00:00 GMT"
         },
         {
+          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
+          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
+        },
+        {
           "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
           "date": "Tue, 15 Dec 2026 16:54:00 GMT"
-        },
-        {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "أبو العينين: إنصاف المعلم يتطلب استراتيجية تعليمية تواكب عصر الذكاء الاصطناعي في مصر",
@@ -176,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "02:03",
+      "updated": "03:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FeUpWdzcwUlk2dGFxaFJvdmx1ZTdRdFlHanY2UzNCYVFYd2tnSXpVVXZ4VUE3dE5YZXRxejExMlR3RFJnd2JWUHpsbVJ6YmJ2LVZjdTBUNWNZV25HUzhr?oc=5",
+          "date": "Wed, 16 Dec 2026 00:53:00 GMT"
+        },
+        {
+          "title": "«100 معلم مبدع» ومواهب تستحق الدعم.. تحرك جديد من التعليم لدعم معلمي المنوفية واكتشاف إبداعاتهم",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCSHQ2ODMxTU81VEFmeTNOYVRIN3EzMzMxbTJsTENraHcySFlKN21QdkppR0U2VGtTbjYtUDExWE9uSUtvZG5OMUVxR1BIVHBNakZj?oc=5",
+          "date": "Wed, 16 Dec 2026 00:13:54 GMT"
+        },
         {
           "title": "إخماد حريق مول للأجهزة الكهربائية بالمنوفية دون إصابات.. وماس كهربائي وراء الواقعة مبدئيًا",
           "src": "المصري اليوم",
@@ -192,34 +203,22 @@
           "date": "Tue, 15 Dec 2026 23:50:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يعيد هيكلة إدارات الديوان العام ويستحدث إدارات متخصصة",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObjFCM1c5RzN0NVltRDJqdXBjcV9NcDZ6NXc0S0F5WnlOWWV0NnNQNmRpRXdnNzFra2dmRkR6ZTBtY0R6NGlEM1lwV18tTzZ3ek5OWEJGUlprclNIZGVQV2FkalNVRDlnaGRkYTI2RFhkSGxnLUlUWEpTdzBSZFhzLU5DdnRTZW9UMUpTRkFoTkVfZnhnYklIRjlGLXlDc3hEdXp2RFRhdzY2NFBxdHJvQUd0LWZYZE5pQld1OVU2YnNOc0RkSU9RaGV5czFXNE1GQWdQdEpRQmtEQnU4cHhRVk9MMjdKSnQ1RjFxc1ROUFVkaXpPaFVlT3k3MGVPWkk1dnMyZGszTzZ5MDk3akxUeHdHYjRkcEJ5MmZTMHVtcTBsYXJGMnliRWxxR1pBU0duUEowbHRRNXBzR2RsRFpkY0NPSElyX3pBRTNZOHZIbHJNVzduRG5zNTZXRFlmQXVlOFV6VnI3WlhlTEViTWk4LVVuWTFZbmpnRkN5OGpEMGpmMWE0b3FraU96YzVJRGdSYTNvV25jWDdoRGRCeVVBMnFzZWIxelRlQ3h4ZGpIOHZjT3FTWDNpempVRGFvb2hsR2J1MllQR1Zmb0NaNVhFN2h6amVNUFFteUpVc3V2MGhLTFhzTmo0Mm1OYlNtd1BwOFV4VTd0MVlfQzE4RzZVNENMb0NzMWtRTktsQlI2aUd0cHRQMmhwQTBiRWhIa0dQNDA5dGNmU05sS2FIUTBfN2Y0MTByYTZ0TmpqLW9PTW9OM3VsVHZjbHQyMUM1a0l3c0Vr?oc=5",
-          "date": "Tue, 15 Dec 2026 19:41:00 GMT"
+          "title": "«جبر خواطر».. أب بالمنوفية يصطحب 145 طالبًا في رحلة صدقة على روح نجله الراحل",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54aFV3cDRKWEFhU25PMjByUWpvbFl2RkF5RGhWR3poMm4tM2s1elBEWmhRYlhDY25KWE0xejZ0MDFXR05mNkFzWm5oZEtMcHlQVksyLUdBTUcyUkgy?oc=5",
+          "date": "Tue, 15 Dec 2026 23:24:21 GMT"
         },
         {
-          "title": "محافظ المنوفية يعتمد هيكلة جديدة للديوان العام، استحداث إدارات متخصصة وإعادة تنظيم منظومة العمل",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ub09pTy1xaGk1OW5FLUVfTzRIRXA5czE2VEFPS1NLZi1QU3RvOGM0c0hlcHdIV2ZRMGhkYmhEbVc4TERYaFZr?oc=5",
-          "date": "Tue, 15 Dec 2026 19:13:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد إعادة هيكلة إدارات الديوان العام ويستحدث إدارات تخصصية لتعزيز كفاءة الأداء",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DVDBRQVFYUWFadU5CV0xUb09qTlVMcmE4LXZOS01NSGdHVDMtaVdZOVRvX2FJMU5TaWVpZWpLV1hoZUNCbDN1Qjl0TUFvenZ0Q2o0ekNR?oc=5",
-          "date": "Tue, 15 Dec 2026 19:09:00 GMT"
-        },
-        {
-          "title": "حريق داخل مول للأجهزة الكهربائية في المنوفية والحماية المدنية تحاول السيطرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qWTg1N0Rsd2tLTkFMZjhHRjRJVG5RUXBYam12S2VDNVB1eUpYRW1qeUFSV08wazV3MTVxNXBVTlZFeC1ub3BJ?oc=5",
-          "date": "Tue, 15 Dec 2026 18:47:00 GMT"
+          "title": "خروج 8 مصابين في حادث تصادم على الطريق الإقليمي بالمنوفية من المستشفى | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tOTd3TXVCNVRuM1FXLWZiWDFIT2xITk9hb3JwdFZ1VkNiei1yN1BDSjdVU2hoZ1ZWZ0pEd1RQNzFjWVk2aFE2UUE1MA?oc=5",
+          "date": "Tue, 15 Dec 2026 20:06:30 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "1:15 ص",
+      "updated": "2:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
