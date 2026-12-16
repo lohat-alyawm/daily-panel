@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:52:27+02:00",
+  "generatedAt": "2026-12-16T11:03:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "10:45",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "10:52",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "10:52",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "10:52",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يهنئ مدير مديرية العمل الجديد ويكرم سلفه تقديرًا لجهوده",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQOGo4RVliZ01Rck1hYXJkM1VhaVF4ZV9yS3pSMldaR25Jdl96cFhQdnBvcnRfd1l5ajZNTDU4MUlzQjFPbTdONU9RSXJqemEtYk1nUU5HNTBOV01KUUlkN3p1VEI3dDNsa1dmaHc0WXgxajJhVFpQakV3Q0JPd0tGeUdfa001M1B3cmVVbVZ1Wlp0X1JWN1cwWXJzVXJWbUJsdTkteGd3SllqWHozYXJwSE5oeHdfVTlra25uVktHcHBneXRVanMzdV9zSG1pYV9Zd1g2ZmJ2ampfYmpJd3lXSHlpbXNpNjR4X3VuZUJjUVhCZ3RSenI5SFJMMFY2dXhjb0lHeDBvOElWYWUzenVaQ3gwdmx5aURBY3ZvMmZHcDNmdWhXMV9NTU82OEM4Y2VNLVJwbVNFZWZ1ZkNkMW1GMWhBQmtrOFJIbmU1emdnT2pVek1DVDFGRGFvZGJMS0p2ZDVCZ1E1MzNQTnJXVlRSd1AtU1FuUG82QnVNTWNfakZIaUhFQjMxYjBDY3hXekR1bkI2UFR6dUhydkF3UVlrQlFuMlJUZmhwUFB2UHNsWUtpMU5mZVhJR091UUdQc0JmS19ZYUY2UmhaZ2lXaWd1UjZVVDlQbTNpN3RkTk4weVpNeU5TNmIyc0ktRVZOOVNtVlhIeGdDV21nX3FFalg5c2JONkVuYXJVdDVISkd5RndGZ1oxQ09F0gGSBEFVX3lxTFA4eG5JaGxtUUdreGhiYkpqMl9Gc0xtUndldWhHSlpDRlFTM1BPTi1mNVZDeGx4dVlaTVA2N0dYSVJjVDQ2UGp6TFJzMl9DMGNnUjVZMDBjSFY5SEtNYXN2OXRMR3hZVUhIMEtlQ0w1RGRsVmxPdkJZOEY2dWMydENMakh2SVVxY0Q5S3BsUDZLOHpDS0t4Z0ZTTHFKN25jcm0zbWNsMXpiMGF5amZ3SzRBaDNLVkZnenNpc2FENzJKUnlXRndyeXZMOUhSQkRENnctU0ZaRjdBV3ZvbUlZU0lqcUVwQWc2ejYzcV9ZcTk5VUdHV1ljaklGczJhbVBNM1dYNlB6dkZiaWV0MFRDM1N0QUNxZ2lpYnFBcjhyYURDSjRYUVoyMTZyakNraFJHbUR6MHJTdFZzS21xZUJscVpGZ09CMTVreGpFck9USkpvS09RNWdvNHVzWUt2X1EtUHpGbEZIbjViUVY2VjFCQWY0aDNGWWUyMmFYelNGTWxQY3ltT2I0ZmVaRVJnTTJqR1ozNDh6dEtiaE9MZFFpLW5wLU1UR1pUS2ZhVFRoc29JZDNmbmFTaUR3enZNWUFrLTYxbllBQldKU2tXbWVSRVM4a1c4ZDdIZkRBMUdULXBiVUo4VEg1aVlPSjJhY0Q5LW1IdmpDQTViYTJsZFVHNms4Z0d2Ujh5M0ZCSFA2UmtvakFR?oc=5",
+          "date": "Wed, 16 Dec 2026 08:58:56 GMT"
+        },
+        {
+          "title": "فرص العمل وتدريب الشباب على رأس توجيهات محافظ المنوفية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zN0hlZFdNLUswbmFlM3RQcV9OeVhYREowOFVkOF81LWFUby1yTlV1X0FaRWwxTkt5ZVdqNHBDb0dGRHBBRHlpMHpfbWdWRGVhU3Q0?oc=5",
+          "date": "Wed, 16 Dec 2026 08:49:15 GMT"
+        },
         {
           "title": "بدء أولى جلسات محاكمة سيدة قطعت أذن محام بأسنانها في المنوفية",
           "src": "شبكة تواصل الإخبارية",
@@ -191,34 +203,22 @@
           "date": "Wed, 16 Dec 2026 08:43:15 GMT"
         },
         {
+          "title": "«أشمون» تضرب مخالفات البناء في المهد.. إزالة تعدٍ على الأراضي الزراعية بـ«شنواي»",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNSHhLMTdtMjJ0LUhhQ0poZVVfZmFtaWlTNGlpenRBM3NmSVZZcXRWekEtbTg1SmVXT1N4UXNwNURQME81ZzVuU2RzYWFjXzV3WW1sZTVpc2VpdVBILTgzSU1EUmkza29XclFybmlWR2pGa1lfMTZFdkF5NkxuOURXR2VzMGlRbFlQMHV0OGFpamN3Zzc5MjVtMDFSQzVqa2NpV3JHQ21XMXB1U01NSS16OHQ4QlVRVkktZWh4N3hEQXVHNEhrcHBxNDJIOWdINTNSa2wwdmFWZ3dwSnUtbC04SXdUMk5lQVJRcEZNX2V3UHdvaUFMUXQxZG9nc1lUcXZMUE1PZFlobXNXNXBPZ0lWUUFMTklJNU9yN19HSGJnQnZnaEdhbWt4WTlQSEp5LVZBR0JzYmQ1WGhpMUNMaEhrS29NVTFWVmRyNHNyRU5PY2hSX3c4aFU3aHNNUDdCMU4zMXk2OG1SZmtINVBxWTZRM0FKUVJJWndSWF9F?oc=5",
+          "date": "Wed, 16 Dec 2026 08:20:14 GMT"
+        },
+        {
           "title": "اليوم.. انطلاق أولى جلسات واقعة عض سيدة أذن محام وقطعها في المنوفية",
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IMC00blI2THFfdnl3ZHQ1V0YxTlRfNllYd1JodnUtVDJWYW56YmhBNnFBZ09JTkFwbGIyUlNITEtmeGRDaV9XTVNocjdVU0cyVnZr?oc=5",
           "date": "Wed, 16 Dec 2026 05:34:09 GMT"
-        },
-        {
-          "title": "اليوم، قطع المياه عن 18 قرية بالمنوفية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81V2dWVEVWUzFfdG9LNWtYUGwtemJtaHVNLXhiamEtaTdKYzFGTFVrSS1GbVhIUUFmOGlaaDBJZmxSZEpTY1dz?oc=5",
-          "date": "Wed, 16 Dec 2026 04:40:00 GMT"
-        },
-        {
-          "title": "بعد صرخة الأب التي هزت مصر، عميد طب المنوفية يستقبل والد الطفل محمد ويوجه بتوفير الرعاية الطبية المتكاملة",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xeU5FXzB5NWp2dmZyaGZKNnZjUDlGNGYxUWR2bGFDcktJdzNJaUlVd0FZbVVzWHhVYTNmS0hkUjd2SktWTFVz?oc=5",
-          "date": "Wed, 16 Dec 2026 02:20:00 GMT"
-        },
-        {
-          "title": "خروج 8 مصابين في حادث الطريق الإقليمي بالمنوفية من المستشفى.. واستمرار علاج التاسع لإصابته بكسر مضاعف",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FeUpWdzcwUlk2dGFxaFJvdmx1ZTdRdFlHanY2UzNCYVFYd2tnSXpVVXZ4VUE3dE5YZXRxejExMlR3RFJnd2JWUHpsbVJ6YmJ2LVZjdTBUNWNZV25HUzhr?oc=5",
-          "date": "Wed, 16 Dec 2026 00:53:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "10:30 ص",
+      "updated": "10:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
