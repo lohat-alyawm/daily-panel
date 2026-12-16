@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:01:07+02:00",
+  "generatedAt": "2026-12-16T16:46:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-16",
@@ -24,7 +24,7 @@
           "comp": "الدوري المصري"
         },
         {
-          "t": "19:30",
+          "t": "18:00",
           "home": "الفيحاء",
           "away": "النصر",
           "comp": "الدوري السعودي للمحترفين"
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-16",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "16:01",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تسترجع 9000 ريال عُماني لصالح مستهلك - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPNE5ONEp3Y0dIdWE2UlN1S2t0OHVDRHlHOFRaV0duWXpiVkFpY1hBdjllRzUxWHNabnJERWVrZ1VURHJPMWV4VkhNTUhURFJsWjZUcXp3dF9mMnhkbVZhTEZERzJmcmxfRFlCWExlYmIzSGlRb3NPX2hTYmtKNjBqZDRyZ2VXYzBrX053TGVTazN1aHRlSXZzN0ZoVC1VMUxOT0xFZU1xbVM4R3kwejZDeGx1Z1VXZnc1N1JRQ0R2NFBCTDM0bDN1WHhDMUxzb3lhXy1SVEpjMDlCRGp6T2JtT1NEdGllcUV5WXRNQTZoemhBeDJXeVNVaGN3X3hqNmJTU2E0MnlGT3ZYYVlwM2RoNWx4SERyM0lFUV92UGtsdWFta1R3bnVrZEZudU1HYjJtQ1JsWE9mWFcwaDhNaC1iMG9fcGQ3VkZLdUVMUWc0YXZIT3F5b1VGcExodmh0cDZyY0wtRWNZNHZOS3lnZUNIc3V6SUlwdkhuZTkyM2duN1lVX1Q2Y0xUbHh4WEphMTY4enc?oc=5",
+          "date": "Wed, 16 Dec 2026 14:03:45 GMT"
+        },
         {
           "title": "ننشر تفاصيل مشروع قانون تنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا",
           "src": "اليوم السابع",
@@ -121,18 +127,12 @@
           "src": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keEdPb3BzUGlvb3dKM2FNV0lnTlFLWDBOVkFwQ2k4SHdXQlY0NkJYby1zMFFGN1FJTlNRb2V3NV81cXRqdHlaX0x3S2NMRkZTOEhkU3JXSUhnOFBsZ1UwZlZReVMyWFQzUVRMaHlvb20?oc=5",
           "date": "Tue, 15 Dec 2026 21:26:00 GMT"
-        },
-        {
-          "title": "شارك ما يقرب من 110,000 شخص في التعرف على قوانين حماية المستهلك.",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFlEUnlmOHk3RW05aldEN3NOSjlsaUgxLXRhdmNGWDh5TTFSRDBIY2E3ZjVNaENqcGlFbHB0S3A2ZzktRDZEaGk0MVpOdFhOUXlVTDRaWkZJNDFVS3FrTWFQNkZkcHdVZXRIQVRnRmNVUFBoQmVEVjhMa3hBbHd3amd2Rmlxdm5IcmtwRWFuOG9NbnU5U0tWVzVnX0s?oc=5",
-          "date": "Tue, 15 Dec 2026 19:30:48 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "16:01",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
         {
@@ -148,36 +148,60 @@
           "date": "Wed, 16 Dec 2026 12:47:24 GMT"
         },
         {
+          "title": "«التعليم العالي»: التوسع في فروع الجامعات المصرية بأفريقيا وآسيا لترسيخ مكانة مصر",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YeXE4bWpPWUgtZTlNMnoyNFRZS0ZlR196ZzR5ZVlCdzJFeEdjVjZKQXRSQ2tia1J6N0VfRTE0Ym1CdTJJLXBFQ2dyM29FSkJwNlRHNm94ZkF3cDRx?oc=5",
+          "date": "Wed, 16 Dec 2026 11:24:10 GMT"
+        },
+        {
           "title": "«التعليم العالي»: مد التقديم لبرنامج المشروعات البحثية المشتركة بين مصر والصين حتى 23 ديسمبر",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VjNYZERmRTNGZ0FFYmlsVXNvbG5aa05PeThWazQ2am0zaHhPcE55VzgxS2ZPNjNUYnhFOXdpcVZLQ2ZFekdrbmRuaW56c3ZlcS1uX25VZ1dJajNxNzIw?oc=5",
           "date": "Wed, 16 Dec 2026 09:02:00 GMT"
         },
         {
+          "title": "«التعليم العالي»: مد فترة التقدم للنداء التاسع لبرنامج دعم المشروعات بين مصر والصين",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQMHpMWFgwOEpyalVhU2lRNVhIX2ZVdFRkUDVCdzQ1X1luV0FRVmZjeE81RmFVc3hzX3o5bnBfamdPajBfZ3ZLMndkQmlnNGhXaUhCUDFPcTJqNktMcTlqa3RWTXg4MXJwWkQ3V1lIX19mamkxaTlpakY4S0ZBZHBLcUZXYXUzVGE3Wi0yRnU3cldnNUhmTkhXQ0ktdk42MDFGVWFpOFI3alB3NWpWRW5kNGZDbEQ1V3RmWE9VTUJiX0g3Mm5mdHZIQXpCYVJrM3VFczYtWU9tZGpfUUtVTGllTUN0SFBGbnNhakJEWTZwNDZ3aUZUNjFUMFVENllNVV9qTVk3OENDOFFNLXdtR3drWjJkNU5uaXdhOUhyQnNaSy0zY0RZSUVXRHFZMzk5T0xKOTlTaE96VlVJY2ZZSDFVdmNTSVJyZGxqbFFoYWlkRU1seEFjMzZXYWRoX29nWTEzU2l3MkRXTEd3S2tMVlZXb2RZLUJrUkpEZDdKRndHTkhHTWNjZy1lUjVOSWlBeGRhTHlYMXZJLVFvWVd4Y2o3VFFBWmdYWXpMT0l4bUpHUktPb2lqSE5VaHhVemdKcGlpMEVMRk82WF9lR053ZUk0TFl3NTV1NDR1UDhNSnNGdGZhS1VLTV9RcUUzN1djQ1czdThySG9RSy1kUXpuRDZyTGthWmYyMmp2bjVpUW9Vd0xZenN0Ym01Yk5LakQtU0FObXBOZ21UelpuRU41LV9aenFwajM1R1Q0WlY2V0RETGd4SGJZVUx2T0Joc3ZhVHZiV09IR1dONUxjYzFWUzIwc0ROZUctdy1vNGZMYmw0ZTdhbGFFcGlpLTg0WGcyUHM?oc=5",
+          "date": "Wed, 16 Dec 2026 08:53:30 GMT"
+        },
+        {
           "title": "خطة جديدة لتطوير التعليم الفني وتأهيل الخريجين.. مستشار الوزارة يوضح",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQTVk2T3JfaktfQjNSZUlsdUpoT211YkdKcGlnMm0wZExJemVfYllrb1pFd0NHTWVkS0pWdTFyejM2REJoNklGNVAzRy1PSHB5TUEwZnoxd3ZiRUFXQXYtM1FiLWdhSEdSVXp3amZfRlRqREhyakdnY1A0U3NsUFNoM2JGUXdjTVBtWTB0ekg3TnBiajdQTUctcnJseWc1bFkzVEljTVJkdnB4TTNQV1BCcHNGNzBOOVc0VmJZSTBaOEk4NWNlbEtlS1Vrd2JreWlsQ3hKTGdtY1VVeHRZMGx6dnl5dlZBWVZDY1VGRExTME9mWnIzM3JCb3dPei1NdXJoREJYTE5sdDNsYmVIQXlUdW5GWDlydGU3NlNVbUx3ckVPMHk5NUVsZVVmbldBTjc5bFFmSWg2MDdWRzVxdXcwVTRJcW4teGh4THFaanlQX21fMjBJdTVnd2czVGozcS1NTTV5TlpGa183VkdxSjEyNzRpemhSb1hWR20zSWlRYVM1RE1lc25LWVg2cHJYbTNnaUxIZ3pxX1JiamZVUkxzUXhVYVRCc0JtMGxhaUFuNzlDUVA3ek50TEdPQXhhYnV4YVFmbExtcGg0VE5Yd21vNXk3SzJSOEZzYzhUZXZualhmc0dibXk2TkRqUjVrS0kwSmtJNzdYcnBGdW1ERDFKQk5rMEkzUWttcmRLT1RiTjRIaXlmQW1MSTFTN2g5a2YxWGxLR19zYm9mT0dzelB1MlNta184Q2JMNFV4SEVRWVBteF8yY3VfZkdKRXBmQnBFRWhYNHhmcUhwbFhSOHfSAeMEQVVfeXFMTV8xeWNTV0NUMVZ5LWM3VmlDQ3ZnMTN0eFFwVVV1RmxJM3VlbS0wNjlEd25ON0F3d2NPSEZMYXpHVGh4amEzMWRfVlo5VHdBc2o0b0FDZzFqYVFrdk0ybUVmcmJLUU03UENSTEtkSWNrLVBGVS0wZ05wemFrU2FhT3ZYb2VjTWxONXNWMXRvY1BqS2lHU2dPX3BHOGY3a1VVbjlQZnVJaVdkOHFMSTdzdUZaNENxSS1zWXlxOXVrQmxzMnhPUDkwMmtna2xlZUhGRzg0VkNjTXR0eTJaWHd2d1lDc0lWanltUmFIS3BfM3pwUUhBYjEwaEpEUXhTWHdNZEpwZUxHWUZ5XzBqZVd4bXBNSkRLX09JdGFZZU5ObkdZdHdmY2t1MUJhcFdCU0lDMDVka1diRDVGUzlJT0hadE8zLUkxXzhfNzZrQnJ3ZU9saDJVTVZwWXY0cGNwRndJcEFHUXJSUVZ5cW9tYTFkYWVOSXBwUXBlZldpZnNoMFZnbWphS051cFg2eW8yaXVXLXNUZ21EdnNwa0h2aWZpLVE0ejA2TEhDWGQ1NHZtZmpqdzJ1bHpfQlh1RnNzWHQ2Unp0V2gtQ0g3ZlRVaVVSZjl0WjByNGpDeVdjM29MNUJ4SWhaUTN5V09WWVRLY1h3Tmo3VktCbTd1d1k3LVdnWlM0SmpaenRVd1VZeVU0TGkzWmVJRld3enZvYVRSajY0NE5jbTVWdmN6NW5CVlhvcmlVX0lvUG4wM09xTW1QTXlZcmJfMWVGb3FYeXdvOWIzWXdVdzBNWHZvLXZ3NTk2WjhsVkk?oc=5",
           "date": "Tue, 15 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "السفير العراقي ووزير التعليم العالي يبحثان تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjNZcVhwQnZNWUNqaWZhd3lSNTJFNjNKM0NiaF9Ea2lkd1pLY1ZkQ1ZYaGczVVgwNmY3N3pFeGdyUkozTTVUaDIyclpnZWVEM0Jz?oc=5",
-          "date": "Tue, 15 Dec 2026 20:47:27 GMT"
-        },
-        {
-          "title": "الرئيس السيسي يشيد بالتعاون بين مصر واليابان في قطاع التعليم باعتباره نموذجًا رائدًا للتعاون الدولي الناجح",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNjZ2blVrUGRFQmVpQTZUUzRqaDk2dm5vbnZXc3RsdklGOGZfTHhoeU1ra2ZabkdjZTZpVXlYcXdGRkJLb211NE9OQjZKZF9uMjB4dHZB?oc=5",
-          "date": "Tue, 15 Dec 2026 16:54:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-16",
-      "updated": "16:01",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "​\"لا تهاون مع المقصرين\".. تحرك تنفيذي موسع بالمنوفية لمراجعة ملفات البناء والنظافة",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMHI5YThqcXJfNkN5LW9uLXZOdlFLTTJnOVJNYmhNNnQxUG9xMXBpcGZrTVdoMER1T1JmTjRxOTZkcHJfQTU0bTQ1WlU0dw?oc=5",
+          "date": "Wed, 16 Dec 2026 14:41:27 GMT"
+        },
+        {
+          "title": "«نفسي أموت».. كلمات طفل المنوفية تبكي والده داخل المستشفى الجامعي بشبين الكوم (فيديو)",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ubnZpY2Fnd1ZoUUd2T1BoNk9vQkV5VW9lOVZkUW5BNDdKTDVEeks4algxVlhtSWxoSnlodnhiUEl2d2Y4MXFR?oc=5",
+          "date": "Wed, 16 Dec 2026 14:40:00 GMT"
+        },
+        {
+          "title": "المنوفية تتعامل مع انفجار خط مياه رئيسي في إسطنها",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yTFU5R2lERDFGR2JwM1lBSHpxeEtDLXFEb2ZfSzh0d0E5alZLVUY2cDQ2d0hMdzN3MFE3ZU5HUjVBN0IzNGc?oc=5",
+          "date": "Wed, 16 Dec 2026 14:18:45 GMT"
+        },
+        {
+          "title": "ضبط 1250 لتر بنزين قبل بيعها بالسوق السوداء في المنوفية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNQXpuWEZFUjk3cVowd1hxZkhQTks0WkxaMlNlVWdkVWVvODZGRjRJTG9CM253RTJ0bjdXRGx3ZGEwZmg0V2tieDUtYlJwSUMtSTh5M2lLVEVqSzZRWVVwa1lrZnRqbjc5WDNQTDZiUHByRDFST01FXzFPZVNJNXZTT2lnczhjV090Zy03YnNTcGNyVW1wd3doMHhNa0g3N3Vva3pHVjl0eHhsb0U5cjdRenJQZzc3ZFY2UHdOcDZrSzlPRVdXdUlKc09ORjhfNjlqbmRMbEp2RUI3S3Uwem9mVnR3Z1gtVWJNaVU3OHk0YUMxd05yQlpBTzZqVTA2UUU3R2hxMGFiNS00YTE0RTZGNnQ4b0ZEWXQ1RXV4eXdJam53LS1FOWRUYU8xN1lDdGYtUXE1MEVXcUNGcmdrYUFFVjRqNFlGdUJUV0hySFpGTWk3NUhBOEt5Sm5mamhfVG5CVFhBem5ndzhCQm5XM3hVRWdlanhkQ2cybGZ3UlBJZ3h2R0lSQ09uRHdhXy1pT19reFhjc3NWR1ppTE1VMlo0YmpvQVNvX2REX0R3cHNRYlA?oc=5",
+          "date": "Wed, 16 Dec 2026 13:37:06 GMT"
+        },
         {
           "title": "قصة معاناة أب بالمنوفية لإنقاذ ابنه من مرض \"الذئبة الحمراء\":باع أثاث منزله ويستعد لبيع البيت -صور",
           "src": "Masrawy",
@@ -189,52 +213,28 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWRWF4ZjdDY2lYNklmLV9JTUp0Y2llN2FSbTY0YV9pZy13dmlObk1wM3ZWckMtRHRxOVZISzRNa2tNSkJxc2dfNkJ3ZnFVUGhpOG9Oel84VDF2SDBv?oc=5",
           "date": "Wed, 16 Dec 2026 13:28:31 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعقد اجتماعاً مع مديري العموم لتحديد آليات المهام الفترة القادم",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOLW5zb2FFU0M1cUFjbjhjUXhUcnItcElJNHhHWl9jQ1REV3c3YjN1TTVCQ0EzakExV3hoOXBpcUc3MllGaXlkSDJ5ZUlUWGxrX2U5a082c3IxMmtfaExWdVgwUzVsRGxWOXdJVm5hczFRSnkwODlvM2ZzSGJGd184bGFTcHlRV2xVR3dIQjg1anNZNWVVS3lGcnUwdDhxRkhsTXNZS2k5bDkwNUZPZDNvRC1vRDh2U1Y0ZERINFRhcXVXQ1RYWFBsNUUyLTJBMUVCWXBLRFZfNWVQU0E5ZmRSRmZUTlRYdzRCeDZuSzRYTkRNb3V6RW8wZHI1Tk1xVllYTVQ4aGRzZlB3Ym1oekFackVoWDl0VVItNXgteXlVQWo3Y1hwWmhoNmZYUkhsV1ZTTHlfUGtsdWpWUHZOR2w4SVpkSkFzbEpOdEZRV1pWWjFZX3NjcExsazhRSElrWUswbWhFZmNqMXVsR1ZZd0psdFFfWjdNY1dZZTJkT0thaWJaZDdreFFUSDhpQWk3QXBhTEhWTExmN1Y1U0gxTUJLNDhlcVRFS0RzcjFnM1Q2bDRMX0ltTnlDd05uaGJ1LUxJNm1VNEpvQlhLR1RlcjU4V09EOHpxTzhnbDNrcS1OcnREV2pwem90SVpLNGRCNHBEd0hITjV6M2VoX08tNXRGQUpNVWhiZTJueWhaWnZIVTJiQmZCU0ZWSUpuX2x1TGlmdzYwMzlMamRCaHp2OFRFalpfTHFpMmtXaFp4bHVKYVhJa01ncXBad0RnMDdFNFdKcTZMR1dvYXBSdmw5RWIxdTBzQWNTUjM2M0Rld01nNG1naUVBc3pyTENMb29OU1NNVVJsanVxakZvQXB6Ync?oc=5",
-          "date": "Wed, 16 Dec 2026 13:16:00 GMT"
-        },
-        {
-          "title": "تنظيم معرض للملابس الجديدة لدعم 150 أسرة بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N3N3M1hfYjdFVy1Da0dnVjhBUW1XYkNpRUkxYkxNNGJwLWxHcHM2alJqLU1yZ0JQU2EzSHJ4Z3NtcHVFNUpuZWlKQ2hfeXBOVWlJb0YtZ0lQNjN0?oc=5",
-          "date": "Wed, 16 Dec 2026 12:43:51 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يطلق \"خارطة طريق\" الأداء التنفيذي الجديد بديوان عام المحافظة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LZlhfSlM4OE5JRzd2UlRvRnU2Wl91MGxxZzNuR2lqb2UtYXlaV1BlaElEYXlxaFpIem5ubmdwX0JkOEM2V3RTWEZZLVFXUQ?oc=5",
-          "date": "Wed, 16 Dec 2026 11:37:11 GMT"
-        },
-        {
-          "title": "مياه المنوفية تشارك في قوافل توصيل المياه للأسر الأولى بالرعاية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNRFVJa2FaaExnNV9QRVMzaVJyQ25YeXg1UW9kRDlBS0MwYkhnSkhfdEJUNVU3YVVCR0ZKYXN1bUxialh3UC05TGh0UW5vQVpPSXhBOEctRWJscEFSUjhVVHRvUENJQ291V2Q5MEhWaWVaRkFzRXgxd0lJZUEtSXJhYmhmQXFjS21lZXV0VmpJXzdiS2RGWjdtOTY2Ry1kaXZaSEozMVdVWkFoOFY3WWNYTHJVd1N2Wi1XMnFCaEhxRWIyLXZDSHVQdVgxVGd2bnNPMXJHa21sZTBqOXFEV094Szc5OEoxcjh3R0Vjd09YNkxwSTdZakJwUFdRUG5KN056ellsM3JMRHpQcGJrOVlGZjhwd0p1TE5TOHNxVTFVNU5rZmt3OV9jY3Z0MUE1V3lXNFBoRHJMbFA0eFRDTWlmZEVZNTFmeC16emM3Yl9qVXFoWHBHUkVFbzhEZDNvcHRYME5DZktXcWVJU044TjVhU3ZPMF9iaU1mWW5xODlmSWw2NFQ3NFh4OEQ3bFdCa2gwV05iWmN5eXp4Skt5d2tOYnNqbkRWeE0wN1ozdERnc0sxMjNXN0liOS1kUkl6VnJZUXZteHNjZ2hXUUZqakh2TVBxc01lVzlYUDFuc0tsekdyZG5oSHMyM0NSMTc4UVllUVVHM2pCc3NMY1BzWWZ2bmIyLUtmeV85Q3hVVzZCdkRpSml1dU5V0gGSBEFVX3lxTE95U2pYZV82TzZNdTlUakpVZUNqaGJheU55MFBVMlp1VmRfNlFSc0loQnBiMXZpYi15eXQwUElkdF9Wd1VsLTNONG9YWmxIcHB6UVk3SHBHalpFLXgtcXVKZG16dXV3VjdiZnZIbG9HRHFCUmhXOWowUEJ3WkxSMmFROHpkbFNuNWlzX2l2SXR1d19XYkdPajhaMGVybWVBbHl2blFyZjJnR2FfWXpGX2lZX3dsNXlwNklKaXpEa2IyYlZZWjJHZDJmeDZaUkphNHo3VjJQUFlSYTgwYnZ1eUxTM19URmRNWDVwR29seEtSdXJ2MVBuX2hnQmlNWFYyXzkzTmpEWFo1em5BMEdVZlhQS28wa1p1b2NxQ2dfd0t4UHFGdi1UMkNpeXpWek9xa2ZfWW82UUgwOGdZelpER0JuTDZDbUVWajY3aVBzcW5LRHQ2WGFEcHF4SFIxRzRuVzF2ck1MMndUczBzbHVwanplQVB1dDVta2pYalZJXy1WRzdiQnZFeFJ4NW80MmJOMXVYQkpyNmpjdWg4ZVA4OTlHVENuY0dYV1hYaWJqd2lhSlNYTmdkRUk2dXZwWVl3S2FkcEZfWnJuM01sU1l3WkJMSmZmdy1kN0FjVUxXMFczZk9vZXJ1RW9xQkFicm1tNXBqTF9NQkE0UWJIQUl4ZTJWS1U1NjI2RGtsRE1LUnE1QTNn?oc=5",
-          "date": "Wed, 16 Dec 2026 11:34:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-16",
-      "updated": "3:45 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6623.0,
-          "bid": 6600.0
+          "ask": 6629.0,
+          "bid": 6606.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5795.0,
-          "bid": 5775.0
+          "ask": 5805.0,
+          "bid": 5785.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4967.0,
-          "bid": 4950.0
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
