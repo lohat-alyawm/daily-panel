@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:52:48+02:00",
+  "generatedAt": "2026-12-17T16:01:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ الشرقية يثمن دور جهاز حماية المستهلك في التصدي للممارسات الاحتكارية وضبط الأسواق وحماية حقوق المواطنين الاستهلاكية",
+          "src": "صدى العرب",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pV3N0bTJKdWFRa3N2MUplLVlKV1gyT1hzYVdkcW4yZlRld2NmM2RIWGRXY25SV1pXVndhM25xM1ZVZTd0akRORQ?oc=5",
+          "date": "Thu, 17 Dec 2026 13:55:00 GMT"
+        },
         {
           "title": "محافظ الشرقية: تحرير 590 محضرا وضبط 110 أطنان من السلع والمواد المخالفة بحملات حماية المستهلك خلال 2026",
           "src": "بوابة الشروق",
@@ -103,18 +109,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51TEVnTF9NVG1BZVlqSDdDaWtKdldJZ2xlTk5GaTU5Y1FFZmpvTDlkTjF4Q2xCQ2hmeDNaU2RDYjJ4V29qOXFkY3ZKVG1zNk9veUxTa3I3TTFGRUVJdDRB?oc=5",
           "date": "Thu, 17 Dec 2026 12:44:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك بالشرقية يحرر 590 محضرًا خلال 2026",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRmNmRlg1WVZOUnBDLVB5Q2hoMnZfbmdDSVJqamstUzl0S25KSjBXZHotVTd5Y045MnZiRFRnbVlaWlFRZ29SSnFrUU5hcHhCSWtSWnln?oc=5",
-          "date": "Thu, 17 Dec 2026 12:20:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
         {
@@ -143,31 +143,24 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "التعليم من أسفل إلى أعلى!",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
-          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
+          "title": "«مواد الهوية» تجدد الجدل بشأن فجوات أنماط التعليم بمصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQU0hlWWQ4SUo1b1lia1J0dmY3Ympfa1MtT1pzbGFIa1ZkNDBRTDdLekxBQVgwSzAxQm8tand4RTRPWVNqSE9Bb2N4R1FJMWpiZUdFRmhzNFYycldSUC1jS0pMNG1OXzdCWDFtcC1EV29SWDUxQjlMWU4xZi1BaVRHZ3YyWDJ3VlBzaE9CTzNiV0VyRXBPNUNRTnZsbU81YkRiRXg3bkxCWGp0cjRWMmlGMUh4aUxmNXN1RWdKVnRBQkVnTW1TZWlHaG9sNDZmN3Q3VGRNdE5uaHNOcUo2MkM2Q0hiT01PcDNCS0s2ZFZSeV95czhUaXc2emxXalpyWjVJSmxHdnlWbHJHa3RwUWlWdW1POG1ieFU0RDRMcWhxM1UzeHpLQnVRWndGalkwSERCREVWQ1M5SWhHcUZxQ2lnWlZhYS1OSXBCR3BWd1VaNXljSDJZYS04Y0NJQ0pIU2x2UXduVlp4U2dKZG5UV3haM0lqb2ZVWWJLbjBOX3JOeGpTd0VxQ05UZnNfRU1xcDFzcDR0NE5ILTlZSjlOOTZsYkhiNmZsVFl1eUJHNldacktYMi1fQ1pBR0l0bmFmYnF4REN6NUNLbnlnQUpISG90aDJzR1dUeHpsZmZWTjNFRW9IdWZSeDhqVlpubzVWVURnZjZWbUhjMm40QmVsVGJHWExTVjgtR3dCNTE0UmhPR1lZOWo1Ui10bDNRMjd6S3NkNkRQNGcySHliRW00U2dweE9VaF8xVkh5ZEdyd1k3NXB1eXNEWXQ5ZDg3ajUyaVVnQXFPZGFWam16cEd0eHdDRWlnQnN5cGI5?oc=5",
+          "date": "Wed, 16 Dec 2026 22:36:52 GMT"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "15:52",
+      "updated": "16:01",
       "source": "Google News",
       "items": [
-        {
-          "title": "بعد نظر أولى جلسات محاكمتها.. المتهمة بقطع أذن محامٍ بالمنوفية: لم أسعى للتصالح معه | فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44UjFXYlVjV0tjZktQUzhXMWVyU1hFNkJUVUNvMTN6SVdGQW9ocGxWcnA2ZndmdDNBU200bUcza2JFRmQxcGZkY2c0WQ?oc=5",
-          "date": "Thu, 17 Dec 2026 12:51:56 GMT"
-        },
         {
           "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
           "src": "شبكة تواصل الإخبارية",
@@ -197,6 +190,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53N1N5azVzSV9BTFljTzJkRklnN2x5c0NVSmNCOEVoMXlRSGhUd3BLUlBGdUNjOUwxdjlMSmo5WnhiQjU5Q2Rv?oc=5",
           "date": "Thu, 17 Dec 2026 11:03:00 GMT"
+        },
+        {
+          "title": "لأعمال الصيانة.. قطع الكهرباء عن عدة مناطق بمدينة قويسنا في المنوفية 3 ساعات غدًا",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZcFNseGoxNUd5SENMTjBWRV9odmZIOWQzWjZ5VGdKUFQwS2lFSmNwNDNuZ05ocHdSZHQtZ2dISk9DdWduMzlqd0VtX2VJNGRpbmhJ?oc=5",
+          "date": "Thu, 17 Dec 2026 10:48:08 GMT"
         }
       ]
     },
