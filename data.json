@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:44:20+02:00",
+  "generatedAt": "2026-12-17T17:01:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "16:30",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "17° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "16:44",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -105,16 +105,16 @@
           "date": "Thu, 17 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "«حصاد 2026».. حماية المستهلك يحرر 590 محضراً ويضبط 110 أطنان سلع مخالفة بالشرقية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51TEVnTF9NVG1BZVlqSDdDaWtKdldJZ2xlTk5GaTU5Y1FFZmpvTDlkTjF4Q2xCQ2hmeDNaU2RDYjJ4V29qOXFkY3ZKVG1zNk9veUxTa3I3TTFGRUVJdDRB?oc=5",
-          "date": "Thu, 17 Dec 2026 12:44:00 GMT"
+          "title": "محافظ الشرقية يثمن جهود جهاز حماية المستهلك في ضبط الأسواق والتصدي للممارسات الاحتكارية وحماية حقوق المواطنين",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OR2Nub3dUc3Jlby03eUVLZkx3cDFEb2NXV1JjLVVoSzRmM1ZvcWVaZ242MU5lX1dCQU51c0pjYnNveGw4TFpXUEF4YUpNXzdlbHc?oc=5",
+          "date": "Thu, 17 Dec 2026 12:46:04 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "16:44",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -143,23 +143,23 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "التعليم من أسفل إلى أعلى!",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
-          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
-        },
-        {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
           "date": "Tue, 15 Dec 2026 13:21:53 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "16:44",
+      "updated": "17:01",
       "source": "Google News",
       "items": [
         {
@@ -202,23 +202,23 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "4:00 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6646.0,
-          "bid": 6623.0
+          "ask": 6640.0,
+          "bid": 6617.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5815.0,
-          "bid": 5795.0
+          "ask": 5810.0,
+          "bid": 5790.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4984.0,
-          "bid": 4967.0
+          "ask": 4980.0,
+          "bid": 4963.0
         }
       ]
     },
