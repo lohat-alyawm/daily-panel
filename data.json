@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:31:00+02:00",
+  "generatedAt": "2026-12-18T01:01:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "00:00",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غيوم متفرقة"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -61,19 +61,18 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "21° / 9° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "00:01",
+      "updated": "01:01",
       "source": "Google News",
       "items": [
         {
           "title": "لجنة في «الوطني» تعتمد تقرير موضوع حماية المستهلك",
           "src": "صحيفة الخليج",
           "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQYnhtdU5mQWQ1amdnYThiYXpBXzNYLUtabWdBTk9zWTNyamxrVkxyNjFvNjdfbTlpeFRyeGFaV3I2ZFJkRktjcHRJRGdBR0xtZzUwOFJXVWlkVmJMRGVBLWxEOEVZTC04ci1LYWlIRTZva3lWaDRXalpQNlBCY0FnTHNGV3ljcU1vQkdIdlJnZFZNWFFNU0FWc0NhX055TEVQS0FkRmRTU2xlYUFWMV94TW5pMGZXalB0XzI3d19nX0JBR2psbGxzdV96dUROU3hvS0dzUWVGWGJsX2xpakVBSGZmd2xqUHQ1Rzdwb1ljQzQzV3lJV1MtVGkyVW9kQUFhS1JFTUhwc3VkZ0J0dGJlY0V2a3BZOVUyV3BKZlh5ZnV2Y0I1RDZsQmRVUUpRUmpZN0t6clIwQTV5MVpiV1RHVGhqNkRyRlduSkdabVBSZTRpNm9EbURleDBZVVFVXzd0R05LMWdOaktlUDBQTlRpMDNFcld6eEFyVmFkcEw2SU1zX3hqRzgyLVUtTUpsNms3ZlpTYU5EdlVwMW1lZVh2aVF3UTNERUhXN015S2ljMlNVUlZFanpZWUVxU19ld1gtR1ZoRDRxOUwzNFZQZ1Y4WTJUTzBkbFBUbmd0bHlfd1JPVEdWS0xhUl92VmhaWkY5ak9yUjh3NkVhRGpleUxTLThsdFo5eVBoWFNwckkzWkhSTVNzdFFMOHUtdWJweHZtYldUZ2RlR2FQZw?oc=5",
-          "date": "Thu, 17 Dec 2026 20:42:48 GMT"
+          "date": "Thu, 17 Dec 2026 20:46:27 GMT"
         },
         {
           "title": "لجنة بـ” الوطني الاتحادي” تعتمد تقرير موضوع حماية المستهلك",
@@ -94,23 +93,22 @@
           "date": "Thu, 17 Dec 2026 14:05:22 GMT"
         },
         {
-          "title": "محافظ الشرقية يثمن دور جهاز حماية المستهلك في التصدي للممارسات الاحتكارية وضبط الأسواق وحماية حقوق المواطنين الاستهلاكية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jbmRVYXBrZ01LckdZSzZRWUdpTDRfOHQ2SEVRb3hGWkdZcGcxVndQaHF3LU1HRk45eUY5T1ZkbHF4S2hfSFdhY29aelBsSlJnZ1FF?oc=5",
-          "date": "Thu, 17 Dec 2026 14:02:45 GMT"
-        },
-        {
           "title": "محافظ الشرقية: تحرير 590 محضرا وضبط 110 أطنان من السلع والمواد المخالفة بحملات حماية المستهلك خلال 2026",
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
           "date": "Thu, 17 Dec 2026 13:45:51 GMT"
+        },
+        {
+          "title": "حصاد الشرقية 2026.. حماية المستهلك يحرر 390 محضرا ويضبط 110 أطنان سلع مخالفة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUWpvUzhxVUlnVjgydVQxVlpkZUNNMm9GSXZIOWZoUFU4U0otMWNiN2JVT0lqaHBydW9zbzVmTTQ4am1FRE81UnQtQzBGMTA2LXBrTGNLLWNKLVMzeTkyV20zTmRmM1F0ZEtvam4zSEp3c2pIM2JCcGJhcG5iTDJCRDFKMjJFLVB5M0hCWmRXSDNWTUUxSkNZNEJMVHdiQ2hZMUh5R3NfMHlTZGRTZHR5RmlQY0dpeE5zeWRvLXg3WDBfV0k5OHhUdmZvb1AyaVlYbExjUnJoM3BVc0hnSjY1ZFpHTXFDWFZNMGZ2TGExcDVkaGFWMHVhMWNZMTlnT2h4TFZ3a21wR1RRU0JSSEVySk03aFo3NnEzaFhuQ0x2emRGZjJsdTJJN29Fb0x4d2RLcU8yX2RUblotTDdCTEJsaTdvdmNMVnJHOVR2MnFicEFpaVo4ZWhmVEJ6U0QyeGxzc1d4NGVUazhBTWRXSHdFaDZ3cWRSLUNCN0ZReWlhY214NDBTREFnZHRqV2ZwaWFseHVudjdZU2xKdVkwTWIwVFFCdW7SAZ8DQVVfeXFMT1p3andpdVQ4dkZhVHRfek03dHc5dlBqeTFNaGZETUR3dXU2NTBlZV93NTF1aWFPRDBnS2xSYXFFWU56RF9VOXUxb0t5MzlLYTJJdm5POVNUdUJPRzd3cjI1NkRST1lTTnM1ZncyamtjZTVBTkxBYlBFNm9lck1uSmQ2WmlmOTRRYk45OENoakt5LWZZRE5GcEgzOTdLdTMtMk9vWGR1ZUJ1VjdSYkl3XzJacGZINGt1b3JMOTFFb2R1ZDJSYzhCRUxCYlFwNXNkSGZ6MnJ2Y0stcFhaeFRFMWtFbTVLc2N2TEJoZGV1YTBjQmlUZEtQeHJ3TVlraGZBa0V6S2RydDRRSE1WZ0tEcGFaUnlINW9EZmxTMnZJVWNDTExsV1BzeHdtWFdYOVRCalUzUG8yNFplSWZrUjZvQTUzQXhMbC1ILXhsay1YNzJmcERpbzRYQ1ByRTlIWl9sMlJCbThfZFRUQ3JRTHdoSXQyYVpZZ2FtazEtZFdUSlNCTEcteUx6dU16YlBzYVZtUGFORG5RXzBkNlNyb2J2Yw?oc=5",
+          "date": "Thu, 17 Dec 2026 13:21:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "00:01",
+      "updated": "01:01",
       "source": "Google News",
       "items": [
         {
@@ -144,20 +142,25 @@
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         },
         {
-          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
-          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
           "tag": "بكالوريا"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
-      "asOf": "2026-12-17",
-      "updated": "00:01",
+      "asOf": "2026-12-18",
+      "updated": "01:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "وفاة مُسن بعد أيام قليلة من رحيل زوجته حزنًا عليها في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNcUZTQ0Flclc4ZVNDSEk3c0VCUTFqQkxZSjM0WHlJc3ZzVzJsVXFwQXdGcy1yaTZKaTlBU2RoRlREXzd5RmNNYVFFaXBlMzl4OXRDVkV0cG9fMXpLZHJCSFNNY2tGSjdPMXBOb1lhZEUycS05aW1tUkxDa3luY1hzQlhaenRRS1cxcmJDV0lhdkZqLXcyY2szY1dPclNjVFVCdGVfREF2WnA1NHk3WnFqU0xUcWNiN1BmQzlFdEg1S0M3SnJyanZ5OTdvNXBWaXhGNlBDQTNnWkJhOWh2ZUZJZnJmV0J6OTJfYkhSNElMWEZEOGw4MnVmTTM2R0FNY3hNZHdNby1CNEZ0a1pkYmVxLXBRLUNNc1A5TzBPcVdlT2M0MkJabXhyc291b3ltcU8tbE4yUG40QzExd1FkcXVjd2x0YWtHQ0ptNW9jak04Tk94TldwM1NCdTNJYzU2UzNvcXBQMUtfYzRkeTZTbmlpWDJWdi1UUTh1S29BQVQ5dEdLWUhlZ080UEZmUld2ZWVsVGVVanh1SkhNV2tLNmtiQm9nVXZCajdTSERKSmRCbnEtUURUY1Q2aXJ4cnpVS2Rwb3A4OWxpZzdmZ3NYT0hQaXdZTG5sZWVFQzIxbk9fU204bGNGb0ZmM1V0MDB2dzc4MzZ0UTQ1eXFMdUJhT2hWX2tPYk53TWFiMXE3ZkZPZ0prd9IBlwRBVV95cUxOZE9WUkZFTnJGNHlXYW1qS0JyRExtQ3dkbkxCbDdvbFpxLXR4bjg3SXZMNG1VdVhOMklEYnoyLUNiVXdTcGRBeHQyTzYyeVdqVFR0M2VselNSQjRyVWx4eHRFaG1CSG1mZVNNc2RTWHBTdktDOWJzZlJGaUJMaGZud0dKTDBxRkkwcmFCT1hTc2FUVHdfWDVOS3FrRmxicFlYMFZkSHB5YkhpQjRtSE1CY1ROZTgyMk9abGstWl9fVl9YZ29NdWFaZXR2a2pwT3pZNUpxd1pvY0tUaXhNVjM1NjRMczFFWnlLTHA0S3ZNRmNld1d2Wm1OcXgxZWQ1TVAyUzRXWFNzVlJsMlg5QVdhdDBwX2E0bTRoWDZLeE1PN2k4b1BMdGhMcGs0RGZmLXpPU2pDUmVhQm9nSGlFc1dXNGp1ODFYVWhZSE9mOXVyUXdfcUJXXzNQN2h2TkRaXzNOenZmRWxOSTVQNkkyNUxkY2swYmNMdHdPNExSZzBtX0hocnQ1bWM4S2lJVHp0NGhJYklHUmJLVXQ0djliMTdPWkJFNG9EVWt1WTFGSHppRHB0dWMwVDZ3MDRVR3VEd0hVdFFLd2R0WjR4a3lXM2c2YUhvYXVEVmVXVVBYV3RCcGxfOFFnOGFWa1BFbW44OGFqN3BsNU5VbTFvM2VIRTZOTjJxeVo5T0IxVVczT1JRRjVzemhZdzU0?oc=5",
+          "date": "Thu, 17 Dec 2026 22:13:31 GMT"
+        },
         {
           "title": "بعد أسبوع من رحيل رفيقة دربه.. وفاة مسن بالمنوفية حزناً على زوجته",
           "src": "صدى البلد",
@@ -177,29 +180,22 @@
           "date": "Thu, 17 Dec 2026 20:01:27 GMT"
         },
         {
+          "title": "جامعة المنوفية تحتفل باليوبيل الذهبي ومرور 50 عاما على تأسيسها بكرنفال احتفالي السبت المقبل",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHFfTDNWMjhxOVBCZVU1aWRFS2xoc2xpX0NvR1hWSmhGNnB5ODFXaVBobWhIbWdWQ2FFS3V3OEt0dU9sU3ptOTUxZmVsU0tWQ3N2S2ZYSlYtSnpqODFqbHVfV1h1VGV3aXU1NFcxMGdiZU85MURhUUdabmkwSWkzaEQzV1FFVDRETE1RLUFqbXFKcUo1TkJvekF4UTBWczIybnZNRGk0aw?oc=5",
+          "date": "Thu, 17 Dec 2026 19:46:15 GMT"
+        },
+        {
           "title": "من المنوفية إلى «شق المهراس».. دموع فاطمة في حب النبي: مكنتش مصدقة عيني",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
           "date": "Thu, 17 Dec 2026 19:45:03 GMT"
-        },
-        {
-          "title": "تصدعات وشروخ على طريق شبرا زانجي بالباجور.. والأهالي يستغيثون بمحافظ المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OblRiY2dBbTlaQXo4VjhydlRRZjl2M3g4WWF5b2pOc3JqTnR2S2FnZDM1S0tZdUU4ZDdhdk1DdEtabEhEUU1SWll0a2V5WU1UeEcw?oc=5",
-          "date": "Thu, 17 Dec 2026 18:59:13 GMT"
-        },
-        {
-          "title": "مطاردة مثيرة في المنوفية تكشف شبكة الاتجار بالدقيق المدعم.. وضبط 5 متهمين",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
-          "date": "Thu, 17 Dec 2026 17:23:23 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "12:15 ص",
+      "updated": "12:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
