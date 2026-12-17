@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:51:03+02:00",
+  "generatedAt": "2026-12-17T03:01:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "02:45",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "02:51",
+      "updated": "03:01",
       "source": "Google News",
       "items": [
         {
@@ -153,11 +153,12 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kaUNwbFFsZE5uNnR3R2lQeGdJVzN1cWhQQzRWU2Ezcm53RldFdUpZNjh1enZHcDQzbGkxWkFxd1drNldwUXc?oc=5",
           "date": "Wed, 16 Dec 2026 15:28:31 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "02:51",
+      "updated": "03:01",
       "source": "Google News",
       "items": [
         {
@@ -200,7 +201,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "2:00 ص",
+      "updated": "2:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
