@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:01:05+02:00",
+  "generatedAt": "2026-12-18T01:29:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "01:00",
+      "updated": "01:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "01:01",
+      "updated": "01:29",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "01:01",
+      "updated": "01:29",
       "source": "Google News",
       "items": [
         {
@@ -142,17 +142,16 @@
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "01:01",
+      "updated": "01:29",
       "source": "Google News",
       "items": [
         {
@@ -194,8 +193,8 @@
       ]
     },
     "gold": {
-      "asOf": "2026-12-17",
-      "updated": "12:30 ص",
+      "asOf": "2026-12-18",
+      "updated": "1:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
