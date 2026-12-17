@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:48:55+02:00",
+  "generatedAt": "2026-12-17T04:01:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "03:48",
+      "updated": "04:01",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "03:49",
+      "updated": "04:01",
       "source": "Google News",
       "items": [
         {
@@ -156,22 +156,10 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-17",
-      "updated": "03:49",
+      "asOf": "2026-12-16",
+      "updated": "04:01",
       "source": "Google News",
       "items": [
-        {
-          "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTBCMjI1c2I4clNDMXcxOF9pZXphcmtqNThTLXgyWVdaMVZmUEdzMDVkbnpIOUp2SVVYX0U3dDlUTTVDd2FMUnBhY3NGNWxOclhz?oc=5",
-          "date": "Thu, 17 Dec 2026 00:44:27 GMT"
-        },
-        {
-          "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdUluX0FRNEhHQkJKN3Zyc0tjS21GYjJSYVM4dzVsWk9HanloZ096OXpGZ3NpajJsekM3NU1aTTFXYUpkbFg4cGZMbw?oc=5",
-          "date": "Wed, 16 Dec 2026 23:06:50 GMT"
-        },
         {
           "title": "لغز العثور على جثمان شاب داخل منزله في المنوفية",
           "src": "Masrawy",
@@ -185,6 +173,12 @@
           "date": "Wed, 16 Dec 2026 20:24:00 GMT"
         },
         {
+          "title": "بنك بيت التمويل الكويتي – مصر ينظم ندوة توعوية عن الشمول المالي لذوي الهمم بجامعة المنوفية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiOF9xZEpOYzQydGlUSG1fQ01wRVRJSWpkNGY5cmF5dWxwRTdTRXRvdkxPU1NiVl9vRy1yQlhCODlsZ2t0WWtvWHl0NFdDOEppZFZv?oc=5",
+          "date": "Wed, 16 Dec 2026 19:58:17 GMT"
+        },
+        {
           "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول.. صور",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWDFBSWpLNU1YUm4zWW8yUG9hSXZEY04tM21qaXBiUHB3MjNKR0VTM2NlT3FxTUJYWmtxZnd6a2E3czd2bWFma0JGWnVhSXpsVjctaTIyV0NTTlM2a3JlTDFFcEI4ZFJob293ZURHbWI0WEhoYk94Mkl1dmRQVFhhM0Z2NTU5b1lFRENEcnlnLXRPZmcwRm1PZ3kxVURrVHdPZ2VlNnpqUmpES2ZoR2RaekpQcnVfeGFrdDV6MlRlTkMwNzJGNXJiZzdXNzB5Y0VLOXZ2akdwMjFoNjNwdkxlZXJxZFk2X1pCX0hiYWc0blB4THNHS1BjYk1iTTFXTXYxS09xWVdNcE40LU1OZG93bklMb2RjX0VKanc3SUNDZTdhUjdYdTl1dUNLZ180ZlpabWx5LTRFXy1sMi1LM2twOVl6ZGlPS2ZpTnhkRktKTldseFZTckd1UmNSN3I3MlNzLXd4aGFub0RDVkczMUVDQzExYkMya2xHMzM2am5B?oc=5",
@@ -195,12 +189,18 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRkJZVmU0aW9EOHAzQTljd0xnRndRVXJTYmhmMmJSRDlkLW01RGhHU1BFMHpUTER4ZXQ2a0lSV19zQ2xobHZlbExhZUlhMDAzSW9R?oc=5",
           "date": "Wed, 16 Dec 2026 18:23:41 GMT"
+        },
+        {
+          "title": "جامعة المنوفية تختتم حملة الـ16 يومًا لمناهضة العنف ضد المرأة بإعلان سياسة مؤسسية لتكافؤ الفرص.. والقاصد: تمكين المرأ…",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMi2ghBVV95cUxQN1p5RnNvMV93cnhiaGxJNlBzZ2VCSXdOZUlLNWhpam82S3otQmdPdDRucWlGV3o5YkEzYnJXSWZIalRIOFBCcUQ2TG5WdEctTmhaUXlPNk1CcC1VVko1d1ptRFZGZ2wySTRnSDFQVmFjTTBTTHVwTERURjdIS00tZHFTdFhFTjIyNWZQR3pWaXZjZXZSYVJoWklRU2hZQXl1YlhhRlhId3pOTXBFTFRyUVZqeTRNX0ZHVl9vZTJUenJVYi1nQjBZVmhlSDc3eFpyeEZFa210SmpXcms3bldqdGhjYkJYbE9Lc0JiN1NYYVZEYmdiSVN0VnhIdEJ4Ujd6dFZRa196cy11MlEzWU53NzZQdF9oYURybGRaQ3lqWWZMcXdQckFEZ1hJSGVuY3FBRlVTOGs1UHlTSzJlLTdad3hOaFp2YVB0VWZ4SUlfTkRzNGwwR3o1STV0Y2lINFlQa1BoWTFBX3BhYUFMSklGazlYNTlBdEpLMFlTLXF3WU9QOGZTYjFxcjJmVE1Jc290a3ZBZFhzanZwX2UzM0p6c0NiYUFfa1ozNlpzVUljMXBNSmQ2cUZlZGVwRkltRGUxaEFhNy1ZaFV3am83anFrTTRBLWw3Zzh0NmpNV0NFTUdFXzZkRTBNZnVOSkZHbk9ZTVMxRThVd0RJOXdwZFY1aUhTUlVudkRmQ1hyRHFzQ3BfU1hid2ZjeURTeTl1M0lEUGJGSjlqVHNDd1RnVTI5a0pXaGNSYmM0eWtORUd6QUcwMm4xN2hEc3VneG9ETjhGRXBJWU5PVzVfaHBMdENHVmNmTDFTcXhFWld6a2hfWVNGWkZ4S0luMHpQNFlJQTJDTG1tdzlVYl9yNTMtYXQ4Ujl2S2gtWGd1OEV6alZRTEJpOVNJbU51Zngydk9EeTB6bU5sYllNY3hNTHd2OXcxUnpCeE9jVk11aVBVM2NZRmlqaHB5c2MzRi12VnNWQ2hxVk5KQldfMXdXZzdLdEhxS0JyeTZ6LW9kd3lZTzU3cWdwWmt4V1Y1S1R5aUVRUi01UzVhLVFndkl6dzkxcXZPTGxYLXE3SmhyeVhsdzVmd2VvMF9WQm56a2I1UkNNOThTVnRTc0FUSHZZXzBYbGotZGFlb1JSMG1kNHhiRFVxMHJhOVJFOTQ5ZFZ0STdBMzFSdDcxTWM5MjNkbTB6bVotdDdqd3RyQ2k2R2pPRkozaEtVMHNVWnlUTnFrNWVBdkVRZmpFa0kzV1ZGQ1d5OVR6VDE3TEdHS3hXTWsyZGt1V0d2blQxNzBRZDdvM3VVenlYb1BOanhONkxKWTFRNngxQ3FnSW5WeGVnaDh5RzVKV01qZzNDWGxOMnd0a20wTlN6bzROZjRpWkRVbTh1MThRNlBXRzdfUnFyTzY5VEJXajdXUHNfQ0JGMDhzZEtwNGFhN3BubkxLal9jQ1U5dTlZWEVldzRoNUdKVjFRZ3FpZzdtZnRiaG1qa1J3?oc=5",
+          "date": "Wed, 16 Dec 2026 18:19:41 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "3:30 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -221,7 +221,7 @@
       ]
     },
     "goods": {
-      "asOf": null,
+      "asOf": "2026-12-14",
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
