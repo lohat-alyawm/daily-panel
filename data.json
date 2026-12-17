@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:01:15+02:00",
+  "generatedAt": "2026-12-17T16:44:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -12,7 +12,7 @@
           "comp": "الدوري السعودي للمحترفين"
         },
         {
-          "t": "19:30",
+          "t": "18:00",
           "home": "الهلال",
           "away": "أبها",
           "comp": "الدوري السعودي للمحترفين"
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "16:00",
+      "updated": "16:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,14 +71,20 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "16:01",
+      "updated": "16:44",
       "source": "Google News",
       "items": [
         {
+          "title": "اجتماع تنسيقي في دير الزور لتطوير العمل الرقابي وتعزيز حماية المستهلك وسلامة الغذاء",
+          "src": "صحيفة الفرات",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ranp1QndQZmVRYi1XMG1LYWZjRFRRdDZ3ZFdzRmVObGV6amk4Q3QwNFE2WnJEb19veTlPUWFzTUtzN3AxamVJOTNsNUdSOHc?oc=5",
+          "date": "Thu, 17 Dec 2026 14:05:22 GMT"
+        },
+        {
           "title": "محافظ الشرقية يثمن دور جهاز حماية المستهلك في التصدي للممارسات الاحتكارية وضبط الأسواق وحماية حقوق المواطنين الاستهلاكية",
-          "src": "صدى العرب",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pV3N0bTJKdWFRa3N2MUplLVlKV1gyT1hzYVdkcW4yZlRld2NmM2RIWGRXY25SV1pXVndhM25xM1ZVZTd0akRORQ?oc=5",
-          "date": "Thu, 17 Dec 2026 13:55:00 GMT"
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jbmRVYXBrZ01LckdZSzZRWUdpTDRfOHQ2SEVRb3hGWkdZcGcxVndQaHF3LU1HRk45eUY5T1ZkbHF4S2hfSFdhY29aelBsSlJnZ1FF?oc=5",
+          "date": "Thu, 17 Dec 2026 14:02:45 GMT"
         },
         {
           "title": "محافظ الشرقية: تحرير 590 محضرا وضبط 110 أطنان من السلع والمواد المخالفة بحملات حماية المستهلك خلال 2026",
@@ -99,12 +105,6 @@
           "date": "Thu, 17 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "محافظ الشرقية يثمن جهود جهاز حماية المستهلك في ضبط الأسواق والتصدي للممارسات الاحتكارية وحماية حقوق المواطنين",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OR2Nub3dUc3Jlby03eUVLZkx3cDFEb2NXV1JjLVVoSzRmM1ZvcWVaZ242MU5lX1dCQU51c0pjYnNveGw4TFpXUEF4YUpNXzdlbHc?oc=5",
-          "date": "Thu, 17 Dec 2026 12:46:04 GMT"
-        },
-        {
           "title": "«حصاد 2026».. حماية المستهلك يحرر 590 محضراً ويضبط 110 أطنان سلع مخالفة بالشرقية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51TEVnTF9NVG1BZVlqSDdDaWtKdldJZ2xlTk5GaTU5Y1FFZmpvTDlkTjF4Q2xCQ2hmeDNaU2RDYjJ4V29qOXFkY3ZKVG1zNk9veUxTa3I3TTFGRUVJdDRB?oc=5",
@@ -114,20 +114,20 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "16:01",
+      "updated": "16:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRkEtYmJYVjJrWl9ocFZfdTRyRmhyam5OSFZzRDhvREF3eXB2eHF0MmlHYUh0M0VSU1BNRExETm5jUDJvYTNwZlZRekZfTk5DT2dQRnBIZUlKLWF1UkgyQVI2SmtaWDNTN2p6dmxSMXVfZTFraFZpTzJrUUhENHN5aDJ5WDN2eTFXcnFDZjBKQUFPVlpJcTRaRTZlaXpMQlFRazZYNTNfaU9ud3FNUUNRVncyU1p4MU9WX1VxenRqTmVPUWVWcHU3OVliR2NJUEoxYmdVb1pDWmlTNjAwUjVhQldrZVBfTVFCUElhZVRpTDl0TWRJZzFrUDZkZHlHN01Ta3ZLVWFPbUNEc0VZTHlnRnhyRmNXcnJuak13aHhyQURLdXZZd3Y3VEw3TC0tVFNRSzl1b3JwaWotTHNFTTAzV1NxeTU3V3JmX0tMZGE4cHZhM25JRndQY2tZQVdCN080MmJQM1VMWHFIZV9QM3JIMVJHWDA5MXBJNEFpd21tVFAwVUNRcnh5aTFFRWxkX3Q5MUEyaS00M2gzNkdKMm5SakdvVFJUaHktN0xSdFZsLVdDNURtT3BjbENIZ3Qxa1lzUlVBd2JJNTRWU01LeDZ0eGNzS25VeExHY1hKZE5oMEM5cjZkaFRBbHAtS1Q2UXJQSnM5a2Z3aVNMT2gxZk81VlhtNFJJU3ZWS3VvcERmUS14TnpWdmJpUVlKZG4?oc=5",
+          "date": "Thu, 17 Dec 2026 13:43:05 GMT"
+        },
         {
           "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز الشراكة الأكاديمية والبحثية",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOYy1VSy1WUDUxR1FQZzhYLVB1cmg1QkdScmExUGFvV3JZcExZSUNSZjZ4dFRjbDJpMUVvcldzaHJTNzU3eEJINnRpdTF4cUE1T0pzZklhYlBEa1g0MzlOUHBTb2FJOVBHX1BPNkd3RjF5MU82RzFsRVp6S0tfZU5uSnlKUkdNVkdTZV84RFNXMGowZkIyb0NCY29HVk9COWZWdENTeklhUUNaNzNPTkxIVWhIbDN1MzRiSURXRzhCRXJ1ZnRlX3JkM0hOSGdYSUhwT0g2M2VtdlQ1Qk8xZXZSMjJjaGt3NW0wRENTYm5UUEJZeDFNaWJvUlhia1k0WTlzUzZFRWpYQUdsbjc0NmE2cG1JSy1EcnBob2RXWnNrTW8wRUl2Umo1X2dqVUk1Y2Q0ajY1ekpkNzBrSkNqS2xTQ0t3QXhlQlZvd0t1UnlMUXJ1T3p1cENmVUl3bjB1N0lGeWU5WG1ERmQyMzI0Umc?oc=5",
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
-        },
-        {
-          "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس لمتابعة انتظام الدراسة",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQV2tadzUxaTBlbllYOFBUY0wwTHZwMkZUM2tQMWVEQ09KOXVmUVF5YkpUdm1jUXJINW9EdkpHenZvMVVud3A5c3hGM1VpSDVoMHZIX05LcWVfMTE1U1ozRW1LZTFBdGVsTTd5bWdqbWtkVTZKbUt1aUp0Q1RoLWM3RjUzWFdTcXhHZlRJMUlnek10MEw1WC1YdndJeWk2SDBkSjE5Q1RuVWxmY245eXRaejJRUzNZNHl5OV9YbENnQXNrWGRHcTVYcWxNV0g4eUJGYlFMd2RfSlczSlZqUXZOdWdZVFMycWppcmtGU05kclVGcUhGT2pfMHllVURsczJvdmZ3M1lwZUhGZXJxVnQzbEszOGU3Z0E2MjZOSnQyWnBwc2JDWE9mTFIxR1RSZmRZdTVyTGkwMFU3Y0VSVkgtSDl5T1huVmRUTHBObjVTWDJrcUJUVUREd0MwZUZHeThzdDdSemlTcVpSdllxNjIyZS14S3hoZEtoQ0pNVTJPdjdxWXQ3UTFPZkhackFnN1M1MEFGcjQtTjFSdDBnN0wwajItbjYxci12S3RaN0pVWlhoaktCSkNCUmZMeEdGd096MTQ2c1MzaF83MktaSEtoVnoxWnllQ3NzRk5UUXMtazdUUmd2ZWFkcVEwd0NRQ0YxS2NoR0hSUjVkMDhLU3RHVjR6eFM3VHl5LTVjc2psTlFuZkMteVc0YXk3ZzNzWlhVcmNMS05pV0RwVkVtR1l3SzlMZ0dUeVJtR295YjhESVF2SE5QRXRkbW9yMTVaLTVaOEp3RWUwLTJRTU5rY2FyQ3ZZQUdPdlBJUG9INDFqX0s5Q3VKa20wdU5pN3NuR2dkZVNIV20zVdIB9wVBVV95cUxNWXFTbWYwaVY1Nk16X05Fa2xDTlZRMWc4SWZFd2JEXzFGYU9SUGxHOW9iVTdVUkJ6S1R1ZVRRanhEMk9WcTdoSTZJaDB0RFFUS29QTzdVVUtLZko3WGw4VmN3endFTm5KNkllX2xPazRGTU5scFFlYmx2Y2gwVlZ4N09QRGdiaTVsdkFWbVFHZDdLNVFFRlhYby1XWjR5SjdGT29TODdmWnFQaGVPUFMyYkZqV2ktNHBwdlBGVnc4bnpLZjduQzFWQ1BWUlNQdjB5UkxFLThZZ1NXaFNUbDh4bk1nUnlkengybkEyRGwzblFDYmNmQXN0Z1lQNVRheHhCaHpGWTlQc19pRFFsWEJsNWN6Sm1rMEs3LU5nTHpHMkNwcHF0cWtsTDQ0ZUphV2tieFVDOTJRN0poLXRLWTQ4Ym9WN2RzT3FKTU5EZ05XbXRqdktLSFh4eDNHUC1QeEFnSGg4dTFTQnJYWGJnRmxFV1BGa2RxUkl4bE5XZ3daWGh3T3JocGtMTVpmZjNiWHpnOUtuQUpYZ3dKN2FSdkp6bERuMXhlUjZ0bWN5SGhGTzhqX05RUlBaWmZ4cmRDVFlDOEpUMGxVY3pINDVCNFZyU2duZ0FXOFoyYV8xdEhrNW5uRVF0RTRjOUFvNVBIWE1EeldEb2ZhbU11dVZQVFh4SExfVDlaUXB0RVJjZVBGNHR4Nmoxa1ZyVlpmVkNRYmZZTno2d3JBUUNzOE01ZVpUaXRaNkVvbkhaVGt2RDdiVzhqcWtjZ2I2My1vM25Td1cxTTZlZV9BRmxtblVMU3Fhb1ZWeks0Z0pqZGNKZUJoRTZPTzFDMkNKY1Y3b3FFOFFUY1VFRFpzeDFHWTVvQXdBdEFKdXVubUt0YjExcDJaWERUdzhuaUk1Y3dOay1NTEo0a05Ialg3eG1ObngyOGI3dFFiRW1kUTZrajNTWk1EYlp6S3BNS2FfbGxQb3Z1MmZFODZGWWRaMktGXzFwSVhNRWw4RHAyYlk?oc=5",
-          "date": "Thu, 17 Dec 2026 11:11:19 GMT"
         },
         {
           "title": "التعليم العالي: الجامعات المصرية تؤدي دورا محوريا في صون اللغة العربية وتعزيز حضورها",
@@ -143,24 +143,49 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "«مواد الهوية» تجدد الجدل بشأن فجوات أنماط التعليم بمصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQU0hlWWQ4SUo1b1lia1J0dmY3Ympfa1MtT1pzbGFIa1ZkNDBRTDdLekxBQVgwSzAxQm8tand4RTRPWVNqSE9Bb2N4R1FJMWpiZUdFRmhzNFYycldSUC1jS0pMNG1OXzdCWDFtcC1EV29SWDUxQjlMWU4xZi1BaVRHZ3YyWDJ3VlBzaE9CTzNiV0VyRXBPNUNRTnZsbU81YkRiRXg3bkxCWGp0cjRWMmlGMUh4aUxmNXN1RWdKVnRBQkVnTW1TZWlHaG9sNDZmN3Q3VGRNdE5uaHNOcUo2MkM2Q0hiT01PcDNCS0s2ZFZSeV95czhUaXc2emxXalpyWjVJSmxHdnlWbHJHa3RwUWlWdW1POG1ieFU0RDRMcWhxM1UzeHpLQnVRWndGalkwSERCREVWQ1M5SWhHcUZxQ2lnWlZhYS1OSXBCR3BWd1VaNXljSDJZYS04Y0NJQ0pIU2x2UXduVlp4U2dKZG5UV3haM0lqb2ZVWWJLbjBOX3JOeGpTd0VxQ05UZnNfRU1xcDFzcDR0NE5ILTlZSjlOOTZsYkhiNmZsVFl1eUJHNldacktYMi1fQ1pBR0l0bmFmYnF4REN6NUNLbnlnQUpISG90aDJzR1dUeHpsZmZWTjNFRW9IdWZSeDhqVlpubzVWVURnZjZWbUhjMm40QmVsVGJHWExTVjgtR3dCNTE0UmhPR1lZOWo1Ui10bDNRMjd6S3NkNkRQNGcySHliRW00U2dweE9VaF8xVkh5ZEdyd1k3NXB1eXNEWXQ5ZDg3ajUyaVVnQXFPZGFWam16cEd0eHdDRWlnQnN5cGI5?oc=5",
-          "date": "Wed, 16 Dec 2026 22:36:52 GMT"
+          "title": "التعليم من أسفل إلى أعلى!",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
+          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
         },
         {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "16:01",
+      "updated": "16:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة 5 أشخاص في انقلاب سيارة بمدينة السادات بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3M1FLdjNacF9iVlV0SzZELTZiZno4UktPTWpqTjVocHhaTnE5bXhPRGxzZ3ZMdUVVQ1dqTTZiVTFzN1hkaGZTUDhYMzJHMl9tS1ZDZ3VZSm5YZmF2b3Rn?oc=5",
+          "date": "Thu, 17 Dec 2026 14:43:00 GMT"
+        },
+        {
+          "title": "فصل الكهرباء عن مستشفى العربي وعدة مناطق بالمنوفية لمدة 3 ساعات غدًا",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GLUFSSEZMazRwbmxnaThxOTdteDZUeG5CWTg4eEk1RWNOazJISkhHLXF2Szg4TU1qSGw0TkZHRWp5VnNPcm9lOGItUC1YX0RVNjIzZVVsV01nR2dqZVNV?oc=5",
+          "date": "Thu, 17 Dec 2026 14:41:00 GMT"
+        },
+        {
+          "title": "دموعها هزت مواقع التواصل.. الحاجة فاطمة تروي كواليس اللحظة والدعوة التي أبكت الملايين",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tdmhCOGd1RVZmVUYtWTVkSDdGVFZ3UERhNE5sQ1dmTk44X3lHX0hjbjlic3hyZDlBS2NFdjBlTlNUM0RYNm1V?oc=5",
+          "date": "Thu, 17 Dec 2026 14:24:00 GMT"
+        },
+        {
+          "title": "بعد نظر أولى جلسات محاكمتها.. المتهمة بقطع أذن محامٍ بالمنوفية: لم أسعى للتصالح معه | فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44UjFXYlVjV0tjZktQUzhXMWVyU1hFNkJUVUNvMTN6SVdGQW9ocGxWcnA2ZndmdDNBU200bUcza2JFRmQxcGZkY2c0WQ?oc=5",
+          "date": "Thu, 17 Dec 2026 12:51:56 GMT"
+        },
         {
           "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
           "src": "شبكة تواصل الإخبارية",
@@ -168,56 +193,32 @@
           "date": "Thu, 17 Dec 2026 12:44:08 GMT"
         },
         {
-          "title": "المنوفية تحصد المركزين الأول والثاني في مسابقة «فني مبتكر» للتعليم الفني العام",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWjg3MFM4QVhqSVZBbHVhaW91SzZrSHlfYkVTV1RJTWNsZHZ6MjhySlkwRm94ZnBFZzFJek05U0NFaXZPdG5UMTY4OVJYZ3RRa0U2Zm53NW1GdHJuUU5iLVZwQmw0UzdCaW0tRXFVaC10bEdPUUwxc2hmZXYzVjhpaXA3VlNfQThoWGVHbVZqeWZ1MkVPZll1WGhmN3VpZ183Q19EZWF6MjAtQW5GQmtXaXh5c2N4YUppd1NCNkFFZmlYZTd5XzByRU8tZ3dmcENkTFRxV01PT0d1cGRNSGxlWnpQRE9OTmZJbEhvMlBZMU5BS2xRU21zYnp0NWI4LUhaRlU4SWNOU1FBNENNV2FGcDVJZ2Fzc1NIOWJtX3E1UHcwdkVmZ0JOWTEtRU5FY1EtSUFXeFNDTnRadEoxZzBub0NzZHBfS01meXJKemVLbzRwM1JkVkk3OTdLRFpXeXRSdFpvS2otWF9aVWw4UVh5UTNhNGVmMVlTTDgzcDkyVHNWUzAwMVZWSUhSc2Zadw?oc=5",
-          "date": "Thu, 17 Dec 2026 12:35:01 GMT"
-        },
-        {
-          "title": "«أورمان المنوفية» تنظم معرضًا للملابس الجديدة لدعم 150 أسرة أولى بالرعاية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPX0RuMEs1YkdZSE1xM05ySkJzNEgxZ3JLRzZOZDJ3QWtKU090QnQ4b21SQ2hRWXcxMjZjbXNQLTlKc1c5bVByQkMwV04wSllwOUNzaVllMWstWXJIRGVoczNXLXYzc3JPZUl0QzgxaVMybWU2NVFpbTJoSTJ4WW5sTTBvVjJ3SUxmZDh6NkpKWjh0WjRxM0stSnhKVE1OWXhfV2dXLVJmWXQ2V0g1bVdDbG9OYTR5VXJnNmtuWFYwN04yQXJJdnFPaE9KeFVISEhjcGg3QTVXXzBRd1B4RVlpaWdoanZMcHVQeVhsdkI5Wk05QUg3UC1MM0tneHF1bFh4VnBIbFd6VS1TVnRzZWFVNDFIc0lsSU84RWtQOElBTlp0REw1WmM4S2lpNkR0bTZlelpLTzlMTGtLbnFudTc0UGQtTVFETEMzOU1xVU40Q1NHVFdiUTlON0Q5S3dBaUh1ZDV2U3F0X29YRFdhTVo5REJnX3hmNVpaMW1Ka2RUMDdrZEllYktmRHpkdGlvMlRwOEZOZ005X3J0YWNkMXVQVmR0S2dhMHVRUTZ5WUZqYlBad01idE5PcUM0MTFxSzhHNDRRd0xyUjhPd1hmYkhDQTVnOTMxYm5IRUZYVEJ3a3pDSXFFOEN1RGQtZFlIdHE0Y1pHU2wyR2poQzZ4VWNiVVQtbGFvYUNBamRJ0gGGBEFVX3lxTE50ZGtDREJsLWJxWFBEakNhU2NVLTFfRF8yQUF3QnZpYUk3YXo1YUE2alNkbXdycU1sR0p2TlpvLUczdTZRZDBvbWc3Sy1tdEdKSEpFbkxDaE1xNVMtUlRGWnNIN3ozX25aWGNxZ2F3bmt5ekhwaU5sV2NrbDV4bldVZmZBODUxQ29RR01fR1pxcHRCRzJmbWxjRXc5Y1lqbXZMRTJZUHpoWURKUmdsSG1HaTdNU2JBRFkwLXJ5djdYdkt4TW1BLW45bklNcEgweUQ5UGpxanktSm9oUkduc2EtSjFpV1hZWEw1RGkyb2REUWJFRUhsRk15RDNVdVJkWndPUF9aQ2FRTEhsa1FUUFRUTER6QzlvT0hRaUtRQmt6MGExcHdMYi1nd191NHJ1R2VUa1lCZ0dja2dROWdNUEpJSmRvVVp2b3dnUjh3YXhWQ2wzRFdHUmoyS2hXNTBXTGhva19IYXpYWV9vOGY1bG4yMXVRcFd6Z3VJdnc5ZWpCTDZsNXI1c0NrQUxhY0VkYmdZSVhiR2NQZk1PcjFYcTZJZVl3YkJoVjdZVmFXdVdmMHRDVWswaGdaTE9XdXN4MUh3dllRc0hqUWdhNDUyVm9OalVIak1uUTY5N2k4anNqYkx1c2psVzgxNHJpTk83SUpFbm1DS3lZY1NtTmFkc3JuanpXQWpn?oc=5",
-          "date": "Thu, 17 Dec 2026 12:34:00 GMT"
-        },
-        {
-          "title": "القاصد: دعم الأنشطة الطلابية واكتشاف المواهب على رأس أولويات جامعة المنوفية",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83T3JfSGRDWnloRXlheEV1akRkemhkZ0dNNTE3bjZGVjVHZ0gxLXZYaU1wYjJReUU3MmwtNWZwdGhVUUU1N2VFTS1fNEk?oc=5",
-          "date": "Thu, 17 Dec 2026 12:13:00 GMT"
-        },
-        {
-          "title": "إصابة 5 أشخاص في انقلاب سيارة بـ المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53N1N5azVzSV9BTFljTzJkRklnN2x5c0NVSmNCOEVoMXlRSGhUd3BLUlBGdUNjOUwxdjlMSmo5WnhiQjU5Q2Rv?oc=5",
-          "date": "Thu, 17 Dec 2026 11:03:00 GMT"
-        },
-        {
-          "title": "لأعمال الصيانة.. قطع الكهرباء عن عدة مناطق بمدينة قويسنا في المنوفية 3 ساعات غدًا",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZcFNseGoxNUd5SENMTjBWRV9odmZIOWQzWjZ5VGdKUFQwS2lFSmNwNDNuZ05ocHdSZHQtZ2dISk9DdWduMzlqd0VtX2VJNGRpbmhJ?oc=5",
-          "date": "Thu, 17 Dec 2026 10:48:08 GMT"
+          "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxNdGJfNlNCUUdsLVZrMUtmSmVHUXJWNzVPaGJhT1ZRTjBQOFZ5bXFZOUVWNDFvSExvUUhIbE80NGRvRmRrc3UzSkFJNHhzaVhoWVdIWGdWdTliOXhvWkNoWGRCY25hNzdXMTBBbGdVVlVZcU5sbHdvRm0tVjBqNDdXbDVXQ280TFJaTlhEQzVxVm50dEhHUHQ2bnBmLTd5ekUzWWhpRjZDVEs4SDZRQVJVMkdDdEhEMXc3dWlFY3dmVW1EeHAtZmlGMlkyLXV2OHdZWmFUV1A4OHRoVE84Zi1VNldVbUxJbUVyTzhhaGZGOVJqT2VCR3BpY01KUzdyMG9oSWt6SlZtd0RIcWZjX09ENjVxZ2ppc05qa0h3Qk1tUnFJbXlsZlI3YVRzdmpSN2ZYbTJnNUtfc3Rlbmp4NkE5V2U0SVdyejdXdklSbXdrUXFtbVY0ZkM1SXRkeDhHbjFKUmxObmI4Z0VKb1VrTlRWb2hfVWhweFA2em5QSEc1b2dmSnpRa0M5RFltOElwZTdTQkF0RmZzekt5a2JacWdwUV8xeEsyUU5jQzRDTGppX2lhc3ZLX1NhRTBzeFh4TGxwdHc2SnU2YWtyMEdpcHBVbzlocm9Wd1NsOUs4R29KVEhZOFpJQlNWTjBrc05CR083eGJEcjZncW1CbzJLSjM0czkzN05teDIyTkp3OTRHdEpTeURKdHV3YkRBak5Fak1TNUNhNG5FdVphdXp4U3dFQ2lkMzgwODRleUxhbXFNdHh3UktHdEF2V2FxcEwyNDhreWlsV2tDRUFEX01jRkpiMDNqTEFZS3F3Y2Z4bm5McjAyQVZSWUhzNE5VNDNyd2VJVjZmanhvN2VXam9LSnRDN0VTX3o?oc=5",
+          "date": "Thu, 17 Dec 2026 12:43:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "3:45 م",
+      "updated": "4:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6651.0,
-          "bid": 6628.0
+          "ask": 6646.0,
+          "bid": 6623.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5820.0,
-          "bid": 5800.0
+          "ask": 5815.0,
+          "bid": 5795.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4989.0,
-          "bid": 4972.0
+          "ask": 4984.0,
+          "bid": 4967.0
         }
       ]
     },
