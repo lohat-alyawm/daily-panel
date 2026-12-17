@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:37:39+02:00",
+  "generatedAt": "2026-12-17T19:01:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -110,11 +110,12 @@
           "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOLXRfYVhzY2I4b1FtTGg1TEltYWdNaE9nRTM4VUxaVHBwcUFLT0hHY3lVVEU5eTQ3WjBVQlVrdjZlaVhvM29RWTNZWU5XRHpYNllUMVp2aVNPbGo3MzRoTzEtMTVKMVZMTXlrN2NockhYNnRFeFBVVGJrTTU3Rm5XYkt4elVrVFo5RFdMbVIybW9MMDFUZWpzU04zNmVzbGZ3ODduNVc3ejF3b1RUQ2JkVktWYUk4bzZNXzVYa1VXOEZyNWpvcURXMXZkLUU4Q1RnLWIzdWlBSWFyTFVzUTVHTW1xcl81ZVAzV1RWZXZ4aUphSVo3RVUyNW1RZkNSYUxYY3BuTGxnOEtmSjNVWTJCU1J3UndVbktWU3RBdWNUeFk5Yko5VG9SWlFDSjM5NlR2MDJNWUxIbTMwUk14TVBCLXVNM29fQk1ZcEM0TUFBeXFxNVhRbWhvSlJoa205REFRR0RqNHk5cDRWLW53RTRLRWpTUUw2ZmVySVJCd1FxbnozSzEwV2FyZE9kcjhwQ0V3UzdjZXNWXzEtQ1NqTDktLWZSVXVPdWkxWUhRVERJTm1Tc2lCelVCMEdBQVp2SDlJNTR4azFGRDlNUDVFd2s0MXg1Rm5walF5clUyckNpQXVLYmVtN1g5aVVZdFFnSFhoYUtGREwyUkVIcDJUd2xFZkpmdGtwUWo2SF82Ti00ZFFBOXI0?oc=5",
           "date": "Thu, 17 Dec 2026 13:00:00 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "18:37",
+      "updated": "19:01",
       "source": "Google News",
       "items": [
         {
@@ -143,25 +144,30 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
-          "tag": "بكالوريا"
-        },
-        {
           "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+        },
+        {
+          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
+          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "18:37",
+      "updated": "19:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "الداخلية تكشف ملابسات فيديو مطاردة سيارة محملة بالدقيق المدعم في المنوفية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQThzNEt6QjMxaWNBZ2hDMnlVQjRPc3l1aTFfRUJndU83TTU0Zmt6eTljZzJ6RGVKVWVkd2NmSzVBLVlTNE44Zi1Zb2FpMnU0ck5Z?oc=5",
+          "date": "Thu, 17 Dec 2026 16:45:29 GMT"
+        },
         {
           "title": "\"بدعي ربنا يشفيني\"، محمد طفل المنوفية يتمسك بالأمل ويحلم بمداواة المرضى",
           "src": "فيتو",
@@ -179,12 +185,6 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPd3ZMYzV6MzRyWkdsRFU2dm9Mb1Z6ckJsTlFsU21xMlZlTFZTaTVhbVlWcTJpRHVvbEwxUUJVc2drQzJVVGt4YUFsUkFyaTJsUjNZbUJ2cjhNQ19IN2d4V1F1TXlvMWNEQWNnUXNQeDRrTV90aHY1dHEzdGlkRnJNUEVvblJDdmJsSFliNzNLQnZjSkE5SFQxMVd0bkNLalNwclozZ21qTkRYNUtqSUtYUGVEd3ZEVGJfWXdkYk1aQ0E1VXFjTHhFSDRwMkVORHQ5OXUwUGY0MlF2MUtaWDJYWEVJb2s0dldtamVfSjVfXzYyMzlsLVVhdE5MTkhaQV94RUVGRVR5YVZyWnFmVWFoNmJWcmdUUDlhQWFtUXNFaDhsUC12SEhFVWUzb2ZoVnpGaWZJWGZxbUdFS0pvaUVFUmVvbFR6VmhJcXhjOTZES1o4b1pBdFZ6dWhUeFdhLUNKVm5GSGxMOC1SMUlkb1FycjY4Yld2YjhwSC1oRVYyUlRwUmQxR25WUW9tbTY5aGRIQ1JVa3RJRGc1amxOQ0I1TS1MX216RE9DQUdaY3R4LUtkOGpJaG1LRDFyVEpEaV92SDFNODU4ZjNjTVNHOEZmRHNBUjR5R2JLRmdjajNQai15M3Awbmx1M2N5Q1ROLUI5MDNLaldhRTFpcGpVbExQR1FjUC01S2ZDcTRJb0Utdk5ZQ0oxcmdaOHlFeDNwUy1kU2s3azZVTkR3Q0puUzJGS3ktNXA0SEJQVndNZ3VVV2RMY3M4TUNVdEZxT2lsY3k0RjVGOGZRTjlISEFvU1RYUW5zeDdLdWlnLVY3LWVYTk5yX2VTUTY5bFdHNF9JdFJXYVpCa2tLeEtHaVFSTVAyRFl2Q18?oc=5",
           "date": "Thu, 17 Dec 2026 15:14:00 GMT"
-        },
-        {
-          "title": "«قومي المرأة بالمنوفية» يواصل مواجهة الابتزاز الإلكتروني بـ«طرق الأبواب»",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjb2gwV0FFeDNrbkFNNlhlTWRLb2hDMVd4MG1CVWJMQTFDTUdJbW56cHk5WFdxRE10cXVlRWVjS3hQcmw4a3Y5a3VWVGRyZw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:05:48 GMT"
         },
         {
           "title": "إصابة 5 أشخاص في انقلاب سيارة بمدينة السادات بالمنوفية",
