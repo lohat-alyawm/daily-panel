@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:51:16+02:00",
+  "generatedAt": "2026-12-17T09:01:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "08:45",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "08:51",
+      "updated": "09:01",
       "source": "Google News",
       "items": [
         {
@@ -114,9 +114,16 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "08:51",
+      "updated": "09:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
+          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -146,18 +153,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOVnZDRzlGWWkxYnpuc2lQY3ZPZFg0eEJYYWQxdkVXdWZ5NDZWZGUwWjFONzNvd0I5c0Zaa0xiOW1rSVlyNzVzU3J5NkhVR2paNHhhdFdTeGV3blJYTnNaN2dnRVFYdWJxN2N4bEhfamNBVWtjQ0w0Z2lMNkFCOEh5bGN4VEhMY1hldzhTSG83UFpXNmh1TUlaQ3dHSm0zNUNjZjItU2loSFBUM2t6aENhbllUUDZ6Y1A5V1VKcVFIbE5hZWc3SkJjSGhpRS1qRTgxYWNDTmQ2a2Rrdnp4Y3RwdTRVNENWZUwyOWNKUU5uSG5NQm1HcnVWX3BwQ2tZeUwydGFLMldaN0MxdDltQWw2c0gzX2xNR0o5WkhRRy1RZXRFYzhfVW1QSnVoeDZrMnNZcHo5ckM0Q3o2RTlkQkFsUXRkcm52RFMzNUszU1NtRktDZkl3cDRQSzFVa0FXem1IVk9fQXVXcUxDNEw0c281VmQxZDJaUHg5Ni1DY1NIYllfSkxlYkIxbncxRkh4N0xUZWdnSllIejhIeUdNNVVMX1dRWlR1ZGZwLWZWMUZFUU54LWQ0dkppTk13eENkb3hXSU5XOER2UlJNazlscTdLVlBxdDNJckJsV0pHLU84cXpVRzZxUkdhNkItRjlacGRMRVRRbU9acjZFcjQxQXBYNnMzd3kwaF93YTNDSS1lSzZIX2VrZi02MHZjRnRPOVl1ZWtDRndRNGduLTFwSFM0bUlBWjMwazlfMWVTQ2hKc1Jua3FTdG9Wd1VjYkhEbURYN05XRTJpNXJfQ0NuQWVIQ01jWFhoWmV2aHhGMjVIdnNSTXdIcDhSaUVmWlhVWG12aDRPenF4cGFEaG5nQkZBZWJVQUtRV2pmc1ZTcFdjYmwyUmsybVNQNTR0MjItbE9zSHJfTVlJTm5GYTJ4WkNZQVVXQmt2YnhJV3RlODNYbzVOQnFnc2RJYtIB3gVBVV95cUxQa0NwNGFGcWFtSkRfVzVBaVpzdnBjWjNaTjF6QzFQckF4UG00c0dONllpY3RaRGFSY05vRWtRY2tYS1QzOFlETHF4OGNUVm1obzNuUkRYUmtCUGstSjRlcTM3TDJZOFFuMDlsUks4U1p3UHItTGlrV0d5VlQ2QVIteGJyY2wwUnN5VmZJeExCTkN6S1lVdDFXZkY1OTZhZXR3UDNlWXFaNDIybzJZLWNwVHE1VWx4NjEwZ0w4Y2hOdzdKOHFnZk9LNkhCMXk1WXRHdk9qZnM4aVpLaGx4c2xnMkxlSmEyR2prWGxBOTJrbmRCaGtnWHVEcTRjdW50cGszRzJfRGw3bkhWYnRvR250OGlqaUNRNEt2TzRGR0VMc2lPY2FYRThmMVdpSl9Zc2RQVk52dHRrNXQ1b1NsTDYwd21vN1E5aTk3ZkFEeXdGSXVLWjg1dzNHTlUzQnlYcmFTTUVPRnlQazBvcjF4a3BqYVJpMkljZW1YRkdvcU9nclVXTTluMWdscXVPdUtGQVg2QmFDNWhHZXZqelBzRDdjdXhfYW9TMFdKdFNLc0dpNVFHVUpBLTVFeW4zMnJqT3MtczJ2R0l3QzFtWjVvRlhsWFF5X0lLTGJXVVp4WHRFS29LTTczNHQ5OTl3M0tXUWR0VWpNSVF2eWhqcHBlckQ4bDAtRXNGTElzT19zMzJTdUd0Y3dIeDhoTTIxWGFYMXlEdXhLRUx2WWNMZ183cllHcXFMY3BYRFl0eXMzRXpLZDl6MHp5QVJWWGFha1MzNzZfTFprT2M3VEpyS1RVck5RLVRHbXljcEpPMzdaYmJZd1ZOdVRQdnNIczM0NTU3czFvM2ZBODNkaHdiZW5oTUtZS2ZBNkJUdWxHQVN4cHd2V2JDWnJseWcwUWJIYVo1RlFzQ2l1dVBGN2FzekZqQnNhd3hVNmdRYU5kSGpCcXNycmQwYmtUbzR3bFNia0dsUQ?oc=5",
           "date": "Wed, 16 Dec 2026 20:41:14 GMT"
-        },
-        {
-          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
-          "date": "Wed, 16 Dec 2026 18:58:33 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "08:51",
+      "updated": "09:01",
       "source": "Google News",
       "items": [
         {
@@ -171,6 +172,12 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
           "date": "Thu, 17 Dec 2026 02:04:00 GMT"
+        },
+        {
+          "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTBCMjI1c2I4clNDMXcxOF9pZXphcmtqNThTLXgyWVdaMVZmUEdzMDVkbnpIOUp2SVVYX0U3dDlUTTVDd2FMUnBhY3NGNWxOclhz?oc=5",
+          "date": "Thu, 17 Dec 2026 00:44:27 GMT"
         },
         {
           "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
@@ -189,18 +196,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWDFBSWpLNU1YUm4zWW8yUG9hSXZEY04tM21qaXBiUHB3MjNKR0VTM2NlT3FxTUJYWmtxZnd6a2E3czd2bWFma0JGWnVhSXpsVjctaTIyV0NTTlM2a3JlTDFFcEI4ZFJob293ZURHbWI0WEhoYk94Mkl1dmRQVFhhM0Z2NTU5b1lFRENEcnlnLXRPZmcwRm1PZ3kxVURrVHdPZ2VlNnpqUmpES2ZoR2RaekpQcnVfeGFrdDV6MlRlTkMwNzJGNXJiZzdXNzB5Y0VLOXZ2akdwMjFoNjNwdkxlZXJxZFk2X1pCX0hiYWc0blB4THNHS1BjYk1iTTFXTXYxS09xWVdNcE40LU1OZG93bklMb2RjX0VKanc3SUNDZTdhUjdYdTl1dUNLZ180ZlpabWx5LTRFXy1sMi1LM2twOVl6ZGlPS2ZpTnhkRktKTldseFZTckd1UmNSN3I3MlNzLXd4aGFub0RDVkczMUVDQzExYkMya2xHMzM2am5B?oc=5",
           "date": "Wed, 16 Dec 2026 19:34:02 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول لعام 2027",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRkJZVmU0aW9EOHAzQTljd0xnRndRVXJTYmhmMmJSRDlkLW01RGhHU1BFMHpUTER4ZXQ2a0lSV19zQ2xobHZlbExhZUlhMDAzSW9R?oc=5",
-          "date": "Wed, 16 Dec 2026 18:23:41 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "8:15 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
