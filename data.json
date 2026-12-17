@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:01:13+02:00",
+  "generatedAt": "2026-12-17T20:38:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "20:01",
+      "updated": "20:38",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "20:01",
+      "updated": "20:38",
       "source": "Google News",
       "items": [
         {
@@ -159,7 +159,7 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "19:29",
+      "updated": "20:38",
       "source": "Google News",
       "items": [
         {
@@ -173,6 +173,12 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQThzNEt6QjMxaWNBZ2hDMnlVQjRPc3l1aTFfRUJndU83TTU0Zmt6eTljZzJ6RGVKVWVkd2NmSzVBLVlTNE44Zi1Zb2FpMnU0ck5Z?oc=5",
           "date": "Thu, 17 Dec 2026 16:45:29 GMT"
+        },
+        {
+          "title": "المدن الجامعية بجامعة المنوفية تحصد 7 مراكز متقدمة بملتقى الأجيال بجامعة طنطا",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPTlV4VEdvUWdPTzhCQkdJSkwxVmZzV2o2OEtVcDBwVGY1elVsQ2VkTlRaQlZtYWYyb2NobFlQN1B6bE4zWG1OX1hhU3Y3LVVoc0RnVEV1WUI3dXZlNmc3emN5R1NuWmN5d3pseUNDUU5peWQwYk9LMzd4bzNfY1ZmTHQ4NV8zVU9sWVREN3Q1eUF4QjNzRDVrVXpwM2VhWDdGZXRXQXFvY2ZrRFBQNnhVeUZyMzZObkJjQ0xlNUF2MnBiMTR2eHhXQVJEUEt5dU9wS1Y0cm9lOHpQdTZvTGs5d2lSTUdpRHNVUzd5VTRzUm92cWVZaDU4c3NKN1FaSkI2VEJXMzdnSVVwNlNraXZxOUpESEp2U3JoeElHMnhyYU9BemZSSS1XbDB4bE9KR3BIbXpBZGlOVXduUlhmQmhtbXZiMjg4Ny1KWUtUcUxsT0JyU0g4ODV0UkpfUFVxMDVHMkRyMG5GSDZqdkUteVhyN0FfRGl5cFh6aWRVdFJUS2lDM2NKSW9LaUZKTmVJNVNwbGJtcXlZTG1uc2gtTlEyb3ptVG95bDcxaE92TzZDVHI0SXh4RDJ4aGtXM0hMbnNZVlRhblVJNzUwU1V4elZadzNwXy1iaGpKMXZ2ZmlPV0lwZ1VmOTI2UGJmWEVsZmpESFdiZGg4bGhMR1FuMldMTUV5Xy1GaEczTE1uZEd0VjR6akctMjlXa0lFV1RSTDNmLWhJVmNpN3RQcU5qa0FEQXRfdlZqTHEzX0d5U0plblZyQmFOUno3R1lOWXpyWnVWejZoSFQ4MlZjRE15bDZF?oc=5",
+          "date": "Thu, 17 Dec 2026 16:43:00 GMT"
         },
         {
           "title": "\"بدعي ربنا يشفيني\"، محمد طفل المنوفية يتمسك بالأمل ويحلم بمداواة المرضى",
@@ -191,35 +197,28 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPd3ZMYzV6MzRyWkdsRFU2dm9Mb1Z6ckJsTlFsU21xMlZlTFZTaTVhbVlWcTJpRHVvbEwxUUJVc2drQzJVVGt4YUFsUkFyaTJsUjNZbUJ2cjhNQ19IN2d4V1F1TXlvMWNEQWNnUXNQeDRrTV90aHY1dHEzdGlkRnJNUEVvblJDdmJsSFliNzNLQnZjSkE5SFQxMVd0bkNLalNwclozZ21qTkRYNUtqSUtYUGVEd3ZEVGJfWXdkYk1aQ0E1VXFjTHhFSDRwMkVORHQ5OXUwUGY0MlF2MUtaWDJYWEVJb2s0dldtamVfSjVfXzYyMzlsLVVhdE5MTkhaQV94RUVGRVR5YVZyWnFmVWFoNmJWcmdUUDlhQWFtUXNFaDhsUC12SEhFVWUzb2ZoVnpGaWZJWGZxbUdFS0pvaUVFUmVvbFR6VmhJcXhjOTZES1o4b1pBdFZ6dWhUeFdhLUNKVm5GSGxMOC1SMUlkb1FycjY4Yld2YjhwSC1oRVYyUlRwUmQxR25WUW9tbTY5aGRIQ1JVa3RJRGc1amxOQ0I1TS1MX216RE9DQUdaY3R4LUtkOGpJaG1LRDFyVEpEaV92SDFNODU4ZjNjTVNHOEZmRHNBUjR5R2JLRmdjajNQai15M3Awbmx1M2N5Q1ROLUI5MDNLaldhRTFpcGpVbExQR1FjUC01S2ZDcTRJb0Utdk5ZQ0oxcmdaOHlFeDNwUy1kU2s3azZVTkR3Q0puUzJGS3ktNXA0SEJQVndNZ3VVV2RMY3M4TUNVdEZxT2lsY3k0RjVGOGZRTjlISEFvU1RYUW5zeDdLdWlnLVY3LWVYTk5yX2VTUTY5bFdHNF9JdFJXYVpCa2tLeEtHaVFSTVAyRFl2Q18?oc=5",
           "date": "Thu, 17 Dec 2026 15:14:00 GMT"
-        },
-        {
-          "title": "إصابة 5 أشخاص في انقلاب سيارة بمدينة السادات بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3M1FLdjNacF9iVlV0SzZELTZiZno4UktPTWpqTjVocHhaTnE5bXhPRGxzZ3ZMdUVVQ1dqTTZiVTFzN1hkaGZTUDhYMzJHMl9tS1ZDZ3VZSm5YZmF2b3Rn?oc=5",
-          "date": "Thu, 17 Dec 2026 14:43:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "7:15 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6651.0,
-          "bid": 6628.0
+          "ask": 6669.0,
+          "bid": 6646.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5825.0,
-          "bid": 5805.0
+          "ask": 5830.0,
+          "bid": 5810.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4989.0,
-          "bid": 4972.0
+          "ask": 5001.0,
+          "bid": 4984.0
         }
       ]
     },
