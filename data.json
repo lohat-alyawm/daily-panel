@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:01:08+02:00",
+  "generatedAt": "2026-12-18T00:31:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -61,7 +61,8 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "21° / 9° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-17",
@@ -104,7 +105,8 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
           "date": "Thu, 17 Dec 2026 13:45:51 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "education": {
       "asOf": "2026-12-17",
@@ -148,7 +150,8 @@
           "date": "Thu, 17 Dec 2026 06:52:40 GMT",
           "tag": "بكالوريا"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "mn": {
       "asOf": "2026-12-17",
@@ -191,11 +194,12 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
           "date": "Thu, 17 Dec 2026 17:23:23 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "11:30 م",
+      "updated": "12:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
