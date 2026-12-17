@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:01:04+02:00",
+  "generatedAt": "2026-12-17T03:48:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-16",
-      "updated": "03:01",
+      "updated": "03:48",
       "source": "Google News",
       "items": [
         {
@@ -114,14 +114,26 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "02:51",
+      "updated": "03:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
+          "date": "Wed, 16 Dec 2026 21:50:02 GMT"
+        },
         {
           "title": "قرار جديد من التعليم العالي بشأن التقدم لبرنامج دعم المشروعات البحثية بين مصر والصين",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOVnZDRzlGWWkxYnpuc2lQY3ZPZFg0eEJYYWQxdkVXdWZ5NDZWZGUwWjFONzNvd0I5c0Zaa0xiOW1rSVlyNzVzU3J5NkhVR2paNHhhdFdTeGV3blJYTnNaN2dnRVFYdWJxN2N4bEhfamNBVWtjQ0w0Z2lMNkFCOEh5bGN4VEhMY1hldzhTSG83UFpXNmh1TUlaQ3dHSm0zNUNjZjItU2loSFBUM2t6aENhbllUUDZ6Y1A5V1VKcVFIbE5hZWc3SkJjSGhpRS1qRTgxYWNDTmQ2a2Rrdnp4Y3RwdTRVNENWZUwyOWNKUU5uSG5NQm1HcnVWX3BwQ2tZeUwydGFLMldaN0MxdDltQWw2c0gzX2xNR0o5WkhRRy1RZXRFYzhfVW1QSnVoeDZrMnNZcHo5ckM0Q3o2RTlkQkFsUXRkcm52RFMzNUszU1NtRktDZkl3cDRQSzFVa0FXem1IVk9fQXVXcUxDNEw0c281VmQxZDJaUHg5Ni1DY1NIYllfSkxlYkIxbncxRkh4N0xUZWdnSllIejhIeUdNNVVMX1dRWlR1ZGZwLWZWMUZFUU54LWQ0dkppTk13eENkb3hXSU5XOER2UlJNazlscTdLVlBxdDNJckJsV0pHLU84cXpVRzZxUkdhNkItRjlacGRMRVRRbU9acjZFcjQxQXBYNnMzd3kwaF93YTNDSS1lSzZIX2VrZi02MHZjRnRPOVl1ZWtDRndRNGduLTFwSFM0bUlBWjMwazlfMWVTQ2hKc1Jua3FTdG9Wd1VjYkhEbURYN05XRTJpNXJfQ0NuQWVIQ01jWFhoWmV2aHhGMjVIdnNSTXdIcDhSaUVmWlhVWG12aDRPenF4cGFEaG5nQkZBZWJVQUtRV2pmc1ZTcFdjYmwyUmsybVNQNTR0MjItbE9zSHJfTVlJTm5GYTJ4WkNZQVVXQmt2YnhJV3RlODNYbzVOQnFnc2RJYtIB3gVBVV95cUxQa0NwNGFGcWFtSkRfVzVBaVpzdnBjWjNaTjF6QzFQckF4UG00c0dONllpY3RaRGFSY05vRWtRY2tYS1QzOFlETHF4OGNUVm1obzNuUkRYUmtCUGstSjRlcTM3TDJZOFFuMDlsUks4U1p3UHItTGlrV0d5VlQ2QVIteGJyY2wwUnN5VmZJeExCTkN6S1lVdDFXZkY1OTZhZXR3UDNlWXFaNDIybzJZLWNwVHE1VWx4NjEwZ0w4Y2hOdzdKOHFnZk9LNkhCMXk1WXRHdk9qZnM4aVpLaGx4c2xnMkxlSmEyR2prWGxBOTJrbmRCaGtnWHVEcTRjdW50cGszRzJfRGw3bkhWYnRvR250OGlqaUNRNEt2TzRGR0VMc2lPY2FYRThmMVdpSl9Zc2RQVk52dHRrNXQ1b1NsTDYwd21vN1E5aTk3ZkFEeXdGSXVLWjg1dzNHTlUzQnlYcmFTTUVPRnlQazBvcjF4a3BqYVJpMkljZW1YRkdvcU9nclVXTTluMWdscXVPdUtGQVg2QmFDNWhHZXZqelBzRDdjdXhfYW9TMFdKdFNLc0dpNVFHVUpBLTVFeW4zMnJqT3MtczJ2R0l3QzFtWjVvRlhsWFF5X0lLTGJXVVp4WHRFS29LTTczNHQ5OTl3M0tXUWR0VWpNSVF2eWhqcHBlckQ4bDAtRXNGTElzT19zMzJTdUd0Y3dIeDhoTTIxWGFYMXlEdXhLRUx2WWNMZ183cllHcXFMY3BYRFl0eXMzRXpLZDl6MHp5QVJWWGFha1MzNzZfTFprT2M3VEpyS1RVck5RLVRHbXljcEpPMzdaYmJZd1ZOdVRQdnNIczM0NTU3czFvM2ZBODNkaHdiZW5oTUtZS2ZBNkJUdWxHQVN4cHd2V2JDWnJseWcwUWJIYVo1RlFzQ2l1dVBGN2FzekZqQnNhd3hVNmdRYU5kSGpCcXNycmQwYmtUbzR3bFNia0dsUQ?oc=5",
           "date": "Wed, 16 Dec 2026 20:41:14 GMT"
+        },
+        {
+          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
+          "date": "Wed, 16 Dec 2026 18:58:33 GMT"
         },
         {
           "title": "عبد اللطيف :التجربة المصرية اليابانية في تطوير التعليم أصبحت محل اهتمام من جانب عدد من الدول",
@@ -140,25 +152,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOTHRPU0dWZXdEcVRlN0NWRFVhVUd5TmNvbkp5cHZmVTNQS0JwcVFrY3JxcDduNk1kUzBfOEMtZHJyUjJMb2FWSC00dldoVlZlOEpLVzZRY0xINHVlamdzSHJMbHQ0cXBGNmdzZ1lzMFRYeXZTVDE0YWp0Y01jeU94VlBVbEZXR0ZaYTNwN2UtTERYcXVmRkt2N2Uydk0xSDJkS1QxWnBtVjQ3TlZOdnpnTF9pNHRLdUwyRHFNalBhRzVWTWVUc0Q3X1ZzUjgxblJLY2RtRGFBMTVhSTBmRzd6ZlhiOHlMVXRfd21xbGJINDNMOXJEUGVFNktwNUc5OEY5N3FDOW1WTmQyQnZGLUxmbzc4S3JMY2FFaXk2cXBNcDZpdTRETlExdHZuTjZObWxNaDgteVZrSDE1NWJlMGN2bFVqa2NsWGdEcDBaMmtMeG5JcGN3VjROeUJ4SmVQWTI5aUNUcndPQnh0WjZXdGprMlM3SjMwc3VwaWN1LVpERDhYNkRkdHY4ZDVYTGo0S1RwekV3aDhDbk90QVowakFmQnJBeVhWWTZycXhuY0dqQ2ZRaWc2Ymo1XzZ5SDVENDY0UlBuOTFoNVBIcDNOVUpOdzkxQTNCTW15elFvZjE5N0tqMTNUMzZTZzJDX0w0N3JscmY5U0J0b1pYUlFtXzlUa2hkeE9ZcmxRemgwNUZ0OVpvR0ZMYjE4OTJR0gGUBEFVX3lxTFBTX3BRcGp1YTE0S3I3aHFRVWpfYWJqeFlkWTB2S2x2S3dIRU1PbkF5WTlDTDRFT1RJbzMzM2NQeTFNdG5pZmhtVG5wXzYwVmVpZG9aa0RHNk1VR205VWd2Z0J4SnFldHVLVzNqZ2VyTVlPQlNkaW9jMU1Ld1VXaDVuT1JsUjJaaS1nd2RSM2RfWXVHX2xaRnFYMUFyd2xnTTE3TFdXNXp1WlQ5bVAwUDl0Sjg2MFBaX0lKdVcxZG5VVi1sMWdGb1Fzb3ZvQk1kUlVOeEdVLUxWeWxfZ25TR3hlWDBycVo4ejlCZFk2RnZqQ2lYU09nQjgtY3RsYzNndEtUZ1JSTzY2V0FEcWZzeVl3aGJZNXo0R2dobTd1YkVDdGhxMjdXaU5TQ2w4UDlTbEtkdUM2b09HSUhtRndtMHhuaU9iaUU5YlpzaTJWRlhYTDN3MnNvXzNsU2l5R3FGVExMSHBtNGFxUWNXeUw3SF9BYXVta3g2TW9saUhkaTQwaW8yeUNqMVIzbU8zSDZIYmZoUXBfMU1jRnVHUlJvRmtvb0pjMkxScHhhWFdVNjNrbFZ1MUVLWnp5T1VlTllZS0huc1ZsOGtMY2gwVGdhTjdVRDFqbjF1ZjJyLVlBVmtzWXBEaE9kS1BLRHhTbW5DQlBGampYeDZYalpWRW9ST1Z2WE9ranZHMy1lY2x5cXJkcy1VM1o?oc=5",
           "date": "Wed, 16 Dec 2026 15:37:00 GMT"
-        },
-        {
-          "title": "مديرية التربية و التعليم بالبحيرة",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nZjBlaVcyeW4tMG82cmZhazRnblU0cmhUQktlVDAyUU1RZEtwU19IWXVUc3I0RmlGS09WM1pSYl9TR3g2YXRvZ1k3NjVlNWZYTWF6RWR4ajFGREpoaTVobHdKQm1Gb2xaNzRSdlJEWFh4cU0?oc=5",
-          "date": "Wed, 16 Dec 2026 15:32:59 GMT"
-        },
-        {
-          "title": "مسؤولة يابانية تشيد بتجربة مصر في تطوير التعليم الفني والتكنولوجي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kaUNwbFFsZE5uNnR3R2lQeGdJVzN1cWhQQzRWU2Ezcm53RldFdUpZNjh1enZHcDQzbGkxWkFxd1drNldwUXc?oc=5",
-          "date": "Wed, 16 Dec 2026 15:28:31 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "03:01",
+      "updated": "03:49",
       "source": "Google News",
       "items": [
         {
@@ -166,6 +165,12 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTBCMjI1c2I4clNDMXcxOF9pZXphcmtqNThTLXgyWVdaMVZmUEdzMDVkbnpIOUp2SVVYX0U3dDlUTTVDd2FMUnBhY3NGNWxOclhz?oc=5",
           "date": "Thu, 17 Dec 2026 00:44:27 GMT"
+        },
+        {
+          "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdUluX0FRNEhHQkJKN3Zyc0tjS21GYjJSYVM4dzVsWk9HanloZ096OXpGZ3NpajJsekM3NU1aTTFXYUpkbFg4cGZMbw?oc=5",
+          "date": "Wed, 16 Dec 2026 23:06:50 GMT"
         },
         {
           "title": "لغز العثور على جثمان شاب داخل منزله في المنوفية",
@@ -178,12 +183,6 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWd2J5eEI3X1o5cGxMazUwZ1E2YlQ1a1owRWltT0hITENuM3Y1QXFlM3BvSWRqa2Q1TENzT2VhRDZZTV9LR3dUWjhSV2ZnWjhMNzZR?oc=5",
           "date": "Wed, 16 Dec 2026 20:24:00 GMT"
-        },
-        {
-          "title": "بنك بيت التمويل الكويتي – مصر ينظم ندوة توعوية عن الشمول المالي لذوي الهمم بجامعة المنوفية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiOF9xZEpOYzQydGlUSG1fQ01wRVRJSWpkNGY5cmF5dWxwRTdTRXRvdkxPU1NiVl9vRy1yQlhCODlsZ2t0WWtvWHl0NFdDOEppZFZv?oc=5",
-          "date": "Wed, 16 Dec 2026 19:58:17 GMT"
         },
         {
           "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول.. صور",
@@ -201,7 +200,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "2:45 ص",
+      "updated": "3:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -222,7 +221,7 @@
       ]
     },
     "goods": {
-      "asOf": "2026-12-14",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
