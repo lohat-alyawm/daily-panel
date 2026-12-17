@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:01:12+02:00",
+  "generatedAt": "2026-12-17T13:33:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "13:01",
+      "updated": "13:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "«السعر على الخاص».. كيف تحولت التجارة الإلكترونية إلى سوق بلا قواعد واضحة؟",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NQTdEZDhNb0VnZVBNQkpWSS1KR2ppa2xpdTV2c0Yza3FQZnlDM0ptUDFMLU9fdENPY0NkaWdxRVVJb2F6dG9aMGZMZFQ5ZkFGd0VR?oc=5",
+          "date": "Thu, 17 Dec 2026 10:49:02 GMT"
+        },
         {
           "title": "وزير التموين: استمرار مبادرة خفض الأسعار وتثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
           "src": "موقع الأهرام التعاوني والزراعي",
@@ -99,24 +105,24 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
-          "date": "Wed, 16 Dec 2026 19:41:53 GMT"
-        },
-        {
-          "title": "أيمن العشري: تكثيف التعاون مع الحكومة لضبط الأسواق وزيادة المعروض السلعي | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNb2dybXJkOE16WG80MkJZM1pJdXNSQ0l6WWg3TmFBb2JVQjQyV1NYUFgweEFQNFBZbm9Oa3Q1MHdGd3JIWTk0akVIY05RQXptVk0zMTdBbTFzZzY0S3N4NUp4MmszRXEwSElwbEJST0RzWkc2b1Npc1FMWmtJUWh3YXdMcXFOTmt4Q0hVU0N1Zlh2amVJempla3M0YTVBQzBjRDR6RVlwaVZ3cHpjZml4U21CTUc1aDFUMFlCbnlUMTJlajRib1prYWpPYUVic0dZTHlBczZJbGdPMjlXZGtnN0QzdTlKY3BqRGtSdnNHQ2FmN201WWt4ZWJtYUtnV2pGSy1xVWVZUlJiYUQ4Q0V2MExsZjFsS0cyemFjMVZmN09fdjIzZ1RvY0EtM1FmU2JPZUstRHRZVmk4MnluN01za0RJTWRzaGN2dkxvYnhCMHc3Q3dfbWRvcTNoS0FzZ2FJUklwQTR0dEtVQ0Y4MXVQdVpCTXdQQ0RXVlpELWxMM1FjMXEtRUs0N3J6bG1XUk8za09RbUlaZnBuTkJPdFdCWTlJbTZ5YjRSVWVRdnZucnR4OThMT19JVEhLSkZPalg0eWw4a1poRG5TVy1hb0pzQ1RLUVAzNE0xREd5N3NGZ1pWVkN4U1hoaHJyelRsSmRZQUpETjJBbkw3LWpkTFNPQTR1c2R4blNyTWxnVU5SdGVGbFgzeFJ6LW1tbjFlNWhUZ0ZPakJORDRtTWZEOVRmRERXM0Y4azYwcW1jTDYyS2dYRlgwdmY5ZmtwODRveE1Hd2pnakZmN3dOcjhzVmJRbklKNXRoRzlDN2M2YWtsemFRbWY0dElOU1ZYZjFnZ0JUUHFuS1owN2VWZDlMNjlSR29WVjZ3U3lI?oc=5",
-          "date": "Wed, 16 Dec 2026 19:40:54 GMT"
+          "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
+          "date": "Wed, 16 Dec 2026 19:12:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "13:01",
+      "updated": "13:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية لمتابعة انتظام العملية التعليمية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pSVVjekp0NU53WlRjOVUwQ09IbTJjR1pNMVhXdVJrbUd5eVhxOFRQWDUxSUxIOFQ4aHJoMEZ6d2NiUS1DS0E?oc=5",
+          "date": "Thu, 17 Dec 2026 10:33:39 GMT"
+        },
         {
           "title": "التعليم العالي: الجامعات المصرية تؤدي دورا محوريا في صون اللغة العربية وتعزيز حضورها",
           "src": "مبتدا",
@@ -137,30 +143,30 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "«مواد الهوية» تجدد الجدل بشأن فجوات أنماط التعليم بمصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQU0hlWWQ4SUo1b1lia1J0dmY3Ympfa1MtT1pzbGFIa1ZkNDBRTDdLekxBQVgwSzAxQm8tand4RTRPWVNqSE9Bb2N4R1FJMWpiZUdFRmhzNFYycldSUC1jS0pMNG1OXzdCWDFtcC1EV29SWDUxQjlMWU4xZi1BaVRHZ3YyWDJ3VlBzaE9CTzNiV0VyRXBPNUNRTnZsbU81YkRiRXg3bkxCWGp0cjRWMmlGMUh4aUxmNXN1RWdKVnRBQkVnTW1TZWlHaG9sNDZmN3Q3VGRNdE5uaHNOcUo2MkM2Q0hiT01PcDNCS0s2ZFZSeV95czhUaXc2emxXalpyWjVJSmxHdnlWbHJHa3RwUWlWdW1POG1ieFU0RDRMcWhxM1UzeHpLQnVRWndGalkwSERCREVWQ1M5SWhHcUZxQ2lnWlZhYS1OSXBCR3BWd1VaNXljSDJZYS04Y0NJQ0pIU2x2UXduVlp4U2dKZG5UV3haM0lqb2ZVWWJLbjBOX3JOeGpTd0VxQ05UZnNfRU1xcDFzcDR0NE5ILTlZSjlOOTZsYkhiNmZsVFl1eUJHNldacktYMi1fQ1pBR0l0bmFmYnF4REN6NUNLbnlnQUpISG90aDJzR1dUeHpsZmZWTjNFRW9IdWZSeDhqVlpubzVWVURnZjZWbUhjMm40QmVsVGJHWExTVjgtR3dCNTE0UmhPR1lZOWo1Ui10bDNRMjd6S3NkNkRQNGcySHliRW00U2dweE9VaF8xVkh5ZEdyd1k3NXB1eXNEWXQ5ZDg3ajUyaVVnQXFPZGFWam16cEd0eHdDRWlnQnN5cGI5?oc=5",
+          "date": "Wed, 16 Dec 2026 22:36:52 GMT"
+        },
+        {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
           "date": "Wed, 16 Dec 2026 22:10:08 GMT"
-        },
-        {
-          "title": "التعليم من أسفل إلى أعلى!",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
-          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
-        },
-        {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Wed, 16 Dec 2026 21:50:02 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "13:01",
+      "updated": "13:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة 5 أشخاص في انقلاب سيارة بـ المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53N1N5azVzSV9BTFljTzJkRklnN2x5c0NVSmNCOEVoMXlRSGhUd3BLUlBGdUNjOUwxdjlMSmo5WnhiQjU5Q2Rv?oc=5",
+          "date": "Thu, 17 Dec 2026 11:03:00 GMT"
+        },
         {
           "title": "لأعمال الصيانة.. قطع الكهرباء عن عدة مناطق بمدينة قويسنا في المنوفية 3 ساعات غدًا",
           "src": "شبكة تواصل الإخبارية",
@@ -190,18 +196,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CNVhsRGpFWVI5bDdITEhDOWhQREttY0RJaVFXWlV4dHNlT3B1UlBXOFc5a3BWamV2LUZLMWE0RnhoUWpsTEdBRldVUV9kVVhnQ0hhSnJ1NVFmLUNR?oc=5",
           "date": "Thu, 17 Dec 2026 02:19:20 GMT"
-        },
-        {
-          "title": "قبلة لتخفيف الألم، والدة طفل المنوفية تساند نجلها داخل المستشفى الجامعي بشبين الكوم",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
-          "date": "Thu, 17 Dec 2026 02:04:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "12:45 م",
+      "updated": "1:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -211,13 +211,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5840.0,
-          "bid": 5810.0
+          "ask": 5825.0,
+          "bid": 5795.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5006.0,
-          "bid": 4980.0
+          "ask": 4997.0,
+          "bid": 4971.0
         }
       ]
     },
