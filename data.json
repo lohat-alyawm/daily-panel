@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:54:54+02:00",
+  "generatedAt": "2026-12-17T10:01:18+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "09:54",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -93,28 +93,28 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
-          "date": "Wed, 16 Dec 2026 19:41:53 GMT"
-        },
-        {
-          "title": "أيمن العشري: تكثيف التعاون مع الحكومة لضبط الأسواق وزيادة المعروض السلعي | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNb2dybXJkOE16WG80MkJZM1pJdXNSQ0l6WWg3TmFBb2JVQjQyV1NYUFgweEFQNFBZbm9Oa3Q1MHdGd3JIWTk0akVIY05RQXptVk0zMTdBbTFzZzY0S3N4NUp4MmszRXEwSElwbEJST0RzWkc2b1Npc1FMWmtJUWh3YXdMcXFOTmt4Q0hVU0N1Zlh2amVJempla3M0YTVBQzBjRDR6RVlwaVZ3cHpjZml4U21CTUc1aDFUMFlCbnlUMTJlajRib1prYWpPYUVic0dZTHlBczZJbGdPMjlXZGtnN0QzdTlKY3BqRGtSdnNHQ2FmN201WWt4ZWJtYUtnV2pGSy1xVWVZUlJiYUQ4Q0V2MExsZjFsS0cyemFjMVZmN09fdjIzZ1RvY0EtM1FmU2JPZUstRHRZVmk4MnluN01za0RJTWRzaGN2dkxvYnhCMHc3Q3dfbWRvcTNoS0FzZ2FJUklwQTR0dEtVQ0Y4MXVQdVpCTXdQQ0RXVlpELWxMM1FjMXEtRUs0N3J6bG1XUk8za09RbUlaZnBuTkJPdFdCWTlJbTZ5YjRSVWVRdnZucnR4OThMT19JVEhLSkZPalg0eWw4a1poRG5TVy1hb0pzQ1RLUVAzNE0xREd5N3NGZ1pWVkN4U1hoaHJyelRsSmRZQUpETjJBbkw3LWpkTFNPQTR1c2R4blNyTWxnVU5SdGVGbFgzeFJ6LW1tbjFlNWhUZ0ZPakJORDRtTWZEOVRmRERXM0Y4azYwcW1jTDYyS2dYRlgwdmY5ZmtwODRveE1Hd2pnakZmN3dOcjhzVmJRbklKNXRoRzlDN2M2YWtsemFRbWY0dElOU1ZYZjFnZ0JUUHFuS1owN2VWZDlMNjlSR29WVjZ3U3lI?oc=5",
-          "date": "Wed, 16 Dec 2026 19:40:54 GMT"
-        },
-        {
           "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
           "date": "Wed, 16 Dec 2026 19:12:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdmJyNF9uTlBkY2tOMmFjdFdDcG1vTjlSRU5sYVhiQzNJWV9lbGdpaXM5MngzcEhrUEVEVkh2Y1A3MHY5QXUxSjdhOVBNOGthMURV?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:43 GMT"
+        },
+        {
+          "title": "تحرير 29 محضرا متنوعا خلال حملة لحماية المستهلك وضبط الأسواق في ساقلتة بسوهاج",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNcHdBRWtGSzU3cl9DRERfNGJ1a1ZTMXZvaUpvUUF0X081ajdHQkJfRzBieDVSMFhGeUZ4b1BtYlU5LVBkZVdFR25qd3UwTEpOT3ZFYUtfTGkxc3RMUDM0U2dJd2pSOV9fSU9GTWtpOU1NUDZzVWpVdl9tbnNLOWlrcDdmQ2tIWEpuNW1FWG5JTm9DSGk3aGpzSlFLZ0hOMFNoc1FMNlQtMVpKM2F1Tm81X3N3T0RzemF1djVJWWtkWHF0eVc0RGlSOG9kX19SQ0J1N1dlR01MckNpNFdrSnhVdVdoV1lnQWx1NGtJeklFWHlyZkdMZm51Q1h3cnpzNFBKQ2tPNXJrTjN2VU9ObHE0QjVNRDE0Zy1OSVlzTEota2tkbnd3cDFjVFk0T0RSLXJKWGZwYkxuX1NSWnZOTDliLURiaGVJZEVKaWM5dDF5TmN0RVhac0ctYW9DZTNmckxlSnpPdkpyWFJKaW1EcWRpYTRwLS1IeWFZVTl2c19DS25JZjQtWGJPeVJuWVJUWmZVLTlUem52M282YVlSYjJfeHRwR1RzQm5xVDhPUUVLWmloeHc1c0sxNnBIOTlWdWdxTDZ5WnZzMEV5dklQZ0F4T3lQXzhUOEZGMHJCUjFSMTM2VmFCckl5X3B3OWNCYWhEM2fSAewDQVVfeXFMTkhxYUh0UUR5Y2o2RXJsSWs3NzZrSlRheWJjOE9hc1Nrd3lRMGYtb1E3bmpXUTl0dXcyVDVMN2xOQUpGUUltOEVLTUowSGQ4UjFWX2U0RWw5RjBNczNRN25pcU02bGlFNG00THVIenFnR1RBbi1pUGt2TWtGWXduc2pNMm1CbDlfWVllelc1STM3dnRjSmpHcjhBYkhqRlQyS3FXLVJpR3NNOFphZmpiMHBiTEFRNms3Y2dOcHdEcGVfOXVuT0RaZEdhLVcweU1LZVlOVFJ5M3pyd3BBcnBwUW9DRTZ1UzItV09Vd2t3bHlfR3JzeTJPUkpjYkpHR1FlcFIxRXlXVWpIbm56V19jeWsyQ1VPMGw1OU1GUF8xSEVUTzFvMVJ0S21mQUxqRWQ2WmhZU19mUlZIUUQydzRaWEROWjFXcl9SRUZYLTh1RFNpNDRpcVItTDB4ejY4M3FncmxseV96cVpReTVnckJSNjV4WWJOUE43S0d4dXlxcEtfM1RlcnRRTEQwVTQ0MHhldFVwVTI4akl2SnNfWE1udl9zMkFEZDdBdWF2MUI0c3A4MkJIX0lpYXFrcWVYcW1Nb1VjTDhWZGtoTVJCOVgzOGRvSlBjWGN1UUhaVTF3bE4xYnFCUEtUZkRYN0sw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "09:55",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -158,7 +158,7 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "09:55",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -180,6 +180,12 @@
           "date": "Thu, 17 Dec 2026 02:04:00 GMT"
         },
         {
+          "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IVDdqTU43T1ptSndUcy04ZHJqbkVtMWY2Sm55ZVBoaktsNWZ1SWgwcUpQRTREcVRYbUREX201OWdud2dlclE?oc=5",
+          "date": "Thu, 17 Dec 2026 00:46:28 GMT"
+        },
+        {
           "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdUluX0FRNEhHQkJKN3Zyc0tjS21GYjJSYVM4dzVsWk9HanloZ096OXpGZ3NpajJsekM3NU1aTTFXYUpkbFg4cGZMbw?oc=5",
@@ -190,18 +196,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPRUY1dUFtaktla0lZbkVfckZZRnRaSkZXSzlFcTBhb1ZJaG1Qd0IyNFROQnJDMG9rYVQxMVdtRHlCbEZsdHRYWFl1bzdNeGJVX0lkakNDTWt0eVgtak5XTHpZUlRQSkNTbDZMTFZfQkJ2d0dLaUtGYU1uR0ZoemZnemV4aFdob3ZZcldmYnlfNjNDRHNQaXozcmJUNUQybXFoS2NqSXFwM2ppazhadzVMOWVKQ2p3R2hzaXg2aUFhczlvZU5vRzJrUWRkZV9VUmZCWTZ3VW5wU2hXYzNzdmRYQ0gwdHR3TkQzc01BMF9PX051YklaM2ozWE9JVEpsWER2MlVXYWFaLVpiS05QZVRQc3NyRUg3YkZZY3JLTWk1U3h2S0lNMG9XdE82RDV1b0RtbWpERG9kMzdTSUIwd09SbndTMy1jdUttS0hCYWxVRkFNSFA2LTNtTGRXVU5rUnBzTkZVVVQtaktENU1VdVRYeUdmN1U2RDd0Q1ItRjhSOUlhREtDaE01ZElvQm9kZUVRdzJOVG91NnA5VG04dlljcGRGTzUxTzlxcGloOXdpOWdIOFNrVjBwLVJhRdIBwANBVV95cUxPUW1DMU1VeUFZc2U1UDNnaXJINHM2YW90Y1BYcjM5RkpTVkhMU2x1REFzeVhnRldwV3pPeU1hRmo3czFwN0J4Mm9BVXFwT1U5SGxHdkRPZlFhYm9ycU15c3Joczd4azJnQ3hvXzR4N0U1RWVmX3N5VkJOSXF6UkxDTHBuQWVlb3FGenNPTW85V2pfTTRaMWlBc2t6b2ZrMHgtOGM4Y2RsRzNtcHpab3lmeVVtWGVmTlR2OE1CbW1EX29SdldiRlZ6VkdVRmR5emtHbndrZFFkSTFkQjlCTUF5bTROclhXUkNFR3czQWE3M0wycUZ1Y0ROX3dISkV2c19iVVBEWFBtM2Z4TnpPb0RwM0xLd3BPS3FyNU1HdzJOVjYwYTJES3l1UHRwdGhsRnpxQWU2NHdQZFpudktEbDZzUGVyVkpqdllxalVpWjJtdmZJdUVza2wtTlprUGVoRXJteXJYMkxwdE40QncwMXhCUWVRNlhDNWpNYml6Yzh2MWcwdWF2NWZOOExiWEFlOHhTWHhzRFRwQ1ZqVlMzTy1fajRPdERrZ1pzaGItOGdwX0NveXlYUnRxTEMwWUplZTZJ?oc=5",
           "date": "Wed, 16 Dec 2026 21:34:33 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول.. صور",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWDFBSWpLNU1YUm4zWW8yUG9hSXZEY04tM21qaXBiUHB3MjNKR0VTM2NlT3FxTUJYWmtxZnd6a2E3czd2bWFma0JGWnVhSXpsVjctaTIyV0NTTlM2a3JlTDFFcEI4ZFJob293ZURHbWI0WEhoYk94Mkl1dmRQVFhhM0Z2NTU5b1lFRENEcnlnLXRPZmcwRm1PZ3kxVURrVHdPZ2VlNnpqUmpES2ZoR2RaekpQcnVfeGFrdDV6MlRlTkMwNzJGNXJiZzdXNzB5Y0VLOXZ2akdwMjFoNjNwdkxlZXJxZFk2X1pCX0hiYWc0blB4THNHS1BjYk1iTTFXTXYxS09xWVdNcE40LU1OZG93bklMb2RjX0VKanc3SUNDZTdhUjdYdTl1dUNLZ180ZlpabWx5LTRFXy1sMi1LM2twOVl6ZGlPS2ZpTnhkRktKTldseFZTckd1UmNSN3I3MlNzLXd4aGFub0RDVkczMUVDQzExYkMya2xHMzM2am5B?oc=5",
-          "date": "Wed, 16 Dec 2026 19:34:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "9:15 ص",
+      "updated": "9:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
