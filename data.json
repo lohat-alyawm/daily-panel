@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:37:58+02:00",
+  "generatedAt": "2026-12-17T22:01:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "21:38",
+      "updated": "22:01",
       "source": "Google News",
       "items": [
         {
@@ -79,12 +79,6 @@
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LMU50OXJEOUZSYy1xbFpNbThmN2lFcS1wLWNGc2FuN1VaTFNsSTVDdEFBT0NhZkpjNTB6N0JJNEpYN2ZqcG5PbzdZNVhRTHBRaFJ1V3BOQVlNaTVtZ3diaFFRMGZFVmY2N2UyRTdOUE5MakMwVmVOcHpfcw?oc=5",
           "date": "Thu, 17 Dec 2026 15:26:07 GMT"
-        },
-        {
-          "title": "السعودية تطوّر منظومة حماية المستهلك بمجلس استشاري واستراتيجية وطنية",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNdEk2R3V2Zi1nV1phU0pMNGJ5Z2VRbVpsS01zX0RLM2kteUYxcWZnNGJJWlRRVk1XeHRlTFQ0N0dQOGh1UkktOTJPeUEydnZsX1piMU5XYjQyVEJudFRwb3puTmxJa1lrZ09sWXlUbHZKRld3N3IwWFZlZWk1NUgzdzhmTE5PdHdGazZxY3RkTExtaVJqRVA2VkpMQWIwNWtVS09JYl9fTTJwaFRYeVVRLUdCRG4zWXkzc0I0TTduNFlMZlBLRnd4X3g0X1lERjJHczhCS1NSaTdxSFhQVFNUa3hnbmZVcWUtMjlHaF9vakxTRHJiNUVrZHdLT1lieS1NVzVWQnp6TV9JN3VkMGN4V2JCSlhob0I2M21ESWZoTjF6aUZHamRiNFI1M2tIR1VhNTZNYjFkZHpEVTN6SWdTYlBaa1BNTU41cjRkNjVOeGtnOGI3Y0VLUjdDeUphTFgzQS1iV0haVG83ZHFjb2I0RzhRY0ttUS0xWmtYc1dDZldfZVo4bGxWRW1XX2tGUFNsa3c3N3haOEZjYUFmMkVta2ItbFhzczZERW9RcEpxdFlyVFZ1Q2xFNXNOMURxRTVZaUtFUmJCbFFvUGQtSGNvLWE1c2dBWEhEVDhPMThPUTBHaW9uTHVKdmxTbkZpRlREbnJmNk9LSFlYYWlVT24xMC1mbHRVTXplLTZ3RE5oV0w4ZllyX3VSdGFhMTZfdEtmUjRpbnNQNjlHTFBaNUY3Nkk1akRod1NPdmMyYi1CUk5GbU44aWI2ck1KZncxaE9sc0NpRmdsRGxjNnZHYWhIN3lOeTRmUEpMODdJVA?oc=5",
-          "date": "Thu, 17 Dec 2026 14:12:46 GMT"
         },
         {
           "title": "اجتماع تنسيقي في دير الزور لتطوير العمل الرقابي وتعزيز حماية المستهلك وسلامة الغذاء",
@@ -109,14 +103,26 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUWpvUzhxVUlnVjgydVQxVlpkZUNNMm9GSXZIOWZoUFU4U0otMWNiN2JVT0lqaHBydW9zbzVmTTQ4am1FRE81UnQtQzBGMTA2LXBrTGNLLWNKLVMzeTkyV20zTmRmM1F0ZEtvam4zSEp3c2pIM2JCcGJhcG5iTDJCRDFKMjJFLVB5M0hCWmRXSDNWTUUxSkNZNEJMVHdiQ2hZMUh5R3NfMHlTZGRTZHR5RmlQY0dpeE5zeWRvLXg3WDBfV0k5OHhUdmZvb1AyaVlYbExjUnJoM3BVc0hnSjY1ZFpHTXFDWFZNMGZ2TGExcDVkaGFWMHVhMWNZMTlnT2h4TFZ3a21wR1RRU0JSSEVySk03aFo3NnEzaFhuQ0x2emRGZjJsdTJJN29Fb0x4d2RLcU8yX2RUblotTDdCTEJsaTdvdmNMVnJHOVR2MnFicEFpaVo4ZWhmVEJ6U0QyeGxzc1d4NGVUazhBTWRXSHdFaDZ3cWRSLUNCN0ZReWlhY214NDBTREFnZHRqV2ZwaWFseHVudjdZU2xKdVkwTWIwVFFCdW7SAZ8DQVVfeXFMT1p3andpdVQ4dkZhVHRfek03dHc5dlBqeTFNaGZETUR3dXU2NTBlZV93NTF1aWFPRDBnS2xSYXFFWU56RF9VOXUxb0t5MzlLYTJJdm5POVNUdUJPRzd3cjI1NkRST1lTTnM1ZncyamtjZTVBTkxBYlBFNm9lck1uSmQ2WmlmOTRRYk45OENoakt5LWZZRE5GcEgzOTdLdTMtMk9vWGR1ZUJ1VjdSYkl3XzJacGZINGt1b3JMOTFFb2R1ZDJSYzhCRUxCYlFwNXNkSGZ6MnJ2Y0stcFhaeFRFMWtFbTVLc2N2TEJoZGV1YTBjQmlUZEtQeHJ3TVlraGZBa0V6S2RydDRRSE1WZ0tEcGFaUnlINW9EZmxTMnZJVWNDTExsV1BzeHdtWFdYOVRCalUzUG8yNFplSWZrUjZvQTUzQXhMbC1ILXhsay1YNzJmcERpbzRYQ1ByRTlIWl9sMlJCbThfZFRUQ3JRTHdoSXQyYVpZZ2FtazEtZFdUSlNCTEcteUx6dU16YlBzYVZtUGFORG5RXzBkNlNyb2J2Yw?oc=5",
           "date": "Thu, 17 Dec 2026 13:21:00 GMT"
+        },
+        {
+          "title": "إعلان ممول أو مدفوع.. مشروع قانون لتنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا.. ضرائب على إعلانات الم…",
+          "src": "برلمانى",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOLXRfYVhzY2I4b1FtTGg1TEltYWdNaE9nRTM4VUxaVHBwcUFLT0hHY3lVVEU5eTQ3WjBVQlVrdjZlaVhvM29RWTNZWU5XRHpYNllUMVp2aVNPbGo3MzRoTzEtMTVKMVZMTXlrN2NockhYNnRFeFBVVGJrTTU3Rm5XYkt4elVrVFo5RFdMbVIybW9MMDFUZWpzU04zNmVzbGZ3ODduNVc3ejF3b1RUQ2JkVktWYUk4bzZNXzVYa1VXOEZyNWpvcURXMXZkLUU4Q1RnLWIzdWlBSWFyTFVzUTVHTW1xcl81ZVAzV1RWZXZ4aUphSVo3RVUyNW1RZkNSYUxYY3BuTGxnOEtmSjNVWTJCU1J3UndVbktWU3RBdWNUeFk5Yko5VG9SWlFDSjM5NlR2MDJNWUxIbTMwUk14TVBCLXVNM29fQk1ZcEM0TUFBeXFxNVhRbWhvSlJoa205REFRR0RqNHk5cDRWLW53RTRLRWpTUUw2ZmVySVJCd1FxbnozSzEwV2FyZE9kcjhwQ0V3UzdjZXNWXzEtQ1NqTDktLWZSVXVPdWkxWUhRVERJTm1Tc2lCelVCMEdBQVp2SDlJNTR4azFGRDlNUDVFd2s0MXg1Rm5walF5clUyckNpQXVLYmVtN1g5aVVZdFFnSFhoYUtGREwyUkVIcDJUd2xFZkpmdGtwUWo2SF82Ti00ZFFBOXI0?oc=5",
+          "date": "Thu, 17 Dec 2026 13:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "21:38",
+      "updated": "22:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Thu, 17 Dec 2026 18:16:47 GMT"
+        },
         {
           "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس",
           "src": "اخبارك نت",
@@ -134,13 +140,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQUW1BYUFLTDNIM3NnY0FFNEM0bC03ZXlmNm9kX3VJVG0ydUZKcDVJX1FDbXUyUjhDd0VVNnB5dl9JTmZEQlpFLTdfbU5RRllLZk5oeWRPNTMzbTJBN2lzU0EwQUxINlNlSmJIMllFOVhwaTZadWNGdmlUUFVIUWJxQkJ2VTZSUERQWExlOTk4VHBjaUJ2SXZBcUpoQi1HMkNmUFpiVWtXSEJFWWVmSnBDeTg3VFducVc4cWpSZEs1Tzg1RmpjR1BtWm9fM0c3SzFuYjE2amhXODFlZ0tCZTZhd1VTYUp2NHl5ZXlEQUhoTV9xbE0tb2NBd1g2XzNCRXdJRVFWTEsxMl9uR2dMV0hOOGZXaE0zNlFSSUVidFFRRkpPeHFKcXczdmhRZGdWNUZhb1hhWW9vV3JiM0NUQmRBam9wVjFYX0Z0ZTdaR0xrVDQ4RGt6cjR5SC1LYzRuV1IzZjcydjY0VnhCODBGazRXQVQ5Nm9WZlBQS1JTRTRtU1BrMUgzbE1jMmlIczdRSlM1VlFJcE1uRVhCRjJHc2lSVnByaTNnQ3JnVFdDTE1URjFWNWQ0SDNoZDBqVzJLVUJoUm1JeGMzOXl6QmdWRVVGeGhqR1NmZHBRYURaenBaZ0pIbkY0dDU2Nk9JVWYzellMTERlR190d2cxWHNZS3h1eU9Nc19EMGVGTzdabXVoSWZvV1NXdmZrbW1jWjU3MjJ1Xy1WM0ZqTTBXVU9CNkhNSnN5TG9SaFFDNnJMXzdfZm9hc1VXWVZ5NE5nVzlJbmw2M1czemlielVibDZGd19rZzZCUGxrWFhKUUVXX1J5MGxVajhTSFkza3hIaTIzSHI2d21CUGpNM0F6aUZoT3drem9hQTAwUG8?oc=5",
           "date": "Thu, 17 Dec 2026 09:19:42 GMT"
-        },
-        {
-          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
-          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
@@ -198,11 +197,12 @@
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VYWpnR3lMLWpGYTJ0eUJWUDVwU2o3S3J2M3FPZm00MnEzSmg5Zi1FcjlIbHNwVHNMbWM5VEJzamNQXy1SV0sw?oc=5",
           "date": "Thu, 17 Dec 2026 15:57:00 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "9:00 م",
+      "updated": "9:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
