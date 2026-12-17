@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:01:06+02:00",
+  "generatedAt": "2026-12-17T21:37:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "11° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "21:01",
+      "updated": "21:38",
       "source": "Google News",
       "items": [
         {
@@ -79,6 +79,12 @@
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LMU50OXJEOUZSYy1xbFpNbThmN2lFcS1wLWNGc2FuN1VaTFNsSTVDdEFBT0NhZkpjNTB6N0JJNEpYN2ZqcG5PbzdZNVhRTHBRaFJ1V3BOQVlNaTVtZ3diaFFRMGZFVmY2N2UyRTdOUE5MakMwVmVOcHpfcw?oc=5",
           "date": "Thu, 17 Dec 2026 15:26:07 GMT"
+        },
+        {
+          "title": "السعودية تطوّر منظومة حماية المستهلك بمجلس استشاري واستراتيجية وطنية",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNdEk2R3V2Zi1nV1phU0pMNGJ5Z2VRbVpsS01zX0RLM2kteUYxcWZnNGJJWlRRVk1XeHRlTFQ0N0dQOGh1UkktOTJPeUEydnZsX1piMU5XYjQyVEJudFRwb3puTmxJa1lrZ09sWXlUbHZKRld3N3IwWFZlZWk1NUgzdzhmTE5PdHdGazZxY3RkTExtaVJqRVA2VkpMQWIwNWtVS09JYl9fTTJwaFRYeVVRLUdCRG4zWXkzc0I0TTduNFlMZlBLRnd4X3g0X1lERjJHczhCS1NSaTdxSFhQVFNUa3hnbmZVcWUtMjlHaF9vakxTRHJiNUVrZHdLT1lieS1NVzVWQnp6TV9JN3VkMGN4V2JCSlhob0I2M21ESWZoTjF6aUZHamRiNFI1M2tIR1VhNTZNYjFkZHpEVTN6SWdTYlBaa1BNTU41cjRkNjVOeGtnOGI3Y0VLUjdDeUphTFgzQS1iV0haVG83ZHFjb2I0RzhRY0ttUS0xWmtYc1dDZldfZVo4bGxWRW1XX2tGUFNsa3c3N3haOEZjYUFmMkVta2ItbFhzczZERW9RcEpxdFlyVFZ1Q2xFNXNOMURxRTVZaUtFUmJCbFFvUGQtSGNvLWE1c2dBWEhEVDhPMThPUTBHaW9uTHVKdmxTbkZpRlREbnJmNk9LSFlYYWlVT24xMC1mbHRVTXplLTZ3RE5oV0w4ZllyX3VSdGFhMTZfdEtmUjRpbnNQNjlHTFBaNUY3Nkk1akRod1NPdmMyYi1CUk5GbU44aWI2ck1KZncxaE9sc0NpRmdsRGxjNnZHYWhIN3lOeTRmUEpMODdJVA?oc=5",
+          "date": "Thu, 17 Dec 2026 14:12:46 GMT"
         },
         {
           "title": "اجتماع تنسيقي في دير الزور لتطوير العمل الرقابي وتعزيز حماية المستهلك وسلامة الغذاء",
@@ -103,18 +109,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUWpvUzhxVUlnVjgydVQxVlpkZUNNMm9GSXZIOWZoUFU4U0otMWNiN2JVT0lqaHBydW9zbzVmTTQ4am1FRE81UnQtQzBGMTA2LXBrTGNLLWNKLVMzeTkyV20zTmRmM1F0ZEtvam4zSEp3c2pIM2JCcGJhcG5iTDJCRDFKMjJFLVB5M0hCWmRXSDNWTUUxSkNZNEJMVHdiQ2hZMUh5R3NfMHlTZGRTZHR5RmlQY0dpeE5zeWRvLXg3WDBfV0k5OHhUdmZvb1AyaVlYbExjUnJoM3BVc0hnSjY1ZFpHTXFDWFZNMGZ2TGExcDVkaGFWMHVhMWNZMTlnT2h4TFZ3a21wR1RRU0JSSEVySk03aFo3NnEzaFhuQ0x2emRGZjJsdTJJN29Fb0x4d2RLcU8yX2RUblotTDdCTEJsaTdvdmNMVnJHOVR2MnFicEFpaVo4ZWhmVEJ6U0QyeGxzc1d4NGVUazhBTWRXSHdFaDZ3cWRSLUNCN0ZReWlhY214NDBTREFnZHRqV2ZwaWFseHVudjdZU2xKdVkwTWIwVFFCdW7SAZ8DQVVfeXFMT1p3andpdVQ4dkZhVHRfek03dHc5dlBqeTFNaGZETUR3dXU2NTBlZV93NTF1aWFPRDBnS2xSYXFFWU56RF9VOXUxb0t5MzlLYTJJdm5POVNUdUJPRzd3cjI1NkRST1lTTnM1ZncyamtjZTVBTkxBYlBFNm9lck1uSmQ2WmlmOTRRYk45OENoakt5LWZZRE5GcEgzOTdLdTMtMk9vWGR1ZUJ1VjdSYkl3XzJacGZINGt1b3JMOTFFb2R1ZDJSYzhCRUxCYlFwNXNkSGZ6MnJ2Y0stcFhaeFRFMWtFbTVLc2N2TEJoZGV1YTBjQmlUZEtQeHJ3TVlraGZBa0V6S2RydDRRSE1WZ0tEcGFaUnlINW9EZmxTMnZJVWNDTExsV1BzeHdtWFdYOVRCalUzUG8yNFplSWZrUjZvQTUzQXhMbC1ILXhsay1YNzJmcERpbzRYQ1ByRTlIWl9sMlJCbThfZFRUQ3JRTHdoSXQyYVpZZ2FtazEtZFdUSlNCTEcteUx6dU16YlBzYVZtUGFORG5RXzBkNlNyb2J2Yw?oc=5",
           "date": "Thu, 17 Dec 2026 13:21:00 GMT"
-        },
-        {
-          "title": "إعلان ممول أو مدفوع.. مشروع قانون لتنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا.. ضرائب على إعلانات الم…",
-          "src": "برلمانى",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOLXRfYVhzY2I4b1FtTGg1TEltYWdNaE9nRTM4VUxaVHBwcUFLT0hHY3lVVEU5eTQ3WjBVQlVrdjZlaVhvM29RWTNZWU5XRHpYNllUMVp2aVNPbGo3MzRoTzEtMTVKMVZMTXlrN2NockhYNnRFeFBVVGJrTTU3Rm5XYkt4elVrVFo5RFdMbVIybW9MMDFUZWpzU04zNmVzbGZ3ODduNVc3ejF3b1RUQ2JkVktWYUk4bzZNXzVYa1VXOEZyNWpvcURXMXZkLUU4Q1RnLWIzdWlBSWFyTFVzUTVHTW1xcl81ZVAzV1RWZXZ4aUphSVo3RVUyNW1RZkNSYUxYY3BuTGxnOEtmSjNVWTJCU1J3UndVbktWU3RBdWNUeFk5Yko5VG9SWlFDSjM5NlR2MDJNWUxIbTMwUk14TVBCLXVNM29fQk1ZcEM0TUFBeXFxNVhRbWhvSlJoa205REFRR0RqNHk5cDRWLW53RTRLRWpTUUw2ZmVySVJCd1FxbnozSzEwV2FyZE9kcjhwQ0V3UzdjZXNWXzEtQ1NqTDktLWZSVXVPdWkxWUhRVERJTm1Tc2lCelVCMEdBQVp2SDlJNTR4azFGRDlNUDVFd2s0MXg1Rm5walF5clUyckNpQXVLYmVtN1g5aVVZdFFnSFhoYUtGREwyUkVIcDJUd2xFZkpmdGtwUWo2SF82Ti00ZFFBOXI0?oc=5",
-          "date": "Thu, 17 Dec 2026 13:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "21:01",
+      "updated": "21:38",
       "source": "Google News",
       "items": [
         {
@@ -143,25 +143,31 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "التعليم من أسفل إلى أعلى!",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
-          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
-        },
-        {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
           "date": "Tue, 15 Dec 2026 13:21:53 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "21:01",
+      "updated": "21:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "​\"مياه المنوفية\" تحوّل الرؤى إلى مسارات تنفيذية في ثالث ورش خطتها الاستراتيجية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sVDktVWg0OVhhZ0FiY3RIeF90ME93bkhxUnM5Z0JyR3FwRjdaSW5ta25kSW5FWktxOEpkeGpoS3k0emQyV0ZtNW5Kd1pfT3BfRVZB?oc=5",
+          "date": "Thu, 17 Dec 2026 19:19:51 GMT"
+        },
         {
           "title": "تصدعات وشروخ على طريق شبرا زانجي بالباجور.. والأهالي يستغيثون بمحافظ المنوفية",
           "src": "شبكة تواصل الإخبارية",
@@ -169,10 +175,16 @@
           "date": "Thu, 17 Dec 2026 18:59:13 GMT"
         },
         {
-          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
+          "title": "مطاردة مثيرة في المنوفية تكشف شبكة الاتجار بالدقيق المدعم.. وضبط 5 متهمين",
           "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Pc1pOWUgtWDg5b2FCUDMzT3dGc1ZPZm9uMFFPNkRCWFpPVVZER3oxRnpSLUtLcHE0S0RmWXphc2JfUXNUWkdpaTBIcllYWkV1SXUw?oc=5",
-          "date": "Thu, 17 Dec 2026 18:55:45 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
+          "date": "Thu, 17 Dec 2026 17:23:23 GMT"
+        },
+        {
+          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
+          "src": "جريدة النهار المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fblBpSlRpczYtVWRITlQ4dlR2ejVxRndWZFl6eXV0MEdjcEt1eFdrTnM5WkJYZDY3cXdxck9Nc1lWRFFNV2F1c2t6bmE?oc=5",
+          "date": "Thu, 17 Dec 2026 16:51:47 GMT"
         },
         {
           "title": "الداخلية تكشف ملابسات فيديو مطاردة سيارة محملة بالدقيق المدعم في المنوفية",
@@ -181,44 +193,32 @@
           "date": "Thu, 17 Dec 2026 16:45:29 GMT"
         },
         {
-          "title": "المدن الجامعية بجامعة المنوفية تحصد 7 مراكز متقدمة بملتقى الأجيال بجامعة طنطا",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPTlV4VEdvUWdPTzhCQkdJSkwxVmZzV2o2OEtVcDBwVGY1elVsQ2VkTlRaQlZtYWYyb2NobFlQN1B6bE4zWG1OX1hhU3Y3LVVoc0RnVEV1WUI3dXZlNmc3emN5R1NuWmN5d3pseUNDUU5peWQwYk9LMzd4bzNfY1ZmTHQ4NV8zVU9sWVREN3Q1eUF4QjNzRDVrVXpwM2VhWDdGZXRXQXFvY2ZrRFBQNnhVeUZyMzZObkJjQ0xlNUF2MnBiMTR2eHhXQVJEUEt5dU9wS1Y0cm9lOHpQdTZvTGs5d2lSTUdpRHNVUzd5VTRzUm92cWVZaDU4c3NKN1FaSkI2VEJXMzdnSVVwNlNraXZxOUpESEp2U3JoeElHMnhyYU9BemZSSS1XbDB4bE9KR3BIbXpBZGlOVXduUlhmQmhtbXZiMjg4Ny1KWUtUcUxsT0JyU0g4ODV0UkpfUFVxMDVHMkRyMG5GSDZqdkUteVhyN0FfRGl5cFh6aWRVdFJUS2lDM2NKSW9LaUZKTmVJNVNwbGJtcXlZTG1uc2gtTlEyb3ptVG95bDcxaE92TzZDVHI0SXh4RDJ4aGtXM0hMbnNZVlRhblVJNzUwU1V4elZadzNwXy1iaGpKMXZ2ZmlPV0lwZ1VmOTI2UGJmWEVsZmpESFdiZGg4bGhMR1FuMldMTUV5Xy1GaEczTE1uZEd0VjR6akctMjlXa0lFV1RSTDNmLWhJVmNpN3RQcU5qa0FEQXRfdlZqTHEzX0d5U0plblZyQmFOUno3R1lOWXpyWnVWejZoSFQ4MlZjRE15bDZF?oc=5",
-          "date": "Thu, 17 Dec 2026 16:43:00 GMT"
-        },
-        {
           "title": "\"بدعي ربنا يشفيني\"، محمد طفل المنوفية يتمسك بالأمل ويحلم بمداواة المرضى",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VYWpnR3lMLWpGYTJ0eUJWUDVwU2o3S3J2M3FPZm00MnEzSmg5Zi1FcjlIbHNwVHNMbWM5VEJzamNQXy1SV0sw?oc=5",
           "date": "Thu, 17 Dec 2026 15:57:00 GMT"
-        },
-        {
-          "title": "لدعم الأسر الأولى بالرعاية \"أورمان المنوفية\" تنظم معرض للملابس الجديدة لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxOUFZBR1RXNXhiRlZGQ3hhQXpWS3A3VGJ2S1JjVXVWOXFfZjM4Y2pxTXhwaGVqUy1uQWhZZ00tbzlPRDZEZWNrMG9PXzZlWGdnMkhZV2Vkd2xwSWJVLWVtbDJ5R1NhUnk2eTlIM2RvNFd3T0Q3bUYyWmd5Vnk1MXl2NlVidExCU1VRSk4tZFNKZG0xNFpCc3ZSUEV2eXhvbzFkMUw1dTdnTERoTEZJT1drTERKTkdnMWV0a2U3Z185NUU1MzQ5NVRnbWZIVXdtNTQ3VUR3VjhKN0JubTk1TEdTby0tcUpqeEJPMER0Qm9zTUd5SGJuUm5qWGpQTjNrTGRmamtOc1RwUU5YNUc0X19JaExWdXM5aElBYjFhNUE4WER0TDRKWG9zcWE4Q0o1WHNYbTRvd2piNFRiV2NLWmh2RzB3UzQxWk05TGJJUW1OcHljdnFETEtBdDhoQURXbjVvcklleHNZM0Y1bVpwQlIxU2gySDZjZ0pTa1k2V19NNDI1NlU2R0gxMjE1WDNMb3p0R192cXdPXzVLcFViWWlWOUtxcEx3N1gySFVpbVppdTRRcFE0TDdRVWlzamx0cVh5Uk9iOGxXX0NaeU5rTk1yNm1BYWJoazloVkJuVTJTVk9qUG5Fa1NqRTlmOGVJYjFZczFXV1FfZG9FNDVkR2FaS3FULU5vZFA3NmRKdlczaUV3U2ZvNDNYMHM1VFpPSzFEMUZoekRianNQLV9SMnVMN1hzYmNtbFdoUlJURGVqU1Ywd3lJNk1kSzMxczJaSDE0elRIWHFrOEk1b0gxWnVVYVFISlRUU01qM19pZmxtczdkMTJqM2h5MEt1d2FCT0VVdjBWRHBFbm5iUTRfS3NoWDVINUx1ZDMxeWhlVV9SODVhWUNaVi1yMVB0R05ydWlUQjZqVzRQUElJWEFTdFp6TlBvZWFWV1I1VjdILUVzZy15bkhsSjY3ZkwzVUxPVkM1eE9jUWpzVThHWUlJTENfZ1EweWhTdzJqZGtzVGFlc1VhNHlQRldYYjU3X0NLalpsQ29OdUhSUVgtOG0tN2QyakJlaTZodVRxMm9yUGtJOVJmQnBudDZoTExNYVVreG5adzgyZW9HTUVjOGRvWTRWNHpGdzJZQ0dMb2habmR1eXVFM0FpZnh4cHRQcXlGQ3p5ZnVyYnpJY3VoZUViemNYRWtR?oc=5",
-          "date": "Thu, 17 Dec 2026 15:48:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "8:30 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6674.0,
-          "bid": 6651.0
+          "ask": 6663.0,
+          "bid": 6640.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5840.0,
-          "bid": 5820.0
+          "ask": 5830.0,
+          "bid": 5810.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5006.0,
-          "bid": 4989.0
+          "ask": 4997.0,
+          "bid": 4980.0
         }
       ]
     },
