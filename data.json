@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:01:03+02:00",
+  "generatedAt": "2026-12-17T14:44:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,15 +65,33 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 10° · غيوم متفرقة"
+          "value": "21° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك بالشرقية يحرر 590 محضرًا خلال 2026",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRmNmRlg1WVZOUnBDLVB5Q2hoMnZfbmdDSVJqamstUzl0S25KSjBXZHotVTd5Y045MnZiRFRnbVlaWlFRZ29SSnFrUU5hcHhCSWtSWnln?oc=5",
+          "date": "Thu, 17 Dec 2026 12:20:00 GMT"
+        },
+        {
+          "title": "590 محضرًا وحملات مستمرة.. تحركات رقابية لضبط أسواق الشرقية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdGVfdmJ2Tk95ZDF4R0dadzdHLW5NYlREZ2R5U2pFN0ZsV3AtRWMxX05xMGZSWldHOGNjdGVyclJadVI2dEhDYzhyZzFYckM4ek9R?oc=5",
+          "date": "Thu, 17 Dec 2026 12:12:22 GMT"
+        },
+        {
+          "title": "ضوابط جديدة في السعودية لاستضافة المشاهير داخل المنشآت التجارية",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zS1htQmFhSzFuRGFsbWl0TWZLODk1UlRfTHZ2NTMxeHk1dldJN0gwNVY5elhGWnI4Y0JSMzZManQwbjVZZ2dTeFJpMA?oc=5",
+          "date": "Thu, 17 Dec 2026 12:06:06 GMT"
+        },
         {
           "title": "وزير التموين: استمرار مبادرة خفض الأسعار وتثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
           "src": "موقع الأهرام التعاوني والزراعي",
@@ -91,32 +109,20 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPS1lNd251Q1g4Vm5OQTJRM2pfakl5Q3d6eWdNTkw2a2FsN0U2SU1TRDBweV9IVlRXM3V5OURxSTg2aVVtMnEwZ2hBcW5oRFB1cUZSVUhhU0pJa3NXMTFiV01uOUNQVG01bFAtb0NHbHNDTXphdE1QVl9fRU9HWkV6TWVjUlh3aTBUZ1hsZFhTQUc1ZjdLT0E0WEUzR0dvRmo5NE9yaWVFUkJFM1pldWtSaFlFcVVTaW1yNFJNXzJldFk2XzRxeDdhMWpYSkRsdXpWb09kV0Uyb3VRdGpGQkF5WkxuZEVYQk4xc2FpNHBqUjRXWTZaeXRWZ0hsQTE5TkpjNjBCYzRFckpxUEVzUV9kTjVBeGpoOW9ONU50SjNZb2s2M1poUXotRURtcC1uMUdkZ09TUTFfS2NrVEQ1WThkLWZCc2FPMThzZUg3XzVjNVlNdHBDLTdWNTRVZzZUS2syZEs0ZVpEa245UnJfeXNrLVNRM3plcTdGWXVVaXJGb0J1RHozQ1dqVkQ2QXptUXRja2VWelhCek1Qd1MyRlIzUTBQRDBPbEJBVUtpcTh0cUx6cFVNYU5WRVl2Rm9xV0g0MG1YOHdzYXZUYnpJdDVENjRreHliZ0l4N0tLUDNXVzFHZWZDY1p0X3dfS2NYaDluT096azczQ3BmOXZUTGFSN3BReGtkc3RJWWtWN1pKY05NUElOYXp6bjRsc1RwRG_SAZoEQVVfeXFMUDlTUHBEenNGZmxtSGtkbTVobWpVS0o2RmhHOUZVekdwOFV2QklWOWMzSktxS0w0ZnB1Q3otOWN6TFFHc1RNWjB6T1ZtZThkbk1nOXZnUVR3VklqaGtTQlJqcDlfT1BBa3dZR3dTRDZyY0dETFNLNWNvTDVrMDBGTVEzNnJDR1lreldqZzZlY2NrTEREU21HQkRTdF9vZnhTRkNJNmtoSGZUWUZKTFRZMHZKWG5NVFZqXy0wMTlKWGZLRnIybHRmQUc0bFNHMGRlaTB0ZzQ2ZG11TDhocjg0ZXpoSklOTUc4Y3JZZnpYM0xpQWJDN2xqc09fY1hJNFN6RS1Cc2ZYVHViRU9waWYtQjVlYVpsaWQyYzRZenRnSmQ0MlpTdDNxaFNKTEYxaU43aUJjeGthdEhNOXFLZ3EwbDY4cDYwcVpINHVPMEE1SjVMWl9laTVVN1o2THhYWWFzRGppUUxFcTNNeWFfUU4zTUtLR1lSREZtbEdaRkROVGF1WHJGXzM1TzhQRy1vYTlYV1VXbDF4Ui1sNVQ1b3lVSUl3d3FVeVgzN0pDNUwtd00wQzgwRGswZ0MtbXNFRmVTRTJJTUl0QmwwaUxHQU9JSUxfM3BNU3RRODBWd1BMUnpGMGwwYjBYQzE4VkpRMFF4UGNSdVlxTWlMelV4UUtxQ2d1eWhlUmw0YzFfWnhHNW9JbVdnQU16M1g5dw?oc=5",
           "date": "Wed, 16 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "أول يناير.. إبراهيم السجيني: إطلاق شهادة صديق المستهلك لتحفيز التجار الملتزمين",
-          "src": "جريدة حابي",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPbF9ELXp2aHFibWdUd2swdmp1RjJkMDRoRXdiOERyME8tejNiZldleDRwLThKMFFRMTFkOHVWbFVSVWh2cTdwLWhJT2FSM1gwWGEtYWxfblk3dkNDZUNTQmJWdUp2d3g0VVRIN3RqMTA3Wkx0ZGMzdVlOWEp1RlU3SHJHbjZFVVZOeHBnaEFUY0FjSTZmRlVXNjhUV3ZJQTZmcXNXWnZDb214WUlzc3V0X3NOOC1lWm5uUEFra2o3cGZSQTRwOVlzRXV5LXJrdEdDT08wQmxQZnA3M1RhZlp2RDJXRHNZTUpmbWxwVTZrWGVpblVQU1ZWbF9uTVJRTGxzbnM1WVloaXlvSmRmRDhVSFpqaldDRUFDdGx0QTlmVUtPRVRpMFNlTjhPVWh6ckx3RW1uZXcydTVzSGhOUVJmbnUyNmRNdVFDd0g0eFZqUlVObmM?oc=5",
-          "date": "Wed, 16 Dec 2026 20:00:16 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
-          "date": "Wed, 16 Dec 2026 19:41:53 GMT"
-        },
-        {
-          "title": "أيمن العشري: تكثيف التعاون مع الحكومة لضبط الأسواق وزيادة المعروض السلعي | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNb2dybXJkOE16WG80MkJZM1pJdXNSQ0l6WWg3TmFBb2JVQjQyV1NYUFgweEFQNFBZbm9Oa3Q1MHdGd3JIWTk0akVIY05RQXptVk0zMTdBbTFzZzY0S3N4NUp4MmszRXEwSElwbEJST0RzWkc2b1Npc1FMWmtJUWh3YXdMcXFOTmt4Q0hVU0N1Zlh2amVJempla3M0YTVBQzBjRDR6RVlwaVZ3cHpjZml4U21CTUc1aDFUMFlCbnlUMTJlajRib1prYWpPYUVic0dZTHlBczZJbGdPMjlXZGtnN0QzdTlKY3BqRGtSdnNHQ2FmN201WWt4ZWJtYUtnV2pGSy1xVWVZUlJiYUQ4Q0V2MExsZjFsS0cyemFjMVZmN09fdjIzZ1RvY0EtM1FmU2JPZUstRHRZVmk4MnluN01za0RJTWRzaGN2dkxvYnhCMHc3Q3dfbWRvcTNoS0FzZ2FJUklwQTR0dEtVQ0Y4MXVQdVpCTXdQQ0RXVlpELWxMM1FjMXEtRUs0N3J6bG1XUk8za09RbUlaZnBuTkJPdFdCWTlJbTZ5YjRSVWVRdnZucnR4OThMT19JVEhLSkZPalg0eWw4a1poRG5TVy1hb0pzQ1RLUVAzNE0xREd5N3NGZ1pWVkN4U1hoaHJyelRsSmRZQUpETjJBbkw3LWpkTFNPQTR1c2R4blNyTWxnVU5SdGVGbFgzeFJ6LW1tbjFlNWhUZ0ZPakJORDRtTWZEOVRmRERXM0Y4azYwcW1jTDYyS2dYRlgwdmY5ZmtwODRveE1Hd2pnakZmN3dOcjhzVmJRbklKNXRoRzlDN2M2YWtsemFRbWY0dElOU1ZYZjFnZ0JUUHFuS1owN2VWZDlMNjlSR29WVjZ3U3lI?oc=5",
-          "date": "Wed, 16 Dec 2026 19:40:54 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز الشراكة الأكاديمية والبحثية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOYy1VSy1WUDUxR1FQZzhYLVB1cmg1QkdScmExUGFvV3JZcExZSUNSZjZ4dFRjbDJpMUVvcldzaHJTNzU3eEJINnRpdTF4cUE1T0pzZklhYlBEa1g0MzlOUHBTb2FJOVBHX1BPNkd3RjF5MU82RzFsRVp6S0tfZU5uSnlKUkdNVkdTZV84RFNXMGowZkIyb0NCY29HVk9COWZWdENTeklhUUNaNzNPTkxIVWhIbDN1MzRiSURXRzhCRXJ1ZnRlX3JkM0hOSGdYSUhwT0g2M2VtdlQ1Qk8xZXZSMjJjaGt3NW0wRENTYm5UUEJZeDFNaWJvUlhia1k0WTlzUzZFRWpYQUdsbjc0NmE2cG1JSy1EcnBob2RXWnNrTW8wRUl2Umo1X2dqVUk1Y2Q0ajY1ekpkNzBrSkNqS2xTQ0t3QXhlQlZvd0t1UnlMUXJ1T3p1cENmVUl3bjB1N0lGeWU5WG1ERmQyMzI0Umc?oc=5",
+          "date": "Thu, 17 Dec 2026 11:50:33 GMT"
+        },
         {
           "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس لمتابعة انتظام الدراسة",
           "src": "Masrawy",
@@ -128,12 +134,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQUW1BYUFLTDNIM3NnY0FFNEM0bC03ZXlmNm9kX3VJVG0ydUZKcDVJX1FDbXUyUjhDd0VVNnB5dl9JTmZEQlpFLTdfbU5RRllLZk5oeWRPNTMzbTJBN2lzU0EwQUxINlNlSmJIMllFOVhwaTZadWNGdmlUUFVIUWJxQkJ2VTZSUERQWExlOTk4VHBjaUJ2SXZBcUpoQi1HMkNmUFpiVWtXSEJFWWVmSnBDeTg3VFducVc4cWpSZEs1Tzg1RmpjR1BtWm9fM0c3SzFuYjE2amhXODFlZ0tCZTZhd1VTYUp2NHl5ZXlEQUhoTV9xbE0tb2NBd1g2XzNCRXdJRVFWTEsxMl9uR2dMV0hOOGZXaE0zNlFSSUVidFFRRkpPeHFKcXczdmhRZGdWNUZhb1hhWW9vV3JiM0NUQmRBam9wVjFYX0Z0ZTdaR0xrVDQ4RGt6cjR5SC1LYzRuV1IzZjcydjY0VnhCODBGazRXQVQ5Nm9WZlBQS1JTRTRtU1BrMUgzbE1jMmlIczdRSlM1VlFJcE1uRVhCRjJHc2lSVnByaTNnQ3JnVFdDTE1URjFWNWQ0SDNoZDBqVzJLVUJoUm1JeGMzOXl6QmdWRVVGeGhqR1NmZHBRYURaenBaZ0pIbkY0dDU2Nk9JVWYzellMTERlR190d2cxWHNZS3h1eU9Nc19EMGVGTzdabXVoSWZvV1NXdmZrbW1jWjU3MjJ1Xy1WM0ZqTTBXVU9CNkhNSnN5TG9SaFFDNnJMXzdfZm9hc1VXWVZ5NE5nVzlJbmw2M1czemlielVibDZGd19rZzZCUGxrWFhKUUVXX1J5MGxVajhTSFkza3hIaTIzSHI2d21CUGpNM0F6aUZoT3drem9hQTAwUG8?oc=5",
           "date": "Thu, 17 Dec 2026 09:19:42 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1M3gzSHBXR1h1VHFhbHRwV2V4UkZWOW9QMmxzNjNJVTlsTlpBTVFGQWZ5SGpzdXl2eUZ5WERMVFRFbWp0RjFtTGJnSHg1WEZRWDIw?oc=5",
-          "date": "Thu, 17 Dec 2026 08:51:06 GMT"
         },
         {
           "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
@@ -158,9 +158,27 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تحصد المركزين الأول والثاني في مسابقة «فني مبتكر» للتعليم الفني العام",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWjg3MFM4QVhqSVZBbHVhaW91SzZrSHlfYkVTV1RJTWNsZHZ6MjhySlkwRm94ZnBFZzFJek05U0NFaXZPdG5UMTY4OVJYZ3RRa0U2Zm53NW1GdHJuUU5iLVZwQmw0UzdCaW0tRXFVaC10bEdPUUwxc2hmZXYzVjhpaXA3VlNfQThoWGVHbVZqeWZ1MkVPZll1WGhmN3VpZ183Q19EZWF6MjAtQW5GQmtXaXh5c2N4YUppd1NCNkFFZmlYZTd5XzByRU8tZ3dmcENkTFRxV01PT0d1cGRNSGxlWnpQRE9OTmZJbEhvMlBZMU5BS2xRU21zYnp0NWI4LUhaRlU4SWNOU1FBNENNV2FGcDVJZ2Fzc1NIOWJtX3E1UHcwdkVmZ0JOWTEtRU5FY1EtSUFXeFNDTnRadEoxZzBub0NzZHBfS01meXJKemVLbzRwM1JkVkk3OTdLRFpXeXRSdFpvS2otWF9aVWw4UVh5UTNhNGVmMVlTTDgzcDkyVHNWUzAwMVZWSUhSc2Zadw?oc=5",
+          "date": "Thu, 17 Dec 2026 12:35:01 GMT"
+        },
+        {
+          "title": "«أورمان المنوفية» تنظم معرضًا للملابس الجديدة لدعم 150 أسرة أولى بالرعاية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPX0RuMEs1YkdZSE1xM05ySkJzNEgxZ3JLRzZOZDJ3QWtKU090QnQ4b21SQ2hRWXcxMjZjbXNQLTlKc1c5bVByQkMwV04wSllwOUNzaVllMWstWXJIRGVoczNXLXYzc3JPZUl0QzgxaVMybWU2NVFpbTJoSTJ4WW5sTTBvVjJ3SUxmZDh6NkpKWjh0WjRxM0stSnhKVE1OWXhfV2dXLVJmWXQ2V0g1bVdDbG9OYTR5VXJnNmtuWFYwN04yQXJJdnFPaE9KeFVISEhjcGg3QTVXXzBRd1B4RVlpaWdoanZMcHVQeVhsdkI5Wk05QUg3UC1MM0tneHF1bFh4VnBIbFd6VS1TVnRzZWFVNDFIc0lsSU84RWtQOElBTlp0REw1WmM4S2lpNkR0bTZlelpLTzlMTGtLbnFudTc0UGQtTVFETEMzOU1xVU40Q1NHVFdiUTlON0Q5S3dBaUh1ZDV2U3F0X29YRFdhTVo5REJnX3hmNVpaMW1Ka2RUMDdrZEllYktmRHpkdGlvMlRwOEZOZ005X3J0YWNkMXVQVmR0S2dhMHVRUTZ5WUZqYlBad01idE5PcUM0MTFxSzhHNDRRd0xyUjhPd1hmYkhDQTVnOTMxYm5IRUZYVEJ3a3pDSXFFOEN1RGQtZFlIdHE0Y1pHU2wyR2poQzZ4VWNiVVQtbGFvYUNBamRJ0gGGBEFVX3lxTE50ZGtDREJsLWJxWFBEakNhU2NVLTFfRF8yQUF3QnZpYUk3YXo1YUE2alNkbXdycU1sR0p2TlpvLUczdTZRZDBvbWc3Sy1tdEdKSEpFbkxDaE1xNVMtUlRGWnNIN3ozX25aWGNxZ2F3bmt5ekhwaU5sV2NrbDV4bldVZmZBODUxQ29RR01fR1pxcHRCRzJmbWxjRXc5Y1lqbXZMRTJZUHpoWURKUmdsSG1HaTdNU2JBRFkwLXJ5djdYdkt4TW1BLW45bklNcEgweUQ5UGpxanktSm9oUkduc2EtSjFpV1hZWEw1RGkyb2REUWJFRUhsRk15RDNVdVJkWndPUF9aQ2FRTEhsa1FUUFRUTER6QzlvT0hRaUtRQmt6MGExcHdMYi1nd191NHJ1R2VUa1lCZ0dja2dROWdNUEpJSmRvVVp2b3dnUjh3YXhWQ2wzRFdHUmoyS2hXNTBXTGhva19IYXpYWV9vOGY1bG4yMXVRcFd6Z3VJdnc5ZWpCTDZsNXI1c0NrQUxhY0VkYmdZSVhiR2NQZk1PcjFYcTZJZVl3YkJoVjdZVmFXdVdmMHRDVWswaGdaTE9XdXN4MUh3dllRc0hqUWdhNDUyVm9OalVIak1uUTY5N2k4anNqYkx1c2psVzgxNHJpTk83SUpFbm1DS3lZY1NtTmFkc3JuanpXQWpn?oc=5",
+          "date": "Thu, 17 Dec 2026 12:34:00 GMT"
+        },
+        {
+          "title": "القاصد: دعم الأنشطة الطلابية واكتشاف المواهب على رأس أولويات جامعة المنوفية",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83T3JfSGRDWnloRXlheEV1akRkemhkZ0dNNTE3bjZGVjVHZ0gxLXZYaU1wYjJReUU3MmwtNWZwdGhVUUU1N2VFTS1fNEk?oc=5",
+          "date": "Thu, 17 Dec 2026 12:13:00 GMT"
+        },
         {
           "title": "إصابة 5 أشخاص في انقلاب سيارة بـ المنوفية",
           "src": "صدى البلد",
@@ -178,30 +196,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQjItQWJhNHZlakh2Mnl0eHNDSFBaQVIwTXozVC1kT1Z3bERORk5yeWZNaC1ES19lcDVObTZiR2NMNlVXc3k1bEpKbU03MndhaWV4OWVZUXlGeDB4NGJZemhMc3FLSEV6RGdLdXVITUZUWDMtZFRXNlBVX0RxLXMtaWthSlJzNzh4SDU4SUJOV3QzbVpsSkdSRlIwbTlnYjlHdW12TFdWb3I4bk9BcXc3WVZEWXl2Z09URk0xYWhaTk5ySUptYloybmRrLVRYQTdrVENCTFY1dW9TZng4SURIRDJQSlpYOFVPblpMejAwdHNRLWlpd3VkQWRqZGw2UjNBcUNVb0xPY0RvMEpsRlE?oc=5",
           "date": "Thu, 17 Dec 2026 10:18:45 GMT"
-        },
-        {
-          "title": "أسعار الخضروات والفاكهة اليوم الخميس 17-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQOUVQczhsVXJ0ZlpMV3RWd05hNzNOT29JSUo3VGJzbTZkYTlUVXRqMnZiYXJzY1RHbG9HNGdYS1Njb2o2TjRRY0JRNjltS2I1b2EzOG9xTkkxLVVSbmZWMGljOVEwak5wMXNiaHVKY3VXMl9RY1hnajk1Vnp4OWtOcWVxenFoZnoyYVkydnZjcFhBTkNJVm9iVVR5aFVKYVp5VndMNmNDRDFWTG5hUGd1T3oxMzJKSDlJNEtSYkwydVY0R1NwLVJGX1N3UmplNFQ5dkFIZjZiZUN2VUlaaUFRQWhjVW1zazktcWk0ZzdlLU1sZTJ6LTZQNzcxMjFFSEN4dk1QOEE5YlFZUXVZbEtJYm11UVpWUGtYQXl2dWtvRUdzQ1VsM3dfa2dBVl8wcGtwczF3eWFQR281c3o5ZWhyanI5MGZpekd0M0gxeWY5QzVJRWNOek1UdTVvZ1FTajNrdDhOZldlMTBvSlZLWmpUZE55cXpzV0hHdGlrOWtpRTBKOVZjcnVXamdMNENldVFRY1JHYUZyS0FyN1JieHpWaG40MTVMcldZUjJwNldlSkxCZWw1MGdSZHVkQ2ExRXRHcXfSAbwDQVVfeXFMUE1DRFp5Vy1DVGVqbTh4X0xiZHJvTTRxT0VORjlwRXNDdFJRWjdGeXJNcmNyZndTYzdnak1FbjJUVmtHdEFFNjhBZkt3UUZzQ09ZbUtXWUZlbng1V0tzWkhtS0YzdjBFSVlsUS01VERNY2hpTE1Ma1UyVkFtV1pnV1F2ZGVxZEI2WGozYkxLcTM2aE01U2VPaWJ2MzhNb2Z3VE4zeW9VYmdocU5rR1phb1U4aUtpZzBLbmtXU202ZEZOOUJFQXFsRUhjcENhYmYwLUV5YzRoM20zdzBqdExNNklfYkR1NTFTQmF1dng3ekRpVzZqRVd4ZnNZcWEwY1lTS1FPRFY1bXZQYjBXUWVVWm4xeEZrR1cwU3NjeUpveGVoRDFVaDVKakIwMFV2WW5nNFg0b3FFVm5NcjlOVjNTWTNjY001VXY1U253TktYdTZuWUQyMk5ua25ocm5jUXItcWIxeGVVYXpVSVpEMnBKME1LNzZDdS04emc5WE5TZ0IyaUhxdlNaVjVpcm9Db0E4RTFRbHhENURhRkRzQ1I5a1N4bnFfMG15VkVlbU1WZWpiRmp0a1lGMXFkSHgw?oc=5",
-          "date": "Thu, 17 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الخميس 17 -12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNY0FGV0EwN3JXVjhndk5GWWwxejRyM1MzSXRBWHRxWnFLci1jaXE2cG1MMWhtSHdjc1lYZUZlbzdsX0VYN0xKQ3NXY2xGbkRfOElfZ3RzVzBnUkZqOFRORFFLVmYtU0FjQkUwR0FnNXZXZVFlZ2JxdE1pRExCY2NDckVsVTFGZjh3MmJYdmFrYlBoX3Joc2ZPMEMwck5aZU5rOERoN2lPSEU5dVdpMkpBNHdaaHVNUFd1aVk5YUdKWm9jZmNVQXVqN2txd2xYTXhiR2J6UmhlX2syQzNGWFhyejRFVmFlYzlQMHNtSnpHcEpVRVRqMlFKY1VZVE1XM0toWkRFU2hyREMzR0VHNTVPMUxHX1lMMnp6TDFjYkx4bW43TjJwamRmVkdQUUdoczNVTVR1WDJPajFDeTBCcnJQRHdPdDdXZG9jNktXU0l2bGtIa09ncm02ZDhSWU9UaDBXMTZ6WDB6TkxSdmJEX1g2amdFRGs2UXg1MlNKV19say1qSUppZDlkLUF2dk9Bc0NYbTFVT0pQeHliYkIyOWtWYzdlQzUwc0dJNHfSAaQDQVVfeXFMTmxlQUNsaWVfZVV6YzBlYmxaUVVQaHI1aEtXN09YaGl0NmpRRUZyRWZydWtyUFlwUF9jME1teWhWdHB0M0RaMWJySnROaTlaQjFsR051NnhieGFWOUpaWG5HTnhHbzZQMUtWS1U2MWs0M1FWUXAtQWN0cklYaGN6N05OV25zWWxGdUNlOGZsVkZPVW1jdnZwUkZXRHJESXQ1dDFVLWdja1F2RHAwS3BhNWNOYU1QeUM4REhaNEppNVlpLXJkeW5laWR3ZTdsNWRHLTE5SGFfN1NJdTNfSWF0QVhHcmdDa0RyV2lNSlp5N2M5TjdhRC1nS18zR2hCYTY5N21hbjhLRnNveXNmUmpjOTdDeU9ZTzk5NnJrX0JMTFluWW9nLVY2YjREX1VQSUFQNnZIZzU0dzlLckJLWXRGVkNLTmhnbjlpY2hoaTI5eUFEakJESGx3dzZJWXZ6TXhLcmRmWDdMdzU1XzJrdnoxQjZGR1d4S25fNUhMeTA2QmlpQm42RVdRTUMyOGlkMGJsNDlWNGVkRlp2dXV1OE5ybmZZV1dF?oc=5",
-          "date": "Thu, 17 Dec 2026 07:09:00 GMT"
-        },
-        {
-          "title": "قطع المياه عن 12 قرية بالمنوفية اليوم الخميس لمدة 4 ساعات للصيانة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CNVhsRGpFWVI5bDdITEhDOWhQREttY0RJaVFXWlV4dHNlT3B1UlBXOFc5a3BWamV2LUZLMWE0RnhoUWpsTEdBRldVUV9kVVhnQ0hhSnJ1NVFmLUNR?oc=5",
-          "date": "Thu, 17 Dec 2026 02:19:20 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "1:30 م",
+      "updated": "2:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
