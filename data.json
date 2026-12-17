@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:01:12+02:00",
+  "generatedAt": "2026-12-17T09:54:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -24,6 +24,12 @@
           "comp": "كأس ملك إسبانيا"
         },
         {
+          "t": "20:00",
+          "home": "قادش",
+          "away": "سبورتنج خيخون",
+          "comp": "كأس ملك إسبانيا"
+        },
+        {
           "t": "22:00",
           "home": "فليتوود تاون",
           "away": "إيفرتون",
@@ -40,24 +46,18 @@
           "home": "غرناطة",
           "away": "أتليتك بلباو",
           "comp": "كأس ملك إسبانيا"
-        },
-        {
-          "t": "22:00",
-          "home": "قادش",
-          "away": "سبورتنج خيخون",
-          "comp": "كأس ملك إسبانيا"
         }
       ]
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "09:00",
+      "updated": "09:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي تقريبًا"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "09:01",
+      "updated": "09:54",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "09:01",
+      "updated": "09:55",
       "source": "Google News",
       "items": [
         {
@@ -129,12 +129,6 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
           "date": "Wed, 16 Dec 2026 22:10:08 GMT"
-        },
-        {
-          "title": "68 مدرسة تكنولوجيا تطبيقية جديدة في مصر",
-          "src": "صحيفة الخليج",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPcUpMWGhBUm1CZGt6S2lDNXEwcE5QRlVQSkU3QkYydEtnVlpfTDBjQm1GMnlHblRHbnpIdFB5ekI2RzZBQWZvZlkzYUJnTDdvWndoTkotVmljYmhtc0R6UW5lLVNEbWtQWlMwTF83UmkzY1l3czBzbVhaTUdlU3FETUJ1QVFhZ1VvVmkxZHF3TzBDUWV0c251dXJEYmkydi1pQXV4YlM5dUF6RGZpRHgyRFp4MkhxVjhzX2tCbnZ6dWdQY0NXOTh0d2RkeUV4cHZYV2ZMbGhBdXNxR0RkQUNKTkh1ZGkybUhOY1NGQllSNEpySHA1UG5lNEkzUDVNMnBTcUZ6ZWF6QVd4RVdBbmdZWEEzT0UzdWQwSUM1V0twYmdQdWh5aVpRM2J4RkhXOVF1Q180ZlVubTJjLUltTE5BbllrOHlDQi0wYUxxaDFMLWFidWRyZEtkMGRTTkxBSEJEdDFJQUxxWFplNFYzVmNCMU43bXU5WFJvd0ZVZlhKRkZScTBEYndhVnBTR002NGZqWGxRV3ZMOUFuQUhRV3JGN21nMTNBV3MtV3c?oc=5",
-          "date": "Wed, 16 Dec 2026 22:06:27 GMT"
         },
         {
           "title": "التعليم من أسفل إلى أعلى!",
@@ -153,14 +147,26 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOVnZDRzlGWWkxYnpuc2lQY3ZPZFg0eEJYYWQxdkVXdWZ5NDZWZGUwWjFONzNvd0I5c0Zaa0xiOW1rSVlyNzVzU3J5NkhVR2paNHhhdFdTeGV3blJYTnNaN2dnRVFYdWJxN2N4bEhfamNBVWtjQ0w0Z2lMNkFCOEh5bGN4VEhMY1hldzhTSG83UFpXNmh1TUlaQ3dHSm0zNUNjZjItU2loSFBUM2t6aENhbllUUDZ6Y1A5V1VKcVFIbE5hZWc3SkJjSGhpRS1qRTgxYWNDTmQ2a2Rrdnp4Y3RwdTRVNENWZUwyOWNKUU5uSG5NQm1HcnVWX3BwQ2tZeUwydGFLMldaN0MxdDltQWw2c0gzX2xNR0o5WkhRRy1RZXRFYzhfVW1QSnVoeDZrMnNZcHo5ckM0Q3o2RTlkQkFsUXRkcm52RFMzNUszU1NtRktDZkl3cDRQSzFVa0FXem1IVk9fQXVXcUxDNEw0c281VmQxZDJaUHg5Ni1DY1NIYllfSkxlYkIxbncxRkh4N0xUZWdnSllIejhIeUdNNVVMX1dRWlR1ZGZwLWZWMUZFUU54LWQ0dkppTk13eENkb3hXSU5XOER2UlJNazlscTdLVlBxdDNJckJsV0pHLU84cXpVRzZxUkdhNkItRjlacGRMRVRRbU9acjZFcjQxQXBYNnMzd3kwaF93YTNDSS1lSzZIX2VrZi02MHZjRnRPOVl1ZWtDRndRNGduLTFwSFM0bUlBWjMwazlfMWVTQ2hKc1Jua3FTdG9Wd1VjYkhEbURYN05XRTJpNXJfQ0NuQWVIQ01jWFhoWmV2aHhGMjVIdnNSTXdIcDhSaUVmWlhVWG12aDRPenF4cGFEaG5nQkZBZWJVQUtRV2pmc1ZTcFdjYmwyUmsybVNQNTR0MjItbE9zSHJfTVlJTm5GYTJ4WkNZQVVXQmt2YnhJV3RlODNYbzVOQnFnc2RJYtIB3gVBVV95cUxQa0NwNGFGcWFtSkRfVzVBaVpzdnBjWjNaTjF6QzFQckF4UG00c0dONllpY3RaRGFSY05vRWtRY2tYS1QzOFlETHF4OGNUVm1obzNuUkRYUmtCUGstSjRlcTM3TDJZOFFuMDlsUks4U1p3UHItTGlrV0d5VlQ2QVIteGJyY2wwUnN5VmZJeExCTkN6S1lVdDFXZkY1OTZhZXR3UDNlWXFaNDIybzJZLWNwVHE1VWx4NjEwZ0w4Y2hOdzdKOHFnZk9LNkhCMXk1WXRHdk9qZnM4aVpLaGx4c2xnMkxlSmEyR2prWGxBOTJrbmRCaGtnWHVEcTRjdW50cGszRzJfRGw3bkhWYnRvR250OGlqaUNRNEt2TzRGR0VMc2lPY2FYRThmMVdpSl9Zc2RQVk52dHRrNXQ1b1NsTDYwd21vN1E5aTk3ZkFEeXdGSXVLWjg1dzNHTlUzQnlYcmFTTUVPRnlQazBvcjF4a3BqYVJpMkljZW1YRkdvcU9nclVXTTluMWdscXVPdUtGQVg2QmFDNWhHZXZqelBzRDdjdXhfYW9TMFdKdFNLc0dpNVFHVUpBLTVFeW4zMnJqT3MtczJ2R0l3QzFtWjVvRlhsWFF5X0lLTGJXVVp4WHRFS29LTTczNHQ5OTl3M0tXUWR0VWpNSVF2eWhqcHBlckQ4bDAtRXNGTElzT19zMzJTdUd0Y3dIeDhoTTIxWGFYMXlEdXhLRUx2WWNMZ183cllHcXFMY3BYRFl0eXMzRXpLZDl6MHp5QVJWWGFha1MzNzZfTFprT2M3VEpyS1RVck5RLVRHbXljcEpPMzdaYmJZd1ZOdVRQdnNIczM0NTU3czFvM2ZBODNkaHdiZW5oTUtZS2ZBNkJUdWxHQVN4cHd2V2JDWnJseWcwUWJIYVo1RlFzQ2l1dVBGN2FzekZqQnNhd3hVNmdRYU5kSGpCcXNycmQwYmtUbzR3bFNia0dsUQ?oc=5",
           "date": "Wed, 16 Dec 2026 20:41:14 GMT"
+        },
+        {
+          "title": "وزير التعليم: نتطلع لتعزيز التعاون مع اليابان في مدارس التكنولوجيا التطبيقية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNREd6djhHLVF5NUxGS0F1Z0lYZHNta3YxY1M1SkVCOEVwSmdST1N5LTZaYm9uMTNGRzh4T283S0JoZVVDMmEtenBOOGY4M0JMTXo1MDI5eGFaNkNuUXVKOVJQRWZqaWJaM3VRSFN1dl82RU5wNmt4OVJ4NFl6VlIzTVhYcHY2YkJ5VFMwVXZ3Y1NibGlTQnJTMTdGbUg0cVdhOS15NDFTdkdrVmtYZmZSbUVRLS0zSEJrcm90N0FSV1l6ejNLRTN6cjhzLXYxSld0WV9iY2lUMVZNZW53Z01SZGFCalgwei1la254U0J2RGxyVFk4dFdZQ0dLbzNnZ3ByS045QkxYQVBHMy01MUwyd2JybmJqMlVyck9OVU4wS1ZKNzJ3M25uUlpuRExEcTRvbVNfcXVjUkFEakdFV3M5ZXVsLWwwTWctTHl0NEpHTmxxSmgtVTFHdmd6RE92eWJvRmpXZkV6VEVOdDU2bjNBVUFOdlVqRFVOTTk0bk9ab2Z2aGRSUTQ4QnJXVlR4cVQyazk2WnF6d2hWNFFsck5yZVN4eC1RM3k0MWlKbXpkcUFCRnpMTUtxT1RJQ293cmJ5LWF4aVFMcjZvTnF5anNQRlJxc2RrdEU3M2lTd1lUTDZ6VGlkLWI0TFNPaVNQQ3BGUWJYb0lRVlktZEFfd0VBTEotQW5KeTJ6REllYkxOU0FhY0VDRUUtOU1jOWdxOHRQZVE2VjJDZ3JrZjI5cGl6OXB4MFBVelVxNlZIZXowaWNGMjdVZDJ6U0tTNFZCVFZVaG1heVl2dW9UZnRkWWhWeXFrUGE?oc=5",
+          "date": "Wed, 16 Dec 2026 19:19:43 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "09:01",
+      "updated": "09:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الخميس 17 -12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNY0FGV0EwN3JXVjhndk5GWWwxejRyM1MzSXRBWHRxWnFLci1jaXE2cG1MMWhtSHdjc1lYZUZlbzdsX0VYN0xKQ3NXY2xGbkRfOElfZ3RzVzBnUkZqOFRORFFLVmYtU0FjQkUwR0FnNXZXZVFlZ2JxdE1pRExCY2NDckVsVTFGZjh3MmJYdmFrYlBoX3Joc2ZPMEMwck5aZU5rOERoN2lPSEU5dVdpMkpBNHdaaHVNUFd1aVk5YUdKWm9jZmNVQXVqN2txd2xYTXhiR2J6UmhlX2syQzNGWFhyejRFVmFlYzlQMHNtSnpHcEpVRVRqMlFKY1VZVE1XM0toWkRFU2hyREMzR0VHNTVPMUxHX1lMMnp6TDFjYkx4bW43TjJwamRmVkdQUUdoczNVTVR1WDJPajFDeTBCcnJQRHdPdDdXZG9jNktXU0l2bGtIa09ncm02ZDhSWU9UaDBXMTZ6WDB6TkxSdmJEX1g2amdFRGs2UXg1MlNKV19say1qSUppZDlkLUF2dk9Bc0NYbTFVT0pQeHliYkIyOWtWYzdlQzUwc0dJNHc?oc=5",
+          "date": "Thu, 17 Dec 2026 07:09:00 GMT"
+        },
         {
           "title": "قطع المياه عن 12 قرية بالمنوفية اليوم الخميس لمدة 4 ساعات للصيانة",
           "src": "الوطن",
@@ -172,12 +178,6 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
           "date": "Thu, 17 Dec 2026 02:04:00 GMT"
-        },
-        {
-          "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTBCMjI1c2I4clNDMXcxOF9pZXphcmtqNThTLXgyWVdaMVZmUEdzMDVkbnpIOUp2SVVYX0U3dDlUTTVDd2FMUnBhY3NGNWxOclhz?oc=5",
-          "date": "Thu, 17 Dec 2026 00:44:27 GMT"
         },
         {
           "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
@@ -201,7 +201,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "8:45 ص",
+      "updated": "9:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
