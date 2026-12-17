@@ -1,57 +1,51 @@
 {
-  "generatedAt": "2026-12-17T23:33:57+02:00",
+  "generatedAt": "2026-12-18T00:01:08+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "FilGoal",
       "items": [
         {
-          "t": "16:45",
-          "home": "الرياض",
-          "away": "الاتحاد",
+          "t": "15:00",
+          "home": "الخليج",
+          "away": "الدرعية",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
-          "t": "18:00",
-          "home": "الهلال",
-          "away": "أبها",
+          "t": "19:30",
+          "home": "التعاون",
+          "away": "الفيصلي",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
-          "t": "20:00",
-          "home": "أندورا",
-          "away": "تنيريفي",
-          "comp": "كأس ملك إسبانيا"
+          "t": "19:30",
+          "home": "فروزينوني",
+          "away": "لاتسيو",
+          "comp": "الدوري الإيطالي"
         },
         {
-          "t": "20:00",
-          "home": "قادش",
-          "away": "سبورتنج خيخون",
-          "comp": "كأس ملك إسبانيا"
+          "t": "21:30",
+          "home": "بايرن ميونيخ",
+          "away": "فيردر بريمن",
+          "comp": "الدوري الألماني"
         },
         {
-          "t": "22:00",
-          "home": "فليتوود تاون",
-          "away": "إيفرتون",
-          "comp": "كأس الرابطة الإنجليزية"
-        },
-        {
-          "t": "22:00",
-          "home": "ريال أفيلا",
-          "away": "ريال مدريد",
-          "comp": "كأس ملك إسبانيا"
+          "t": "21:45",
+          "home": "ليتشي",
+          "away": "إنتر",
+          "comp": "الدوري الإيطالي"
         },
         {
           "t": "22:00",
-          "home": "غرناطة",
-          "away": "أتليتك بلباو",
-          "comp": "كأس ملك إسبانيا"
+          "home": "وست بروميتش ألبيون",
+          "away": "شيفيلد يونايتد",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-17",
-      "updated": "23:30",
+      "asOf": "2026-12-18",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -61,17 +55,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 8°"
+          "value": "21° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 10° · غيوم متفرقة"
+          "value": "21° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "23:34",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
         {
@@ -114,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "23:34",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "متحدث التعليم: اهتمام ياباني بتجربة مدارس التكنولوجيا التطبيقية في مصر",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QWx4TC1Wb0hRRTl2eEliV091RlUzam82bEM1Qngya2lxbXR6Y2dQMDc2QmJPbDlRcUxnOEZ6YlF0SWhfTy1z?oc=5",
+          "date": "Thu, 17 Dec 2026 21:33:00 GMT"
+        },
         {
           "title": "آبي توشيكو تزور مصر مجددًا.. متحدث التعليم يكشف التفاصيل",
           "src": "المصري اليوم",
@@ -142,25 +142,31 @@
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         },
         {
-          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
-          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
+          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "23:34",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد أسبوع من رحيل رفيقة دربه.. وفاة مسن بالمنوفية حزناً على زوجته",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1scnYzeVgxVGdnTEZrUHY2dnhmX3dmN05aMUJZU29HbDd0REwxUVE5eVg0Nm5EYzZXdjA5dGVHYUR6OFl3SkJv?oc=5",
+          "date": "Thu, 17 Dec 2026 21:30:00 GMT"
+        },
+        {
+          "title": "حزنًا عليها.. وفاة مسن بعد أيام من رحيل زوجته في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81Q2hQemo1SDN4dWQ3cVljUF8tbVBtQ3NEZ3kzUDdoZGhCcmlRLUhIVHlWYzd5RXVLUzNzQ1l4MjBIUDFsTWc?oc=5",
+          "date": "Thu, 17 Dec 2026 21:11:19 GMT"
+        },
         {
           "title": "مياه المنوفية تواصل إعداد خطتها الاستراتيجية لتحديد أولويات التطوير المؤسسي",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -180,44 +186,32 @@
           "date": "Thu, 17 Dec 2026 18:59:13 GMT"
         },
         {
-          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fblBpSlRpczYtVWRITlQ4dlR2ejVxRndWZFl6eXV0MEdjcEt1eFdrTnM5WkJYZDY3cXdxck9Nc1lWRFFNV2F1c2t6bmE?oc=5",
-          "date": "Thu, 17 Dec 2026 16:51:47 GMT"
-        },
-        {
-          "title": "الداخلية تكشف ملابسات فيديو مطاردة سيارة محملة بالدقيق المدعم في المنوفية",
+          "title": "مطاردة مثيرة في المنوفية تكشف شبكة الاتجار بالدقيق المدعم.. وضبط 5 متهمين",
           "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQThzNEt6QjMxaWNBZ2hDMnlVQjRPc3l1aTFfRUJndU83TTU0Zmt6eTljZzJ6RGVKVWVkd2NmSzVBLVlTNE44Zi1Zb2FpMnU0ck5Z?oc=5",
-          "date": "Thu, 17 Dec 2026 16:45:29 GMT"
-        },
-        {
-          "title": "\"بدعي ربنا يشفيني\"، محمد طفل المنوفية يتمسك بالأمل ويحلم بمداواة المرضى",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VYWpnR3lMLWpGYTJ0eUJWUDVwU2o3S3J2M3FPZm00MnEzSmg5Zi1FcjlIbHNwVHNMbWM5VEJzamNQXy1SV0sw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:57:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
+          "date": "Thu, 17 Dec 2026 17:23:23 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "11:15 م",
+      "updated": "11:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6657.0,
-          "bid": 6634.0
+          "ask": 6651.0,
+          "bid": 6628.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5825.0,
-          "bid": 5805.0
+          "ask": 5820.0,
+          "bid": 5800.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4993.0,
-          "bid": 4976.0
+          "ask": 4989.0,
+          "bid": 4972.0
         }
       ]
     },
