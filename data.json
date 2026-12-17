@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:01:14+02:00",
+  "generatedAt": "2026-12-17T23:33:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,20 +65,20 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 10° · غايم"
+          "value": "21° / 10° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "23:01",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
         {
           "title": "لجنة في «الوطني» تعتمد تقرير موضوع حماية المستهلك",
           "src": "صحيفة الخليج",
           "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQYnhtdU5mQWQ1amdnYThiYXpBXzNYLUtabWdBTk9zWTNyamxrVkxyNjFvNjdfbTlpeFRyeGFaV3I2ZFJkRktjcHRJRGdBR0xtZzUwOFJXVWlkVmJMRGVBLWxEOEVZTC04ci1LYWlIRTZva3lWaDRXalpQNlBCY0FnTHNGV3ljcU1vQkdIdlJnZFZNWFFNU0FWc0NhX055TEVQS0FkRmRTU2xlYUFWMV94TW5pMGZXalB0XzI3d19nX0JBR2psbGxzdV96dUROU3hvS0dzUWVGWGJsX2xpakVBSGZmd2xqUHQ1Rzdwb1ljQzQzV3lJV1MtVGkyVW9kQUFhS1JFTUhwc3VkZ0J0dGJlY0V2a3BZOVUyV3BKZlh5ZnV2Y0I1RDZsQmRVUUpRUmpZN0t6clIwQTV5MVpiV1RHVGhqNkRyRlduSkdabVBSZTRpNm9EbURleDBZVVFVXzd0R05LMWdOaktlUDBQTlRpMDNFcld6eEFyVmFkcEw2SU1zX3hqRzgyLVUtTUpsNms3ZlpTYU5EdlVwMW1lZVh2aVF3UTNERUhXN015S2ljMlNVUlZFanpZWUVxU19ld1gtR1ZoRDRxOUwzNFZQZ1Y4WTJUTzBkbFBUbmd0bHlfd1JPVEdWS0xhUl92VmhaWkY5ak9yUjh3NkVhRGpleUxTLThsdFo5eVBoWFNwckkzWkhSTVNzdFFMOHUtdWJweHZtYldUZ2RlR2FQZw?oc=5",
-          "date": "Thu, 17 Dec 2026 20:46:27 GMT"
+          "date": "Thu, 17 Dec 2026 20:42:48 GMT"
         },
         {
           "title": "لجنة بـ” الوطني الاتحادي” تعتمد تقرير موضوع حماية المستهلك",
@@ -114,9 +114,21 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "23:01",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
+        {
+          "title": "آبي توشيكو تزور مصر مجددًا.. متحدث التعليم يكشف التفاصيل",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
+          "date": "Thu, 17 Dec 2026 21:29:00 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Thu, 17 Dec 2026 18:16:47 GMT"
+        },
         {
           "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس",
           "src": "اخبارك نت",
@@ -130,36 +142,23 @@
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         },
         {
-          "title": "التعليم العالي: الجامعات المصرية تؤدي دورا محوريا في صون اللغة العربية وتعزيز حضورها",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQUW1BYUFLTDNIM3NnY0FFNEM0bC03ZXlmNm9kX3VJVG0ydUZKcDVJX1FDbXUyUjhDd0VVNnB5dl9JTmZEQlpFLTdfbU5RRllLZk5oeWRPNTMzbTJBN2lzU0EwQUxINlNlSmJIMllFOVhwaTZadWNGdmlUUFVIUWJxQkJ2VTZSUERQWExlOTk4VHBjaUJ2SXZBcUpoQi1HMkNmUFpiVWtXSEJFWWVmSnBDeTg3VFducVc4cWpSZEs1Tzg1RmpjR1BtWm9fM0c3SzFuYjE2amhXODFlZ0tCZTZhd1VTYUp2NHl5ZXlEQUhoTV9xbE0tb2NBd1g2XzNCRXdJRVFWTEsxMl9uR2dMV0hOOGZXaE0zNlFSSUVidFFRRkpPeHFKcXczdmhRZGdWNUZhb1hhWW9vV3JiM0NUQmRBam9wVjFYX0Z0ZTdaR0xrVDQ4RGt6cjR5SC1LYzRuV1IzZjcydjY0VnhCODBGazRXQVQ5Nm9WZlBQS1JTRTRtU1BrMUgzbE1jMmlIczdRSlM1VlFJcE1uRVhCRjJHc2lSVnByaTNnQ3JnVFdDTE1URjFWNWQ0SDNoZDBqVzJLVUJoUm1JeGMzOXl6QmdWRVVGeGhqR1NmZHBRYURaenBaZ0pIbkY0dDU2Nk9JVWYzellMTERlR190d2cxWHNZS3h1eU9Nc19EMGVGTzdabXVoSWZvV1NXdmZrbW1jWjU3MjJ1Xy1WM0ZqTTBXVU9CNkhNSnN5TG9SaFFDNnJMXzdfZm9hc1VXWVZ5NE5nVzlJbmw2M1czemlielVibDZGd19rZzZCUGxrWFhKUUVXX1J5MGxVajhTSFkza3hIaTIzSHI2d21CUGpNM0F6aUZoT3drem9hQTAwUG8?oc=5",
-          "date": "Thu, 17 Dec 2026 09:19:42 GMT"
-        },
-        {
-          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
-          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "التعليم من أسفل إلى أعلى!",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
-          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
-        },
-        {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
           "date": "Tue, 15 Dec 2026 13:21:53 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
+          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "23:01",
+      "updated": "23:34",
       "source": "Google News",
       "items": [
         {
@@ -202,7 +201,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "10:45 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
