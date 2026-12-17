@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:38:45+02:00",
+  "generatedAt": "2026-12-17T21:01:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "20:38",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "20:38",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
@@ -143,30 +143,36 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "التعليم من أسفل إلى أعلى!",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
+          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
+        },
+        {
           "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
           "date": "Tue, 15 Dec 2026 13:21:53 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "20:38",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
-          "title": "مطاردة مثيرة في المنوفية تكشف شبكة الاتجار بالدقيق المدعم.. وضبط 5 متهمين",
+          "title": "تصدعات وشروخ على طريق شبرا زانجي بالباجور.. والأهالي يستغيثون بمحافظ المنوفية",
           "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
-          "date": "Thu, 17 Dec 2026 17:23:23 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OblRiY2dBbTlaQXo4VjhydlRRZjl2M3g4WWF5b2pOc3JqTnR2S2FnZDM1S0tZdUU4ZDdhdk1DdEtabEhEUU1SWll0a2V5WU1UeEcw?oc=5",
+          "date": "Thu, 17 Dec 2026 18:59:13 GMT"
+        },
+        {
+          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Pc1pOWUgtWDg5b2FCUDMzT3dGc1ZPZm9uMFFPNkRCWFpPVVZER3oxRnpSLUtLcHE0S0RmWXphc2JfUXNUWkdpaTBIcllYWkV1SXUw?oc=5",
+          "date": "Thu, 17 Dec 2026 18:55:45 GMT"
         },
         {
           "title": "الداخلية تكشف ملابسات فيديو مطاردة سيارة محملة بالدقيق المدعم في المنوفية",
@@ -191,34 +197,28 @@
           "src": "القرار العربي",
           "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxOUFZBR1RXNXhiRlZGQ3hhQXpWS3A3VGJ2S1JjVXVWOXFfZjM4Y2pxTXhwaGVqUy1uQWhZZ00tbzlPRDZEZWNrMG9PXzZlWGdnMkhZV2Vkd2xwSWJVLWVtbDJ5R1NhUnk2eTlIM2RvNFd3T0Q3bUYyWmd5Vnk1MXl2NlVidExCU1VRSk4tZFNKZG0xNFpCc3ZSUEV2eXhvbzFkMUw1dTdnTERoTEZJT1drTERKTkdnMWV0a2U3Z185NUU1MzQ5NVRnbWZIVXdtNTQ3VUR3VjhKN0JubTk1TEdTby0tcUpqeEJPMER0Qm9zTUd5SGJuUm5qWGpQTjNrTGRmamtOc1RwUU5YNUc0X19JaExWdXM5aElBYjFhNUE4WER0TDRKWG9zcWE4Q0o1WHNYbTRvd2piNFRiV2NLWmh2RzB3UzQxWk05TGJJUW1OcHljdnFETEtBdDhoQURXbjVvcklleHNZM0Y1bVpwQlIxU2gySDZjZ0pTa1k2V19NNDI1NlU2R0gxMjE1WDNMb3p0R192cXdPXzVLcFViWWlWOUtxcEx3N1gySFVpbVppdTRRcFE0TDdRVWlzamx0cVh5Uk9iOGxXX0NaeU5rTk1yNm1BYWJoazloVkJuVTJTVk9qUG5Fa1NqRTlmOGVJYjFZczFXV1FfZG9FNDVkR2FaS3FULU5vZFA3NmRKdlczaUV3U2ZvNDNYMHM1VFpPSzFEMUZoekRianNQLV9SMnVMN1hzYmNtbFdoUlJURGVqU1Ywd3lJNk1kSzMxczJaSDE0elRIWHFrOEk1b0gxWnVVYVFISlRUU01qM19pZmxtczdkMTJqM2h5MEt1d2FCT0VVdjBWRHBFbm5iUTRfS3NoWDVINUx1ZDMxeWhlVV9SODVhWUNaVi1yMVB0R05ydWlUQjZqVzRQUElJWEFTdFp6TlBvZWFWV1I1VjdILUVzZy15bkhsSjY3ZkwzVUxPVkM1eE9jUWpzVThHWUlJTENfZ1EweWhTdzJqZGtzVGFlc1VhNHlQRldYYjU3X0NLalpsQ29OdUhSUVgtOG0tN2QyakJlaTZodVRxMm9yUGtJOVJmQnBudDZoTExNYVVreG5adzgyZW9HTUVjOGRvWTRWNHpGdzJZQ0dMb2habmR1eXVFM0FpZnh4cHRQcXlGQ3p5ZnVyYnpJY3VoZUViemNYRWtR?oc=5",
           "date": "Thu, 17 Dec 2026 15:48:55 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول لجميع المراحل التعليمي",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPd3ZMYzV6MzRyWkdsRFU2dm9Mb1Z6ckJsTlFsU21xMlZlTFZTaTVhbVlWcTJpRHVvbEwxUUJVc2drQzJVVGt4YUFsUkFyaTJsUjNZbUJ2cjhNQ19IN2d4V1F1TXlvMWNEQWNnUXNQeDRrTV90aHY1dHEzdGlkRnJNUEVvblJDdmJsSFliNzNLQnZjSkE5SFQxMVd0bkNLalNwclozZ21qTkRYNUtqSUtYUGVEd3ZEVGJfWXdkYk1aQ0E1VXFjTHhFSDRwMkVORHQ5OXUwUGY0MlF2MUtaWDJYWEVJb2s0dldtamVfSjVfXzYyMzlsLVVhdE5MTkhaQV94RUVGRVR5YVZyWnFmVWFoNmJWcmdUUDlhQWFtUXNFaDhsUC12SEhFVWUzb2ZoVnpGaWZJWGZxbUdFS0pvaUVFUmVvbFR6VmhJcXhjOTZES1o4b1pBdFZ6dWhUeFdhLUNKVm5GSGxMOC1SMUlkb1FycjY4Yld2YjhwSC1oRVYyUlRwUmQxR25WUW9tbTY5aGRIQ1JVa3RJRGc1amxOQ0I1TS1MX216RE9DQUdaY3R4LUtkOGpJaG1LRDFyVEpEaV92SDFNODU4ZjNjTVNHOEZmRHNBUjR5R2JLRmdjajNQai15M3Awbmx1M2N5Q1ROLUI5MDNLaldhRTFpcGpVbExQR1FjUC01S2ZDcTRJb0Utdk5ZQ0oxcmdaOHlFeDNwUy1kU2s3azZVTkR3Q0puUzJGS3ktNXA0SEJQVndNZ3VVV2RMY3M4TUNVdEZxT2lsY3k0RjVGOGZRTjlISEFvU1RYUW5zeDdLdWlnLVY3LWVYTk5yX2VTUTY5bFdHNF9JdFJXYVpCa2tLeEtHaVFSTVAyRFl2Q18?oc=5",
-          "date": "Thu, 17 Dec 2026 15:14:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "8:00 م",
+      "updated": "8:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6669.0,
-          "bid": 6646.0
+          "ask": 6674.0,
+          "bid": 6651.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5830.0,
-          "bid": 5810.0
+          "ask": 5840.0,
+          "bid": 5820.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 5001.0,
-          "bid": 4984.0
+          "ask": 5006.0,
+          "bid": 4989.0
         }
       ]
     },
