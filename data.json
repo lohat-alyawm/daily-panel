@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:01:09+02:00",
+  "generatedAt": "2026-12-17T17:36:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي تقريبًا"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,21 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "17:01",
+      "updated": "17:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول لجميع المراحل التعليمي",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPd3ZMYzV6MzRyWkdsRFU2dm9Mb1Z6ckJsTlFsU21xMlZlTFZTaTVhbVlWcTJpRHVvbEwxUUJVc2drQzJVVGt4YUFsUkFyaTJsUjNZbUJ2cjhNQ19IN2d4V1F1TXlvMWNEQWNnUXNQeDRrTV90aHY1dHEzdGlkRnJNUEVvblJDdmJsSFliNzNLQnZjSkE5SFQxMVd0bkNLalNwclozZ21qTkRYNUtqSUtYUGVEd3ZEVGJfWXdkYk1aQ0E1VXFjTHhFSDRwMkVORHQ5OXUwUGY0MlF2MUtaWDJYWEVJb2s0dldtamVfSjVfXzYyMzlsLVVhdE5MTkhaQV94RUVGRVR5YVZyWnFmVWFoNmJWcmdUUDlhQWFtUXNFaDhsUC12SEhFVWUzb2ZoVnpGaWZJWGZxbUdFS0pvaUVFUmVvbFR6VmhJcXhjOTZES1o4b1pBdFZ6dWhUeFdhLUNKVm5GSGxMOC1SMUlkb1FycjY4Yld2YjhwSC1oRVYyUlRwUmQxR25WUW9tbTY5aGRIQ1JVa3RJRGc1amxOQ0I1TS1MX216RE9DQUdaY3R4LUtkOGpJaG1LRDFyVEpEaV92SDFNODU4ZjNjTVNHOEZmRHNBUjR5R2JLRmdjajNQai15M3Awbmx1M2N5Q1ROLUI5MDNLaldhRTFpcGpVbExQR1FjUC01S2ZDcTRJb0Utdk5ZQ0oxcmdaOHlFeDNwUy1kU2s3azZVTkR3Q0puUzJGS3ktNXA0SEJQVndNZ3VVV2RMY3M4TUNVdEZxT2lsY3k0RjVGOGZRTjlISEFvU1RYUW5zeDdLdWlnLVY3LWVYTk5yX2VTUTY5bFdHNF9JdFJXYVpCa2tLeEtHaVFSTVAyRFl2Q18?oc=5",
+          "date": "Thu, 17 Dec 2026 15:14:00 GMT"
+        },
+        {
+          "title": "«قومي المرأة بالمنوفية» يواصل مواجهة الابتزاز الإلكتروني بـ«طرق الأبواب»",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjb2gwV0FFeDNrbkFNNlhlTWRLb2hDMVd4MG1CVWJMQTFDTUdJbW56cHk5WFdxRE10cXVlRWVjS3hQcmw4a3Y5a3VWVGRyZw?oc=5",
+          "date": "Thu, 17 Dec 2026 15:05:48 GMT"
+        },
         {
           "title": "إصابة 5 أشخاص في انقلاب سيارة بمدينة السادات بالمنوفية",
           "src": "المصري اليوم",
@@ -185,24 +197,12 @@
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44UjFXYlVjV0tjZktQUzhXMWVyU1hFNkJUVUNvMTN6SVdGQW9ocGxWcnA2ZndmdDNBU200bUcza2JFRmQxcGZkY2c0WQ?oc=5",
           "date": "Thu, 17 Dec 2026 12:51:56 GMT"
-        },
-        {
-          "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLTDQtMVJfeVZMQjM0RFZWMEVKWEI0VWI4UFNzSnRDWGEtbDEwVWdZa3ZXbDg5UnVacUdodkFjazRFYXBNUG1qeFd2VVhaY0lZNDdZ?oc=5",
-          "date": "Thu, 17 Dec 2026 12:44:08 GMT"
-        },
-        {
-          "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxNdGJfNlNCUUdsLVZrMUtmSmVHUXJWNzVPaGJhT1ZRTjBQOFZ5bXFZOUVWNDFvSExvUUhIbE80NGRvRmRrc3UzSkFJNHhzaVhoWVdIWGdWdTliOXhvWkNoWGRCY25hNzdXMTBBbGdVVlVZcU5sbHdvRm0tVjBqNDdXbDVXQ280TFJaTlhEQzVxVm50dEhHUHQ2bnBmLTd5ekUzWWhpRjZDVEs4SDZRQVJVMkdDdEhEMXc3dWlFY3dmVW1EeHAtZmlGMlkyLXV2OHdZWmFUV1A4OHRoVE84Zi1VNldVbUxJbUVyTzhhaGZGOVJqT2VCR3BpY01KUzdyMG9oSWt6SlZtd0RIcWZjX09ENjVxZ2ppc05qa0h3Qk1tUnFJbXlsZlI3YVRzdmpSN2ZYbTJnNUtfc3Rlbmp4NkE5V2U0SVdyejdXdklSbXdrUXFtbVY0ZkM1SXRkeDhHbjFKUmxObmI4Z0VKb1VrTlRWb2hfVWhweFA2em5QSEc1b2dmSnpRa0M5RFltOElwZTdTQkF0RmZzekt5a2JacWdwUV8xeEsyUU5jQzRDTGppX2lhc3ZLX1NhRTBzeFh4TGxwdHc2SnU2YWtyMEdpcHBVbzlocm9Wd1NsOUs4R29KVEhZOFpJQlNWTjBrc05CR083eGJEcjZncW1CbzJLSjM0czkzN05teDIyTkp3OTRHdEpTeURKdHV3YkRBak5Fak1TNUNhNG5FdVphdXp4U3dFQ2lkMzgwODRleUxhbXFNdHh3UktHdEF2V2FxcEwyNDhreWlsV2tDRUFEX01jRkpiMDNqTEFZS3F3Y2Z4bm5McjAyQVZSWUhzNE5VNDNyd2VJVjZmanhvN2VXam9LSnRDN0VTX3o?oc=5",
-          "date": "Thu, 17 Dec 2026 12:43:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "4:30 م",
+      "updated": "5:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
