@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:01:01+02:00",
+  "generatedAt": "2026-12-17T04:42:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -70,10 +70,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-16",
-      "updated": "04:01",
+      "asOf": "2026-12-17",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "ما أبرز مبادرات «حماية المستهلك» للارتقاء بجودة الخدمات للمجتمع؟ - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uY1pkQmVuMnFTMG9SNHdPN3dWSTlpSXdITWp5WE1zVFlLZFNzWTByeU9hM05WV2ZQTDI1aVoyWkJ1Zw?oc=5",
+          "date": "Wed, 16 Dec 2026 23:40:35 GMT"
+        },
         {
           "title": "تعديلات قانون الضمان الاجتماعي وانعكاساتها على الجدارة الائتمانية وحماية المستهلك المالي",
           "src": "خبرني - ننقل لك أخبار الأردن والعالم بموثوقية وتميّز",
@@ -93,12 +99,6 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يعلن شهادة صديق المستهلك في يناير 2027 للتجار الملتزمين بالقانون",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02U2gzMzFYT2ljMG1pZnNrcXhOeURxZWVpYTJ2b19hUUY3Wl94MnBJS1c5OVFtWVY5eVQzRzNhd25vSEFfd0FpaXlPOVBtXzZyekZv?oc=5",
-          "date": "Wed, 16 Dec 2026 19:59:45 GMT"
-        },
-        {
           "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-16",
-      "updated": "04:01",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -156,21 +156,27 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-16",
-      "updated": "04:01",
+      "asOf": "2026-12-17",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "قبلة لتخفيف الألم، والدة طفل المنوفية تساند نجلها داخل المستشفى الجامعي بشبين الكوم",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
+          "date": "Thu, 17 Dec 2026 02:04:00 GMT"
+        },
+        {
+          "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTBCMjI1c2I4clNDMXcxOF9pZXphcmtqNThTLXgyWVdaMVZmUEdzMDVkbnpIOUp2SVVYX0U3dDlUTTVDd2FMUnBhY3NGNWxOclhz?oc=5",
+          "date": "Thu, 17 Dec 2026 00:44:27 GMT"
+        },
         {
           "title": "لغز العثور على جثمان شاب داخل منزله في المنوفية",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPRUY1dUFtaktla0lZbkVfckZZRnRaSkZXSzlFcTBhb1ZJaG1Qd0IyNFROQnJDMG9rYVQxMVdtRHlCbEZsdHRYWFl1bzdNeGJVX0lkakNDTWt0eVgtak5XTHpZUlRQSkNTbDZMTFZfQkJ2d0dLaUtGYU1uR0ZoemZnemV4aFdob3ZZcldmYnlfNjNDRHNQaXozcmJUNUQybXFoS2NqSXFwM2ppazhadzVMOWVKQ2p3R2hzaXg2aUFhczlvZU5vRzJrUWRkZV9VUmZCWTZ3VW5wU2hXYzNzdmRYQ0gwdHR3TkQzc01BMF9PX051YklaM2ozWE9JVEpsWER2MlVXYWFaLVpiS05QZVRQc3NyRUg3YkZZY3JLTWk1U3h2S0lNMG9XdE82RDV1b0RtbWpERG9kMzdTSUIwd09SbndTMy1jdUttS0hCYWxVRkFNSFA2LTNtTGRXVU5rUnBzTkZVVVQtaktENU1VdVRYeUdmN1U2RDd0Q1ItRjhSOUlhREtDaE01ZElvQm9kZUVRdzJOVG91NnA5VG04dlljcGRGTzUxTzlxcGloOXdpOWdIOFNrVjBwLVJhRdIBwANBVV95cUxPUW1DMU1VeUFZc2U1UDNnaXJINHM2YW90Y1BYcjM5RkpTVkhMU2x1REFzeVhnRldwV3pPeU1hRmo3czFwN0J4Mm9BVXFwT1U5SGxHdkRPZlFhYm9ycU15c3Joczd4azJnQ3hvXzR4N0U1RWVmX3N5VkJOSXF6UkxDTHBuQWVlb3FGenNPTW85V2pfTTRaMWlBc2t6b2ZrMHgtOGM4Y2RsRzNtcHpab3lmeVVtWGVmTlR2OE1CbW1EX29SdldiRlZ6VkdVRmR5emtHbndrZFFkSTFkQjlCTUF5bTROclhXUkNFR3czQWE3M0wycUZ1Y0ROX3dISkV2c19iVVBEWFBtM2Z4TnpPb0RwM0xLd3BPS3FyNU1HdzJOVjYwYTJES3l1UHRwdGhsRnpxQWU2NHdQZFpudktEbDZzUGVyVkpqdllxalVpWjJtdmZJdUVza2wtTlprUGVoRXJteXJYMkxwdE40QncwMXhCUWVRNlhDNWpNYml6Yzh2MWcwdWF2NWZOOExiWEFlOHhTWHhzRFRwQ1ZqVlMzTy1fajRPdERrZ1pzaGItOGdwX0NveXlYUnRxTEMwWUplZTZJ?oc=5",
           "date": "Wed, 16 Dec 2026 21:34:33 GMT"
-        },
-        {
-          "title": "عضته من ودنه.. أول تعليق للسيدة المتهمة بقطع أذن محامٍ في المنوفية بعد أولى جلسات القضية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWd2J5eEI3X1o5cGxMazUwZ1E2YlQ1a1owRWltT0hITENuM3Y1QXFlM3BvSWRqa2Q1TENzT2VhRDZZTV9LR3dUWjhSV2ZnWjhMNzZR?oc=5",
-          "date": "Wed, 16 Dec 2026 20:24:00 GMT"
         },
         {
           "title": "بنك بيت التمويل الكويتي – مصر ينظم ندوة توعوية عن الشمول المالي لذوي الهمم بجامعة المنوفية",
@@ -189,18 +195,12 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRkJZVmU0aW9EOHAzQTljd0xnRndRVXJTYmhmMmJSRDlkLW01RGhHU1BFMHpUTER4ZXQ2a0lSV19zQ2xobHZlbExhZUlhMDAzSW9R?oc=5",
           "date": "Wed, 16 Dec 2026 18:23:41 GMT"
-        },
-        {
-          "title": "جامعة المنوفية تختتم حملة الـ16 يومًا لمناهضة العنف ضد المرأة بإعلان سياسة مؤسسية لتكافؤ الفرص.. والقاصد: تمكين المرأ…",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMi2ghBVV95cUxQN1p5RnNvMV93cnhiaGxJNlBzZ2VCSXdOZUlLNWhpam82S3otQmdPdDRucWlGV3o5YkEzYnJXSWZIalRIOFBCcUQ2TG5WdEctTmhaUXlPNk1CcC1VVko1d1ptRFZGZ2wySTRnSDFQVmFjTTBTTHVwTERURjdIS00tZHFTdFhFTjIyNWZQR3pWaXZjZXZSYVJoWklRU2hZQXl1YlhhRlhId3pOTXBFTFRyUVZqeTRNX0ZHVl9vZTJUenJVYi1nQjBZVmhlSDc3eFpyeEZFa210SmpXcms3bldqdGhjYkJYbE9Lc0JiN1NYYVZEYmdiSVN0VnhIdEJ4Ujd6dFZRa196cy11MlEzWU53NzZQdF9oYURybGRaQ3lqWWZMcXdQckFEZ1hJSGVuY3FBRlVTOGs1UHlTSzJlLTdad3hOaFp2YVB0VWZ4SUlfTkRzNGwwR3o1STV0Y2lINFlQa1BoWTFBX3BhYUFMSklGazlYNTlBdEpLMFlTLXF3WU9QOGZTYjFxcjJmVE1Jc290a3ZBZFhzanZwX2UzM0p6c0NiYUFfa1ozNlpzVUljMXBNSmQ2cUZlZGVwRkltRGUxaEFhNy1ZaFV3am83anFrTTRBLWw3Zzh0NmpNV0NFTUdFXzZkRTBNZnVOSkZHbk9ZTVMxRThVd0RJOXdwZFY1aUhTUlVudkRmQ1hyRHFzQ3BfU1hid2ZjeURTeTl1M0lEUGJGSjlqVHNDd1RnVTI5a0pXaGNSYmM0eWtORUd6QUcwMm4xN2hEc3VneG9ETjhGRXBJWU5PVzVfaHBMdENHVmNmTDFTcXhFWld6a2hfWVNGWkZ4S0luMHpQNFlJQTJDTG1tdzlVYl9yNTMtYXQ4Ujl2S2gtWGd1OEV6alZRTEJpOVNJbU51Zngydk9EeTB6bU5sYllNY3hNTHd2OXcxUnpCeE9jVk11aVBVM2NZRmlqaHB5c2MzRi12VnNWQ2hxVk5KQldfMXdXZzdLdEhxS0JyeTZ6LW9kd3lZTzU3cWdwWmt4V1Y1S1R5aUVRUi01UzVhLVFndkl6dzkxcXZPTGxYLXE3SmhyeVhsdzVmd2VvMF9WQm56a2I1UkNNOThTVnRTc0FUSHZZXzBYbGotZGFlb1JSMG1kNHhiRFVxMHJhOVJFOTQ5ZFZ0STdBMzFSdDcxTWM5MjNkbTB6bVotdDdqd3RyQ2k2R2pPRkozaEtVMHNVWnlUTnFrNWVBdkVRZmpFa0kzV1ZGQ1d5OVR6VDE3TEdHS3hXTWsyZGt1V0d2blQxNzBRZDdvM3VVenlYb1BOanhONkxKWTFRNngxQ3FnSW5WeGVnaDh5RzVKV01qZzNDWGxOMnd0a20wTlN6bzROZjRpWkRVbTh1MThRNlBXRzdfUnFyTzY5VEJXajdXUHNfQ0JGMDhzZEtwNGFhN3BubkxLal9jQ1U5dTlZWEVldzRoNUdKVjFRZ3FpZzdtZnRiaG1qa1J3?oc=5",
-          "date": "Wed, 16 Dec 2026 18:19:41 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "3:45 ص",
+      "updated": "4:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
