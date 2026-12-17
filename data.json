@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:43:54+02:00",
+  "generatedAt": "2026-12-17T12:01:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "11:30",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غيوم متفرقة"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "11:43",
+      "updated": "12:01",
       "source": "Google News",
       "items": [
         {
@@ -93,12 +93,6 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يعلن شهادة صديق المستهلك في يناير 2027 للتجار الملتزمين بالقانون",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02U2gzMzFYT2ljMG1pZnNrcXhOeURxZWVpYTJ2b19hUUY3Wl94MnBJS1c5OVFtWVY5eVQzRzNhd25vSEFfd0FpaXlPOVBtXzZyekZv?oc=5",
-          "date": "Wed, 16 Dec 2026 19:59:45 GMT"
-        },
-        {
           "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
@@ -109,12 +103,18 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNcHdBRWtGSzU3cl9DRERfNGJ1a1ZTMXZvaUpvUUF0X081ajdHQkJfRzBieDVSMFhGeUZ4b1BtYlU5LVBkZVdFR25qd3UwTEpOT3ZFYUtfTGkxc3RMUDM0U2dJd2pSOV9fSU9GTWtpOU1NUDZzVWpVdl9tbnNLOWlrcDdmQ2tIWEpuNW1FWG5JTm9DSGk3aGpzSlFLZ0hOMFNoc1FMNlQtMVpKM2F1Tm81X3N3T0RzemF1djVJWWtkWHF0eVc0RGlSOG9kX19SQ0J1N1dlR01MckNpNFdrSnhVdVdoV1lnQWx1NGtJeklFWHlyZkdMZm51Q1h3cnpzNFBKQ2tPNXJrTjN2VU9ObHE0QjVNRDE0Zy1OSVlzTEota2tkbnd3cDFjVFk0T0RSLXJKWGZwYkxuX1NSWnZOTDliLURiaGVJZEVKaWM5dDF5TmN0RVhac0ctYW9DZTNmckxlSnpPdkpyWFJKaW1EcWRpYTRwLS1IeWFZVTl2c19DS25JZjQtWGJPeVJuWVJUWmZVLTlUem52M282YVlSYjJfeHRwR1RzQm5xVDhPUUVLWmloeHc1c0sxNnBIOTlWdWdxTDZ5WnZzMEV5dklQZ0F4T3lQXzhUOEZGMHJCUjFSMTM2VmFCckl5X3B3OWNCYWhEM2fSAewDQVVfeXFMTkhxYUh0UUR5Y2o2RXJsSWs3NzZrSlRheWJjOE9hc1Nrd3lRMGYtb1E3bmpXUTl0dXcyVDVMN2xOQUpGUUltOEVLTUowSGQ4UjFWX2U0RWw5RjBNczNRN25pcU02bGlFNG00THVIenFnR1RBbi1pUGt2TWtGWXduc2pNMm1CbDlfWVllelc1STM3dnRjSmpHcjhBYkhqRlQyS3FXLVJpR3NNOFphZmpiMHBiTEFRNms3Y2dOcHdEcGVfOXVuT0RaZEdhLVcweU1LZVlOVFJ5M3pyd3BBcnBwUW9DRTZ1UzItV09Vd2t3bHlfR3JzeTJPUkpjYkpHR1FlcFIxRXlXVWpIbm56V19jeWsyQ1VPMGw1OU1GUF8xSEVUTzFvMVJ0S21mQUxqRWQ2WmhZU19mUlZIUUQydzRaWEROWjFXcl9SRUZYLTh1RFNpNDRpcVItTDB4ejY4M3FncmxseV96cVpReTVnckJSNjV4WWJOUE43S0d4dXlxcEtfM1RlcnRRTEQwVTQ0MHhldFVwVTI4akl2SnNfWE1udl9zMkFEZDdBdWF2MUI0c3A4MkJIX0lpYXFrcWVYcW1Nb1VjTDhWZGtoTVJCOVgzOGRvSlBjWGN1UUhaVTF3bE4xYnFCUEtUZkRYN0sw?oc=5",
           "date": "Wed, 16 Dec 2026 18:56:00 GMT"
+        },
+        {
+          "title": "حماة تضبط موقعًا لتصنيع المنظفات وفلترة المياه",
+          "src": "عنب بلدي",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWndxNFpYSjNjaXNhNzhpOXNXTGJ5bkh3VTlwamZrMmV4RDZFdk9Lb3pXTnhMaXRCVl9MTW41Y1pkVXl6UDdic0UzNDgyVGxvbTd2bU85aGdjN1dQMl9CeEVfX2d6UG5oLVg1dnMyQW1wZHBNTV9oTDhveGQweE9NQUJ1S0ZlcnhuNlZUV0JtLWZCd1B0RHVleHAwLXotU0lPV2M1bkI4bFJNUWZ3dGh6S0N5dkFjNldvMUVfeldGZ0JXVHFXVzJ3VGRmVVdsekpBY1pzNFpLRUV4Mk4ycHAzSUZ2QUhGS1p3MmhZZ29xN2xMN1RnanR1ZTVuOGtvbGpHR3dzT2c1SzlNWWg1Qkx6dXZkSndIRUZ0ZlIwQ1hHRGNoeDBoT3YwbU5YTURLYkRBbVF2VUVjS3h0T3BmandhUEt1UUpSM0tUa3lXNzA1c2Y1UdIB2gJBVV95cUxNdWY4UnFNWTZ5VnlrNlE4U20xM1hkcFNOQWtVbmFmQWVWb0hETXc1a0tta3BDTUYzM3JfdUVHaWlZLTExaXExRG1Mc0prcVVTY3k4ZnpMTXRsSl9nVm93SmRibUhxaXQ5ZlRPNGtRaFNMLUFKbGtWNC1kXzlXT08xYjFBbEFGZXc2NWtGblpubTBtWjZVQ2xKZXM1aE9FMEdqTVJDZ3lVZlNGNjkxWFR1WGZCZk43alFVQnh3R2FQSjh6Wjd6Qnp0YmZaY2EzTF80YWQ1NF9HRUtqODRmSkx2cUluLTNPSlNzOXBObm5mTjlWWU92M1Fpc19PcWdFODRkZTNPSkkwSnhfd19RT0V2dlBMMnZWX3JTd0lwZDF3anFIT3FyM2h3Q2MzWmhRZTlwV05HNGstMHZXZ3pXeFMzUzlQdGJWYzZQTGtSclpkbkktdjNPNlRONTZn?oc=5",
+          "date": "Wed, 16 Dec 2026 18:44:39 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "11:44",
+      "updated": "12:01",
       "source": "Google News",
       "items": [
         {
@@ -158,7 +158,7 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "11:44",
+      "updated": "12:01",
       "source": "Google News",
       "items": [
         {
@@ -168,22 +168,10 @@
           "date": "Thu, 17 Dec 2026 07:09:00 GMT"
         },
         {
-          "title": "قطع المياه عن 12 قرية بالمنوفية اليوم الخميس لمدة 4 ساعات للصيانة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CNVhsRGpFWVI5bDdITEhDOWhQREttY0RJaVFXWlV4dHNlT3B1UlBXOFc5a3BWamV2LUZLMWE0RnhoUWpsTEdBRldVUV9kVVhnQ0hhSnJ1NVFmLUNR?oc=5",
-          "date": "Thu, 17 Dec 2026 02:19:20 GMT"
-        },
-        {
           "title": "قبلة لتخفيف الألم، والدة طفل المنوفية تساند نجلها داخل المستشفى الجامعي بشبين الكوم",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
           "date": "Thu, 17 Dec 2026 02:04:00 GMT"
-        },
-        {
-          "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdUluX0FRNEhHQkJKN3Zyc0tjS21GYjJSYVM4dzVsWk9HanloZ096OXpGZ3NpajJsekM3NU1aTTFXYUpkbFg4cGZMbw?oc=5",
-          "date": "Wed, 16 Dec 2026 23:06:50 GMT"
         },
         {
           "title": "لغز العثور على جثمان شاب داخل منزله في المنوفية",
@@ -192,10 +180,22 @@
           "date": "Wed, 16 Dec 2026 21:34:33 GMT"
         },
         {
+          "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول لعام 2027",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zRkJZVmU0aW9EOHAzQTljd0xnRndRVXJTYmhmMmJSRDlkLW01RGhHU1BFMHpUTER4ZXQ2a0lSV19zQ2xobHZlbExhZUlhMDAzSW9R?oc=5",
+          "date": "Wed, 16 Dec 2026 18:23:41 GMT"
+        },
+        {
           "title": "محافظ المنوفية يعتمد جداول امتحانات الفصل الدراسي الأول للعام الدراسي 2026-2027| صور",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaNXhSbUU4X1ZfcnE4QXZITk9CUUh3azRVZEdHVTA2dEQtUENPOXRzUml0YzNKWUJLUVVtVW9SYlh4Q19idFk1MDVYc2U1WmJfb2Eyb1Vn?oc=5",
           "date": "Wed, 16 Dec 2026 18:11:00 GMT"
+        },
+        {
+          "title": "اعتماد جداول امتحانات الفصل الدراسي الأول 2027 بمحافظة المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNTHpLc1dqYzdKYTZ2R0VDemU4UXN3TVJqamVza29XcXVLZmwzcWQ1aTRHQm5TV0p1ejFkbnJOM3FFcU95LVg1eDlZLWYwOXJFdmRHWDZvRDkwbjhiRHBSRWZGOWlFYjVWang0NmY3RGFCTzhMNWJqUzNZUTA3LXlRa25wQXlzaGpRRE5ZTWlURk1LWWFEY2l5OG1FcE1GajA2bi1yLXphSkhZODFKQ2I5dk5kX1JmUGNOT0FGaUh1ZVhtdjJtT2Vra1laUGs4dFIzRWRnZVZiRkNjNWM0bC12WEVMSHA0M0J1aFdBcHVMNUlGd1NSZHNiWWJrQUlTcVRfaUtRWjlsbVhQOUstSkF6dHVpSzVYS2RicjVvanQ4NmlkLVhLQ2NoYzJkbzBkYTBmaXdya2FYbUxvMkVibjJfV1dpVTdEc0pBVVZTRXNhTHZjcHZDSE9KVzR3VFM5WFVQcmFoemRoYVVidmlIU2xqRVppX2pFajRidTRidGRCeWxsckFfNkx6UENkMzdkX0Q0UWJXclV1d3g5b3Zrelp3QmtZMDhOZUtGUmp3aUVGOEh5eEJxSG81bzlyWENibEhXeEVhWDNGVlN3U2JFTTAzU3VnMW82Q3djTDk0X25qYkxCYTlBY0xjNE1vRkY1UDRldm1CamdGMjZyeFc4SEhGYjJpYnhyUTY1dzFOMUE1ekhXVWlNMG9Pc09tSzJ2SlBzWWtkZU1ZdzFBdnFKSExMR1BB0gG3BEFVX3lxTE1HNDd3RnhxQzdzczYzUGNzSmVwNkNsb0dZUzVNMDZLTlphYUZaRVY1TXJ1UkgxMEhHdTh0dGxsQzRYcWs1d1lWOWItVVhZQURMOWpEcHhMWU9uT0ZKOG42dTI3ZW5NbmlYWkItY1BKUkxlVUxzUmR3SkctYVlnRkw3RU1CVkU0WWtuNmRtOEtETnUwRzhsYXItVnprMklJcGxkdElMY05nUVhMcmwwb1l2NHdBNTVrclpzbzRuQXZtV1FKU0lOMHF2cnpHVmhJZFdrNmFTWm0xS2pidzFkQUk3OEZfUm9EMWNDV3B2M3MzY0dFSXVSNkUwaHhuaThrWHBHcXREMFJ6aEZzU3p5RmdoWnl4eHlhNjB3YVNMaV9LMEdOV3BqQ280a1N0dU5ta3RrVnpUY1F4X0U3aDdlUFc3WDQ5RGxZQndKS0R4UzU4XzdBckZFVzQyVFR1T1Q3ek9NUXEycHFyOW42NnpZcHMxUmtUR053RUNRTmlOWFVZU2Y1Zzh1OFhTLTZNelZJcGhqU1dncXEzX09fUm1iT2x6Q2FCUXdTajMwUlhmTFJRRDFqQnl5RThYQ0lSRGVJczlTQUw2WElNU2xZeWV6WTVvSkxreF9GWDI3V0djeGc3andkT1RuMHJCb05vcWJob3RiRU5mWHhHMEhkWWstQUMySkJucGtwNkdrVmlxTGtuODdjR3JfNnRfY0ZIb3BVMlZqallyUGxWMDVoWlZmeWktSTN0Yy1xaw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:09:00 GMT"
         }
       ]
     },
