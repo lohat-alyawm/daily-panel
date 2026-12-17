@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:39:34+02:00",
+  "generatedAt": "2026-12-17T13:01:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "12:00",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "20° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -67,14 +67,19 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "21° / 10° · غيوم متفرقة"
         }
-      ],
-      "carried": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "12:40",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التموين: استمرار مبادرة خفض الأسعار وتثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vOVFtenVRY0c3RVdyaHNQV0FsaDFRS3RkQjRGUUdQR0t6N0dVUGRWX3JOdjFWWWJfV3VWVFo3T2cyT2t0MWdyZllOcGVraGoxVTdHTQ?oc=5",
+          "date": "Thu, 17 Dec 2026 10:41:00 GMT"
+        },
         {
           "title": "ما أبرز مبادرات «حماية المستهلك» للارتقاء بجودة الخدمات للمجتمع؟ - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -94,12 +99,6 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يعلن شهادة صديق المستهلك في يناير 2027 للتجار الملتزمين بالقانون",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02U2gzMzFYT2ljMG1pZnNrcXhOeURxZWVpYTJ2b19hUUY3Wl94MnBJS1c5OVFtWVY5eVQzRzNhd25vSEFfd0FpaXlPOVBtXzZyekZv?oc=5",
-          "date": "Wed, 16 Dec 2026 19:59:45 GMT"
-        },
-        {
           "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
@@ -115,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "12:40",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +158,15 @@
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "12:40",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "لأعمال الصيانة.. قطع الكهرباء عن عدة مناطق بمدينة قويسنا في المنوفية 3 ساعات غدًا",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZcFNseGoxNUd5SENMTjBWRV9odmZIOWQzWjZ5VGdKUFQwS2lFSmNwNDNuZ05ocHdSZHQtZ2dISk9DdWduMzlqd0VtX2VJNGRpbmhJ?oc=5",
+          "date": "Thu, 17 Dec 2026 10:48:08 GMT"
+        },
         {
           "title": "إعلام المنوفية يناقش دور الكيانات الشبابية في دعم المبادرات التطوعية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -191,24 +196,18 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51U0FTdGpCNDdBWERwNGxGVmtVZXhTeXhJT1RHZ2FDZXFoeVpKc2tOdnNQY3VYMnRWdzN2X3lnWERwWVh3VUg0?oc=5",
           "date": "Thu, 17 Dec 2026 02:04:00 GMT"
-        },
-        {
-          "title": "المتهمة بقطع أذن محامٍ في المنوفية: غلطوا فيا.. ومستعدة أعتذر لهم| فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdUluX0FRNEhHQkJKN3Zyc0tjS21GYjJSYVM4dzVsWk9HanloZ096OXpGZ3NpajJsekM3NU1aTTFXYUpkbFg4cGZMbw?oc=5",
-          "date": "Wed, 16 Dec 2026 23:06:50 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "12:30 م",
+      "updated": "12:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6674.0,
-          "bid": 6640.0
+          "ask": 6663.0,
+          "bid": 6629.0
         },
         {
           "k": "عيار ٢١",
