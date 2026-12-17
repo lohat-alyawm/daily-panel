@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:01:12+02:00",
+  "generatedAt": "2026-12-17T22:32:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "22:01",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
         {
@@ -114,15 +114,9 @@
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "22:01",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Thu, 17 Dec 2026 18:16:47 GMT"
-        },
         {
           "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس",
           "src": "اخبارك نت",
@@ -153,31 +147,43 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+        },
+        {
+          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
+          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "21:38",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
         {
-          "title": "​\"مياه المنوفية\" تحوّل الرؤى إلى مسارات تنفيذية في ثالث ورش خطتها الاستراتيجية",
+          "title": "مياه المنوفية تواصل إعداد خطتها الاستراتيجية لتحديد أولويات التطوير المؤسسي",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUC1qQlRMaC0tZzhEQk1oTWI4TElQYnNFYmRmU2ctOTl4em96OG9OYXByXzFDSUQ0bUFrWUhvUUxEdmVlWTU3dFlvYVYwQnZWS0YyeFlhVWJsS3BaSFZwdERieHMyMlRzMVJZSEEtV0FTNHVjOXNYaXp6RzNiNTJLTzF2cG1EZlhndVZSaXltN1RFanFPUy1oODBJcV9NMWQ0alZqQnJfaUNMaVdZVTFRUk90UWhNcEd5RDFWeWVCSW05anU1ZUVnUDl6QUswM0pISzE1NEJwQUxhZno0S1pYU0dkYVNTYVVOM2U0RE40QVZidzUwWUs5QTFDR2pjSW01Yl96LVBnR1d6blVxY1RYS2RtQ0dmbXdoUTB3XzhHcE1iWThuNmdUNzRHdHBaeXVOUlk2M1AwOXZDNWdweTh0eDkxeXFkbU8zUDJQaUpHUVR5aEU3WjQ1ZWUzWENMb2U4NWhVNWRFY0JkamJDbVpBRmcyV21IR0hucXNDZXc0ejk?oc=5",
+          "date": "Thu, 17 Dec 2026 20:01:27 GMT"
+        },
+        {
+          "title": "جامعة المنوفية تحتفل باليوبيل الذهبي ومرور 50 عاما على تأسيسها بكرنفال احتفالي السبت المقبل",
           "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sVDktVWg0OVhhZ0FiY3RIeF90ME93bkhxUnM5Z0JyR3FwRjdaSW5ta25kSW5FWktxOEpkeGpoS3k0emQyV0ZtNW5Kd1pfT3BfRVZB?oc=5",
-          "date": "Thu, 17 Dec 2026 19:19:51 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lVXhxRXBfR1ZLMUU4VmhyY0U1TkRjaVg0T3UwSHBfNk5oNTVKdXBIaVYyWkptQk40QnMyVVF3SENmUlFKZEJNMWZQcVloNmpxUFlj?oc=5",
+          "date": "Thu, 17 Dec 2026 19:46:24 GMT"
+        },
+        {
+          "title": "من المنوفية إلى «شق المهراس».. دموع فاطمة في حب النبي: مكنتش مصدقة عيني",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
+          "date": "Thu, 17 Dec 2026 19:45:03 GMT"
         },
         {
           "title": "تصدعات وشروخ على طريق شبرا زانجي بالباجور.. والأهالي يستغيثون بمحافظ المنوفية",
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OblRiY2dBbTlaQXo4VjhydlRRZjl2M3g4WWF5b2pOc3JqTnR2S2FnZDM1S0tZdUU4ZDdhdk1DdEtabEhEUU1SWll0a2V5WU1UeEcw?oc=5",
           "date": "Thu, 17 Dec 2026 18:59:13 GMT"
-        },
-        {
-          "title": "مطاردة مثيرة في المنوفية تكشف شبكة الاتجار بالدقيق المدعم.. وضبط 5 متهمين",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MamFpSWNRZEtwZ1hmSjdMYkliTENTVm82Y2ZNUmM0TDVJVlQ1WG1nejRPenBXRmJuMmZOempQaFdwMTFTWDM1b0lPVHJFdk5VcmhZ?oc=5",
-          "date": "Thu, 17 Dec 2026 17:23:23 GMT"
         },
         {
           "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
@@ -190,25 +196,18 @@
           "src": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQThzNEt6QjMxaWNBZ2hDMnlVQjRPc3l1aTFfRUJndU83TTU0Zmt6eTljZzJ6RGVKVWVkd2NmSzVBLVlTNE44Zi1Zb2FpMnU0ck5Z?oc=5",
           "date": "Thu, 17 Dec 2026 16:45:29 GMT"
-        },
-        {
-          "title": "\"بدعي ربنا يشفيني\"، محمد طفل المنوفية يتمسك بالأمل ويحلم بمداواة المرضى",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VYWpnR3lMLWpGYTJ0eUJWUDVwU2o3S3J2M3FPZm00MnEzSmg5Zi1FcjlIbHNwVHNMbWM5VEJzamNQXy1SV0sw?oc=5",
-          "date": "Thu, 17 Dec 2026 15:57:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "9:45 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6663.0,
-          "bid": 6640.0
+          "ask": 6657.0,
+          "bid": 6634.0
         },
         {
           "k": "عيار ٢١",
