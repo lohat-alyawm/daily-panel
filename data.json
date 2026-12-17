@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:01:05+02:00",
+  "generatedAt": "2026-12-17T15:52:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غيوم متفرقة"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,9 +71,27 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ الشرقية: تحرير 590 محضرا وضبط 110 أطنان من السلع والمواد المخالفة بحملات حماية المستهلك خلال 2026",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
+          "date": "Thu, 17 Dec 2026 13:45:51 GMT"
+        },
+        {
+          "title": "حصاد الشرقية 2026.. حماية المستهلك يحرر 390 محضرا ويضبط 110 أطنان سلع مخالفة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUWpvUzhxVUlnVjgydVQxVlpkZUNNMm9GSXZIOWZoUFU4U0otMWNiN2JVT0lqaHBydW9zbzVmTTQ4am1FRE81UnQtQzBGMTA2LXBrTGNLLWNKLVMzeTkyV20zTmRmM1F0ZEtvam4zSEp3c2pIM2JCcGJhcG5iTDJCRDFKMjJFLVB5M0hCWmRXSDNWTUUxSkNZNEJMVHdiQ2hZMUh5R3NfMHlTZGRTZHR5RmlQY0dpeE5zeWRvLXg3WDBfV0k5OHhUdmZvb1AyaVlYbExjUnJoM3BVc0hnSjY1ZFpHTXFDWFZNMGZ2TGExcDVkaGFWMHVhMWNZMTlnT2h4TFZ3a21wR1RRU0JSSEVySk03aFo3NnEzaFhuQ0x2emRGZjJsdTJJN29Fb0x4d2RLcU8yX2RUblotTDdCTEJsaTdvdmNMVnJHOVR2MnFicEFpaVo4ZWhmVEJ6U0QyeGxzc1d4NGVUazhBTWRXSHdFaDZ3cWRSLUNCN0ZReWlhY214NDBTREFnZHRqV2ZwaWFseHVudjdZU2xKdVkwTWIwVFFCdW7SAZ8DQVVfeXFMT1p3andpdVQ4dkZhVHRfek03dHc5dlBqeTFNaGZETUR3dXU2NTBlZV93NTF1aWFPRDBnS2xSYXFFWU56RF9VOXUxb0t5MzlLYTJJdm5POVNUdUJPRzd3cjI1NkRST1lTTnM1ZncyamtjZTVBTkxBYlBFNm9lck1uSmQ2WmlmOTRRYk45OENoakt5LWZZRE5GcEgzOTdLdTMtMk9vWGR1ZUJ1VjdSYkl3XzJacGZINGt1b3JMOTFFb2R1ZDJSYzhCRUxCYlFwNXNkSGZ6MnJ2Y0stcFhaeFRFMWtFbTVLc2N2TEJoZGV1YTBjQmlUZEtQeHJ3TVlraGZBa0V6S2RydDRRSE1WZ0tEcGFaUnlINW9EZmxTMnZJVWNDTExsV1BzeHdtWFdYOVRCalUzUG8yNFplSWZrUjZvQTUzQXhMbC1ILXhsay1YNzJmcERpbzRYQ1ByRTlIWl9sMlJCbThfZFRUQ3JRTHdoSXQyYVpZZ2FtazEtZFdUSlNCTEcteUx6dU16YlBzYVZtUGFORG5RXzBkNlNyb2J2Yw?oc=5",
+          "date": "Thu, 17 Dec 2026 13:23:32 GMT"
+        },
+        {
+          "title": "إعلان ممول أو مدفوع.. مشروع قانون لتنظيم الإعلانات الرقمية ومكافحة التضليل عبر السوشيال ميديا.. ضرائب على إعلانات الم…",
+          "src": "برلمانى",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOLXRfYVhzY2I4b1FtTGg1TEltYWdNaE9nRTM4VUxaVHBwcUFLT0hHY3lVVEU5eTQ3WjBVQlVrdjZlaVhvM29RWTNZWU5XRHpYNllUMVp2aVNPbGo3MzRoTzEtMTVKMVZMTXlrN2NockhYNnRFeFBVVGJrTTU3Rm5XYkt4elVrVFo5RFdMbVIybW9MMDFUZWpzU04zNmVzbGZ3ODduNVc3ejF3b1RUQ2JkVktWYUk4bzZNXzVYa1VXOEZyNWpvcURXMXZkLUU4Q1RnLWIzdWlBSWFyTFVzUTVHTW1xcl81ZVAzV1RWZXZ4aUphSVo3RVUyNW1RZkNSYUxYY3BuTGxnOEtmSjNVWTJCU1J3UndVbktWU3RBdWNUeFk5Yko5VG9SWlFDSjM5NlR2MDJNWUxIbTMwUk14TVBCLXVNM29fQk1ZcEM0TUFBeXFxNVhRbWhvSlJoa205REFRR0RqNHk5cDRWLW53RTRLRWpTUUw2ZmVySVJCd1FxbnozSzEwV2FyZE9kcjhwQ0V3UzdjZXNWXzEtQ1NqTDktLWZSVXVPdWkxWUhRVERJTm1Tc2lCelVCMEdBQVp2SDlJNTR4azFGRDlNUDVFd2s0MXg1Rm5walF5clUyckNpQXVLYmVtN1g5aVVZdFFnSFhoYUtGREwyUkVIcDJUd2xFZkpmdGtwUWo2SF82Ti00ZFFBOXI0?oc=5",
+          "date": "Thu, 17 Dec 2026 13:00:00 GMT"
+        },
         {
           "title": "محافظ الشرقية يثمن جهود جهاز حماية المستهلك في ضبط الأسواق والتصدي للممارسات الاحتكارية وحماية حقوق المواطنين",
           "src": "بوابة دار الهلال",
@@ -91,30 +109,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRmNmRlg1WVZOUnBDLVB5Q2hoMnZfbmdDSVJqamstUzl0S25KSjBXZHotVTd5Y045MnZiRFRnbVlaWlFRZ29SSnFrUU5hcHhCSWtSWnln?oc=5",
           "date": "Thu, 17 Dec 2026 12:20:00 GMT"
-        },
-        {
-          "title": "590 محضرًا وحملات مستمرة.. تحركات رقابية لضبط أسواق الشرقية",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdGVfdmJ2Tk95ZDF4R0dadzdHLW5NYlREZ2R5U2pFN0ZsV3AtRWMxX05xMGZSWldHOGNjdGVyclJadVI2dEhDYzhyZzFYckM4ek9R?oc=5",
-          "date": "Thu, 17 Dec 2026 12:12:22 GMT"
-        },
-        {
-          "title": "ضوابط جديدة في السعودية لاستضافة المشاهير داخل المنشآت التجارية",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zS1htQmFhSzFuRGFsbWl0TWZLODk1UlRfTHZ2NTMxeHk1dldJN0gwNVY5elhGWnI4Y0JSMzZManQwbjVZZ2dTeFJpMA?oc=5",
-          "date": "Thu, 17 Dec 2026 12:06:06 GMT"
-        },
-        {
-          "title": "وزير التموين: استمرار مبادرة خفض الأسعار وتثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vOVFtenVRY0c3RVdyaHNQV0FsaDFRS3RkQjRGUUdQR0t6N0dVUGRWX3JOdjFWWWJfV3VWVFo3T2cyT2t0MWdyZllOcGVraGoxVTdHTQ?oc=5",
-          "date": "Thu, 17 Dec 2026 10:41:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
         {
@@ -136,35 +136,37 @@
           "date": "Thu, 17 Dec 2026 09:19:42 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Wed, 16 Dec 2026 22:10:08 GMT"
+          "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DS1haSGQwS2p2WHA3TEs0Zi1ObHZYRnpCdEJaTFBxVVdGVTdXZXZnVnlZc1E1WHh0ZFpUMUJUVThocVB5aGV5WEhmZDlBN1hDY2dv?oc=5",
+          "date": "Thu, 17 Dec 2026 06:52:40 GMT",
+          "tag": "بكالوريا"
         },
         {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+          "title": "التعليم من أسفل إلى أعلى!",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRFdUcVVVd2pHQ01kTjRSMi0zaFZwcUUxU0l6UDlNR0RfMUhkTE9BcnBBRGl0RzJwaUctWW5nZHN6ZE9fWjJ1eHJacW5TWXhzVnc0UWhlOUwxRDZ1Z0JV?oc=5",
+          "date": "Wed, 16 Dec 2026 22:00:00 GMT"
         },
         {
-          "title": "وزير التعليم ومحافظ الفيوم يتفقدان مدرستى مصر المتميزة لغات والثانوية بنات",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNNXVKSHpHTUdXbzBnbWtEN0dHQy1XTGZBT3hMNG1UZ3lmRUtzTFQzamdCbmlYeVk1RUgzeUhuMXpaZVdPVWFJTS1NclBvWEN4aE0zMm1oVy1ncGlYX3JjbUZTVUN2MmhqS1E1bkNJRXRNSWtGck5aM1VncW9IbWswTVBSdkczZUVfdFU2X0NYZWN4WjA0NFVMd2NDUzJFSmdxY3JKU3FYYnI3a0hzUU54QXc5MmVYQjFndl85RmltNDFyX3hTc3VKVXdvX25sQjdRLWN4cDJUQnRjNjhDNUpWRUZ3YXpWcVZMLUU5TWNfaVBaSmRhTlozd3pLOHBXa3FSWGNRZ3FxVVdwOHY0dm5BMUl2ODVvYWVLUFVMNFdsZDJnbVZ0UUluQnJCZlhtTjZTaGFoRHJvNlZ1b3BGVlhmZlVwWGVYeEMzQjBhOTMxZWNhcS1iSzFXX3h3Q0FCTlQxME8wS01Rb0VEdzdESXR4RGhnSHNNbGpzejNJSVRQZWRHVDQyektKUERpOGttSkN1c1NnZWZ0VTllbzFaRlZsT2szcHdjOURhRVl1czRLSmhzT1NLVWRyb09TcXBSekV2cEE5eXBteUZrOU1tSE5LWDhzdHZ1M0FTQThRV0lnN1NyZmJ1bjJVSWU2MkZ6U2VBeEljVTJrRHFYXzcxQjNTaWNKQWx1SkhYMDdza3BHckdGN2Uxa1ZyclpTcnMxZFlkdEpFVFZubkNHNzJMM2dIeTh1dVZfb2t6WTA5cUpBcHU5MENNTmhj0gHCBEFVX3lxTE91MHZfZHpMTVNSaUw0dFVVZmZDcU5XT1QycTlIejJUcmF0T2NlcmJscGlpNmNHdDJIa2wzbTI5MVcxdXIxU2VMU3BvUUNEclhuMGJPU2p3S1RBaDZyeDQxY2J3ZjdhWmN0UjBPMFFGbEtBbzdJZlRWRkhBVWJMODduMnpaNEYzQnJjMlV0Ty1uMTA5Y0JiRWNZcjgzbDd2STFNT2NuMGhwVnNKa1FlRFdVSVlsOEl2SUlXOHJIa3J4N0RHWlc5OUpzeFVpWHRJejk2X0Z0RWI1T0UyLVRVOG52THZ2emh0VmF5NE5vZFZZSHNzUjdwb3FWZkN5ZHNveEFVNE9Id2VPLUJWVkJQQUQ3N1AyNUM1UWg3aU9zOGRQUmRSajdHWGtIYjJyU05wcHRNWVB2N2pONll0azNWa2ZpdDdjaU1hb253VElyenhHMmllbnpueFJSV3J4cEh0YlNaLVhsUmJLNkpQNzlXX3ZvaUQwaWRHRENGREZWVFoyQjlodXpSVW9sdE13RkNzZE1TSzBHcmQybmZGOVFTYmdUSUtEU1ByUEVwQWo4OHZDeS1UVUJfWnJQZmZ6X2Ixc1Z6cDJqU0J2NGJHSXBDQVlrdmE4RXpvTWxBZTlneWhtUnRpQWpaZXVIQjhaYUtUMlJmZkQ4UDU5aTJzZFF6YkRZUjBLN01zR3BEY2p4TnRYbUJaV3M2dnBubEN0dGIxc2FSbHBkb2FhaWpTeUdpVW85amxyVFZpcmRqalVUU0tMTjdR?oc=5",
-          "date": "Tue, 15 Dec 2026 11:51:00 GMT"
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "15:01",
+      "updated": "15:52",
       "source": "Google News",
       "items": [
         {
           "title": "بعد نظر أولى جلسات محاكمتها.. المتهمة بقطع أذن محامٍ بالمنوفية: لم أسعى للتصالح معه | فيديو",
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44UjFXYlVjV0tjZktQUzhXMWVyU1hFNkJUVUNvMTN6SVdGQW9ocGxWcnA2ZndmdDNBU200bUcza2JFRmQxcGZkY2c0WQ?oc=5",
-          "date": "Thu, 17 Dec 2026 12:52:11 GMT"
+          "date": "Thu, 17 Dec 2026 12:51:56 GMT"
         },
         {
           "title": "بالصور.. أورمان المنوفية تنظم معرض للملابس لدعم 150 أسرة من الأسر الأولى بالرعاية بقويسنا",
@@ -200,7 +202,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "2:30 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
