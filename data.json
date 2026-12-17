@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:01:11+02:00",
+  "generatedAt": "2026-12-17T18:37:39+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "18:01",
+      "updated": "18:37",
       "source": "Google News",
       "items": [
         {
@@ -85,6 +85,12 @@
           "src": "صحيفة الفرات",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ranp1QndQZmVRYi1XMG1LYWZjRFRRdDZ3ZFdzRmVObGV6amk4Q3QwNFE2WnJEb19veTlPUWFzTUtzN3AxamVJOTNsNUdSOHc?oc=5",
           "date": "Thu, 17 Dec 2026 14:05:22 GMT"
+        },
+        {
+          "title": "محافظ الشرقية يثمن دور جهاز حماية المستهلك في التصدي للممارسات الاحتكارية وضبط الأسواق وحماية حقوق المواطنين الاستهلاكية",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jbmRVYXBrZ01LckdZSzZRWUdpTDRfOHQ2SEVRb3hGWkdZcGcxVndQaHF3LU1HRk45eUY5T1ZkbHF4S2hfSFdhY29aelBsSlJnZ1FF?oc=5",
+          "date": "Thu, 17 Dec 2026 14:02:45 GMT"
         },
         {
           "title": "محافظ الشرقية: تحرير 590 محضرا وضبط 110 أطنان من السلع والمواد المخالفة بحملات حماية المستهلك خلال 2026",
@@ -103,18 +109,12 @@
           "src": "برلمانى",
           "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOLXRfYVhzY2I4b1FtTGg1TEltYWdNaE9nRTM4VUxaVHBwcUFLT0hHY3lVVEU5eTQ3WjBVQlVrdjZlaVhvM29RWTNZWU5XRHpYNllUMVp2aVNPbGo3MzRoTzEtMTVKMVZMTXlrN2NockhYNnRFeFBVVGJrTTU3Rm5XYkt4elVrVFo5RFdMbVIybW9MMDFUZWpzU04zNmVzbGZ3ODduNVc3ejF3b1RUQ2JkVktWYUk4bzZNXzVYa1VXOEZyNWpvcURXMXZkLUU4Q1RnLWIzdWlBSWFyTFVzUTVHTW1xcl81ZVAzV1RWZXZ4aUphSVo3RVUyNW1RZkNSYUxYY3BuTGxnOEtmSjNVWTJCU1J3UndVbktWU3RBdWNUeFk5Yko5VG9SWlFDSjM5NlR2MDJNWUxIbTMwUk14TVBCLXVNM29fQk1ZcEM0TUFBeXFxNVhRbWhvSlJoa205REFRR0RqNHk5cDRWLW53RTRLRWpTUUw2ZmVySVJCd1FxbnozSzEwV2FyZE9kcjhwQ0V3UzdjZXNWXzEtQ1NqTDktLWZSVXVPdWkxWUhRVERJTm1Tc2lCelVCMEdBQVp2SDlJNTR4azFGRDlNUDVFd2s0MXg1Rm5walF5clUyckNpQXVLYmVtN1g5aVVZdFFnSFhoYUtGREwyUkVIcDJUd2xFZkpmdGtwUWo2SF82Ti00ZFFBOXI0?oc=5",
           "date": "Thu, 17 Dec 2026 13:00:00 GMT"
-        },
-        {
-          "title": "محافظ الشرقية يثمن جهود جهاز حماية المستهلك في ضبط الأسواق والتصدي للممارسات الاحتكارية وحماية حقوق المواطنين",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OR2Nub3dUc3Jlby03eUVLZkx3cDFEb2NXV1JjLVVoSzRmM1ZvcWVaZ242MU5lX1dCQU51c0pjYnNveGw4TFpXUEF4YUpNXzdlbHc?oc=5",
-          "date": "Thu, 17 Dec 2026 12:46:04 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "17:37",
+      "updated": "18:37",
       "source": "Google News",
       "items": [
         {
@@ -155,12 +155,11 @@
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
           "date": "Tue, 15 Dec 2026 12:06:13 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "18:01",
+      "updated": "18:37",
       "source": "Google News",
       "items": [
         {
@@ -194,16 +193,16 @@
           "date": "Thu, 17 Dec 2026 14:43:00 GMT"
         },
         {
-          "title": "فصل الكهرباء عن مستشفى العربي وعدة مناطق بالمنوفية لمدة 3 ساعات غدًا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GLUFSSEZMazRwbmxnaThxOTdteDZUeG5CWTg4eEk1RWNOazJISkhHLXF2Szg4TU1qSGw0TkZHRWp5VnNPcm9lOGItUC1YX0RVNjIzZVVsV01nR2dqZVNV?oc=5",
-          "date": "Thu, 17 Dec 2026 14:41:00 GMT"
+          "title": "دموعها هزت مواقع التواصل.. الحاجة فاطمة تروي كواليس اللحظة والدعوة التي أبكت الملايين",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tdmhCOGd1RVZmVUYtWTVkSDdGVFZ3UERhNE5sQ1dmTk44X3lHX0hjbjlic3hyZDlBS2NFdjBlTlNUM0RYNm1V?oc=5",
+          "date": "Thu, 17 Dec 2026 14:24:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "5:30 م",
+      "updated": "6:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
