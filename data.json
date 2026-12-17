@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:01:09+02:00",
+  "generatedAt": "2026-12-17T11:43:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "18° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,13 +65,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 10° · غايم"
+          "value": "21° / 10° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "11:01",
+      "updated": "11:43",
       "source": "Google News",
       "items": [
         {
@@ -105,18 +105,24 @@
           "date": "Wed, 16 Dec 2026 19:12:00 GMT"
         },
         {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
-          "src": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdmJyNF9uTlBkY2tOMmFjdFdDcG1vTjlSRU5sYVhiQzNJWV9lbGdpaXM5MngzcEhrUEVEVkh2Y1A3MHY5QXUxSjdhOVBNOGthMURV?oc=5",
-          "date": "Wed, 16 Dec 2026 18:56:43 GMT"
+          "title": "تحرير 29 محضرا متنوعا خلال حملة لحماية المستهلك وضبط الأسواق في ساقلتة بسوهاج",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNcHdBRWtGSzU3cl9DRERfNGJ1a1ZTMXZvaUpvUUF0X081ajdHQkJfRzBieDVSMFhGeUZ4b1BtYlU5LVBkZVdFR25qd3UwTEpOT3ZFYUtfTGkxc3RMUDM0U2dJd2pSOV9fSU9GTWtpOU1NUDZzVWpVdl9tbnNLOWlrcDdmQ2tIWEpuNW1FWG5JTm9DSGk3aGpzSlFLZ0hOMFNoc1FMNlQtMVpKM2F1Tm81X3N3T0RzemF1djVJWWtkWHF0eVc0RGlSOG9kX19SQ0J1N1dlR01MckNpNFdrSnhVdVdoV1lnQWx1NGtJeklFWHlyZkdMZm51Q1h3cnpzNFBKQ2tPNXJrTjN2VU9ObHE0QjVNRDE0Zy1OSVlzTEota2tkbnd3cDFjVFk0T0RSLXJKWGZwYkxuX1NSWnZOTDliLURiaGVJZEVKaWM5dDF5TmN0RVhac0ctYW9DZTNmckxlSnpPdkpyWFJKaW1EcWRpYTRwLS1IeWFZVTl2c19DS25JZjQtWGJPeVJuWVJUWmZVLTlUem52M282YVlSYjJfeHRwR1RzQm5xVDhPUUVLWmloeHc1c0sxNnBIOTlWdWdxTDZ5WnZzMEV5dklQZ0F4T3lQXzhUOEZGMHJCUjFSMTM2VmFCckl5X3B3OWNCYWhEM2fSAewDQVVfeXFMTkhxYUh0UUR5Y2o2RXJsSWs3NzZrSlRheWJjOE9hc1Nrd3lRMGYtb1E3bmpXUTl0dXcyVDVMN2xOQUpGUUltOEVLTUowSGQ4UjFWX2U0RWw5RjBNczNRN25pcU02bGlFNG00THVIenFnR1RBbi1pUGt2TWtGWXduc2pNMm1CbDlfWVllelc1STM3dnRjSmpHcjhBYkhqRlQyS3FXLVJpR3NNOFphZmpiMHBiTEFRNms3Y2dOcHdEcGVfOXVuT0RaZEdhLVcweU1LZVlOVFJ5M3pyd3BBcnBwUW9DRTZ1UzItV09Vd2t3bHlfR3JzeTJPUkpjYkpHR1FlcFIxRXlXVWpIbm56V19jeWsyQ1VPMGw1OU1GUF8xSEVUTzFvMVJ0S21mQUxqRWQ2WmhZU19mUlZIUUQydzRaWEROWjFXcl9SRUZYLTh1RFNpNDRpcVItTDB4ejY4M3FncmxseV96cVpReTVnckJSNjV4WWJOUE43S0d4dXlxcEtfM1RlcnRRTEQwVTQ0MHhldFVwVTI4akl2SnNfWE1udl9zMkFEZDdBdWF2MUI0c3A4MkJIX0lpYXFrcWVYcW1Nb1VjTDhWZGtoTVJCOVgzOGRvSlBjWGN1UUhaVTF3bE4xYnFCUEtUZkRYN0sw?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "11:01",
+      "updated": "11:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: الجامعات المصرية تؤدي دورا محوريا في صون اللغة العربية وتعزيز حضورها",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQUW1BYUFLTDNIM3NnY0FFNEM0bC03ZXlmNm9kX3VJVG0ydUZKcDVJX1FDbXUyUjhDd0VVNnB5dl9JTmZEQlpFLTdfbU5RRllLZk5oeWRPNTMzbTJBN2lzU0EwQUxINlNlSmJIMllFOVhwaTZadWNGdmlUUFVIUWJxQkJ2VTZSUERQWExlOTk4VHBjaUJ2SXZBcUpoQi1HMkNmUFpiVWtXSEJFWWVmSnBDeTg3VFducVc4cWpSZEs1Tzg1RmpjR1BtWm9fM0c3SzFuYjE2amhXODFlZ0tCZTZhd1VTYUp2NHl5ZXlEQUhoTV9xbE0tb2NBd1g2XzNCRXdJRVFWTEsxMl9uR2dMV0hOOGZXaE0zNlFSSUVidFFRRkpPeHFKcXczdmhRZGdWNUZhb1hhWW9vV3JiM0NUQmRBam9wVjFYX0Z0ZTdaR0xrVDQ4RGt6cjR5SC1LYzRuV1IzZjcydjY0VnhCODBGazRXQVQ5Nm9WZlBQS1JTRTRtU1BrMUgzbE1jMmlIczdRSlM1VlFJcE1uRVhCRjJHc2lSVnByaTNnQ3JnVFdDTE1URjFWNWQ0SDNoZDBqVzJLVUJoUm1JeGMzOXl6QmdWRVVGeGhqR1NmZHBRYURaenBaZ0pIbkY0dDU2Nk9JVWYzellMTERlR190d2cxWHNZS3h1eU9Nc19EMGVGTzdabXVoSWZvV1NXdmZrbW1jWjU3MjJ1Xy1WM0ZqTTBXVU9CNkhNSnN5TG9SaFFDNnJMXzdfZm9hc1VXWVZ5NE5nVzlJbmw2M1czemlielVibDZGd19rZzZCUGxrWFhKUUVXX1J5MGxVajhTSFkza3hIaTIzSHI2d21CUGpNM0F6aUZoT3drem9hQTAwUG8?oc=5",
+          "date": "Thu, 17 Dec 2026 09:19:42 GMT"
+        },
         {
           "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
           "src": "شبكة تواصل الإخبارية",
@@ -147,18 +153,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Wed, 16 Dec 2026 21:50:02 GMT"
-        },
-        {
-          "title": "قرار جديد من التعليم العالي بشأن التقدم لبرنامج دعم المشروعات البحثية بين مصر والصين",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOVnZDRzlGWWkxYnpuc2lQY3ZPZFg0eEJYYWQxdkVXdWZ5NDZWZGUwWjFONzNvd0I5c0Zaa0xiOW1rSVlyNzVzU3J5NkhVR2paNHhhdFdTeGV3blJYTnNaN2dnRVFYdWJxN2N4bEhfamNBVWtjQ0w0Z2lMNkFCOEh5bGN4VEhMY1hldzhTSG83UFpXNmh1TUlaQ3dHSm0zNUNjZjItU2loSFBUM2t6aENhbllUUDZ6Y1A5V1VKcVFIbE5hZWc3SkJjSGhpRS1qRTgxYWNDTmQ2a2Rrdnp4Y3RwdTRVNENWZUwyOWNKUU5uSG5NQm1HcnVWX3BwQ2tZeUwydGFLMldaN0MxdDltQWw2c0gzX2xNR0o5WkhRRy1RZXRFYzhfVW1QSnVoeDZrMnNZcHo5ckM0Q3o2RTlkQkFsUXRkcm52RFMzNUszU1NtRktDZkl3cDRQSzFVa0FXem1IVk9fQXVXcUxDNEw0c281VmQxZDJaUHg5Ni1DY1NIYllfSkxlYkIxbncxRkh4N0xUZWdnSllIejhIeUdNNVVMX1dRWlR1ZGZwLWZWMUZFUU54LWQ0dkppTk13eENkb3hXSU5XOER2UlJNazlscTdLVlBxdDNJckJsV0pHLU84cXpVRzZxUkdhNkItRjlacGRMRVRRbU9acjZFcjQxQXBYNnMzd3kwaF93YTNDSS1lSzZIX2VrZi02MHZjRnRPOVl1ZWtDRndRNGduLTFwSFM0bUlBWjMwazlfMWVTQ2hKc1Jua3FTdG9Wd1VjYkhEbURYN05XRTJpNXJfQ0NuQWVIQ01jWFhoWmV2aHhGMjVIdnNSTXdIcDhSaUVmWlhVWG12aDRPenF4cGFEaG5nQkZBZWJVQUtRV2pmc1ZTcFdjYmwyUmsybVNQNTR0MjItbE9zSHJfTVlJTm5GYTJ4WkNZQVVXQmt2YnhJV3RlODNYbzVOQnFnc2RJYtIB3gVBVV95cUxQa0NwNGFGcWFtSkRfVzVBaVpzdnBjWjNaTjF6QzFQckF4UG00c0dONllpY3RaRGFSY05vRWtRY2tYS1QzOFlETHF4OGNUVm1obzNuUkRYUmtCUGstSjRlcTM3TDJZOFFuMDlsUks4U1p3UHItTGlrV0d5VlQ2QVIteGJyY2wwUnN5VmZJeExCTkN6S1lVdDFXZkY1OTZhZXR3UDNlWXFaNDIybzJZLWNwVHE1VWx4NjEwZ0w4Y2hOdzdKOHFnZk9LNkhCMXk1WXRHdk9qZnM4aVpLaGx4c2xnMkxlSmEyR2prWGxBOTJrbmRCaGtnWHVEcTRjdW50cGszRzJfRGw3bkhWYnRvR250OGlqaUNRNEt2TzRGR0VMc2lPY2FYRThmMVdpSl9Zc2RQVk52dHRrNXQ1b1NsTDYwd21vN1E5aTk3ZkFEeXdGSXVLWjg1dzNHTlUzQnlYcmFTTUVPRnlQazBvcjF4a3BqYVJpMkljZW1YRkdvcU9nclVXTTluMWdscXVPdUtGQVg2QmFDNWhHZXZqelBzRDdjdXhfYW9TMFdKdFNLc0dpNVFHVUpBLTVFeW4zMnJqT3MtczJ2R0l3QzFtWjVvRlhsWFF5X0lLTGJXVVp4WHRFS29LTTczNHQ5OTl3M0tXUWR0VWpNSVF2eWhqcHBlckQ4bDAtRXNGTElzT19zMzJTdUd0Y3dIeDhoTTIxWGFYMXlEdXhLRUx2WWNMZ183cllHcXFMY3BYRFl0eXMzRXpLZDl6MHp5QVJWWGFha1MzNzZfTFprT2M3VEpyS1RVck5RLVRHbXljcEpPMzdaYmJZd1ZOdVRQdnNIczM0NTU3czFvM2ZBODNkaHdiZW5oTUtZS2ZBNkJUdWxHQVN4cHd2V2JDWnJseWcwUWJIYVo1RlFzQ2l1dVBGN2FzekZqQnNhd3hVNmdRYU5kSGpCcXNycmQwYmtUbzR3bFNia0dsUQ?oc=5",
-          "date": "Wed, 16 Dec 2026 20:41:14 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "11:01",
+      "updated": "11:44",
       "source": "Google News",
       "items": [
         {
@@ -201,23 +201,23 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "11:00 ص",
+      "updated": "11:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6640.0,
-          "bid": 6617.0
+          "ask": 6674.0,
+          "bid": 6640.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5810.0,
-          "bid": 5790.0
+          "ask": 5840.0,
+          "bid": 5810.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4980.0,
-          "bid": 4963.0
+          "ask": 5006.0,
+          "bid": 4980.0
         }
       ]
     },
