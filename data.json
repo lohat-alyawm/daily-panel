@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:47:14+02:00",
+  "generatedAt": "2026-12-17T11:01:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-17",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-17",
-      "updated": "10:45",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "18° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-17",
-      "updated": "10:47",
+      "updated": "11:01",
       "source": "Google News",
       "items": [
         {
@@ -93,30 +93,36 @@
           "date": "Wed, 16 Dec 2026 20:00:16 GMT"
         },
         {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» مطلع يناير للتجار الملتزمين | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa3NNVVpYd0FIbWY5UldCYjc3dXo1eE9Va1NSMUZUaGFKeHlrYkVGZGwyMWRYU1c0VXFfcVVNN3J4MzZ2cXFOWHZsMnp3c1FjTFNMLThHYzJSdWNqbncwQ0l2VWZVaVlKWXp1dkJjWUhwU2tDaFFKQWp4LXBrZUswWVMwLTk1MDBuS2phYUE0QjNVT3lUSlBtNW14Q0liOFBnQjJLUE92YWgyUzIzZ2k2WWFia1N0YnJsbGt4UWFWVWNLMzRKN3RaUXBiOU5nb1JqWV9xbUFnRUo1bDZPUWptZmc1WGxHQW1KcnQtV3RLRWhMVUlBS2tTRDQzdHhqS19iX1R5Ymp1UzFzVG55MDkzRGp3UDJIcFc2NVpET2xXb3cteHZERDY5amsxejZhSkI2SGpUYjJERWRhTHBpWTZ1ZkU0LXlGanRYQUkwc1h2Z0Qxck1La1lQQ2RSUFVuUDNjMV9IaUNZYk41NE9mNlZydjBseG02dDlDWTBlRVlxOUNlVXpQOVh2YUtaYVMxRFVIdldUaHM1aURsRER3LXFYS00tcFgyTU55WC04TjN5TjN1eE1oU1dLcGJlOXZGX0hSQXNSWTNHMGNqTG81OVVUOV9mRjFHTVZLR1hlWVJ3RzV6aGhlZEhjNldGWDZ0d25YRHZEamw4Zy1TZjRXRXZIWWtZajZDb0pPSG5pZ29kRWJBM190MmRUVHVsVFlOZGRhazBYSkNST0RrLVUwaUhiYWdpRW9YVUhldF81SEpEakJXNEVjTWRIRlQ5ZzBIM3h0Rk5MYzltNTJRdzZybHRYRTRRcXN2dk1iajRjMlJRdV9EcjgzOFJXNE5vS1hqbWs?oc=5",
-          "date": "Wed, 16 Dec 2026 19:41:53 GMT"
-        },
-        {
-          "title": "أيمن العشري: تكثيف التعاون مع الحكومة لضبط الأسواق وزيادة المعروض السلعي | أموال الغد",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNb2dybXJkOE16WG80MkJZM1pJdXNSQ0l6WWg3TmFBb2JVQjQyV1NYUFgweEFQNFBZbm9Oa3Q1MHdGd3JIWTk0akVIY05RQXptVk0zMTdBbTFzZzY0S3N4NUp4MmszRXEwSElwbEJST0RzWkc2b1Npc1FMWmtJUWh3YXdMcXFOTmt4Q0hVU0N1Zlh2amVJempla3M0YTVBQzBjRDR6RVlwaVZ3cHpjZml4U21CTUc1aDFUMFlCbnlUMTJlajRib1prYWpPYUVic0dZTHlBczZJbGdPMjlXZGtnN0QzdTlKY3BqRGtSdnNHQ2FmN201WWt4ZWJtYUtnV2pGSy1xVWVZUlJiYUQ4Q0V2MExsZjFsS0cyemFjMVZmN09fdjIzZ1RvY0EtM1FmU2JPZUstRHRZVmk4MnluN01za0RJTWRzaGN2dkxvYnhCMHc3Q3dfbWRvcTNoS0FzZ2FJUklwQTR0dEtVQ0Y4MXVQdVpCTXdQQ0RXVlpELWxMM1FjMXEtRUs0N3J6bG1XUk8za09RbUlaZnBuTkJPdFdCWTlJbTZ5YjRSVWVRdnZucnR4OThMT19JVEhLSkZPalg0eWw4a1poRG5TVy1hb0pzQ1RLUVAzNE0xREd5N3NGZ1pWVkN4U1hoaHJyelRsSmRZQUpETjJBbkw3LWpkTFNPQTR1c2R4blNyTWxnVU5SdGVGbFgzeFJ6LW1tbjFlNWhUZ0ZPakJORDRtTWZEOVRmRERXM0Y4azYwcW1jTDYyS2dYRlgwdmY5ZmtwODRveE1Hd2pnakZmN3dOcjhzVmJRbklKNXRoRzlDN2M2YWtsemFRbWY0dElOU1ZYZjFnZ0JUUHFuS1owN2VWZDlMNjlSR29WVjZ3U3lI?oc=5",
-          "date": "Wed, 16 Dec 2026 19:40:54 GMT"
+          "title": "حماية المستهلك يعلن شهادة صديق المستهلك في يناير 2027 للتجار الملتزمين بالقانون",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02U2gzMzFYT2ljMG1pZnNrcXhOeURxZWVpYTJ2b19hUUY3Wl94MnBJS1c5OVFtWVY5eVQzRzNhd25vSEFfd0FpaXlPOVBtXzZyekZv?oc=5",
+          "date": "Wed, 16 Dec 2026 19:59:45 GMT"
         },
         {
           "title": "وزير التموين يبحث تثبيت أسعار السلع حتى نهاية رمضان والاستعداد لمعارض أهلاً رمضان",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPU0pRemZZYUh0WjQ2d2I4dHpjcnpuMDdCQ3U2VWMwdFhFemlOQU5nMDFWMmh3QmM3X0FSMDhuYlA4Mk5aQ0U5aUZBZE84TXZlTnU4NFFGNW9oLU1weVNmQ2hHLWstbThUTVppeURWS0hpbkpNSjRkNlZaVDNsaVNPQWZvUDFEcGpYbThGakpmbmVlcklKQXEyMHNSWE9TX1lZRGtOby00OGFtdlpVN0w5LWNoa1k0X3E1Z3U1c0ZPTHJVZXNQcnhfd2UzNUFYZjkwRmJyd0xPM29PN0VsVGtKVzZ5clVYalJaSWZYQjdTN0ktR3dKUmswb1hoYzdtSFNIUTV3TkF1eEprTzdGTTVTZDdMY25CRkhWS2ZkSmV4M0tqMlI3a25lek5HWlNubnpxb0lzVElYcXNkcGRmMUhKSHdka3ZHZ0hmSDh6V1pIZ0JNMzF1NUNJUjI3RTZwOUNKZFY5NzhYcU9xS0N5aUtzMG55cFB5WXhKa1g2ZFVBYVpiX0haamtvNUNBRGtucnp2aTZYUFctZExPTjFEVHRYNllCSWVsVnJlYzAtTWhoYm1lLTBUdnhQajN6RlF2ZVJfVko0UkNXUTd1b0NzLUgtTkdIcEVRYm1MSjRlNWFHTUNlTG9PU2FiYWlRX3BOZElNaVdvZVdWU0UzZm81MUN3elpqajBxR1VDcURTa1VLUdIBigRBVV95cUxQZml5S3BvaFhwVDVCNUFGZ0x2N2NxdFo2Vm01RTJNNERwM1laUUFUZE9WckUya0lKRjVXQWNzTkFxYXZROTJIX1hkX0hYTlZWOGV3SUFfUU5TZkVvM3pjUm00MTVoX2xvN1RCbnVmQkZta1FsMFVFMXJjU0g2dzl0TGdXN2Nla3FJQ0VlV1A3R28wSXRDUEUzYVVXQUpDb1Y4MnpZLWU2UEpsQUJwZ3U0Q1ZEckFyU2NTdVQzX2RQRmNuV1AyS0NfcUtNa1A3LUdzNjdDNDdlNnE5OUxqODVETHE4bXUzSXNVd2tRTDFKX2VOQ0stQ1JWcW1lSGZ2NlROaDBJc3pXeDNZV2VQQlZ3VzE0QkFDb0w5andjU3J4clBRcXRIU0N4NG4tM2lVUzk0YnRFS2x1cjJsdTZwRmR5cmgzZFRwM0RaSXNlWHFTTzhlVlQxUzhjd213dmlaOWRVc2o4T3dvbkhPM0ZabmowYnNDUUhCYXFTbC16NzRMeUMwSHgyVmEycDZ1UlN1YXpQSGdwNVo3TTRqeWRwQVphOTc0ZGszZWNnbGJxVDBvc2U0NDNKWjdLUnFFemNvMUhiZVpYQnVOTU1SRGYzaGxnRjczOGxhS2RuWVlXcGd0T2tpb2tmY295RGlSVDZvS0ptZUkwdzVmNnZEa0t6M0hMRV8tVEdxSHRYeGc?oc=5",
           "date": "Wed, 16 Dec 2026 19:12:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للتجار الملتزمين في يناير 2027",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdmJyNF9uTlBkY2tOMmFjdFdDcG1vTjlSRU5sYVhiQzNJWV9lbGdpaXM5MngzcEhrUEVEVkh2Y1A3MHY5QXUxSjdhOVBNOGthMURV?oc=5",
+          "date": "Wed, 16 Dec 2026 18:56:43 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "10:47",
+      "updated": "11:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز التعاون الأكاديمي والبحثي بين مصر والعراق",
+          "src": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1M3gzSHBXR1h1VHFhbHRwV2V4UkZWOW9QMmxzNjNJVTlsTlpBTVFGQWZ5SGpzdXl2eUZ5WERMVFRFbWp0RjFtTGJnSHg1WEZRWDIw?oc=5",
+          "date": "Thu, 17 Dec 2026 08:51:06 GMT"
+        },
         {
           "title": "البكالوريا المصرية 2027.. المواد الدراسية ونظام التقييم وتوزيع درجات الامتحانات",
           "src": "شبكة تواصل الإخبارية",
@@ -147,18 +153,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOVnZDRzlGWWkxYnpuc2lQY3ZPZFg0eEJYYWQxdkVXdWZ5NDZWZGUwWjFONzNvd0I5c0Zaa0xiOW1rSVlyNzVzU3J5NkhVR2paNHhhdFdTeGV3blJYTnNaN2dnRVFYdWJxN2N4bEhfamNBVWtjQ0w0Z2lMNkFCOEh5bGN4VEhMY1hldzhTSG83UFpXNmh1TUlaQ3dHSm0zNUNjZjItU2loSFBUM2t6aENhbllUUDZ6Y1A5V1VKcVFIbE5hZWc3SkJjSGhpRS1qRTgxYWNDTmQ2a2Rrdnp4Y3RwdTRVNENWZUwyOWNKUU5uSG5NQm1HcnVWX3BwQ2tZeUwydGFLMldaN0MxdDltQWw2c0gzX2xNR0o5WkhRRy1RZXRFYzhfVW1QSnVoeDZrMnNZcHo5ckM0Q3o2RTlkQkFsUXRkcm52RFMzNUszU1NtRktDZkl3cDRQSzFVa0FXem1IVk9fQXVXcUxDNEw0c281VmQxZDJaUHg5Ni1DY1NIYllfSkxlYkIxbncxRkh4N0xUZWdnSllIejhIeUdNNVVMX1dRWlR1ZGZwLWZWMUZFUU54LWQ0dkppTk13eENkb3hXSU5XOER2UlJNazlscTdLVlBxdDNJckJsV0pHLU84cXpVRzZxUkdhNkItRjlacGRMRVRRbU9acjZFcjQxQXBYNnMzd3kwaF93YTNDSS1lSzZIX2VrZi02MHZjRnRPOVl1ZWtDRndRNGduLTFwSFM0bUlBWjMwazlfMWVTQ2hKc1Jua3FTdG9Wd1VjYkhEbURYN05XRTJpNXJfQ0NuQWVIQ01jWFhoWmV2aHhGMjVIdnNSTXdIcDhSaUVmWlhVWG12aDRPenF4cGFEaG5nQkZBZWJVQUtRV2pmc1ZTcFdjYmwyUmsybVNQNTR0MjItbE9zSHJfTVlJTm5GYTJ4WkNZQVVXQmt2YnhJV3RlODNYbzVOQnFnc2RJYtIB3gVBVV95cUxQa0NwNGFGcWFtSkRfVzVBaVpzdnBjWjNaTjF6QzFQckF4UG00c0dONllpY3RaRGFSY05vRWtRY2tYS1QzOFlETHF4OGNUVm1obzNuUkRYUmtCUGstSjRlcTM3TDJZOFFuMDlsUks4U1p3UHItTGlrV0d5VlQ2QVIteGJyY2wwUnN5VmZJeExCTkN6S1lVdDFXZkY1OTZhZXR3UDNlWXFaNDIybzJZLWNwVHE1VWx4NjEwZ0w4Y2hOdzdKOHFnZk9LNkhCMXk1WXRHdk9qZnM4aVpLaGx4c2xnMkxlSmEyR2prWGxBOTJrbmRCaGtnWHVEcTRjdW50cGszRzJfRGw3bkhWYnRvR250OGlqaUNRNEt2TzRGR0VMc2lPY2FYRThmMVdpSl9Zc2RQVk52dHRrNXQ1b1NsTDYwd21vN1E5aTk3ZkFEeXdGSXVLWjg1dzNHTlUzQnlYcmFTTUVPRnlQazBvcjF4a3BqYVJpMkljZW1YRkdvcU9nclVXTTluMWdscXVPdUtGQVg2QmFDNWhHZXZqelBzRDdjdXhfYW9TMFdKdFNLc0dpNVFHVUpBLTVFeW4zMnJqT3MtczJ2R0l3QzFtWjVvRlhsWFF5X0lLTGJXVVp4WHRFS29LTTczNHQ5OTl3M0tXUWR0VWpNSVF2eWhqcHBlckQ4bDAtRXNGTElzT19zMzJTdUd0Y3dIeDhoTTIxWGFYMXlEdXhLRUx2WWNMZ183cllHcXFMY3BYRFl0eXMzRXpLZDl6MHp5QVJWWGFha1MzNzZfTFprT2M3VEpyS1RVck5RLVRHbXljcEpPMzdaYmJZd1ZOdVRQdnNIczM0NTU3czFvM2ZBODNkaHdiZW5oTUtZS2ZBNkJUdWxHQVN4cHd2V2JDWnJseWcwUWJIYVo1RlFzQ2l1dVBGN2FzekZqQnNhd3hVNmdRYU5kSGpCcXNycmQwYmtUbzR3bFNia0dsUQ?oc=5",
           "date": "Wed, 16 Dec 2026 20:41:14 GMT"
-        },
-        {
-          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
-          "date": "Wed, 16 Dec 2026 18:58:33 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-17",
-      "updated": "10:47",
+      "updated": "11:01",
       "source": "Google News",
       "items": [
         {
@@ -201,7 +201,7 @@
     },
     "gold": {
       "asOf": "2026-12-17",
-      "updated": "10:30 ص",
+      "updated": "11:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
