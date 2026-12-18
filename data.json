@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:44:43+02:00",
+  "generatedAt": "2026-12-18T15:04:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "14:30",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "14:44",
+      "updated": "15:04",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "14:44",
+      "updated": "15:04",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "14:44",
+      "updated": "15:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "مستحملش فراقها.. تشييع جنازة مسن لحق بزوجته بعد أيام من وفاتها في المنوفية | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EM2UtQ0VpVzNRbnN5X0pVc1hPNGlIb29ZQlpnMjZQZm5LejExTVZybm45WFV5dnQ3YWc0S2F6NW5NUFh5VkhHR3RpNA?oc=5",
+          "date": "Fri, 18 Dec 2026 12:57:33 GMT"
+        },
         {
           "title": "محافظ المنوفية: تحرير 497 محضرا تموينيا وضبط ألف لتر سولار و10 أطنان دقيق سياحي مجهول المصدر",
           "src": "بوابة دار الهلال",
@@ -183,18 +189,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOWTRXeWk0Rk90Zm80ck93RnF6ZXJvZjRSOXl3Qk1lN0hxNHU2UTRldXEyV3dTc2NyNENaYTFaTXdMcDhXdkhNaHVxX1VKTVA2T04zQWFmemNqUmhSTTNyY2Q4WnFOWURZSVBxdXhIb3NmQUlsT1JReHQ3RFAwUFg1TlhJQnVURWI3a3lEUGxvVnZBejJtY2s0SkVKdlhrN0hXblJhM19DRjFUZFpDWDNwVW44QmdDVUZfZ1l2bFRMeTg0MW1ONE1ySjZBQzVsYVV4UFFwY2RLTGVPbEFtWHpvRXEzbnZ4czdwZWg0emxPbFVWVlRUY0NuRmlZNmdEZ3BXWGxjeWhpc1gyNmt0eUd0M21Ba01NQ25Lc3ZHRWMteFdCSG9xRm92UmltekZYYm1MaThaU0R5YUVuNTE2SjIzZDJPZzFyN3BWTENhSHpMTzJJSjJuLW8waktYQU1QQUh5QzBVWER3aDN4SkpCMEJyVV9YUFlWenlLV091cnB6SFZpY2RkQk1wWV83bFdod1R1azBDTFdyMm53VVdzclJZSEgwNzNFTzFzd1BwSG9FTHdNSlNLR2s0LVVWZnNYa2VrUEHSAbwDQVVfeXFMUF9mcmFmU1RkS3NUanh4Q21HLXZNM21pbWJiZm9Nam1MclpiNkNsdU8zbVdpSmNqN1RsUmo4RnY2N09vZVN1TGtWZ1Q5QWdNemk1eWU5dkNiMkk4Zlp3Z0QzdU5LN0RYdm5UdURhWVRITDNtQnVTSDk2NjNaUHR2Y0E2eXF0dWo5dlVRS1NieS1hczVjTHdjeEVrZG9ZUWVGYjloY0hFdkY2WXVYT0JDWlhlX2VseFhQTi0ycVRFVkE3a3hEcUVwNUwwelc5SUhHb1gyQ3dRVEUteHRrQ21DZHRKREMtLTd1cDFLc291WXRhRFVLUGxJSjJWV3JFV1VyWG5sa2NWTExjdUttQjFXMWgtQ25ON1FiRFZGSVNlZ0YtQWNkaTFlMFkweGFrRWtGVmhVZU5hQkI2dWdpT01xbWpmUm92Z21Ea3FndEJGdEN6Q2pFT3g4NEhsVFNZVXVTMVNUU3V5bE5tZVlfM0dfYXQxMVEwV1pHdXRzZnVnOGRXNjlMUWtrYkJleG05cmxqZUF4d1ZLUmExSE5XRi1OUzBUVGpZMVNtcjZEX0NHRTVreDAxcF92T3hVX3ha?oc=5",
           "date": "Fri, 18 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "وفاة \"كريم\" بضمور العضلات في المنوفية واستغاثة عاجلة لإنقاذ شقيقه",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPd2V0X3lpaGZWWndhcEJpbEtMSHc4OGNycnpmVE1hWGRHS01UVjRPT3dUVTdmWXN2S3lCYlN2YjJGLUh0QUFLTHVaSmUwQm9DRENpb01USk5KRjdoczYySkNJVmNleHlVZldxTHJ3MWtaMDgxWWU3TV9IajVacC1PcExiY1BJU1VwLVkyaXNjNG1uaTZ4VVBmZHlNamVFZ19la0ZVU3ptNGtNYmR5R0RXdDFfQWF5M1FSX2ZQeWR1ZzE3UHRmdW1na1A0UlNMRUtWYVV4bXJkZFc3YTQtSm42NVBDeE5oMktNRk5NSG43cGF4OHVFV2drUjBQVDVHTXM0RWQ4amNRbGpFUXVVazhtRzIxanItOFZHcWFWLUxYTU1HLWRsVUdFQU9qakltM3pKVjF2RHpoOEdfcHB1ZzBYczZ0WS1lVHc3MTBQaUFqVWM4eHp3VzBKS25yZHduallyT1R3blM5YVBndW5RR3lVcHlVTzFvdFU1UlJMcGhwZW9FOUV1bmRET29FTnhncmNFaEgzcHRGSU5IXzczMFYxVWU1UnhSOVVzakIyNVpXMUJUWU1qeHJUc1RlV0hoLWxUV2lCV1ZqV1hibVFkeTc2bVBMRUR0TGViSWJkOXFMRmRNZXo5VlV1cTlsblRydmZvUERDNDNuMXRZd3puN3Y3YVNTcVRiand3TXl6QnJjUkJXck81aWU0a0J1ZFk0WTJCYjJ2S25QOFkwYkMxUUpzS0QwV0HSAboEQVVfeXFMTlcyR1Bmd1ZSQ1JfaGJ4bVNDQXdyeC1aQlFQeThTbFhkWktBZTR1Nlg5YzU0MnUwZlJvb05ZbTBRSlZGdXJxYVRaaFJHekVRcGMyY1k0b2N6dFFiV0s2Um51Tm85YW9sUGhlNnZvRVhMSnRUYXZpdmF1a1BPZng3WXdqbE5jWUtuVFZQbGpYRVMxRTRNZWJ6SUV5c0VSaXpwYkU5bDZkMVdZeWtwZFR1eVlsRXZUaC16dWRuaU5WYlN1ZUhCRjRIa0VCazFyNW90VFRnUEdXbjhscEx4b0lQSnUyb3pyQkhRSllMQm1lMUQ2bWRFZUdKUTREOTh2LXpKLTFmNFRlUTJ2UjdxcmlDVm9LdGgzWXhyVmV1Zm9xWHEweW5ZNkZqNURGZXNlenRBRFBHMTI3YzB4cGRPa2t6S185WWtBMk5QdUtwSHA3Y0xDckFybjFvWk44YVBFT3pVaXhTOVl3U0tzNnliSlZIMktVOEszZlFtd21CX2g1Ym9WaGcwa2E4TlZIU0lTU1dhajhhLTRsYkQyV19iT3NMaHV6YkJiTXR1Z0t2Nm5mcHU1aW9JOVViYlM4NHJESHlIRmYxdk1jX3FjbkVkeFQ2Q2JOWklKd1dmbFFIdFZMUm94bDJTdjFuVGRDVnlzUEVpbU1kS2Vtd1hhMnBZLWxfZFRpS0Q4TUkzSjdBTXpaSGJRVDNEVTFweUhVY0ItenlTQ04tVG1MTm91Q200ZTNseGRMclZqWVpLLVpR?oc=5",
-          "date": "Fri, 18 Dec 2026 08:35:27 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "2:15 م",
+      "updated": "2:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -204,13 +204,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5805.0,
+          "bid": 5785.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4976.0,
+          "bid": 4959.0
         }
       ]
     },
