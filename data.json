@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:40:34+02:00",
+  "generatedAt": "2026-12-18T22:03:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "21:40",
+      "updated": "22:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"حماية المستهلك\" تتابع تسعيرة البيض وبيعه ميدانيًا بغزة",
+          "src": "وكالة الرأي الفلسطينية -",
+          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRW1oT2ttWUxOMUdHclZpWklsSTVUaG9RQlFoZWl5NU93TjV0WHRqT1loN2tpclJLTE1ERVpCdmFhSVRLcEkxU19JZTRUUnJ3TUtWTHBNRmkxTjEzTDctOUN6NXY2Vl9wRUNWR29fanNzLTAtYnZpVGhhU1FOUE1BQ0ZCU3V6WEhZYXI4eUFfaW84MW1lWk5KT1VGcjVFdHFmd1dGNVIxQy1OWXZXSkpYSEJuS0NrcElBbmlXWHZ2NGFEOVZXV21zUTFPNlRqU1l0YVVHREMwd0ktWkVuSzE5SFhQWnlfX25JUmpZVGdLSHVjY2dSZWltTld4VGpUSEYxbk5JajdoUmRQWnF3RWZETWpCXzBnRDR0Umc1RVdEX1A0SE52azRkVWVqckZKM3prNTZGSnQ4SVhvRXNEaUZiZGZpaEZzUmVMVFcxdUU0REVTNkpxVjk3U1hxMXo4WkwwLV9SNF9KS3h1Sk85eGZfTXR4cEJxSjVyM2xuRnNjZ0Z2LXpPaTdUZmlnY1JIWU9rRE5ZWnU3bTNPUTVQVWZYNG1xSGYzWTFVSnFWVXFoR21MTzlrOGRZWg?oc=5",
+          "date": "Fri, 18 Dec 2026 19:45:19 GMT"
+        },
         {
           "title": "لا يشمل الاستيراد والتصدير.. \"حماية المستهلك\": حصر التعامل بالليرة السورية لا يؤثر في توفر السلع",
           "src": "صحيفة الثورة السورية",
@@ -97,18 +103,12 @@
           "src": "قناة المملكة",
           "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOeXJBVU1VdU9ZQTBzbU5ISG4zX1UxWXJ5N240NlFPYnEzYmpQVDBxZEVLT1NrLWlmRkVZYVFsXzB6NFk0Q05POHo0dWtDSHVIVkx4alpHM0xzNXQ3QXlvcnplazdzOWd0cUJXLVhOYXI0NnpGUU82MS1fcTN1UGhCTXpxbVhhU3ZYQmhfaHY5cWNzaU1NUjBqR2xEMnB1S3RDSXdUakJyeklMek5TV2xfVHhOSU5wNzF3S0J3ZG5DTl95Ukw0Z1I2d09QV01WUm04WjlQLVp2THJqZ0lkOC15MzU2VDJhOE84cFZJUTVQMWJSQkd2eDdnLV9kSzI2MkFTUWxoMjZDcFBRREdvNDl3VGh0bDdNckgzWThlLTRWdlBUUVV5Mmd5Q3JUREhpX1R5ZXEwSmVuSUZvS25WeWhZWTVfbzZER3hqTlpwR1VEWjZyc2hheWlPeHRpczRaYmRQQW9qS3lGaEFDZzVJUUNzQkFpYk1fR1U0SWZFUFY1YnpfWjloTzhEa1YtTldXR2JnOHBlWUlSRGlIR2NFaGdkdElObmFQNFQ0eXdtN0QtOXVNZ3N2a0prRU9tTGFOcUxHS25OY1hCQWR3akxjQmlUOUkzTW90b3phdzMzajBSVzJ5N05CRDFUUkt5N3dJYWZhX2VOb1BPUkc5dklpeEdjZGFGSlRRQXdNYzY0U2lIaVVrRXZqcXUzY2dXdmxSRjdkVUFBbW8wZlAtZGlQNDJ6NVZ4WmdOX01qU3Byc2R1TkgwYXE2REE?oc=5",
           "date": "Fri, 18 Dec 2026 15:45:13 GMT"
-        },
-        {
-          "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
-          "src": "صراحة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUmg5R2ZYcElHR252S3ZMQ0JGdWxsMG5jZlRXaXhDRFBLamRQX2NXTDN6LUowbTVSSWdIak1fdkJYZkdfY1d4SXJucV8tbzQxd28tUEhSWE5qUklRUDdjaDVlVWdRMjhfbVotcUVoN3cxcXpQRGZlSDh0Z0c4c3JBV2d3bGtIZ2lRTi1YRDUwYXRyMXppWnMxTmgzYXVid21SRHZ5UWxIemZ5bDE3RHlMdlBXemMzOXVieVFOMG9sM2tPX0pfUTl5UTZ0QkE5SlpiYkU5Vk10eVh3M2UtWjZGWWtaZnZyZjFNa0hyeFJhV28xZjBIUnFfb3AyUG1Ud2JJTXkwZHdBdHdidHctRk1FOWlyeXZyOVMwNjl2X0huaUE5UnA1U1VScDRNSW83QkxHRzJlOUdJaW9Na0t1MDhyQ0VIcGxLaFVVZjYtX2t0bmQxQXM?oc=5",
-          "date": "Fri, 18 Dec 2026 15:42:21 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "21:40",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "21:40",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "جامعة المنوفية تعلن 700 منحة دراسية كاملة بجامعة كيان لطلاب الجامعات الحكومية بالفصل الدراسي الثاني",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxNZWY5UHRHcU9XYVhSRmllRHRIdXNUdkJrc2JHaHpYc0dnSTZBSy0xNFgyVDNHRDlucVBFZzhhLUhrSzhqRDJqbHVJM2RPcmhDM2VEVkkyN0dHQkxxMjA4dk5tZ0xqLW44V0VodDdpR1VPb2ozOUo2dVdldkF1bzcyTWdBbUwxejRhampqUjBQNjFpbDVGRGV5X0hWdGFMTkxvZTZ5clRobWFjSGdwekNXNWp6bFNUVl8ybUJwTXgxNW9ON3ppcFlPRXYzcUdXc3ZRRFpiWG1ZOUZ1Qi1WU0haUVBfcE1kLVh5Uzd1RzdhazZibUVZZGt4V1JRXzFXYkFWdUVSbDRBREtkNXZMaEVJWDV3RUZrQ2dqLU14c2dUcDBYdFBvcmVBTWVJUHR1eUVIckc0SkhiaDlRZWVEa2QtV1VUQU1mM2p0eG9NNThZd25ld0VYWjJSN1FQSWJNdnR5VG81V3VyZHV3el8wTmdMM1ZtSDRvc3JpXzVYZjVCZGRHNUd6SG16UUluNnVKaHdYWGw1LXZzZkdTM2RLZVRpa0VacFYyOC1FQjNQZW5Ld09BUEk4X3lnaVllVTRtUWdsZ3JibjVXWHFRb1kwZ29qdmhXYUQ4cHYxVTR5VzdFck5rWUc4X09oR2hWNlI0U2dCVHFOVW9wNTgzTUVRODBaWkNGNXN1elNFY1JXeUltMGFtMHNBS09VV2U0LWR2NGtxLW8xc3lEVDl0cXlIbTRmb3pUNjBERUVLLVFicURSQVdkM2Z3WkIyUVVETlFmdjhMY09hVmhIWk9xeld2cU13eGJ3a3JySHA0cmthemtlcGJfWklrOHpBSTVGUjU4MlNzUmlJNW9BcWhCMHFsRmJiNE8wQVo2dXJPNWtfMG5MVWdWejVrQXFaYlJqQzlHUEtUX3pveDNiV01UU3JhRHRMbkgtWkNfYXdiaEFQM1JJNFQ0RnZCVEt6d1FMLUxvNTB4ZTQxb1I5dFJUSEt6alE?oc=5",
+          "date": "Fri, 18 Dec 2026 19:18:00 GMT"
+        },
         {
           "title": "متلازمة الأذن الحمراء.. جامعة المنوفية تستجيب وتكشف الحالة الصحية للطفل محمد",
           "src": "الوطن",
@@ -185,12 +191,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNZHhXTU14bU1GTlgwWEVtQ3pLQUstbWFiYXpSTVBveklLT0tjZWlEVm9YaENEdUxEbUZLbmZSaDI3LTFmdjdXajZLTUprQmFRZS1iY0xJbGM2Y3VDd1VYTDgxdmJ5VjR2WGxNelY1Y0R3Y0pLeHFRSm9STmlYN01Fb1kyOU4xdDVueGFpRXl5dWlrcVkyMTdEczh1ZlBKMi1FejZNbm0wMnhPQnRXVXMzWjhzdVpDZHVtcUxUTnNSY2x3M256TWR3R3FrV1BsN0s3MTlzRDUwRXhVMDN0cGxYUUFjeDBXNm9aNmJSMGNuR1lTQWx0NGh6OXlxTWVyQXVDMGI5Yl9hbHJFeVRiUnZuTEZRX3JuaUZMQWFlRjRYaXpsSF9qNVRjN0Z1UC1LWXlCdHdOdzFDQnVZUEdXRktyWUF1SEVCM3ZaQ05GbEl3SlF3ak05OXJUVmhva3BCemp4aHpZWFJzRVdwd2dNMXc3RnpIZzMzNm1LQlFjVXc3bkxyR2hMUXRnWFo4aDctcUpVXzdUWDRRYTJjWkV6VlR3VExaV2E0MGJBN3FPc1VxWEJPanRMakVDeXlHRFNnS0h1Y2NjQUtpUHRxMDctVEZ2QnBuSjhSa0xrNkJXYjBacTVLSUtVZnhqd0VST2dfUkZjMlNTZWE0WGV4QkR5cnQtZmdXcmlNUWpWRTZXdHZzVnFVQXg5MUdKcUFVRHJrSm13ZDdJT1lTRXBJZFpvOGRreWtVVmpMZjjSAbwEQVVfeXFMTWhyX0xNdHpQMU9PTGZwN3d6c3lvSTBNU1RIUjZheTdpYlE1clBYVlBzd1pwaUFNWE9ZS0lMZzZZenFETndNQUgzT3BCU2toUUF1M0p3Y2x1YkJRdzBmSFlMREFBOEZLZ1VaUjJnU3I3VXl3aGh4UEhJS2lKNkVwbjFFM1NqZmx3MTlEMmdkQmd0cExCUWJ4UFdmZFQzQmJ1b1g2TGQ5TXJ5Wk02c3kyNnQxeWtkeWloZFhseFRMWVlrUF93WEF4RVd4WklwV3g2bzBJMjBLZzVPUXJLbDM5TWUzcFJPUHllTTVkRExzSllzalJZdFVQZkJjTldOQnlsd1ZBOUtTcUhYTGtFTzZodi1ONElxVW8xVlRYT3M1SkF5dnptOVdrT0RReDZURVBjWFIwV1ZISGN2OGtLN2VqRlNaZUNVNlI3VWluQjBqZFE3NzV1S3k2dU1qVkRYUkxSWDJEMXlROU45czRtMDVNTDFHWnlldjdxYkN4NzUtbHhSVDVJLU53UFRHZjl2b3J1LVhmeUJ5a3hDMW51QXZLT2RPeC1INnJLaXNSVlpPU1ZIVkRyRm5Cd0h2QUtwQl9BZGRZZ1AtUkdDTUl4UnJsSkJDZ1c3OTIyM3hPbV8zWHVieGtsRTEzRWJQLWlxZ2h5Q3ZXZFZwamZ4YTFJYnhIYk9aaEtpdlpjQzc5bjd3Nl96aTFOZUE0V0lvYmdaUkYzZlFQLWNWY0NZbVA1MVpMVDVOTU1KdzBmR1FsU0Q?oc=5",
           "date": "Fri, 18 Dec 2026 17:43:04 GMT"
-        },
-        {
-          "title": "تشخيص نادر ومتابعة مستمرة.. بيان رسمي بشأن حالة الصغير محمد إسماعيل بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQLUtOYVVKVkZvUHl5TzN1YUpCMGNIeENPZ0Fwd1NXT3FERGpfYmQxemVULWNHaFhyUkRqQ1E0ZXNILUVZVnc1WVcwSExoVi10cXhtZzRWSnI1NTdjWnNwOWpCUGpYaW1yRGNyUzUyc0VYbVpPYV9JaG9nelkxZEJxU1FWWFdmVjRBR2o2WnpWRTNvX0lrcjQ1b3VtLXY5RzJ6M3Y0QkUtaEFncmszOF9ZU2EwNlpVMHNtWnRsUzJfT3ptdDB4dXNrYVlwX09FYlZ4ems3WmZ0R190WmxzWHlxNk5XWUtDZWtvTURwSnRXSWYtdGJiSTh1RXJlalBZUW1uZGlwVE9TbkgyVVNiVXpEcVk1Uk92R1pJbzdrX2p6alZnM0JObWx6VTRMZVR1QlhnOTQ3M0tOY2FnTzc3MlljdHF1R3lsS01Rak9IWFJKd1NSZnUwX2xqNUJZM2xkZUZEY2FwV2JEeXBOM3V1bzlGRlNETWRzSFNWMmxWcU1BdTB5VkxiSkpDSTRPTGFCTVprdnZRS2QyaWN5b0l2d2Vwc1hYUVlqbFZRQmpZUFpPUHBtcHdieWpybXJmU29Da1dQY0dkRXA4czdYMUxsckhUQzRxLUFINllGNTBQSENaSldlQXhDd1lrM05LRU1raWctbDRpQ3hoOEVweFdSMjdZbl9NeTN6X1Y2QzZiQnlWX3VxLXhpMUFRWWtrMUVzZHhNNVllU09wR2pKSTVUczhOcTI3NHlpbi1SeHJEWWJpSGRmY0tmV2YwWlc5VUFiY3Q2QnUwemtuZ2xLd0VTVUMwZmY5UkxBZDhrQlk5aQ?oc=5",
-          "date": "Fri, 18 Dec 2026 17:20:49 GMT"
         }
       ]
     },
