@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:49:04+02:00",
+  "generatedAt": "2026-12-18T03:01:14+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "02:45",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "02:49",
+      "updated": "03:01",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "02:49",
+      "updated": "03:01",
       "source": "Google News",
       "items": [
         {
@@ -130,12 +130,6 @@
           "date": "Thu, 17 Dec 2026 21:29:00 GMT"
         },
         {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Thu, 17 Dec 2026 20:05:03 GMT"
-        },
-        {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
@@ -146,12 +140,18 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRkEtYmJYVjJrWl9ocFZfdTRyRmhyam5OSFZzRDhvREF3eXB2eHF0MmlHYUh0M0VSU1BNRExETm5jUDJvYTNwZlZRekZfTk5DT2dQRnBIZUlKLWF1UkgyQVI2SmtaWDNTN2p6dmxSMXVfZTFraFZpTzJrUUhENHN5aDJ5WDN2eTFXcnFDZjBKQUFPVlpJcTRaRTZlaXpMQlFRazZYNTNfaU9ud3FNUUNRVncyU1p4MU9WX1VxenRqTmVPUWVWcHU3OVliR2NJUEoxYmdVb1pDWmlTNjAwUjVhQldrZVBfTVFCUElhZVRpTDl0TWRJZzFrUDZkZHlHN01Ta3ZLVWFPbUNEc0VZTHlnRnhyRmNXcnJuak13aHhyQURLdXZZd3Y3VEw3TC0tVFNRSzl1b3JwaWotTHNFTTAzV1NxeTU3V3JmX0tMZGE4cHZhM25JRndQY2tZQVdCN080MmJQM1VMWHFIZV9QM3JIMVJHWDA5MXBJNEFpd21tVFAwVUNRcnh5aTFFRWxkX3Q5MUEyaS00M2gzNkdKMm5SakdvVFJUaHktN0xSdFZsLVdDNURtT3BjbENIZ3Qxa1lzUlVBd2JJNTRWU01LeDZ0eGNzS25VeExHY1hKZE5oMEM5cjZkaFRBbHAtS1Q2UXJQSnM5a2Z3aVNMT2gxZk81VlhtNFJJU3ZWS3VvcERmUS14TnpWdmJpUVlKZG4?oc=5",
           "date": "Thu, 17 Dec 2026 13:43:05 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي يبحث مع السفير العراقي تعزيز الشراكة الأكاديمية والبحثية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOYy1VSy1WUDUxR1FQZzhYLVB1cmg1QkdScmExUGFvV3JZcExZSUNSZjZ4dFRjbDJpMUVvcldzaHJTNzU3eEJINnRpdTF4cUE1T0pzZklhYlBEa1g0MzlOUHBTb2FJOVBHX1BPNkd3RjF5MU82RzFsRVp6S0tfZU5uSnlKUkdNVkdTZV84RFNXMGowZkIyb0NCY29HVk9COWZWdENTeklhUUNaNzNPTkxIVWhIbDN1MzRiSURXRzhCRXJ1ZnRlX3JkM0hOSGdYSUhwT0g2M2VtdlQ1Qk8xZXZSMjJjaGt3NW0wRENTYm5UUEJZeDFNaWJvUlhia1k0WTlzUzZFRWpYQUdsbjc0NmE2cG1JSy1EcnBob2RXWnNrTW8wRUl2Umo1X2dqVUk1Y2Q0ajY1ekpkNzBrSkNqS2xTQ0t3QXhlQlZvd0t1UnlMUXJ1T3p1cENmVUl3bjB1N0lGeWU5WG1ERmQyMzI0Umc?oc=5",
+          "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "02:49",
+      "updated": "03:01",
       "source": "Google News",
       "items": [
         {
@@ -185,16 +185,16 @@
           "date": "Thu, 17 Dec 2026 19:46:15 GMT"
         },
         {
-          "title": "من المنوفية إلى «شق المهراس».. دموع فاطمة في حب النبي: مكنتش مصدقة عيني",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
-          "date": "Thu, 17 Dec 2026 19:45:03 GMT"
+          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
+          "src": "جريدة النهار المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fblBpSlRpczYtVWRITlQ4dlR2ejVxRndWZFl6eXV0MEdjcEt1eFdrTnM5WkJYZDY3cXdxck9Nc1lWRFFNV2F1c2t6bmE?oc=5",
+          "date": "Thu, 17 Dec 2026 16:51:47 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "2:15 ص",
+      "updated": "2:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
