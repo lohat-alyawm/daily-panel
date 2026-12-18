@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:04:04+02:00",
+  "generatedAt": "2026-12-18T21:40:34+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "21:04",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "لا يشمل الاستيراد والتصدير.. \"حماية المستهلك\": حصر التعامل بالليرة السورية لا يؤثر في توفر السلع",
+          "src": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSl85YnR4azNLcExsU2R3UHExV0pLRXRJN21NSG9PLV83STIzNTZDNVpEX0lwMGpKNHRfN0RpakF1QXhXWkFEU2pVOUtYWXBRbnRDX0dWM3FQMVBwSmtfTDZIM08xQ0pCWEY2aGdxR1dnSktXRmE5SVdadEZrMDUtSnRUb1Y4eW85akRhcWpfTnV4NjZKVk9Oc096b1lJQVpGS0NqODNCWEN6UGl2eDN6czREaXh3X1Jsa0tRb3N5V2JIdi1sYWZNa1NzcnNUNjQ3djlyWFE0aVl4RWJRLWwtZVBwVXRNMFVTOEJzdHRBWDAwNHYwZFJ2VXR6c01nN2VtOGR3NFF2Q1I0WWcxd3l3WnJwc2lZSlZWYzFGUjZDR0ZzZFRHdTZMemJB?oc=5",
+          "date": "Fri, 18 Dec 2026 17:48:35 GMT"
+        },
         {
           "title": "رسلان يوضح أهداف حصر التعاملات التجارية بالليرة السورية",
           "src": "Ultra Syria",
@@ -97,18 +103,12 @@
           "src": "صراحة نيوز",
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUmg5R2ZYcElHR252S3ZMQ0JGdWxsMG5jZlRXaXhDRFBLamRQX2NXTDN6LUowbTVSSWdIak1fdkJYZkdfY1d4SXJucV8tbzQxd28tUEhSWE5qUklRUDdjaDVlVWdRMjhfbVotcUVoN3cxcXpQRGZlSDh0Z0c4c3JBV2d3bGtIZ2lRTi1YRDUwYXRyMXppWnMxTmgzYXVid21SRHZ5UWxIemZ5bDE3RHlMdlBXemMzOXVieVFOMG9sM2tPX0pfUTl5UTZ0QkE5SlpiYkU5Vk10eVh3M2UtWjZGWWtaZnZyZjFNa0hyeFJhV28xZjBIUnFfb3AyUG1Ud2JJTXkwZHdBdHdidHctRk1FOWlyeXZyOVMwNjl2X0huaUE5UnA1U1VScDRNSW83QkxHRzJlOUdJaW9Na0t1MDhyQ0VIcGxLaFVVZjYtX2t0bmQxQXM?oc=5",
           "date": "Fri, 18 Dec 2026 15:42:21 GMT"
-        },
-        {
-          "title": "ضبط أكثر من 10 أطنان دقيق في حملات تموينية على المخابز خلال 24 ساعة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
-          "date": "Fri, 18 Dec 2026 11:29:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "21:04",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,21 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "21:04",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "متلازمة الأذن الحمراء.. جامعة المنوفية تستجيب وتكشف الحالة الصحية للطفل محمد",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLSnFDYnliWmk5N3lyWXNGSEtldTlQVDVXVkF4OXRwTGJRVGlxTEdmbHpfMjQ0c3A2ZGNaTU01Z2E4alFhUmlQNnFaMkxoZW9wVFplRVZFSEJaR1ZO?oc=5",
+          "date": "Fri, 18 Dec 2026 19:11:02 GMT"
+        },
+        {
+          "title": "عباس العيسوي يستعرض أبرز أعلام التلاوة في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWUp1akhaMzFZOTgwMUZGa2c4eVQzWVlWc1NSRDlLS3l0UHVPdmxmcVJmOEJZN2xzVXJYUDZ5Zm8zT3o2M083eGJENUVyUk9EUGNWLVJWekNwWXRj?oc=5",
+          "date": "Fri, 18 Dec 2026 19:09:39 GMT"
+        },
         {
           "title": "غدر الأصدقاء يخطف فرحة عريس المنوفية| «تـوتــو» قـتــل صـديـق عـمــره بسـبــب كـلــــب!",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -179,40 +191,28 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQLUtOYVVKVkZvUHl5TzN1YUpCMGNIeENPZ0Fwd1NXT3FERGpfYmQxemVULWNHaFhyUkRqQ1E0ZXNILUVZVnc1WVcwSExoVi10cXhtZzRWSnI1NTdjWnNwOWpCUGpYaW1yRGNyUzUyc0VYbVpPYV9JaG9nelkxZEJxU1FWWFdmVjRBR2o2WnpWRTNvX0lrcjQ1b3VtLXY5RzJ6M3Y0QkUtaEFncmszOF9ZU2EwNlpVMHNtWnRsUzJfT3ptdDB4dXNrYVlwX09FYlZ4ems3WmZ0R190WmxzWHlxNk5XWUtDZWtvTURwSnRXSWYtdGJiSTh1RXJlalBZUW1uZGlwVE9TbkgyVVNiVXpEcVk1Uk92R1pJbzdrX2p6alZnM0JObWx6VTRMZVR1QlhnOTQ3M0tOY2FnTzc3MlljdHF1R3lsS01Rak9IWFJKd1NSZnUwX2xqNUJZM2xkZUZEY2FwV2JEeXBOM3V1bzlGRlNETWRzSFNWMmxWcU1BdTB5VkxiSkpDSTRPTGFCTVprdnZRS2QyaWN5b0l2d2Vwc1hYUVlqbFZRQmpZUFpPUHBtcHdieWpybXJmU29Da1dQY0dkRXA4czdYMUxsckhUQzRxLUFINllGNTBQSENaSldlQXhDd1lrM05LRU1raWctbDRpQ3hoOEVweFdSMjdZbl9NeTN6X1Y2QzZiQnlWX3VxLXhpMUFRWWtrMUVzZHhNNVllU09wR2pKSTVUczhOcTI3NHlpbi1SeHJEWWJpSGRmY0tmV2YwWlc5VUFiY3Q2QnUwemtuZ2xLd0VTVUMwZmY5UkxBZDhrQlk5aQ?oc=5",
           "date": "Fri, 18 Dec 2026 17:20:49 GMT"
-        },
-        {
-          "title": "أُصيب بكسر في الجمجمة.. سيدة تتهم شخصين بالتعدي على نجلها بسبب لهو الصغار بالمنوفية | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mVVZMbjJFMldoLS1vUjU2dzBjZ2tRd3BGWjJybW9rR3FnYS1kTTFUam5jTDk1LWpmOUl3NTNfdko1NlBGbEh0UTRidw?oc=5",
-          "date": "Fri, 18 Dec 2026 16:57:33 GMT"
-        },
-        {
-          "title": "متلازمة نادرة.. فيتو تنفرد بنشر تشخيص حالة محمد طفل المنوفية وبروتوكول علاجه",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54N2c1R2dXdVhfN3h3U2NIWWhDbmhyUF96NEpLTXJiS1ZEOS1HTUdPMmRDanZ0eXVPa1BTSHhCalh3RlhNRkF3?oc=5",
-          "date": "Fri, 18 Dec 2026 16:52:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "9:00 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6634.0,
-          "bid": 6611.0
+          "ask": 6629.0,
+          "bid": 6606.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5805.0,
-          "bid": 5785.0
+          "ask": 5800.0,
+          "bid": 5780.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4976.0,
-          "bid": 4959.0
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
