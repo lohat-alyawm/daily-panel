@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:34:57+02:00",
+  "generatedAt": "2026-12-18T14:01:43+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 8° · غايم"
+          "value": "21° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "13:34",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "13:35",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Thu, 17 Dec 2026 23:42:39 GMT"
+        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -130,12 +136,6 @@
           "date": "Thu, 17 Dec 2026 23:13:22 GMT"
         },
         {
-          "title": "متحدث التعليم: اهتمام ياباني بتجربة مدارس التكنولوجيا التطبيقية في مصر",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QWx4TC1Wb0hRRTl2eEliV091RlUzam82bEM1Qngya2lxbXR6Y2dQMDc2QmJPbDlRcUxnOEZ6YlF0SWhfTy1z?oc=5",
-          "date": "Thu, 17 Dec 2026 21:33:00 GMT"
-        },
-        {
           "title": "آبي توشيكو تزور مصر مجددًا.. متحدث التعليم يكشف التفاصيل",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "13:35",
+      "updated": "14:01",
       "source": "Google News",
       "items": [
         {
@@ -173,12 +173,6 @@
           "date": "Fri, 18 Dec 2026 11:10:01 GMT"
         },
         {
-          "title": "ضبط 1000 لتر سولار مدعم و10 أطنان دقيق مجهول المصدر وتحرير 497 محضرًا تموينيًا بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yVFJ2M1RBb0tQY1lNS1Foby1JcnR1TkU0SmNhQUtITjZ4WUdsVjRvVm9URjRJVWxrMmE4THk4OFNuZWF3bHc?oc=5",
-          "date": "Fri, 18 Dec 2026 11:02:34 GMT"
-        },
-        {
           "title": "تحرير 497 محضرًا تموينيًا وضبط 1000 لتر سولار مدعم في المنوفية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xRVdLemdoQlU0M0pDdE5tRDRSdlNYTUQ5QkxPSGJSOUhQLUpUbDUtam5mT082SURFSTFPeDBVRWkwMDhnTTd3N0VvZVI1NXl5NTdGQThrOE9wN1pi?oc=5",
@@ -189,28 +183,34 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOWTRXeWk0Rk90Zm80ck93RnF6ZXJvZjRSOXl3Qk1lN0hxNHU2UTRldXEyV3dTc2NyNENaYTFaTXdMcDhXdkhNaHVxX1VKTVA2T04zQWFmemNqUmhSTTNyY2Q4WnFOWURZSVBxdXhIb3NmQUlsT1JReHQ3RFAwUFg1TlhJQnVURWI3a3lEUGxvVnZBejJtY2s0SkVKdlhrN0hXblJhM19DRjFUZFpDWDNwVW44QmdDVUZfZ1l2bFRMeTg0MW1ONE1ySjZBQzVsYVV4UFFwY2RLTGVPbEFtWHpvRXEzbnZ4czdwZWg0emxPbFVWVlRUY0NuRmlZNmdEZ3BXWGxjeWhpc1gyNmt0eUd0M21Ba01NQ25Lc3ZHRWMteFdCSG9xRm92UmltekZYYm1MaThaU0R5YUVuNTE2SjIzZDJPZzFyN3BWTENhSHpMTzJJSjJuLW8waktYQU1QQUh5QzBVWER3aDN4SkpCMEJyVV9YUFlWenlLV091cnB6SFZpY2RkQk1wWV83bFdod1R1azBDTFdyMm53VVdzclJZSEgwNzNFTzFzd1BwSG9FTHdNSlNLR2s0LVVWZnNYa2VrUEHSAbwDQVVfeXFMUF9mcmFmU1RkS3NUanh4Q21HLXZNM21pbWJiZm9Nam1MclpiNkNsdU8zbVdpSmNqN1RsUmo4RnY2N09vZVN1TGtWZ1Q5QWdNemk1eWU5dkNiMkk4Zlp3Z0QzdU5LN0RYdm5UdURhWVRITDNtQnVTSDk2NjNaUHR2Y0E2eXF0dWo5dlVRS1NieS1hczVjTHdjeEVrZG9ZUWVGYjloY0hFdkY2WXVYT0JDWlhlX2VseFhQTi0ycVRFVkE3a3hEcUVwNUwwelc5SUhHb1gyQ3dRVEUteHRrQ21DZHRKREMtLTd1cDFLc291WXRhRFVLUGxJSjJWV3JFV1VyWG5sa2NWTExjdUttQjFXMWgtQ25ON1FiRFZGSVNlZ0YtQWNkaTFlMFkweGFrRWtGVmhVZU5hQkI2dWdpT01xbWpmUm92Z21Ea3FndEJGdEN6Q2pFT3g4NEhsVFNZVXVTMVNUU3V5bE5tZVlfM0dfYXQxMVEwV1pHdXRzZnVnOGRXNjlMUWtrYkJleG05cmxqZUF4d1ZLUmExSE5XRi1OUzBUVGpZMVNtcjZEX0NHRTVreDAxcF92T3hVX3ha?oc=5",
           "date": "Fri, 18 Dec 2026 10:00:00 GMT"
+        },
+        {
+          "title": "انقطاع الكهرباء عن مناطق بقويسنا صباح السبت.. تعرف على الأماكن المتأثرة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTGhSZVhFVUphMHkyQWxtY2d5djJEOEpvaDExWjU5QVdheDU4eXZDZTZBTm5CSjdOejFhenRvMVlidDhzZy1aZEtXcFZGSFVzQi1vbnEyS0hGb3JEWWlGRUFZek5YS1lZc0UzNHJia21USFRUVnlQcHJmaXJzeVhLdjNVUk9JR3lLVzFNbFpWc0JLTzBVSEdqVWNqY3RjV0tkM01CWjRkcllsYy1SS3pWc21fa2tZOTZrYl9ad25hM2IwbTFXaUVvN1RSN21oQlNGWWxMT3R2Z00xdGwwLUljakFXVDRLZlNKNW1pQzMzRUU5cUxZNFJKX20tY3FLYThzeldUbEs4V2t3MUdraWMxUlFFMTdWQ2lFU1VtNTRBZFNFMmtFTFNpQUtKbEhDLXFkQVE0VVVGcmNOMEhTVzlBeXVmQTA3SXMtYk12M2F0V0dadzdMaUFMZHA0M0I1eFF1YTQyLTFlRHVIWHU1OUZDNHc2Q0Vyd0FJMTlxRG01ajU2elFYWE91Q1gzV3hxbFZlZ09YVnlJTV9KWnRrcncyZTVfaHNlTU45c3Z6cVZOeFU0czh6MDlsYzFnWFpMUkZ1UHp0U3QxRHR5X0JaRlg0OWsyZDVpQ19ZeFY2WHVEc3R3OXo5aEtBeDJoYjhSTDZoMmZtZ05xQnJIa3F1M1BN0gH6A0FVX3lxTE9IalZxRFlmNld3ZmxmWXpuRVhDY0hid2xLZnBiSEZiTkl5MFVMRmdEV3BQSTcxNGFmUFBFS3BleUNXUkRZTXhnV2M1TjBUeEJINjBoSU1wdjdSNXc4aGJEeV9uMC1fYnF6QThOX2d4SzlyWUhQVmRwZ0E1SEFyc2ZGVXFkbUgwZjZrT09aUHFkSndHelp3UnYtQlMxeWxidVc1eUxDOTBNVUlVRDJWbm1xSVpLRXVpOThoMHI4MUR1bk41WTEzRF9nU2VQaGpJOUxfVkJwS1hUWEJta0NWNkdjd0hrektXci14UVdoZHdxQ3lhQThuVEozUHBzUUFlUFFCbnI2dTVaY0R4NW1vTDE4Q1V0Y2FBWmZJMm5NcVhaYVA2RDdyX2FmWDhCWHFUaUI0dFlNaGV5dW5ZMUQwSFpiVXBkR3Q0RkZ6TnFDUWxtZHBHMDIxVS1vVVVGSW9EZ1NqUDRJX05NWmxHRGREREg0Q0tUNEpSUkxEZVNZSE55RWk4WmdFakdCYV9TMy1RTHpodEhqbjZ1dEw2SnJ3U2ZPcXQwYWd6QzhiTENydTZYSFpHaURhRlVuS1Y0azJ0MU0waUpmdWRRSFowc2pyWGo1X243MjctN1FqZUlDSWx0NlJ2QW0yQzMzbDQ5M08yYzgtMjVIc19ydy13?oc=5",
+          "date": "Fri, 18 Dec 2026 09:16:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "1:00 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6623.0,
-          "bid": 6600.0
+          "ask": 6629.0,
+          "bid": 6606.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5795.0,
-          "bid": 5775.0
+          "ask": 5800.0,
+          "bid": 5780.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4967.0,
-          "bid": 4950.0
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
