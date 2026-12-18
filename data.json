@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:43:09+02:00",
+  "generatedAt": "2026-12-18T07:01:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "06:30",
+      "updated": "07:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "06:01",
+      "updated": "07:01",
       "source": "Google News",
       "items": [
         {
@@ -99,17 +99,16 @@
           "date": "Thu, 17 Dec 2026 15:26:07 GMT"
         },
         {
-          "title": "اجتماع تنسيقي في دير الزور لتطوير العمل الرقابي وتعزيز حماية المستهلك وسلامة الغذاء",
-          "src": "صحيفة الفرات",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ranp1QndQZmVRYi1XMG1LYWZjRFRRdDZ3ZFdzRmVObGV6amk4Q3QwNFE2WnJEb19veTlPUWFzTUtzN3AxamVJOTNsNUdSOHc?oc=5",
-          "date": "Thu, 17 Dec 2026 14:05:22 GMT"
+          "title": "السعودية تطوّر منظومة حماية المستهلك بمجلس استشاري واستراتيجية وطنية",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNdEk2R3V2Zi1nV1phU0pMNGJ5Z2VRbVpsS01zX0RLM2kteUYxcWZnNGJJWlRRVk1XeHRlTFQ0N0dQOGh1UkktOTJPeUEydnZsX1piMU5XYjQyVEJudFRwb3puTmxJa1lrZ09sWXlUbHZKRld3N3IwWFZlZWk1NUgzdzhmTE5PdHdGazZxY3RkTExtaVJqRVA2VkpMQWIwNWtVS09JYl9fTTJwaFRYeVVRLUdCRG4zWXkzc0I0TTduNFlMZlBLRnd4X3g0X1lERjJHczhCS1NSaTdxSFhQVFNUa3hnbmZVcWUtMjlHaF9vakxTRHJiNUVrZHdLT1lieS1NVzVWQnp6TV9JN3VkMGN4V2JCSlhob0I2M21ESWZoTjF6aUZHamRiNFI1M2tIR1VhNTZNYjFkZHpEVTN6SWdTYlBaa1BNTU41cjRkNjVOeGtnOGI3Y0VLUjdDeUphTFgzQS1iV0haVG83ZHFjb2I0RzhRY0ttUS0xWmtYc1dDZldfZVo4bGxWRW1XX2tGUFNsa3c3N3haOEZjYUFmMkVta2ItbFhzczZERW9RcEpxdFlyVFZ1Q2xFNXNOMURxRTVZaUtFUmJCbFFvUGQtSGNvLWE1c2dBWEhEVDhPMThPUTBHaW9uTHVKdmxTbkZpRlREbnJmNk9LSFlYYWlVT24xMC1mbHRVTXplLTZ3RE5oV0w4ZllyX3VSdGFhMTZfdEtmUjRpbnNQNjlHTFBaNUY3Nkk1akRod1NPdmMyYi1CUk5GbU44aWI2ck1KZncxaE9sc0NpRmdsRGxjNnZHYWhIN3lOeTRmUEpMODdJVA?oc=5",
+          "date": "Thu, 17 Dec 2026 14:12:46 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "06:01",
+      "updated": "07:01",
       "source": "Google News",
       "items": [
         {
@@ -148,12 +147,11 @@
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Thu, 17 Dec 2026 20:05:03 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "06:01",
+      "updated": "07:01",
       "source": "Google News",
       "items": [
         {
@@ -192,8 +190,7 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
           "date": "Thu, 17 Dec 2026 19:45:03 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-18",
