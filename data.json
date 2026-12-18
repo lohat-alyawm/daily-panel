@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:01:15+02:00",
+  "generatedAt": "2026-12-18T11:42:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,17 +45,17 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غيوم متفرقة"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 10°"
+          "value": "21° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "11:01",
+      "updated": "11:42",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "11:01",
+      "updated": "11:42",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "11:01",
+      "updated": "11:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "انقطاع الكهرباء عن مناطق بقويسنا صباح السبت.. تعرف على الأماكن المتأثرة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTGhSZVhFVUphMHkyQWxtY2d5djJEOEpvaDExWjU5QVdheDU4eXZDZTZBTm5CSjdOejFhenRvMVlidDhzZy1aZEtXcFZGSFVzQi1vbnEyS0hGb3JEWWlGRUFZek5YS1lZc0UzNHJia21USFRUVnlQcHJmaXJzeVhLdjNVUk9JR3lLVzFNbFpWc0JLTzBVSEdqVWNqY3RjV0tkM01CWjRkcllsYy1SS3pWc21fa2tZOTZrYl9ad25hM2IwbTFXaUVvN1RSN21oQlNGWWxMT3R2Z00xdGwwLUljakFXVDRLZlNKNW1pQzMzRUU5cUxZNFJKX20tY3FLYThzeldUbEs4V2t3MUdraWMxUlFFMTdWQ2lFU1VtNTRBZFNFMmtFTFNpQUtKbEhDLXFkQVE0VVVGcmNOMEhTVzlBeXVmQTA3SXMtYk12M2F0V0dadzdMaUFMZHA0M0I1eFF1YTQyLTFlRHVIWHU1OUZDNHc2Q0Vyd0FJMTlxRG01ajU2elFYWE91Q1gzV3hxbFZlZ09YVnlJTV9KWnRrcncyZTVfaHNlTU45c3Z6cVZOeFU0czh6MDlsYzFnWFpMUkZ1UHp0U3QxRHR5X0JaRlg0OWsyZDVpQ19ZeFY2WHVEc3R3OXo5aEtBeDJoYjhSTDZoMmZtZ05xQnJIa3F1M1BN0gH6A0FVX3lxTE9IalZxRFlmNld3ZmxmWXpuRVhDY0hid2xLZnBiSEZiTkl5MFVMRmdEV3BQSTcxNGFmUFBFS3BleUNXUkRZTXhnV2M1TjBUeEJINjBoSU1wdjdSNXc4aGJEeV9uMC1fYnF6QThOX2d4SzlyWUhQVmRwZ0E1SEFyc2ZGVXFkbUgwZjZrT09aUHFkSndHelp3UnYtQlMxeWxidVc1eUxDOTBNVUlVRDJWbm1xSVpLRXVpOThoMHI4MUR1bk41WTEzRF9nU2VQaGpJOUxfVkJwS1hUWEJta0NWNkdjd0hrektXci14UVdoZHdxQ3lhQThuVEozUHBzUUFlUFFCbnI2dTVaY0R4NW1vTDE4Q1V0Y2FBWmZJMm5NcVhaYVA2RDdyX2FmWDhCWHFUaUI0dFlNaGV5dW5ZMUQwSFpiVXBkR3Q0RkZ6TnFDUWxtZHBHMDIxVS1vVVVGSW9EZ1NqUDRJX05NWmxHRGREREg0Q0tUNEpSUkxEZVNZSE55RWk4WmdFakdCYV9TMy1RTHpodEhqbjZ1dEw2SnJ3U2ZPcXQwYWd6QzhiTENydTZYSFpHaURhRlVuS1Y0azJ0MU0waUpmdWRRSFowc2pyWGo1X243MjctN1FqZUlDSWx0NlJ2QW0yQzMzbDQ5M08yYzgtMjVIc19ydy13?oc=5",
+          "date": "Fri, 18 Dec 2026 09:16:00 GMT"
+        },
         {
           "title": "وفاة \"كريم\" بضمور العضلات في المنوفية واستغاثة عاجلة لإنقاذ شقيقه",
           "src": "Masrawy",
@@ -183,18 +189,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNcUZTQ0Flclc4ZVNDSEk3c0VCUTFqQkxZSjM0WHlJc3ZzVzJsVXFwQXdGcy1yaTZKaTlBU2RoRlREXzd5RmNNYVFFaXBlMzl4OXRDVkV0cG9fMXpLZHJCSFNNY2tGSjdPMXBOb1lhZEUycS05aW1tUkxDa3luY1hzQlhaenRRS1cxcmJDV0lhdkZqLXcyY2szY1dPclNjVFVCdGVfREF2WnA1NHk3WnFqU0xUcWNiN1BmQzlFdEg1S0M3SnJyanZ5OTdvNXBWaXhGNlBDQTNnWkJhOWh2ZUZJZnJmV0J6OTJfYkhSNElMWEZEOGw4MnVmTTM2R0FNY3hNZHdNby1CNEZ0a1pkYmVxLXBRLUNNc1A5TzBPcVdlT2M0MkJabXhyc291b3ltcU8tbE4yUG40QzExd1FkcXVjd2x0YWtHQ0ptNW9jak04Tk94TldwM1NCdTNJYzU2UzNvcXBQMUtfYzRkeTZTbmlpWDJWdi1UUTh1S29BQVQ5dEdLWUhlZ080UEZmUld2ZWVsVGVVanh1SkhNV2tLNmtiQm9nVXZCajdTSERKSmRCbnEtUURUY1Q2aXJ4cnpVS2Rwb3A4OWxpZzdmZ3NYT0hQaXdZTG5sZWVFQzIxbk9fU204bGNGb0ZmM1V0MDB2dzc4MzZ0UTQ1eXFMdUJhT2hWX2tPYk53TWFiMXE3ZkZPZ0prd9IBlwRBVV95cUxOZE9WUkZFTnJGNHlXYW1qS0JyRExtQ3dkbkxCbDdvbFpxLXR4bjg3SXZMNG1VdVhOMklEYnoyLUNiVXdTcGRBeHQyTzYyeVdqVFR0M2VselNSQjRyVWx4eHRFaG1CSG1mZVNNc2RTWHBTdktDOWJzZlJGaUJMaGZud0dKTDBxRkkwcmFCT1hTc2FUVHdfWDVOS3FrRmxicFlYMFZkSHB5YkhpQjRtSE1CY1ROZTgyMk9abGstWl9fVl9YZ29NdWFaZXR2a2pwT3pZNUpxd1pvY0tUaXhNVjM1NjRMczFFWnlLTHA0S3ZNRmNld1d2Wm1OcXgxZWQ1TVAyUzRXWFNzVlJsMlg5QVdhdDBwX2E0bTRoWDZLeE1PN2k4b1BMdGhMcGs0RGZmLXpPU2pDUmVhQm9nSGlFc1dXNGp1ODFYVWhZSE9mOXVyUXdfcUJXXzNQN2h2TkRaXzNOenZmRWxOSTVQNkkyNUxkY2swYmNMdHdPNExSZzBtX0hocnQ1bWM4S2lJVHp0NGhJYklHUmJLVXQ0djliMTdPWkJFNG9EVWt1WTFGSHppRHB0dWMwVDZ3MDRVR3VEd0hVdFFLd2R0WjR4a3lXM2c2YUhvYXVEVmVXVVBYV3RCcGxfOFFnOGFWa1BFbW44OGFqN3BsNU5VbTFvM2VIRTZOTjJxeVo5T0IxVVczT1JRRjVzemhZdzU0?oc=5",
           "date": "Thu, 17 Dec 2026 22:13:31 GMT"
-        },
-        {
-          "title": "بعد أسبوع من رحيل رفيقة دربه.. وفاة مسن بالمنوفية حزناً على زوجته",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1scnYzeVgxVGdnTEZrUHY2dnhmX3dmN05aMUJZU29HbDd0REwxUVE5eVg0Nm5EYzZXdjA5dGVHYUR6OFl3SkJv?oc=5",
-          "date": "Thu, 17 Dec 2026 21:30:48 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "10:45 ص",
+      "updated": "11:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
