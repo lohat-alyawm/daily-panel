@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:03:55+02:00",
+  "generatedAt": "2026-12-18T22:30:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -61,11 +61,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "21° / 9° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "22:03",
+      "updated": "22:30",
       "source": "Google News",
       "items": [
         {
@@ -99,16 +100,16 @@
           "date": "Fri, 18 Dec 2026 16:25:36 GMT"
         },
         {
-          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج في حال استمرار ارتفاع الأسعار",
-          "src": "قناة المملكة",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOeXJBVU1VdU9ZQTBzbU5ISG4zX1UxWXJ5N240NlFPYnEzYmpQVDBxZEVLT1NrLWlmRkVZYVFsXzB6NFk0Q05POHo0dWtDSHVIVkx4alpHM0xzNXQ3QXlvcnplazdzOWd0cUJXLVhOYXI0NnpGUU82MS1fcTN1UGhCTXpxbVhhU3ZYQmhfaHY5cWNzaU1NUjBqR2xEMnB1S3RDSXdUakJyeklMek5TV2xfVHhOSU5wNzF3S0J3ZG5DTl95Ukw0Z1I2d09QV01WUm04WjlQLVp2THJqZ0lkOC15MzU2VDJhOE84cFZJUTVQMWJSQkd2eDdnLV9kSzI2MkFTUWxoMjZDcFBRREdvNDl3VGh0bDdNckgzWThlLTRWdlBUUVV5Mmd5Q3JUREhpX1R5ZXEwSmVuSUZvS25WeWhZWTVfbzZER3hqTlpwR1VEWjZyc2hheWlPeHRpczRaYmRQQW9qS3lGaEFDZzVJUUNzQkFpYk1fR1U0SWZFUFY1YnpfWjloTzhEa1YtTldXR2JnOHBlWUlSRGlIR2NFaGdkdElObmFQNFQ0eXdtN0QtOXVNZ3N2a0prRU9tTGFOcUxHS25OY1hCQWR3akxjQmlUOUkzTW90b3phdzMzajBSVzJ5N05CRDFUUkt5N3dJYWZhX2VOb1BPUkc5dklpeEdjZGFGSlRRQXdNYzY0U2lIaVVrRXZqcXUzY2dXdmxSRjdkVUFBbW8wZlAtZGlQNDJ6NVZ4WmdOX01qU3Byc2R1TkgwYXE2REE?oc=5",
-          "date": "Fri, 18 Dec 2026 15:45:13 GMT"
+          "title": "توجه حكومي لحصر التداول بالليرة السورية.. ما الهدف؟ وما التحديات؟",
+          "src": "ARABNEWS24.CA",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LUUM1NTR3QUp5VnlyV2Rid250SzFnUldObDdrc0t0ZFQ1THJSZHh5ejBHcHh2Ylc3ZVZyQXc2X1RwbHBJUzVINmVzb2luTDNRUFgtem9CekxHM2tmVC12MTRLeGVudU0xSGhscVJZZGI?oc=5",
+          "date": "Fri, 18 Dec 2026 15:56:27 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "22:04",
+      "updated": "22:30",
       "source": "Google News",
       "items": [
         {
@@ -153,7 +154,7 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "22:04",
+      "updated": "22:30",
       "source": "Google News",
       "items": [
         {
@@ -196,7 +197,7 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "9:30 م",
+      "updated": "10:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -208,11 +209,6 @@
           "k": "عيار ٢١",
           "ask": 5800.0,
           "bid": 5780.0
-        },
-        {
-          "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
         }
       ]
     },
