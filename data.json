@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:40:22+02:00",
+  "generatedAt": "2026-12-18T21:04:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "20:40",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
         {
@@ -81,16 +81,16 @@
           "date": "Fri, 18 Dec 2026 16:49:57 GMT"
         },
         {
-          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tdkFid0xBTkpxMFNZREZOaFlMVHlwbVQteERmbGJEcXJxMTVJQi1sXzNKWFZ0ckJGZkNsY3BfV1FMRkpDMzU5RUZTLTdLZE0wa0FPYg?oc=5",
-          "date": "Fri, 18 Dec 2026 16:49:51 GMT"
-        },
-        {
           "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUjdONTQ5RWlsZk9DMFZxclhoUHk3ZWd0SXc5b1VFdlBJUFE2UUlYUzNoYUN1dVZJOFA0?oc=5",
           "date": "Fri, 18 Dec 2026 16:25:36 GMT"
+        },
+        {
+          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج في حال استمرار ارتفاع الأسعار",
+          "src": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOeXJBVU1VdU9ZQTBzbU5ISG4zX1UxWXJ5N240NlFPYnEzYmpQVDBxZEVLT1NrLWlmRkVZYVFsXzB6NFk0Q05POHo0dWtDSHVIVkx4alpHM0xzNXQ3QXlvcnplazdzOWd0cUJXLVhOYXI0NnpGUU82MS1fcTN1UGhCTXpxbVhhU3ZYQmhfaHY5cWNzaU1NUjBqR2xEMnB1S3RDSXdUakJyeklMek5TV2xfVHhOSU5wNzF3S0J3ZG5DTl95Ukw0Z1I2d09QV01WUm04WjlQLVp2THJqZ0lkOC15MzU2VDJhOE84cFZJUTVQMWJSQkd2eDdnLV9kSzI2MkFTUWxoMjZDcFBRREdvNDl3VGh0bDdNckgzWThlLTRWdlBUUVV5Mmd5Q3JUREhpX1R5ZXEwSmVuSUZvS25WeWhZWTVfbzZER3hqTlpwR1VEWjZyc2hheWlPeHRpczRaYmRQQW9qS3lGaEFDZzVJUUNzQkFpYk1fR1U0SWZFUFY1YnpfWjloTzhEa1YtTldXR2JnOHBlWUlSRGlIR2NFaGdkdElObmFQNFQ0eXdtN0QtOXVNZ3N2a0prRU9tTGFOcUxHS25OY1hCQWR3akxjQmlUOUkzTW90b3phdzMzajBSVzJ5N05CRDFUUkt5N3dJYWZhX2VOb1BPUkc5dklpeEdjZGFGSlRRQXdNYzY0U2lIaVVrRXZqcXUzY2dXdmxSRjdkVUFBbW8wZlAtZGlQNDJ6NVZ4WmdOX01qU3Byc2R1TkgwYXE2REE?oc=5",
+          "date": "Fri, 18 Dec 2026 15:45:13 GMT"
         },
         {
           "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "20:40",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "20:40",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "غدر الأصدقاء يخطف فرحة عريس المنوفية| «تـوتــو» قـتــل صـديـق عـمــره بسـبــب كـلــــب!",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOeFktemhBZnNPajlGeE1jRGY2QVY4QVQtTS0yUF94aW0wZUZrZUYtakNHRmlKMFdpdk42QlpyR1plTlZUemlyX0hCMFF6cjE4YjQwaEtlUzZwQlF3MmVQX3VXT0lOZWtCdF9OWlhpWXlxYWhSOF84ZEZ4b2ZxdU50dlVnVEp3eVJRM2dGV3JDX3JHZkc2eFVOQm1PcF9id2hJYmMzNEhrY3J4RVh4aG5FZGloTlVlNnkwN3R1aFNKdmI1dXVWS0ljM0s0UldjcndjMFdCcUtMX000SjZ2QVhZakZLZ2hMOEJtUGUxWkdkZEFFY2hIbmhHSFhJMkoxRV9LR0FTenNqeGE5bzdnbWR6OHVpOWc1WnhBaDNUVXdReTZES1FHcnlMR1pHZlRVWS1taUtBVlpQbWJETDVqQTVDOGlHUHJYZHc0MnJtOFhqUFZQRF9idFNvWVBMQzZFaUVJbDBRb3BYNXQ0VUdfMkhCeA?oc=5",
+          "date": "Fri, 18 Dec 2026 18:32:00 GMT"
+        },
         {
           "title": "الرائحة كشفت الوفاة.. ​العثور على جثمان شاب في العقد الرابع من عمره داخل منزله بالمنوفية",
           "src": "صدى البلد",
@@ -185,29 +191,23 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54N2c1R2dXdVhfN3h3U2NIWWhDbmhyUF96NEpLTXJiS1ZEOS1HTUdPMmRDanZ0eXVPa1BTSHhCalh3RlhNRkF3?oc=5",
           "date": "Fri, 18 Dec 2026 16:52:00 GMT"
-        },
-        {
-          "title": "يوم في قريتنا تصل الباجور.. تمهيد الطرق وصيانة الإنارة وتقليم الأشجار ورفع الإشغالات ومرور بالمخابز",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsSE1wby1HUGVCejJYNUstMnJYWVVtRVpyaDBDaVg5Y3Z5NGRmaVVZc2pZOHRNSjJlQU1uU3I0RkY5ZEJjT2g0?oc=5",
-          "date": "Fri, 18 Dec 2026 16:52:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "8:18 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6640.0,
-          "bid": 6617.0
+          "ask": 6634.0,
+          "bid": 6611.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5810.0,
-          "bid": 5790.0
+          "ask": 5805.0,
+          "bid": 5785.0
         },
         {
           "k": "عيار ١٨",
