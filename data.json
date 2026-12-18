@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:29:05+02:00",
+  "generatedAt": "2026-12-18T02:01:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "01:15",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -64,10 +64,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-17",
-      "updated": "01:29",
+      "asOf": "2026-12-18",
+      "updated": "02:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"أغيثونا\".. محمد علي خير يطالب \"تنظيم الاتصالات\" بالتدخل بسبب شكاوى خدمات المحمول والإنترنت",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUHZHQ3IwTWNzazNLVTd1WV9vb2d2bi1scG5NRzloZmw4Rm1idFNlSjE1THhnVy1BVHVjdDQwTjkzcWdMc2I1aDBPQzdEQmVudTN5b3plWG9pd29hemp1UWN5TWdEZk1YTzlqa3VFaXlQcFZuNnA3VWlaYnIyQnpuT0RRWGpBeTl6RjZ2cEZHLWI4UXhSTThQYklLMVhIdi1VS3lYckh2RlRmQjhqYjRRMWpTcmNGMm02YTQ0QkhTUERiMlRJV1ZmQlBjZFM3aDNNM0wycHlrdzFrbWw3UjdJckZNU0xyR1pmTVRCb0xYSTRmcG1OSlpTZ1diNU9aOUZUMzZBMzhmZnJ1V3NrV2lLdmJ5QjhWU25pa3I5cnFaXzJMZ21wV0FaNXMwdl8xczItak4tSnRFbVFlSHJFamhkdkdwSVQ3T0owSTlQYTFJUkxuR05DMjNOOGhMZVZRemVzcl90V1lqbUx0Q2VJVHU1TFVENkpobUFQOUJfU1lB?oc=5",
+          "date": "Thu, 17 Dec 2026 23:13:30 GMT"
+        },
         {
           "title": "لجنة في «الوطني» تعتمد تقرير موضوع حماية المستهلك",
           "src": "صحيفة الخليج",
@@ -97,18 +103,12 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
           "date": "Thu, 17 Dec 2026 13:45:51 GMT"
-        },
-        {
-          "title": "حصاد الشرقية 2026.. حماية المستهلك يحرر 390 محضرا ويضبط 110 أطنان سلع مخالفة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOUWpvUzhxVUlnVjgydVQxVlpkZUNNMm9GSXZIOWZoUFU4U0otMWNiN2JVT0lqaHBydW9zbzVmTTQ4am1FRE81UnQtQzBGMTA2LXBrTGNLLWNKLVMzeTkyV20zTmRmM1F0ZEtvam4zSEp3c2pIM2JCcGJhcG5iTDJCRDFKMjJFLVB5M0hCWmRXSDNWTUUxSkNZNEJMVHdiQ2hZMUh5R3NfMHlTZGRTZHR5RmlQY0dpeE5zeWRvLXg3WDBfV0k5OHhUdmZvb1AyaVlYbExjUnJoM3BVc0hnSjY1ZFpHTXFDWFZNMGZ2TGExcDVkaGFWMHVhMWNZMTlnT2h4TFZ3a21wR1RRU0JSSEVySk03aFo3NnEzaFhuQ0x2emRGZjJsdTJJN29Fb0x4d2RLcU8yX2RUblotTDdCTEJsaTdvdmNMVnJHOVR2MnFicEFpaVo4ZWhmVEJ6U0QyeGxzc1d4NGVUazhBTWRXSHdFaDZ3cWRSLUNCN0ZReWlhY214NDBTREFnZHRqV2ZwaWFseHVudjdZU2xKdVkwTWIwVFFCdW7SAZ8DQVVfeXFMT1p3andpdVQ4dkZhVHRfek03dHc5dlBqeTFNaGZETUR3dXU2NTBlZV93NTF1aWFPRDBnS2xSYXFFWU56RF9VOXUxb0t5MzlLYTJJdm5POVNUdUJPRzd3cjI1NkRST1lTTnM1ZncyamtjZTVBTkxBYlBFNm9lck1uSmQ2WmlmOTRRYk45OENoakt5LWZZRE5GcEgzOTdLdTMtMk9vWGR1ZUJ1VjdSYkl3XzJacGZINGt1b3JMOTFFb2R1ZDJSYzhCRUxCYlFwNXNkSGZ6MnJ2Y0stcFhaeFRFMWtFbTVLc2N2TEJoZGV1YTBjQmlUZEtQeHJ3TVlraGZBa0V6S2RydDRRSE1WZ0tEcGFaUnlINW9EZmxTMnZJVWNDTExsV1BzeHdtWFdYOVRCalUzUG8yNFplSWZrUjZvQTUzQXhMbC1ILXhsay1YNzJmcERpbzRYQ1ByRTlIWl9sMlJCbThfZFRUQ3JRTHdoSXQyYVpZZ2FtazEtZFdUSlNCTEcteUx6dU16YlBzYVZtUGFORG5RXzBkNlNyb2J2Yw?oc=5",
-          "date": "Thu, 17 Dec 2026 13:21:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-17",
-      "updated": "01:29",
+      "updated": "02:01",
       "source": "Google News",
       "items": [
         {
@@ -142,16 +142,17 @@
           "date": "Thu, 17 Dec 2026 11:50:33 GMT"
         },
         {
-          "title": "وزير التعليم: إتاحة حساب بالبورصة للطالبات الناجحات في الثقافة المالية بقيمة 500 جنيه",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNWU4Y1FqdGtnY1h2VVRyN1RscUo1MS05WXRVdEJwaXJjWEJzQlZXWGJWazNwV19vSjJlZ3RBaGxEd2owb1Z5NzYzQTZseHUzWDAzS0ZvNDFqM0FXQmVHYnNKZ0xJalBUUXJqNlhHRHhFenZKWE9nY0FlRmRXLUdwdnl6UC1OMlM0cFNRa1Z4ZVFhclZYWEpfMmR1RjRNN2pVRDhsWEQxMDVCdkpCUGFKVDhxODZra0Y1ZXU2UEZiQUJ0MTJWTFNDbmhUaVdmVkFweVRJWXkzV29WcHZYMGxjYl9CbHVvVjhqVlNRMC12cXVzbzdjeDc2bi1MZHFZV085UGl0MGlRRUlVYkpUVUFudEc1ZnhZOHFfSlF5SkpxcFhWMVcyeVRhdWFhNHZpZWR0YTB2R2h5R3VQX1MycF9rMjV2SWZwOGFFbHlVc2c5T3Z2clkwTjg3eXdkdHh0eEttUkFDZXVwZXN1OUxLRXNMNXpPZERseWt1ODN2XzRmeGZIQ0NtTUxCaUFxVkxKZkJoaWNWLWE1NU0wM0N5R3h6SWVUbVhFd3VnVjRubV9B?oc=5",
-          "date": "Tue, 15 Dec 2026 12:06:13 GMT"
+          "title": "وزير التعليم يحسم الجدل بشأن أسئلة امتحانات البكالوريا ومصادرها.. تفاصيل",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdldnWk01YzZ5eEhMOWRKeVNTdUViTlpIRnpMakZZOVVtVmdNTGNCZDFfdDhhcWhUVmNTU3czSng3VUlVVGtTaGlsVldvdVlPb2UzdlVGZlhBUjJfMDdoQUpSaDk3TWtoWnRhR0dGSkJqSnY0NF9MbnRzWGwtMFlBQWFtcnUxRUp1RFlSbHRfMEdvNHJ0dmRIaEx3eUlDUllyeDhlRUdrTHk5WmVYRkl5a0tDYXJrcVl1ZWJCQ1dyekpodUlQNlZRdE1rWUNaRGlUampTYUQ0WWpqUE55RFhJVkNMbU1pVmROV1ExcDF4SQ?oc=5",
+          "date": "Tue, 15 Dec 2026 13:21:53 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "01:29",
+      "updated": "02:01",
       "source": "Google News",
       "items": [
         {
