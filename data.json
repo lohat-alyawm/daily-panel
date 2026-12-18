@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:01:11+02:00",
+  "generatedAt": "2026-12-18T04:42:14+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "03:49",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -104,14 +104,25 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
           "date": "Thu, 17 Dec 2026 13:45:51 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "03:49",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "مجلس الوزراء يسلط الضوء تطور قطاع التعليم في مصر منذ عام 2014",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Z1IwQlRqZVE2MmZmU0tGUzZUaExjanNiZk51bzBOYWgzeEx5VWo1TWJaNDV5R0NXUnpzQXBPR2s3Sjh5RmtvSHR0Nlh1cHhSWHVtNnN3?oc=5",
+          "date": "Fri, 18 Dec 2026 00:53:53 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Thu, 17 Dec 2026 23:36:27 GMT"
+        },
         {
           "title": "متحدث التعليم يكشف تفاصيل زيارة وزيرة التعليم اليابانية السابقة لمصر",
           "src": "Masrawy",
@@ -135,27 +146,20 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Thu, 17 Dec 2026 20:05:03 GMT"
-        },
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Thu, 17 Dec 2026 18:16:47 GMT"
-        },
-        {
-          "title": "نائب وزير التعليم يتفقد مدرسة النيل المصرية الدولية بفرع الأندلس",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRkEtYmJYVjJrWl9ocFZfdTRyRmhyam5OSFZzRDhvREF3eXB2eHF0MmlHYUh0M0VSU1BNRExETm5jUDJvYTNwZlZRekZfTk5DT2dQRnBIZUlKLWF1UkgyQVI2SmtaWDNTN2p6dmxSMXVfZTFraFZpTzJrUUhENHN5aDJ5WDN2eTFXcnFDZjBKQUFPVlpJcTRaRTZlaXpMQlFRazZYNTNfaU9ud3FNUUNRVncyU1p4MU9WX1VxenRqTmVPUWVWcHU3OVliR2NJUEoxYmdVb1pDWmlTNjAwUjVhQldrZVBfTVFCUElhZVRpTDl0TWRJZzFrUDZkZHlHN01Ta3ZLVWFPbUNEc0VZTHlnRnhyRmNXcnJuak13aHhyQURLdXZZd3Y3VEw3TC0tVFNRSzl1b3JwaWotTHNFTTAzV1NxeTU3V3JmX0tMZGE4cHZhM25JRndQY2tZQVdCN080MmJQM1VMWHFIZV9QM3JIMVJHWDA5MXBJNEFpd21tVFAwVUNRcnh5aTFFRWxkX3Q5MUEyaS00M2gzNkdKMm5SakdvVFJUaHktN0xSdFZsLVdDNURtT3BjbENIZ3Qxa1lzUlVBd2JJNTRWU01LeDZ0eGNzS25VeExHY1hKZE5oMEM5cjZkaFRBbHAtS1Q2UXJQSnM5a2Z3aVNMT2gxZk81VlhtNFJJU3ZWS3VvcERmUS14TnpWdmJpUVlKZG4?oc=5",
-          "date": "Thu, 17 Dec 2026 13:43:05 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "03:49",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "لأعمال الصيانة.. فصل التيار الكهربائي عن عدد من المناطق في قويسنا بالمنوفية غدًا",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFa3lkVWJGQ2xuVTZuc00yNnhDSmQwSkFiZTVuV3AtVmRMWm9yOWY2VjJ3TFFIaHhXSklWU3FISncwb2FhalE?oc=5",
+          "date": "Fri, 18 Dec 2026 02:06:48 GMT"
+        },
         {
           "title": "وفاة مُسن بعد أيام قليلة من رحيل زوجته حزنًا عليها في المنوفية",
           "src": "Masrawy",
@@ -185,19 +189,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
           "date": "Thu, 17 Dec 2026 19:45:03 GMT"
-        },
-        {
-          "title": "جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها السبت المقبل",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fblBpSlRpczYtVWRITlQ4dlR2ejVxRndWZFl6eXV0MEdjcEt1eFdrTnM5WkJYZDY3cXdxck9Nc1lWRFFNV2F1c2t6bmE?oc=5",
-          "date": "Thu, 17 Dec 2026 16:51:47 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "3:45 ص",
+      "updated": "4:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -218,7 +215,7 @@
       ]
     },
     "goods": {
-      "asOf": "2026-12-14",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
