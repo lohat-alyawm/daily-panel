@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:06:42+02:00",
+  "generatedAt": "2026-12-18T19:31:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي تقريبًا"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,20 +65,20 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "19:06",
+      "updated": "19:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك: أي زيادة بأسعار وجبات الدجاج مخالفة .. ونطالب بسقوف",
+          "src": "القلعة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WYlAzQXFfNEZjVW9xTnZvT2x3VWcyMFJUMFA1cWJ5YWN1bGsyY01aYVpxQmVIVGJIMDBrWmpvYnZlS3JyM2JyS3hKcEdidU0?oc=5",
+          "date": "Fri, 18 Dec 2026 17:16:12 GMT"
+        },
         {
           "title": "«حماية المستهلك» تطالب بوضع سقوف سعرية للدجاج وتصف الارتفاعات الحالية بالمبالغ فيها",
           "src": "الوقائع الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XRXRCamtVeVZjMFhNSmFUQ2FybTViSnY3ZkFSZEFScEQ5RkRnTkkxbVdUQlptbHNGWi1lSV9pekV0WGJEbnlvZ2tWQQ?oc=5",
           "date": "Fri, 18 Dec 2026 16:49:57 GMT"
-        },
-        {
-          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQQ1hVdmxUUGZhSTcwLTZTcm9JWnRYbnItX0RFaFpzMGEtQmNiSnhmVEQyNFVHNVlhMkZjWkotU3VfN3BRVVY4V1ZrN3JzLUQtdUdMZ09KN3BhTUxFc3JSUWl2aTM5bzdLM3F6RXdNTjBQcEtKN3BmVEdvWkQ4WXNLVDhYdWtzenJlc200OXVGbFgyQ0ZuZjdRVlJNZlRrNEtCZEVJdjF6U1VHY09jUm9UTEdoLTlWTFZXdUs4OW1Yck5nS2hYRlhKU2hNUmdBbTNCaEk4enVfa2R0Q0VhLS12YTNyOWVCUG80Z3pDd2tBcC01dWtwWDh4a2tpT3JRaFpWaEVhOUpGNlo4UjVicDlmdndkSUl6d0JFcmJac2FwV3hKMC1Bc2lSRWpnREtwRDJyTjZsV1V1Y2VSLWJXeEFtTV9nVXQ0bGZCbi1vWm1DUm1PYjFYd00tb0o3cmZ5NHFVdGdXSFk5Umd2RUJiOVFvaHRkdGdfNS0zYmpiQlBZQkhRejZzZGc?oc=5",
-          "date": "Fri, 18 Dec 2026 16:49:51 GMT"
         },
         {
           "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "19:06",
+      "updated": "19:31",
       "source": "Google News",
       "items": [
         {
@@ -124,6 +124,12 @@
           "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxOWUtueWJiMFF6b1g3YW1ubUQ0WHNJNGx0bzN6SmpvRjFLQlE0aDNrcFBfSWNqNjFsQVVCSl9qYm83TWJkVXlacmh2NEZhN0cwVEJHZGFrMFFTOGNQVzMtNG5DVzM0UldrV2kxQmcwMlR2S0xvMk1ad1dvODRTN2ZWTmtUUGtIazBiSjBzanVkWHBBZEdTQjkxUE9kQ2lQSUlyTndDaDU3TGxLS29FREhFemw2aVdqNXBCbTluMTlMSzljNzJYdW0tVWxESXg4Q2s4WGtFclEzaU5salVsdkxMTUdLVnBQeGQ5XzFUVXpkM2kzVmJSUGlrMTdXeHFYdkxKSm5obE1faUtyVlBLNzBBblp2clZ1Y2U2bkc3Wk1Pd3ZUVHJuLWotUkNzUDVmNUJENG16cXhLOVBuYkVsYms4aTZPVy1lOVp3WmRpNjBqMEl0aHlraDc3VkpIc3d4Y3ZVV2NZbzkwbGt5SHFQWE5qQ0ZYdTI0TTR2WDhyTzE2ZDllbmItRFE0NFlhSFpVQkRUX1NPRXM1djh0RjFtTXBwNUMyYlZURWtQX0MtZE1qRlhwWGFBdHNvOTZJcmJ6d2lOeWNnWWtBSF9WQVhsN0ZDdnhLOXQwMXhlbkFDanlpbnNiS2xPNFkwN1ViNTN0c2pHQjl6Q3JBaGJ3Um5ZcVdRV3B6WVdwcGpXdVo5eUstZG9nQmozT1dGcGJFMnI3OXZrU0ROZFNwRTc2S2xEU0VIYVB4TUJUWGVsMHU5U3V6aF84X19acVFTV3o4OVVXeTZvTnhiZ1VoVjE5Ml8tWUQyRFJHNG0tTzFtem9YZU1PQ2tZOW9ocGR2UlFBZ2hldk1sQzJLSmhB0gGLBUFVX3lxTE1VdC1vS0gweWVwQXRSaFpQVDNpcFhCbW1lNDJpb21tcWZzQXU0Z0ZWbVlIaEtXUTNvcm9TeHRpdmpaeGljUC1jNHo5a2Q4ajhGb005LVZzUjY3N3JRajlXa3FvRlVFWldnSmtCRmtYWmExLXFGU1ZISTJFWjlLLWlkcFZKWlcwVUt4VHJTRVBhVFVIbFRrcGpXYnVUNjFzQjFjZWU0Ql9MbXpVUlYwS19ZX2loekdHN0Z3aWlLMEFvTU1nTjBPZ0VESDhnbEM0bWhjNjZZRXJSQ0h0UUpQZjVJb1VxRDRnMGZBcHFGLV9RMDJWNGRqTFFCelFIMVZvXzl1YnpzVDl2OExPMlFnX19NVGxCSzBYajBqaUVzd2hNRURZVjBNOVhSV25zYUNsSm5TWlU1TGx0S1hVWHJFQk90Qk9vUGt5YzRLaVZUNFg4eUFGRlZyel9tMVRma2gxMkZoV3AyeVNqR0w4SGQ1WDlFU3ZUcVEtQlQ4QUVpdXkxSmx4Q0VFeVNmSV84VTZkOExlckJydy1sWnhjV1cwU2FCM05LQXVFZlRBN2p5VHFIc0ZaZTU2QkNlbHNaY2tSMl9HUzBxWVJLMk9VTmdPS256QXVFLU1GYVZRbHpCVDY2T0k5MDdudTFjUjdDYjUwTzk2Mm9KZTBiMjYtV1FHb1JqVEpDOV9OeC1tdnZMV29qeFRpaEh4SWctX1NoREZCRTNfbXdaOHVPdTFCRnItQ25ib2NaZ1gwaHFLeUFaakVxT0pHZ0JrSWt1NlBVeHozcmR4OERiRHctdFZXcWNwRXcweG1pbDh6UUFwUlpxbFI4c3k0NXN3ME10eDhFdnpTUGdacGJPZnJ3V0hicw?oc=5",
           "date": "Fri, 18 Dec 2026 13:28:17 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "هل تصب إطالة مدة «العام الدراسي» في مصلحة التعليم بمصر؟",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
+          "date": "Fri, 18 Dec 2026 12:19:49 GMT"
         },
         {
           "title": "وزير التعليم العالي: تطوير منظومة التعليم الطبي والتدريب المهني ركيزة أساسية",
@@ -142,20 +148,20 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQcnVhYlc0X3o5R3hGbHV1WGtsa3RENm5mT2VnUkFGb2ItaEZXZ3d5NGlIU1UwNThneEJPaldEQkRFRVpPbmNtX3NtUHFwTURWNnB4V3ljdzJsTnZET2pwR0paUDJNWEprWkxERDkyNEpSb3UtektjMVA4NmhlUUtHbzJIczdjcjlTSW1fUEQ4NHVFVFlsOW81SHJOSnBFWXpoXzlqYTNzTTNDbDdIX2NWVTdBVEVjeEpoUXlRWnI4eUVjYUo3Z3UyOWt4UERkR0g2b1E3a3BIWVE1Ty1hQkRKREI1OGFhMFVHelM1UGJpWVJWSFJoMlVsaDVDcTYxSzNpTHdfeFVybFlhX05vdFQ1b3huVklPSXBLM2tyUDFDNHpCU21ra0FVNXFDQUVXT21qN1FSWV81R2I5MUFvdEFpRWdEbmlfNDVoRlpGcFhZbktBd0liVzBRaW5nX3VmNkJ4OEcwekdkNmNxUXR1cTR6UEhqc1NLUUdKWFNDNXhZMEZQVlh1TTB6WG5ldkRlc2JSNGswTFQtYS1qT0JlTEtINV9tV29JZEg0dXZnd0ZIOFJGbnBQSHJHN3h6ak01b0ZYNGRHSFQ3aUp6YTJIdU53eTdwN0lzT1NZWEhTMnh0SkJOeEh0LTlDeVh2WFViYzlDR1RmOGY3d0o1TnFVdjZDLUV3NWFzTDhyV1MweU13ekZGSjBXTHBlcXVtTTZiM21VUWg2RENmZko4dTR5TzkzandIRnhRRzRINlJWMnFaZHBmV2tvVlRMbzhwSkxjOXBCcUNuX0x5Y0lFc3Q5eTlOSDBiMkRDbEhZTlo3ak1B0gHzBEFVX3lxTE1Cd3pPMFc5V1VhNTgxZG1LWENVYk15YWVtSWtlcUNtR203V3dNMF9LMjAwYmNBbWxaRlFwSU9xUjBCVWVDdnprRnp4d2JMY3M1MDVSeEdhMUpqWC1yUTE5TGJVRi05bEhVOG1Vb25VeG1uUjJISWhqcUpWdlhkdE51SFRkT2lxb0hUbkNyUWYtWEJrVldrOEdxMVFSZWhPeUxKVHJiMWNQdm1Jemw4ZHVyZEFRVWc4SWhqbGt4VWxkeUdOa1VqNDhjWDU1T3lERHFjMXh4cmJrbE9xSUZ6VWZ2dEpId2cyR0NDQ3Bjb0FwN2t4dkQxTWFDeXJCWWo1TU12UVJFS2Z3cjNRUjlrYU5nMWl3eVZieHM1dGZzejhBZ1JYSnp4cXJSd1B3cFE2aG1rSUx4U0taQnl1ZFA3Mjd4WUhQSmdqcmg3cl9TY2x1bzZRQmpCMWhhRkpBNTZQS1JHa2ZELTVvclhXU0dGMlVzR21UWVBlNGx1TU1MeVBOVkx4V1RRb0VHUmVKLW5uWGVtdWdwM2JYel9Qcm83ZTdyNmItUDk0SmRseEloZ0R5S0FXN2ItakUwS1N5c25OTnlza2Vla1BMOFNkN3hsNVkzZ0d4MWlrY2tXY0EyWks2dlE0eWhfdW8yc3BlSVF3a2ZGb1V1V3I5NkwwYUdQMHdsSElDUHNLczJDR1hPX25MVEZsdllZYk4zXzA5OW5UV2s4Y1VCcHZ1ZXg0OXd0WHRsd0xzUm9XNmV3RnFPVm92OWtYSURLX2ZIS1ZOeThjczJMUC1WWGVWYUdGS05zTDJ6Y2FrUTB3aU1GaHl3cTB4OWV0dw?oc=5",
           "date": "Thu, 17 Dec 2026 23:32:51 GMT"
-        },
-        {
-          "title": "آبي توشيكو تزور مصر مجددًا.. متحدث التعليم يكشف التفاصيل",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
-          "date": "Thu, 17 Dec 2026 21:29:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "19:06",
+      "updated": "19:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشخيص نادر ومتابعة مستمرة.. بيان رسمي بشأن حالة الصغير محمد إسماعيل بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQLUtOYVVKVkZvUHl5TzN1YUpCMGNIeENPZ0Fwd1NXT3FERGpfYmQxemVULWNHaFhyUkRqQ1E0ZXNILUVZVnc1WVcwSExoVi10cXhtZzRWSnI1NTdjWnNwOWpCUGpYaW1yRGNyUzUyc0VYbVpPYV9JaG9nelkxZEJxU1FWWFdmVjRBR2o2WnpWRTNvX0lrcjQ1b3VtLXY5RzJ6M3Y0QkUtaEFncmszOF9ZU2EwNlpVMHNtWnRsUzJfT3ptdDB4dXNrYVlwX09FYlZ4ems3WmZ0R190WmxzWHlxNk5XWUtDZWtvTURwSnRXSWYtdGJiSTh1RXJlalBZUW1uZGlwVE9TbkgyVVNiVXpEcVk1Uk92R1pJbzdrX2p6alZnM0JObWx6VTRMZVR1QlhnOTQ3M0tOY2FnTzc3MlljdHF1R3lsS01Rak9IWFJKd1NSZnUwX2xqNUJZM2xkZUZEY2FwV2JEeXBOM3V1bzlGRlNETWRzSFNWMmxWcU1BdTB5VkxiSkpDSTRPTGFCTVprdnZRS2QyaWN5b0l2d2Vwc1hYUVlqbFZRQmpZUFpPUHBtcHdieWpybXJmU29Da1dQY0dkRXA4czdYMUxsckhUQzRxLUFINllGNTBQSENaSldlQXhDd1lrM05LRU1raWctbDRpQ3hoOEVweFdSMjdZbl9NeTN6X1Y2QzZiQnlWX3VxLXhpMUFRWWtrMUVzZHhNNVllU09wR2pKSTVUczhOcTI3NHlpbi1SeHJEWWJpSGRmY0tmV2YwWlc5VUFiY3Q2QnUwemtuZ2xLd0VTVUMwZmY5UkxBZDhrQlk5aQ?oc=5",
+          "date": "Fri, 18 Dec 2026 17:20:49 GMT"
+        },
         {
           "title": "أُصيب بكسر في الجمجمة.. سيدة تتهم شخصين بالتعدي على نجلها بسبب لهو الصغار بالمنوفية | بث مباشر",
           "src": "كايرو لايف",
@@ -185,18 +191,12 @@
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNbTZaQkpHWVpVWTEzektDcDNxM3l1OUVXNjBzbjB6TGxUVFpyRWtBNnYyZ2hwWXV1VlJlVEJhSkpEQW10dUVma1Rpbw?oc=5",
           "date": "Fri, 18 Dec 2026 15:07:33 GMT"
-        },
-        {
-          "title": "غدا..جامعة المنوفية تحتفل باليوبيل الذهبي ومرور 50 عامًا على تأسيسها..",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XS0FWVEFxeXViN1BvOHN4ODY5X3hoWGp0aldhdTlKdlZhVGc5bFpMZmp2VXExZXJpQVFHcEw4MzlCTUVEZnU3SWYwZFdNZW1q?oc=5",
-          "date": "Fri, 18 Dec 2026 15:03:40 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "6:45 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -206,13 +206,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5795.0,
-          "bid": 5775.0
+          "ask": 5800.0,
+          "bid": 5780.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4967.0,
-          "bid": 4950.0
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
