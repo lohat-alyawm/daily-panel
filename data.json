@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:31:29+02:00",
+  "generatedAt": "2026-12-18T20:04:13+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,14 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "19:31",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
         {
-          "title": "حماية المستهلك: أي زيادة بأسعار وجبات الدجاج مخالفة .. ونطالب بسقوف",
-          "src": "القلعة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WYlAzQXFfNEZjVW9xTnZvT2x3VWcyMFJUMFA1cWJ5YWN1bGsyY01aYVpxQmVIVGJIMDBrWmpvYnZlS3JyM2JyS3hKcEdidU0?oc=5",
-          "date": "Fri, 18 Dec 2026 17:16:12 GMT"
+          "title": "\"حماية المستهلك\": التعامل بالليرة السورية الجديدة يقتصر على السوق المحلية",
+          "src": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSl85YnR4azNLcExsU2R3UHExV0pLRXRJN21NSG9PLV83STIzNTZDNVpEX0lwMGpKNHRfN0RpakF1QXhXWkFEU2pVOUtYWXBRbnRDX0dWM3FQMVBwSmtfTDZIM08xQ0pCWEY2aGdxR1dnSktXRmE5SVdadEZrMDUtSnRUb1Y4eW85akRhcWpfTnV4NjZKVk9Oc096b1lJQVpGS0NqODNCWEN6UGl2eDN6czREaXh3X1Jsa0tRb3N5V2JIdi1sYWZNa1NzcnNUNjQ3djlyWFE0aVl4RWJRLWwtZVBwVXRNMFVTOEJzdHRBWDAwNHYwZFJ2VXR6c01nN2VtOGR3NFF2Q1I0WWcxd3l3WnJwc2lZSlZWYzFGUjZDR0ZzZFRHdTZMemJB?oc=5",
+          "date": "Fri, 18 Dec 2026 17:48:35 GMT"
         },
         {
           "title": "«حماية المستهلك» تطالب بوضع سقوف سعرية للدجاج وتصف الارتفاعات الحالية بالمبالغ فيها",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "19:31",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,21 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "19:31",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "الرائحة كشفت الوفاة.. ​العثور على جثمان شاب في العقد الرابع من عمره داخل منزله بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Nd0djX3VpdEtTNjJxa2V0YlRCOTgzZ2xZRlRCMlg2VHhTOTZWQklSVFlqWDFvbzZBV0ZlNU9SUXUzVFN5Z004?oc=5",
+          "date": "Fri, 18 Dec 2026 17:45:00 GMT"
+        },
+        {
+          "title": "رائحة كريهة تكشف وفاة أربعيني داخل منزله منذ عدة أيام في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNZHhXTU14bU1GTlgwWEVtQ3pLQUstbWFiYXpSTVBveklLT0tjZWlEVm9YaENEdUxEbUZLbmZSaDI3LTFmdjdXajZLTUprQmFRZS1iY0xJbGM2Y3VDd1VYTDgxdmJ5VjR2WGxNelY1Y0R3Y0pLeHFRSm9STmlYN01Fb1kyOU4xdDVueGFpRXl5dWlrcVkyMTdEczh1ZlBKMi1FejZNbm0wMnhPQnRXVXMzWjhzdVpDZHVtcUxUTnNSY2x3M256TWR3R3FrV1BsN0s3MTlzRDUwRXhVMDN0cGxYUUFjeDBXNm9aNmJSMGNuR1lTQWx0NGh6OXlxTWVyQXVDMGI5Yl9hbHJFeVRiUnZuTEZRX3JuaUZMQWFlRjRYaXpsSF9qNVRjN0Z1UC1LWXlCdHdOdzFDQnVZUEdXRktyWUF1SEVCM3ZaQ05GbEl3SlF3ak05OXJUVmhva3BCemp4aHpZWFJzRVdwd2dNMXc3RnpIZzMzNm1LQlFjVXc3bkxyR2hMUXRnWFo4aDctcUpVXzdUWDRRYTJjWkV6VlR3VExaV2E0MGJBN3FPc1VxWEJPanRMakVDeXlHRFNnS0h1Y2NjQUtpUHRxMDctVEZ2QnBuSjhSa0xrNkJXYjBacTVLSUtVZnhqd0VST2dfUkZjMlNTZWE0WGV4QkR5cnQtZmdXcmlNUWpWRTZXdHZzVnFVQXg5MUdKcUFVRHJrSm13ZDdJT1lTRXBJZFpvOGRreWtVVmpMZjjSAbwEQVVfeXFMTWhyX0xNdHpQMU9PTGZwN3d6c3lvSTBNU1RIUjZheTdpYlE1clBYVlBzd1pwaUFNWE9ZS0lMZzZZenFETndNQUgzT3BCU2toUUF1M0p3Y2x1YkJRdzBmSFlMREFBOEZLZ1VaUjJnU3I3VXl3aGh4UEhJS2lKNkVwbjFFM1NqZmx3MTlEMmdkQmd0cExCUWJ4UFdmZFQzQmJ1b1g2TGQ5TXJ5Wk02c3kyNnQxeWtkeWloZFhseFRMWVlrUF93WEF4RVd4WklwV3g2bzBJMjBLZzVPUXJLbDM5TWUzcFJPUHllTTVkRExzSllzalJZdFVQZkJjTldOQnlsd1ZBOUtTcUhYTGtFTzZodi1ONElxVW8xVlRYT3M1SkF5dnptOVdrT0RReDZURVBjWFIwV1ZISGN2OGtLN2VqRlNaZUNVNlI3VWluQjBqZFE3NzV1S3k2dU1qVkRYUkxSWDJEMXlROU45czRtMDVNTDFHWnlldjdxYkN4NzUtbHhSVDVJLU53UFRHZjl2b3J1LVhmeUJ5a3hDMW51QXZLT2RPeC1INnJLaXNSVlpPU1ZIVkRyRm5Cd0h2QUtwQl9BZGRZZ1AtUkdDTUl4UnJsSkJDZ1c3OTIyM3hPbV8zWHVieGtsRTEzRWJQLWlxZ2h5Q3ZXZFZwamZ4YTFJYnhIYk9aaEtpdlpjQzc5bjd3Nl96aTFOZUE0V0lvYmdaUkYzZlFQLWNWY0NZbVA1MVpMVDVOTU1KdzBmR1FsU0Q?oc=5",
+          "date": "Fri, 18 Dec 2026 17:43:04 GMT"
+        },
         {
           "title": "تشخيص نادر ومتابعة مستمرة.. بيان رسمي بشأن حالة الصغير محمد إسماعيل بالمنوفية",
           "src": "أهل مصر",
@@ -169,7 +181,7 @@
           "date": "Fri, 18 Dec 2026 16:57:33 GMT"
         },
         {
-          "title": "تطورات حالة طفل المنوفية.. مستشفيات الجامعة تعلن تشخيص مرضه وتفاصيل علاجه",
+          "title": "متلازمة نادرة.. فيتو تنفرد بنشر تشخيص حالة محمد طفل المنوفية وبروتوكول علاجه",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54N2c1R2dXdVhfN3h3U2NIWWhDbmhyUF96NEpLTXJiS1ZEOS1HTUdPMmRDanZ0eXVPa1BTSHhCalh3RlhNRkF3?oc=5",
           "date": "Fri, 18 Dec 2026 16:52:00 GMT"
@@ -179,40 +191,28 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsSE1wby1HUGVCejJYNUstMnJYWVVtRVpyaDBDaVg5Y3Z5NGRmaVVZc2pZOHRNSjJlQU1uU3I0RkY5ZEJjT2g0?oc=5",
           "date": "Fri, 18 Dec 2026 16:52:00 GMT"
-        },
-        {
-          "title": "والد طفل المنوفية: حتى الآن لم يتم تشخيص حالة محمد وفريق طبي يتابع حالته الأحد القادم",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oRThSR1VyYm1xb01fOUVhS2o1aXVLc3NwYnVldGM3VGt2aDJBWTVWMEI0eEhnVV9FZDdIOGhMNGZyNW8xUll3?oc=5",
-          "date": "Fri, 18 Dec 2026 16:28:00 GMT"
-        },
-        {
-          "title": "جيران المسن المتوفى بعد أيام من رحيل زوجته بالمنوفية: دفنها الأسبوع اللي فات ولحق بها أمس | فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNbTZaQkpHWVpVWTEzektDcDNxM3l1OUVXNjBzbjB6TGxUVFpyRWtBNnYyZ2hwWXV1VlJlVEJhSkpEQW10dUVma1Rpbw?oc=5",
-          "date": "Fri, 18 Dec 2026 15:07:33 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "7:15 م",
+      "updated": "8:03 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6634.0,
+          "bid": 6611.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5805.0,
+          "bid": 5785.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4976.0,
+          "bid": 4959.0
         }
       ]
     },
@@ -293,7 +293,8 @@
           "chg": -4.01,
           "unit": "كجم"
         }
-      ]
+      ],
+      "carried": "ValueError: section returned no items"
     }
   }
 }
