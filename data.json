@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:57:08+02:00",
+  "generatedAt": "2026-12-18T10:01:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "09:01",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -104,12 +104,11 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LMU50OXJEOUZSYy1xbFpNbThmN2lFcS1wLWNGc2FuN1VaTFNsSTVDdEFBT0NhZkpjNTB6N0JJNEpYN2ZqcG5PbzdZNVhRTHBRaFJ1V3BOQVlNaTVtZ3diaFFRMGZFVmY2N2UyRTdOUE5MakMwVmVOcHpfcw?oc=5",
           "date": "Thu, 17 Dec 2026 15:26:07 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "09:01",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -131,10 +130,10 @@
           "date": "Thu, 17 Dec 2026 23:32:51 GMT"
         },
         {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Thu, 17 Dec 2026 23:13:22 GMT"
+          "title": "التعليم: زيارة برلمانية يابانية لمصر لتعزيز التعاون في تطوير مدارس التكنولوجيا التطبيقية",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKM1hTdnYzcnd6a3V6QXpYZVNTa0dVVWZBTTNaSlJEaThZeGtZRXc2VXUwTDdJb0hWRTdhVm9zQjNfR2Vf?oc=5",
+          "date": "Thu, 17 Dec 2026 21:52:33 GMT"
         },
         {
           "title": "متحدث التعليم: اهتمام ياباني بتجربة مدارس التكنولوجيا التطبيقية في مصر",
@@ -148,12 +147,11 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
           "date": "Thu, 17 Dec 2026 21:29:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "09:01",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
         {
@@ -192,8 +190,7 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
           "date": "Thu, 17 Dec 2026 19:45:03 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-18",
