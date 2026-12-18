@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:30:12+02:00",
+  "generatedAt": "2026-12-18T23:03:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "22:00",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -61,14 +61,19 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "21° / 9° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "22:30",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 20:50:17 GMT"
+        },
         {
           "title": "\"حماية المستهلك\" تتابع تسعيرة البيض وبيعه ميدانيًا بغزة",
           "src": "وكالة الرأي الفلسطينية -",
@@ -80,12 +85,6 @@
           "src": "صحيفة الثورة السورية",
           "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSl85YnR4azNLcExsU2R3UHExV0pLRXRJN21NSG9PLV83STIzNTZDNVpEX0lwMGpKNHRfN0RpakF1QXhXWkFEU2pVOUtYWXBRbnRDX0dWM3FQMVBwSmtfTDZIM08xQ0pCWEY2aGdxR1dnSktXRmE5SVdadEZrMDUtSnRUb1Y4eW85akRhcWpfTnV4NjZKVk9Oc096b1lJQVpGS0NqODNCWEN6UGl2eDN6czREaXh3X1Jsa0tRb3N5V2JIdi1sYWZNa1NzcnNUNjQ3djlyWFE0aVl4RWJRLWwtZVBwVXRNMFVTOEJzdHRBWDAwNHYwZFJ2VXR6c01nN2VtOGR3NFF2Q1I0WWcxd3l3WnJwc2lZSlZWYzFGUjZDR0ZzZFRHdTZMemJB?oc=5",
           "date": "Fri, 18 Dec 2026 17:48:35 GMT"
-        },
-        {
-          "title": "رسلان يوضح أهداف حصر التعاملات التجارية بالليرة السورية",
-          "src": "Ultra Syria",
-          "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxNeDJLaXc5ZWZlUUxkT0VmMnliNVlYOF9RLXptUWxvZVJRSnYyZ0o3V1VRUVdRM1BRT0hBMVRfdTZ6TjN5RGRPOGFUYlRBSkRSdHVqOEJGczFjT0FiRUx0VHBoaVRKbjcyVC1XSE5yUHFReE5MLVdzSmxGV2lVZHByd1lrYkQtaV9Uakk2NTZLQWlOWlc3eDFuNzlkV0hhSG9QWXdvUkVDbllWd3g5R1JBZnZkR2lUY0daS3g1S2wwRmR1V19pRy1Eb1RfU2lkSE9HV3l2WEVtWGZpTmFoa3hoMEJZU0czRzNDU1pIVHpJaXlpRUM1U2VaZWhXUDFHd1JNU3hPYkdJT1NubjY3Y2RlQ0ViWUxkUnpZR2ZZY0tGMHB2aWJ3RVZ0bzBHQ3FhNmgtNVZSb1F6UlVBTlI2YXh1RDFhTGFfWHF4WWlrNFdzTHpJM1hTYncxYnpGdThMaUVqV3RUZkpkRDFqZ3ZPYkg5RVU5aHFrM0JBZ3pkaW1sMHhOaVJrSDF4RldpX2pjLWg5N0VSQ0MyQUR1R3ZxZXBnV2VFTzNqRGZmLVU0S1hWNVpFZDF5Z1Mxb3lqMWdWV3JXMHB4VXF4eG9mTndvODJGQVpGUF83blg0UkR6clhEWnhPOWNfaW53bENOMUxySmV2QWJIYlVESlpWaE5RLWdaVlBzcVNiR3VNa3NqUXI0TloyRGhDNFUzX3lhTm1GZm44TWpuUTNyamlIOE83dTdEZmJMb3FReHhhYU16bGtpaUJES1l0Uzg1UU5oRENuZ2hmX2lsV3hB?oc=5",
-          "date": "Fri, 18 Dec 2026 17:22:31 GMT"
         },
         {
           "title": "«حماية المستهلك» تطالب بوضع سقوف سعرية للدجاج وتصف الارتفاعات الحالية بالمبالغ فيها",
@@ -109,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "22:30",
+      "updated": "23:04",
       "source": "Google News",
       "items": [
         {
@@ -154,7 +153,7 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "22:30",
+      "updated": "23:04",
       "source": "Google News",
       "items": [
         {
@@ -197,7 +196,7 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "10:00 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -209,6 +208,11 @@
           "k": "عيار ٢١",
           "ask": 5800.0,
           "bid": 5780.0
+        },
+        {
+          "k": "عيار ١٨",
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
