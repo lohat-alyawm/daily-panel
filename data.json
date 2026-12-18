@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:03:58+02:00",
+  "generatedAt": "2026-12-19T01:26:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "01:00",
+      "updated": "01:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "01:04",
+      "updated": "01:26",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "01:04",
+      "updated": "01:26",
       "source": "Google News",
       "items": [
         {
@@ -140,6 +140,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Fri, 18 Dec 2026 17:43:43 GMT"
+        },
+        {
+          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
+          "date": "Fri, 18 Dec 2026 17:42:53 GMT"
         },
         {
           "title": "التعليم توجه بعقد اجتماع لتوحيد الرؤى بشأن تدريس مواد 2 ثانوي البكالوريا- مستند",
@@ -166,18 +172,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdnZOMTlUWEpReWo5RGlMbm1lV0tTTFpXVEpXT1hpUXpIOFlnMFJna01vaG9ta3daSHlSSEJYZ0NZTFBweDdKSjFTYlZoc2lLRFl1dUxsY1l0NEsyMnhHSEF0VGpfX1J6UDFUbGVZZVV5b3dqWVdpZTN0M09WZE1IZkN2TURtNUFKV2t2X0YyYmFnYmNpMU1uMGtlUVM2bGZTLXVXMHNsYlJKX2RnUGhCLWZ1OFNIRWVwYmw4VXl0R194eUFpWnVjUkNrd1c1eXAwWTZLUk10Q19JNXlBYmdKQlBDUlZwM0RVRFVUa21PM2ZJWFRPTk5Cb0NUd2RZYU05akZ6RzJQMDBpYmxnRmhVaU5jMEhreXZiTG1vTDZCMjBMT2VuNldXWmdueFM0WDR1VHpkWWQyYWVfZDMxT05Bd3hGbWxIWDJjV1RveFJMQjFkdkgycW1ZRzBQQ0pEcURubW5iRUlzTWZuSHJOUU41QWxBVUlyLWRCRXM0el9XcUwxQlFySVdNTGdlZFRibklnZk1FM1NRekdjaUpHb19ZOHhfVU5XTWRuRWJ3VTFBeTJ1YU85c3BXRXhFSXdTSFNkUVozMUp6R1hZbVlqcDI2WFBOTkhtc3V1cU5vRGU3eE1MOTlZQkh4ZTgweks2V0ZHNEREaGNfQUxSMmRIbXMwbEF3TWVMdHA1RlJVODlZUWZxNkRCRFptVk5zaW1VNThkVHc0S3VTYWljaGIxS3piWTdZaklGRnNuZkN6Tzk4aXI0aUxJTUZxcW5BSXpQQWczampFTUllTk9kN1BOY1pqTTJuSHJ0SDR2Uk5HNFpCeW9PUQ?oc=5",
           "date": "Fri, 18 Dec 2026 08:18:00 GMT"
-        },
-        {
-          "title": "التعليم: زيارة آبي توشيكو الثانية لمصر في أقل من عامين تعكس اهتمام اليابان بتجربة مدارس التكنولوجيا التطبيقية",
-          "src": "بوابة الغد",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFByWF9icDJ4eS1MS25PNVFubE9HNktWSm1YSEkyRkZYdnJpTmhianM2VmhscTNTMTRTYlUwVkZubDY?oc=5",
-          "date": "Fri, 18 Dec 2026 06:29:55 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "01:04",
+      "updated": "01:26",
       "source": "Google News",
       "items": [
         {
@@ -220,7 +220,7 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "12:30 ص",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
