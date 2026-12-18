@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:34:53+02:00",
+  "generatedAt": "2026-12-18T18:04:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -12,7 +12,7 @@
           "comp": "الدوري السعودي للمحترفين"
         },
         {
-          "t": "19:30",
+          "t": "16:45",
           "home": "التعاون",
           "away": "الفيصلي",
           "comp": "الدوري السعودي للمحترفين"
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غيوم متفرقة"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "17:34",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج في حال استمرار ارتفاع الأسعار",
+          "src": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOeXJBVU1VdU9ZQTBzbU5ISG4zX1UxWXJ5N240NlFPYnEzYmpQVDBxZEVLT1NrLWlmRkVZYVFsXzB6NFk0Q05POHo0dWtDSHVIVkx4alpHM0xzNXQ3QXlvcnplazdzOWd0cUJXLVhOYXI0NnpGUU82MS1fcTN1UGhCTXpxbVhhU3ZYQmhfaHY5cWNzaU1NUjBqR2xEMnB1S3RDSXdUakJyeklMek5TV2xfVHhOSU5wNzF3S0J3ZG5DTl95Ukw0Z1I2d09QV01WUm04WjlQLVp2THJqZ0lkOC15MzU2VDJhOE84cFZJUTVQMWJSQkd2eDdnLV9kSzI2MkFTUWxoMjZDcFBRREdvNDl3VGh0bDdNckgzWThlLTRWdlBUUVV5Mmd5Q3JUREhpX1R5ZXEwSmVuSUZvS25WeWhZWTVfbzZER3hqTlpwR1VEWjZyc2hheWlPeHRpczRaYmRQQW9qS3lGaEFDZzVJUUNzQkFpYk1fR1U0SWZFUFY1YnpfWjloTzhEa1YtTldXR2JnOHBlWUlSRGlIR2NFaGdkdElObmFQNFQ0eXdtN0QtOXVNZ3N2a0prRU9tTGFOcUxHS25OY1hCQWR3akxjQmlUOUkzTW90b3phdzMzajBSVzJ5N05CRDFUUkt5N3dJYWZhX2VOb1BPUkc5dklpeEdjZGFGSlRRQXdNYzY0U2lIaVVrRXZqcXUzY2dXdmxSRjdkVUFBbW8wZlAtZGlQNDJ6NVZ4WmdOX01qU3Byc2R1TkgwYXE2REE?oc=5",
+          "date": "Fri, 18 Dec 2026 15:45:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
+          "src": "صراحة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUmg5R2ZYcElHR252S3ZMQ0JGdWxsMG5jZlRXaXhDRFBLamRQX2NXTDN6LUowbTVSSWdIak1fdkJYZkdfY1d4SXJucV8tbzQxd28tUEhSWE5qUklRUDdjaDVlVWdRMjhfbVotcUVoN3cxcXpQRGZlSDh0Z0c4c3JBV2d3bGtIZ2lRTi1YRDUwYXRyMXppWnMxTmgzYXVid21SRHZ5UWxIemZ5bDE3RHlMdlBXemMzOXVieVFOMG9sM2tPX0pfUTl5UTZ0QkE5SlpiYkU5Vk10eVh3M2UtWjZGWWtaZnZyZjFNa0hyeFJhV28xZjBIUnFfb3AyUG1Ud2JJTXkwZHdBdHdidHctRk1FOWlyeXZyOVMwNjl2X0huaUE5UnA1U1VScDRNSW83QkxHRzJlOUdJaW9Na0t1MDhyQ0VIcGxLaFVVZjYtX2t0bmQxQXM?oc=5",
+          "date": "Fri, 18 Dec 2026 15:42:21 GMT"
+        },
         {
           "title": "ضبط أكثر من 10 أطنان دقيق في حملات تموينية على المخابز خلال 24 ساعة",
           "src": "اليوم السابع",
@@ -91,26 +103,21 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUHZHQ3IwTWNzazNLVTd1WV9vb2d2bi1scG5NRzloZmw4Rm1idFNlSjE1THhnVy1BVHVjdDQwTjkzcWdMc2I1aDBPQzdEQmVudTN5b3plWG9pd29hemp1UWN5TWdEZk1YTzlqa3VFaXlQcFZuNnA3VWlaYnIyQnpuT0RRWGpBeTl6RjZ2cEZHLWI4UXhSTThQYklLMVhIdi1VS3lYckh2RlRmQjhqYjRRMWpTcmNGMm02YTQ0QkhTUERiMlRJV1ZmQlBjZFM3aDNNM0wycHlrdzFrbWw3UjdJckZNU0xyR1pmTVRCb0xYSTRmcG1OSlpTZ1diNU9aOUZUMzZBMzhmZnJ1V3NrV2lLdmJ5QjhWU25pa3I5cnFaXzJMZ21wV0FaNXMwdl8xczItak4tSnRFbVFlSHJFamhkdkdwSVQ3T0owSTlQYTFJUkxuR05DMjNOOGhMZVZRemVzcl90V1lqbUx0Q2VJVHU1TFVENkpobUFQOUJfU1lB?oc=5",
           "date": "Thu, 17 Dec 2026 23:13:30 GMT"
-        },
-        {
-          "title": "لجنة في «الوطني» تعتمد تقرير موضوع حماية المستهلك",
-          "src": "صحيفة الخليج",
-          "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQYnhtdU5mQWQ1amdnYThiYXpBXzNYLUtabWdBTk9zWTNyamxrVkxyNjFvNjdfbTlpeFRyeGFaV3I2ZFJkRktjcHRJRGdBR0xtZzUwOFJXVWlkVmJMRGVBLWxEOEVZTC04ci1LYWlIRTZva3lWaDRXalpQNlBCY0FnTHNGV3ljcU1vQkdIdlJnZFZNWFFNU0FWc0NhX055TEVQS0FkRmRTU2xlYUFWMV94TW5pMGZXalB0XzI3d19nX0JBR2psbGxzdV96dUROU3hvS0dzUWVGWGJsX2xpakVBSGZmd2xqUHQ1Rzdwb1ljQzQzV3lJV1MtVGkyVW9kQUFhS1JFTUhwc3VkZ0J0dGJlY0V2a3BZOVUyV3BKZlh5ZnV2Y0I1RDZsQmRVUUpRUmpZN0t6clIwQTV5MVpiV1RHVGhqNkRyRlduSkdabVBSZTRpNm9EbURleDBZVVFVXzd0R05LMWdOaktlUDBQTlRpMDNFcld6eEFyVmFkcEw2SU1zX3hqRzgyLVUtTUpsNms3ZlpTYU5EdlVwMW1lZVh2aVF3UTNERUhXN015S2ljMlNVUlZFanpZWUVxU19ld1gtR1ZoRDRxOUwzNFZQZ1Y4WTJUTzBkbFBUbmd0bHlfd1JPVEdWS0xhUl92VmhaWkY5ak9yUjh3NkVhRGpleUxTLThsdFo5eVBoWFNwckkzWkhSTVNzdFFMOHUtdWJweHZtYldUZ2RlR2FQZw?oc=5",
-          "date": "Thu, 17 Dec 2026 21:00:25 GMT"
-        },
-        {
-          "title": "لجنة بـ” الوطني الاتحادي” تعتمد تقرير موضوع حماية المستهلك",
-          "src": "alwatannewspaper.ae",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MN2VqVC1uVVBsUVZrQVo3SmRKdXEwdFoyOHZHc1BzU0FpVVJQTERzeWd5d0t3R1NETkNpN0RCRXh3LWRLNVVB?oc=5",
-          "date": "Thu, 17 Dec 2026 20:00:43 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "17:35",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم توجه بعقد اجتماع لتوحيد الرؤى بشأن تدريس مواد 2 ثانوي البكالوريا- مستند",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxNanMtTXZLcWdSMURtaVRsM2V1V045NnJMY0x4UUdMRjZQLUI1SW9HTmtqc2VuTGVSajQwVU1DQXJqTU5rSGlFb0hURnM0cmotd3JLMDE3NXNyZzVQUlBxTTdWMGdsZ3l0Y0RfcEE4V055eFVWeXhzdHpWc2RJLS1JajN0bXBLRFNUaWZfOUtIZWxjeTVkV1RqN2xia3U0T0FjczFFanlLMjVDYmtvZ2ZXYlJYRTBXRXk4MWpiclFNR2s3c0gzZzcyOU1DU0ktSG5leFFoWm1MNFUzNHduei1aazZDbDFIZmJKTE13ZUhEOWQ2VktLY1RMZThPQ1hUdzVhakNYRXFWZU1DYVJmbDhvZDYwa3VvdjJkQURFOGM2dmVEc0pqZjJvcEl1cDdmT3pZUzJYT0pESXZMNFkwTnUtY3JDN1ViWmN6aXRPRFh5SWFBaG90dXhkSXdKME5NdTA1eEd3SHREWTE1MFFyNnNyNTBydEczVUQ2bmQ5elM0Q2tWQ0FnMEg4RHAyOVdwYnVmSmlqT3UwNGthdkp2a0dXb2NjSjEyaGMtUjc3QlVLWVp3SnA3Qml5ZXVkOVp4X1U0bXBvQlRHZmRtYU82dllVSzA4SXlpWGZhUmNKRXhDdkZSUjdjb3ZsaWU5d2dyTTRtcjRfQkRwVGJQYnhnc2swNXJ3QjJlWEJ2YlY4WVZVdmpXMjRRVG1qYlhxeUZLcWpteVZCUnZHUUs0NFNRaEhrbm9oaTFkeTMtTVo3SnlobUd3MThzUDYtTllYZHNqT1IzRkU0QkNScEo2SEtCTlNhRk5NUGt2TjBpSlU3YmtyNUV3ZU1nMnpCUkhLZnVDSFlmN3RwWURIYVNhQW1vUjI2eDhSRDBkZ2NqeTZ0eWlMTEFyM1Zr0gGqBUFVX3lxTFBBNmVKOUdDRkxiS1ota3pHVVJIVXQxS096cmVoQlRubDBuazhOZUNudjg3SU44bEdHUF9NZGdzc2RZOHlXN2VtTlBLb2tuVGwwdU80Sll1WmE0UVJOZDMzcWR3N2xfV0c0T1RqaFJIM0RyeVJMVFRVc2EyZnpucDRDaENxSjdpYjVuZjNKeG5OZ3JBSDR5aExDQ3lZS3BhTkJ4emFfMEVldE9GbDA3VGRXUHZpMjNlcmc3ZkpSMFZ2Si1HNDJoeFhyMUhFdVpyYU9NbGFMTDBxMlJCR1k0SXFqZDVfT0RUNXJiYW5HVHhvUWlwRFFOZEtFeXZWelFaaVJ0NmhDeWIta212VzRiY3VaeW45THplaGlHUnYzSzBWN0NMWXpFS01TUVpvUUEwNlYtbDVNZ19VMHpJQUVuSlNCT1NUQ0NfelZDT3plek5DMmdZUE9nQTBtQlZ3UGkxdkNHdERPUERHbU54cWtVRzdnb2JiR25qQjZYSlB6STh5cEZfTXV1MDEwZWNZNExCR25FNk9KaDVkaTdxSnhNQUJYdkxPWkxtUUNhOHNtdmJrdjVLWFBpdEtyZTMtM1c0Zm5hVEVoMENfdXdqdUFIMVNXRk9xWFBmNzltMTBqNG1KS0pJZFlvd3RDRnE0VHBHTC0xWFh2aGZlaEJzZTBid2NYM3gyS3oyQ3RhQjduUjAwWUVtLVpnS09QOU1UcnUxdHUwTklNMFN0SjVlQ202eE1RcktpT2RYQkl6RE95bWFRd3hjNUdkRmNqT0F3cHczcE5qclROZHM3cklrTDV4RWZoRWFNam0xNzlFMFA3S1R2WUpxVHNsMi1UNm40eXVmWXpwZFdSRUdKekgtM2FWUEIwUU1YU3UyZU1FclZzbHFidDJWdE1IZWl0UEE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:09:47 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم تخاطب المديريات لعقد اجتماع بشأن مواد البكالوريا المصرية.. تفاصيل",
           "src": "Masrawy",
@@ -141,18 +148,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
           "date": "Thu, 17 Dec 2026 21:29:00 GMT"
-        },
-        {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Thu, 17 Dec 2026 20:05:03 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "17:35",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
         {
@@ -195,7 +196,7 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "5:00 م",
+      "updated": "5:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
