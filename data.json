@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:42:14+02:00",
+  "generatedAt": "2026-12-18T05:00:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "04:30",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "04:42",
+      "updated": "05:01",
       "source": "Google News",
       "items": [
         {
@@ -78,7 +78,7 @@
           "title": "لجنة في «الوطني» تعتمد تقرير موضوع حماية المستهلك",
           "src": "صحيفة الخليج",
           "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQYnhtdU5mQWQ1amdnYThiYXpBXzNYLUtabWdBTk9zWTNyamxrVkxyNjFvNjdfbTlpeFRyeGFaV3I2ZFJkRktjcHRJRGdBR0xtZzUwOFJXVWlkVmJMRGVBLWxEOEVZTC04ci1LYWlIRTZva3lWaDRXalpQNlBCY0FnTHNGV3ljcU1vQkdIdlJnZFZNWFFNU0FWc0NhX055TEVQS0FkRmRTU2xlYUFWMV94TW5pMGZXalB0XzI3d19nX0JBR2psbGxzdV96dUROU3hvS0dzUWVGWGJsX2xpakVBSGZmd2xqUHQ1Rzdwb1ljQzQzV3lJV1MtVGkyVW9kQUFhS1JFTUhwc3VkZ0J0dGJlY0V2a3BZOVUyV3BKZlh5ZnV2Y0I1RDZsQmRVUUpRUmpZN0t6clIwQTV5MVpiV1RHVGhqNkRyRlduSkdabVBSZTRpNm9EbURleDBZVVFVXzd0R05LMWdOaktlUDBQTlRpMDNFcld6eEFyVmFkcEw2SU1zX3hqRzgyLVUtTUpsNms3ZlpTYU5EdlVwMW1lZVh2aVF3UTNERUhXN015S2ljMlNVUlZFanpZWUVxU19ld1gtR1ZoRDRxOUwzNFZQZ1Y4WTJUTzBkbFBUbmd0bHlfd1JPVEdWS0xhUl92VmhaWkY5ak9yUjh3NkVhRGpleUxTLThsdFo5eVBoWFNwckkzWkhSTVNzdFFMOHUtdWJweHZtYldUZ2RlR2FQZw?oc=5",
-          "date": "Thu, 17 Dec 2026 20:46:27 GMT"
+          "date": "Thu, 17 Dec 2026 21:00:25 GMT"
         },
         {
           "title": "لجنة بـ” الوطني الاتحادي” تعتمد تقرير موضوع حماية المستهلك",
@@ -147,11 +147,12 @@
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Thu, 17 Dec 2026 20:05:03 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "04:42",
+      "updated": "05:01",
       "source": "Google News",
       "items": [
         {
@@ -215,7 +216,7 @@
       ]
     },
     "goods": {
-      "asOf": null,
+      "asOf": "2026-12-14",
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
