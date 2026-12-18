@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:04:13+02:00",
+  "generatedAt": "2026-12-18T20:40:22+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي تقريبًا"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,20 +65,26 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "20:04",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
-          "title": "\"حماية المستهلك\": التعامل بالليرة السورية الجديدة يقتصر على السوق المحلية",
-          "src": "صحيفة الثورة السورية",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSl85YnR4azNLcExsU2R3UHExV0pLRXRJN21NSG9PLV83STIzNTZDNVpEX0lwMGpKNHRfN0RpakF1QXhXWkFEU2pVOUtYWXBRbnRDX0dWM3FQMVBwSmtfTDZIM08xQ0pCWEY2aGdxR1dnSktXRmE5SVdadEZrMDUtSnRUb1Y4eW85akRhcWpfTnV4NjZKVk9Oc096b1lJQVpGS0NqODNCWEN6UGl2eDN6czREaXh3X1Jsa0tRb3N5V2JIdi1sYWZNa1NzcnNUNjQ3djlyWFE0aVl4RWJRLWwtZVBwVXRNMFVTOEJzdHRBWDAwNHYwZFJ2VXR6c01nN2VtOGR3NFF2Q1I0WWcxd3l3WnJwc2lZSlZWYzFGUjZDR0ZzZFRHdTZMemJB?oc=5",
-          "date": "Fri, 18 Dec 2026 17:48:35 GMT"
+          "title": "رسلان يوضح أهداف حصر التعاملات التجارية بالليرة السورية",
+          "src": "Ultra Syria",
+          "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxNeDJLaXc5ZWZlUUxkT0VmMnliNVlYOF9RLXptUWxvZVJRSnYyZ0o3V1VRUVdRM1BRT0hBMVRfdTZ6TjN5RGRPOGFUYlRBSkRSdHVqOEJGczFjT0FiRUx0VHBoaVRKbjcyVC1XSE5yUHFReE5MLVdzSmxGV2lVZHByd1lrYkQtaV9Uakk2NTZLQWlOWlc3eDFuNzlkV0hhSG9QWXdvUkVDbllWd3g5R1JBZnZkR2lUY0daS3g1S2wwRmR1V19pRy1Eb1RfU2lkSE9HV3l2WEVtWGZpTmFoa3hoMEJZU0czRzNDU1pIVHpJaXlpRUM1U2VaZWhXUDFHd1JNU3hPYkdJT1NubjY3Y2RlQ0ViWUxkUnpZR2ZZY0tGMHB2aWJ3RVZ0bzBHQ3FhNmgtNVZSb1F6UlVBTlI2YXh1RDFhTGFfWHF4WWlrNFdzTHpJM1hTYncxYnpGdThMaUVqV3RUZkpkRDFqZ3ZPYkg5RVU5aHFrM0JBZ3pkaW1sMHhOaVJrSDF4RldpX2pjLWg5N0VSQ0MyQUR1R3ZxZXBnV2VFTzNqRGZmLVU0S1hWNVpFZDF5Z1Mxb3lqMWdWV3JXMHB4VXF4eG9mTndvODJGQVpGUF83blg0UkR6clhEWnhPOWNfaW53bENOMUxySmV2QWJIYlVESlpWaE5RLWdaVlBzcVNiR3VNa3NqUXI0TloyRGhDNFUzX3lhTm1GZm44TWpuUTNyamlIOE83dTdEZmJMb3FReHhhYU16bGtpaUJES1l0Uzg1UU5oRENuZ2hmX2lsV3hB?oc=5",
+          "date": "Fri, 18 Dec 2026 17:22:31 GMT"
         },
         {
           "title": "«حماية المستهلك» تطالب بوضع سقوف سعرية للدجاج وتصف الارتفاعات الحالية بالمبالغ فيها",
           "src": "الوقائع الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XRXRCamtVeVZjMFhNSmFUQ2FybTViSnY3ZkFSZEFScEQ5RkRnTkkxbVdUQlptbHNGWi1lSV9pekV0WGJEbnlvZ2tWQQ?oc=5",
           "date": "Fri, 18 Dec 2026 16:49:57 GMT"
+        },
+        {
+          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tdkFid0xBTkpxMFNZREZOaFlMVHlwbVQteERmbGJEcXJxMTVJQi1sXzNKWFZ0ckJGZkNsY3BfV1FMRkpDMzU5RUZTLTdLZE0wa0FPYg?oc=5",
+          "date": "Fri, 18 Dec 2026 16:49:51 GMT"
         },
         {
           "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
@@ -97,18 +103,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
           "date": "Fri, 18 Dec 2026 11:29:00 GMT"
-        },
-        {
-          "title": "10 بيانات إلزامية على السلع.. تعرف على حقوقك وفق قانون حماية المستهلك",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
-          "date": "Fri, 18 Dec 2026 05:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "20:04",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -138,22 +138,22 @@
           "date": "Fri, 18 Dec 2026 08:18:00 GMT"
         },
         {
+          "title": "التعليم: زيارة آبي توشيكو الثانية لمصر في أقل من عامين تعكس اهتمام اليابان بتجربة مدارس التكنولوجيا التطبيقية",
+          "src": "بوابة الغد",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFByWF9icDJ4eS1MS25PNVFubE9HNktWSm1YSEkyRkZYdnJpTmhianM2VmhscTNTMTRTYlUwVkZubDY?oc=5",
+          "date": "Fri, 18 Dec 2026 06:29:55 GMT"
+        },
+        {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Thu, 17 Dec 2026 23:36:27 GMT"
-        },
-        {
-          "title": "متحدث التعليم يكشف تفاصيل زيارة وزيرة التعليم اليابانية السابقة لمصر",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQcnVhYlc0X3o5R3hGbHV1WGtsa3RENm5mT2VnUkFGb2ItaEZXZ3d5NGlIU1UwNThneEJPaldEQkRFRVpPbmNtX3NtUHFwTURWNnB4V3ljdzJsTnZET2pwR0paUDJNWEprWkxERDkyNEpSb3UtektjMVA4NmhlUUtHbzJIczdjcjlTSW1fUEQ4NHVFVFlsOW81SHJOSnBFWXpoXzlqYTNzTTNDbDdIX2NWVTdBVEVjeEpoUXlRWnI4eUVjYUo3Z3UyOWt4UERkR0g2b1E3a3BIWVE1Ty1hQkRKREI1OGFhMFVHelM1UGJpWVJWSFJoMlVsaDVDcTYxSzNpTHdfeFVybFlhX05vdFQ1b3huVklPSXBLM2tyUDFDNHpCU21ra0FVNXFDQUVXT21qN1FSWV81R2I5MUFvdEFpRWdEbmlfNDVoRlpGcFhZbktBd0liVzBRaW5nX3VmNkJ4OEcwekdkNmNxUXR1cTR6UEhqc1NLUUdKWFNDNXhZMEZQVlh1TTB6WG5ldkRlc2JSNGswTFQtYS1qT0JlTEtINV9tV29JZEg0dXZnd0ZIOFJGbnBQSHJHN3h6ak01b0ZYNGRHSFQ3aUp6YTJIdU53eTdwN0lzT1NZWEhTMnh0SkJOeEh0LTlDeVh2WFViYzlDR1RmOGY3d0o1TnFVdjZDLUV3NWFzTDhyV1MweU13ekZGSjBXTHBlcXVtTTZiM21VUWg2RENmZko4dTR5TzkzandIRnhRRzRINlJWMnFaZHBmV2tvVlRMbzhwSkxjOXBCcUNuX0x5Y0lFc3Q5eTlOSDBiMkRDbEhZTlo3ak1B0gHzBEFVX3lxTE1Cd3pPMFc5V1VhNTgxZG1LWENVYk15YWVtSWtlcUNtR203V3dNMF9LMjAwYmNBbWxaRlFwSU9xUjBCVWVDdnprRnp4d2JMY3M1MDVSeEdhMUpqWC1yUTE5TGJVRi05bEhVOG1Vb25VeG1uUjJISWhqcUpWdlhkdE51SFRkT2lxb0hUbkNyUWYtWEJrVldrOEdxMVFSZWhPeUxKVHJiMWNQdm1Jemw4ZHVyZEFRVWc4SWhqbGt4VWxkeUdOa1VqNDhjWDU1T3lERHFjMXh4cmJrbE9xSUZ6VWZ2dEpId2cyR0NDQ3Bjb0FwN2t4dkQxTWFDeXJCWWo1TU12UVJFS2Z3cjNRUjlrYU5nMWl3eVZieHM1dGZzejhBZ1JYSnp4cXJSd1B3cFE2aG1rSUx4U0taQnl1ZFA3Mjd4WUhQSmdqcmg3cl9TY2x1bzZRQmpCMWhhRkpBNTZQS1JHa2ZELTVvclhXU0dGMlVzR21UWVBlNGx1TU1MeVBOVkx4V1RRb0VHUmVKLW5uWGVtdWdwM2JYel9Qcm83ZTdyNmItUDk0SmRseEloZ0R5S0FXN2ItakUwS1N5c25OTnlza2Vla1BMOFNkN3hsNVkzZ0d4MWlrY2tXY0EyWks2dlE0eWhfdW8yc3BlSVF3a2ZGb1V1V3I5NkwwYUdQMHdsSElDUHNLczJDR1hPX25MVEZsdllZYk4zXzA5OW5UV2s4Y1VCcHZ1ZXg0OXd0WHRsd0xzUm9XNmV3RnFPVm92OWtYSURLX2ZIS1ZOeThjczJMUC1WWGVWYUdGS05zTDJ6Y2FrUTB3aU1GaHl3cTB4OWV0dw?oc=5",
-          "date": "Thu, 17 Dec 2026 23:32:51 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "20:04",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -196,18 +196,18 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "8:03 م",
+      "updated": "8:18 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6634.0,
-          "bid": 6611.0
+          "ask": 6640.0,
+          "bid": 6617.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5805.0,
-          "bid": 5785.0
+          "ask": 5810.0,
+          "bid": 5790.0
         },
         {
           "k": "عيار ١٨",
