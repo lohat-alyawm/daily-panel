@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:04:50+02:00",
+  "generatedAt": "2026-12-18T17:34:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "18° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "17:04",
+      "updated": "17:34",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "17:04",
+      "updated": "17:35",
       "source": "Google News",
       "items": [
         {
@@ -152,9 +152,27 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "17:04",
+      "updated": "17:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "«يوم في قريتنا» بالمنوفية.. تطوير خدمات أبشيش وتحرير 10 محاضر ورفع 31 إشغالًا",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwbFNTaG5MSURVLWo2TzExMGxrZzZWbTBSM3BtaUJUUGw3azJlS29XQldtSC1ZZDRGd3lNRXRVSlp5ZmhaNi1GQTJpcUFERlJpYXc?oc=5",
+          "date": "Fri, 18 Dec 2026 15:11:15 GMT"
+        },
+        {
+          "title": "جيران المسن المتوفى بعد أيام من رحيل زوجته بالمنوفية: دفنها الأسبوع اللي فات ولحق بها أمس | فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNbTZaQkpHWVpVWTEzektDcDNxM3l1OUVXNjBzbjB6TGxUVFpyRWtBNnYyZ2hwWXV1VlJlVEJhSkpEQW10dUVma1Rpbw?oc=5",
+          "date": "Fri, 18 Dec 2026 15:07:33 GMT"
+        },
+        {
+          "title": "غدا..جامعة المنوفية تحتفل باليوبيل الذهبي ومرور 50 عامًا على تأسيسها..",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XS0FWVEFxeXViN1BvOHN4ODY5X3hoWGp0aldhdTlKdlZhVGc5bFpMZmp2VXExZXJpQVFHcEw4MzlCTUVEZnU3SWYwZFdNZW1q?oc=5",
+          "date": "Fri, 18 Dec 2026 15:03:40 GMT"
+        },
         {
           "title": "انطلاق فعاليات الموسم الخامس لـ «جائزة عبد الفتاح صبري للقصة القصيرة»",
           "src": "وطنى",
@@ -172,30 +190,12 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKNEtzbl9iblotLUpMVngzcThRb2RDM2t5ZWpEVzE4N1Q1WnoyUGl4V3dVMmR4WHhLVHNXRWd5X2RmYUxxME5JR21VYVYyZFh5dHc?oc=5",
           "date": "Fri, 18 Dec 2026 11:24:40 GMT"
-        },
-        {
-          "title": "تحرير 497 محضرا تموينيا وضبط 10 أطنان دقيق وألف لتر سولار بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxONXc3UkFrOHdXRUoyQTQ0MUhWcEt5bXRIdVZ4QjJHNlhzTWNXVk81TXc5dEp1NnhZRjU4eWdremp4ejFmUy1tdDNVSF9aUUJHU0plVUI2YkxMNExjeWdZUmJ2SEF6NFhpaW14VmlRVm5DZzVEa1FHUTVZZGtXdnB4djZydjUzYmtpMkpSREdXeWpaVTNoTlZsbVhpcFcwZWt2YUVrR2NYMGxGaF9seXRGeEZtR1dyN1V3RDlOMVcxTXBLbVE0X183Wkw0elc2LXdSSUdBZ19qOURtWE14RFRVaGNULXcwUXRaOFd5SlVPVnhEUkpQRjBuRng0bmVWWXZZMTRWUGw3MTJGV2xwdW4xTmFnblI5NUtlcjA2RXFpVVFyVVFhSlhpRF9XbnA1SnRvUVhjd1d3Ny1JTkhHcUl4cWdTU3A4N19kd3Y4MWxlbU1WMFdMNEF4TDA4dHlJcC11M2dFNmtxNWxJTU5YZEFnc2kwanYycU41MXZHVEpha2dFRGk4c05Wd2FpSFJMU0ItOVdFZFhR0gGQA0FVX3lxTE5SRkNNZHZnb1ozUTB4ZHU5OHJIRVZmWHB2bTBBVFE2a0c5Z0RsUl9PZEZLWEthYTViSU50MHZ4LU9HODBfR2dkeXV1WUlZNGhSd3h4QTdydmo1MFQ5ZlM4bGdfWENJa2RzcmVOMVNQTm5JSktONXhTejdOZDExTER5U3piZnRETWVvTTZYM3lud1RhakR3ZXQxS2VpWWdodEtUZlpzSklxZW04SDdBSFhCY1gzbVZ2OW91NlBfaGRmeVZOWi1kci1jNlJJanVheVYtNlJVOHNSZERhWDN1eXVsdW5nTG9LZFgtT0hTajlUZjFYaWFrNnB5TnZseG1iLXVULWEwcWo1MmlrM0NmSGNjUVFUZ0p5WlIzQmJCTjRWWlUtMElMSEZ0WGdtbGQ5dFF4bV9nWnk1ZXJuVU1CWThhWEY1V2h1djh3dFNqQVBXbmVYTWViZlRCNlZNd2kxSS1mck5sVWxiZ1FJS2UyWGtiOHg3d25sYW8xU01MRkluU3ZRV0s5cmVxNUhGd2xHZjY?oc=5",
-          "date": "Fri, 18 Dec 2026 11:16:00 GMT"
-        },
-        {
-          "title": "المنوفية.. ضبط 10 أطنان دقيق مجهول المصدر و1000 لتر سولار مدعم خلال أسبوع",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPd2N6bFNsSVNWbVNCNlJ3VndObVhQUnZyNy1iaG1xRy1Kbk9uYzhVczgxdEFFbmZ5LUFsTm1MTEhRRS1jRm5NaVhtNExxV3RCNlU4Q2Yza0ZzZVhYanZ6ekFmVlo2SXpwMTZRUTZBM05tMHNYV3Q1U3VDcDRCWmRrUnBJZllubEZwZXVqamVJV0FqbmxZVmdxSkZZNzZ5M2xRbVZzcUNGRHNpaUxrVkt1LVVHLUJsajhiOGprZWdjcXJiZHNXTGdlN2pWOGw0b251TE1YWmlCRk54U184VUIwSC10UmNRNk5maUFJamp0VmRJVm1fcFRMU2VGXzFWejEzME1zNWZXZWZFaVpUNmVUck9TWVdhVk1tX1lBR3dXZVVpb1ZrdDlJZWRCTWFjcHIxTzhqclZUUGd2VjhIZ0FMaVFZMk83RkZQQ1d6VDJuY25UYnFWSTctbUZDcnY3WDB5azNzUTkzV3gxbjhJMkVROXdnajhLNDJ0ZWhlLWF2bThDdm8yX2wwY0hzRDZWd29fZm56RkxoRTNRMU1aVFNsS0ktZVBvNjI1cTVGOUNUOU0ySUgtVlVMdTBCMHVTd3ZOeU4xeXpWcEtCZEc2OHZKS2cxUG5DbzZsczNkR2Y2NU8tNFQ4MTlicUdSZmsxXzBNTmFtZkhuVkZkNVZqNG1CUkpGZzYtTldiX3JkOTNEUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 11:10:01 GMT"
-        },
-        {
-          "title": "تحرير 497 محضرًا تموينيًا وضبط 1000 لتر سولار مدعم في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xRVdLemdoQlU0M0pDdE5tRDRSdlNYTUQ5QkxPSGJSOUhQLUpUbDUtam5mT082SURFSTFPeDBVRWkwMDhnTTd3N0VvZVI1NXl5NTdGQThrOE9wN1pi?oc=5",
-          "date": "Fri, 18 Dec 2026 10:46:12 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "4:30 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
