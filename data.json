@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:04:50+02:00",
+  "generatedAt": "2026-12-18T18:33:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,20 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "18:04",
+      "updated": "18:33",
       "source": "Google News",
       "items": [
         {
-          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج في حال استمرار ارتفاع الأسعار",
-          "src": "قناة المملكة",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOeXJBVU1VdU9ZQTBzbU5ISG4zX1UxWXJ5N240NlFPYnEzYmpQVDBxZEVLT1NrLWlmRkVZYVFsXzB6NFk0Q05POHo0dWtDSHVIVkx4alpHM0xzNXQ3QXlvcnplazdzOWd0cUJXLVhOYXI0NnpGUU82MS1fcTN1UGhCTXpxbVhhU3ZYQmhfaHY5cWNzaU1NUjBqR2xEMnB1S3RDSXdUakJyeklMek5TV2xfVHhOSU5wNzF3S0J3ZG5DTl95Ukw0Z1I2d09QV01WUm04WjlQLVp2THJqZ0lkOC15MzU2VDJhOE84cFZJUTVQMWJSQkd2eDdnLV9kSzI2MkFTUWxoMjZDcFBRREdvNDl3VGh0bDdNckgzWThlLTRWdlBUUVV5Mmd5Q3JUREhpX1R5ZXEwSmVuSUZvS25WeWhZWTVfbzZER3hqTlpwR1VEWjZyc2hheWlPeHRpczRaYmRQQW9qS3lGaEFDZzVJUUNzQkFpYk1fR1U0SWZFUFY1YnpfWjloTzhEa1YtTldXR2JnOHBlWUlSRGlIR2NFaGdkdElObmFQNFQ0eXdtN0QtOXVNZ3N2a0prRU9tTGFOcUxHS25OY1hCQWR3akxjQmlUOUkzTW90b3phdzMzajBSVzJ5N05CRDFUUkt5N3dJYWZhX2VOb1BPUkc5dklpeEdjZGFGSlRRQXdNYzY0U2lIaVVrRXZqcXUzY2dXdmxSRjdkVUFBbW8wZlAtZGlQNDJ6NVZ4WmdOX01qU3Byc2R1TkgwYXE2REE?oc=5",
-          "date": "Fri, 18 Dec 2026 15:45:00 GMT"
+          "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUjdONTQ5RWlsZk9DMFZxclhoUHk3ZWd0SXc5b1VFdlBJUFE2UUlYUzNoYUN1dVZJOFA0?oc=5",
+          "date": "Fri, 18 Dec 2026 16:25:36 GMT"
+        },
+        {
+          "title": "حماية المستهلك: أي زيادة بأسعار وجبات الدجاج مخالفة .. ونطالب بسقوف",
+          "src": "وكالة عمون الاخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42cWY2V3BhTmRoenc4TmRFTUVpRWd2QWhWbkhfbkpNNGVtQVRnakdoWjhUMDBUOWZGWk01a3RULW1aZzJZYmNaMmRjTHktRHV5QVZj?oc=5",
+          "date": "Fri, 18 Dec 2026 16:20:37 GMT"
         },
         {
           "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
@@ -97,18 +103,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZNmxMZTFON256UzhvWXZoUWtTRDZuT1U2LXJlWktQQnA0Q3ZUbGZSdHd2b1JBWENEQTkzN2JRamlpcl9WaEpr?oc=5",
           "date": "Fri, 18 Dec 2026 03:00:00 GMT"
-        },
-        {
-          "title": "\"أغيثونا\".. محمد علي خير يطالب \"تنظيم الاتصالات\" بالتدخل بسبب شكاوى خدمات المحمول والإنترنت",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUHZHQ3IwTWNzazNLVTd1WV9vb2d2bi1scG5NRzloZmw4Rm1idFNlSjE1THhnVy1BVHVjdDQwTjkzcWdMc2I1aDBPQzdEQmVudTN5b3plWG9pd29hemp1UWN5TWdEZk1YTzlqa3VFaXlQcFZuNnA3VWlaYnIyQnpuT0RRWGpBeTl6RjZ2cEZHLWI4UXhSTThQYklLMVhIdi1VS3lYckh2RlRmQjhqYjRRMWpTcmNGMm02YTQ0QkhTUERiMlRJV1ZmQlBjZFM3aDNNM0wycHlrdzFrbWw3UjdJckZNU0xyR1pmTVRCb0xYSTRmcG1OSlpTZ1diNU9aOUZUMzZBMzhmZnJ1V3NrV2lLdmJ5QjhWU25pa3I5cnFaXzJMZ21wV0FaNXMwdl8xczItak4tSnRFbVFlSHJFamhkdkdwSVQ3T0owSTlQYTFJUkxuR05DMjNOOGhMZVZRemVzcl90V1lqbUx0Q2VJVHU1TFVENkpobUFQOUJfU1lB?oc=5",
-          "date": "Thu, 17 Dec 2026 23:13:30 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "18:04",
+      "updated": "18:33",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "18:04",
+      "updated": "18:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "والد طفل المنوفية: حتى الآن لم يتم تشخيص حالة محمد وفريق طبي يتابع حالته الأحد القادم",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oRThSR1VyYm1xb01fOUVhS2o1aXVLc3NwYnVldGM3VGt2aDJBWTVWMEI0eEhnVV9FZDdIOGhMNGZyNW8xUll3?oc=5",
+          "date": "Fri, 18 Dec 2026 16:28:00 GMT"
+        },
         {
           "title": "«يوم في قريتنا» بالمنوفية.. تطوير خدمات أبشيش وتحرير 10 محاضر ورفع 31 إشغالًا",
           "src": "بوابة دار المعارف",
@@ -185,24 +191,18 @@
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EM2UtQ0VpVzNRbnN5X0pVc1hPNGlIb29ZQlpnMjZQZm5LejExTVZybm45WFV5dnQ3YWc0S2F6NW5NUFh5VkhHR3RpNA?oc=5",
           "date": "Fri, 18 Dec 2026 12:57:33 GMT"
-        },
-        {
-          "title": "محافظ المنوفية: تحرير 497 محضرا تموينيا وضبط ألف لتر سولار و10 أطنان دقيق سياحي مجهول المصدر",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKNEtzbl9iblotLUpMVngzcThRb2RDM2t5ZWpEVzE4N1Q1WnoyUGl4V3dVMmR4WHhLVHNXRWd5X2RmYUxxME5JR21VYVYyZFh5dHc?oc=5",
-          "date": "Fri, 18 Dec 2026 11:24:40 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "5:30 م",
+      "updated": "6:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6611.0,
-          "bid": 6588.0
+          "ask": 6617.0,
+          "bid": 6594.0
         },
         {
           "k": "عيار ٢١",
