@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:39:29+02:00",
+  "generatedAt": "2026-12-18T13:01:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "12:30",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "21° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "12:39",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "12:39",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "12:39",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "تحرير 497 محضرًا تموينيًا وضبط 1000 لتر سولار مدعم في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xRVdLemdoQlU0M0pDdE5tRDRSdlNYTUQ5QkxPSGJSOUhQLUpUbDUtam5mT082SURFSTFPeDBVRWkwMDhnTTd3N0VvZVI1NXl5NTdGQThrOE9wN1pi?oc=5",
+          "date": "Fri, 18 Dec 2026 10:46:12 GMT"
+        },
         {
           "title": "أسعار الخضروات والفاكهة اليوم الجمعة 18-12-2026 في المنوفية",
           "src": "اليوم السابع",
@@ -183,34 +189,28 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00T19XR21NcGZYaEgwZTQ4aGgwQUdpeHQ0N25wYzNhd21TcmRoWXZmcjBINWsxVzN4ckR2a010NVpxY3N0SkE?oc=5",
           "date": "Fri, 18 Dec 2026 05:32:13 GMT"
-        },
-        {
-          "title": "لأعمال الصيانة.. فصل التيار الكهربائي عن عدد من المناطق في قويسنا بالمنوفية غدًا",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFa3lkVWJGQ2xuVTZuc00yNnhDSmQwSkFiZTVuV3AtVmRMWm9yOWY2VjJ3TFFIaHhXSklWU3FISncwb2FhalE?oc=5",
-          "date": "Fri, 18 Dec 2026 02:06:48 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "12:00 م",
+      "updated": "12:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6623.0,
+          "bid": 6600.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5795.0,
+          "bid": 5775.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4967.0,
+          "bid": 4950.0
         }
       ]
     },
