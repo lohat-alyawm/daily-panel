@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:04:47+02:00",
+  "generatedAt": "2026-12-18T16:42:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "16:00",
+      "updated": "16:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "20° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "16:04",
+      "updated": "16:42",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "16:04",
+      "updated": "16:42",
       "source": "Google News",
       "items": [
         {
@@ -117,6 +117,12 @@
           "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxOWUtueWJiMFF6b1g3YW1ubUQ0WHNJNGx0bzN6SmpvRjFLQlE0aDNrcFBfSWNqNjFsQVVCSl9qYm83TWJkVXlacmh2NEZhN0cwVEJHZGFrMFFTOGNQVzMtNG5DVzM0UldrV2kxQmcwMlR2S0xvMk1ad1dvODRTN2ZWTmtUUGtIazBiSjBzanVkWHBBZEdTQjkxUE9kQ2lQSUlyTndDaDU3TGxLS29FREhFemw2aVdqNXBCbTluMTlMSzljNzJYdW0tVWxESXg4Q2s4WGtFclEzaU5salVsdkxMTUdLVnBQeGQ5XzFUVXpkM2kzVmJSUGlrMTdXeHFYdkxKSm5obE1faUtyVlBLNzBBblp2clZ1Y2U2bkc3Wk1Pd3ZUVHJuLWotUkNzUDVmNUJENG16cXhLOVBuYkVsYms4aTZPVy1lOVp3WmRpNjBqMEl0aHlraDc3VkpIc3d4Y3ZVV2NZbzkwbGt5SHFQWE5qQ0ZYdTI0TTR2WDhyTzE2ZDllbmItRFE0NFlhSFpVQkRUX1NPRXM1djh0RjFtTXBwNUMyYlZURWtQX0MtZE1qRlhwWGFBdHNvOTZJcmJ6d2lOeWNnWWtBSF9WQVhsN0ZDdnhLOXQwMXhlbkFDanlpbnNiS2xPNFkwN1ViNTN0c2pHQjl6Q3JBaGJ3Um5ZcVdRV3B6WVdwcGpXdVo5eUstZG9nQmozT1dGcGJFMnI3OXZrU0ROZFNwRTc2S2xEU0VIYVB4TUJUWGVsMHU5U3V6aF84X19acVFTV3o4OVVXeTZvTnhiZ1VoVjE5Ml8tWUQyRFJHNG0tTzFtem9YZU1PQ2tZOW9ocGR2UlFBZ2hldk1sQzJLSmhB0gGLBUFVX3lxTE1VdC1vS0gweWVwQXRSaFpQVDNpcFhCbW1lNDJpb21tcWZzQXU0Z0ZWbVlIaEtXUTNvcm9TeHRpdmpaeGljUC1jNHo5a2Q4ajhGb005LVZzUjY3N3JRajlXa3FvRlVFWldnSmtCRmtYWmExLXFGU1ZISTJFWjlLLWlkcFZKWlcwVUt4VHJTRVBhVFVIbFRrcGpXYnVUNjFzQjFjZWU0Ql9MbXpVUlYwS19ZX2loekdHN0Z3aWlLMEFvTU1nTjBPZ0VESDhnbEM0bWhjNjZZRXJSQ0h0UUpQZjVJb1VxRDRnMGZBcHFGLV9RMDJWNGRqTFFCelFIMVZvXzl1YnpzVDl2OExPMlFnX19NVGxCSzBYajBqaUVzd2hNRURZVjBNOVhSV25zYUNsSm5TWlU1TGx0S1hVWHJFQk90Qk9vUGt5YzRLaVZUNFg4eUFGRlZyel9tMVRma2gxMkZoV3AyeVNqR0w4SGQ1WDlFU3ZUcVEtQlQ4QUVpdXkxSmx4Q0VFeVNmSV84VTZkOExlckJydy1sWnhjV1cwU2FCM05LQXVFZlRBN2p5VHFIc0ZaZTU2QkNlbHNaY2tSMl9HUzBxWVJLMk9VTmdPS256QXVFLU1GYVZRbHpCVDY2T0k5MDdudTFjUjdDYjUwTzk2Mm9KZTBiMjYtV1FHb1JqVEpDOV9OeC1tdnZMV29qeFRpaEh4SWctX1NoREZCRTNfbXdaOHVPdTFCRnItQ25ib2NaZ1gwaHFLeUFaakVxT0pHZ0JrSWt1NlBVeHozcmR4OERiRHctdFZXcWNwRXcweG1pbDh6UUFwUlpxbFI4c3k0NXN3ME10eDhFdnpTUGdacGJPZnJ3V0hicw?oc=5",
           "date": "Fri, 18 Dec 2026 13:28:17 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "وزير التعليم العالي: تطوير منظومة التعليم الطبي والتدريب المهني ركيزة أساسية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdnZOMTlUWEpReWo5RGlMbm1lV0tTTFpXVEpXT1hpUXpIOFlnMFJna01vaG9ta3daSHlSSEJYZ0NZTFBweDdKSjFTYlZoc2lLRFl1dUxsY1l0NEsyMnhHSEF0VGpfX1J6UDFUbGVZZVV5b3dqWVdpZTN0M09WZE1IZkN2TURtNUFKV2t2X0YyYmFnYmNpMU1uMGtlUVM2bGZTLXVXMHNsYlJKX2RnUGhCLWZ1OFNIRWVwYmw4VXl0R194eUFpWnVjUkNrd1c1eXAwWTZLUk10Q19JNXlBYmdKQlBDUlZwM0RVRFVUa21PM2ZJWFRPTk5Cb0NUd2RZYU05akZ6RzJQMDBpYmxnRmhVaU5jMEhreXZiTG1vTDZCMjBMT2VuNldXWmdueFM0WDR1VHpkWWQyYWVfZDMxT05Bd3hGbWxIWDJjV1RveFJMQjFkdkgycW1ZRzBQQ0pEcURubW5iRUlzTWZuSHJOUU41QWxBVUlyLWRCRXM0el9XcUwxQlFySVdNTGdlZFRibklnZk1FM1NRekdjaUpHb19ZOHhfVU5XTWRuRWJ3VTFBeTJ1YU85c3BXRXhFSXdTSFNkUVozMUp6R1hZbVlqcDI2WFBOTkhtc3V1cU5vRGU3eE1MOTlZQkh4ZTgweks2V0ZHNEREaGNfQUxSMmRIbXMwbEF3TWVMdHA1RlJVODlZUWZxNkRCRFptVk5zaW1VNThkVHc0S3VTYWljaGIxS3piWTdZaklGRnNuZkN6Tzk4aXI0aUxJTUZxcW5BSXpQQWczampFTUllTk9kN1BOY1pqTTJuSHJ0SDR2Uk5HNFpCeW9PUQ?oc=5",
+          "date": "Fri, 18 Dec 2026 08:18:00 GMT"
         },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
@@ -141,20 +147,20 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Thu, 17 Dec 2026 20:05:03 GMT"
-        },
-        {
-          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
-          "date": "Thu, 17 Dec 2026 16:13:36 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "16:04",
+      "updated": "16:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "انطلاق فعاليات الموسم الخامس لـ «جائزة عبد الفتاح صبري للقصة القصيرة»",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNaS1RdUFNUUxJUl9paEc0OVR1bGQ4OVJtZ2Fsb0ZveUV3YXpRWHhiT3k5TW54czZuQUgwZ3FOMzhKdEo1bWphbENiczI2UEhvM1hlMzVaVnV3RnUyNWk3RDg1akJpSDR3MGs4MFpwQzAzeEluQXU3YUVRTjRXYndzb0oyZ3F4dHc5ajN2UzVJbjB2Ykp4NVlEZXZqN3JLQmNmQVU3LXJGQ1pUVFI3Slg0SU5QQmNuWU1HeTJ3cmx5ZWVYYk0xLVlxTzZpR2p4UUtHQXhSTXBvWV8yZDZ3NWVJT3J2WGFSMURXR0VaOVRtYzJmWVhPeWVwcVUyMWZZZjVyUWJnOXFRVTNJVEl5RUhyM3ZkYzFuNm5HTnRRdExIbWFCSmJ5bjdwTTlMQmhFX0FPaTFaek1CVW5TeHlsMmhFQTBTdUd3ODQ0OEE?oc=5",
+          "date": "Fri, 18 Dec 2026 14:20:21 GMT"
+        },
         {
           "title": "مستحملش فراقها.. تشييع جنازة مسن لحق بزوجته بعد أيام من وفاتها في المنوفية | بث مباشر",
           "src": "كايرو لايف",
@@ -184,34 +190,28 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xRVdLemdoQlU0M0pDdE5tRDRSdlNYTUQ5QkxPSGJSOUhQLUpUbDUtam5mT082SURFSTFPeDBVRWkwMDhnTTd3N0VvZVI1NXl5NTdGQThrOE9wN1pi?oc=5",
           "date": "Fri, 18 Dec 2026 10:46:12 GMT"
-        },
-        {
-          "title": "أسعار الخضروات والفاكهة اليوم الجمعة 18-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOWTRXeWk0Rk90Zm80ck93RnF6ZXJvZjRSOXl3Qk1lN0hxNHU2UTRldXEyV3dTc2NyNENaYTFaTXdMcDhXdkhNaHVxX1VKTVA2T04zQWFmemNqUmhSTTNyY2Q4WnFOWURZSVBxdXhIb3NmQUlsT1JReHQ3RFAwUFg1TlhJQnVURWI3a3lEUGxvVnZBejJtY2s0SkVKdlhrN0hXblJhM19DRjFUZFpDWDNwVW44QmdDVUZfZ1l2bFRMeTg0MW1ONE1ySjZBQzVsYVV4UFFwY2RLTGVPbEFtWHpvRXEzbnZ4czdwZWg0emxPbFVWVlRUY0NuRmlZNmdEZ3BXWGxjeWhpc1gyNmt0eUd0M21Ba01NQ25Lc3ZHRWMteFdCSG9xRm92UmltekZYYm1MaThaU0R5YUVuNTE2SjIzZDJPZzFyN3BWTENhSHpMTzJJSjJuLW8waktYQU1QQUh5QzBVWER3aDN4SkpCMEJyVV9YUFlWenlLV091cnB6SFZpY2RkQk1wWV83bFdod1R1azBDTFdyMm53VVdzclJZSEgwNzNFTzFzd1BwSG9FTHdNSlNLR2s0LVVWZnNYa2VrUEHSAbwDQVVfeXFMUF9mcmFmU1RkS3NUanh4Q21HLXZNM21pbWJiZm9Nam1MclpiNkNsdU8zbVdpSmNqN1RsUmo4RnY2N09vZVN1TGtWZ1Q5QWdNemk1eWU5dkNiMkk4Zlp3Z0QzdU5LN0RYdm5UdURhWVRITDNtQnVTSDk2NjNaUHR2Y0E2eXF0dWo5dlVRS1NieS1hczVjTHdjeEVrZG9ZUWVGYjloY0hFdkY2WXVYT0JDWlhlX2VseFhQTi0ycVRFVkE3a3hEcUVwNUwwelc5SUhHb1gyQ3dRVEUteHRrQ21DZHRKREMtLTd1cDFLc291WXRhRFVLUGxJSjJWV3JFV1VyWG5sa2NWTExjdUttQjFXMWgtQ25ON1FiRFZGSVNlZ0YtQWNkaTFlMFkweGFrRWtGVmhVZU5hQkI2dWdpT01xbWpmUm92Z21Ea3FndEJGdEN6Q2pFT3g4NEhsVFNZVXVTMVNUU3V5bE5tZVlfM0dfYXQxMVEwV1pHdXRzZnVnOGRXNjlMUWtrYkJleG05cmxqZUF4d1ZLUmExSE5XRi1OUzBUVGpZMVNtcjZEX0NHRTVreDAxcF92T3hVX3ha?oc=5",
-          "date": "Fri, 18 Dec 2026 10:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "3:45 م",
+      "updated": "4:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6611.0,
-          "bid": 6588.0
+          "ask": 6617.0,
+          "bid": 6594.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5785.0,
-          "bid": 5765.0
+          "ask": 5790.0,
+          "bid": 5770.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4959.0,
-          "bid": 4942.0
+          "ask": 4963.0,
+          "bid": 4946.0
         }
       ]
     },
