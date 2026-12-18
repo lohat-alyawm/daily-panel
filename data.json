@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:01:30+02:00",
+  "generatedAt": "2026-12-18T12:39:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غيوم متفرقة"
+          "value": "20° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "12:01",
+      "updated": "12:39",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "12:01",
+      "updated": "12:39",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "12:01",
+      "updated": "12:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الخضروات والفاكهة اليوم الجمعة 18-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOWTRXeWk0Rk90Zm80ck93RnF6ZXJvZjRSOXl3Qk1lN0hxNHU2UTRldXEyV3dTc2NyNENaYTFaTXdMcDhXdkhNaHVxX1VKTVA2T04zQWFmemNqUmhSTTNyY2Q4WnFOWURZSVBxdXhIb3NmQUlsT1JReHQ3RFAwUFg1TlhJQnVURWI3a3lEUGxvVnZBejJtY2s0SkVKdlhrN0hXblJhM19DRjFUZFpDWDNwVW44QmdDVUZfZ1l2bFRMeTg0MW1ONE1ySjZBQzVsYVV4UFFwY2RLTGVPbEFtWHpvRXEzbnZ4czdwZWg0emxPbFVWVlRUY0NuRmlZNmdEZ3BXWGxjeWhpc1gyNmt0eUd0M21Ba01NQ25Lc3ZHRWMteFdCSG9xRm92UmltekZYYm1MaThaU0R5YUVuNTE2SjIzZDJPZzFyN3BWTENhSHpMTzJJSjJuLW8waktYQU1QQUh5QzBVWER3aDN4SkpCMEJyVV9YUFlWenlLV091cnB6SFZpY2RkQk1wWV83bFdod1R1azBDTFdyMm53VVdzclJZSEgwNzNFTzFzd1BwSG9FTHdNSlNLR2s0LVVWZnNYa2VrUEHSAbwDQVVfeXFMUF9mcmFmU1RkS3NUanh4Q21HLXZNM21pbWJiZm9Nam1MclpiNkNsdU8zbVdpSmNqN1RsUmo4RnY2N09vZVN1TGtWZ1Q5QWdNemk1eWU5dkNiMkk4Zlp3Z0QzdU5LN0RYdm5UdURhWVRITDNtQnVTSDk2NjNaUHR2Y0E2eXF0dWo5dlVRS1NieS1hczVjTHdjeEVrZG9ZUWVGYjloY0hFdkY2WXVYT0JDWlhlX2VseFhQTi0ycVRFVkE3a3hEcUVwNUwwelc5SUhHb1gyQ3dRVEUteHRrQ21DZHRKREMtLTd1cDFLc291WXRhRFVLUGxJSjJWV3JFV1VyWG5sa2NWTExjdUttQjFXMWgtQ25ON1FiRFZGSVNlZ0YtQWNkaTFlMFkweGFrRWtGVmhVZU5hQkI2dWdpT01xbWpmUm92Z21Ea3FndEJGdEN6Q2pFT3g4NEhsVFNZVXVTMVNUU3V5bE5tZVlfM0dfYXQxMVEwV1pHdXRzZnVnOGRXNjlMUWtrYkJleG05cmxqZUF4d1ZLUmExSE5XRi1OUzBUVGpZMVNtcjZEX0NHRTVreDAxcF92T3hVX3ha?oc=5",
+          "date": "Fri, 18 Dec 2026 10:00:00 GMT"
+        },
         {
           "title": "انقطاع الكهرباء عن مناطق بقويسنا صباح السبت.. تعرف على الأماكن المتأثرة",
           "src": "اليوم السابع",
@@ -183,34 +189,28 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFa3lkVWJGQ2xuVTZuc00yNnhDSmQwSkFiZTVuV3AtVmRMWm9yOWY2VjJ3TFFIaHhXSklWU3FISncwb2FhalE?oc=5",
           "date": "Fri, 18 Dec 2026 02:06:48 GMT"
-        },
-        {
-          "title": "وفاة مُسن بعد أيام قليلة من رحيل زوجته حزنًا عليها في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNcUZTQ0Flclc4ZVNDSEk3c0VCUTFqQkxZSjM0WHlJc3ZzVzJsVXFwQXdGcy1yaTZKaTlBU2RoRlREXzd5RmNNYVFFaXBlMzl4OXRDVkV0cG9fMXpLZHJCSFNNY2tGSjdPMXBOb1lhZEUycS05aW1tUkxDa3luY1hzQlhaenRRS1cxcmJDV0lhdkZqLXcyY2szY1dPclNjVFVCdGVfREF2WnA1NHk3WnFqU0xUcWNiN1BmQzlFdEg1S0M3SnJyanZ5OTdvNXBWaXhGNlBDQTNnWkJhOWh2ZUZJZnJmV0J6OTJfYkhSNElMWEZEOGw4MnVmTTM2R0FNY3hNZHdNby1CNEZ0a1pkYmVxLXBRLUNNc1A5TzBPcVdlT2M0MkJabXhyc291b3ltcU8tbE4yUG40QzExd1FkcXVjd2x0YWtHQ0ptNW9jak04Tk94TldwM1NCdTNJYzU2UzNvcXBQMUtfYzRkeTZTbmlpWDJWdi1UUTh1S29BQVQ5dEdLWUhlZ080UEZmUld2ZWVsVGVVanh1SkhNV2tLNmtiQm9nVXZCajdTSERKSmRCbnEtUURUY1Q2aXJ4cnpVS2Rwb3A4OWxpZzdmZ3NYT0hQaXdZTG5sZWVFQzIxbk9fU204bGNGb0ZmM1V0MDB2dzc4MzZ0UTQ1eXFMdUJhT2hWX2tPYk53TWFiMXE3ZkZPZ0prd9IBlwRBVV95cUxOZE9WUkZFTnJGNHlXYW1qS0JyRExtQ3dkbkxCbDdvbFpxLXR4bjg3SXZMNG1VdVhOMklEYnoyLUNiVXdTcGRBeHQyTzYyeVdqVFR0M2VselNSQjRyVWx4eHRFaG1CSG1mZVNNc2RTWHBTdktDOWJzZlJGaUJMaGZud0dKTDBxRkkwcmFCT1hTc2FUVHdfWDVOS3FrRmxicFlYMFZkSHB5YkhpQjRtSE1CY1ROZTgyMk9abGstWl9fVl9YZ29NdWFaZXR2a2pwT3pZNUpxd1pvY0tUaXhNVjM1NjRMczFFWnlLTHA0S3ZNRmNld1d2Wm1OcXgxZWQ1TVAyUzRXWFNzVlJsMlg5QVdhdDBwX2E0bTRoWDZLeE1PN2k4b1BMdGhMcGs0RGZmLXpPU2pDUmVhQm9nSGlFc1dXNGp1ODFYVWhZSE9mOXVyUXdfcUJXXzNQN2h2TkRaXzNOenZmRWxOSTVQNkkyNUxkY2swYmNMdHdPNExSZzBtX0hocnQ1bWM4S2lJVHp0NGhJYklHUmJLVXQ0djliMTdPWkJFNG9EVWt1WTFGSHppRHB0dWMwVDZ3MDRVR3VEd0hVdFFLd2R0WjR4a3lXM2c2YUhvYXVEVmVXVVBYV3RCcGxfOFFnOGFWa1BFbW44OGFqN3BsNU5VbTFvM2VIRTZOTjJxeVo5T0IxVVczT1JRRjVzemhZdzU0?oc=5",
-          "date": "Thu, 17 Dec 2026 22:13:31 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "11:30 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6651.0,
-          "bid": 6628.0
+          "ask": 6629.0,
+          "bid": 6606.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5820.0,
-          "bid": 5800.0
+          "ask": 5800.0,
+          "bid": 5780.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4989.0,
-          "bid": 4972.0
+          "ask": 4971.0,
+          "bid": 4954.0
         }
       ]
     },
