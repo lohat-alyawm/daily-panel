@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:01:11+02:00",
+  "generatedAt": "2026-12-18T10:49:34+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "18° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "10:01",
+      "updated": "10:49",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "10:01",
+      "updated": "10:49",
       "source": "Google News",
       "items": [
         {
@@ -130,10 +130,10 @@
           "date": "Thu, 17 Dec 2026 23:32:51 GMT"
         },
         {
-          "title": "التعليم: زيارة برلمانية يابانية لمصر لتعزيز التعاون في تطوير مدارس التكنولوجيا التطبيقية",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKM1hTdnYzcnd6a3V6QXpYZVNTa0dVVWZBTTNaSlJEaThZeGtZRXc2VXUwTDdJb0hWRTdhVm9zQjNfR2Vf?oc=5",
-          "date": "Thu, 17 Dec 2026 21:52:33 GMT"
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Thu, 17 Dec 2026 23:13:22 GMT"
         },
         {
           "title": "متحدث التعليم: اهتمام ياباني بتجربة مدارس التكنولوجيا التطبيقية في مصر",
@@ -151,9 +151,21 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "10:01",
+      "updated": "10:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "وفاة \"كريم\" بضمور العضلات في المنوفية واستغاثة عاجلة لإنقاذ شقيقه",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPd2V0X3lpaGZWWndhcEJpbEtMSHc4OGNycnpmVE1hWGRHS01UVjRPT3dUVTdmWXN2S3lCYlN2YjJGLUh0QUFLTHVaSmUwQm9DRENpb01USk5KRjdoczYySkNJVmNleHlVZldxTHJ3MWtaMDgxWWU3TV9IajVacC1PcExiY1BJU1VwLVkyaXNjNG1uaTZ4VVBmZHlNamVFZ19la0ZVU3ptNGtNYmR5R0RXdDFfQWF5M1FSX2ZQeWR1ZzE3UHRmdW1na1A0UlNMRUtWYVV4bXJkZFc3YTQtSm42NVBDeE5oMktNRk5NSG43cGF4OHVFV2drUjBQVDVHTXM0RWQ4amNRbGpFUXVVazhtRzIxanItOFZHcWFWLUxYTU1HLWRsVUdFQU9qakltM3pKVjF2RHpoOEdfcHB1ZzBYczZ0WS1lVHc3MTBQaUFqVWM4eHp3VzBKS25yZHduallyT1R3blM5YVBndW5RR3lVcHlVTzFvdFU1UlJMcGhwZW9FOUV1bmRET29FTnhncmNFaEgzcHRGSU5IXzczMFYxVWU1UnhSOVVzakIyNVpXMUJUWU1qeHJUc1RlV0hoLWxUV2lCV1ZqV1hibVFkeTc2bVBMRUR0TGViSWJkOXFMRmRNZXo5VlV1cTlsblRydmZvUERDNDNuMXRZd3puN3Y3YVNTcVRiand3TXl6QnJjUkJXck81aWU0a0J1ZFk0WTJCYjJ2S25QOFkwYkMxUUpzS0QwV0HSAboEQVVfeXFMTlcyR1Bmd1ZSQ1JfaGJ4bVNDQXdyeC1aQlFQeThTbFhkWktBZTR1Nlg5YzU0MnUwZlJvb05ZbTBRSlZGdXJxYVRaaFJHekVRcGMyY1k0b2N6dFFiV0s2Um51Tm85YW9sUGhlNnZvRVhMSnRUYXZpdmF1a1BPZng3WXdqbE5jWUtuVFZQbGpYRVMxRTRNZWJ6SUV5c0VSaXpwYkU5bDZkMVdZeWtwZFR1eVlsRXZUaC16dWRuaU5WYlN1ZUhCRjRIa0VCazFyNW90VFRnUEdXbjhscEx4b0lQSnUyb3pyQkhRSllMQm1lMUQ2bWRFZUdKUTREOTh2LXpKLTFmNFRlUTJ2UjdxcmlDVm9LdGgzWXhyVmV1Zm9xWHEweW5ZNkZqNURGZXNlenRBRFBHMTI3YzB4cGRPa2t6S185WWtBMk5QdUtwSHA3Y0xDckFybjFvWk44YVBFT3pVaXhTOVl3U0tzNnliSlZIMktVOEszZlFtd21CX2g1Ym9WaGcwa2E4TlZIU0lTU1dhajhhLTRsYkQyV19iT3NMaHV6YkJiTXR1Z0t2Nm5mcHU1aW9JOVViYlM4NHJESHlIRmYxdk1jX3FjbkVkeFQ2Q2JOWklKd1dmbFFIdFZMUm94bDJTdjFuVGRDVnlzUEVpbU1kS2Vtd1hhMnBZLWxfZFRpS0Q4TUkzSjdBTXpaSGJRVDNEVTFweUhVY0ItenlTQ04tVG1MTm91Q200ZTNseGRMclZqWVpLLVpR?oc=5",
+          "date": "Fri, 18 Dec 2026 08:35:27 GMT"
+        },
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الجمعة 18 -12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOSTA4X0k3TDVTdHFFOUtYOHprRV9XRmh4ZUppSUZSOGwtSGV2VmN4Z0pyTkt4QnpndEFuOFp1ZzJ0VGZtclB3enR2aEsxcldaem1hWVZjVDVyb2VFaGE5QTdMMEt1WXhGOGdqOVpvNzBLVzNkdjRTX3JYWW5JUWpNdXBQVVc3ODRnRzFIS01sWWtWRW5EQnEwbFVVLVdFajFiRFFxcUhyTURZV3hYOWZ0eWM3QktiNTdmZnRmSnpRU0VLaUFSenY2eFJsUzJPLUQxM21sdGRvYUdpSmt2T3RzNjVfQ3lMYndoSFd2ZnNBMm1RVWE2NlltcHBIeTFKc2hCMndEbVBidjFOdXVveF9LRVhBQWx1ZU5WdE9OdkFQYXNpalJMTlJhZWctMjBDRE1FVGVtMV9yZXBUd0UtempEWWxBUkZkSHRYV0xRTEt2d1hDdUFuNmU0M2R6c1ZramttUFl0TVNlUndzc1BUbEZBelk1VVVHcW9VaF94YkpIS09IcUhHTm5ka29oYUFydWQxMTBYV2hZUm1XUHgxRzlzMnFhdU9LMUZ4SUHSAaQDQVVfeXFMUDg1bDZ6UWVLYnpDT1cwSE5zV1o3eWdQVlZoT2E5aGRBTTNienRiclNLNUIwT2hSVElQRDljLTNFTEpnaTJfYzdXVFVhckNscnBnSDNJVHhJenRhalRNWDc1U2FYOGFlQ19MQU5FSDlNb1U2cnNPblJpV1Y1S3h6TTFTc1JCd3VZcmIzNTZwRUd0anJ0RGdqYmNWSXJjY1dNVjRKTWhJVDdJMG5PZDhzbEdfYVRmSXNqSS1vcmZTZ1lqajU4UE1GUG9CbXRGamRmWnBfNS1yOVJQbkpjX2xBNFMyQmxpaW1SS3hfWDROc3V3OU5HR1hXcWlFZjFNb01MNzJVRktMNEJmWHJNQjdEY2FyLUdqWEVXOFYtd1VmVUYwWGliNlNvZDl2V0F2QTVCZ1BFVjM4QjNsUHlTeVA1MjZVbUFIaGtWem9fTHRqOWVqVHJyMEVvMXV3M3FGTndMMEtnYTctS1ZCb1J2SGhQYkQ2bEVGZUx5UEFmMXJDQVlWeHZ0ck50TjBjUDFncTJYZFBTWXNLUHJ3aEJNTlRZRThnZjJh?oc=5",
+          "date": "Fri, 18 Dec 2026 08:09:00 GMT"
+        },
         {
           "title": "بسبب لعب الصغار.. سيدة تتهم شخصين بالتعدي على صغيرها بشومة في المنوفية وإصابته بكسر في الجمجمة",
           "src": "القاهرة 24",
@@ -177,24 +189,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1scnYzeVgxVGdnTEZrUHY2dnhmX3dmN05aMUJZU29HbDd0REwxUVE5eVg0Nm5EYzZXdjA5dGVHYUR6OFl3SkJv?oc=5",
           "date": "Thu, 17 Dec 2026 21:30:48 GMT"
-        },
-        {
-          "title": "مياه المنوفية تواصل إعداد خطتها الاستراتيجية لتحديد أولويات التطوير المؤسسي",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUC1qQlRMaC0tZzhEQk1oTWI4TElQYnNFYmRmU2ctOTl4em96OG9OYXByXzFDSUQ0bUFrWUhvUUxEdmVlWTU3dFlvYVYwQnZWS0YyeFlhVWJsS3BaSFZwdERieHMyMlRzMVJZSEEtV0FTNHVjOXNYaXp6RzNiNTJLTzF2cG1EZlhndVZSaXltN1RFanFPUy1oODBJcV9NMWQ0alZqQnJfaUNMaVdZVTFRUk90UWhNcEd5RDFWeWVCSW05anU1ZUVnUDl6QUswM0pISzE1NEJwQUxhZno0S1pYU0dkYVNTYVVOM2U0RE40QVZidzUwWUs5QTFDR2pjSW01Yl96LVBnR1d6blVxY1RYS2RtQ0dmbXdoUTB3XzhHcE1iWThuNmdUNzRHdHBaeXVOUlk2M1AwOXZDNWdweTh0eDkxeXFkbU8zUDJQaUpHUVR5aEU3WjQ1ZWUzWENMb2U4NWhVNWRFY0JkamJDbVpBRmcyV21IR0hucXNDZXc0ejk?oc=5",
-          "date": "Thu, 17 Dec 2026 20:01:27 GMT"
-        },
-        {
-          "title": "من المنوفية إلى «شق المهراس».. دموع فاطمة في حب النبي: مكنتش مصدقة عيني",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5URlViNGM4RXh3Qnl0cFRvQXVsZWg5dUFlSzBEdlFoUXlJQVkxUl9aWk1EbVJyY05uSWJlNkRRRmozNHBKdFdhd0IzSGdXR1RkeFRSWUNER0tOVFNz?oc=5",
-          "date": "Thu, 17 Dec 2026 19:45:03 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "9:45 ص",
+      "updated": "10:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
