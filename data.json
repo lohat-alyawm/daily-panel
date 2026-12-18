@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:03:56+02:00",
+  "generatedAt": "2026-12-19T00:29:21+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "00:00",
+      "updated": "00:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "00:03",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "00:04",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
         {
@@ -176,10 +176,22 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-18",
-      "updated": "00:04",
+      "asOf": "2026-12-19",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "بالأسماء.. مصرع شخص وإصابة 3 آخرين في حادث تصادم بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOZUNhRjFaRkVYY05UcWo5N3lhVkFvak1odHl4UkZqckNfakVVZFAxREVIc3hKMFRrRmZhQWtMRDRFaEV1VkEwd2traVpaeVhPaVA5WURIWmJkVTNVQ3FlTEViTV81dFc5T3Jyby1XZ2N4WnZjZXczMkdKVTE1VnlsNmVlVzdBbm5rSU8wakw3RmdORzEwaG96M2xzdENvMmQ0eVVoRmozYVBZa2ozM2NHaG1HYUZDcmpIV1V3V21vSWdZNGNPU0Jfc1JoNDdwM1B3UjhtTFhLYnhmSGQxU2s1bjRkRWp1aDRPVG5LTGJDZ19YSGw4bmU1V1RuZ3hIeVRMSmFDYVlKOVIzWWlTQTlhMU8xSmlsZkM0XzN6Vmg3VWF6VUVKZ2t3MjFKWFRKQ0psaUJIREo1aXBGRnZlUl9vQW5Wa0h2a1lackdwRHZLMWl3UW4yamc1bkNINGhoQUJGQjdDMFdTQnQzTWUxZzA5bmhsdnk5dVF0c01fMlQ3RVFiTFh4Z1hLQW5VWktWSHhFNnF1RGdtOTNrcWU2TXVLdE1nWjdLUE1SdGRyUGRvU1hCQVAzd0pUUTFEX1JZYjBLSk9rT3V3X0JCNkVkemJSNTd2SHZHTlFLb0ltSUtLRWNPbHhUWmotTWV0Z1RCX0lGS2JiWVRB0gH7A0FVX3lxTE80MFV1SkNWejZ6MUd3WHZGdzdWdlFVUjF0dE5nbHhHR1NnQmk5YXUtZTlRbTZjN29FZ1J4ZmtuUWVsR29lYWloUEplNzdsLUtCVTdLOGNxd1V4ZWZGOUJjSVRnUlhvbXVjTlNjbmxfNmVES0g3UktwYk8wd1B2dFp5dWJjUGRhUlJkWkZ5bnB6NloteXVqWUQ5QlBJbnpSWGI5SEkzRHZoTkluZU9selBRNXo4Q01sRUVwdnFjQnUwM1BRUzRNUXdJQjVEa0I0cFVFVzA1d05oeHNOMWZyMEFDMXJadk1wbDUyYmI3aG1hbzBBc1ZiTUthYkFvdVlVYkVPY29ubnlUNkpYMGxKNW1vMkV4SUhCVnVmdTB4VVhOUE5ON0tmYWlWaGNLV3VaVDM2cVA1YldxNklGVWJjbFhsU19PSFF3YlJfM2RYRC11NDlFRjhsVWc5UTlTMjVrNWktM2xDN1NKOGtFMndVNGRNTER3Vld6aFp5Y2JwRmw0UlFvSU9NXzFTRG05OS1uU1QxYnpmYkFBakhaR2dZel8tRTN1ZXF4c1pvdUcwMWtfRG1hUDNjVmc3VGlhc2JPZXpSMTBmblVsdi12QThNdHotWXBiQXkwN1NLUFk5QktNYW1GQkZTOV9fRElRanNXY2tZeG1nMUlzczVkOA?oc=5",
+          "date": "Fri, 18 Dec 2026 22:21:38 GMT"
+        },
+        {
+          "title": "مصرع مسن وإصابة شابين إثر تصادم دراجتين بخاريتين في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XX0pZenB6eHcxVVJrZFpYR3c5YklyaGlsZFlfaF9UUmFwMUdMQ1EwRjhnNFdfdzl1QmNqNVl3WmNOMkVSdWc?oc=5",
+          "date": "Fri, 18 Dec 2026 19:37:11 GMT"
+        },
         {
           "title": "جامعة المنوفية تعلن 700 منحة دراسية كاملة بجامعة كيان لطلاب الجامعات الحكومية بالفصل الدراسي الثاني",
           "src": "elnabaa elwatany newspaper",
@@ -203,24 +215,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOeFktemhBZnNPajlGeE1jRGY2QVY4QVQtTS0yUF94aW0wZUZrZUYtakNHRmlKMFdpdk42QlpyR1plTlZUemlyX0hCMFF6cjE4YjQwaEtlUzZwQlF3MmVQX3VXT0lOZWtCdF9OWlhpWXlxYWhSOF84ZEZ4b2ZxdU50dlVnVEp3eVJRM2dGV3JDX3JHZkc2eFVOQm1PcF9id2hJYmMzNEhrY3J4RVh4aG5FZGloTlVlNnkwN3R1aFNKdmI1dXVWS0ljM0s0UldjcndjMFdCcUtMX000SjZ2QVhZakZLZ2hMOEJtUGUxWkdkZEFFY2hIbmhHSFhJMkoxRV9LR0FTenNqeGE5bzdnbWR6OHVpOWc1WnhBaDNUVXdReTZES1FHcnlMR1pHZlRVWS1taUtBVlpQbWJETDVqQTVDOGlHUHJYZHc0MnJtOFhqUFZQRF9idFNvWVBMQzZFaUVJbDBRb3BYNXQ0VUdfMkhCeA?oc=5",
           "date": "Fri, 18 Dec 2026 18:32:00 GMT"
-        },
-        {
-          "title": "الرائحة كشفت الوفاة.. ​العثور على جثمان شاب في العقد الرابع من عمره داخل منزله بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Nd0djX3VpdEtTNjJxa2V0YlRCOTgzZ2xZRlRCMlg2VHhTOTZWQklSVFlqWDFvbzZBV0ZlNU9SUXUzVFN5Z004?oc=5",
-          "date": "Fri, 18 Dec 2026 17:45:00 GMT"
-        },
-        {
-          "title": "رائحة كريهة تكشف وفاة أربعيني داخل منزله منذ عدة أيام في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNZHhXTU14bU1GTlgwWEVtQ3pLQUstbWFiYXpSTVBveklLT0tjZWlEVm9YaENEdUxEbUZLbmZSaDI3LTFmdjdXajZLTUprQmFRZS1iY0xJbGM2Y3VDd1VYTDgxdmJ5VjR2WGxNelY1Y0R3Y0pLeHFRSm9STmlYN01Fb1kyOU4xdDVueGFpRXl5dWlrcVkyMTdEczh1ZlBKMi1FejZNbm0wMnhPQnRXVXMzWjhzdVpDZHVtcUxUTnNSY2x3M256TWR3R3FrV1BsN0s3MTlzRDUwRXhVMDN0cGxYUUFjeDBXNm9aNmJSMGNuR1lTQWx0NGh6OXlxTWVyQXVDMGI5Yl9hbHJFeVRiUnZuTEZRX3JuaUZMQWFlRjRYaXpsSF9qNVRjN0Z1UC1LWXlCdHdOdzFDQnVZUEdXRktyWUF1SEVCM3ZaQ05GbEl3SlF3ak05OXJUVmhva3BCemp4aHpZWFJzRVdwd2dNMXc3RnpIZzMzNm1LQlFjVXc3bkxyR2hMUXRnWFo4aDctcUpVXzdUWDRRYTJjWkV6VlR3VExaV2E0MGJBN3FPc1VxWEJPanRMakVDeXlHRFNnS0h1Y2NjQUtpUHRxMDctVEZ2QnBuSjhSa0xrNkJXYjBacTVLSUtVZnhqd0VST2dfUkZjMlNTZWE0WGV4QkR5cnQtZmdXcmlNUWpWRTZXdHZzVnFVQXg5MUdKcUFVRHJrSm13ZDdJT1lTRXBJZFpvOGRreWtVVmpMZjjSAbwEQVVfeXFMTWhyX0xNdHpQMU9PTGZwN3d6c3lvSTBNU1RIUjZheTdpYlE1clBYVlBzd1pwaUFNWE9ZS0lMZzZZenFETndNQUgzT3BCU2toUUF1M0p3Y2x1YkJRdzBmSFlMREFBOEZLZ1VaUjJnU3I3VXl3aGh4UEhJS2lKNkVwbjFFM1NqZmx3MTlEMmdkQmd0cExCUWJ4UFdmZFQzQmJ1b1g2TGQ5TXJ5Wk02c3kyNnQxeWtkeWloZFhseFRMWVlrUF93WEF4RVd4WklwV3g2bzBJMjBLZzVPUXJLbDM5TWUzcFJPUHllTTVkRExzSllzalJZdFVQZkJjTldOQnlsd1ZBOUtTcUhYTGtFTzZodi1ONElxVW8xVlRYT3M1SkF5dnptOVdrT0RReDZURVBjWFIwV1ZISGN2OGtLN2VqRlNaZUNVNlI3VWluQjBqZFE3NzV1S3k2dU1qVkRYUkxSWDJEMXlROU45czRtMDVNTDFHWnlldjdxYkN4NzUtbHhSVDVJLU53UFRHZjl2b3J1LVhmeUJ5a3hDMW51QXZLT2RPeC1INnJLaXNSVlpPU1ZIVkRyRm5Cd0h2QUtwQl9BZGRZZ1AtUkdDTUl4UnJsSkJDZ1c3OTIyM3hPbV8zWHVieGtsRTEzRWJQLWlxZ2h5Q3ZXZFZwamZ4YTFJYnhIYk9aaEtpdlpjQzc5bjd3Nl96aTFOZUE0V0lvYmdaUkYzZlFQLWNWY0NZbVA1MVpMVDVOTU1KdzBmR1FsU0Q?oc=5",
-          "date": "Fri, 18 Dec 2026 17:43:04 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "10:30 م",
+      "updated": "12:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -238,8 +238,7 @@
           "ask": 4971.0,
           "bid": 4954.0
         }
-      ],
-      "carried": "ValueError: section returned no items"
+      ]
     },
     "goods": {
       "asOf": "2026-12-14",
