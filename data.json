@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:33:09+02:00",
+  "generatedAt": "2026-12-18T19:06:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,20 +65,26 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "18:33",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تطالب بوضع سقوف سعرية للدجاج وتصف الارتفاعات الحالية بالمبالغ فيها",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XRXRCamtVeVZjMFhNSmFUQ2FybTViSnY3ZkFSZEFScEQ5RkRnTkkxbVdUQlptbHNGWi1lSV9pekV0WGJEbnlvZ2tWQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 16:49:57 GMT"
+        },
+        {
+          "title": "\"حماية المستهلك\" تطالب بوضع سقوف سعرية للدجاج",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQQ1hVdmxUUGZhSTcwLTZTcm9JWnRYbnItX0RFaFpzMGEtQmNiSnhmVEQyNFVHNVlhMkZjWkotU3VfN3BRVVY4V1ZrN3JzLUQtdUdMZ09KN3BhTUxFc3JSUWl2aTM5bzdLM3F6RXdNTjBQcEtKN3BmVEdvWkQ4WXNLVDhYdWtzenJlc200OXVGbFgyQ0ZuZjdRVlJNZlRrNEtCZEVJdjF6U1VHY09jUm9UTEdoLTlWTFZXdUs4OW1Yck5nS2hYRlhKU2hNUmdBbTNCaEk4enVfa2R0Q0VhLS12YTNyOWVCUG80Z3pDd2tBcC01dWtwWDh4a2tpT3JRaFpWaEVhOUpGNlo4UjVicDlmdndkSUl6d0JFcmJac2FwV3hKMC1Bc2lSRWpnREtwRDJyTjZsV1V1Y2VSLWJXeEFtTV9nVXQ0bGZCbi1vWm1DUm1PYjFYd00tb0o3cmZ5NHFVdGdXSFk5Umd2RUJiOVFvaHRkdGdfNS0zYmpiQlBZQkhRejZzZGc?oc=5",
+          "date": "Fri, 18 Dec 2026 16:49:51 GMT"
+        },
         {
           "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUjdONTQ5RWlsZk9DMFZxclhoUHk3ZWd0SXc5b1VFdlBJUFE2UUlYUzNoYUN1dVZJOFA0?oc=5",
           "date": "Fri, 18 Dec 2026 16:25:36 GMT"
-        },
-        {
-          "title": "حماية المستهلك: أي زيادة بأسعار وجبات الدجاج مخالفة .. ونطالب بسقوف",
-          "src": "وكالة عمون الاخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42cWY2V3BhTmRoenc4TmRFTUVpRWd2QWhWbkhfbkpNNGVtQVRnakdoWjhUMDBUOWZGWk01a3RULW1aZzJZYmNaMmRjTHktRHV5QVZj?oc=5",
-          "date": "Fri, 18 Dec 2026 16:20:37 GMT"
         },
         {
           "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
@@ -97,18 +103,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
           "date": "Fri, 18 Dec 2026 05:00:00 GMT"
-        },
-        {
-          "title": "حصاد حملات حماية المستهلك بالشرقية.. تحرير 590 محضرا وضبط 110 طن سلع مخالفة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZNmxMZTFON256UzhvWXZoUWtTRDZuT1U2LXJlWktQQnA0Q3ZUbGZSdHd2b1JBWENEQTkzN2JRamlpcl9WaEpr?oc=5",
-          "date": "Fri, 18 Dec 2026 03:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "18:33",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -153,20 +153,32 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "18:33",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "أُصيب بكسر في الجمجمة.. سيدة تتهم شخصين بالتعدي على نجلها بسبب لهو الصغار بالمنوفية | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mVVZMbjJFMldoLS1vUjU2dzBjZ2tRd3BGWjJybW9rR3FnYS1kTTFUam5jTDk1LWpmOUl3NTNfdko1NlBGbEh0UTRidw?oc=5",
+          "date": "Fri, 18 Dec 2026 16:57:33 GMT"
+        },
+        {
+          "title": "تطورات حالة طفل المنوفية.. مستشفيات الجامعة تعلن تشخيص مرضه وتفاصيل علاجه",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54N2c1R2dXdVhfN3h3U2NIWWhDbmhyUF96NEpLTXJiS1ZEOS1HTUdPMmRDanZ0eXVPa1BTSHhCalh3RlhNRkF3?oc=5",
+          "date": "Fri, 18 Dec 2026 16:52:00 GMT"
+        },
+        {
+          "title": "يوم في قريتنا تصل الباجور.. تمهيد الطرق وصيانة الإنارة وتقليم الأشجار ورفع الإشغالات ومرور بالمخابز",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsSE1wby1HUGVCejJYNUstMnJYWVVtRVpyaDBDaVg5Y3Z5NGRmaVVZc2pZOHRNSjJlQU1uU3I0RkY5ZEJjT2g0?oc=5",
+          "date": "Fri, 18 Dec 2026 16:52:00 GMT"
+        },
         {
           "title": "والد طفل المنوفية: حتى الآن لم يتم تشخيص حالة محمد وفريق طبي يتابع حالته الأحد القادم",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oRThSR1VyYm1xb01fOUVhS2o1aXVLc3NwYnVldGM3VGt2aDJBWTVWMEI0eEhnVV9FZDdIOGhMNGZyNW8xUll3?oc=5",
           "date": "Fri, 18 Dec 2026 16:28:00 GMT"
-        },
-        {
-          "title": "«يوم في قريتنا» بالمنوفية.. تطوير خدمات أبشيش وتحرير 10 محاضر ورفع 31 إشغالًا",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwbFNTaG5MSURVLWo2TzExMGxrZzZWbTBSM3BtaUJUUGw3azJlS29XQldtSC1ZZDRGd3lNRXRVSlp5ZmhaNi1GQTJpcUFERlJpYXc?oc=5",
-          "date": "Fri, 18 Dec 2026 15:11:15 GMT"
         },
         {
           "title": "جيران المسن المتوفى بعد أيام من رحيل زوجته بالمنوفية: دفنها الأسبوع اللي فات ولحق بها أمس | فيديو",
@@ -179,40 +191,28 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XS0FWVEFxeXViN1BvOHN4ODY5X3hoWGp0aldhdTlKdlZhVGc5bFpMZmp2VXExZXJpQVFHcEw4MzlCTUVEZnU3SWYwZFdNZW1q?oc=5",
           "date": "Fri, 18 Dec 2026 15:03:40 GMT"
-        },
-        {
-          "title": "انطلاق فعاليات الموسم الخامس لـ «جائزة عبد الفتاح صبري للقصة القصيرة»",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNaS1RdUFNUUxJUl9paEc0OVR1bGQ4OVJtZ2Fsb0ZveUV3YXpRWHhiT3k5TW54czZuQUgwZ3FOMzhKdEo1bWphbENiczI2UEhvM1hlMzVaVnV3RnUyNWk3RDg1akJpSDR3MGs4MFpwQzAzeEluQXU3YUVRTjRXYndzb0oyZ3F4dHc5ajN2UzVJbjB2Ykp4NVlEZXZqN3JLQmNmQVU3LXJGQ1pUVFI3Slg0SU5QQmNuWU1HeTJ3cmx5ZWVYYk0xLVlxTzZpR2p4UUtHQXhSTXBvWV8yZDZ3NWVJT3J2WGFSMURXR0VaOVRtYzJmWVhPeWVwcVUyMWZZZjVyUWJnOXFRVTNJVEl5RUhyM3ZkYzFuNm5HTnRRdExIbWFCSmJ5bjdwTTlMQmhFX0FPaTFaek1CVW5TeHlsMmhFQTBTdUd3ODQ0OEE?oc=5",
-          "date": "Fri, 18 Dec 2026 14:20:21 GMT"
-        },
-        {
-          "title": "مستحملش فراقها.. تشييع جنازة مسن لحق بزوجته بعد أيام من وفاتها في المنوفية | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EM2UtQ0VpVzNRbnN5X0pVc1hPNGlIb29ZQlpnMjZQZm5LejExTVZybm45WFV5dnQ3YWc0S2F6NW5NUFh5VkhHR3RpNA?oc=5",
-          "date": "Fri, 18 Dec 2026 12:57:33 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "6:15 م",
+      "updated": "6:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6617.0,
-          "bid": 6594.0
+          "ask": 6629.0,
+          "bid": 6606.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5785.0,
-          "bid": 5765.0
+          "ask": 5795.0,
+          "bid": 5775.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4959.0,
-          "bid": 4942.0
+          "ask": 4967.0,
+          "bid": 4950.0
         }
       ]
     },
