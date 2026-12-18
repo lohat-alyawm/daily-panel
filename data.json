@@ -1,71 +1,95 @@
 {
-  "generatedAt": "2026-12-18T23:30:14+02:00",
+  "generatedAt": "2026-12-19T00:03:56+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-19",
       "source": "FilGoal",
       "items": [
         {
-          "t": "15:00",
-          "home": "الخليج",
-          "away": "الدرعية",
-          "comp": "الدوري السعودي للمحترفين"
+          "t": "03:00",
+          "home": "ألفيركا",
+          "away": "جل فيسنتي",
+          "comp": "الدوري البرتغالي"
         },
         {
-          "t": "16:45",
-          "home": "التعاون",
-          "away": "الفيصلي",
-          "comp": "الدوري السعودي للمحترفين"
+          "t": "14:30",
+          "home": "برينتفورد",
+          "away": "نيوكاسل يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
-          "t": "19:30",
-          "home": "فروزينوني",
-          "away": "لاتسيو",
-          "comp": "الدوري الإيطالي"
-        },
-        {
-          "t": "21:30",
-          "home": "بايرن ميونيخ",
-          "away": "فيردر بريمن",
-          "comp": "الدوري الألماني"
-        },
-        {
-          "t": "21:45",
-          "home": "ليتشي",
-          "away": "إنتر",
-          "comp": "الدوري الإيطالي"
-        },
-        {
-          "t": "22:00",
-          "home": "وست بروميتش ألبيون",
-          "away": "شيفيلد يونايتد",
+          "t": "14:30",
+          "home": "واتفورد",
+          "away": "بولتون واندررز",
           "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "14:30",
+          "home": "سوانزي سيتي",
+          "away": "بريستون",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "14:30",
+          "home": "ميلوول",
+          "away": "تشارلتون أتليتك",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "14:30",
+          "home": "بريستول سيتي",
+          "away": "كارديف سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "14:30",
+          "home": "برمنجام سيتي",
+          "away": "وست هام يونايتد",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "15:00",
+          "home": "إشبيلية",
+          "away": "راسينج سانتاندير",
+          "comp": "الدوري الإسباني"
+        },
+        {
+          "t": "16:00",
+          "home": "ساسولو",
+          "away": "بارما",
+          "comp": "الدوري الإيطالي"
+        },
+        {
+          "t": "16:30",
+          "home": "ماينز 05",
+          "away": "كولن",
+          "comp": "الدوري الألماني"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-18",
-      "updated": "23:30",
+      "asOf": "2026-12-19",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "10° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "21° / 10°"
+          "value": "21° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 9° · غايم"
+          "value": "21° / 7° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "23:30",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "23:30",
+      "updated": "00:04",
       "source": "Google News",
       "items": [
         {
@@ -153,15 +177,9 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "23:30",
+      "updated": "00:04",
       "source": "Google News",
       "items": [
-        {
-          "title": "مصرع مسن وإصابة شابين إثر تصادم دراجتين بخاريتين في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XX0pZenB6eHcxVVJrZFpYR3c5YklyaGlsZFlfaF9UUmFwMUdMQ1EwRjhnNFdfdzl1QmNqNVl3WmNOMkVSdWc?oc=5",
-          "date": "Fri, 18 Dec 2026 19:37:11 GMT"
-        },
         {
           "title": "جامعة المنوفية تعلن 700 منحة دراسية كاملة بجامعة كيان لطلاب الجامعات الحكومية بالفصل الدراسي الثاني",
           "src": "elnabaa elwatany newspaper",
@@ -191,6 +209,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Nd0djX3VpdEtTNjJxa2V0YlRCOTgzZ2xZRlRCMlg2VHhTOTZWQklSVFlqWDFvbzZBV0ZlNU9SUXUzVFN5Z004?oc=5",
           "date": "Fri, 18 Dec 2026 17:45:00 GMT"
+        },
+        {
+          "title": "رائحة كريهة تكشف وفاة أربعيني داخل منزله منذ عدة أيام في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNZHhXTU14bU1GTlgwWEVtQ3pLQUstbWFiYXpSTVBveklLT0tjZWlEVm9YaENEdUxEbUZLbmZSaDI3LTFmdjdXajZLTUprQmFRZS1iY0xJbGM2Y3VDd1VYTDgxdmJ5VjR2WGxNelY1Y0R3Y0pLeHFRSm9STmlYN01Fb1kyOU4xdDVueGFpRXl5dWlrcVkyMTdEczh1ZlBKMi1FejZNbm0wMnhPQnRXVXMzWjhzdVpDZHVtcUxUTnNSY2x3M256TWR3R3FrV1BsN0s3MTlzRDUwRXhVMDN0cGxYUUFjeDBXNm9aNmJSMGNuR1lTQWx0NGh6OXlxTWVyQXVDMGI5Yl9hbHJFeVRiUnZuTEZRX3JuaUZMQWFlRjRYaXpsSF9qNVRjN0Z1UC1LWXlCdHdOdzFDQnVZUEdXRktyWUF1SEVCM3ZaQ05GbEl3SlF3ak05OXJUVmhva3BCemp4aHpZWFJzRVdwd2dNMXc3RnpIZzMzNm1LQlFjVXc3bkxyR2hMUXRnWFo4aDctcUpVXzdUWDRRYTJjWkV6VlR3VExaV2E0MGJBN3FPc1VxWEJPanRMakVDeXlHRFNnS0h1Y2NjQUtpUHRxMDctVEZ2QnBuSjhSa0xrNkJXYjBacTVLSUtVZnhqd0VST2dfUkZjMlNTZWE0WGV4QkR5cnQtZmdXcmlNUWpWRTZXdHZzVnFVQXg5MUdKcUFVRHJrSm13ZDdJT1lTRXBJZFpvOGRreWtVVmpMZjjSAbwEQVVfeXFMTWhyX0xNdHpQMU9PTGZwN3d6c3lvSTBNU1RIUjZheTdpYlE1clBYVlBzd1pwaUFNWE9ZS0lMZzZZenFETndNQUgzT3BCU2toUUF1M0p3Y2x1YkJRdzBmSFlMREFBOEZLZ1VaUjJnU3I3VXl3aGh4UEhJS2lKNkVwbjFFM1NqZmx3MTlEMmdkQmd0cExCUWJ4UFdmZFQzQmJ1b1g2TGQ5TXJ5Wk02c3kyNnQxeWtkeWloZFhseFRMWVlrUF93WEF4RVd4WklwV3g2bzBJMjBLZzVPUXJLbDM5TWUzcFJPUHllTTVkRExzSllzalJZdFVQZkJjTldOQnlsd1ZBOUtTcUhYTGtFTzZodi1ONElxVW8xVlRYT3M1SkF5dnptOVdrT0RReDZURVBjWFIwV1ZISGN2OGtLN2VqRlNaZUNVNlI3VWluQjBqZFE3NzV1S3k2dU1qVkRYUkxSWDJEMXlROU45czRtMDVNTDFHWnlldjdxYkN4NzUtbHhSVDVJLU53UFRHZjl2b3J1LVhmeUJ5a3hDMW51QXZLT2RPeC1INnJLaXNSVlpPU1ZIVkRyRm5Cd0h2QUtwQl9BZGRZZ1AtUkdDTUl4UnJsSkJDZ1c3OTIyM3hPbV8zWHVieGtsRTEzRWJQLWlxZ2h5Q3ZXZFZwamZ4YTFJYnhIYk9aaEtpdlpjQzc5bjd3Nl96aTFOZUE0V0lvYmdaUkYzZlFQLWNWY0NZbVA1MVpMVDVOTU1KdzBmR1FsU0Q?oc=5",
+          "date": "Fri, 18 Dec 2026 17:43:04 GMT"
         }
       ]
     },
