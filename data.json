@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:01:43+02:00",
+  "generatedAt": "2026-12-18T14:44:43+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "14:01",
+      "updated": "14:44",
       "source": "Google News",
       "items": [
         {
@@ -185,22 +185,22 @@
           "date": "Fri, 18 Dec 2026 10:00:00 GMT"
         },
         {
-          "title": "انقطاع الكهرباء عن مناطق بقويسنا صباح السبت.. تعرف على الأماكن المتأثرة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTGhSZVhFVUphMHkyQWxtY2d5djJEOEpvaDExWjU5QVdheDU4eXZDZTZBTm5CSjdOejFhenRvMVlidDhzZy1aZEtXcFZGSFVzQi1vbnEyS0hGb3JEWWlGRUFZek5YS1lZc0UzNHJia21USFRUVnlQcHJmaXJzeVhLdjNVUk9JR3lLVzFNbFpWc0JLTzBVSEdqVWNqY3RjV0tkM01CWjRkcllsYy1SS3pWc21fa2tZOTZrYl9ad25hM2IwbTFXaUVvN1RSN21oQlNGWWxMT3R2Z00xdGwwLUljakFXVDRLZlNKNW1pQzMzRUU5cUxZNFJKX20tY3FLYThzeldUbEs4V2t3MUdraWMxUlFFMTdWQ2lFU1VtNTRBZFNFMmtFTFNpQUtKbEhDLXFkQVE0VVVGcmNOMEhTVzlBeXVmQTA3SXMtYk12M2F0V0dadzdMaUFMZHA0M0I1eFF1YTQyLTFlRHVIWHU1OUZDNHc2Q0Vyd0FJMTlxRG01ajU2elFYWE91Q1gzV3hxbFZlZ09YVnlJTV9KWnRrcncyZTVfaHNlTU45c3Z6cVZOeFU0czh6MDlsYzFnWFpMUkZ1UHp0U3QxRHR5X0JaRlg0OWsyZDVpQ19ZeFY2WHVEc3R3OXo5aEtBeDJoYjhSTDZoMmZtZ05xQnJIa3F1M1BN0gH6A0FVX3lxTE9IalZxRFlmNld3ZmxmWXpuRVhDY0hid2xLZnBiSEZiTkl5MFVMRmdEV3BQSTcxNGFmUFBFS3BleUNXUkRZTXhnV2M1TjBUeEJINjBoSU1wdjdSNXc4aGJEeV9uMC1fYnF6QThOX2d4SzlyWUhQVmRwZ0E1SEFyc2ZGVXFkbUgwZjZrT09aUHFkSndHelp3UnYtQlMxeWxidVc1eUxDOTBNVUlVRDJWbm1xSVpLRXVpOThoMHI4MUR1bk41WTEzRF9nU2VQaGpJOUxfVkJwS1hUWEJta0NWNkdjd0hrektXci14UVdoZHdxQ3lhQThuVEozUHBzUUFlUFFCbnI2dTVaY0R4NW1vTDE4Q1V0Y2FBWmZJMm5NcVhaYVA2RDdyX2FmWDhCWHFUaUI0dFlNaGV5dW5ZMUQwSFpiVXBkR3Q0RkZ6TnFDUWxtZHBHMDIxVS1vVVVGSW9EZ1NqUDRJX05NWmxHRGREREg0Q0tUNEpSUkxEZVNZSE55RWk4WmdFakdCYV9TMy1RTHpodEhqbjZ1dEw2SnJ3U2ZPcXQwYWd6QzhiTENydTZYSFpHaURhRlVuS1Y0azJ0MU0waUpmdWRRSFowc2pyWGo1X243MjctN1FqZUlDSWx0NlJ2QW0yQzMzbDQ5M08yYzgtMjVIc19ydy13?oc=5",
-          "date": "Fri, 18 Dec 2026 09:16:00 GMT"
+          "title": "وفاة \"كريم\" بضمور العضلات في المنوفية واستغاثة عاجلة لإنقاذ شقيقه",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPd2V0X3lpaGZWWndhcEJpbEtMSHc4OGNycnpmVE1hWGRHS01UVjRPT3dUVTdmWXN2S3lCYlN2YjJGLUh0QUFLTHVaSmUwQm9DRENpb01USk5KRjdoczYySkNJVmNleHlVZldxTHJ3MWtaMDgxWWU3TV9IajVacC1PcExiY1BJU1VwLVkyaXNjNG1uaTZ4VVBmZHlNamVFZ19la0ZVU3ptNGtNYmR5R0RXdDFfQWF5M1FSX2ZQeWR1ZzE3UHRmdW1na1A0UlNMRUtWYVV4bXJkZFc3YTQtSm42NVBDeE5oMktNRk5NSG43cGF4OHVFV2drUjBQVDVHTXM0RWQ4amNRbGpFUXVVazhtRzIxanItOFZHcWFWLUxYTU1HLWRsVUdFQU9qakltM3pKVjF2RHpoOEdfcHB1ZzBYczZ0WS1lVHc3MTBQaUFqVWM4eHp3VzBKS25yZHduallyT1R3blM5YVBndW5RR3lVcHlVTzFvdFU1UlJMcGhwZW9FOUV1bmRET29FTnhncmNFaEgzcHRGSU5IXzczMFYxVWU1UnhSOVVzakIyNVpXMUJUWU1qeHJUc1RlV0hoLWxUV2lCV1ZqV1hibVFkeTc2bVBMRUR0TGViSWJkOXFMRmRNZXo5VlV1cTlsblRydmZvUERDNDNuMXRZd3puN3Y3YVNTcVRiand3TXl6QnJjUkJXck81aWU0a0J1ZFk0WTJCYjJ2S25QOFkwYkMxUUpzS0QwV0HSAboEQVVfeXFMTlcyR1Bmd1ZSQ1JfaGJ4bVNDQXdyeC1aQlFQeThTbFhkWktBZTR1Nlg5YzU0MnUwZlJvb05ZbTBRSlZGdXJxYVRaaFJHekVRcGMyY1k0b2N6dFFiV0s2Um51Tm85YW9sUGhlNnZvRVhMSnRUYXZpdmF1a1BPZng3WXdqbE5jWUtuVFZQbGpYRVMxRTRNZWJ6SUV5c0VSaXpwYkU5bDZkMVdZeWtwZFR1eVlsRXZUaC16dWRuaU5WYlN1ZUhCRjRIa0VCazFyNW90VFRnUEdXbjhscEx4b0lQSnUyb3pyQkhRSllMQm1lMUQ2bWRFZUdKUTREOTh2LXpKLTFmNFRlUTJ2UjdxcmlDVm9LdGgzWXhyVmV1Zm9xWHEweW5ZNkZqNURGZXNlenRBRFBHMTI3YzB4cGRPa2t6S185WWtBMk5QdUtwSHA3Y0xDckFybjFvWk44YVBFT3pVaXhTOVl3U0tzNnliSlZIMktVOEszZlFtd21CX2g1Ym9WaGcwa2E4TlZIU0lTU1dhajhhLTRsYkQyV19iT3NMaHV6YkJiTXR1Z0t2Nm5mcHU1aW9JOVViYlM4NHJESHlIRmYxdk1jX3FjbkVkeFQ2Q2JOWklKd1dmbFFIdFZMUm94bDJTdjFuVGRDVnlzUEVpbU1kS2Vtd1hhMnBZLWxfZFRpS0Q4TUkzSjdBTXpaSGJRVDNEVTFweUhVY0ItenlTQ04tVG1MTm91Q200ZTNseGRMclZqWVpLLVpR?oc=5",
+          "date": "Fri, 18 Dec 2026 08:35:27 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "1:30 م",
+      "updated": "2:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6634.0,
+          "bid": 6611.0
         },
         {
           "k": "عيار ٢١",
