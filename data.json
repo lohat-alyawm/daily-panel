@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:29:21+02:00",
+  "generatedAt": "2026-12-19T01:03:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "00:15",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "00:29",
+      "updated": "01:04",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "00:29",
+      "updated": "01:04",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "00:29",
+      "updated": "01:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شابين إثر انقلاب موتوسيكل على الطريق الإقليمي بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5veVBKLVVKNGhzcVVyS0FFakViNklYcHJjbUFyMHdOWmdUVnBDdGxMMmRKUXRMWmdYUEVOSFBfUGJPTEIyb2c?oc=5",
+          "date": "Fri, 18 Dec 2026 22:48:39 GMT"
+        },
         {
           "title": "بالأسماء.. مصرع شخص وإصابة 3 آخرين في حادث تصادم بالمنوفية",
           "src": "Masrawy",
@@ -209,18 +215,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWUp1akhaMzFZOTgwMUZGa2c4eVQzWVlWc1NSRDlLS3l0UHVPdmxmcVJmOEJZN2xzVXJYUDZ5Zm8zT3o2M083eGJENUVyUk9EUGNWLVJWekNwWXRj?oc=5",
           "date": "Fri, 18 Dec 2026 19:09:39 GMT"
-        },
-        {
-          "title": "غدر الأصدقاء يخطف فرحة عريس المنوفية| «تـوتــو» قـتــل صـديـق عـمــره بسـبــب كـلــــب!",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOeFktemhBZnNPajlGeE1jRGY2QVY4QVQtTS0yUF94aW0wZUZrZUYtakNHRmlKMFdpdk42QlpyR1plTlZUemlyX0hCMFF6cjE4YjQwaEtlUzZwQlF3MmVQX3VXT0lOZWtCdF9OWlhpWXlxYWhSOF84ZEZ4b2ZxdU50dlVnVEp3eVJRM2dGV3JDX3JHZkc2eFVOQm1PcF9id2hJYmMzNEhrY3J4RVh4aG5FZGloTlVlNnkwN3R1aFNKdmI1dXVWS0ljM0s0UldjcndjMFdCcUtMX000SjZ2QVhZakZLZ2hMOEJtUGUxWkdkZEFFY2hIbmhHSFhJMkoxRV9LR0FTenNqeGE5bzdnbWR6OHVpOWc1WnhBaDNUVXdReTZES1FHcnlMR1pHZlRVWS1taUtBVlpQbWJETDVqQTVDOGlHUHJYZHc0MnJtOFhqUFZQRF9idFNvWVBMQzZFaUVJbDBRb3BYNXQ0VUdfMkhCeA?oc=5",
-          "date": "Fri, 18 Dec 2026 18:32:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "12:15 ص",
+      "updated": "12:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
