@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:49:41+02:00",
+  "generatedAt": "2026-12-18T04:01:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غيوم متفرقة"
+          "value": "10° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -104,7 +104,8 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVKRmE4R3JPM09ESENRQ1NKOVQwN2lDNTB4VnJpNHplQjVPMkctWFRHajdZTm9odkpyMExEeE85Z1dHNF9Xc241OG03OWVQY0s5NjdoZTNtaUR1TUFyS3hZLXlJZmt3b2ZRallhRWtOV3hKNkJnX1JDaFNpRVN6WS1nQ3NBMjM0Z1N2eENMdmhGX0NLenFlSHNNbGNtS1BRWnJPRXc1OA?oc=5",
           "date": "Thu, 17 Dec 2026 13:45:51 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "education": {
       "asOf": "2026-12-18",
@@ -147,7 +148,8 @@
           "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRkEtYmJYVjJrWl9ocFZfdTRyRmhyam5OSFZzRDhvREF3eXB2eHF0MmlHYUh0M0VSU1BNRExETm5jUDJvYTNwZlZRekZfTk5DT2dQRnBIZUlKLWF1UkgyQVI2SmtaWDNTN2p6dmxSMXVfZTFraFZpTzJrUUhENHN5aDJ5WDN2eTFXcnFDZjBKQUFPVlpJcTRaRTZlaXpMQlFRazZYNTNfaU9ud3FNUUNRVncyU1p4MU9WX1VxenRqTmVPUWVWcHU3OVliR2NJUEoxYmdVb1pDWmlTNjAwUjVhQldrZVBfTVFCUElhZVRpTDl0TWRJZzFrUDZkZHlHN01Ta3ZLVWFPbUNEc0VZTHlnRnhyRmNXcnJuak13aHhyQURLdXZZd3Y3VEw3TC0tVFNRSzl1b3JwaWotTHNFTTAzV1NxeTU3V3JmX0tMZGE4cHZhM25JRndQY2tZQVdCN080MmJQM1VMWHFIZV9QM3JIMVJHWDA5MXBJNEFpd21tVFAwVUNRcnh5aTFFRWxkX3Q5MUEyaS00M2gzNkdKMm5SakdvVFJUaHktN0xSdFZsLVdDNURtT3BjbENIZ3Qxa1lzUlVBd2JJNTRWU01LeDZ0eGNzS25VeExHY1hKZE5oMEM5cjZkaFRBbHAtS1Q2UXJQSnM5a2Z3aVNMT2gxZk81VlhtNFJJU3ZWS3VvcERmUS14TnpWdmJpUVlKZG4?oc=5",
           "date": "Thu, 17 Dec 2026 13:43:05 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "mn": {
       "asOf": "2026-12-18",
@@ -190,11 +192,12 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fblBpSlRpczYtVWRITlQ4dlR2ejVxRndWZFl6eXV0MEdjcEt1eFdrTnM5WkJYZDY3cXdxck9Nc1lWRFFNV2F1c2t6bmE?oc=5",
           "date": "Thu, 17 Dec 2026 16:51:47 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "3:30 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
