@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:01:29+02:00",
+  "generatedAt": "2026-12-18T08:50:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-18",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-18",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "13° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 9° · غايم"
+          "value": "21° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "08:01",
+      "updated": "08:51",
       "source": "Google News",
       "items": [
         {
@@ -108,15 +108,9 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "08:01",
+      "updated": "08:51",
       "source": "Google News",
       "items": [
-        {
-          "title": "مجلس الوزراء يسلط الضوء تطور قطاع التعليم في مصر منذ عام 2014",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Z1IwQlRqZVE2MmZmU0tGUzZUaExjanNiZk51bzBOYWgzeEx5VWo1TWJaNDV5R0NXUnpzQXBPR2s3Sjh5RmtvSHR0Nlh1cHhSWHVtNnN3?oc=5",
-          "date": "Fri, 18 Dec 2026 00:53:53 GMT"
-        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -146,14 +140,26 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QWx4TC1Wb0hRRTl2eEliV091RlUzam82bEM1Qngya2lxbXR6Y2dQMDc2QmJPbDlRcUxnOEZ6YlF0SWhfTy1z?oc=5",
           "date": "Thu, 17 Dec 2026 21:33:00 GMT"
+        },
+        {
+          "title": "آبي توشيكو تزور مصر مجددًا.. متحدث التعليم يكشف التفاصيل",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUTZBelJhU21BUXZMVFpxZnkyb3RMbF9mQnhaUmZfSTVTd0pPNFVSMWtaOU5Wd3hrZWFGNWEwTWJQOEYyVElTcHRwSlQ1Vk96RG5MNUNDN05LZFFkOGVB?oc=5",
+          "date": "Thu, 17 Dec 2026 21:29:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-18",
-      "updated": "08:02",
+      "updated": "08:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "بسبب لعب الصغار.. سيدة تتهم شخصين بالتعدي على صغيرها بشومة في المنوفية وإصابته بكسر في الجمجمة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00T19XR21NcGZYaEgwZTQ4aGgwQUdpeHQ0N25wYzNhd21TcmRoWXZmcjBINWsxVzN4ckR2a010NVpxY3N0SkE?oc=5",
+          "date": "Fri, 18 Dec 2026 05:32:13 GMT"
+        },
         {
           "title": "لأعمال الصيانة.. فصل التيار الكهربائي عن عدد من المناطق في قويسنا بالمنوفية غدًا",
           "src": "القاهرة 24",
@@ -173,12 +179,6 @@
           "date": "Thu, 17 Dec 2026 21:30:48 GMT"
         },
         {
-          "title": "حزنًا عليها.. وفاة مسن بعد أيام من رحيل زوجته في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81Q2hQemo1SDN4dWQ3cVljUF8tbVBtQ3NEZ3kzUDdoZGhCcmlRLUhIVHlWYzd5RXVLUzNzQ1l4MjBIUDFsTWc?oc=5",
-          "date": "Thu, 17 Dec 2026 21:11:19 GMT"
-        },
-        {
           "title": "مياه المنوفية تواصل إعداد خطتها الاستراتيجية لتحديد أولويات التطوير المؤسسي",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUC1qQlRMaC0tZzhEQk1oTWI4TElQYnNFYmRmU2ctOTl4em96OG9OYXByXzFDSUQ0bUFrWUhvUUxEdmVlWTU3dFlvYVYwQnZWS0YyeFlhVWJsS3BaSFZwdERieHMyMlRzMVJZSEEtV0FTNHVjOXNYaXp6RzNiNTJLTzF2cG1EZlhndVZSaXltN1RFanFPUy1oODBJcV9NMWQ0alZqQnJfaUNMaVdZVTFRUk90UWhNcEd5RDFWeWVCSW05anU1ZUVnUDl6QUswM0pISzE1NEJwQUxhZno0S1pYU0dkYVNTYVVOM2U0RE40QVZidzUwWUs5QTFDR2pjSW01Yl96LVBnR1d6blVxY1RYS2RtQ0dmbXdoUTB3XzhHcE1iWThuNmdUNzRHdHBaeXVOUlk2M1AwOXZDNWdweTh0eDkxeXFkbU8zUDJQaUpHUVR5aEU3WjQ1ZWUzWENMb2U4NWhVNWRFY0JkamJDbVpBRmcyV21IR0hucXNDZXc0ejk?oc=5",
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-18",
-      "updated": "7:30 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
