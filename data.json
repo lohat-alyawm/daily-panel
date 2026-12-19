@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:27:57+02:00",
+  "generatedAt": "2026-12-19T17:04:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "16:15",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "16:28",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "16:28",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -176,50 +176,50 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "16:28",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "جامعة المنوفية: يوبيلنا الذهبي يجسد مسيرة 50 عامًا من العطاء والإنجاز",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk9PSGp2TXRjODRILU5rZXQtWHN3aHc3RTRxNml3dEdLTzBtYUozVk92SVFtMzA2M1gzd0hzdmRFUVhDUFJwaHV1cFdneE5YSVY4NEFZaWV2MG0xU1FUaTV2bUNuUF9fanJ1bDdQQlJRQ2dybUtYeXlJRndHdTFzb3JWb2I3bm1tZ2M3SDJDbUxybDVwS0VSRWJZYkNtM0JOWnU2WFdJTQ?oc=5",
+          "date": "Sat, 19 Dec 2026 14:52:53 GMT"
+        },
+        {
+          "title": "اليوبيل الذهبي.. جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WclVuVXlYU3BGWlpmaU1FbDRtNDc1azJ2TzJFaFJFUmMxd1F4bmR5X3dGVVh0aVlCOXVPTDh5WHJ5Z2MyLU5lQmVYbDRnd2VnOE53SW91Z0xaM2thSnh3?oc=5",
+          "date": "Sat, 19 Dec 2026 14:52:00 GMT"
+        },
+        {
+          "title": "حملات مرورية مكثفة بشوارع شبين الكوم لضبط المخالفين وتحقيق السيولة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KU3hQYnVjeXRMdHZVMUxVU2hmOUxDaXdSLWJaQ0REdUNsOWdBZzg1MTBBMmlfRGc4ZGduLUJIMFotYVNnR0pXbFZiM1NhNWtrU1l3RU9TSTNGQkZf?oc=5",
+          "date": "Sat, 19 Dec 2026 14:41:21 GMT"
+        },
+        {
+          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالية اليوبيل الذهبي لجامعة المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPenpfS1pmenBjMWNaNFZjNDRXSlY4Nkc0ZDZPQk1HRVBWSVRHLWZFR2swT0Rnak5fYXRRU0ZFejAwQU82LTlMX0pEdlVCNU51UTMzLU9rRU5xMDhWNmRYUWxQZ0oyYlBkQWhvSzBDR2VhRFBUSFJGdFcwenhIQW40bzhhbUZ1YzhkYm1JeHJNSGR3NmJYc0ljM2lzb2lTY1dDRDRnSGhlVGpIRDg4U0JVVzlHeDFNckY3NVdjWVgtd2FTUm5UQXMycG9MQnFhTXlNSnp3Tm9oelpNaEppeFNrM0RpY3ByS0d6bmlkS2syOVFUWV9VTUctLW9QM1lGMTZoT3Nya3FOVmdIMlM2QVZkcU5BTlA2eW1tYnlQNVR0NDJIbHNId21sdUNUOVlCQUx6QjBqTDNLSEtBVUE5WlJURWRqZi1yZk1VTGlNcTJsdC1Wc2FCdFNZalJfZWZMd1ZLMGxpZ21fMERITjhORGNhUjZWWHRnUnNCWHB2REFvZk5nZEcwaUY5UXJDRHBOWkEweFpEcVpFUEZmajhWOV8zbWdLc2J6QUlRQU9uZ0J2UkxjMklDRlhKQ1pBRkNmY2FOUGFkanVSeTBHT3c2eEt6aFA3aHlsMThkWTcxTkJCNTNscTZjbnhxY1NoLTZQVUtQcWNjRmtlYi1fQi1MMlR3SFVFdExuV0l3dEZVVDd3SVNNSHRIa2puU2Jrbk10ZVM0Nmd1dWFlVlRDSmtQaVJtU0ZGbF9aQkFNT2V5VHpMRmVjb0JyRkpKVmd4U3ZVb3RXUFZEUEtWdGdJVHRSZ0pBYmE1U1NvVnFQVDFKOEE5ay1QRFE3bk9Z0gHyBEFVX3lxTE1yNFJacTFZWk5qX2VUa3U1czB2TnNvWU9lZ0N3R2lOVi0xQkh6eVdmczJaeTAyZzJPZzcwTE5OcWYtdXlVRXJKXzVlekpOZE9RWlV5N2plR0R5MndvNnBCdzZQQ3pSWDk4ZER2a0tURkZUQ2lKUy1CalpfRHQ0WlowcXM1UU9pMWJhWm8tTi12cXd4TlRxS3hfemhDWHBMY2paTVMyd0JESDhGZGcyX0oycWdLSFZXZ3B2Uy1wMXpoV1RGSktPejJodTFoN2tYX1hiUEpfdGstTV84NTNTUGpkVEM0a05tZG01azgzblpSZXcxem5SaFpJdVdneC1OSnFlVWJHdjZuR2gxT0lGb2lVVjZvS1gxdkhELWtVaW9PdzU1Wkk5SUZTTUotVV9DcGk5T2ZMQWFYVUhOWXRWV1BzWXlMUk0yZ2tDRXk3TEtpa01tblpTSEZyMmhrQVVaSlVHX2xwN3YyZm1ZQjIzemg5c2FPWm10UjVlTTJRdlNqUmd1OXhBeUtnYk9jQmNYTkVwSE1aTlFWSTdzazcxNXJCNXNvZkxTNmNpVFpVMk84WmtPdE5KRGxFVTdCeWo2NU9FLTEzSUtKVEg1RlB6MzBONmtGdUtad2tPYnVfdDZzZU9XdlV5Z0F3V1RTZElBT1YtSE9Zemcwa1VkVFBfZ2RrZkNMOU56TnFHSFNvbXdaX3V2VzNBRFY3dnlsWnpJU2pFaG95SUdfdFZ4cFFxdVlJLUhDOE5OM2NQU2FmWHEzN0YwOTROQWRzN21RMUxqNmN5NlQ2cGRXTFFSaFFuWmZIbFRfVGlBUV9DamFHdHJEbTRR?oc=5",
+          "date": "Sat, 19 Dec 2026 14:41:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالات اليوبيل الذهبي لجامعة المنوفية بشبين الكوم | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTVhvUktpV0lxMERNY09DYTBPOVQtc2RqQ2VRSHQtR0hJUHJmY1hqQlMxQllQVnFBS3A5QXlIYkJkSVlFZVJYTTU1TkdNNVhHUXNWa01B?oc=5",
+          "date": "Sat, 19 Dec 2026 14:33:00 GMT"
+        },
         {
           "title": "تشييع جثماني شابين توفيا في حادث على الطريق الإقليمي بالمنوفية| صور",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSeks4RHRCSVNBXzdqdFBaVUZWNkExMDVfMWM3Xzc5a1lxbEJHZnpHYlV4ZWJqcmdpak9jaEEweUpkcVpZeGNz?oc=5",
           "date": "Sat, 19 Dec 2026 14:17:00 GMT"
-        },
-        {
-          "title": "تفاصيل إصابة طفلة في حادث ميكروباص بالمنوفية.. وضبط قائد السيارة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GSnlLZkdWLUZ5Z21NWE1FQmM4bkFfQU1SeGhBZkZua05pSDljMTZoT2cwdjF5aWV4VFI1QXZXWVJYWXFJWXNzVDlvTHhWQ29yai13TUp3?oc=5",
-          "date": "Sat, 19 Dec 2026 14:01:00 GMT"
-        },
-        {
-          "title": "ضبط طن دقيق بلدي مدعم محظور تداوله بمنوف وتحرير 104 محضر تمويني خلال 24 ساعة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xNnl3UWFJeklFdzN5M0luc3BQWXRkZFdfa1J2R19VdUdHajFLRW1JTUpBazZxX0hEOExLTkRIdzIzSTd1N2Ew?oc=5",
-          "date": "Sat, 19 Dec 2026 14:01:00 GMT"
-        },
-        {
-          "title": "الأمن يكشف تفاصيل مشاجرة عائلية بالمنوفية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43eTgwcERKdEtSWEhnRXNIZVUzOWRLVUVfQ1pyWTcxa1YxMGRkMmhhUlgzQk11akVWRmFtUDJkeklpM09jZml6NDNrRXdpUFFaVVE?oc=5",
-          "date": "Sat, 19 Dec 2026 14:00:41 GMT"
-        },
-        {
-          "title": "ضبط 4 أشخاص في مشاجرة بالعصا بسبب خلافات عائلية بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPU2N0dXdNdVMtcDYxUUxfZHZ2VkRVME5tOEVYdDdPN3ZnaGwxZ25rV1RIeGVWNmdRX0JEMXIwRHQtWjRheWc4R1FkYmwxYU1Pby1SWDN0MTVJbVNvQTRtRGpfd2JhTmNmLUQ1ZTJFTTUwX2Y4M3RIM20xTERJbmtJTnhvRHVUdG1BdlVIakZpX0pCN2RUeDZrc3h5U2llOG1yZlpIeGxQXy1HaVlqLXlUa3RyQ3l5S09SNkdSbWtiY05GTDZVY2h1eklLSVBUUl9PTkRpbEhNTTRXaEJOV1BBQ3FWYjdQRTMzRXNLVUtnVDA5azlpUHZYakFkMWt4cW84WFE0ems1LXBSY0M3YzV6OW1HcFNJcjRhMTU3bzE4MUI3U2hXZm9uTUphVUUwaWZoZzhrRjdvelljU3pfRS1ZbkdUUXpiU1ZWeVJXMTI5dk1uem1MLVFzYUZqZ2h6TWxUN0RGbFVyTWd3Z1h5UHZIZjVGRFJoRW5lenVmZ2hEUUhYWGxiSE9nUm84RXFLd3dSSWE1OFZZZENsWXF0eTNtb2V2Yl9PWVVYbFFjYU1FZl9PbU5JWXRuWklIZ2FOVjF5UmxBaWFEU2pVNUNXY0w2cVEtdjlwazBBWVp5cmhIRldrMHg1SHZVWHpZeW9xMHo4MzBHR1Z0NVhZOVHSAYAEQVVfeXFMT3EwT3JNb01CbDlRN2lfaDlocVMyUDBCZXVmdFRQUm9ESEJNT2NMUndkeTE1eDJRQkN2RG0zMmloalhveFVxNG9GUjVsT2NuTjZfdGtrc1JMOU9XTW83emNBOGY4X2lYMTJzaXl3UWM1Qk41TUYwX0hHUmhkbzNFUmUwNDdabUgzVkpvM0F5eTlPR3hBanRtc0pvWUtnQXdXdHFDSEgxVVVSQ0w1c1NmS2ViWlc1Q1hLX3RKS1pKaTRKcFhnQ3V1anM1UmE0dWVhb0tQWmZEVkFBN3JlX1UzQ19HbTR0OXg4RXgzRE03dzlNR2lyd25ZMWoyQ1JJNWU4WXhvZkhTeVktc0NLaDhydUdmQ2FPRXJrTUxtUUh0VXZ5NWF6YzdNM081dFpiQ0ZBc0NMTklfX3Q4WUk4SmxoRjM0T01RRUtqV0t3NHp6ZVExRmFpRHEwc2ItNmtmUWtPQVVSR25vOVo4dTBmeDRpdWhTdzhkcXZnS0x3NVBaYTVpMko3OFNnem4wenlIcHZLRnhxUjBieE8xd1NsYnYzdFBIUUZKcHl4cVg2MERkaUxOZzVDNHZ5eHJscXpnVTl5VWhDQlNtcEtIQldrTkEyUENfU3pGanhwdk1FNUY0VFBDYW14NHVjREFGSEVtbDBGd2RDNUM2MVdzLW5UeHhPOGY?oc=5",
-          "date": "Sat, 19 Dec 2026 13:59:46 GMT"
-        },
-        {
-          "title": "​50 عامًا من العطاء.. «المنوفية» تحتفل بيوبيلها الذهبي و«الغريب»: الجامعة شريك التنمية الأول",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02OXJpU1doejRlODRpNi1BdzFURVZvZ1RNQVZoV3lJd3haSEdtSXgxTk5OV2tPRUVqdXpNeTNLbHhzX2c5OUFwUktvZmFjZw?oc=5",
-          "date": "Sat, 19 Dec 2026 13:49:38 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "4:15 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
