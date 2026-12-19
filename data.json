@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:07:06+02:00",
+  "generatedAt": "2026-12-19T23:26:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "23:00",
+      "updated": "23:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "23:07",
+      "updated": "23:26",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,27 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "23:07",
+      "updated": "23:26",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Sat, 19 Dec 2026 17:29:13 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Sat, 19 Dec 2026 17:27:12 GMT"
+        },
+        {
+          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
+          "date": "Sat, 19 Dec 2026 16:28:10 GMT"
+        },
         {
           "title": "تفاصيل تحرك التعليم لتوحيد تدريس مواد الصف الثاني الثانوي بنظام البكالوريا.. اجتماع موسع بجميع المحافظات| مستند",
           "src": "القاهرة 24",
@@ -153,30 +171,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNa0NSWjhaS2Z5Q2Rwa3VfWTlxMzJ1RTIzMjRTMGZ5MDc3YVd3WnlGcjMwTGhUV3UzUGhxVjdVTnc5ZTVqaHBTYm5HRlBmdWF2R0p0TWFLd2kwQlpZNmZrQ0lTRFNucndfY1pMZVZ1ejNTb28yamNKcnFzbTRBY3Y0SnZBNzQzam1vZXJOWG14SXVqcXlmOFkwMGM1eVRvZEwtMGgyckp2Um5fT1lLT2N3UmQzRlVFLU1aMW9nVzduS0x1aC1Ea2xrbV8yVFBGUU0zY3NYc21wcWhUYlBqc21VR0VlTEFlckhjaHE2ZkpBeWs5ck5rODBTWVhVV2tFUTktZ3ZpS3ZQUDU0ak5NWGtDUS1VZWZ5Zw?oc=5",
           "date": "Sat, 19 Dec 2026 10:45:31 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Fri, 18 Dec 2026 17:43:43 GMT"
-        },
-        {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Fri, 18 Dec 2026 17:42:53 GMT"
-        },
-        {
-          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
-          "date": "Fri, 18 Dec 2026 17:23:29 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "23:07",
+      "updated": "23:26",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "10:15 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
