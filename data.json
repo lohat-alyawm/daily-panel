@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:30:36+02:00",
+  "generatedAt": "2026-12-19T19:07:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "18:30",
+      "updated": "19:07",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "18:30",
+      "updated": "19:07",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "18:30",
+      "updated": "19:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeGtfbWVVd0ZZY1BNZDY5b0RjWEx4TEU3RWxLdVJJQlhkdmNMUG93YzZpSEprNWJiWlZXU0dXZkd5Y3pUYWFLd2o3MGY4OXRUTWc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:50:47 GMT"
+        },
+        {
+          "title": "جولة مفاجئة من وزير الصحة بالمنوفية لمستشفى الشهداء المركزي",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xRkZWZFlXYWlOQVlra2llNmRLSS1EaVliempQRk9TSmlmNEQ0RmdhRGJ3TmREaGNieHowaVZKaWIzeXhyeXA4?oc=5",
+          "date": "Sat, 19 Dec 2026 16:40:00 GMT"
+        },
         {
           "title": "رئيس الوزراء في المنوفية غدًا.. جولة ميدانية لافتتاح وتفقد عدد من المشروعات المهمة",
           "src": "أهل مصر",
@@ -202,24 +214,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZHV1M2d1V1M0bmE3SEEtNmd3b2FqZ3lPYzNRamNtN3NoNDYwRGxBMnhEemdqcmRUWXB1YUNWSDFucUZORmpKUkl6UFd1a3FFeFJDU3pqSWZLRFA3OENhLWpSaV9NOVJNd05RNGVVd1FtMUtIcmVqLVluNTJHcUd4SWNWYnNhelFaRFdSWERIdnFzWG5PalNBVXNjWkxUSlQzVmlXeWpGdWtpNFVpTlFhekFSMDZqMXc1cUd4RkNxc1lxQ2t5bXEtdzRXZFVpZkNBWV9qbkh5M216a3RCNGIyUXRTWHp4RTVid19ORHlMQjlpVm4tMmRzelJZZldSa2hPbUk1cF9YcHV0c3ZEdFozNnJuYmtIRFRuRkZJOFpzQVFHSnE0RGMwNE9FNzZzRWpVR3ZUbmtNM3pzeVhtSGtyZ3YxbDVlZy1nQUM2UWJCMkRMeHFoR050bmg1M0VHMlcxRU9vbnZ2V0NDbUkySi1ES0F6MGpwYlJTVWFHSEZvX09kWDA1OWRPRWwwekNUbXpLUGNEbmRQeE5iNkdQSC1xdlljOVBqYzdudjRKajdlVTRkX1p0a2dUcXUtRE5OdWVxWE12OV9XMmZCVFBHS2ktc0QycXBtOTRyMk1KLW1uQkszTmt3UmfSAeADQVVfeXFMUFBuMEtGWERZN0lGVXFLMzBGbXlsTVJ2Sksxb1NaTFlqbVdXUldKV3NjMDYxQVVvWGI3QnZ5R1dyYVBCcFpMdHdRZGVwMV8tMk9zWDV0YzJCd1VMREtDeXFWYk43WFpOR2VYYllaVmZYc2lvNE56blRUYlRDWW1DOVZBRE5NLW9uaVVTSXBfa3JKTmFLbF9XZmc2NzZ2bE9MdENQSlNYZmd2SDlQZkJCZFg1N2ZLQkJkZmZSU1R2ZVRZNnllRGlfMEt2MkN4bVY0d0g5Ykx4dXRnTTg2Mlc4bDBSMENsV2pTTU1Fa092U2djVnBZbzBQRjY4Ynh1TlZPZUlxbTZrdzcxOXBpVVZmeDJ0VHBHMFJnSGRzM1ZxOGZxM3Jma0hjN1kyRUJVaUxEaDMyN3Yxb1RzTVFDY0hYTFhVZU5MWl9SX3MtQjc3T3Y1aVd5TnpfXzFlWW9HYU1sZ3c3Q3RnNFhYYk9OZ0F3aExYYVlkMnlHRDlQeVhIYnpSX1YyZEN5YjJoSmk2eFFhaGdkRFU1b2ItTTJuTms4X0xYbVZORHcxOHAxdkFVU3JSbE04anR6RmlUb1NGU0JGNXNFTUJveU41UzZyTGZUOW03dFc1QTAtdEZHb2J5aXlf?oc=5",
           "date": "Sat, 19 Dec 2026 16:17:00 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يزور المنوفية غدًا لتفقد وافتتاح عدد من المشروعات المهمة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zOE5SOVJRVlRaMGlUWV93UklNa1ZhMVE5LThFY2d4YUZQaWU4c3AtZDJfcHdOUkZLMkpyQ0VZX1FtdTV0NGc?oc=5",
-          "date": "Sat, 19 Dec 2026 16:14:16 GMT"
-        },
-        {
-          "title": "المنوفية تودع أحد رموزها.. رحيل الدكتور محمد أبو الفتوح العفيفي أستاذ اللغة العربية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0U1NRMXRiS2dEMC11bEZjU29oU2R6SldjRlRXZzAwNlU0NFlWRGVtTldqOWQxZjA3RGZQMnR1S2ZEYXQ3cnVj?oc=5",
-          "date": "Sat, 19 Dec 2026 16:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "6:15 م",
+      "updated": "6:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -234,8 +234,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4967.0,
-          "bid": 4950.0
+          "ask": 4963.0,
+          "bid": 4946.0
         }
       ]
     },
