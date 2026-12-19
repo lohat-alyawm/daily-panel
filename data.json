@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:26:08+02:00",
+  "generatedAt": "2026-12-19T20:07:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "19:15",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "19:26",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "رأس السنة.. غلاء الأسعار يضع حماية المستهلك أمام اختبار جديد",
+          "src": "Febrayer",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcE1IU0hoSGFMUTdhd0NaVFBPTjUtcVBSVEM2NHBodm84OWV2anZHcDd4T2dvSjM1UWptdDlpcE5uM3hET3RDRA?oc=5",
+          "date": "Sat, 19 Dec 2026 18:01:48 GMT"
+        },
         {
           "title": "قرار حصر التعامل بالليرة السورية.. كيف استقبله المواطنون والتجار؟",
           "src": "تلفزيون سوريا",
@@ -121,18 +127,12 @@
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
           "date": "Fri, 18 Dec 2026 20:50:17 GMT"
-        },
-        {
-          "title": "\"حماية المستهلك\" تتابع تسعيرة البيض وبيعه ميدانيًا بغزة",
-          "src": "وكالة الرأي الفلسطينية -",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRW1oT2ttWUxOMUdHclZpWklsSTVUaG9RQlFoZWl5NU93TjV0WHRqT1loN2tpclJLTE1ERVpCdmFhSVRLcEkxU19JZTRUUnJ3TUtWTHBNRmkxTjEzTDctOUN6NXY2Vl9wRUNWR29fanNzLTAtYnZpVGhhU1FOUE1BQ0ZCU3V6WEhZYXI4eUFfaW84MW1lWk5KT1VGcjVFdHFmd1dGNVIxQy1OWXZXSkpYSEJuS0NrcElBbmlXWHZ2NGFEOVZXV21zUTFPNlRqU1l0YVVHREMwd0ktWkVuSzE5SFhQWnlfX25JUmpZVGdLSHVjY2dSZWltTld4VGpUSEYxbk5JajdoUmRQWnF3RWZETWpCXzBnRDR0Umc1RVdEX1A0SE52azRkVWVqckZKM3prNTZGSnQ4SVhvRXNEaUZiZGZpaEZzUmVMVFcxdUU0REVTNkpxVjk3U1hxMXo4WkwwLV9SNF9KS3h1Sk85eGZfTXR4cEJxSjVyM2xuRnNjZ0Z2LXpPaTdUZmlnY1JIWU9rRE5ZWnU3bTNPUTVQVWZYNG1xSGYzWTFVSnFWVXFoR21MTzlrOGRZWg?oc=5",
-          "date": "Fri, 18 Dec 2026 20:14:47 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "19:26",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "19:26",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط طرفي مشاجرة بسبب خلافات عائلية منظورة أمام القضاء في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTFU5eV9KZGVzeTZDSGZKZC1fdkZmT0FzQ0RSVVMzSHdJZllvUmVRYkJMX043NE5BQ0w1OHBiZXJaSHFUQl83cE9RT1VabHVtM3FkR2lLaExSMEpEM3Jn?oc=5",
+          "date": "Sat, 19 Dec 2026 17:59:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية: رفع 66 إشغالًا وتحرير 20 محضرًا في 3 مدن",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SnhzMHhzVGRjYS03anFsTWRMTlRnVVJtNWt3c1FQaDVsTHF5SGpQeWJDNmdpcEV5bDQ4MkJLVnh5ajRoT0lMakpYcjNQV21MbUE?oc=5",
+          "date": "Sat, 19 Dec 2026 17:25:55 GMT"
+        },
         {
           "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
           "src": "بوابة دار المعارف",
@@ -202,18 +214,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TWxIRHQ2ZjYwRE1aNGtHcTJ2RlNLOXo5NnZOaWZibGxSLXBzVXhnSTgwY3pPNHFTQXFab1JmVzFiR095c1RLdDd4a0NPMVdLaWNza29TelRKdEtl?oc=5",
           "date": "Sat, 19 Dec 2026 16:22:04 GMT"
-        },
-        {
-          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء في السادات بالمنوفية بعد تداول مقطع فيديو",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNEl4WTBRM2dYVUpKbnpSVFZkdlBaT0k0NWEtWmljb1plc3dYM2syVVdMcGFwRmpkU1g3Rm93TG41SElCdjBBSVpnNE5FakY2eXc2aENEVnI3RGUz?oc=5",
-          "date": "Sat, 19 Dec 2026 16:19:26 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يتفقد غدا عدد من المشروعات بمحافظة المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZHV1M2d1V1M0bmE3SEEtNmd3b2FqZ3lPYzNRamNtN3NoNDYwRGxBMnhEemdqcmRUWXB1YUNWSDFucUZORmpKUkl6UFd1a3FFeFJDU3pqSWZLRFA3OENhLWpSaV9NOVJNd05RNGVVd1FtMUtIcmVqLVluNTJHcUd4SWNWYnNhelFaRFdSWERIdnFzWG5PalNBVXNjWkxUSlQzVmlXeWpGdWtpNFVpTlFhekFSMDZqMXc1cUd4RkNxc1lxQ2t5bXEtdzRXZFVpZkNBWV9qbkh5M216a3RCNGIyUXRTWHp4RTVid19ORHlMQjlpVm4tMmRzelJZZldSa2hPbUk1cF9YcHV0c3ZEdFozNnJuYmtIRFRuRkZJOFpzQVFHSnE0RGMwNE9FNzZzRWpVR3ZUbmtNM3pzeVhtSGtyZ3YxbDVlZy1nQUM2UWJCMkRMeHFoR050bmg1M0VHMlcxRU9vbnZ2V0NDbUkySi1ES0F6MGpwYlJTVWFHSEZvX09kWDA1OWRPRWwwekNUbXpLUGNEbmRQeE5iNkdQSC1xdlljOVBqYzdudjRKajdlVTRkX1p0a2dUcXUtRE5OdWVxWE12OV9XMmZCVFBHS2ktc0QycXBtOTRyMk1KLW1uQkszTmt3UmfSAeADQVVfeXFMUFBuMEtGWERZN0lGVXFLMzBGbXlsTVJ2Sksxb1NaTFlqbVdXUldKV3NjMDYxQVVvWGI3QnZ5R1dyYVBCcFpMdHdRZGVwMV8tMk9zWDV0YzJCd1VMREtDeXFWYk43WFpOR2VYYllaVmZYc2lvNE56blRUYlRDWW1DOVZBRE5NLW9uaVVTSXBfa3JKTmFLbF9XZmc2NzZ2bE9MdENQSlNYZmd2SDlQZkJCZFg1N2ZLQkJkZmZSU1R2ZVRZNnllRGlfMEt2MkN4bVY0d0g5Ykx4dXRnTTg2Mlc4bDBSMENsV2pTTU1Fa092U2djVnBZbzBQRjY4Ynh1TlZPZUlxbTZrdzcxOXBpVVZmeDJ0VHBHMFJnSGRzM1ZxOGZxM3Jma0hjN1kyRUJVaUxEaDMyN3Yxb1RzTVFDY0hYTFhVZU5MWl9SX3MtQjc3T3Y1aVd5TnpfXzFlWW9HYU1sZ3c3Q3RnNFhYYk9OZ0F3aExYYVlkMnlHRDlQeVhIYnpSX1YyZEN5YjJoSmk2eFFhaGdkRFU1b2ItTTJuTms4X0xYbVZORHcxOHAxdkFVU3JSbE04anR6RmlUb1NGU0JGNXNFTUJveU41UzZyTGZUOW03dFc1QTAtdEZHb2J5aXlf?oc=5",
-          "date": "Sat, 19 Dec 2026 16:17:00 GMT"
         }
       ]
     },
