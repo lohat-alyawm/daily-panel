@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:27:53+02:00",
+  "generatedAt": "2026-12-19T14:04:19+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "13:15",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "13:27",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "13:27",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "13:28",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "متى تتوقف دماء الأسفلت؟.. \"العقارية\" تحاور مساعد وزير الداخلية الأسبق حول مأساة المنوفية",
+          "src": "الجريدة العقارية",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNYThJTV9qUDhWcVdGT2pBOC1aVWJlX2JuNlV2eWVtUjBpa2Itd1RoX2ltU1VUNUZhcDVidmY0SDVGMzduTk1vekp3VmlYNWsxT3MyZmpQZmRJaDlDU1F5OU1GT1FrRlctanFTSmdhVk1uMW02cnN3STNJdzk1aUVfZmVDRGlDTWhBNDVVMzRxOXhRVkRLYkJnTDhKTE1zTkxRZnlSRlgtYjFIdEJPVjZaWWVmczBTMlNPYkpNa2UwREhRcHcwSUdhNzhOaWZKRDhiNWZ3alFmaE93V1U1d20yOHVBMVg4ZUtpMV9QN1o0SWYwMkFvbE1BUDNmWThkSmQ3Sk9NbTRJOGlBRFdTdmRyOHlvMUI3cW96MnRCMWVXY01INkRmc0RILXc5UGpOYjRFYWVMQlpJTDRwRy1BLXBwb3hQQTlQaTJwTlBkdjdwN0tOcEdvSFNnQWxnRUdqR1cyNlA1U01BYUtxeEUxckFBY3djUXB6RWZ2R21Sa2NQVnRtd00?oc=5",
+          "date": "Sat, 19 Dec 2026 11:58:24 GMT"
+        },
+        {
+          "title": "جامعة المنوفية تبدأ احتفالات اليوبيل الذهبي",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPVzVhak1XSEdqQUJzLWpSemljZXphcGxwU1FidWI3UFRRcEd0NVFZMG4xRkQySEw3cWkxYlFKQXUtUXlpY1Y5WUZmQlBVYkdULVgzdDZwZEl4ZEV1R1NrV3RpSng0Y0RxRks1Rmx6bkFzMEdXTGJ0ZEpNcnNadG04eVlvQ0EwM1RwTFFqRXVkeDNHeWxia3hKaHc2R0hXNF9abGtCa09lbnZ2RUdtQVdBQWhtOGJyOVZubzNWUkFFV2xnOHo4VmxwUnVvT3JMbkNhNFZIaHFsc1hlMEhtTy1oZGgzLVhqNkV0c2pwT1BGS0RTaXFmSi05bUtuelR4cnVqRWRVbmtyMUNiSnpVc1dvUG9rT3V1a0pSOHpkdF90NndYbFNVY2kyV1Q5Q2t3UTlLdDI5RzZMdUdsU0ZIYWVoR3pQWnRPN3gxdTdmd0hkZk0wN1lHYW9IbjhNbE5BOUt1bDNDZmlzdzVocGc1Snc0RVJmZWdZRVZBRzFDV3ZR?oc=5",
+          "date": "Sat, 19 Dec 2026 11:51:54 GMT"
+        },
         {
           "title": "ضبط طن دقيق مدعم محظور تداوله بالمنوفية",
           "src": "أهل مصر",
@@ -202,24 +214,12 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80MHU2N25NMWV2LVNmZnFvRm1yTHNqempsZVh3NTRWOXhBVDRyRFYzOWF4Y0c4ck01WWVuaG04QXpVdVk0RXRPSFoweDVPUQ?oc=5",
           "date": "Sat, 19 Dec 2026 10:52:34 GMT"
-        },
-        {
-          "title": "تموين المنوفية يضبط نحو طن دقيق مدعم بمنوف ويحرر 104 محاضر خلال حملات مكثفة|صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JakFodks5eEkzaUpHVC16MHJ5OW1jT1pFVnlYRGkyVDNWRGdVT3FtSV9BTVBfdW82QWF5bFVnWUx2YlNZc1F6WXNNMGxlbmFTemJHRUFn?oc=5",
-          "date": "Sat, 19 Dec 2026 10:41:00 GMT"
-        },
-        {
-          "title": "تموين المنوفية: ضبط قرابة طن دقيق بلدى مدعم قبل بيعه بالسوق السوداء بمنوف",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOTndfcU9Cc0FjOEdtUklZVERwNGo3UXhVUERJWjZZMFVZYU40V3NHQTFpbUY1RmN1VEpVN1h0S2hZRlR0QU9fVHZoNVpUWjVwNWJHRjJocHBOSkFubUVnaWRFYktZaUlxUDdqemM4Z01VdkZaQnFRZ3dvckVJV1RRT0JHeFRwVG9yTy1hbFRIRkFCRzJzM3BvV0hFXzV2YmxSMjJob29ITW5kc25rSGxBeFJEenNXOUVzYmhBaEdMcmU5NE1lMTRXSjNvUTBOTVpOajhvUnJKclpVUDl2UTV6bkJWR2JTeGowRUZjNUdOZF95dWdrTEh5OHRqVThqZ2N2MTgyU195ZEM1R3lrZWVMQ0o3YktyRldXV09CUk51SHRoaFhUdjJHdk9sU3hOWWxlX1BQNFJIZnphejN5aDRPOVh4WXhCOEdISmR1WGV1dURjMmJMQVZKeHpYa2Z4SHB5RlNBSVZhNXZLbFRvQWpKWFpsdGVaanNtRFZRMDh5cFFwR0ZLLWhUdzBkVnM2SThGekFIQXhGOXNJc1FfLXJhZXlqM05xNmlMWTljSmpteDJBVXV0ZjFF0gGyA0FVX3lxTE0tZnNiaXBlZnRpT3owQ2tHMEtkcHZEeXpiajVKVXliRjlqbzM1QjA2QVdIQmZ5QkhkUHI4bVhGcmktQUJVam9vYWlTOHdUZVJtMXNIdkJReS1yTEh4TlpKRFNBeDlpaDJOeXhvTHR4VUdyZjlITFJUX2ExYkI2bHluWFJjZHBVbkNORDhjTzNGSWhnYWtyMFFuQUZFRHhCbTF1dDFZODF6bUd6akZzMFo5NnVrT3lsdi13TXVvdi1NNEM2eVFtSktVMDY0RmZ6cER6djRiMm15RkpzT0dLR0NHUHF5Q0ZSTzFXY2tsWUZ4TnQ2RkRiVm5JWHFYYjNCVFFXUzN6S1VyQkgwQlUtbG9iV3VqZ0M4TDQ2WXE2SnBoTV9kanJseTI4MnNXRzl4M1ppWEM3bExHbkdQalYyYmVCSkN6eU9vdDkxOVc2RkZBbWJiem1tSklLeGlLMDd2dk5NdkxNNXRqVWpMNW85YW1NVGJoMGxZcUN1aE9NREN0U0I1dEcyaXVwMzdjOUMwU0JiQzBSRUs0aUlpZklDSGc0Rk9aT2FIRF9zU09YUEc1ZUNR?oc=5",
-          "date": "Sat, 19 Dec 2026 10:18:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "1:15 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
