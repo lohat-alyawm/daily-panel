@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:04+02:00",
+  "generatedAt": "2026-12-19T19:26:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "19:00",
+      "updated": "19:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "19:07",
+      "updated": "19:26",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "19:07",
+      "updated": "19:26",
       "source": "Google News",
       "items": [
         {
@@ -176,14 +176,14 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "19:07",
+      "updated": "19:26",
       "source": "Google News",
       "items": [
         {
           "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeGtfbWVVd0ZZY1BNZDY5b0RjWEx4TEU3RWxLdVJJQlhkdmNMUG93YzZpSEprNWJiWlZXU0dXZkd5Y3pUYWFLd2o3MGY4OXRUTWc?oc=5",
-          "date": "Sat, 19 Dec 2026 16:50:47 GMT"
+          "date": "Sat, 19 Dec 2026 16:50:55 GMT"
         },
         {
           "title": "جولة مفاجئة من وزير الصحة بالمنوفية لمستشفى الشهداء المركزي",
@@ -219,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "6:30 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
