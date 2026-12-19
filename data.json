@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-12-19T12:04:08+02:00",
+  "generatedAt": "2026-12-19T12:28:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
       "source": "FilGoal",
       "items": [
-        {
-          "t": "03:00",
-          "home": "ألفيركا",
-          "away": "جل فيسنتي",
-          "comp": "الدوري البرتغالي"
-        },
         {
           "t": "14:30",
           "home": "برينتفورد",
@@ -64,12 +58,18 @@
           "home": "ماينز 05",
           "away": "كولن",
           "comp": "الدوري الألماني"
+        },
+        {
+          "t": "16:30",
+          "home": "إلفيرسبيرج",
+          "away": "هامبورج",
+          "comp": "الدوري الألماني"
         }
       ]
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "12:00",
+      "updated": "12:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "12:04",
+      "updated": "12:28",
       "source": "Google News",
       "items": [
         {
@@ -103,12 +103,6 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRW1oT2ttWUxOMUdHclZpWklsSTVUaG9RQlFoZWl5NU93TjV0WHRqT1loN2tpclJLTE1ERVpCdmFhSVRLcEkxU19JZTRUUnJ3TUtWTHBNRmkxTjEzTDctOUN6NXY2Vl9wRUNWR29fanNzLTAtYnZpVGhhU1FOUE1BQ0ZCU3V6WEhZYXI4eUFfaW84MW1lWk5KT1VGcjVFdHFmd1dGNVIxQy1OWXZXSkpYSEJuS0NrcElBbmlXWHZ2NGFEOVZXV21zUTFPNlRqU1l0YVVHREMwd0ktWkVuSzE5SFhQWnlfX25JUmpZVGdLSHVjY2dSZWltTld4VGpUSEYxbk5JajdoUmRQWnF3RWZETWpCXzBnRDR0Umc1RVdEX1A0SE52azRkVWVqckZKM3prNTZGSnQ4SVhvRXNEaUZiZGZpaEZzUmVMVFcxdUU0REVTNkpxVjk3U1hxMXo4WkwwLV9SNF9KS3h1Sk85eGZfTXR4cEJxSjVyM2xuRnNjZ0Z2LXpPaTdUZmlnY1JIWU9rRE5ZWnU3bTNPUTVQVWZYNG1xSGYzWTFVSnFWVXFoR21MTzlrOGRZWg?oc=5",
           "date": "Fri, 18 Dec 2026 20:14:47 GMT"
-        },
-        {
-          "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUjdONTQ5RWlsZk9DMFZxclhoUHk3ZWd0SXc5b1VFdlBJUFE2UUlYUzNoYUN1dVZJOFA0?oc=5",
-          "date": "Fri, 18 Dec 2026 16:25:36 GMT"
         },
         {
           "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
@@ -127,12 +121,18 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
           "date": "Fri, 18 Dec 2026 05:00:00 GMT"
+        },
+        {
+          "title": "حصاد حملات حماية المستهلك بالشرقية.. تحرير 590 محضرا وضبط 110 طن سلع مخالفة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZNmxMZTFON256UzhvWXZoUWtTRDZuT1U2LXJlWktQQnA0Q3ZUbGZSdHd2b1JBWENEQTkzN2JRamlpcl9WaEpr?oc=5",
+          "date": "Fri, 18 Dec 2026 03:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "12:04",
+      "updated": "12:28",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,21 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "12:04",
+      "updated": "12:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين المنوفية: ضبط قرابة طن دقيق بلدى مدعم قبل بيعه بالسوق السوداء بمنوف",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOTndfcU9Cc0FjOEdtUklZVERwNGo3UXhVUERJWjZZMFVZYU40V3NHQTFpbUY1RmN1VEpVN1h0S2hZRlR0QU9fVHZoNVpUWjVwNWJHRjJocHBOSkFubUVnaWRFYktZaUlxUDdqemM4Z01VdkZaQnFRZ3dvckVJV1RRT0JHeFRwVG9yTy1hbFRIRkFCRzJzM3BvV0hFXzV2YmxSMjJob29ITW5kc25rSGxBeFJEenNXOUVzYmhBaEdMcmU5NE1lMTRXSjNvUTBOTVpOajhvUnJKclpVUDl2UTV6bkJWR2JTeGowRUZjNUdOZF95dWdrTEh5OHRqVThqZ2N2MTgyU195ZEM1R3lrZWVMQ0o3YktyRldXV09CUk51SHRoaFhUdjJHdk9sU3hOWWxlX1BQNFJIZnphejN5aDRPOVh4WXhCOEdISmR1WGV1dURjMmJMQVZKeHpYa2Z4SHB5RlNBSVZhNXZLbFRvQWpKWFpsdGVaanNtRFZRMDh5cFFwR0ZLLWhUdzBkVnM2SThGekFIQXhGOXNJc1FfLXJhZXlqM05xNmlMWTljSmpteDJBVXV0ZjFF0gGyA0FVX3lxTE0tZnNiaXBlZnRpT3owQ2tHMEtkcHZEeXpiajVKVXliRjlqbzM1QjA2QVdIQmZ5QkhkUHI4bVhGcmktQUJVam9vYWlTOHdUZVJtMXNIdkJReS1yTEh4TlpKRFNBeDlpaDJOeXhvTHR4VUdyZjlITFJUX2ExYkI2bHluWFJjZHBVbkNORDhjTzNGSWhnYWtyMFFuQUZFRHhCbTF1dDFZODF6bUd6akZzMFo5NnVrT3lsdi13TXVvdi1NNEM2eVFtSktVMDY0RmZ6cER6djRiMm15RkpzT0dLR0NHUHF5Q0ZSTzFXY2tsWUZ4TnQ2RkRiVm5JWHFYYjNCVFFXUzN6S1VyQkgwQlUtbG9iV3VqZ0M4TDQ2WXE2SnBoTV9kanJseTI4MnNXRzl4M1ppWEM3bExHbkdQalYyYmVCSkN6eU9vdDkxOVc2RkZBbWJiem1tSklLeGlLMDd2dk5NdkxNNXRqVWpMNW85YW1NVGJoMGxZcUN1aE9NREN0U0I1dEcyaXVwMzdjOUMwU0JiQzBSRUs0aUlpZklDSGc0Rk9aT2FIRF9zU09YUEc1ZUNR?oc=5",
+          "date": "Sat, 19 Dec 2026 10:18:00 GMT"
+        },
+        {
+          "title": "تموين المنوفية:ضبط ما يقرب من طن دقيق بلدي مدعم بمنوف قبل بيعه بالسوق السوداء",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPYjlsdUZ3a1ViX2RaMmI3WTktSFhWWnlyQVBzR2VRMmdxbWdqTlAtSjM0RTROVjJORkNfNi1YWmpOT1NzaExzNC1iajJWWWpOdmgyUFBXSXVtaC1SQ2lZeHJDWG5ISWZpZlNYdUQyV0xPbTUxQlZMaGgzTVFTckxjS0I5djdwX2JnQ29IdTdTREt4dzRTNXoxMkcwWlJFZGtHR2hJSkJCTExGbDBNM0ZzRTJSeWg0amgtc2ItbDRuRXlNSlBQT292Z2ZMTEpaRW5oLVNWY0VWcHA5LWZrdXVmdjVIYmF1V0F2VTM5dXBqXzBjYklnOHZMYUpiakJuU2hfbVE0WUNMUHJaS2FoS3gxVXJQTXBzcWVVOUpRSjRXcHJVV0ZnNjBHdEVnLTdQdkpqTThLNkJiT3puMS1lVzNidTZKQ3hJWERaWTdsMElDWHQ3ZE5LN1BqcHNVaXg0V1V0Xzd0bHUxVHpTWWNZS1o1WF92cXhYWlRUdVRkVy1VWGRDei1xU3gxbW5mTW00ODJUeWVCT3d6UDJBeHJuVmxGemo4UXZuUkRZR09vTk14bTR1ZmJ3WHo2VkNkZmh2cWUtcUhEVjFBZnlIU25jZmlfZUUzV3JmcUhCYXQ5Vnl5eXF2N3ZoZGVYYl96YWRJdXFTZG9zRkM0Q2dobW5vNm1TcVk4UDZvZkhqR1IwMkRUVnota255dlZmZ2E5QW9JY3p1bGpJZFVLLUx0NW5LRVVmRGZwb1lZYTFOMWoycjZ4bWhnWFVNcmlHMGRNUEJHZWt2NlpSa3Nla1I0LUVCSFJPeDNELTlHdGNsSFBr?oc=5",
+          "date": "Sat, 19 Dec 2026 10:18:00 GMT"
+        },
         {
           "title": "مستشفيات جامعة المنوفية تكشف تفاصيل الحالة الصحية للطفل محمد إسماعيل",
           "src": "بوابة الأهرام",
@@ -203,24 +215,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOVjJSNFBQQ3dsUnMtNmxkTk9qeE9xOC0tVk9weEV3QUFHOWl1R1JWX21hTi13S0tpTnE3MW0zZDNmdjhHMEt4SVFYVW5QVkNqVU5zd1ZlYkJsSm4wQUV5dGNSOGE0V0FXTmY3aFlFNUdpUEVpRUc4eVlLTnZDdUdQUGVhY2JHQ1VxQnZMc0VJOE82dDNHaGU1d3dUUkNHdkNMNTNWUzd2RThnNThDckN6QndZdkNrdHdmOTZOME04aW9tODNVVUpNTmJqS1RXQzZBNHRTOXhRb0d0emZub2xnVjlPeHZvUFJBV1I1TVJFZXVFQS1UcnZTZW10UFo3Y2xIdnFJbjdlVFBpZEpINDU4MjY4ZVAxQWVrUXZfZDdBdnpNZlYyRC1YdEI2NEFJUXVVTXI2R0tKQWZrVHBrdUc2UURwNWhtWEFtMTMwWUxFa0lFSG12V2lsNjVQc0N3YWlPQ21tQ1BfemM1ZmlSME81bUV3bmstOUxXMTJ3clhTNU05ZkplaVM5YWI0aHBOWnY4eDdUTWxjWXIzSUxQX2tVNWFhZzNVbVBpUDVURWd4c2NGUEE4TXd3?oc=5",
           "date": "Sat, 19 Dec 2026 09:32:00 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPOXA5NkdPbXpkWllMOE9VMm82SDlkVTYyX2JwR2NNNXhoWFlpTUhLUzRwaXZmMnM1eUh5UTZ1WmpEcXdmRThfTVl4TXN2OVR6UGwyYnVBckN3ajJiYURiQ1doNDNOSGVzeVd1RTNoa1JpLTJxejVkdThYbERudDVROTM2Q0pCN05tVVUtYVVKRWpKTHAxS0RBZjVFemN2ajdoUkZBeDFNMFU0Y3RYQ2wwajBFNzlxWjBtd0tCWW5abmZQWEdETmxhRkVIa25hdWwza2RnenpVOXctbEZTOG9ScTFya3lKRUpuXzJqdVMtMzk3Qm5kTU4xUDl0OVd4VU9fZVBlMi1zcXU0eE1pMzA3cW1oWUpPOXVucEo2d3A2STAybV90VXJWdnJDUzBwNlV5UzFqQURpWnJKYzVOMGdybjluTFNNWWMwNkNPQmVIS2I4ajdmSzZjWFZ0UWV0ZGRNV1JtS2U5bWNmcUVxU3JobFVXRXp3RDE3WWtUQWRTa2dIZGNXa3YyX19pN2FMM0xRT3pLRmZXNHd2ckVGR0tic211SFV3bU84ZjFsblBmYVZoSDRsSHNkZTZlUWZOMzJZTlHSAbwDQVVfeXFMUGNaZGpQQU9nVlBJbXppNWJZUnNOSVc5aWhPcG84MjllQlNhZ0lkcTRfX1kyNzczWFpyWWQyUHNFSkt0ZGh1R1dwWWtROHluRnpNYmFkZFdGaHQ0Zk5Zd0c2enZRZUJZUGU2ZkVwWlhPS20yVGZMSGZzS3lnY3cyc1h3a0ZIdEVKa3VpcTl5RE8xOS1xNGdLdkxhdlVBSG1IcjBtdWxOTE0xVnFlREtlWm5JSnRDRkR3R0xPRWpLYWlrd1hLM202MnVUdzV5UERUSml3c0IzMUZyUlZ4SFBrbjYwTDZlazJRVENjcWlGUzVkdlRROTBjS0Rnci1xMGlDZGw2T0p1LThuRXUxU3Fvd05RQ1U1a0QyWXZSX2tqR2ozeU00TGNaUjhHUklRWEhhWXBXVDFUVGxIc3J2TVJtY3B1YzBPQXFsWXM0RVBnYXVObjNKWVExQlZFTlhIcWlJUjFnemZUeEdxRHRnaVJmX3BEbE84ckY2SFd0MWhxanZkZ1p3anVXRlZPSld1VWlmLS1SaDZVcjQ0bGE1VGpnbGc5aDd6MTBDNUlEYWVNQ1NWY2hwb0tzWVpPTXc4?oc=5",
-          "date": "Sat, 19 Dec 2026 08:03:14 GMT"
-        },
-        {
-          "title": "مصرع شابين إثر سقوط دراجة نارية على الطريق الإقليمي بالمنوفية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFRla2plSmFUQWpEMU5aTGlHVGxXblZWX08xX05GLWhnY2pWbUtvLVdhNFBLTUdsdk52U2s5SGN0dk5GQ1NILTI1dHFZRmNWdlZVTThqekxCc2s3RXVkeU44b1FzTTB6LUdpcUU4cmVYNl9vb3pXckhma0xRZDBtNnVfZHNCWEJiRWprX25aVW1NaWFJNTlhTnY2MF9Ta2FzWFVoV1JqVQ?oc=5",
-          "date": "Sat, 19 Dec 2026 07:11:58 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "11:45 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -231,12 +231,12 @@
         {
           "k": "عيار ٢١",
           "ask": 5810.0,
-          "bid": 5790.0
+          "bid": 5780.0
         },
         {
           "k": "عيار ١٨",
           "ask": 4980.0,
-          "bid": 4963.0
+          "bid": 4954.0
         }
       ]
     },
