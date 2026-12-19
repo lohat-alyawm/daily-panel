@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:32:21+02:00",
+  "generatedAt": "2026-12-19T21:07:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "20:32",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "لجنة حماية المستهلك تنجح في ابعاد لحم دجاج فاسد عن موائد أهل وزان !",
+          "src": "anfaspress.com",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Pd204WGhmNUxZR2FpYXdqSnFlMTYyOVRqRkRwRm1MRDFpQ285LWU2WEVaQi11Sk40SHdkV09ITFNZUzVBcVJiWS1MNFp2d0xMU0VGd0hWZUY3OWZqeEZKV29rN3pPQ19Rd1pj?oc=5",
+          "date": "Sat, 19 Dec 2026 18:44:36 GMT"
+        },
         {
           "title": "رأس السنة.. غلاء الأسعار يضع حماية المستهلك أمام اختبار جديد",
           "src": "https://inews.ma/",
@@ -121,18 +127,12 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVlR6OFRCTE50bXUtZlkwT21OM3JwYk1BWjRGV0VkRzlSMXRZd0twbkEyaXYxNElVbTRhSjA1LV82ZVl5ZTJ2WGdMUjZTZV8zWnlVTC11SGNtNlU?oc=5",
           "date": "Sat, 19 Dec 2026 13:02:51 GMT"
-        },
-        {
-          "title": "ضبط 346 منتجًا مخالفًا من السجائر والتبغ في شمال الباطنة",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
-          "date": "Sat, 19 Dec 2026 12:47:51 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "20:32",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "20:32",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "جولة مفاجئة تكشف غياب وترك 6 أطباء العمل بالوحدة الصحية بشبرا زنجي في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsUFA4d1RqR2tXc2FlblYxYVhHZ2VOYkFCOFc0R1RpZ3hwUm5mazNTT3g5cW5STll5X0NoY3JORWwwQUp5ZGc?oc=5",
+          "date": "Sat, 19 Dec 2026 18:35:34 GMT"
+        },
         {
           "title": "ضبط طرفي مشاجرة بسبب خلافات عائلية منظورة أمام القضاء في المنوفية",
           "src": "المصري اليوم",
@@ -208,18 +214,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQRGRONVJXNVVUUE5rY1BVc19LZEQ4eXJLU0p0U2FkbDcxa0tIbUUtQlNZcHVqNmhwVUwzWVdNZ05VRmoyd0owblpEc2xtMEhrcF9mZ1pJT2pZOXhZU3hxcHJUZExlZEFYTV9mUExSRS1EMXpHLU5laDRKZnpKQkItMFYtd1pYYXdWSVQwZmZycGdrcm1HN0FqUS11a0NHaXY5LTZHV3VxaFdEbUZ4aVFLZXlTV3FGanhSYlphcTZPWDF6SGp3bzRrRkhONGhoZ0NOZlFJeWJYaTFseTF1QllIMDBGbjJFMjRkZERwVURqcnVmYUNtaUd4cmdLZnBGd0t6VFFHSV8yZ2Nya3VqUjh3cURCSnhNTlFXblh1UW9KT3pVR0JJQzNsR1A2RFFJWFoyZC10a2hsTWk5VURVY2p2dnBITHBaU2FtVTV1Qk41T19vSHpHZHBZYUwyX253NU50aDNzbEZvZUxaRU9PLVBFU3NuU1hJQktfM3VKYnZBdVBDT2h3OHVMeEU2OWVGcVJNd21mQmJNazlDNGMyd3VWVVVDOHM4ZzRxc1h0OXV0djJxdnB5T3o2a090R2R4OXYwaDJWM3lKR2M5RFVQQ0lzQ2ZuR0tkYmlGc3JDdkxzUGtXUGRKZVNzTjh1VEtVWFVKdHdEZU53MDE0Y3JtZGxOb0xncFlTNFZGSjZuVXNOQTJfUXFrWlJHcGVZbmtWRlI5M0xEU191QzBSeFBwNFIwOWZnbUdqaW1VTGVOLWQzZHNXU201aTUwckRYZFBhWUpSemZrdTNqZFZESlNOWFRibXVJeGJCZ3RwX2FoQlg2TS0yZUxHX0k0V3J5cHFPQU9nWG1GeVR3?oc=5",
           "date": "Sat, 19 Dec 2026 16:26:38 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يفتتح عددا من المشروعات بمحافظة المنوفية غدا",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TWxIRHQ2ZjYwRE1aNGtHcTJ2RlNLOXo5NnZOaWZibGxSLXBzVXhnSTgwY3pPNHFTQXFab1JmVzFiR095c1RLdDd4a0NPMVdLaWNza29TelRKdEtl?oc=5",
-          "date": "Sat, 19 Dec 2026 16:22:04 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "8:00 م",
+      "updated": "8:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
