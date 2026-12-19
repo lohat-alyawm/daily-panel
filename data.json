@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:04:19+02:00",
+  "generatedAt": "2026-12-19T14:39:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "14:04",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "14:04",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
         {
@@ -160,82 +160,83 @@
           "date": "Fri, 18 Dec 2026 17:42:53 GMT"
         },
         {
-          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
-          "date": "Fri, 18 Dec 2026 17:23:29 GMT"
-        },
-        {
           "title": "التعليم توجه بعقد اجتماع لتوحيد الرؤى بشأن تدريس مواد 2 ثانوي البكالوريا- مستند",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxNanMtTXZLcWdSMURtaVRsM2V1V045NnJMY0x4UUdMRjZQLUI1SW9HTmtqc2VuTGVSajQwVU1DQXJqTU5rSGlFb0hURnM0cmotd3JLMDE3NXNyZzVQUlBxTTdWMGdsZ3l0Y0RfcEE4V055eFVWeXhzdHpWc2RJLS1JajN0bXBLRFNUaWZfOUtIZWxjeTVkV1RqN2xia3U0T0FjczFFanlLMjVDYmtvZ2ZXYlJYRTBXRXk4MWpiclFNR2s3c0gzZzcyOU1DU0ktSG5leFFoWm1MNFUzNHduei1aazZDbDFIZmJKTE13ZUhEOWQ2VktLY1RMZThPQ1hUdzVhakNYRXFWZU1DYVJmbDhvZDYwa3VvdjJkQURFOGM2dmVEc0pqZjJvcEl1cDdmT3pZUzJYT0pESXZMNFkwTnUtY3JDN1ViWmN6aXRPRFh5SWFBaG90dXhkSXdKME5NdTA1eEd3SHREWTE1MFFyNnNyNTBydEczVUQ2bmQ5elM0Q2tWQ0FnMEg4RHAyOVdwYnVmSmlqT3UwNGthdkp2a0dXb2NjSjEyaGMtUjc3QlVLWVp3SnA3Qml5ZXVkOVp4X1U0bXBvQlRHZmRtYU82dllVSzA4SXlpWGZhUmNKRXhDdkZSUjdjb3ZsaWU5d2dyTTRtcjRfQkRwVGJQYnhnc2swNXJ3QjJlWEJ2YlY4WVZVdmpXMjRRVG1qYlhxeUZLcWpteVZCUnZHUUs0NFNRaEhrbm9oaTFkeTMtTVo3SnlobUd3MThzUDYtTllYZHNqT1IzRkU0QkNScEo2SEtCTlNhRk5NUGt2TjBpSlU3YmtyNUV3ZU1nMnpCUkhLZnVDSFlmN3RwWURIYVNhQW1vUjI2eDhSRDBkZ2NqeTZ0eWlMTEFyM1Zr0gGqBUFVX3lxTFBBNmVKOUdDRkxiS1ota3pHVVJIVXQxS096cmVoQlRubDBuazhOZUNudjg3SU44bEdHUF9NZGdzc2RZOHlXN2VtTlBLb2tuVGwwdU80Sll1WmE0UVJOZDMzcWR3N2xfV0c0T1RqaFJIM0RyeVJMVFRVc2EyZnpucDRDaENxSjdpYjVuZjNKeG5OZ3JBSDR5aExDQ3lZS3BhTkJ4emFfMEVldE9GbDA3VGRXUHZpMjNlcmc3ZkpSMFZ2Si1HNDJoeFhyMUhFdVpyYU9NbGFMTDBxMlJCR1k0SXFqZDVfT0RUNXJiYW5HVHhvUWlwRFFOZEtFeXZWelFaaVJ0NmhDeWIta212VzRiY3VaeW45THplaGlHUnYzSzBWN0NMWXpFS01TUVpvUUEwNlYtbDVNZ19VMHpJQUVuSlNCT1NUQ0NfelZDT3plek5DMmdZUE9nQTBtQlZ3UGkxdkNHdERPUERHbU54cWtVRzdnb2JiR25qQjZYSlB6STh5cEZfTXV1MDEwZWNZNExCR25FNk9KaDVkaTdxSnhNQUJYdkxPWkxtUUNhOHNtdmJrdjVLWFBpdEtyZTMtM1c0Zm5hVEVoMENfdXdqdUFIMVNXRk9xWFBmNzltMTBqNG1KS0pJZFlvd3RDRnE0VHBHTC0xWFh2aGZlaEJzZTBid2NYM3gyS3oyQ3RhQjduUjAwWUVtLVpnS09QOU1UcnUxdHUwTklNMFN0SjVlQ202eE1RcktpT2RYQkl6RE95bWFRd3hjNUdkRmNqT0F3cHczcE5qclROZHM3cklrTDV4RWZoRWFNam0xNzlFMFA3S1R2WUpxVHNsMi1UNm40eXVmWXpwZFdSRUdKekgtM2FWUEIwUU1YU3UyZU1FclZzbHFidDJWdE1IZWl0UEE?oc=5",
           "date": "Fri, 18 Dec 2026 14:09:47 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تخاطب المديريات لعقد اجتماع بشأن مواد البكالوريا المصرية.. تفاصيل",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxOWUtueWJiMFF6b1g3YW1ubUQ0WHNJNGx0bzN6SmpvRjFLQlE0aDNrcFBfSWNqNjFsQVVCSl9qYm83TWJkVXlacmh2NEZhN0cwVEJHZGFrMFFTOGNQVzMtNG5DVzM0UldrV2kxQmcwMlR2S0xvMk1ad1dvODRTN2ZWTmtUUGtIazBiSjBzanVkWHBBZEdTQjkxUE9kQ2lQSUlyTndDaDU3TGxLS29FREhFemw2aVdqNXBCbTluMTlMSzljNzJYdW0tVWxESXg4Q2s4WGtFclEzaU5salVsdkxMTUdLVnBQeGQ5XzFUVXpkM2kzVmJSUGlrMTdXeHFYdkxKSm5obE1faUtyVlBLNzBBblp2clZ1Y2U2bkc3Wk1Pd3ZUVHJuLWotUkNzUDVmNUJENG16cXhLOVBuYkVsYms4aTZPVy1lOVp3WmRpNjBqMEl0aHlraDc3VkpIc3d4Y3ZVV2NZbzkwbGt5SHFQWE5qQ0ZYdTI0TTR2WDhyTzE2ZDllbmItRFE0NFlhSFpVQkRUX1NPRXM1djh0RjFtTXBwNUMyYlZURWtQX0MtZE1qRlhwWGFBdHNvOTZJcmJ6d2lOeWNnWWtBSF9WQVhsN0ZDdnhLOXQwMXhlbkFDanlpbnNiS2xPNFkwN1ViNTN0c2pHQjl6Q3JBaGJ3Um5ZcVdRV3B6WVdwcGpXdVo5eUstZG9nQmozT1dGcGJFMnI3OXZrU0ROZFNwRTc2S2xEU0VIYVB4TUJUWGVsMHU5U3V6aF84X19acVFTV3o4OVVXeTZvTnhiZ1VoVjE5Ml8tWUQyRFJHNG0tTzFtem9YZU1PQ2tZOW9ocGR2UlFBZ2hldk1sQzJLSmhB0gGLBUFVX3lxTE1VdC1vS0gweWVwQXRSaFpQVDNpcFhCbW1lNDJpb21tcWZzQXU0Z0ZWbVlIaEtXUTNvcm9TeHRpdmpaeGljUC1jNHo5a2Q4ajhGb005LVZzUjY3N3JRajlXa3FvRlVFWldnSmtCRmtYWmExLXFGU1ZISTJFWjlLLWlkcFZKWlcwVUt4VHJTRVBhVFVIbFRrcGpXYnVUNjFzQjFjZWU0Ql9MbXpVUlYwS19ZX2loekdHN0Z3aWlLMEFvTU1nTjBPZ0VESDhnbEM0bWhjNjZZRXJSQ0h0UUpQZjVJb1VxRDRnMGZBcHFGLV9RMDJWNGRqTFFCelFIMVZvXzl1YnpzVDl2OExPMlFnX19NVGxCSzBYajBqaUVzd2hNRURZVjBNOVhSV25zYUNsSm5TWlU1TGx0S1hVWHJFQk90Qk9vUGt5YzRLaVZUNFg4eUFGRlZyel9tMVRma2gxMkZoV3AyeVNqR0w4SGQ1WDlFU3ZUcVEtQlQ4QUVpdXkxSmx4Q0VFeVNmSV84VTZkOExlckJydy1sWnhjV1cwU2FCM05LQXVFZlRBN2p5VHFIc0ZaZTU2QkNlbHNaY2tSMl9HUzBxWVJLMk9VTmdPS256QXVFLU1GYVZRbHpCVDY2T0k5MDdudTFjUjdDYjUwTzk2Mm9KZTBiMjYtV1FHb1JqVEpDOV9OeC1tdnZMV29qeFRpaEh4SWctX1NoREZCRTNfbXdaOHVPdTFCRnItQ25ib2NaZ1gwaHFLeUFaakVxT0pHZ0JrSWt1NlBVeHozcmR4OERiRHctdFZXcWNwRXcweG1pbDh6UUFwUlpxbFI4c3k0NXN3ME10eDhFdnpTUGdacGJPZnJ3V0hicw?oc=5",
+          "date": "Fri, 18 Dec 2026 13:28:17 GMT",
           "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "14:04",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
         {
-          "title": "متى تتوقف دماء الأسفلت؟.. \"العقارية\" تحاور مساعد وزير الداخلية الأسبق حول مأساة المنوفية",
-          "src": "الجريدة العقارية",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNYThJTV9qUDhWcVdGT2pBOC1aVWJlX2JuNlV2eWVtUjBpa2Itd1RoX2ltU1VUNUZhcDVidmY0SDVGMzduTk1vekp3VmlYNWsxT3MyZmpQZmRJaDlDU1F5OU1GT1FrRlctanFTSmdhVk1uMW02cnN3STNJdzk1aUVfZmVDRGlDTWhBNDVVMzRxOXhRVkRLYkJnTDhKTE1zTkxRZnlSRlgtYjFIdEJPVjZaWWVmczBTMlNPYkpNa2UwREhRcHcwSUdhNzhOaWZKRDhiNWZ3alFmaE93V1U1d20yOHVBMVg4ZUtpMV9QN1o0SWYwMkFvbE1BUDNmWThkSmQ3Sk9NbTRJOGlBRFdTdmRyOHlvMUI3cW96MnRCMWVXY01INkRmc0RILXc5UGpOYjRFYWVMQlpJTDRwRy1BLXBwb3hQQTlQaTJwTlBkdjdwN0tOcEdvSFNnQWxnRUdqR1cyNlA1U01BYUtxeEUxckFBY3djUXB6RWZ2R21Sa2NQVnRtd00?oc=5",
-          "date": "Sat, 19 Dec 2026 11:58:24 GMT"
+          "title": "تحرير 104 محاضر تموينية وضبط طن دقيق مدعم بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VU1iVm16Tnk5NnoxSE50SW50MFk4RGFhMG1XclRqMnpMVDRSazczSU5iSXFtdXlaaTd5OWkzZEhtUEM0cjB0UTQ5UTZFeFZTbTRwLVM1Y094MGVEZ1Vr?oc=5",
+          "date": "Sat, 19 Dec 2026 12:38:00 GMT"
         },
         {
-          "title": "جامعة المنوفية تبدأ احتفالات اليوبيل الذهبي",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPVzVhak1XSEdqQUJzLWpSemljZXphcGxwU1FidWI3UFRRcEd0NVFZMG4xRkQySEw3cWkxYlFKQXUtUXlpY1Y5WUZmQlBVYkdULVgzdDZwZEl4ZEV1R1NrV3RpSng0Y0RxRks1Rmx6bkFzMEdXTGJ0ZEpNcnNadG04eVlvQ0EwM1RwTFFqRXVkeDNHeWxia3hKaHc2R0hXNF9abGtCa09lbnZ2RUdtQVdBQWhtOGJyOVZubzNWUkFFV2xnOHo4VmxwUnVvT3JMbkNhNFZIaHFsc1hlMEhtTy1oZGgzLVhqNkV0c2pwT1BGS0RTaXFmSi05bUtuelR4cnVqRWRVbmtyMUNiSnpVc1dvUG9rT3V1a0pSOHpkdF90NndYbFNVY2kyV1Q5Q2t3UTlLdDI5RzZMdUdsU0ZIYWVoR3pQWnRPN3gxdTdmd0hkZk0wN1lHYW9IbjhNbE5BOUt1bDNDZmlzdzVocGc1Snc0RVJmZWdZRVZBRzFDV3ZR?oc=5",
-          "date": "Sat, 19 Dec 2026 11:51:54 GMT"
+          "title": "ضبط سائق ميكروباص صدم طفلة في المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ac19VT3hBZk1sOWo3R2stWHJRTlJxWmpxVDJPLUxzb0RNM2RVRFBQQnNxQWFLMTcxcE52NTNsTlAxVEF1MWRR?oc=5",
+          "date": "Sat, 19 Dec 2026 12:37:00 GMT"
         },
         {
-          "title": "ضبط طن دقيق مدعم محظور تداوله بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWdxTmNYbzZDQjhEMHZ1X3pSVTNaUG8tanJpR0IyOXBHeUdLczB5RDZjeHlUNmVSNDVCb3AwSzZhZjlvSHFRdXNFYzZkN0NPNG12NW5UMVhKSE5iN1ptMDhIVkNSYWpwckIwNjd6a0pSajhJY1FiTnZmYlZWTHJSVmM2dDhZRlVCcEdLQ2E5V3dweU04S2Fna2tlUmpBeFRwUnNlYWZNWjdxS1M5d1JBaWE2cFRQc3A3WmlYZ1dfelRIRXRnR2ZZTjBpeHhBYXZJM1lOM2JsTHk2V1lNMmdjbU9UVk5UdHpaNnJCVUxMamJ2Z3g3UWNQMElrbW5sRFZCU1Rma2owNkV0c0RRUEhYUUl3RjZkc0NjQnBWdjFWdWNwamgtRjE3WmxRMWNZTDRXX2Vnd3l0aW9lOHkwZ2FYMDB4RQ?oc=5",
-          "date": "Sat, 19 Dec 2026 11:23:25 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم السبت 19 -12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxORzktRWFpbERkRXU2cGdPLTJKbWl0Q0QtbWhlZUxKcGFWQW5hWll5VC1yZXM3U2N2eG1sdTkxal9JMWlVMGNweDQwbm1xZkpUQjNMOWk1M1lfYy1rb0hHaTRhYkZWdGdtTm1STDNCMk10TENPX3VCYXlnMXBCeElfWUsyZ3VndDVteFRVWmR3dl9CRkR5MVhPZURfekp6Q3BaWm45WlJDbERkOGJXM3gwNm13eDY2djhkZ0hJVmR5VVI2YUtUWjM2RTQxNmJYWEJGaTN0OGpweHA3ei1BZTFtUDV6cTBTVjRfMXNuMldhd1FONnBZZjJJbVl0NlJvREJxaS1ZWkZqUWZrcEdFanVyQXdJOVRxRmZkQUhYdW80STMxTVNYTFYyY0ZCb3ZBbW5WWld0aFVISG5BcUZFU2FZaGkzV1hyd2FfZEZvSUVQLUVzTTlTejNVLUJyWDZyUGszZTVGT2IxVFB2T3FQT09wVDRtVW5OMHVuRnhZcjJtOThiZ25GWVVBdDZRZ2NEa3ZyZW5oX0o5X2lzZ3lJUmhvdGVR0gGcA0FVX3lxTE1nd0pTTldZWHgxVEFTNGJkV2pRczI4OEN6WmFhYVBTVkM1Nzd4RHBXOUtkM3REZUlTQnk3YWUxXzZlYmNqckF6YzBUbzJrSlI2RnI3V2lpV18xQi1QLWxXZ2ZQRnc5WW9ydUc2cHJ5MnBJbkg2cWhabTJyMnA5Z2tBYkRGbVJ2NFVOMzRQY185eXZwWGl5TmN2YXZHVXpYNnZnRlpJVWJGY2NiODh4alo2QmJaLW9KMk5ocWs5aXpzTGJlTkhabU9LZWdtY3hReUU0WmxEMkdzSkEyQ05WbFVOckoxM2gyMzBoSWZZMTRHTEZBMTJhOWJfbWh4bnZuTjU1MjMwQ05iQ1NiRVJVMDJxaUJPVmZsbHkxTXN4THFkRUVwN281YVNGS3dFYkdzbTVVSlJnX1IycW1oOTdDemNQcllyRE1ia3VjRWdqSXZUaUNvYWtSLW5Jc3hiekNpbk9MRVJsUGlWdmZjbGtPaHItdXFxZElQUm9ZQXNYT2U1d1oxalM5eXFuZ1dvanllYWpja2Y2LWF2TkQ3OFY?oc=5",
-          "date": "Sat, 19 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "\"تموين المنوفية\": ضبط ما يقرب من طن دقيق بلدي مدعم بمنوف قبل بيعه بالسوق السوداء",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CSU8xM1dZZERZSldnaUNnQWhUM0lBTUU2R0Y4YmdpTVpTY3N5bWM2MEJsY0s1UmhHUElrT0ZUYTZDWkM1NjJOY1NrcVBxMGFWakE?oc=5",
-          "date": "Sat, 19 Dec 2026 10:59:28 GMT"
-        },
-        {
-          "title": "​ضربة استباقية في منوف.. إحباط بيع طن دقيق مدعم بالسوق السوداء وتحرير 104 محاضر بالمنوفية",
+          "title": "كشف ملابسات تداول فيديو بقيام قائد سيارة ميكروباص بالاصطدام بطفلة في المنوفية",
           "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80MHU2N25NMWV2LVNmZnFvRm1yTHNqempsZVh3NTRWOXhBVDRyRFYzOWF4Y0c4ck01WWVuaG04QXpVdVk0RXRPSFoweDVPUQ?oc=5",
-          "date": "Sat, 19 Dec 2026 10:52:34 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBVGtOQ1BMdTFpblBCWlJtd2hicjc0OEFIME1uOGVVVXBYQTkxRHlYd25FNS0xcEd3eHc2dW1YbGVscWtQUVF0S09RdXpCdw?oc=5",
+          "date": "Sat, 19 Dec 2026 12:35:17 GMT"
+        },
+        {
+          "title": "ضبط سائق ميكروباص بتهمة الاصطدام بطفلة وإصابتها في المنوفية",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3FtX2x2RGtCd0ZmNEJWTWNPbng4ZERPT0ZQaU1mR2tjZ3l4Zk1RTDI5aFBMaU92VEVMZFA3dmVpeWNJN1ZYcFlzUTNZSVVQd1RCZVJjeVpzaVpMR3U3TFIyYmdSTFp5Vk9pQTVPamU0b25WRTBaTlk2N3hPamItdTBGemtKZXpvR2pPMmVfMFp1YXFPR0J1MlREc1RIN1hESUdOTFN6TQ?oc=5",
+          "date": "Sat, 19 Dec 2026 12:32:25 GMT"
+        },
+        {
+          "title": "بحضور محافظ المنوفية.. انطلاق احتفالات الجامعة باليوبيل الذهبي لإنشائها",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1jRldVNjRlSThJZHdGYnVXTUJPVkVFZms1V3JQVDI1MWJSdWdfampWOWgyNTNwMTR5WjNubUpjSkZiZ1cxUmc?oc=5",
+          "date": "Sat, 19 Dec 2026 12:29:39 GMT"
+        },
+        {
+          "title": "ضبط سائق ميكروباص صدم طفلة وأصابها بكدمات في سرس الليان",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNZTRIWVlkcXpLejYwVmpFOUdtZjFlUUtadm1Va1E0NWFvQmJHRUg3dkIzTkY1eVlvZmpKTWkwOHRpWnlxcjJsSjFGak9EdUN5MXhQMG9rVXVTeThIWkhNYnR0SEIxbnF4ZEE3aFR0NkVtUGJMOXB4TTV6eGR5SnpjSjJ1NVp4b3NmbHVFZHlqaGV2NU1RV3paM3BPRVdsMndPcDhDNlJ0RmJZc2J1eEFoMnRnazdVM01hNDVhQjBZWldvSzZwUWEtQ2VnT1UwNGRXMXN2UTZENi15SHpOYnRuM3drNGJqUUREbjdpcGQxUjZCN053S1ZQejRBYVF0SWhfQzVtaEoxTE5NX3dyZkhDRWVmZ3lKaTBfTHEyOVN0emNGV24yalZPbEJ0LXVIenhOWGp6UXk3TmJVYXhqVWtZdENLeHhLQUV1d2ZDTlR6MWxfS28wOGotWGRDMDN6bE5fMFhvSm9sbXlEVUlBQ0Z5dGtHTEY1bUNGV0lob0lVWllyNEZpRFBQakRWQWpsTkc0aWR1elBvNktUNjF4MUd0QmFJOFZtTmNuWjR1SGxrT2FwY0Y4M0VWQzZPcnoyNEI5YlItbzg0MjQzTmI1bXVGN3U0Tmx2MjcwQ2c3UHRXV0REdFRNVkdFdFJaYmZHR0dVMVHSAfcDQVVfeXFMT2lCNnMzQVpXYkpwUkxyV2JEYkdNR2JvRDFQU2pwSThzRHQzM0dacHJTcGhqZWtMTWM0ZUJnRkNxNGV2TDdxNnNheDk4QjVha1F5LTFwd1M0M3VzU0FTbVA4eHlabGIyVVlpQktKby1JRzhyY3J4UGVMZW5OYS14VnVUQzRBai1xNWxubDR2QVBuX2ltVnNmSTFGeDk0TFN0SlZjRUVfa0xjME1oSlgwX24xVFNoUi1URmQ0WEVQU1JrcnRqNUFGUFktNXNSeXFTaDFUWkV1M2xkcUFMTkI1elFoeTgtcG9hQVptazByejBkbXVGRk9tel9BY1NiNzh0ZFZXMHVOV1R0dXJRZWppTlYyaWNWX1JlR3hnb0RBNmFYOFRGZDl4ajlRVGtwaHB2dVdZVTVfSUlNejdWZHhrYlBreU82OVlUUFBkNzcxU0xySjV3NTBERnRZN3ZnN2ViRUhhazVJNmdGbnJFX3llYU1QUksxaWttWk1NRDViUWs3RXZXemlwQjd1LTJ2OHVDeXFxVUFIUlcyOHc3NDljWWVydF9xcU1yTTdRZVh3a01Cb2pBYVZLY0R2UktxcFJZd1NCblI3dEJYMHJZQ2t1RmdSSnJhWmtzQ1p4bGdKOGNIRVV0M09aTzk2cDh3eEIzZGVHVk16WHM?oc=5",
+          "date": "Sat, 19 Dec 2026 12:19:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "1:30 م",
+      "updated": "2:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6629.0,
-          "bid": 6606.0
+          "ask": 6623.0,
+          "bid": 6600.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5800.0,
-          "bid": 5780.0
+          "ask": 5795.0,
+          "bid": 5775.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4971.0,
-          "bid": 4954.0
+          "ask": 4967.0,
+          "bid": 4950.0
         }
       ]
     },
