@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:06:05+02:00",
+  "generatedAt": "2026-12-19T13:27:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "13:00",
+      "updated": "13:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "13:06",
+      "updated": "13:27",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "13:06",
+      "updated": "13:27",
       "source": "Google News",
       "items": [
         {
@@ -176,14 +176,26 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "13:06",
+      "updated": "13:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط طن دقيق مدعم محظور تداوله بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWdxTmNYbzZDQjhEMHZ1X3pSVTNaUG8tanJpR0IyOXBHeUdLczB5RDZjeHlUNmVSNDVCb3AwSzZhZjlvSHFRdXNFYzZkN0NPNG12NW5UMVhKSE5iN1ptMDhIVkNSYWpwckIwNjd6a0pSajhJY1FiTnZmYlZWTHJSVmM2dDhZRlVCcEdLQ2E5V3dweU04S2Fna2tlUmpBeFRwUnNlYWZNWjdxS1M5d1JBaWE2cFRQc3A3WmlYZ1dfelRIRXRnR2ZZTjBpeHhBYXZJM1lOM2JsTHk2V1lNMmdjbU9UVk5UdHpaNnJCVUxMamJ2Z3g3UWNQMElrbW5sRFZCU1Rma2owNkV0c0RRUEhYUUl3RjZkc0NjQnBWdjFWdWNwamgtRjE3WmxRMWNZTDRXX2Vnd3l0aW9lOHkwZ2FYMDB4RQ?oc=5",
+          "date": "Sat, 19 Dec 2026 11:23:25 GMT"
+        },
         {
           "title": "أسعار الفراخ البيضاء اليوم السبت 19 -12-2026 في المنوفية",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxORzktRWFpbERkRXU2cGdPLTJKbWl0Q0QtbWhlZUxKcGFWQW5hWll5VC1yZXM3U2N2eG1sdTkxal9JMWlVMGNweDQwbm1xZkpUQjNMOWk1M1lfYy1rb0hHaTRhYkZWdGdtTm1STDNCMk10TENPX3VCYXlnMXBCeElfWUsyZ3VndDVteFRVWmR3dl9CRkR5MVhPZURfekp6Q3BaWm45WlJDbERkOGJXM3gwNm13eDY2djhkZ0hJVmR5VVI2YUtUWjM2RTQxNmJYWEJGaTN0OGpweHA3ei1BZTFtUDV6cTBTVjRfMXNuMldhd1FONnBZZjJJbVl0NlJvREJxaS1ZWkZqUWZrcEdFanVyQXdJOVRxRmZkQUhYdW80STMxTVNYTFYyY0ZCb3ZBbW5WWld0aFVISG5BcUZFU2FZaGkzV1hyd2FfZEZvSUVQLUVzTTlTejNVLUJyWDZyUGszZTVGT2IxVFB2T3FQT09wVDRtVW5OMHVuRnhZcjJtOThiZ25GWVVBdDZRZ2NEa3ZyZW5oX0o5X2lzZ3lJUmhvdGVR0gGcA0FVX3lxTE1nd0pTTldZWHgxVEFTNGJkV2pRczI4OEN6WmFhYVBTVkM1Nzd4RHBXOUtkM3REZUlTQnk3YWUxXzZlYmNqckF6YzBUbzJrSlI2RnI3V2lpV18xQi1QLWxXZ2ZQRnc5WW9ydUc2cHJ5MnBJbkg2cWhabTJyMnA5Z2tBYkRGbVJ2NFVOMzRQY185eXZwWGl5TmN2YXZHVXpYNnZnRlpJVWJGY2NiODh4alo2QmJaLW9KMk5ocWs5aXpzTGJlTkhabU9LZWdtY3hReUU0WmxEMkdzSkEyQ05WbFVOckoxM2gyMzBoSWZZMTRHTEZBMTJhOWJfbWh4bnZuTjU1MjMwQ05iQ1NiRVJVMDJxaUJPVmZsbHkxTXN4THFkRUVwN281YVNGS3dFYkdzbTVVSlJnX1IycW1oOTdDemNQcllyRE1ia3VjRWdqSXZUaUNvYWtSLW5Jc3hiekNpbk9MRVJsUGlWdmZjbGtPaHItdXFxZElQUm9ZQXNYT2U1d1oxalM5eXFuZ1dvanllYWpja2Y2LWF2TkQ3OFY?oc=5",
           "date": "Sat, 19 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "title": "\"تموين المنوفية\": ضبط ما يقرب من طن دقيق بلدي مدعم بمنوف قبل بيعه بالسوق السوداء",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CSU8xM1dZZERZSldnaUNnQWhUM0lBTUU2R0Y4YmdpTVpTY3N5bWM2MEJsY0s1UmhHUElrT0ZUYTZDWkM1NjJOY1NrcVBxMGFWakE?oc=5",
+          "date": "Sat, 19 Dec 2026 10:59:28 GMT"
         },
         {
           "title": "​ضربة استباقية في منوف.. إحباط بيع طن دقيق مدعم بالسوق السوداء وتحرير 104 محاضر بالمنوفية",
@@ -202,24 +214,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOTndfcU9Cc0FjOEdtUklZVERwNGo3UXhVUERJWjZZMFVZYU40V3NHQTFpbUY1RmN1VEpVN1h0S2hZRlR0QU9fVHZoNVpUWjVwNWJHRjJocHBOSkFubUVnaWRFYktZaUlxUDdqemM4Z01VdkZaQnFRZ3dvckVJV1RRT0JHeFRwVG9yTy1hbFRIRkFCRzJzM3BvV0hFXzV2YmxSMjJob29ITW5kc25rSGxBeFJEenNXOUVzYmhBaEdMcmU5NE1lMTRXSjNvUTBOTVpOajhvUnJKclpVUDl2UTV6bkJWR2JTeGowRUZjNUdOZF95dWdrTEh5OHRqVThqZ2N2MTgyU195ZEM1R3lrZWVMQ0o3YktyRldXV09CUk51SHRoaFhUdjJHdk9sU3hOWWxlX1BQNFJIZnphejN5aDRPOVh4WXhCOEdISmR1WGV1dURjMmJMQVZKeHpYa2Z4SHB5RlNBSVZhNXZLbFRvQWpKWFpsdGVaanNtRFZRMDh5cFFwR0ZLLWhUdzBkVnM2SThGekFIQXhGOXNJc1FfLXJhZXlqM05xNmlMWTljSmpteDJBVXV0ZjFF0gGyA0FVX3lxTE0tZnNiaXBlZnRpT3owQ2tHMEtkcHZEeXpiajVKVXliRjlqbzM1QjA2QVdIQmZ5QkhkUHI4bVhGcmktQUJVam9vYWlTOHdUZVJtMXNIdkJReS1yTEh4TlpKRFNBeDlpaDJOeXhvTHR4VUdyZjlITFJUX2ExYkI2bHluWFJjZHBVbkNORDhjTzNGSWhnYWtyMFFuQUZFRHhCbTF1dDFZODF6bUd6akZzMFo5NnVrT3lsdi13TXVvdi1NNEM2eVFtSktVMDY0RmZ6cER6djRiMm15RkpzT0dLR0NHUHF5Q0ZSTzFXY2tsWUZ4TnQ2RkRiVm5JWHFYYjNCVFFXUzN6S1VyQkgwQlUtbG9iV3VqZ0M4TDQ2WXE2SnBoTV9kanJseTI4MnNXRzl4M1ppWEM3bExHbkdQalYyYmVCSkN6eU9vdDkxOVc2RkZBbWJiem1tSklLeGlLMDd2dk5NdkxNNXRqVWpMNW85YW1NVGJoMGxZcUN1aE9NREN0U0I1dEcyaXVwMzdjOUMwU0JiQzBSRUs0aUlpZklDSGc0Rk9aT2FIRF9zU09YUEc1ZUNR?oc=5",
           "date": "Sat, 19 Dec 2026 10:18:00 GMT"
-        },
-        {
-          "title": "تموين المنوفية:ضبط ما يقرب من طن دقيق بلدي مدعم بمنوف قبل بيعه بالسوق السوداء",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPYjlsdUZ3a1ViX2RaMmI3WTktSFhWWnlyQVBzR2VRMmdxbWdqTlAtSjM0RTROVjJORkNfNi1YWmpOT1NzaExzNC1iajJWWWpOdmgyUFBXSXVtaC1SQ2lZeHJDWG5ISWZpZlNYdUQyV0xPbTUxQlZMaGgzTVFTckxjS0I5djdwX2JnQ29IdTdTREt4dzRTNXoxMkcwWlJFZGtHR2hJSkJCTExGbDBNM0ZzRTJSeWg0amgtc2ItbDRuRXlNSlBQT292Z2ZMTEpaRW5oLVNWY0VWcHA5LWZrdXVmdjVIYmF1V0F2VTM5dXBqXzBjYklnOHZMYUpiakJuU2hfbVE0WUNMUHJaS2FoS3gxVXJQTXBzcWVVOUpRSjRXcHJVV0ZnNjBHdEVnLTdQdkpqTThLNkJiT3puMS1lVzNidTZKQ3hJWERaWTdsMElDWHQ3ZE5LN1BqcHNVaXg0V1V0Xzd0bHUxVHpTWWNZS1o1WF92cXhYWlRUdVRkVy1VWGRDei1xU3gxbW5mTW00ODJUeWVCT3d6UDJBeHJuVmxGemo4UXZuUkRZR09vTk14bTR1ZmJ3WHo2VkNkZmh2cWUtcUhEVjFBZnlIU25jZmlfZUUzV3JmcUhCYXQ5Vnl5eXF2N3ZoZGVYYl96YWRJdXFTZG9zRkM0Q2dobW5vNm1TcVk4UDZvZkhqR1IwMkRUVnota255dlZmZ2E5QW9JY3p1bGpJZFVLLUx0NW5LRVVmRGZwb1lZYTFOMWoycjZ4bWhnWFVNcmlHMGRNUEJHZWt2NlpSa3Nla1I0LUVCSFJPeDNELTlHdGNsSFBr?oc=5",
-          "date": "Sat, 19 Dec 2026 10:18:00 GMT"
-        },
-        {
-          "title": "مستشفيات جامعة المنوفية تكشف تفاصيل الحالة الصحية للطفل محمد إسماعيل",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRODJJZDV6ZUJqaUZrdVdWdk9HVlo3ek5HcjI3Q2FxVzRFdjJlZmxDa1pnQWpmcWJPSzFleWM1TzFHLTlOdDhKNDdrZFQyaUtjeVpOa3dR?oc=5",
-          "date": "Sat, 19 Dec 2026 10:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "12:45 م",
+      "updated": "1:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
