@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:43:09+02:00",
+  "generatedAt": "2026-12-19T09:03:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "08:30",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "13° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "08:43",
+      "updated": "09:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "08:43",
+      "updated": "09:03",
       "source": "Google News",
       "items": [
         {
@@ -177,14 +177,14 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "08:43",
+      "updated": "09:03",
       "source": "Google News",
       "items": [
         {
           "title": "لم يتحمل فراقها.. جيران مسن توفى بعد زوجته بأيام في المنوفية: مراته ماتت ودفناها الأسبوع اللي فات",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VeFBEaFdzUTZZXzJzdG1TU1E4ZlV2bG9kdTNDV1JrZGJWOUlkaVNpSVl0V1pmVW9ZZFduUFFpRzJZQng3OVE?oc=5",
-          "date": "Sat, 19 Dec 2026 00:58:23 GMT"
+          "date": "Sat, 19 Dec 2026 00:59:32 GMT"
         },
         {
           "title": "\"راحوا في حادث آليم على الإقليمي\".. مصرع شابين من كفر الغنامية بالمنوفية",
@@ -220,9 +220,14 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "8:00 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
+        {
+          "k": "عيار ٢٤",
+          "ask": 6629.0,
+          "bid": 6606.0
+        },
         {
           "k": "عيار ٢١",
           "ask": 5800.0,
