@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:07:21+02:00",
+  "generatedAt": "2026-12-19T18:30:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي تقريبًا"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,15 +83,21 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 7° · غايم"
+          "value": "21° / 7° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "18:07",
+      "updated": "18:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "قرار حصر التعامل بالليرة السورية.. كيف استقبله المواطنون والتجار؟",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOQy1oRU1ULUFVNVI3YzhNZEcxd3c3MGpZaDhfMVZKUnlpRVRVZG9HU3ZVcjRVMzZwZEc1OFVRbmxlbXNzVkVtYldPRGkzNTQtRWxJTUdTZlFPNVo5NzU2eGl6bHBJYzZSZUpJM0piOEVmOGJfUnc4UmpxXzRQWXpoRlNsZFI2WmpVeW9zU0JBYWRTZmtMTXptX0ViVUZrVXp6MElGMnZNSGpqcm4xWDRfZFRLLTZsMGhXZVh4MWcxVUlmTkZHLV96anFZS1BJdGg0TXkwdTZMSGpzdUxraFFnQWdFcUhwTHVWYmdFR0x0VklXX1ExUkpQSWRDazRmOU1zWkl5RXVNWGdZTUFjbzhiRWV5VlYyNkxRM3kyUF90dkx0SmtrbTRpdUlhc2VZaTlBSkdvNi15VF9aQUE0WFZ1bEk1QlQ5TFI1M1lJVnRwbTJvbGN1LW1PZzZ2Q3ExOFJGbkFYRWgtSGlRTy00dU9UQzN6R2hoV2NyVmdWTGFaTEM4djJxTzljSW9DaFUwelNVdl9DeVByWDlMY1VjanRDb2Myd2ZMUzRpWXNNT2pCWHVPTDNxQnhHYU1sTEZ4dTA0UmNLUmhUaHhUNE9MTmt1SWRDaUlaa2lmelE4b2VmcXowTThiQTNpNndfZ0FKUFA4QW9La3FRQnZlUm_SAYAEQVVfeXFMUFFaQURQU1d2cnVobmtGTU1QcXNvSzZnNnE3UEdhZ1lBa0J1Vzc4UjNmcWRfbjlnWWRWd2lxQVZJbWpKVHlmc0Q2OUp3S1ItLXlIaUVRRGtTYVVjOThSckFPSmZJMXVNOU9pWlRROGs5cXg2Q1cxZDFXc3ZvSFhzSXF0bC1pMk5xMThHLXhvNmktSVhIWkZzMFNidjQwMFVLLUdwMTdQUUNnQ2FLcUl5b21rX1hTdnU1VGNoZWs5eGIwaFphMUFzZWdNaTVYNVZGQmltemk1Ukd0UXV5TzRRbUZRb0JndWtiMnVBSHppS3VTR0d2ZU1KLWZkSXFmRjdKVUVCS3JTY1Z2UGRld2dHbEdta0lhbE55NlVYd3QtR1RFNWtUWWhSNE9PSDhtbVM3WnJkTkhNN3pzQTR6dlBDT0hkLUJXc0dPcGVSVkl3UXczVmpnWTVYVU9ERVRabm5DT2U5eVBnandOX0l5eHRRUFBGQWY0RlRHdFA5VnFNQ08tdkktQnJtTVNfRGZQcEdEc3VlV1hoNzctOTJ5VmdvRV9XSE5WQ2tuVFctZWliUDQ4d2JUbkl4R3c5b0ROLWZZNHA2a0t2TFQxWFZzb2Jqdkx4UHFiSW1kODdENVdydGdwMzZSQTVJZ1FTaU01RFJReVN6dDU1aVkwaWttLUl1eTM?oc=5",
+          "date": "Sat, 19 Dec 2026 16:21:18 GMT"
+        },
         {
           "title": "5 سنوات وغرامة 3 ملايين جنيه والإغلاق.. عقوبات رادعة لمواجهة حجب السلع الاستراتيجية",
           "src": "الأخبار المسائى",
@@ -121,18 +127,12 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRW1oT2ttWUxOMUdHclZpWklsSTVUaG9RQlFoZWl5NU93TjV0WHRqT1loN2tpclJLTE1ERVpCdmFhSVRLcEkxU19JZTRUUnJ3TUtWTHBNRmkxTjEzTDctOUN6NXY2Vl9wRUNWR29fanNzLTAtYnZpVGhhU1FOUE1BQ0ZCU3V6WEhZYXI4eUFfaW84MW1lWk5KT1VGcjVFdHFmd1dGNVIxQy1OWXZXSkpYSEJuS0NrcElBbmlXWHZ2NGFEOVZXV21zUTFPNlRqU1l0YVVHREMwd0ktWkVuSzE5SFhQWnlfX25JUmpZVGdLSHVjY2dSZWltTld4VGpUSEYxbk5JajdoUmRQWnF3RWZETWpCXzBnRDR0Umc1RVdEX1A0SE52azRkVWVqckZKM3prNTZGSnQ4SVhvRXNEaUZiZGZpaEZzUmVMVFcxdUU0REVTNkpxVjk3U1hxMXo4WkwwLV9SNF9KS3h1Sk85eGZfTXR4cEJxSjVyM2xuRnNjZ0Z2LXpPaTdUZmlnY1JIWU9rRE5ZWnU3bTNPUTVQVWZYNG1xSGYzWTFVSnFWVXFoR21MTzlrOGRZWg?oc=5",
           "date": "Fri, 18 Dec 2026 20:14:47 GMT"
-        },
-        {
-          "title": "ضبط أكثر من 10 أطنان دقيق في حملات تموينية على المخابز خلال 24 ساعة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
-          "date": "Fri, 18 Dec 2026 11:29:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "18:07",
+      "updated": "18:30",
       "source": "Google News",
       "items": [
         {
@@ -176,50 +176,50 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "18:07",
+      "updated": "18:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس الوزراء في المنوفية غدًا.. جولة ميدانية لافتتاح وتفقد عدد من المشروعات المهمة",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQRGRONVJXNVVUUE5rY1BVc19LZEQ4eXJLU0p0U2FkbDcxa0tIbUUtQlNZcHVqNmhwVUwzWVdNZ05VRmoyd0owblpEc2xtMEhrcF9mZ1pJT2pZOXhZU3hxcHJUZExlZEFYTV9mUExSRS1EMXpHLU5laDRKZnpKQkItMFYtd1pYYXdWSVQwZmZycGdrcm1HN0FqUS11a0NHaXY5LTZHV3VxaFdEbUZ4aVFLZXlTV3FGanhSYlphcTZPWDF6SGp3bzRrRkhONGhoZ0NOZlFJeWJYaTFseTF1QllIMDBGbjJFMjRkZERwVURqcnVmYUNtaUd4cmdLZnBGd0t6VFFHSV8yZ2Nya3VqUjh3cURCSnhNTlFXblh1UW9KT3pVR0JJQzNsR1A2RFFJWFoyZC10a2hsTWk5VURVY2p2dnBITHBaU2FtVTV1Qk41T19vSHpHZHBZYUwyX253NU50aDNzbEZvZUxaRU9PLVBFU3NuU1hJQktfM3VKYnZBdVBDT2h3OHVMeEU2OWVGcVJNd21mQmJNazlDNGMyd3VWVVVDOHM4ZzRxc1h0OXV0djJxdnB5T3o2a090R2R4OXYwaDJWM3lKR2M5RFVQQ0lzQ2ZuR0tkYmlGc3JDdkxzUGtXUGRKZVNzTjh1VEtVWFVKdHdEZU53MDE0Y3JtZGxOb0xncFlTNFZGSjZuVXNOQTJfUXFrWlJHcGVZbmtWRlI5M0xEU191QzBSeFBwNFIwOWZnbUdqaW1VTGVOLWQzZHNXU201aTUwckRYZFBhWUpSemZrdTNqZFZESlNOWFRibXVJeGJCZ3RwX2FoQlg2TS0yZUxHX0k0V3J5cHFPQU9nWG1GeVR3?oc=5",
+          "date": "Sat, 19 Dec 2026 16:26:38 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يفتتح عددا من المشروعات بمحافظة المنوفية غدا",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TWxIRHQ2ZjYwRE1aNGtHcTJ2RlNLOXo5NnZOaWZibGxSLXBzVXhnSTgwY3pPNHFTQXFab1JmVzFiR095c1RLdDd4a0NPMVdLaWNza29TelRKdEtl?oc=5",
+          "date": "Sat, 19 Dec 2026 16:22:04 GMT"
+        },
+        {
+          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء في السادات بالمنوفية بعد تداول مقطع فيديو",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNEl4WTBRM2dYVUpKbnpSVFZkdlBaT0k0NWEtWmljb1plc3dYM2syVVdMcGFwRmpkU1g3Rm93TG41SElCdjBBSVpnNE5FakY2eXc2aENEVnI3RGUz?oc=5",
+          "date": "Sat, 19 Dec 2026 16:19:26 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يتفقد غدا عدد من المشروعات بمحافظة المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZHV1M2d1V1M0bmE3SEEtNmd3b2FqZ3lPYzNRamNtN3NoNDYwRGxBMnhEemdqcmRUWXB1YUNWSDFucUZORmpKUkl6UFd1a3FFeFJDU3pqSWZLRFA3OENhLWpSaV9NOVJNd05RNGVVd1FtMUtIcmVqLVluNTJHcUd4SWNWYnNhelFaRFdSWERIdnFzWG5PalNBVXNjWkxUSlQzVmlXeWpGdWtpNFVpTlFhekFSMDZqMXc1cUd4RkNxc1lxQ2t5bXEtdzRXZFVpZkNBWV9qbkh5M216a3RCNGIyUXRTWHp4RTVid19ORHlMQjlpVm4tMmRzelJZZldSa2hPbUk1cF9YcHV0c3ZEdFozNnJuYmtIRFRuRkZJOFpzQVFHSnE0RGMwNE9FNzZzRWpVR3ZUbmtNM3pzeVhtSGtyZ3YxbDVlZy1nQUM2UWJCMkRMeHFoR050bmg1M0VHMlcxRU9vbnZ2V0NDbUkySi1ES0F6MGpwYlJTVWFHSEZvX09kWDA1OWRPRWwwekNUbXpLUGNEbmRQeE5iNkdQSC1xdlljOVBqYzdudjRKajdlVTRkX1p0a2dUcXUtRE5OdWVxWE12OV9XMmZCVFBHS2ktc0QycXBtOTRyMk1KLW1uQkszTmt3UmfSAeADQVVfeXFMUFBuMEtGWERZN0lGVXFLMzBGbXlsTVJ2Sksxb1NaTFlqbVdXUldKV3NjMDYxQVVvWGI3QnZ5R1dyYVBCcFpMdHdRZGVwMV8tMk9zWDV0YzJCd1VMREtDeXFWYk43WFpOR2VYYllaVmZYc2lvNE56blRUYlRDWW1DOVZBRE5NLW9uaVVTSXBfa3JKTmFLbF9XZmc2NzZ2bE9MdENQSlNYZmd2SDlQZkJCZFg1N2ZLQkJkZmZSU1R2ZVRZNnllRGlfMEt2MkN4bVY0d0g5Ykx4dXRnTTg2Mlc4bDBSMENsV2pTTU1Fa092U2djVnBZbzBQRjY4Ynh1TlZPZUlxbTZrdzcxOXBpVVZmeDJ0VHBHMFJnSGRzM1ZxOGZxM3Jma0hjN1kyRUJVaUxEaDMyN3Yxb1RzTVFDY0hYTFhVZU5MWl9SX3MtQjc3T3Y1aVd5TnpfXzFlWW9HYU1sZ3c3Q3RnNFhYYk9OZ0F3aExYYVlkMnlHRDlQeVhIYnpSX1YyZEN5YjJoSmk2eFFhaGdkRFU1b2ItTTJuTms4X0xYbVZORHcxOHAxdkFVU3JSbE04anR6RmlUb1NGU0JGNXNFTUJveU41UzZyTGZUOW03dFc1QTAtdEZHb2J5aXlf?oc=5",
+          "date": "Sat, 19 Dec 2026 16:17:00 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يزور المنوفية غدًا لتفقد وافتتاح عدد من المشروعات المهمة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zOE5SOVJRVlRaMGlUWV93UklNa1ZhMVE5LThFY2d4YUZQaWU4c3AtZDJfcHdOUkZLMkpyQ0VZX1FtdTV0NGc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:14:16 GMT"
+        },
         {
           "title": "المنوفية تودع أحد رموزها.. رحيل الدكتور محمد أبو الفتوح العفيفي أستاذ اللغة العربية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0U1NRMXRiS2dEMC11bEZjU29oU2R6SldjRlRXZzAwNlU0NFlWRGVtTldqOWQxZjA3RGZQMnR1S2ZEYXQ3cnVj?oc=5",
           "date": "Sat, 19 Dec 2026 16:01:00 GMT"
-        },
-        {
-          "title": "10 توجيهات من وكيل وزارة الصحة في جولة مفاجئة على مستشفى الشهداء بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVjM1N0k0cjZOZVlDTDV2VDNXT2Q4LVJTODNablNpcTU2SnFBVENsaE5OcWh6ZXFiS3d5YzBoeF9YRTBCaTZqVkppQ2ZnTFYwNTFBRHlEMVBwbEhZ?oc=5",
-          "date": "Sat, 19 Dec 2026 15:47:03 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالات اليوبيل الذهبي بمجمع الكليات النظرية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfUlVYVF9CTC1LeTRhaEpiUHA3WnJiR1FiYlJJelRrMnl0aGJVV1czN1Z4eDVIZzhvUkdSNHNza1IyQzZnSk5Z?oc=5",
-          "date": "Sat, 19 Dec 2026 15:14:00 GMT"
-        },
-        {
-          "title": "جامعة المنوفية: يوبيلنا الذهبي يجسد مسيرة 50 عامًا من العطاء والإنجاز",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk9PSGp2TXRjODRILU5rZXQtWHN3aHc3RTRxNml3dEdLTzBtYUozVk92SVFtMzA2M1gzd0hzdmRFUVhDUFJwaHV1cFdneE5YSVY4NEFZaWV2MG0xU1FUaTV2bUNuUF9fanJ1bDdQQlJRQ2dybUtYeXlJRndHdTFzb3JWb2I3bm1tZ2M3SDJDbUxybDVwS0VSRWJZYkNtM0JOWnU2WFdJTQ?oc=5",
-          "date": "Sat, 19 Dec 2026 14:52:53 GMT"
-        },
-        {
-          "title": "اليوبيل الذهبي.. جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WclVuVXlYU3BGWlpmaU1FbDRtNDc1azJ2TzJFaFJFUmMxd1F4bmR5X3dGVVh0aVlCOXVPTDh5WHJ5Z2MyLU5lQmVYbDRnd2VnOE53SW91Z0xaM2thSnh3?oc=5",
-          "date": "Sat, 19 Dec 2026 14:52:00 GMT"
-        },
-        {
-          "title": "حملات مرورية مكثفة بشوارع شبين الكوم لضبط المخالفين وتحقيق السيولة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KU3hQYnVjeXRMdHZVMUxVU2hmOUxDaXdSLWJaQ0REdUNsOWdBZzg1MTBBMmlfRGc4ZGduLUJIMFotYVNnR0pXbFZiM1NhNWtrU1l3RU9TSTNGQkZf?oc=5",
-          "date": "Sat, 19 Dec 2026 14:41:21 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "5:15 م",
+      "updated": "6:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -234,8 +234,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4963.0,
-          "bid": 4946.0
+          "ask": 4967.0,
+          "bid": 4950.0
         }
       ]
     },
