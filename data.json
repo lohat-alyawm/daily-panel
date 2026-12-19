@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:06:04+02:00",
+  "generatedAt": "2026-12-20T00:26:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -85,11 +85,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "22° / 7° · غايم"
         }
-      ]
+      ],
+      "carried": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "00:06",
+      "updated": "00:26",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +133,16 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "00:06",
+      "updated": "00:26",
       "source": "Google News",
       "items": [
+        {
+          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -165,18 +173,12 @@
           "src": "https://www.elzmannews.com/",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XcTg0VGVpeFcydHBSQWR4ejdIbnQxWTE3VmJPLTdqMTBVRWZ4UzJUSkdtT1JtVHcyanlMdzJKQkZJZVR4VVV1cA?oc=5",
           "date": "Sat, 19 Dec 2026 11:40:01 GMT"
-        },
-        {
-          "title": "الجامعة البريطانية في مصر توقّع بروتوكول تعاون مع حكومة زامبيا لتعزيز فرص التعليم والمنح الدراسية للطلاب الزامبيين",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNa0NSWjhaS2Z5Q2Rwa3VfWTlxMzJ1RTIzMjRTMGZ5MDc3YVd3WnlGcjMwTGhUV3UzUGhxVjdVTnc5ZTVqaHBTYm5HRlBmdWF2R0p0TWFLd2kwQlpZNmZrQ0lTRFNucndfY1pMZVZ1ejNTb28yamNKcnFzbTRBY3Y0SnZBNzQzam1vZXJOWG14SXVqcXlmOFkwMGM1eVRvZEwtMGgyckp2Um5fT1lLT2N3UmQzRlVFLU1aMW9nVzduS0x1aC1Ea2xrbV8yVFBGUU0zY3NYc21wcWhUYlBqc21VR0VlTEFlckhjaHE2ZkpBeWs5ck5rODBTWVhVV2tFUTktZ3ZpS3ZQUDU0ak5NWGtDUS1VZWZ5Zw?oc=5",
-          "date": "Sat, 19 Dec 2026 10:45:31 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "00:06",
+      "updated": "00:26",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +221,7 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "11:30 م",
+      "updated": "12:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
