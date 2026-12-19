@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:44:25+02:00",
+  "generatedAt": "2026-12-19T10:06:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "09:30",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "09:44",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "09:44",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "09:44",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPOXA5NkdPbXpkWllMOE9VMm82SDlkVTYyX2JwR2NNNXhoWFlpTUhLUzRwaXZmMnM1eUh5UTZ1WmpEcXdmRThfTVl4TXN2OVR6UGwyYnVBckN3ajJiYURiQ1doNDNOSGVzeVd1RTNoa1JpLTJxejVkdThYbERudDVROTM2Q0pCN05tVVUtYVVKRWpKTHAxS0RBZjVFemN2ajdoUkZBeDFNMFU0Y3RYQ2wwajBFNzlxWjBtd0tCWW5abmZQWEdETmxhRkVIa25hdWwza2RnenpVOXctbEZTOG9ScTFya3lKRUpuXzJqdVMtMzk3Qm5kTU4xUDl0OVd4VU9fZVBlMi1zcXU0eE1pMzA3cW1oWUpPOXVucEo2d3A2STAybV90VXJWdnJDUzBwNlV5UzFqQURpWnJKYzVOMGdybjluTFNNWWMwNkNPQmVIS2I4ajdmSzZjWFZ0UWV0ZGRNV1JtS2U5bWNmcUVxU3JobFVXRXp3RDE3WWtUQWRTa2dIZGNXa3YyX19pN2FMM0xRT3pLRmZXNHd2ckVGR0tic211SFV3bU84ZjFsblBmYVZoSDRsSHNkZTZlUWZOMzJZTlHSAbwDQVVfeXFMUGNaZGpQQU9nVlBJbXppNWJZUnNOSVc5aWhPcG84MjllQlNhZ0lkcTRfX1kyNzczWFpyWWQyUHNFSkt0ZGh1R1dwWWtROHluRnpNYmFkZFdGaHQ0Zk5Zd0c2enZRZUJZUGU2ZkVwWlhPS20yVGZMSGZzS3lnY3cyc1h3a0ZIdEVKa3VpcTl5RE8xOS1xNGdLdkxhdlVBSG1IcjBtdWxOTE0xVnFlREtlWm5JSnRDRkR3R0xPRWpLYWlrd1hLM202MnVUdzV5UERUSml3c0IzMUZyUlZ4SFBrbjYwTDZlazJRVENjcWlGUzVkdlRROTBjS0Rnci1xMGlDZGw2T0p1LThuRXUxU3Fvd05RQ1U1a0QyWXZSX2tqR2ozeU00TGNaUjhHUklRWEhhWXBXVDFUVGxIc3J2TVJtY3B1YzBPQXFsWXM0RVBnYXVObjNKWVExQlZFTlhIcWlJUjFnemZUeEdxRHRnaVJmX3BEbE84ckY2SFd0MWhxanZkZ1p3anVXRlZPSld1VWlmLS1SaDZVcjQ0bGE1VGpnbGc5aDd6MTBDNUlEYWVNQ1NWY2hwb0tzWVpPTXc4?oc=5",
+          "date": "Sat, 19 Dec 2026 08:03:14 GMT"
+        },
         {
           "title": "مصرع شابين إثر سقوط دراجة نارية على الطريق الإقليمي بالمنوفية",
           "src": "بوابة الشروق",
@@ -209,18 +215,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOZUNhRjFaRkVYY05UcWo5N3lhVkFvak1odHl4UkZqckNfakVVZFAxREVIc3hKMFRrRmZhQWtMRDRFaEV1VkEwd2traVpaeVhPaVA5WURIWmJkVTNVQ3FlTEViTV81dFc5T3Jyby1XZ2N4WnZjZXczMkdKVTE1VnlsNmVlVzdBbm5rSU8wakw3RmdORzEwaG96M2xzdENvMmQ0eVVoRmozYVBZa2ozM2NHaG1HYUZDcmpIV1V3V21vSWdZNGNPU0Jfc1JoNDdwM1B3UjhtTFhLYnhmSGQxU2s1bjRkRWp1aDRPVG5LTGJDZ19YSGw4bmU1V1RuZ3hIeVRMSmFDYVlKOVIzWWlTQTlhMU8xSmlsZkM0XzN6Vmg3VWF6VUVKZ2t3MjFKWFRKQ0psaUJIREo1aXBGRnZlUl9vQW5Wa0h2a1lackdwRHZLMWl3UW4yamc1bkNINGhoQUJGQjdDMFdTQnQzTWUxZzA5bmhsdnk5dVF0c01fMlQ3RVFiTFh4Z1hLQW5VWktWSHhFNnF1RGdtOTNrcWU2TXVLdE1nWjdLUE1SdGRyUGRvU1hCQVAzd0pUUTFEX1JZYjBLSk9rT3V3X0JCNkVkemJSNTd2SHZHTlFLb0ltSUtLRWNPbHhUWmotTWV0Z1RCX0lGS2JiWVRB0gH7A0FVX3lxTE80MFV1SkNWejZ6MUd3WHZGdzdWdlFVUjF0dE5nbHhHR1NnQmk5YXUtZTlRbTZjN29FZ1J4ZmtuUWVsR29lYWloUEplNzdsLUtCVTdLOGNxd1V4ZWZGOUJjSVRnUlhvbXVjTlNjbmxfNmVES0g3UktwYk8wd1B2dFp5dWJjUGRhUlJkWkZ5bnB6NloteXVqWUQ5QlBJbnpSWGI5SEkzRHZoTkluZU9selBRNXo4Q01sRUVwdnFjQnUwM1BRUzRNUXdJQjVEa0I0cFVFVzA1d05oeHNOMWZyMEFDMXJadk1wbDUyYmI3aG1hbzBBc1ZiTUthYkFvdVlVYkVPY29ubnlUNkpYMGxKNW1vMkV4SUhCVnVmdTB4VVhOUE5ON0tmYWlWaGNLV3VaVDM2cVA1YldxNklGVWJjbFhsU19PSFF3YlJfM2RYRC11NDlFRjhsVWc5UTlTMjVrNWktM2xDN1NKOGtFMndVNGRNTER3Vld6aFp5Y2JwRmw0UlFvSU9NXzFTRG05OS1uU1QxYnpmYkFBakhaR2dZel8tRTN1ZXF4c1pvdUcwMWtfRG1hUDNjVmc3VGlhc2JPZXpSMTBmblVsdi12QThNdHotWXBiQXkwN1NLUFk5QktNYW1GQkZTOV9fRElRanNXY2tZeG1nMUlzczVkOA?oc=5",
           "date": "Fri, 18 Dec 2026 22:21:38 GMT"
-        },
-        {
-          "title": "متلازمة الأذن الحمراء.. جامعة المنوفية تستجيب وتكشف الحالة الصحية للطفل محمد",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLSnFDYnliWmk5N3lyWXNGSEtldTlQVDVXVkF4OXRwTGJRVGlxTEdmbHpfMjQ0c3A2ZGNaTU01Z2E4alFhUmlQNnFaMkxoZW9wVFplRVZFSEJaR1ZO?oc=5",
-          "date": "Fri, 18 Dec 2026 19:11:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "8:45 ص",
+      "updated": "9:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
