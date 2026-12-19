@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:26:07+02:00",
+  "generatedAt": "2026-12-19T02:03:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,17 +69,17 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "01:15",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي تقريبًا"
+          "value": "9° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "21° / 9°"
+          "value": "21° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "01:26",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "01:26",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Fri, 18 Dec 2026 17:56:50 GMT"
+        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -166,20 +172,20 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
           "date": "Fri, 18 Dec 2026 12:19:49 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي: تطوير منظومة التعليم الطبي والتدريب المهني ركيزة أساسية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdnZOMTlUWEpReWo5RGlMbm1lV0tTTFpXVEpXT1hpUXpIOFlnMFJna01vaG9ta3daSHlSSEJYZ0NZTFBweDdKSjFTYlZoc2lLRFl1dUxsY1l0NEsyMnhHSEF0VGpfX1J6UDFUbGVZZVV5b3dqWVdpZTN0M09WZE1IZkN2TURtNUFKV2t2X0YyYmFnYmNpMU1uMGtlUVM2bGZTLXVXMHNsYlJKX2RnUGhCLWZ1OFNIRWVwYmw4VXl0R194eUFpWnVjUkNrd1c1eXAwWTZLUk10Q19JNXlBYmdKQlBDUlZwM0RVRFVUa21PM2ZJWFRPTk5Cb0NUd2RZYU05akZ6RzJQMDBpYmxnRmhVaU5jMEhreXZiTG1vTDZCMjBMT2VuNldXWmdueFM0WDR1VHpkWWQyYWVfZDMxT05Bd3hGbWxIWDJjV1RveFJMQjFkdkgycW1ZRzBQQ0pEcURubW5iRUlzTWZuSHJOUU41QWxBVUlyLWRCRXM0el9XcUwxQlFySVdNTGdlZFRibklnZk1FM1NRekdjaUpHb19ZOHhfVU5XTWRuRWJ3VTFBeTJ1YU85c3BXRXhFSXdTSFNkUVozMUp6R1hZbVlqcDI2WFBOTkhtc3V1cU5vRGU3eE1MOTlZQkh4ZTgweks2V0ZHNEREaGNfQUxSMmRIbXMwbEF3TWVMdHA1RlJVODlZUWZxNkRCRFptVk5zaW1VNThkVHc0S3VTYWljaGIxS3piWTdZaklGRnNuZkN6Tzk4aXI0aUxJTUZxcW5BSXpQQWczampFTUllTk9kN1BOY1pqTTJuSHJ0SDR2Uk5HNFpCeW9PUQ?oc=5",
-          "date": "Fri, 18 Dec 2026 08:18:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "01:26",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"راحوا في حادث آليم على الإقليمي\".. مصرع شابين من كفر الغنامية بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNVlE1WEp4bi1LRnJ0MVVXM3c0dUZ5dzhXVkcyZWx6ZkQySWxobWE4NkR0cTNZR05pamt1aE5PMDltNjctS25Vb2J1WnJSelBrc3Q2bDZuakI2d3p6N2VLeWdFMElzbjJ0b0FzbHUxZmpuRWhwdGdmLWZ5Snl2UWZpYlBfX0F2TkhydlNGQkNZQ1BMNFhrcWszLVNyVGNCaG82MXl2cUEtYm4xTi1JSmR3cnQ3QlEzNVVTMUd3dE5TU3R5V1RUR2cwbmtYTGtNN3M4cnprQ0Italg0ZlBIcFJleUdDM0hCZ3ViOXI0emttOHFjanJOckNIWTd6QlJTMU8wOEw4WTA2RWFFbFhJRC1RMEgyX1hoZ2dKNkMxUkw4SGtNMVpkZnpzTWZoMUI0TUIxMzdnbFNudE1STWRiYTZJSmxfdHNwcFZNNDdWSDFRUFBUUTZOODFKSkhLVkdEWUNwck42Z3BCeUt2UmVNeVpaYWRjUEtMc3dYWlFCVExqMm1tUzRYbkk3RkYtNVVnWWhlNVhYZWJqX1BoU0F6Z1VobE9ub0p1SVltZ3I4SUpTblJjMnI0ZGRGNHVsYi1pZVdERWExYnpWXzNuWjJWcmphWXMwTHMzUVpJSHBSVVU1OWVfWGtiTV9jcEtmc0lyZ0VEYVl6dzhyeGlBcWZYME90R2J1Z1ZzTUY5VzBfQmNJQ2o5Ykd4WGJMMjM1X2ZlZFVNOEZFNHJKNzEydFhlYXMxeGtOcDAzUUFfeFNYTEcxVjVjNEdBdzdfOWsyQlV5dFo40gHWBEFVX3lxTE1ma0liTm1BakZsS2IwSlU3SVBNTFhCRXRRM01Cclg2SnRZc0Itb2s0MGtPYXdsTnp4N2dXV2lyTHg1T1RZOGJxWmdpZ0ducVpQTnppZ0IxYm1FMTNhSEVtSjAyZlNyV1NPVXV5NkZUUkpCX3Q4VFIyX1FfSmZmVGpNZDg5M01RTDhXUVRsSEdPYWhFcWZlcUJ1cGM5a182cjdPNFFZVnRjQkpMVHhWd0hYbEFZYkUzSHQyWkVValNfZzZPSTZoemUxTHhyaGpVYkFYU2k1Q01fWmFMY2R3QmVVMnhrdnMwR0oxbXdhU2h0ODFHeVdjWlQ1TkZ3b3V0M0FlZm5GU2dlMFhJeUVrMHZraE5sOGlZUnJkN0J2YWFpbmZIdzQ0VjItR01fbF9BNjZPS3Z5OXg3VVBoS3cyUXY1OWxRRC1aZk4zUTdqZzlXS0JIbVZ3LTJBT0t1N2c4T0kyQ3lQTnFYaUZia0ozRzdEU3Q0VU12aGJmZXNGTlNjYXU0NG1kWG1EYUVCZnNJTXI5MzZ3dUhFRXdqWFVqZEtENUpUUGl5bUxJSWM0TUhvRkJfVGVJR0xydUxUMVNyM0pSRmtyMWhUN2V5X296QmxNeFp0dzBVYlhvMDR1WEM3X1pWZmtjdUJUTFRPU2VEVWlyZ0F0OFNULTVNOE1nSmJ6dk5mRVdIZ05zalBscTl6RlpVMk5XLW1zelBXLTdEbDVJdDRXMEpacWdjalVoWl9GRG5GaWlfeFVNZHFUSHBod1E2aGpvUWc3R1B4bkFLTkVkM3JnRmc?oc=5",
+          "date": "Fri, 18 Dec 2026 23:35:38 GMT"
+        },
         {
           "title": "مصرع شابين إثر انقلاب موتوسيكل على الطريق الإقليمي بالمنوفية",
           "src": "القاهرة 24",
@@ -209,18 +215,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLSnFDYnliWmk5N3lyWXNGSEtldTlQVDVXVkF4OXRwTGJRVGlxTEdmbHpfMjQ0c3A2ZGNaTU01Z2E4alFhUmlQNnFaMkxoZW9wVFplRVZFSEJaR1ZO?oc=5",
           "date": "Fri, 18 Dec 2026 19:11:02 GMT"
-        },
-        {
-          "title": "عباس العيسوي يستعرض أبرز أعلام التلاوة في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWUp1akhaMzFZOTgwMUZGa2c4eVQzWVlWc1NSRDlLS3l0UHVPdmxmcVJmOEJZN2xzVXJYUDZ5Zm8zT3o2M083eGJENUVyUk9EUGNWLVJWekNwWXRj?oc=5",
-          "date": "Fri, 18 Dec 2026 19:09:39 GMT"
         }
       ]
     },
     "gold": {
-      "asOf": "2026-12-18",
-      "updated": "1:00 ص",
+      "asOf": "2026-12-19",
+      "updated": "1:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
