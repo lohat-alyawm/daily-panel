@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:28:26+02:00",
+  "generatedAt": "2026-12-19T18:07:21+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "17:15",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "17:28",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "5 سنوات وغرامة 3 ملايين جنيه والإغلاق.. عقوبات رادعة لمواجهة حجب السلع الاستراتيجية",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNRlRnTkhDM1M5YkJkOGY1VDdlMXVxVi1oOXpEaGZlYjRFWGR6TXhQdm52SHpxeFBqcnVVVXA2SHA2REVPZ0Zvem43ZnB0ajlOUWs4UUZHV3Z4b0NtdkxwSWNNNHNDZ2FsRkltWHZQYmVkVnlyRnN3TWRWUzYycFpESHl1SFhnZWQxVGJQX21KWnYzeUs3eXFkR3c5cUZKQmpDQlFvdHJGRGwwSXJxUzBzOXJ4UWIwdmNNbC1WcU1zY2toT3k3LVZnMzhOWVBTeGpQelR0dXlpN0NIQUFHUEVTZVNQMng2UzFIOTF1Y3puQkFWLUNoRF83UTRNZHhodUFqcFFFUk9UWnZlMmJuSjIycDhYeENaSFZLZHI0MWt0WmVDWmJqdEFZdkxLLUlGQzY5NTVrMkoxcnJSOEtUUWs0YnNKNUNJVUJRbHNQMFltVU0zeWkyYV9NTEl1Qk9nR00xR2d4czBqQWR3bHZUSVE?oc=5",
+          "date": "Sat, 19 Dec 2026 15:42:36 GMT"
+        },
         {
           "title": "وزارة الصناعة: التسعير بالليرة السورية لضبط الأسعار وحماية المستهلك وتعزيز الثقة بالعملة",
           "src": "سانا",
@@ -121,18 +127,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
           "date": "Fri, 18 Dec 2026 11:29:00 GMT"
-        },
-        {
-          "title": "10 بيانات إلزامية على السلع.. تعرف على حقوقك وفق قانون حماية المستهلك",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
-          "date": "Fri, 18 Dec 2026 05:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "17:28",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "17:28",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تودع أحد رموزها.. رحيل الدكتور محمد أبو الفتوح العفيفي أستاذ اللغة العربية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0U1NRMXRiS2dEMC11bEZjU29oU2R6SldjRlRXZzAwNlU0NFlWRGVtTldqOWQxZjA3RGZQMnR1S2ZEYXQ3cnVj?oc=5",
+          "date": "Sat, 19 Dec 2026 16:01:00 GMT"
+        },
+        {
+          "title": "10 توجيهات من وكيل وزارة الصحة في جولة مفاجئة على مستشفى الشهداء بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVjM1N0k0cjZOZVlDTDV2VDNXT2Q4LVJTODNablNpcTU2SnFBVENsaE5OcWh6ZXFiS3d5YzBoeF9YRTBCaTZqVkppQ2ZnTFYwNTFBRHlEMVBwbEhZ?oc=5",
+          "date": "Sat, 19 Dec 2026 15:47:03 GMT"
+        },
         {
           "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالات اليوبيل الذهبي بمجمع الكليات النظرية",
           "src": "صدى البلد",
@@ -202,18 +214,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KU3hQYnVjeXRMdHZVMUxVU2hmOUxDaXdSLWJaQ0REdUNsOWdBZzg1MTBBMmlfRGc4ZGduLUJIMFotYVNnR0pXbFZiM1NhNWtrU1l3RU9TSTNGQkZf?oc=5",
           "date": "Sat, 19 Dec 2026 14:41:21 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالية اليوبيل الذهبي لجامعة المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPenpfS1pmenBjMWNaNFZjNDRXSlY4Nkc0ZDZPQk1HRVBWSVRHLWZFR2swT0Rnak5fYXRRU0ZFejAwQU82LTlMX0pEdlVCNU51UTMzLU9rRU5xMDhWNmRYUWxQZ0oyYlBkQWhvSzBDR2VhRFBUSFJGdFcwenhIQW40bzhhbUZ1YzhkYm1JeHJNSGR3NmJYc0ljM2lzb2lTY1dDRDRnSGhlVGpIRDg4U0JVVzlHeDFNckY3NVdjWVgtd2FTUm5UQXMycG9MQnFhTXlNSnp3Tm9oelpNaEppeFNrM0RpY3ByS0d6bmlkS2syOVFUWV9VTUctLW9QM1lGMTZoT3Nya3FOVmdIMlM2QVZkcU5BTlA2eW1tYnlQNVR0NDJIbHNId21sdUNUOVlCQUx6QjBqTDNLSEtBVUE5WlJURWRqZi1yZk1VTGlNcTJsdC1Wc2FCdFNZalJfZWZMd1ZLMGxpZ21fMERITjhORGNhUjZWWHRnUnNCWHB2REFvZk5nZEcwaUY5UXJDRHBOWkEweFpEcVpFUEZmajhWOV8zbWdLc2J6QUlRQU9uZ0J2UkxjMklDRlhKQ1pBRkNmY2FOUGFkanVSeTBHT3c2eEt6aFA3aHlsMThkWTcxTkJCNTNscTZjbnhxY1NoLTZQVUtQcWNjRmtlYi1fQi1MMlR3SFVFdExuV0l3dEZVVDd3SVNNSHRIa2puU2Jrbk10ZVM0Nmd1dWFlVlRDSmtQaVJtU0ZGbF9aQkFNT2V5VHpMRmVjb0JyRkpKVmd4U3ZVb3RXUFZEUEtWdGdJVHRSZ0pBYmE1U1NvVnFQVDFKOEE5ay1QRFE3bk9Z0gHyBEFVX3lxTE1yNFJacTFZWk5qX2VUa3U1czB2TnNvWU9lZ0N3R2lOVi0xQkh6eVdmczJaeTAyZzJPZzcwTE5OcWYtdXlVRXJKXzVlekpOZE9RWlV5N2plR0R5MndvNnBCdzZQQ3pSWDk4ZER2a0tURkZUQ2lKUy1CalpfRHQ0WlowcXM1UU9pMWJhWm8tTi12cXd4TlRxS3hfemhDWHBMY2paTVMyd0JESDhGZGcyX0oycWdLSFZXZ3B2Uy1wMXpoV1RGSktPejJodTFoN2tYX1hiUEpfdGstTV84NTNTUGpkVEM0a05tZG01azgzblpSZXcxem5SaFpJdVdneC1OSnFlVWJHdjZuR2gxT0lGb2lVVjZvS1gxdkhELWtVaW9PdzU1Wkk5SUZTTUotVV9DcGk5T2ZMQWFYVUhOWXRWV1BzWXlMUk0yZ2tDRXk3TEtpa01tblpTSEZyMmhrQVVaSlVHX2xwN3YyZm1ZQjIzemg5c2FPWm10UjVlTTJRdlNqUmd1OXhBeUtnYk9jQmNYTkVwSE1aTlFWSTdzazcxNXJCNXNvZkxTNmNpVFpVMk84WmtPdE5KRGxFVTdCeWo2NU9FLTEzSUtKVEg1RlB6MzBONmtGdUtad2tPYnVfdDZzZU9XdlV5Z0F3V1RTZElBT1YtSE9Zemcwa1VkVFBfZ2RrZkNMOU56TnFHSFNvbXdaX3V2VzNBRFY3dnlsWnpJU2pFaG95SUdfdFZ4cFFxdVlJLUhDOE5OM2NQU2FmWHEzN0YwOTROQWRzN21RMUxqNmN5NlQ2cGRXTFFSaFFuWmZIbFRfVGlBUV9DamFHdHJEbTRR?oc=5",
-          "date": "Sat, 19 Dec 2026 14:41:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالات اليوبيل الذهبي لجامعة المنوفية بشبين الكوم | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTVhvUktpV0lxMERNY09DYTBPOVQtc2RqQ2VRSHQtR0hJUHJmY1hqQlMxQllQVnFBS3A5QXlIYkJkSVlFZVJYTTU1TkdNNVhHUXNWa01B?oc=5",
-          "date": "Sat, 19 Dec 2026 14:33:00 GMT"
         }
       ]
     },
