@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:03:06+02:00",
+  "generatedAt": "2026-12-19T09:44:25+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "09:00",
+      "updated": "09:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "09:03",
+      "updated": "09:44",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Fri, 18 Dec 2026 16:25:36 GMT"
         },
         {
-          "title": "حماية المستهلك: ارتفاع أسعار الدجاج مبالغ فيه",
-          "src": "صراحة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUmg5R2ZYcElHR252S3ZMQ0JGdWxsMG5jZlRXaXhDRFBLamRQX2NXTDN6LUowbTVSSWdIak1fdkJYZkdfY1d4SXJucV8tbzQxd28tUEhSWE5qUklRUDdjaDVlVWdRMjhfbVotcUVoN3cxcXpQRGZlSDh0Z0c4c3JBV2d3bGtIZ2lRTi1YRDUwYXRyMXppWnMxTmgzYXVid21SRHZ5UWxIemZ5bDE3RHlMdlBXemMzOXVieVFOMG9sM2tPX0pfUTl5UTZ0QkE5SlpiYkU5Vk10eVh3M2UtWjZGWWtaZnZyZjFNa0hyeFJhV28xZjBIUnFfb3AyUG1Ud2JJTXkwZHdBdHdidHctRk1FOWlyeXZyOVMwNjl2X0huaUE5UnA1U1VScDRNSW83QkxHRzJlOUdJaW9Na0t1MDhyQ0VIcGxLaFVVZjYtX2t0bmQxQXM?oc=5",
-          "date": "Fri, 18 Dec 2026 15:42:21 GMT"
-        },
-        {
           "title": "ضبط أكثر من 10 أطنان دقيق في حملات تموينية على المخابز خلال 24 ساعة",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
           "date": "Fri, 18 Dec 2026 11:29:00 GMT"
+        },
+        {
+          "title": "10 بيانات إلزامية على السلع.. تعرف على حقوقك وفق قانون حماية المستهلك",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
+          "date": "Fri, 18 Dec 2026 05:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "09:03",
+      "updated": "09:44",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "09:03",
+      "updated": "09:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شابين إثر سقوط دراجة نارية على الطريق الإقليمي بالمنوفية",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFRla2plSmFUQWpEMU5aTGlHVGxXblZWX08xX05GLWhnY2pWbUtvLVdhNFBLTUdsdk52U2s5SGN0dk5GQ1NILTI1dHFZRmNWdlZVTThqekxCc2s3RXVkeU44b1FzTTB6LUdpcUU4cmVYNl9vb3pXckhma0xRZDBtNnVfZHNCWEJiRWprX25aVW1NaWFJNTlhTnY2MF9Ta2FzWFVoV1JqVQ?oc=5",
+          "date": "Sat, 19 Dec 2026 07:11:58 GMT"
+        },
         {
           "title": "لم يتحمل فراقها.. جيران مسن توفى بعد زوجته بأيام في المنوفية: مراته ماتت ودفناها الأسبوع اللي فات",
           "src": "القاهرة 24",
@@ -209,12 +215,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLSnFDYnliWmk5N3lyWXNGSEtldTlQVDVXVkF4OXRwTGJRVGlxTEdmbHpfMjQ0c3A2ZGNaTU01Z2E4alFhUmlQNnFaMkxoZW9wVFplRVZFSEJaR1ZO?oc=5",
           "date": "Fri, 18 Dec 2026 19:11:02 GMT"
-        },
-        {
-          "title": "عباس العيسوي يستعرض أبرز أعلام التلاوة في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWUp1akhaMzFZOTgwMUZGa2c4eVQzWVlWc1NSRDlLS3l0UHVPdmxmcVJmOEJZN2xzVXJYUDZ5Zm8zT3o2M083eGJENUVyUk9EUGNWLVJWekNwWXRj?oc=5",
-          "date": "Fri, 18 Dec 2026 19:09:39 GMT"
         }
       ]
     },
