@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:07:07+02:00",
+  "generatedAt": "2026-12-19T21:30:32+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "21:07",
+      "updated": "21:30",
       "source": "Google News",
       "items": [
         {
@@ -111,12 +111,6 @@
           "date": "Sat, 19 Dec 2026 18:01:48 GMT"
         },
         {
-          "title": "قرار حصر التعامل بالليرة السورية.. كيف استقبله المواطنون والتجار؟",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOQy1oRU1ULUFVNVI3YzhNZEcxd3c3MGpZaDhfMVZKUnlpRVRVZG9HU3ZVcjRVMzZwZEc1OFVRbmxlbXNzVkVtYldPRGkzNTQtRWxJTUdTZlFPNVo5NzU2eGl6bHBJYzZSZUpJM0piOEVmOGJfUnc4UmpxXzRQWXpoRlNsZFI2WmpVeW9zU0JBYWRTZmtMTXptX0ViVUZrVXp6MElGMnZNSGpqcm4xWDRfZFRLLTZsMGhXZVh4MWcxVUlmTkZHLV96anFZS1BJdGg0TXkwdTZMSGpzdUxraFFnQWdFcUhwTHVWYmdFR0x0VklXX1ExUkpQSWRDazRmOU1zWkl5RXVNWGdZTUFjbzhiRWV5VlYyNkxRM3kyUF90dkx0SmtrbTRpdUlhc2VZaTlBSkdvNi15VF9aQUE0WFZ1bEk1QlQ5TFI1M1lJVnRwbTJvbGN1LW1PZzZ2Q3ExOFJGbkFYRWgtSGlRTy00dU9UQzN6R2hoV2NyVmdWTGFaTEM4djJxTzljSW9DaFUwelNVdl9DeVByWDlMY1VjanRDb2Myd2ZMUzRpWXNNT2pCWHVPTDNxQnhHYU1sTEZ4dTA0UmNLUmhUaHhUNE9MTmt1SWRDaUlaa2lmelE4b2VmcXowTThiQTNpNndfZ0FKUFA4QW9La3FRQnZlUm_SAYAEQVVfeXFMUFFaQURQU1d2cnVobmtGTU1QcXNvSzZnNnE3UEdhZ1lBa0J1Vzc4UjNmcWRfbjlnWWRWd2lxQVZJbWpKVHlmc0Q2OUp3S1ItLXlIaUVRRGtTYVVjOThSckFPSmZJMXVNOU9pWlRROGs5cXg2Q1cxZDFXc3ZvSFhzSXF0bC1pMk5xMThHLXhvNmktSVhIWkZzMFNidjQwMFVLLUdwMTdQUUNnQ2FLcUl5b21rX1hTdnU1VGNoZWs5eGIwaFphMUFzZWdNaTVYNVZGQmltemk1Ukd0UXV5TzRRbUZRb0JndWtiMnVBSHppS3VTR0d2ZU1KLWZkSXFmRjdKVUVCS3JTY1Z2UGRld2dHbEdta0lhbE55NlVYd3QtR1RFNWtUWWhSNE9PSDhtbVM3WnJkTkhNN3pzQTR6dlBDT0hkLUJXc0dPcGVSVkl3UXczVmpnWTVYVU9ERVRabm5DT2U5eVBnandOX0l5eHRRUFBGQWY0RlRHdFA5VnFNQ08tdkktQnJtTVNfRGZQcEdEc3VlV1hoNzctOTJ5VmdvRV9XSE5WQ2tuVFctZWliUDQ4d2JUbkl4R3c5b0ROLWZZNHA2a0t2TFQxWFZzb2Jqdkx4UHFiSW1kODdENVdydGdwMzZSQTVJZ1FTaU01RFJReVN6dDU1aVkwaWttLUl1eTM?oc=5",
-          "date": "Sat, 19 Dec 2026 16:21:18 GMT"
-        },
-        {
           "title": "5 سنوات وغرامة 3 ملايين جنيه والإغلاق.. عقوبات رادعة لمواجهة حجب السلع الاستراتيجية",
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNRlRnTkhDM1M5YkJkOGY1VDdlMXVxVi1oOXpEaGZlYjRFWGR6TXhQdm52SHpxeFBqcnVVVXA2SHA2REVPZ0Zvem43ZnB0ajlOUWs4UUZHV3Z4b0NtdkxwSWNNNHNDZ2FsRkltWHZQYmVkVnlyRnN3TWRWUzYycFpESHl1SFhnZWQxVGJQX21KWnYzeUs3eXFkR3c5cUZKQmpDQlFvdHJGRGwwSXJxUzBzOXJ4UWIwdmNNbC1WcU1zY2toT3k3LVZnMzhOWVBTeGpQelR0dXlpN0NIQUFHUEVTZVNQMng2UzFIOTF1Y3puQkFWLUNoRF83UTRNZHhodUFqcFFFUk9UWnZlMmJuSjIycDhYeENaSFZLZHI0MWt0WmVDWmJqdEFZdkxLLUlGQzY5NTVrMkoxcnJSOEtUUWs0YnNKNUNJVUJRbHNQMFltVU0zeWkyYV9NTEl1Qk9nR00xR2d4czBqQWR3bHZUSVE?oc=5",
@@ -127,12 +121,18 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVlR6OFRCTE50bXUtZlkwT21OM3JwYk1BWjRGV0VkRzlSMXRZd0twbkEyaXYxNElVbTRhSjA1LV82ZVl5ZTJ2WGdMUjZTZV8zWnlVTC11SGNtNlU?oc=5",
           "date": "Sat, 19 Dec 2026 13:02:51 GMT"
+        },
+        {
+          "title": "ضبط 346 منتجًا مخالفًا من السجائر والتبغ في شمال الباطنة",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
+          "date": "Sat, 19 Dec 2026 12:47:51 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "21:07",
+      "updated": "21:30",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "21:07",
+      "updated": "21:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "لاستكمال أعمال تجديد الميدان.. قطع المياه 4 ساعات عن عدة مناطق بالباجور في المنوفية غدًا",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HNDE4WFpubUJmWGR6bnBGekhOcllYbV9uV0JMaGFIRlBrSi1LeTlqREF0TTdoODE1VjBCM1VWYmd3dXJVWlE?oc=5",
+          "date": "Sat, 19 Dec 2026 18:58:09 GMT"
+        },
         {
           "title": "جولة مفاجئة تكشف غياب وترك 6 أطباء العمل بالوحدة الصحية بشبرا زنجي في المنوفية",
           "src": "القاهرة 24",
@@ -208,18 +214,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xRkZWZFlXYWlOQVlra2llNmRLSS1EaVliempQRk9TSmlmNEQ0RmdhRGJ3TmREaGNieHowaVZKaWIzeXhyeXA4?oc=5",
           "date": "Sat, 19 Dec 2026 16:40:00 GMT"
-        },
-        {
-          "title": "رئيس الوزراء في المنوفية غدًا.. جولة ميدانية لافتتاح وتفقد عدد من المشروعات المهمة",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQRGRONVJXNVVUUE5rY1BVc19LZEQ4eXJLU0p0U2FkbDcxa0tIbUUtQlNZcHVqNmhwVUwzWVdNZ05VRmoyd0owblpEc2xtMEhrcF9mZ1pJT2pZOXhZU3hxcHJUZExlZEFYTV9mUExSRS1EMXpHLU5laDRKZnpKQkItMFYtd1pYYXdWSVQwZmZycGdrcm1HN0FqUS11a0NHaXY5LTZHV3VxaFdEbUZ4aVFLZXlTV3FGanhSYlphcTZPWDF6SGp3bzRrRkhONGhoZ0NOZlFJeWJYaTFseTF1QllIMDBGbjJFMjRkZERwVURqcnVmYUNtaUd4cmdLZnBGd0t6VFFHSV8yZ2Nya3VqUjh3cURCSnhNTlFXblh1UW9KT3pVR0JJQzNsR1A2RFFJWFoyZC10a2hsTWk5VURVY2p2dnBITHBaU2FtVTV1Qk41T19vSHpHZHBZYUwyX253NU50aDNzbEZvZUxaRU9PLVBFU3NuU1hJQktfM3VKYnZBdVBDT2h3OHVMeEU2OWVGcVJNd21mQmJNazlDNGMyd3VWVVVDOHM4ZzRxc1h0OXV0djJxdnB5T3o2a090R2R4OXYwaDJWM3lKR2M5RFVQQ0lzQ2ZuR0tkYmlGc3JDdkxzUGtXUGRKZVNzTjh1VEtVWFVKdHdEZU53MDE0Y3JtZGxOb0xncFlTNFZGSjZuVXNOQTJfUXFrWlJHcGVZbmtWRlI5M0xEU191QzBSeFBwNFIwOWZnbUdqaW1VTGVOLWQzZHNXU201aTUwckRYZFBhWUpSemZrdTNqZFZESlNOWFRibXVJeGJCZ3RwX2FoQlg2TS0yZUxHX0k0V3J5cHFPQU9nWG1GeVR3?oc=5",
-          "date": "Sat, 19 Dec 2026 16:26:38 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "8:45 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
