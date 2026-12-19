@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:30:32+02:00",
+  "generatedAt": "2026-12-19T22:07:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "21:30",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -111,6 +111,12 @@
           "date": "Sat, 19 Dec 2026 18:01:48 GMT"
         },
         {
+          "title": "قرار حصر التعامل بالليرة السورية.. كيف استقبله المواطنون والتجار؟",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOQy1oRU1ULUFVNVI3YzhNZEcxd3c3MGpZaDhfMVZKUnlpRVRVZG9HU3ZVcjRVMzZwZEc1OFVRbmxlbXNzVkVtYldPRGkzNTQtRWxJTUdTZlFPNVo5NzU2eGl6bHBJYzZSZUpJM0piOEVmOGJfUnc4UmpxXzRQWXpoRlNsZFI2WmpVeW9zU0JBYWRTZmtMTXptX0ViVUZrVXp6MElGMnZNSGpqcm4xWDRfZFRLLTZsMGhXZVh4MWcxVUlmTkZHLV96anFZS1BJdGg0TXkwdTZMSGpzdUxraFFnQWdFcUhwTHVWYmdFR0x0VklXX1ExUkpQSWRDazRmOU1zWkl5RXVNWGdZTUFjbzhiRWV5VlYyNkxRM3kyUF90dkx0SmtrbTRpdUlhc2VZaTlBSkdvNi15VF9aQUE0WFZ1bEk1QlQ5TFI1M1lJVnRwbTJvbGN1LW1PZzZ2Q3ExOFJGbkFYRWgtSGlRTy00dU9UQzN6R2hoV2NyVmdWTGFaTEM4djJxTzljSW9DaFUwelNVdl9DeVByWDlMY1VjanRDb2Myd2ZMUzRpWXNNT2pCWHVPTDNxQnhHYU1sTEZ4dTA0UmNLUmhUaHhUNE9MTmt1SWRDaUlaa2lmelE4b2VmcXowTThiQTNpNndfZ0FKUFA4QW9La3FRQnZlUm_SAYAEQVVfeXFMUFFaQURQU1d2cnVobmtGTU1QcXNvSzZnNnE3UEdhZ1lBa0J1Vzc4UjNmcWRfbjlnWWRWd2lxQVZJbWpKVHlmc0Q2OUp3S1ItLXlIaUVRRGtTYVVjOThSckFPSmZJMXVNOU9pWlRROGs5cXg2Q1cxZDFXc3ZvSFhzSXF0bC1pMk5xMThHLXhvNmktSVhIWkZzMFNidjQwMFVLLUdwMTdQUUNnQ2FLcUl5b21rX1hTdnU1VGNoZWs5eGIwaFphMUFzZWdNaTVYNVZGQmltemk1Ukd0UXV5TzRRbUZRb0JndWtiMnVBSHppS3VTR0d2ZU1KLWZkSXFmRjdKVUVCS3JTY1Z2UGRld2dHbEdta0lhbE55NlVYd3QtR1RFNWtUWWhSNE9PSDhtbVM3WnJkTkhNN3pzQTR6dlBDT0hkLUJXc0dPcGVSVkl3UXczVmpnWTVYVU9ERVRabm5DT2U5eVBnandOX0l5eHRRUFBGQWY0RlRHdFA5VnFNQ08tdkktQnJtTVNfRGZQcEdEc3VlV1hoNzctOTJ5VmdvRV9XSE5WQ2tuVFctZWliUDQ4d2JUbkl4R3c5b0ROLWZZNHA2a0t2TFQxWFZzb2Jqdkx4UHFiSW1kODdENVdydGdwMzZSQTVJZ1FTaU01RFJReVN6dDU1aVkwaWttLUl1eTM?oc=5",
+          "date": "Sat, 19 Dec 2026 16:21:18 GMT"
+        },
+        {
           "title": "5 سنوات وغرامة 3 ملايين جنيه والإغلاق.. عقوبات رادعة لمواجهة حجب السلع الاستراتيجية",
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNRlRnTkhDM1M5YkJkOGY1VDdlMXVxVi1oOXpEaGZlYjRFWGR6TXhQdm52SHpxeFBqcnVVVXA2SHA2REVPZ0Zvem43ZnB0ajlOUWs4UUZHV3Z4b0NtdkxwSWNNNHNDZ2FsRkltWHZQYmVkVnlyRnN3TWRWUzYycFpESHl1SFhnZWQxVGJQX21KWnYzeUs3eXFkR3c5cUZKQmpDQlFvdHJGRGwwSXJxUzBzOXJ4UWIwdmNNbC1WcU1zY2toT3k3LVZnMzhOWVBTeGpQelR0dXlpN0NIQUFHUEVTZVNQMng2UzFIOTF1Y3puQkFWLUNoRF83UTRNZHhodUFqcFFFUk9UWnZlMmJuSjIycDhYeENaSFZLZHI0MWt0WmVDWmJqdEFZdkxLLUlGQzY5NTVrMkoxcnJSOEtUUWs0YnNKNUNJVUJRbHNQMFltVU0zeWkyYV9NTEl1Qk9nR00xR2d4czBqQWR3bHZUSVE?oc=5",
@@ -121,18 +127,12 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVlR6OFRCTE50bXUtZlkwT21OM3JwYk1BWjRGV0VkRzlSMXRZd0twbkEyaXYxNElVbTRhSjA1LV82ZVl5ZTJ2WGdMUjZTZV8zWnlVTC11SGNtNlU?oc=5",
           "date": "Sat, 19 Dec 2026 13:02:51 GMT"
-        },
-        {
-          "title": "ضبط 346 منتجًا مخالفًا من السجائر والتبغ في شمال الباطنة",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
-          "date": "Sat, 19 Dec 2026 12:47:51 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "21:30",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "21:30",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "9:00 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
