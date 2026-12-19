@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:04:24+02:00",
+  "generatedAt": "2026-12-19T17:28:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "17:00",
+      "updated": "17:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "17:04",
+      "updated": "17:28",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "17:04",
+      "updated": "17:28",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "17:04",
+      "updated": "17:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية ورئيس الجامعة يشهدان احتفالات اليوبيل الذهبي بمجمع الكليات النظرية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfUlVYVF9CTC1LeTRhaEpiUHA3WnJiR1FiYlJJelRrMnl0aGJVV1czN1Z4eDVIZzhvUkdSNHNza1IyQzZnSk5Z?oc=5",
+          "date": "Sat, 19 Dec 2026 15:14:00 GMT"
+        },
         {
           "title": "جامعة المنوفية: يوبيلنا الذهبي يجسد مسيرة 50 عامًا من العطاء والإنجاز",
           "src": "بوابة الشروق",
@@ -208,34 +214,28 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTVhvUktpV0lxMERNY09DYTBPOVQtc2RqQ2VRSHQtR0hJUHJmY1hqQlMxQllQVnFBS3A5QXlIYkJkSVlFZVJYTTU1TkdNNVhHUXNWa01B?oc=5",
           "date": "Sat, 19 Dec 2026 14:33:00 GMT"
-        },
-        {
-          "title": "تشييع جثماني شابين توفيا في حادث على الطريق الإقليمي بالمنوفية| صور",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSeks4RHRCSVNBXzdqdFBaVUZWNkExMDVfMWM3Xzc5a1lxbEJHZnpHYlV4ZWJqcmdpak9jaEEweUpkcVpZeGNz?oc=5",
-          "date": "Sat, 19 Dec 2026 14:17:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "4:30 م",
+      "updated": "5:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6611.0,
-          "bid": 6588.0
+          "ask": 6617.0,
+          "bid": 6594.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5785.0,
-          "bid": 5765.0
+          "ask": 5790.0,
+          "bid": 5770.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4959.0,
-          "bid": 4942.0
+          "ask": 4963.0,
+          "bid": 4946.0
         }
       ]
     },
