@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:03:08+02:00",
+  "generatedAt": "2026-12-19T11:33:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-19",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-19",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-18",
-      "updated": "11:03",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
         {
@@ -103,12 +103,6 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRW1oT2ttWUxOMUdHclZpWklsSTVUaG9RQlFoZWl5NU93TjV0WHRqT1loN2tpclJLTE1ERVpCdmFhSVRLcEkxU19JZTRUUnJ3TUtWTHBNRmkxTjEzTDctOUN6NXY2Vl9wRUNWR29fanNzLTAtYnZpVGhhU1FOUE1BQ0ZCU3V6WEhZYXI4eUFfaW84MW1lWk5KT1VGcjVFdHFmd1dGNVIxQy1OWXZXSkpYSEJuS0NrcElBbmlXWHZ2NGFEOVZXV21zUTFPNlRqU1l0YVVHREMwd0ktWkVuSzE5SFhQWnlfX25JUmpZVGdLSHVjY2dSZWltTld4VGpUSEYxbk5JajdoUmRQWnF3RWZETWpCXzBnRDR0Umc1RVdEX1A0SE52azRkVWVqckZKM3prNTZGSnQ4SVhvRXNEaUZiZGZpaEZzUmVMVFcxdUU0REVTNkpxVjk3U1hxMXo4WkwwLV9SNF9KS3h1Sk85eGZfTXR4cEJxSjVyM2xuRnNjZ0Z2LXpPaTdUZmlnY1JIWU9rRE5ZWnU3bTNPUTVQVWZYNG1xSGYzWTFVSnFWVXFoR21MTzlrOGRZWg?oc=5",
           "date": "Fri, 18 Dec 2026 20:14:47 GMT"
-        },
-        {
-          "title": "حماية المستهلك تحذر من استمرار ارتفاع أسعار الدجاج مع اقتراب شهر رمضان",
-          "src": "خبرني - ننقل لك أخبار الأردن والعالم بموثوقية وتميّز",
-          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxQT2FCc2t5UkZKdmM4NWVTR1FWZ1c2SkJrYnI3SmhWQkZsUHZQbGdmQVoyWF9URVpjMVh2TjloeDcwV0RjMWxxaDA0aTNpQldCVzlCcTZ0ZzR3Szh3ckNiZFg5bUlISnZqeTZ0ZXNmUHZSTUZ6b0FGVExNRllYVWJSSVpMZUI4TlNrQlFUYWlhU1ozWjNxNy1qM1RqeVp6S3loNXNORVhlLUxHTmhDTGF6QVI2SmNfbmpibkM4VFNEdElmc0F4TG1KZmpOdjZod1MzZXRyYjh6aFFRNGV6cDVweXUtY0d5QUprc1J2ZW5lbUtMU0dqaGR2alNGbWVETGR2VU8wVWIwWU52YXFZSjFqUG1xSFRwQVJ0eWdPcGpEeDRDbjFyMlY0U0dZc2V3QzR3bFd1TGlmd3p4b0M5Nm1ydEhsU2N5UDNNZTBQekJxVnNmS2pnaVhpVnJ5LW10Nnd4VnVXRHByMWtCaVdhQnp0SDFsVmQ1YklqeHc2SmhPTHd1TlZ1TkhDQVlvYWlNbnlBTHFJa2JCYmxZMEhTTWI5MGhvQ3I5YTdtMXhyZFlIYk1yTzk4ajNxSWhZVnB5TXo3TkZsaVNpdjBIeXFCNHF1WFZCa3Z4Y08zWUh2bU1Hd0pzbENTWkw5RWtJRzVYYnRjRDdTZTh4TURUYVhOcjZ4dUtwQ2pXYy1Vd0VUT1VlMDFqRk5xRWktN1NOTnh4cEd0SEptc0M1bWRvYloxNnJxRjNURjU?oc=5",
-          "date": "Fri, 18 Dec 2026 17:00:20 GMT"
         },
         {
           "title": "حماية المستهلك تطالب بتحديد سقوف لأسعار الدجاج",
@@ -127,12 +121,18 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
           "date": "Fri, 18 Dec 2026 11:29:00 GMT"
+        },
+        {
+          "title": "10 بيانات إلزامية على السلع.. تعرف على حقوقك وفق قانون حماية المستهلك",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOTENDVlVoazhHa05kX1V4UEpWZ0xETGlBSWdCbTNLa3hTUzFVUU85cExReTBfM1hFZl9CSFdlVWNfbW9OMS1STERUZ0psX0lrU2JnQllVTGNiYkNqRlpVUkh1NEx3d2JENnh5Z2RvMWl6c2tOY1dUVF9yMTZhLW5Ia3VtbWFQWEp3ZnpoRkx2NXFQYlVPWHEwbThldVAxY2hqRkstZ0hLcTNUdThpT1g2cTMwMVQwQl9ucWNxbFV4emppdVlpT202NmFMWUdBT2xpbzJWTmc5djB0TU1QVmtuNmwtVklOelBlMXExcU5qN0dBd292WDBKdWY4eG9XVXNKaUU5VTQtOTNUTmxhRDZPam0zbk9pbHZKZ0VmYTVIaWdrbzBWOWtGY3duX3cxNS1RSDFyVENUeVJVY00yRXpuZWNkOWpya09SRGZGVlFVY3c4U0dsZmRDOXZxNWI4OTc1ZkhjWmNCUi10X2RjOFo5c3hZbjFUcm1KWkY1YTZNZkNfUHpPYU5uS3BpLWxBVWFGYnBpdHNYRXJlNzEtZm1KM1dNM3BhWkdreUk3NFRoZ0tKQdIBrANBVV95cUxOaWdvQlBQZ05nb3IxRkpTV2Z2WnRJSmhtbG8xTnUwaWYwR0I4bXQ2V0hhQ0RrdXZyT19UZ3FDZHk2ZzZLdjZ5MEtxZTdsVnJJNzI2aTNINDNHOXJ5djFjTHVtSVRTaHBISUZpVGZpRXlyYVc3LVlUQ3BlVUVoOWhFQ2VEXzk5UnhZcllPeGV6RDhSUFNkOTNvR2NtUWowbHBaSTBBMkszNS1VME1YZkN5ZElSbFNuQ1BfTF94NHJLOHBKZVdPa0Q3b28xMUNPWDlYTzZHb19LYUR2WkxmalV5b0RvWGhtaG9JRVBiNGNsN1hMY2I0dzJsc0d0YzZieXE5c3NXOTJ2eXFIM0NJNEpWWHJ3aWhmLVg2TXJ4U0dRNVF3Um9QanBJbGZpdzJTVDBmWjNPanNPSjdxdUtDenVwaDdNSERUSXM4dEhYbmJvZGRPNTdhcTFOcjMzOGwyX0RBUWlnU3ZCQjdkZVYtcElKTkpLUGE5dUlnNTBLaVJWb1pZYnNqZEhDYnFNRjhmN0dwRUNIT0o3blAtQzFfMzVNOWNETEVUTzh0dVppbg?oc=5",
+          "date": "Fri, 18 Dec 2026 05:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-18",
-      "updated": "11:03",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "11:03",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
         {
@@ -220,7 +220,7 @@
     },
     "gold": {
       "asOf": "2026-12-19",
-      "updated": "10:45 ص",
+      "updated": "11:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
