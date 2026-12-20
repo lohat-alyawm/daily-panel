@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:44:21+02:00",
+  "generatedAt": "2026-12-20T17:04:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "16:30",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "16:44",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -97,6 +97,12 @@
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPeW5fak1yenB2NGlZME4tME5XX05Rc25IbXRuX05tdEhCS1RFTmlyaUdJMDI0aTR2X2FRS29sUHJhbzQyUzl6X3pqMmNsd2lyUndnTmEzaUtNMUZpVHFhdjJaUm53dEFpb1ZsaGZNdzNjLXF5ZHQ1TFdVNXd5bU5GdW5FTXJPaG9hdGU3RU00eG9EakViX1RSUjhkU2hDVW5yaE5qblV1QWVQRjZwS2tyeWxrMlBKdDNTNl9VR1FGVVZERDh4dDJtQUdESzVwYVZQbm5lRFRYVjZrNEtRd3hMRmRNaHh0TVlnbjJrMVd1dExHNFRlbVlGVTA2WE9Obl9lZGRJOFBNZVAtMEFDSlB1aHFjaVZzQ09ZOGk0VnN5SERuQWJOMTZ4N1VJcGhyVGQzUnAzTThuRllrNGlkdTU5bnd2VVZMRmJFN251eEt5WHFtVFh2RWlZQlpuUVh3b3VwR3VnMlQ0WEs0VHdWMDF3bExraHVxT2hKNVY1MXNIYkp4cUFUN2c5bFdMVVQ1NEFlR3I4TUcwcndmd3BkdXhzWktid1ExSkYtdWlsZW1rd3RTNnlHZFlYek5helpkN0tORVNKS1h6UEFFbFZRY3JPcEdMU2VoZTRWMWg5bE9fTW0wWWtUckp2NDQtcjlxZnE4VDFKOXk2REhRUFpEanVrblVxSnNmcUl6dzh1VUZ2LUpwTFRKLUpnYnNsOWFPZVl0SWFqOTJoekFnV25aQTJrU1NzUTZyRnFCc3VuM1FFd3M0aXozN1laOGFWMA?oc=5",
           "date": "Sun, 20 Dec 2026 13:46:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك تطلق حملة رقابية توعوية متخصصة بجنوب الباطنة",
+          "src": "جريدة عمان",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMemFQbjQ4MWFSb2hrVUJnZ1NQTmJkaDA0VzQ0NmNKQmNNdDY2UlNfS3ZpeklWSlI5aEltZzBFU2FFYnplSWxNcDZtR0xxTFZsRmfSAVZBVV95cUxONGR3OE1yRlp1V2VQemZ4TnhJdzA5aHY3dXBLSEgzcVgzZjBiWEV1YzhobXJIeUVhRldZVVNRN3dsZFdFRTdGTG5GcXdLOUt1Q2JFZmNPUQ?oc=5",
+          "date": "Sun, 20 Dec 2026 13:39:30 GMT"
         },
         {
           "title": "قبل ما تشتري مؤشر يساعدك تعرف الشركة الملتزمة من غيرها.. إطلاق برنامج «صديق المستهلك».. حماية المستهلك: شهادة «صديق ا…",
@@ -121,18 +127,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
           "date": "Sun, 20 Dec 2026 10:52:54 GMT"
-        },
-        {
-          "title": "مصير ثلثي الوظائف بيده.. برايان جونسون رئيساً لمكتب حماية المستهلك الأمريكي",
-          "src": "الإمارات نيوز",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQLTVWU1VqdVZ6LWdtSmgxQkJEOTBhUk9CN0pLYXFSYmxkQi1lZk4waks1LWp0Y0lHQVZ2WEd4c3hTOHlqWDJMVHNnNk9peWJBdjZPbEtFcDRydHNScjFvbEtUM2ZWeDJkMldKVjhHeTZoTTB4Z3U3YlVzWmNqR1VrU2cwbHhHbW1rTTRja0FUeGZxZlI0YjAxYjl3V01RR3lBVm82cVJkUnlySHM0dTc2UUxuQV9ydGIzcEtFbFlTN0xqdWxGV2g5QW92M0ZCb3NSaWpIdlVSM0UxNDFOMWUybWdlRU1FR2ZvaTFlNllpZ1ZoN1Bic3UxWHdPUVUzeTFzcTRDMDZ5TGtoVE9KT1hKMnBMY0J0c3c0cno5R1ZuMDMxaXM2Ql9sbWlRTFM2N25oai1UNUlTRUtkVDhqV3htSjB6Q2hpYS1tWHd0UDlkYw?oc=5",
-          "date": "Sun, 20 Dec 2026 10:05:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "16:44",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -175,50 +175,50 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "16:44",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
-          "title": "رئيس الوزراء يتفقد صومعة قويسنا الحقلية بمحافظة المنوفية",
+          "title": "رئيس جامعة المنوفية: الجامعة أصبحت كيانًا أكاديميًا يضم 24 كلية ومعهدًا ويخدم 120 ألف طالب وطالبة",
           "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZT2FyRGtTT0JUV0VoYnZJQmo4STNEN0pmTUhjX0dRUXhSYkk0Ulp4QkNuX180ZE45NTFKY2M1aG5CU0hlRlo2RTNzWFhtQnlCanJsTHFuOA?oc=5",
-          "date": "Sun, 20 Dec 2026 14:40:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc1hoZVFhOHVDOTVjSzJ6MGc2UXRTWFNXVVZVT2tUanZWbjR2SkRkWWZPZ0FYaHV4MnMwMVVxdXBTUFZFQjFuVVBmX0phVWZLTzJuVTNn?oc=5",
+          "date": "Sun, 20 Dec 2026 15:01:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد صومعة قويسنا الحقلية بمحافظة المنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZSVBmb0FETEhPeklCM3h3YktRR2R4N3dleGJlZ2xTZzczYkZORzFleE5IcU1IUmtNbTk1cWE1TWRfWV9RX3FPUG9hR01oLWU2dlB4MGNWTQ?oc=5",
-          "date": "Sun, 20 Dec 2026 14:39:00 GMT"
-        },
-        {
-          "title": "الداخلية تضبط المسؤول عن صفحة لترويج صواعق كهربائية في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02czNmeDNPZWNPNnRRSjY1bm5TNnFIRjNUWHVGQi10YVIzbUU5LWlRZ3k0Y2wteG54MzI5NUxaUUJJYWJadDBrdDg3N3JrcnhMandSUlBwMWhadWJ0NVNr?oc=5",
-          "date": "Sun, 20 Dec 2026 14:35:00 GMT"
-        },
-        {
-          "title": "مدبولي يشارك جامعة المنوفية الاحتفال باليوبيل الذهبي",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WcDBFenBMS1lLazg2cVQtT3pPYlRiYzlrSk9JeU9NeG9NSm80OU1UZTBwdHBLT1gxZXF6UHFNU3VfSG8zRlFyRFpaSklCVGdhclE?oc=5",
-          "date": "Sun, 20 Dec 2026 14:25:49 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يتفقد كلية طب الأسنان بجامعة المنوفية ويفتتح وحدة الأشعة الرقمية بالكلية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KdmQ3c25vbVBHV0JLbHZLZ0p2anVRZ0w4bkx5SmRwWkU0VldLU3FRSjNrMGxEUW9rbmsyRDU0NU5VbTdrYk1pUC1JZnNYaGRsSWdVQTl3?oc=5",
-          "date": "Sun, 20 Dec 2026 14:20:00 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يحضر احتفالية اليوبيل الذهبي لجامعة المنوفية",
+          "title": "محافظ المنوفية: الاستثمار في العقول قاطرة الجمهورية الجديدة.. والجامعة شريك أصيل في التنمية",
           "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MQkxJeDRQdkhjWEl5aDlDMnRGMVAzZ2toYTdvMFlMQXRROU83N1hzMDZIaTBOVng1RDVLWFUyd0FYMEZQN1VV?oc=5",
-          "date": "Sun, 20 Dec 2026 14:20:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84QV9wbHBVTEwwdFdIWDJnMDl5R19qcGIxcnk1czctUFJBTTFralBkcC1GOWlzd3NfV2xXWUFoeW9IbVhjM0tz?oc=5",
+          "date": "Sun, 20 Dec 2026 14:57:00 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يتفقد كلية طب الأسنان ويفتتح وحدة الأشعة الرقمية بجامعة المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80Y0l2V2tLUm4xb1h2d29GTExuWjVYMXRXbUZtdnFPa245VVJ4NHVyQ1RGbWg1a2sycldVVlpEZnZzdDcwZ0w4azVkZmZjR2FXNWlQV3JYUzUxMWNza2pJ?oc=5",
+          "date": "Sun, 20 Dec 2026 14:55:00 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يشهد احتفالية جامعة المنوفية بيوبيلها الذهبي| بث مباشر",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rQ1hSX3Z6ZXQwZEZJbm45SVhzeUgyTkFEeG5hTGVmcl9tX2pHU1Jyd3haZlJiSWNDOS1pRTREYXhXSnVmUURrQTRCbUdNUnQ1bHpPVUJR?oc=5",
+          "date": "Sun, 20 Dec 2026 14:54:00 GMT"
+        },
+        {
+          "title": "بحضور رئيس الوزراء.. جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yYmVQaHp2QTVWY2hnNFVTWGpnNFJEeFpYOTFYM1NBbmROY2NScHhZQnExZTZDN1k3X0Y0UDU4aFgtM2ZYNFhrMzgwY2VyVmY0bXFKdENZMk1CUkJN?oc=5",
+          "date": "Sun, 20 Dec 2026 14:52:06 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يشهد احتفالية اليوبيل الذهبي لجامعة المنوفية بمناسبة مرور 50 عامًا على تأسيسها",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYYXBWX3U3eHBnOUoyWXB5eGhLc3hndjdVaXZPQW4zdWJSNnRDVlU2NjItd1drMlU0anRRSVNFc2Ntb0x6QkJ5aWdZazhyVThkVkE?oc=5",
+          "date": "Sun, 20 Dec 2026 14:49:45 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "4:15 م",
+      "updated": "4:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
