@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:07:07+02:00",
+  "generatedAt": "2026-12-20T21:36:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "12° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "21:07",
+      "updated": "21:36",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "21:07",
+      "updated": "21:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52ODVZZXJFenhRLXlmOWE1aFdtQWx3X3dSS2JzcHEweHprSW1Sbk85Nm00VDdNejlSS09n?oc=5",
+          "date": "Sun, 20 Dec 2026 19:35:36 GMT"
+        },
         {
           "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
           "src": "أموال الغد",
@@ -154,35 +160,42 @@
           "date": "Sun, 20 Dec 2026 17:18:08 GMT"
         },
         {
-          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Sun, 20 Dec 2026 16:33:19 GMT"
-        },
-        {
           "title": "مدبولي من جامعة المنوفية: تطوير التعليم العالي والمشروعات الطبية أولوية للدولة لتحقيق رؤية مصر 2030",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14eHpfdjA0YkVpclBIMmI2U1JPM2JXbzZ6NkVwU2JvRUUzcnBPb2x1bjNYb1FYcjNoQVFqZHlHZHZfYWpidUh0YVk0eDZ1SG1sYjdHYy1lMl8xcXNX?oc=5",
           "date": "Sun, 20 Dec 2026 15:56:32 GMT"
         },
         {
-          "title": "مدبولي: تطوير التعليم العالي والبحث العلمي أولوية استراتيجية لتحقيق رؤية مصر 2030",
-          "src": "elmaser.com",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyMkctdUVQUUo5TG1OS3RjOVE0T1ZtQTluZGF4SnNDd0lsUmktc19kRDcxanlJUmJRZGtaU3o0OXdrRHRHZmdiTlJB?oc=5",
-          "date": "Sun, 20 Dec 2026 15:41:49 GMT"
+          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "21:07",
+      "updated": "21:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئاسة مجلس الوزراء المصري. Carvine · Born To Lead. جامعة المنوفية الأهلية.. نموذج متطور للتعليم الجامعي وإعداد كوادر…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
+          "date": "Sun, 20 Dec 2026 19:02:47 GMT"
+        },
         {
           "title": "رضا حجازي يشارك في احتفالية جامعة المنوفية باليوبيل الذهبي بمناسبة مرور 50 عامًا على تأسيسها",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EeWlnN09vWW9ESTY3TTdCa3o2TEpXUklOZnUyMGc1Z3YwS0c3YkpVYXJWNTdPNUdLT25QR1VGRVlyaHZKcXdfckZpQjg0WjRxZ3c?oc=5",
           "date": "Sun, 20 Dec 2026 18:56:22 GMT"
+        },
+        {
+          "title": "رئيس الوزراء وزير التعليم العالي يشاركون باليوبيل الذهبي لمحافظة المنوفية",
+          "src": "أخبار الناس اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43MXdSQU9QVFZMS3Y2M19UcjlIa3BYSmxHYmlUSGFIdzJSS0FMNENoUUZzemJEYUtUNlRwbEhHcmgtbkJXV1ZPX1FlaXI3T1pLZ0U5ZG16NlZGaG9YWlE?oc=5",
+          "date": "Sun, 20 Dec 2026 18:56:06 GMT"
         },
         {
           "title": "خلال تفقده جامعة المنوفية الأهلية ضمن جولته بالمحافظة: رئيس الوزراء: التوسع في إنشاء الجامعات الأهلية يأتي تنفيذًا لل…",
@@ -197,28 +210,16 @@
           "date": "Sun, 20 Dec 2026 17:49:00 GMT"
         },
         {
-          "title": "توسعات معهد الأورام بجامعة المنوفية تعزز الخدمات العلاجية المتخصصة بمحافظات الدلتا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUZnVQTVk2dzE2MzVlcUI4dXk3ZUlRaUN6ZW94QldWTFFUc3kwYUlYdEtlOWlsOXI0bHpIcVZ3WWNDcFIwUUZZRmNLVV9HTDdmZGR3S2h5dF9TTEsxLUF3?oc=5",
-          "date": "Sun, 20 Dec 2026 17:35:00 GMT"
-        },
-        {
-          "title": "رائحة التحلل تكشف العثور على جثمان مجهول الهوية ببحر شبشير في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQbHJSTmhGYUNfclI1c3VEM1d1VjlNV2ZkZmZzcTBDNTl0VFpldGc4MXh0bERIcjFzdUxkRE1xY214eFdMTTZ2UEFPdHg0V3kzTmV4SUhjUXV4eFZscDYtc1B2M1lHX25RQmZ2M3k3amdhMHU0ckdhT1VhRGgycUM4QThiTGJrSTJTczFpajVEQ3Y0Nklja05xRkJjWHRQUWR1ZXBaZDNjSFNZQTF1MmNPTFVfbVBXY3FBWmU2ekdKdG9hM0ZSSXhuSlBrMldhcHdySHZqS3VrWWZjaDRPMFdPWFhxbk1Md24xY2xIbUdobXUyTG10VjllR1RiYnY3OEpra2U3OVVDRHZ2TXRXN3Vaa0tXNldDRUk4UER6NFVQa096SWFjZjFhNndaa3d2OGxabmVkMHNqVUI4Wm1IYzNrb3o3UHZrUWRVZ2JnZGxCdmZXZHZhTzZsNWdXbDd5S3JydXkzLUFDVnhGODJfZ3ZCaFRpc3RRUXoxTGxINUZ2cll3N25nc1Q4NGJuZlBvZGYzSDlidW9sTG9UV0ZEbXRLRUpfY1JlOTZXc1Zhdk1oVl94cU94dXp3RENGOUVkU0k4SkNnM3FhQmFRSWtCZHNZSjcydFNjd1I5VV8tZ1owVG5ZcEtlYjlleEFiMzIybmkwUnBSd1ppcEhYOHY0U1piVG5mSjUxOHJkZUhONlEySkJ6UGUtTXNrbm9HT0Vaeksya2lsbXBFbmRseVFmdVJ6dlRwMElTeExtMU9uLUtaZW1TcHlOLUhBMl9OaDRQNldOVVlyOU9sTV93SWdyeVdR0gHkBEFVX3lxTE84a3lHWXFTTjRNYmotZ2NwNVhIRmliN29Yc1kzUmhkUklmSzdFX1RmUGpoUWVKSHJ0YllqVHhMX0lJWlQtaDhub0ZSenJ3OFpROE11SGtfN3F4cVR5bVBMdHdQM09scnhaQ2xMMHpObWJVWU10UDFCVXpfLWQwUFZZY3FSOE1rcjA3MmdDbkVlMWVFOXVuREhiczkwU0VzaXVkSkxWWHNxWjl2SHFqNFNFMDBZTFE3SlhIVms0bm40dmVKOTRyaG5lZ0Mwbm5sUmlQd05iWnZVbXlVUlVQTjdqT2hSQ0xvcUpWTWR5bmpyYlc4OUR1Q2FjSjlQU1FKMTZIVkx6MEIxeDdCZkFHa3ZWV2d1NGpCNmM3czZpUGgzQ0JvRGRkY1VObFNFNjlGZGt2MnFlam1jazM0QkpUZDhiRFBOS0dXVGVBblVFS2phTElpMDZlSkdmaW5Tc1FnS3pSSHFWX1ZIbjJ2aVE4WkZKS1NGalkyS0p6VlJ0ckx3akc3MTlLRzJGbmI0V2xiOHZrRngyM0pqRkhEQWctTU9aal82VXBielhxay1hWG5mMzE4ZmplNGVNWUJLMEhUMTFkUUNLTGxqZ2RJV09kemVWZGRjSWExeVFwQkNPbkpha243akxuWi1sUXd3Qi1GLTdVSE43NTFWQlN6amhmeU5LamxmX0J0Ym5ieEE5OFZ1UXFKMGpjcGJtcFFMOGdoSWx3Zm9QTTNGbVBlWFlEQm9qck9jd2RPY0tDcmZJMjJ2Z2dNc2FHcXNCT3ZPSTAtbEJQd1ZRTERacTM1ektkUlc3OUNRZg?oc=5",
-          "date": "Sun, 20 Dec 2026 17:30:00 GMT"
-        },
-        {
-          "title": "24 كلية ومعهدًا تخدم 120 ألف طالب.. جامعة المنوفية تحتفل بيوبيلها الذهبي بحضور رئيس الوزراء",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMFlFWHVCbVdCOEZwZDVreU1zOEVvUEJKX0p5eU1WTXNudEVHVk1UX19RdjRtOVVDMi0yOWF3QzV2Y2g0bkFqTVY5RjZFeHEyVFR4d09KRWFfbDRockpFUVJkSU1XSTBLaXFXMUlkWXVYaUl4dHpZcHV2UDFIMkhpS3ZQcThXdXpvdFRoTGZWR01YX0RUdzI2TUZVM1RBY2NxM1BPTGE5SVZlMnZvczlVWmFUS2lQVjBDVDJfalQ1dnFZOXFoNWo3cm5GT0NLd2h3VUwtVjFXVDR4RFA2ZUV0VnotemV5MGNsU0hQSWVkOGU0OWJoMk9vQUxpR0hqZzRPd2ZlWA?oc=5",
-          "date": "Sun, 20 Dec 2026 17:26:19 GMT"
+          "title": "ننشر أبرز تصريحات “مدبولي” خلال احتفالية اليوبيل الذهبي لجامعة المنوفية .. اليوم",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdF93UGNRc0FyLUFUVUJMbVN3OWR0dS1hQU1QM1Noam1BRk9PYmhnX19hX3c3SU9FSVk0NHNDWTJmN2RfWW5xRmxNbXozWjdwUFBHSkdsZWpKMURsUkFrMm1rQ1paRDFGMnFrQ2dsdFpBbmVmTXFtNm1sM0hFd0J4N0VfOGgzVFYzcmNwSDlpSTczaWdHYjI0UDNyQlV4VThxc1FfdzFDTGxKWDk0TDZPc25PYWM3aGR3Z2lOeXNKVlFEcVM0VHY1N1VUNG9vUUdhMDZwVTN4a054TFMydWlJV1RZN1FKQ1hmWG42NDNBUmRfeHJ1NUR1NWRCZkVYZW9XMUpqcmp2YjAxYlpkRTBZVVozbEJBZUNQZkpMOUJZbUk2bGlZSnVwTkZsZ3cyN2FWVzRSX1UwNjNFakxMdlM4MVo4MEdvNnVJakpoNQ?oc=5",
+          "date": "Sun, 20 Dec 2026 17:48:33 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "8:30 م",
+      "updated": "9:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
