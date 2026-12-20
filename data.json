@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:04:04+02:00",
+  "generatedAt": "2026-12-20T03:42:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "03:00",
+      "updated": "03:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "03:04",
+      "updated": "03:43",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Sat, 19 Dec 2026 15:42:36 GMT"
         },
         {
-          "title": "ضبط 346 منتجًا مخالفًا من السجائر والتبغ في شمال الباطنة",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
-          "date": "Sat, 19 Dec 2026 12:47:51 GMT"
-        },
-        {
           "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
           "date": "Fri, 18 Dec 2026 20:50:17 GMT"
+        },
+        {
+          "title": "ضبط أكثر من 10 أطنان دقيق في حملات تموينية على المخابز خلال 24 ساعة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxObVZ3alMzX250YW9qNkxQUGdMazBzSHlNbHZxemVLRlh0c1l3SzV0b3RGeHlkLW5Xa1NuRTRlQndlblBRY1lNVTd1VWNQVERlZUNvVDRIYS1lRzRGcThubUptbVJ2UThJcmJuRnNfckVhWTNWbWtwYzZORi1pS0ktZS1RM1ZFcFN4ZWVzX2VSMVBwVDJ6NkNpYU9zWHBjSXlMQVZVS0dCdnd0eTU3cGljRHVNeV9mbG9sdG1aWS1qSFBKUk5haFo1ci1ySHZyZXlaSWYwYU9aTkg4MHA1YWgtcUx6S3o0elpDTlAzcHljNlZjOVRpVHgyR1pVc1ZlT1UzeXNVYVJVbVdWejBFdXFZTWw5R0lJVVNNSkZEUnp4S0wwNF9DQmpGWUhhSWladlU5WlRLV09VdGpsQlY5YVhYTzF2bURMWG1GZlAxWEVYNEFTZWdMUUVlMHJVUW1LTU1ObUYwMm5qYlUxM3VhUlgzeFlvdE82REFrYTZxenYtdDR1d9IB_AJBVV95cUxPTzBRbm83N2lkS0ZPenBRZU92Z0FVTHRZa2Z6OXE5b2VVaHVjQXROUUVlT2tRN2NjemVwd05zeVJfYndDaGgxUnozMThpbDNlaUVFMzd4a3pwdldETHNkbG5UVDZCaUI1WVZtaEcwa1RDZENLYU5NUHowbXZtS0xqaThWaGhPaWtYeXBRdzNyN2tXVmdSUkFjZG8xd21SREhrYnVlWUZIU2hkc2F0R1pITUw0TjREcTRkN1ZjTDU2akczbXJ4TUkzc2VhM002c0tQSklYZ1J0NXBQNjFJUGZmVHhCa0FwRzMyaTFBR2tBMzZsVmpTNUlxd3Q5X0NMdGdzRHpUUC1fUzBHaVFQelowa2ZzbERLeWQwYi11dWpKcU5DQklQTUE0RVVrUWdmclZndFN0eDVRdnc1amtTNnZ0QmM2cnFFV2tORTBLbzdSRWUyNDg5dC1RTDRxb3dPaDlfbzlMeHJpbFRSOU5obGxxQmZsZ282Z1hZd1JvRQ?oc=5",
+          "date": "Fri, 18 Dec 2026 11:29:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "03:04",
+      "updated": "03:43",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "03:04",
+      "updated": "03:43",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "2:45 ص",
+      "updated": "3:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
