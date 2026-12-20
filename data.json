@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:51:00+02:00",
+  "generatedAt": "2026-12-20T19:04:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "18:45",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,15 +89,9 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "18:51",
+      "updated": "19:04",
       "source": "Google News",
       "items": [
-        {
-          "title": "وزارة الاقتصاد تبحث مسارات تعزيز حماية المستهلك واستقرار الأسواق قبيل رمضان",
-          "src": "وكالة سبأ",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FWFdvRnNyOXMyNDBiS3NQaF9yUGEyTG5fZGZJNU5tdXh5M0Q5NUxIV2N1UW9XM1diakRpdkczLUNnUUoyLTZQblNoX3A4MVE?oc=5",
-          "date": "Sun, 20 Dec 2026 16:43:24 GMT"
-        },
         {
           "title": "جمعية حماية المستهلك تكرم القائم بأعمال وزير الاقتصاد والصناعة والاستثمار",
           "src": "وكالة سبأ",
@@ -127,12 +121,18 @@
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPeW5fak1yenB2NGlZME4tME5XX05Rc25IbXRuX05tdEhCS1RFTmlyaUdJMDI0aTR2X2FRS29sUHJhbzQyUzl6X3pqMmNsd2lyUndnTmEzaUtNMUZpVHFhdjJaUm53dEFpb1ZsaGZNdzNjLXF5ZHQ1TFdVNXd5bU5GdW5FTXJPaG9hdGU3RU00eG9EakViX1RSUjhkU2hDVW5yaE5qblV1QWVQRjZwS2tyeWxrMlBKdDNTNl9VR1FGVVZERDh4dDJtQUdESzVwYVZQbm5lRFRYVjZrNEtRd3hMRmRNaHh0TVlnbjJrMVd1dExHNFRlbVlGVTA2WE9Obl9lZGRJOFBNZVAtMEFDSlB1aHFjaVZzQ09ZOGk0VnN5SERuQWJOMTZ4N1VJcGhyVGQzUnAzTThuRllrNGlkdTU5bnd2VVZMRmJFN251eEt5WHFtVFh2RWlZQlpuUVh3b3VwR3VnMlQ0WEs0VHdWMDF3bExraHVxT2hKNVY1MXNIYkp4cUFUN2c5bFdMVVQ1NEFlR3I4TUcwcndmd3BkdXhzWktid1ExSkYtdWlsZW1rd3RTNnlHZFlYek5helpkN0tORVNKS1h6UEFFbFZRY3JPcEdMU2VoZTRWMWg5bE9fTW0wWWtUckp2NDQtcjlxZnE4VDFKOXk2REhRUFpEanVrblVxSnNmcUl6dzh1VUZ2LUpwTFRKLUpnYnNsOWFPZVl0SWFqOTJoekFnV25aQTJrU1NzUTZyRnFCc3VuM1FFd3M0aXozN1laOGFWMA?oc=5",
           "date": "Sun, 20 Dec 2026 13:46:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك تطلق حملة رقابية توعوية متخصصة بجنوب الباطنة",
+          "src": "جريدة عمان",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMemFQbjQ4MWFSb2hrVUJnZ1NQTmJkaDA0VzQ0NmNKQmNNdDY2UlNfS3ZpeklWSlI5aEltZzBFU2FFYnplSWxNcDZtR0xxTFZsRmfSAVZBVV95cUxONGR3OE1yRlp1V2VQemZ4TnhJdzA5aHY3dXBLSEgzcVgzZjBiWEV1YzhobXJIeUVhRldZVVNRN3dsZFdFRTdGTG5GcXdLOUt1Q2JFZmNPUQ?oc=5",
+          "date": "Sun, 20 Dec 2026 13:39:30 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "18:51",
+      "updated": "19:04",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,27 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "18:51",
+      "updated": "19:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "مدبولي يشهد احتفالية اليوبيل الذهبي لجامعة المنوفية (تفاصيل)",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYUHljNFg3c2w3amtxeUFfMFZERGNIR1RzRlhnWlY1V2RZMWZkcjhlQ2xMQ3JjVFoxV01NamdwNXFQY3lfdWI1VTJpdjdMMDBCUjBYa2lYS1lJcXF3dHlR?oc=5",
+          "date": "Sun, 20 Dec 2026 16:55:00 GMT"
+        },
+        {
+          "title": "مدبولي: التوسعات الجديدة بمعهد أورام المنوفية إضافة مهمة للمنظومة العلاجية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5",
+          "date": "Sun, 20 Dec 2026 16:53:00 GMT"
+        },
+        {
+          "title": "ضبط عاطل يدير صفحة على فيس بوك لبيع صواعق كهربائية محظورة في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPUDNiaVVKb3F1WmpmMHRDR3FNWUNwLUduR1ZlMDlWZlZFaUZES2FWcWhwQUN6eXdTeDROem0xX19wUVotNG9oVmJUR3ptcURzai0xSlhFY1JVNlVRQVp3SXFwZVJZYjZRVzdDWHpqRnNlZXl1WnJCMzlZRlJVd0FGaDkzV0pQQVRraEU1Tng0UE04UU1pS1lJUVU3aF8wdHEzLXM5MTlYNlpDVVVhNGVKaktTd1l6aUxPS29kaFRMNUJhT3M5VkdRdG1uN05nRGxjV0dVVDUxZWQ5VnVQMy1oMmZoMzloTUxEOU96LXFiVzRPNWZleFlBcVB6bUVfaGZPU2xRb05JY20yTEtyUWxfblN4OHQyUnVUZjAzSHFBSTZWWTBBLTR2NDFjWmV4VFJZemppOWxoeVh0eWFfSGp3WVFPQzU3blNITC1uWHc0VGdOSFRkZmNzN3lneW1GSUh0eG1oaTQtMWZ4bTRvUEF6bzRpcjFWSDMyTmI4Q2c1OU1lZnd5QmtCdXlYdHRRdHF5NWVZdzdlbl9NSDB1M3lqajdEZ2lCSGwzc1BhcGJxUdIBqgNBVV95cUxOYmthb0pBajRfbkxsRU1LNzJwTDZZeTR0eUlWZlh0T1pfOHlfYWY0N2ZJM0pRd3hKWFVQNS1EbnBySmR2cjZ2Nm5Ecy1PVTR1Q3JVbWtpQWVrSjZaX2dVNHBvUFpSSU5GN3M5NzM4N1BpdTBLNTVXaUNrcUZ6SHNqdjJoUlFaa3hRcUV5dDEwWEgzdW9CcjhrdVE0a1c3Y0FnNVJWRHdVUWVoa3ZZdTJUVEMtSGx5a2NjVUxfdDlGWFRDQWs5Q0ZKMThLelcwSE1oVlFpOGVwYTRSWmhvTUdjRXRvb2pOdGxuTEltNFRQYm5VM00wcWpuMzJBc3J0MjBYbHV6RThUTUotS3dvSkROZTlvclQ5Y0pJUkotLWdVbWhzV3NMYXdfR2hzT0xuY2xuZGw4RXc0aE5tZ3U5UHhRczlMbHJob1hpNnc1TGgxZDV1TzUwaE5ybmJlRDhLRkMtb28tODFBQmFVbTU0d2VFX1NoazFvNE9Yd1VzYVIwWVJ1bzQ4VHBoejBMQlhreXhZWElMdUphVHN6Wkw4TUZmNGhDc1dUSDgzSHc?oc=5",
+          "date": "Sun, 20 Dec 2026 16:48:00 GMT"
+        },
         {
           "title": "جامعة المنوفية في خمسين عامًا.. من حلم التأسيس إلى صرح علمي متكامل",
           "src": "بوابة دار المعارف",
@@ -187,38 +205,20 @@
         {
           "title": "انقلاب سيارة جامبو محملة بالمواد الغذائية على شريط السكة الحديد بالمنوفية (صور)",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxQWWVtU0EtdUVrQ2pYSjlsSnBCbk8wd2tnWlU5Q29LT0JqOFptVERfdF9oUi1iVDJDUDliN2lCbndKeFA0MDc2WW12a2hKdF9tUTZ5X21HcFJBdE1LcEdwZmxBWnNOb3RpMU4xcUFQMzU3c0RzdDV0dHlrdG5VajRneXBJSjBhWDdRNUMtdzRXU3F1YWlLUXFGOU9URU5ucVB0YWh4WnpKMXJiTXRmREZIVVhOQ3Bfdk16ZFFLY09TbVMwZW1NbmI1eTVneXdYM0ozXzBnVWZvLUU2eHd0Q2FGX3Nfd0ZieHRpSGoxalpNVDBXTXFWQU9XYzhfQ1MxYjBGTDJPTExZMktmV285MDBmM0lfemZVZ0JObGZZZlR0N0w4YkNCajhQcm9Ta0pJT0xac3BWaTdHUlZ1WEpWMnYzTVRITG4xWm51dWhabndYRlZscmd0TW5BYU5rWG5vbWpxN0QzUGNIV09GSU5OQU1nYUYxaXROczRQR1hrWVJ6WDR5ekltUzBHa3JKbEZ2U245NTRJU0p4YjRKRlpYRmlkay0wNDQ0VVctQ1FGUDByOXlRTjJaSW0xbVhTMkVXYmdtd05CTTJ5Wm41ZVNubG9WWUZXa3dXMUlFNk0xNVpzTFczTktmWEZrRTZYNFdVdHJibU90b01JNHVrUm9lY0QwcjJmVWxodmhvODkxbl8zQzNIMS1BelpnLUxmUEJpLVZ3enM3MmI3aERtZVpZeE9xNU5WTmZRVXlPREc1UmZQSkN5anRWVTdUYW4wcUtxT1ZLMlg4eE1ESVk0dmtsQkZrQVd4MHQ2UU9lS2EzcWlVQ1QtQkREWHhmdDk3UklFZ9IBngVBVV95cUxOendvMENwaVJ6MDlqVDRSZmxXdkxWdFlKMWxEb184R2dxUGlTRGZaMnBmaGNNVmk2SjJqYUNzeDNtU1Jybnk3cnp4aTZnVER3cG5URVV2R2xnUFRLWDNKODZHX2RXc29Mb3lvWGlPY21lWTlMam5jck53cnFQOWYyMWdydzdMZ1h6d3lyZ0hvU3RfT3NYM09xdkhVb0g3WjB4X3EyQWxJcTBEVG54NklIYTA0cVVWMGNMSWlHSWh4RXg3T2h1VTFhMFhvYVNGTEhsN0VCQ0pSZnN1enY4dVBPbWlPMUJKajNPU1k3dnRhUTh0djAyMHp6ek5VZzQzVUg0S0RqcklHMHgycVE4SE11dV9ic1R3dGdJaVJGZkFsejVCR0JlVjhxNlllemg5YlI4UG0tbkJLVDBOU3BjYWh5UHAxLTBvZUpXS09UUFQxeW1lSWZKZUpUekxTNFBtT1pLTy1QODBkLVVLbGt4ZnUzN2xIRmxDZGgzRjVrUVFnaURPX25tSVRJOVpoWVdsd01XWHhKejI2ZHh2aTFsM0JqMThHYTE1Sk0tTFJHYTZwckZwZEExWm9uM2JaeXkxSHJyQm43TFVVdEJHMW5fYjV4RXdvelliTnRUVHVTRWFtSi1LXzZzd1prYTM3R0VvOUhWRUw3cWF6NU1PUlg5cndRV1EtSmZOTGhFclVBOGdxTHpsTlJBU3JrWXlpR2JVT0FnSHRKeFBxWURob19lbjZUQUpBRmNEd0o0MVFiaHNwWDNpQTM0ZG42Q2VJZkVaZTRkR0FtMmFycFg0TmFGNF81WGpjcDJsT2JYSTk3SGRSbGZCREdlcnJuNnB3UkFsZWFFaWhTMmo0cHAtaFBHaFEzREF1TDdqMHYyOXI0TjBR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxOVngwekZWdmdSMU9mbjloOWFZWTI0SVM4LTJNQVBQUG9QX0lMMjh3U1ExNDNHN1E0T3U0TmdLOWx6X0pDYWp4OG9DbksxaHd5YTc3MTliQkgybEw5Y0laV21qZkFrcC04RnZNTnF2SGVaVWswNGI1N3laYWpvZnh3QWdXR0tiX01HSkVRdHlXd09LTGxJNHA1RktZZlNRZjJGZUV6Nm8wOG1BUUZlS2lFdXhmT3ZPQnNrSm4wemtBYXNrd3V5REdZel9LeEkxalZmWjRfdFRNNXJyRlFRTG5NbjZKRDRXZ1EtNmpPRFlIY0J3bjVmcVlqNkxpZk9pbDRtT204SmJMaG9YNkktNVRSS25VcEJvcFk4eTYwUld1aFM2VW05d1RCMzN4WTJqM2t6MVVhQ19JX196eUloV3JFczJXODdDcG5UbmxfaDRLX0JIMFgzYnVVUFhiTUZZbGxvS3BfOUFyeV9aOWctal90Z21wdTY1LUJialdrcEVRc2dubnA4WmtkVkozUGViNFNNWnA4eE80SU9iZW5LUmZ2OEdEVURRRDFJYjJOVGNPUVB1RUR3Z1F3amRpR2JfcDBsOUszWm80N19MN1F2dDg3WEowY2R1MjN1SGNUWk5yN2RhN0ZZUWVFQmx1NE5IYVJKOUd0LXppQ19iSUJLVDJRbXdTdmRTa3YzQ1ZfaDJHc3k3TUUxaUZlbFBvU2NXS2FzTjh2V1lHcFVENGVPQkFOb3ROQlVUTE1fVVZ5YjhfdFJBMUt3UEJMRTZTT2pFUmVOaU1fQ0JIalQ2WlFPQmw4M2FFM3JQSmNYempwek1BZlRXYlFOUUZramx3ZDNqcXVZNU1fcFE3T1NWbmRqQUtoWi1EQkdpWExi0gGeBUFVX3lxTE56d28wQ3BpUnowOWpUNFJmbFd2TFZ0WUoxbERvXzhHZ3FQaVNEZloycGZoY01WaTZKMmphQ3N4M21TUnJueTdyenhpNmdURHdwblRFVXZHbGdQVEtYM0o4NkdfZFdzb0xveW9YaU9jbWVZOUxqbmNyTndycVA5ZjIxZ3J3N0xnWHp3eXJnSG9TdF9Pc1gzT3F2SFVvSDdaMHhfcTJBbElxMERUbng2SUhhMDRxVVYwY0xJaUdJaHhFeDdPaHVVMWEwWG9hU0ZMSGw3RUJDSlJmc3V6djh1UE9taU8xQkpqM09TWTd2dGFROHR2MDIwenp6TlVnNDNVSDRLRGpySUcweDJxUThITXV1X2JzVHd0Z0lpUkZmQWx6NUJHQmVWOHE2WWV6aDliUjhQbS1uQktUME5TcGNhaHlQcDEtMG9lSldLT1RQVDF5bWVJZkplSlR6TFM0UG1PWktPLVA4MGQtVUtsa3hmdTM3bEhGbENkaDNGNWtRUWdpRE9fbm1JVEk5WmhZV2x3TVdYeEp6MjZkeHZpMWwzQmoxOEdhMTVKTS1MUkdhNnByRnBkQTFab24zYlp5eTFIcnJCbjdMVVV0Qkcxbl9iNXhFd296WWJOdFRUdVNFYW1KLUtfNnN3WmthMzdHRW85SFZFTDdxYXo1TU9SWDlyd1FXUS1KZk5MaEVyVUE4Z3FMemxOUkFTcmtZeWlHYlVPQWdIdEp4UHFZRGhvX2VuNlRBSkFGY0R3SjQxUWJoc3BYM2lBMzRkbjZDZUlmRVplNGRHQW0yYXJwWDROYUY0XzVYamNwMmxPYlhJOTdIZFJsZkJER2Vycm42cHdSQWxlYUVpaFMyajRwcC1oUEdoUTNEQXVMN2owdjI5cjROMFE?oc=5",
           "date": "Sun, 20 Dec 2026 16:38:32 GMT"
-        },
-        {
-          "title": "مدبولي يوجه بتوفير جهاز علاج إشعاعي جديد لمعهد أورام المنوفية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kVUg1b1RKblpiUldGS0V0WThCSGFEd2w4UlJZaUdkZWxPQWd3OTJyMF9ZVG5hd01KNGtHS0Npb3dEbzFXbUZV?oc=5",
-          "date": "Sun, 20 Dec 2026 16:29:00 GMT"
         },
         {
           "title": "رئيس الوزراء يلقى كلمة خلال احتفالية جامعة المنوفية باليوبيل الذهبى لتأسيسها: الدولة المصرية في ظل قيادة فخامة الرئيس…",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPcTkzVWxkWlp1ZlZPUV9PM2xhV0FzR29CR1FPODZfVi1OUHJwNE9WZV81NEtVSE5vNDg4TzB2Y0lDYzVGUzBISUZmb0tRM1l5ZWpCeS1JOWNZdE1Bc2xaQ1cxeHB5OVdLakNxa3lSbl9vbVhlcHd3RFJySTItbE42Rk1kMk12T0R1cWdfT2VMZjc3WGNHTG5NNWxRYjZiTXFkaWI4ZldKLUszcU9MeVBmYU5RblBTMC1McDNPLWFUNGRaT092LW15VWdpSkxSY2lNd2RrWnJROFl0RUswSGRsTFdQOUI5Uk9QZUliN3ZsVmtod0QyYWx0bzdoZk5BdFpLaVFpN2ZiX1ZFOTg0ZGxsa0ZBOHhqeTRPTFBYQ0FVTXYza09SdEJCS09HV19oMngzeW5RMkZKcnZGMVVndzNwcDBnYklnMjhqcnZ0S1NqaXNnZ2xRc3YtUHRBSUdtR192OGZIeGVDbU84TnJKRG5aWmd5WXN1WjFwWTBQVWg2NXQxQ3Fva01oMmRiRmtzdmlIZDZIWTNRa2lieEFvdDdsRXJKZUVTYnc2SDJENDNJUUM1bGNNa2hxdkRrSTJORjlfSEFSdDlUQThZRlZJQVUxanhoWmZRbTZHc1FVdnR5a1dIT2NJVUFzeGx5d1dRVXI5WG5oMzcwbGFVbnRPbFk1MUFuOVZQOVpqVUNUUGhhN19oeUdheFZjS1Z1NGJSQmhMajJhMnRRd0RJRTdmSUxtZEVpeUlTRFnSAbIEQVVfeXFMUFlUS0J6Nm0zVHJvLU1mb19qa01rcVJaMnRuS3c1SnVSYkJuS2lEeDAyaWlsendaRWpFZGtjN2VtSjZNbjJyUDFES3hWdm1takZNUHhGS2syZGpGbTI5RGx6cHlndVFpQmJ3dWJSNlgxRTRGLU1SZ0ZpTFZoZnBVdlMyNDhkeDFFYkdPT19SWUNBcXJiaUM5aFJ3d21vUFp3cVdGU3hGaTRrTE9mYjdHcktGZEMwRDFpUWlEbG5LYW4xbXVuRGZNMl9KdHVZQzYxZml2OW03S003RHFpclVUQkJGTTZRYmRBeDJwVE9US2I5VVp5NEp5SWNCem5vNkUwMU10QUFRTms1UWpFdGMxRVFMbVBBVHplcTE4RV9NaTd5UW1Xa3V2aTRrRjRsOUhGMnRtc0lUS2RkdXl5bTV1Ukt0TGVSUlBpckdfcnU2WmxNRUdWS0hVUWQ3UEZjYnVBVm9xRDJYMGRqSXJyWnZnMXVsaEhlRWRiQk1pOGZpbVNLbEJnbG95MVRzV3RGQ3ZKZDFPemxaUzUwN0gtWnEwZkNOWjlPOHFuU3o3RHI0M3c5aG5uZXI4aHJVbERzV2IwQkZqTzRQXzlkcm9HcHdPWW5fMmxqNHA4TU90MElMZ3BoQ2Z1Szc2NFJBTmlQeVVJcnBYSlppRkVCcXFkRFRaUDFWVG5CRUhoeWUtYXBsUm5sRFVILUpVSHUzNUlvSlZfQi0weXI2VFFiMm1pNk5WTHRWQQ?oc=5",
           "date": "Sun, 20 Dec 2026 16:22:00 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي: جامعة المنوفية شريك أصيل في تنمية إقليم الدلتا",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sdENmUE5icTBuTGpzTHZMRG9ZbEg4RldqR2RpbW12SFJTWDFxTjBNWVYwS0JxRE5vN2h1RFlpYTRfSkRFdEV3?oc=5",
-          "date": "Sun, 20 Dec 2026 16:22:00 GMT"
-        },
-        {
-          "title": "مدبولى: توسعات معهد الأورام بجامعة المنوفية مرحلة أولى من مشروع المدينة الطبية",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPZElKRkpQeEIxaTFKVWNDdElTZWZ4bERBaUhUN0tEak5LNEtSZVFPNVM5NzgxbmZnbF93c3MwZnRlUEF5akxBaHlLRkZqUjJlNzloek5vVC1iSUo0R0RqQmJfRGI1ZUVSNHhSSDlnb09PdGNpYU9YUG5TLWhJNkQzRFNtZndmdmxubnVneUV2M3BidUNXM2x6U0U3NUF4Um9iYU9sTUxBZGNSUmZXZzg0cFRMYXJwRVJJX1lrNHBTUVRlTzFmN3pCRGxpbzVGRlBtS1g0TU54alN4QXVObEdtLWVsc0dKOEV3b0dEZWVtMThLNW83MTZFSVhza0pOVmRGZkxfVnI4ZVBlUHVjeTZoSFZvTjlHTTB6eDh3SThXQVp5UTQwVEtpa3FidWVZcHFXTk14UkN2LTg0NEpOamtKMXJEYXppZC1GTzIyX2EyR0ZZNXBUdG9Qb0YzN1VZdi16LVBwcFpWdlNXY2dKeEdyZ180b01aS2V6MzFrM2tzbFBVSkRmWnA1NnJQQkFTRm55NHRpTmhybTVfZnhyclpfbVRTa3FjLXdJTVBsaWJxVE4tTEUyMlhUcmx0WHI5VF81ek5CdHRoV1FfNmNjWjY0N0NzT1RmRUdIVnhoQldnX0FmbFRBdWp1a09QVTFxeWdUSE1ScFdFeEFsaWlBUGxra1hRemh5Q2VpM3c?oc=5",
-          "date": "Sun, 20 Dec 2026 16:16:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "6:30 م",
+      "updated": "6:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
