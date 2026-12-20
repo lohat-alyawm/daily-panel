@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:04:07+02:00",
+  "generatedAt": "2026-12-20T17:33:16+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "17° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,20 +89,26 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "17:04",
+      "updated": "17:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "إيمان عز الدين: «صديق المستهلك» خطوة ذكية لحماية حقوق المواطنين",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNaGNNZUw5bVRhaWdwOFZDT1NUVUQ3MHVfeUYzc3JxNVNFS1E0bHoyOEdXYnd2cExlMUk2bUg1aXVka2tVc3R4MkZ0dGdNVTVfUmlveGQ4NnlYYS13el9hOUd1c0prU2ZxaDI4Mk9BWHItMnBMVWw1ODdUdGdETk1yRXByeC1oLVZXMzY3bGV2RC05dDY1UktVVEE0VGJqZzBVTExkTGFZQlJjY0lCNHVFUWhGNm9pbFFRbjYzNFpLMXVPZHNuUkdOZkd1dEZHeWMzUTkzT1Rwc0pibnJCN0ZCR3VGWm1lWUdkY3duNmJjbm5qZ05Qbk12WVkxQ1ROQUtPalB6Smd0TV8wZFpfZFRFTkoydmNKSmZ4UTRBSG40NjBPUlJzZ3FaNHl3cE9HVTVyNG9qUXZwRUJ4V052dXhGa29aSjVNUktSZWNHakp4TUpZRGFETktBZDVKWDExa2xNRFdnNnM1NGVRN0xiOFZRS0tJOWxXTk9NYjNHaklmb1VqTWVGTWxrdGRkbkRnX2s0bDdkTkl4N1BILTNLVzdjLVhZZTV4TWw0cDFrNFFmM0pRN3laQXVxSEhwNnd3eHFzY1F3QVdnUFlpMFgySks4bWYyN1VveGlBVFhua3p4UzBRMTVDYllFNXJ5ZUZuWjlkaGVnYWczZGcwM2xXcXNWQWFWX0RoSHhJejQ0T0piTdIBigRBVV95cUxQbHRSQ29nYk9GdTdELWlMcGNtdGlzaWVidUctb1lyb2gxc3JiZE1wUjR0WDB3UGRBcVZkd3JSeFZvWkt6YkF3SC02a1hOZEoycTViM3Y0dlVDSjZxd2k4TEx4d2l0Tk1rUEczSWxoVE1fQmpPZnY3NXBSYmpXUlRHb2o3bnZHX3ZGcWtkZE1Nb09jOFNndnliTm83ZFFwdkhDajJEdHU3WUxyY0NVdUhxZnB5YnZhRW1YVkJoWkYyVnV5UHIyWWg4dUFxS2tJUlo2YTVCc1VOVmNWOGdPVV9PN1ppQWZRUVpVeXZrM1Y1WnYzd21HTUZsOG56V0ZPYm84UFB1aXpQSVRWVElGM0doY1Roc3ZKV0JNdjNYLUgtSkhaSThETXRlZXk0WVJmU3RNSzBrSzlFNkZOOVkzNlR6dF9ZVzF5cDV6eXA5MjBlSEllS2k5NEtBRFdTSXluUkoyU3VsUTJkMzVJTThPZENhSnpVQlVkTmttMnA3R0FDREk0Tkk3VDkxaXdPY2JudWZfbk12LVFtMHp0MWMxeUNySUtkWU15REl6d0VYamZJRjVwTFBkNFNJRlVsdlh2ajJKN1Q4NnpPeUtRQzM2b1VBWjJuM0QyTzlqWjRnUDRmV1JTZDZvRlJMdzU1TVhlSjJOYV9sTmZXQU91ZmRKS1Q2MXZ6NEwxSU92SlE?oc=5",
+          "date": "Sun, 20 Dec 2026 15:11:15 GMT"
+        },
+        {
+          "title": "قبل ما تشتري مؤشر يساعدك تعرف الشركة الملتزمة من غيرها.. إطلاق برنامج «صديق المستهلك».. حماية المستهلك: شهادة «صديق ا…",
+          "src": "برلمانى",
+          "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPbnMyWGdYMlBBN3BzZ0ZneWhmUE41eW5XbF9hYjM2Rk5zTnNfMEhieTBUTzlSTEc0ZDhPOEY1UmFuU2pHeTBNS1dGaUlVNllodGgxRjlMOVR5VDltcmtKRDFSdkZoTnlUeF9vSXItUmZwSUNyYWUtNUxwdklHZ1JIQU5JblZDemlpT21uRXhMMUJCNGRsOGU5ZXNhaG03cHZwR1pWdldWNVFzVzU2Ymxwb2dVb2xSMUQtUV9kOURCOHNDTEdyNjlXZUl2OGVRN0Y4YTBTQ0xySkZPNmpFd3dSajBtSk02UzY5dTdpNkpJbVNNbTBfS3JzN2FzbjRqdWhIWmpCLWRocEFfOW8zQUxLbG11WjJjUnJYOVRvZGtFeXlHRUF1M09fOW5lZVVwLUVzeFhfeEJacG1RTjFsWWFISTQ4elM1aVZ1ZVlIWUtuQW5Bdi1FTFl5cHV3UDlOS3NBeWdWdnFEZFVoblI5eVZIdExqOFRvQjItY3owQUtYUU9BT0daVEZQY3JFSk9STEwwS2kycXIzcTJ3dGk1TGE3VVBULXFlVDN6N3ZqZkZPdWc2QjNMdmQtQnowendFSU55SGpSRg?oc=5",
+          "date": "Sun, 20 Dec 2026 14:00:00 GMT"
+        },
         {
           "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للشركات والتجار.. وبدء منحها يناير 2027",
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPeW5fak1yenB2NGlZME4tME5XX05Rc25IbXRuX05tdEhCS1RFTmlyaUdJMDI0aTR2X2FRS29sUHJhbzQyUzl6X3pqMmNsd2lyUndnTmEzaUtNMUZpVHFhdjJaUm53dEFpb1ZsaGZNdzNjLXF5ZHQ1TFdVNXd5bU5GdW5FTXJPaG9hdGU3RU00eG9EakViX1RSUjhkU2hDVW5yaE5qblV1QWVQRjZwS2tyeWxrMlBKdDNTNl9VR1FGVVZERDh4dDJtQUdESzVwYVZQbm5lRFRYVjZrNEtRd3hMRmRNaHh0TVlnbjJrMVd1dExHNFRlbVlGVTA2WE9Obl9lZGRJOFBNZVAtMEFDSlB1aHFjaVZzQ09ZOGk0VnN5SERuQWJOMTZ4N1VJcGhyVGQzUnAzTThuRllrNGlkdTU5bnd2VVZMRmJFN251eEt5WHFtVFh2RWlZQlpuUVh3b3VwR3VnMlQ0WEs0VHdWMDF3bExraHVxT2hKNVY1MXNIYkp4cUFUN2c5bFdMVVQ1NEFlR3I4TUcwcndmd3BkdXhzWktid1ExSkYtdWlsZW1rd3RTNnlHZFlYek5helpkN0tORVNKS1h6UEFFbFZRY3JPcEdMU2VoZTRWMWg5bE9fTW0wWWtUckp2NDQtcjlxZnE4VDFKOXk2REhRUFpEanVrblVxSnNmcUl6dzh1VUZ2LUpwTFRKLUpnYnNsOWFPZVl0SWFqOTJoekFnV25aQTJrU1NzUTZyRnFCc3VuM1FFd3M0aXozN1laOGFWMA?oc=5",
           "date": "Sun, 20 Dec 2026 13:46:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك تطلق حملة رقابية توعوية متخصصة بجنوب الباطنة",
-          "src": "جريدة عمان",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMemFQbjQ4MWFSb2hrVUJnZ1NQTmJkaDA0VzQ0NmNKQmNNdDY2UlNfS3ZpeklWSlI5aEltZzBFU2FFYnplSWxNcDZtR0xxTFZsRmfSAVZBVV95cUxONGR3OE1yRlp1V2VQemZ4TnhJdzA5aHY3dXBLSEgzcVgzZjBiWEV1YzhobXJIeUVhRldZVVNRN3dsZFdFRTdGTG5GcXdLOUt1Q2JFZmNPUQ?oc=5",
-          "date": "Sun, 20 Dec 2026 13:39:30 GMT"
         },
         {
           "title": "قبل ما تشتري مؤشر يساعدك تعرف الشركة الملتزمة من غيرها.. إطلاق برنامج «صديق المستهلك».. حماية المستهلك: شهادة «صديق ا…",
@@ -121,20 +127,20 @@
           "src": "جريدة الرؤية العمانية",
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPWTZhMlRQZUlhck04UWNuNk1yM24zbHpkUllLVnZkZ2stRlFRZDZMVVZFQ1ZfLWhwNzU0LVBPVW5jTkpKcE9OSXFtTThvLTNVMmZ6T0pPRnZKV0Q4clV6ODJ2TWFHaHRKR2ZEdEhXNXJyVnpVS1JEUnBrNVphSTBzOFFMdDc0YlpjbG4xbE1XUnYyVXI1cWxwSlBNRGpRQUNGWVlsZTBGSnpZdTdDS3JNZFRxdl9WWGVQMV9VXzA2eEJaS3ZILVNtM1hBNnhXc1hyOF9hZUw1d2h6TVR6d0NVUmlKMV9OOTNZNXZCSkZHMzhqN0gtSE05S2ZOaS1XTWV1ak5Dc05mOHd1R3g1bkF4cUdOZjAzZTJ6OXlGdUJoTEhud0FmRmxyRF9xQkpQVkhPaWIyS0hvRmNNd1o0cE9KbGxCTWY2VnRwVUtKVjViQ3Z0U3VjdU5XREZTaFpST1R6RWZMLUlDeEdvUjQ3bVVoN1djSTRSWUJFM0dzUktHLW9CN0VJdU9TQTFSUmZfMzV4WktYbmM3aWtrWlZmVkx5X2FBNGxLUEw5X2FKSzcwMDRLVUhaNzZyM0lMb3JWOXVORnZOMkFYUFFpcWZGZG90WGloaWRmTWxYc0R4TzlqZnFpMHFwOUJ1ZVkyZjQ4MG1Hb05oVUxWdWlWeUljbWZoNHh3?oc=5",
           "date": "Sun, 20 Dec 2026 11:56:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
-          "date": "Sun, 20 Dec 2026 10:52:54 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "17:04",
+      "updated": "17:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "مدبولي: تطوير التعليم العالي والبحث العلمي أولوية استراتيجية لتحقيق رؤية مصر 2030",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44OXlqT1Y1cnBGVGJzb241RHgtRjJyV0YzQ2Y3clpFQk9keUZuaUhhTWF5MjBWenMwQ0FNVnVIOFl2c3ZueEw0?oc=5",
+          "date": "Sun, 20 Dec 2026 15:11:00 GMT"
+        },
         {
           "title": "قرار عاجل من وزير التعليم بشأن المصروفات الدراسية في مصر",
           "src": "شبكة رؤية الإخبارية",
@@ -164,61 +170,55 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwdDVxX2JMcDdrLXJuLXFMM3ZOV3JaQXc3ZGVKNDFfZ3lXMlo1TzhtNDFQRlEzRThqRUZVQmNXbjBKeHprVTlv?oc=5",
           "date": "Sun, 20 Dec 2026 10:58:00 GMT"
-        },
-        {
-          "title": "التعليم العالي تعلن حصاد 2026.. زيادة جامعات مصر المدرجة في التصنيفات الدولية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GZFFqdXMwYUpoX21oa2dJeHRZMkNocnBVWktFZUlPT0NSM0VodU9nYVM4dWZnQjVNZWxQUmFtQlU0Ujl1Q1lV?oc=5",
-          "date": "Sun, 20 Dec 2026 08:31:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "17:04",
+      "updated": "17:33",
       "source": "Google News",
       "items": [
         {
-          "title": "رئيس جامعة المنوفية: الجامعة أصبحت كيانًا أكاديميًا يضم 24 كلية ومعهدًا ويخدم 120 ألف طالب وطالبة",
+          "title": "مدبولى: توسعات معهد الأورام بجامعة المنوفية مرحلة أولى من مشروع المدينة الطبية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNd2tpaDJnYVdqbjNMQWpOVmk2M3RITG1mN0JhVkpCT3JKcUs0TzBDSGJEYzJwYmZpM0tzNUlST3hRNV9JNllQRDhMRWN1aGNnQTdIWG5MelVzYlcwR2ZKTEJFZURGNTNySE1NSFc4ZEl2dUVSNnBnaGJDX1Z4ak1iWDNuWGttcXFlc1M2SjNkY2FYY2tJcVktRTYyMUpSX0Z1S2xEUjA2eTZKa2tTVGpDMzNUXzMtT0JEemhQbW05QWY4UFo4M2VFVkVSTzhvMkhUYzJ0ZDk1UV9Qd3lUN3JyRlNyQk15WGdZSW9PR1R4SEVrMTVrZnpXNHV3aTJWcHRJWmxyZEU3ZHRpdHpMd1B5cERCRk1ZT3ZJMmE5YlpEZy1wOXVOS0E3dk5RMUg0MnEwN19Lb0JJajBEdE55ZjJCLTJYSFRwbDh4c2lGSVJrTXhXSFlqaGRva1BIUU9yWE1GYzI0b1BlZm9PT2I1TzlxVUtrUmo3NEdHWGxOTS1EMWRWZTlzaXlhdm9SMHRkaVJSUUw2YVF1WjNjaENpTlNWaEdGS1J4Y2x5OTM2SEhoY256MHRWMW5qNjBablBuZWVpZ2hCTi14NExOc0pmU2NnQTFaaWRLdWwyZW01aWZqUUJHekJZY1ItdWhJRm1MSm5OcXd5c0NSZFhhVWVsdl9MSlhNcmZfTlRfTGppalY1ONIBigRBVV95cUxQMEZmd2lDUzlId0FlSUducWZQWjdDLUpwdjZlOE0tWVl1QnRWUnNILWpkSTFfNE5MV1pvVzN6b2FqSjlIVFFoTnk1TFV4OXhoSEFCNXl4cVlKc040MGx6ZFRVNk1NWWswZC1tekV0eGZPcFFORmlvUlpPUE9UUVltSXllSjN1YUNYVkNvWUJrUnB4WlpLWFdFWWhEQ1J5ekZGSEtZS2x6ZHpROUJjdlF4Sno5MkhVX01mVFZTSUtJQTZFR0NzZkdlUkg2WDVBeEpkVUpXNTZacWxfY3dLcjgtQW01STZZdl9YcnQwU1VEZXN6MG5ZQ2k0RlRfLWRRdEZXaWRkT3NuZ0tYMHF4OFhjOG5Ecm81eXhrNGowZ0RTalk1T2Uzb2FRUlhYOVpCYzBxNGNqdU92WnJpS2dOV0thekprdFMtTTlvWWtyTml5ZmgxMGdsdDJuQ2Z5VnM2VXVCUGRRZ3l0M2o4VDB0dkJlZjdvNDVFcm8tUG1VbGtNbUxGLVVBam0zcGdmYzBSU1YzRTZ2MXFBRGV1UTBGWUYtcHFEQk9xejJqc1NTYV9WYThHT3d0djVsdHluQ3V3Y1duMW5kOWdmdHV3TUF4U3h6bDFDYnFTalFJeDRlQkhxOWppRFZpSXVIcnBLVkhac0NFc204Q3ZoNlNiRjJ6UkRPUk5qX05lMDl2Z1E?oc=5",
+          "date": "Sun, 20 Dec 2026 15:31:19 GMT"
+        },
+        {
+          "title": "رئيس الوزراء: جامعة المنوفية من المؤسسات العريقة التي رسخت مكانتها على خريطة التعليم العالي",
           "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc1hoZVFhOHVDOTVjSzJ6MGc2UXRTWFNXVVZVT2tUanZWbjR2SkRkWWZPZ0FYaHV4MnMwMVVxdXBTUFZFQjFuVVBmX0phVWZLTzJuVTNn?oc=5",
-          "date": "Sun, 20 Dec 2026 15:01:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sWjVXamN5bjVRaW93blhqVTJPVkM2dllOQk9UZmFZOXI5YmMxcnlyVGF5MjR5RFhEdnduVTZxZjJBMEZLcWlGWXNhYW93ZVVWMVU1WGdR?oc=5",
+          "date": "Sun, 20 Dec 2026 15:30:00 GMT"
         },
         {
-          "title": "محافظ المنوفية: الاستثمار في العقول قاطرة الجمهورية الجديدة.. والجامعة شريك أصيل في التنمية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84QV9wbHBVTEwwdFdIWDJnMDl5R19qcGIxcnk1czctUFJBTTFralBkcC1GOWlzd3NfV2xXWUFoeW9IbVhjM0tz?oc=5",
-          "date": "Sun, 20 Dec 2026 14:57:00 GMT"
+          "title": "رئيس الوزراء يلتقي أعضاء البرلمان عن محافظة المنوفية.. صور",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tenk4Q01BNDIzOFBWNXQxT2JMZFMydHBFcURHRW5DZHFZMmI3T0ZFR2ctZ2ZxRmdDRzV1VlVpcWVLa3BkMGtoRDhfUVI?oc=5",
+          "date": "Sun, 20 Dec 2026 15:27:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد كلية طب الأسنان ويفتتح وحدة الأشعة الرقمية بجامعة المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80Y0l2V2tLUm4xb1h2d29GTExuWjVYMXRXbUZtdnFPa245VVJ4NHVyQ1RGbWg1a2sycldVVlpEZnZzdDcwZ0w4azVkZmZjR2FXNWlQV3JYUzUxMWNza2pJ?oc=5",
-          "date": "Sun, 20 Dec 2026 14:55:00 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يشهد احتفالية جامعة المنوفية بيوبيلها الذهبي| بث مباشر",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rQ1hSX3Z6ZXQwZEZJbm45SVhzeUgyTkFEeG5hTGVmcl9tX2pHU1Jyd3haZlJiSWNDOS1pRTREYXhXSnVmUURrQTRCbUdNUnQ1bHpPVUJR?oc=5",
-          "date": "Sun, 20 Dec 2026 14:54:00 GMT"
-        },
-        {
-          "title": "بحضور رئيس الوزراء.. جامعة المنوفية تحتفل بمرور 50 عامًا على تأسيسها",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yYmVQaHp2QTVWY2hnNFVTWGpnNFJEeFpYOTFYM1NBbmROY2NScHhZQnExZTZDN1k3X0Y0UDU4aFgtM2ZYNFhrMzgwY2VyVmY0bXFKdENZMk1CUkJN?oc=5",
-          "date": "Sun, 20 Dec 2026 14:52:06 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يشهد احتفالية اليوبيل الذهبي لجامعة المنوفية بمناسبة مرور 50 عامًا على تأسيسها",
+          "title": "رئيس جامعة المنوفية: الجامعة تحتفل بنصف قرن من العطاء والتميز وتضم 24 كلية ومعهدًا",
           "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYYXBWX3U3eHBnOUoyWXB5eGhLc3hndjdVaXZPQW4zdWJSNnRDVlU2NjItd1drMlU0anRRSVNFc2Ntb0x6QkJ5aWdZazhyVThkVkE?oc=5",
-          "date": "Sun, 20 Dec 2026 14:49:45 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mb0FuTk9ENlh4dkpTM05IU3N2Nld6amdXbndNcEhna3dVeU92c1lDem5xdHFHb3d4cERhUVFoMFM4dTAtOVpXQUsxQWNnRnQzaFE?oc=5",
+          "date": "Sun, 20 Dec 2026 15:23:50 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي: جامعة المنوفية شريك أصيل في تنمية إقليم الدلتا وإعداد الكوادر بمختلف التخصصات",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yRnFaaVE1ZlJHelFJS3N4UnhDTFNmdEJENURLenhUcHZfQ1NSNFZpM3hGakdqZ1JNMnJ6ZUVNYlRnTW1yZk1FSFlpQTYybEtFQ3c?oc=5",
+          "date": "Sun, 20 Dec 2026 15:23:50 GMT"
+        },
+        {
+          "title": "رئيس الوزراء: اليوبيل الذهبي لجامعة المنوفية يجسد قدرتها على مواكبة التغييرات في منظومة التعليم",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zcDVCbThSdHFTSjRvdTBaT3hkcmQ3MzNxVExsQVlyaFNuQklxT0p1VlU5UFJJRTVfa0JPNno2di1DWVoxMkNhNHFmVTJrcjJnOVE?oc=5",
+          "date": "Sun, 20 Dec 2026 15:19:52 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "4:45 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
