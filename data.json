@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:05:08+02:00",
+  "generatedAt": "2026-12-20T20:43:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي تقريبًا"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "20:05",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "20:05",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
+          "src": "أموال الغد",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaUN2VE5UZXZZdHFfVU1EVXhWMHZLM2JjUEtqdl81VWYyYVdKWVdGYTljSlRBSmkyUmwydUkwNG9KU0N0NFlVZjNmcTZzQjg4MklQOTZwM0pSSHppVDNoWkxfQ1lTazRLbDQ3Tk5HeXZncUNKVFlDc2NEZWp3NUo1Wk4tVEpRTzV1S3lGeTR2bWM4S2g0b051anRpcVNVcXJWOG83RUlEcWQ2RDNDRnRCMGdITm5nYnByWE5JczNuNTdrcXdSWExzRFJhVnp6aEVqZW54LXZEUnNPamxDSHc5QURyNEdTYl9FYlpNRXhsQkp5U1pKdTlyTHlLc0FQc1MxNjJRRkhvM182eUNsem55cG1uN0NDQy1kSmt4emJnTkNpdDd3aG1UVmdTc20wTTROS1hndHhhSVdkNXN6T0RNTS1NSzJkYVFTMEtLbFEtOHhFMFk?oc=5",
+          "date": "Sun, 20 Dec 2026 18:11:15 GMT"
+        },
         {
           "title": "اتحاد أولياء الأمور: قرار وزير التعليم بتنظيم زيادات مصروفات المدارس الخاصة طال انتظاره",
           "src": "مبتدا",
@@ -146,12 +152,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOc1YzRE1WbXVqLXFpbjVJWGNXMGh6WF84eUp1RnFZYUNWaEg3R0tPelRxWU5BOXlIWVc0bWtfdkNCal9pN0RudE1VeDhXX3YwYUVRc0RpbEJXQUd1a05MWGRzeGJ1ekxCaE9OWjhPUlp0Z0RKLUxDdDAxanZpbU80MmVwa3c0bXVZRUZlV0dvaUJkUjBVQ083MUJreHdna09KQ3VSUmN2VlFELTFXai14Y1Zmd3laLV8yWGhjOVAzZTRYWEx2ZXY0VXcwVjJHY3d1bnlPajN5U0pFVnczVlB4azZqazMtTHZMU3h2c3ZrZjJYVEc2XzBQeHB3MDlkLTdieHR4TFZjRHlYNXFVbmY3TWJYUGlINU1PcHVmMU1WdlhScWtkTEVVakpQQ1RjRHhTaUZRUTdCWThiTUpsSHdFX0g5YmQ3ZHVUVjRCaEl5aEtTZlA1WmJYcEM5c3pxbVlZaVBVbzdJazdjZVUwX1k2eGhsaG1xVGZQWi1PX0dQRWlWTkN3RjR4QS0yQkRsOW1PWHNSNkg0RXllM0F2MjFwQVdMSmg4N05pWU5aZkQ1R3IzUXVSMUNHQ0xJRTg0bjBXdU5lRTRaMERlSldxemdGUmdhSUZQV2huWV9yWkNQeC04c2JEUGhYZXpDYl95eVhLQk5DZDVTX3RuNXA5S0oza3ZnT1Y0S05EcURTbEw5eUFLVnR2UDNpR1c3cnVNTlhlRjFwenJzS0hkTTNiMi1YV09SNWk1ek1aMDVpRQ?oc=5",
           "date": "Sun, 20 Dec 2026 17:18:08 GMT"
-        },
-        {
-          "title": "“مدبولي”: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOWExUY1pudmVweWxjMjhueE55NG1rNkctZ0JGNTk5dXQyelJYUE1kRzJqZHgzMm9xT2RHd2x6M3IzOG1WcUp1dFBNOGgwMXd6MW5MU2N1WDdVVmFhYVYwWmcySnc2ZEdhcHRBRTJObXBlcG1TRjZKbUFiYk9WMkViSTNPWDZraTdLMFlmTGhRcWZrLTlkT01Xb1FxeFlJSzdjeWEyZ1dCU0wtQkZFX3ZwYTRuclJLT09WcnBTbU1JWEhQbWpPSXhqMlQ4NEt2RjZJNXRXWEJ1RDJCWGZnSUxVOWN3UXFwU0hsb1FOaHlIWmNSZWYyR3hrUkxvTlN1YWtIYmV3NjZ0MUJfOHFVVjIteDlHNDlkMDZSbUdMM0hjSWNNbkl2eTg5bXBQWUYybGp4ZmM0eDRrenYwMnVYclFTSjZrRjNpM1VSZ0E?oc=5",
-          "date": "Sun, 20 Dec 2026 16:56:42 GMT"
         },
         {
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "20:05",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "7:45 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
