@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:47:22+02:00",
+  "generatedAt": "2026-12-20T20:05:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "19:45",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "19:47",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "مجلس الشيوخ الأمريكي يرفض مرشح ترامب للجنة التجارة",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcUNFWDBpN0xUNUgwVmM1T1lQQmlXSm5ldjFTN2d2bTBCUHRhZjN2VnBlc2hmN1BvYWpEemNsR2N4UktwTXI2b251dURZY0Fj?oc=5",
+          "date": "Sun, 20 Dec 2026 17:54:16 GMT"
+        },
         {
           "title": "استخراج بصمات الأصابع من صور السيلفي.. تحذير من مخاطر محتملة",
           "src": "صوت المغرب",
@@ -121,20 +127,20 @@
           "src": "برلمانى",
           "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPbnMyWGdYMlBBN3BzZ0ZneWhmUE41eW5XbF9hYjM2Rk5zTnNfMEhieTBUTzlSTEc0ZDhPOEY1UmFuU2pHeTBNS1dGaUlVNllodGgxRjlMOVR5VDltcmtKRDFSdkZoTnlUeF9vSXItUmZwSUNyYWUtNUxwdklHZ1JIQU5JblZDemlpT21uRXhMMUJCNGRsOGU5ZXNhaG03cHZwR1pWdldWNVFzVzU2Ymxwb2dVb2xSMUQtUV9kOURCOHNDTEdyNjlXZUl2OGVRN0Y4YTBTQ0xySkZPNmpFd3dSajBtSk02UzY5dTdpNkpJbVNNbTBfS3JzN2FzbjRqdWhIWmpCLWRocEFfOW8zQUxLbG11WjJjUnJYOVRvZGtFeXlHRUF1M09fOW5lZVVwLUVzeFhfeEJacG1RTjFsWWFISTQ4elM1aVZ1ZVlIWUtuQW5Bdi1FTFl5cHV3UDlOS3NBeWdWdnFEZFVoblI5eVZIdExqOFRvQjItY3owQUtYUU9BT0daVEZQY3JFSk9STEwwS2kycXIzcTJ3dGk1TGE3VVBULXFlVDN6N3ZqZkZPdWc2QjNMdmQtQnowendFSU55SGpSRg?oc=5",
           "date": "Sun, 20 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق شهادة «صديق المستهلك» للشركات والتجار.. وبدء منحها يناير 2027",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPeW5fak1yenB2NGlZME4tME5XX05Rc25IbXRuX05tdEhCS1RFTmlyaUdJMDI0aTR2X2FRS29sUHJhbzQyUzl6X3pqMmNsd2lyUndnTmEzaUtNMUZpVHFhdjJaUm53dEFpb1ZsaGZNdzNjLXF5ZHQ1TFdVNXd5bU5GdW5FTXJPaG9hdGU3RU00eG9EakViX1RSUjhkU2hDVW5yaE5qblV1QWVQRjZwS2tyeWxrMlBKdDNTNl9VR1FGVVZERDh4dDJtQUdESzVwYVZQbm5lRFRYVjZrNEtRd3hMRmRNaHh0TVlnbjJrMVd1dExHNFRlbVlGVTA2WE9Obl9lZGRJOFBNZVAtMEFDSlB1aHFjaVZzQ09ZOGk0VnN5SERuQWJOMTZ4N1VJcGhyVGQzUnAzTThuRllrNGlkdTU5bnd2VVZMRmJFN251eEt5WHFtVFh2RWlZQlpuUVh3b3VwR3VnMlQ0WEs0VHdWMDF3bExraHVxT2hKNVY1MXNIYkp4cUFUN2c5bFdMVVQ1NEFlR3I4TUcwcndmd3BkdXhzWktid1ExSkYtdWlsZW1rd3RTNnlHZFlYek5helpkN0tORVNKS1h6UEFFbFZRY3JPcEdMU2VoZTRWMWg5bE9fTW0wWWtUckp2NDQtcjlxZnE4VDFKOXk2REhRUFpEanVrblVxSnNmcUl6dzh1VUZ2LUpwTFRKLUpnYnNsOWFPZVl0SWFqOTJoekFnV25aQTJrU1NzUTZyRnFCc3VuM1FFd3M0aXozN1laOGFWMA?oc=5",
-          "date": "Sun, 20 Dec 2026 13:46:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "19:47",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "اتحاد أولياء الأمور: قرار وزير التعليم بتنظيم زيادات مصروفات المدارس الخاصة طال انتظاره",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxPUk94YmpYRGlXMjEtbkFtcjB3R2xEYlhrTGNlVEtvb0pTOG9jZGNITHVzR2M3ZWdvTmVoeGdadVZQREpmYlAwYlJ4cjl4TlVwYmV2OFRlZUxKdHdUQ0p5U05FRFBhVWJiRDVEVm83clRudnVEcHo0cHM2akVKb3ExRnV4NkJVUTN5VXgwSnhpLUUyUy1nc3FXMDdXVENkMHRiQ2lfR294c1h4ajZaQTd4WGhFR2diSThhUWJ0WXBwNHprWVNGZnJyR0NyeWoxNnF4M3d3enYtLVk1eDA4Q1VZY0FJNnFud1RXMTExLUQ5bmQ1NkJkV0hyZVJLU3B6clV1NjJEVjMyc2M1V1FuWFhUWmtubnVyX3hqdjdIZTVsYjNadW5pTnpINGVLM1BhZzh4ZnhJWUZJdnV6MVZmR29tbEI3OUFzbTZqV0xYMEpzOERqakt2endYdFZhYWVPdUU1M00yX0tfbzRDeXJ6OXJQQmdnMm9Tc28xc0VHTlJJUGtLWExLbjk5Wm1weXV1Q1JHLUZIRzdOaVVUaUM2YWcxSjFyaW5yNk01T3pPakM0NERWenU0dnJQVVVIeThUZ3lkTkFRU2FBRFdsR0hmTTFURTJiX193M1JNLUxEUkJpeW5aUGNIX1hleHpTTmNUWVlRNVNCZ0ZrU0tBTWg0eUVJQUlWTmU4WnM5SG40RDZ2WHMwVTVyY2pPdmNpaE5keTBqN2UtdTdLZ1NhVzZXZlpySlJXaFZUcEtHcndLNUtwb0hBX1dlTTYzR3M1WEhDUWJ3SEJrUjNnNGdLbjlic2t4M1FNZnl5VUhZTmdwbmZCSkpXaDFsWWRCVzhIcUUtcTlvUGJTUDEwenh2SkFibU5Fc3JCb0REbDZKbHNYR0Z1SmU2RXJoY0h3Ynk0aWMwZ00?oc=5",
+          "date": "Sun, 20 Dec 2026 17:26:34 GMT"
+        },
         {
           "title": "\"أمهات مصر\" يشيد بقرار \"التعليم\" بشأن رسوم مصروفات المدارس الخاصة والدولية",
           "src": "مبتدا",
@@ -164,20 +170,20 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxOc1lkM1pzYjF6VTk3OXJEak5aQzJqMGFkb2lrME9fUmlmRl9PNHAtVkgxbllUM3BZdDNXOW5kcnBhNDktSHE5d3o5Y2dYSy16VWs4MDB5TFNIUjJfeXlkS3pmenVKTkE5LVRCV0VWc0FtdnY3QzhuRzFiM2hnNkQ5NXVUOHAyTVdVMEhmT3V1QXpmYnZBbEh1TXVxZEhySU9nSUw3QUxyVFhsT29wSFJuWC1KbUx1V2tvbVp1NDlhTUE0WVVOazRKZFZsQW93T3dhc01jOTR5eWhOazFfT3hTRmtPSEEteVViSS01Zl83V0swZ21UZXhJdElPZjZ5NU0xX01iT3JEYVJtV0ExcEhZYmVKVlNTbXFwckNtb0VfOU9tVF9fZVFOYjNSVzhCMnZCb2x3elVuZTZUUldsMXV4TE8xSnFnc05POVhYQ24welN4SXVCeVd4VkdVRmIxdGFLOVA2NlNyRlA4dE5QdmJiM1d3OUl3R2hvZ1VGTmRERlE0eE4yVjI4VFVPTnpfa0tOQTBRbVNQTUVTMjd2UFZBS211UFdnVmdWTm85dXhlRWtwX0RuMWtzQXl2dDB2NXF4WllxZ3AtN0R5eTdWY2w3UlYzYkRGTzVzSUtrSm1VVDZDa0hEN3VQYlEyQkRHUENpYng0UzRRcV9mcmVNNWxZU1VodVRNTXIzS1BmQXlNNmZvVkpOakRmVEVad3gzeUFJWVk4ZWdDLVF5bG8zMFFjMGtEUkI2YUlNRUxpXzhhQ2V4N182Vkdad2FkN2x3MFRCMUJfNUFOVdIB0gRBVV95cUxNU1JiZGZmalJQLWZyMV9mcWVMRWxOdTNjc3JnZGN6SGVrN2VsMHRscDBEX081ZVZvdU4tRHl6azNsbVVqdnJNeUtoSFE5bXdsbnZ5Um5oc0phLW4wVFN1VTRqZ05NMkN6VC1Rc2E1Y0l2ZlBLR2JIeTVmNG9VQ3RhNHAxMzR0OENzNm5SWWwxN2lMX1VwbklxNGJmcDV4WEoyRzhya2I0YkRIb0pkUGRoXzFDcHFNU3U5YjBZbjN4YmV6MGhyT2xmQUlIMTN1UGdIUzBKbmRzRURDMjhUVGpOcTF0T1ZjUFlpa0h0VTVLbnI2NEl0S1NjTm51LUVJRzd1SkRaNjJwZW56Y2xobUlUV0E0S2g2aXY5VkdmcEwyeTlFZ0ZxR0ZuR3dJNzZfdE5GZDZnMVBJUTE3SDZjWndzVDlXWHRJWUhEN0RONnhGT0Q0N1ktNDVNU013cHl5WGh1LVFkeUxiNEwyUlVqZldTcjdQTjIxaW53dE43d2M0UF94SmE4bzhHSUF0VGR2VmVVWkU2a2JoWVpsVTdrQ21BS1NDUVVNTEVfLUdCMVlqNE51WUFscDlsVFJucmlKVGkzTC1zZVVzNW5LSEZnY3JwNFZMNHBsY0h3WkdOVVJ3Y1M5VFVIZDdwUVlRQUxHckdxdU9RZ2tOdzh4d1RrUlhBT1poWFhPVlpTR0tPUkp5ODNFX2FfUW9VeW5VUW5ld2MxZ0l0MWxYd2MxOWY4alBOTWhmQmxab25hVzNXMEtFUEw1RWZiR3prQ25MMGRPN2lXSFE?oc=5",
           "date": "Sun, 20 Dec 2026 15:37:00 GMT"
-        },
-        {
-          "title": "مدبولي: تطوير التعليم العالي والبحث العلمي أولوية استراتيجية لتحقيق رؤية مصر 2030",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44OXlqT1Y1cnBGVGJzb241RHgtRjJyV0YzQ2Y3clpFQk9keUZuaUhhTWF5MjBWenMwQ0FNVnVIOFl2c3ZueEw0?oc=5",
-          "date": "Sun, 20 Dec 2026 15:11:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "19:47",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "العثور على جثمان شخص مجهول الهوية بمياه بحر شبشير طملاي في المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pVTA0a1RrZEtGQTVTWTFDNnBDZ2VoR0VaVVpEa0RfREtVRkZsZWdnUW14RjlkUVZWdXdfTHhOeEtVVW9pRnhR?oc=5",
+          "date": "Sun, 20 Dec 2026 17:49:00 GMT"
+        },
         {
           "title": "توسعات معهد الأورام بجامعة المنوفية تعزز الخدمات العلاجية المتخصصة بمحافظات الدلتا",
           "src": "المصري اليوم",
@@ -207,18 +213,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYUHljNFg3c2w3amtxeUFfMFZERGNIR1RzRlhnWlY1V2RZMWZkcjhlQ2xMQ3JjVFoxV01NamdwNXFQY3lfdWI1VTJpdjdMMDBCUjBYa2lYS1lJcXF3dHlR?oc=5",
           "date": "Sun, 20 Dec 2026 16:55:00 GMT"
-        },
-        {
-          "title": "مدبولي: التوسعات الجديدة بمعهد أورام المنوفية إضافة مهمة للمنظومة العلاجية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5",
-          "date": "Sun, 20 Dec 2026 16:53:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "7:30 م",
+      "updated": "7:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
