@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:30:38+02:00",
+  "generatedAt": "2026-12-20T12:05:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "11:30",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "20° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,15 +83,21 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "22° / 7° · شبورة"
+          "value": "22° / 7° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "11:30",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تطلق شهادة «صديق المستهلك» للتجار والمنصات الرقمية.. ومنحها يبدأ يناير 2027",
+          "src": "elghad.news",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yQlFMaGhVQkNWNGdDS2hOQVY5aGpNRDVNOVhIRkFvb1Q0QjZKX2dEdURhU2VwbXJBUlVVdWN4S0s?oc=5",
+          "date": "Sun, 20 Dec 2026 09:44:14 GMT"
+        },
         {
           "title": "قبل ما تشتري.. «صديق المستهلك» مؤشر يساعدك تعرف الشركة الملتزمة من غيرها",
           "src": "اليوم السابع",
@@ -121,18 +127,12 @@
           "src": "أموال الغد",
           "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ3gwVGdyMW0wTVhSWjFCcmFKaG5aU0JiWlY1UnJua3U3TXRRU0ZEZ0M0OFZLNEVnbnFLWm9wWTFZLVgwemVpc085TDh1U1BUT0VVSkdNb2IzckxiX0VPelJfQWhmNVFtbENUMVBtWU52TFFpSjNFVHFlUkh6b2FneEF3WXpiVnlrLXd0dVFtZ2Z6bVB5ODVXMmV0dGZsTF83QkZoejdOYU5nOGlBZGJJVFdNUUFFMURWTXYzUFlOQkhFWXI0NGVOTWkyNGVLY3htZnEyRXlxMTU1Q3VjMGpmTFZnVTg3NjFoYmlCNFR0dmFQUjJjczVqUE5EQVoyQjR5MWNxb0U4LWxUZjIyV2FPNjVYbTR4MXV0SzJLMHNMWlY1MTJlUVl0c1Q2RHFKWlZyTDExSE1udmlxN2VQb1MxOHVn?oc=5",
           "date": "Sun, 20 Dec 2026 08:10:59 GMT"
-        },
-        {
-          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
-          "date": "Sun, 20 Dec 2026 07:10:53 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "11:30",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
@@ -142,10 +142,11 @@
           "date": "Sun, 20 Dec 2026 08:31:00 GMT"
         },
         {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Sat, 19 Dec 2026 18:05:55 GMT"
+          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
@@ -176,14 +177,32 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "11:30",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
-          "title": "جولة تفقدية لرئيس الوزراء بعدد من المشروعات التنموية والخدمية في محافظة المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSHV0OHRtVGlKZjVtejBIekFPUFNnc2EtTW5DcmZteEpUSk1jQmo3cEFCLXZGSGhRaEtERUpOT0ExajlUU0tkc0VTWlRYU0JvazJ2aGxCME9DczRQWS1r?oc=5",
-          "date": "Sun, 20 Dec 2026 09:26:00 GMT"
+          "title": "أسعار الخضراوات والفاكهة اليوم 20-12-2026 فى المنوفية.. الطماطم بـ25 جنيها",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQdVZFTGRiSklLZUtVUi1oUjQtQjk0aFY5Y2lqNWdfaVZQUFZaNkxKTWRUV1JsRHhkMmhtaHpjR202UGxvTjlaV2F3cjJRMGdobHp3Um5TNnFrNjkxdFAtWU9VODNwd1hLanhnbUlIbFpVUHB6OHItYW1qNFR3TTBPQnlTMmNUQlpMZE81QUlQa1A5SU1Yd2dWVFVyaGw4MW82TF8wSFNsNlNQU25xd2p5dXlBQ3R1Z0Z6cmtGeWRGdWxwR3hXa19JVmNMTXF3eEQ5TXBpZVBWMGdZaUJudklTVzJzZWlSNnZ3OHlyRnAyU3UtYy1iRHJqS1FuWTNCZ0RmUUZnMVpwR0ozNU1MRndQMy15RW9ZbTR3dkpBWjZEX2FQdnp6UFJYZ3k2TFdKWmxlY3lEcXphMk1SQUhOQ1JYR0l3Q1F4dklRbmN0dFpxc0JDQmNwbllmNWp0U1BZcFViZ0c1bnB3cTJnOC14cVA0TEY5M2t2REpQVzBwNFJPdXFSWDgyS2FGUjEwbmNYVzZLci12NXVYTGY0aUlmUklvZ2xBX0YwOXRNQ1lqbVRrVHYzRUQ2QjVDUkcwcTd1YVpJNEFGTTRmUzJyVWxiaHdxeXFR0gHMA0FVX3lxTE9KT2M3Q0I4Y1lnLTVfdVpreUtHeWpYWHBRY19mQ0lPWEtIbDloWlphWnlIbk14dHdCc3MyZTFFN0tva2dFMm9fSjJvR0VhNi1SUE5uOEEzZGlaOGV1dFNCcURjM2Eta3NzeEttb3o0dEtlbGhaZU5RdGVvdEQ5aThMNjhwblpkbFFFdTBLTUZZel9zN3d6eEk1VmVtNGJKaFZjLUx0enB3X0hfTWRIazFsdXIwaFRoY1h0M3ljOUctZFpOUzJvN2NsNVkxaGFnUHpKYlFIMUo1UEZiVThCN1k4MGFqWXJyblYwYW0tM2hOZEMxSW5zU3V2eGQ2Wko2U1J3ZEZ1OVhPN2xlQjlHMGZ3dTVLWmczOHYyZENRUV9KWDlwdWY4VTJlVzctMXhzQS1ZZURvZDFBSXNMZVpOeU51QTVOZnhMelZTRkVhTldRUmF1V3VzOXUzdkRYX1RvRUZXdUxUWE44VEZyLTgzY19TWlF2SWJqSHU3R2tFZGlYX2RzNExSYmxjOFpQMUY4cTdoV1kxZ190UmwtSkNJTFEwLWdqczFaOFIyblFhSnNZaEVVTUx0VzV3ak1xb05QempuMnFfeDB6cnRSZkY?oc=5",
+          "date": "Sun, 20 Dec 2026 10:00:00 GMT"
+        },
+        {
+          "title": "النيابة تستمع لأقوال المصابين فى حادث انقلاب ميكروباص السادات",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPbFJldTZaMnFmOE95c21vUS1qMU1ONXk5eUN3dmxOb21YN1hMSDRMbi1WYUJZNk15eUVwRVhMeWZuTGQ1eDNYbm1PdkQwME55OUNkSXk0MGJYRC1kdEVzYWdpRlBuSFBqZjF1N3QtaHZVZDVmLWF6QXVoazNiNE1GYzJRLVBkQWNfTG5OajFlZlJQY3JIUkZ2d0hpbFoySWVEN3JNTlpwOHBuYlA5VWRVZkt2eERuSzhneENuTHlOTks3QkkwSW1SeVBiTDA5ZkI0d2F5UHFwaXI3Tm1ZeUNMa0RaazFDaVVSQWdwc0JiVkh4RmowUG9RR3lSa1JjSFVxSmJBSE9EczdxZHV1bEVLN0VoRjFvbVI5SmpCeUdmeUVtbkFPWVNxdDlzMFBST19uV3FkZnZ0X1huSmNNeXVMQlBYNksxcUZMelZDdi1YUlpCWWVtOE9LQXhBWTFCbFdhRjEzT0JGd29SdlJQN2h4QkEwVVhOSDFLNDVHQ253VlIzZEFSN042LUpwTld5OUR2RlBXeVg0V3ItZ3JGQTlrNjdtX3UwUXprVGVBX3pLak10ZDNtczFQTUtZLVhkRUNZNGFxVEtSYVN6LVZpU0J1WjcybWlsRV82ZVhkTmVmY0lzOTl4eGxJbXFEQzlQcVczU1lEZDFJbjJSZDRPWU56ZmxKb3RXMkp6cFJvaV9R0gGIBEFVX3lxTE1VLV9ZR19jWDI0eWM2MWRxcWlIY0F3cFgxYkJHY0RwQjJ0S3RhQ0NOLUY1T3IzM1dHa01YWlluc29PUEo5d201aWhPZkZnRF85QUJWaGR2QnFDMEVpOUlYMVBRTWY0dXhoeHl4ejZPd3AxNzY3Q3ItQTlINUlXUlhTLV85ZURWcXljb2k4akJVRnhfTm9rWVdNSENwNTFSS19DWVdOa3hURTlLM29QV1BUWjF4WFlGUmsteEdRVV81dlp6LVU0SXVNal8wZ1pfWTYxMG9uZDBwbnE4NlZwdzFtZk9KdzJTdnR5SldNNmJib2xmcGQyOUhzUFAtempJT1AzU0RNS3pGdk5zNGpUZVM0UFA0MTRPVmZvQWhQV3ZPdDB2N0pWM1o0UkNOYWtMcVRIeEVmYlVGUmlGMUZUMHRBd3MwRTVoQmFMZ2VMdDVfY1JDMm1HN2VrSVBuenhrQURaamFRYW1SdGZCcE1uaXZqeDFwNS1GNGdFZTJsV1V0WGpZNmZycWx2LUZ6RENRSG5GdjN1WHkwNjNlZVhkVW9WaWtHN3NaUWhsME1KX1FlY3Q2NDktUkJyUndzVkU4anZGZTZvb0NiQkE2TGpTeWFuV0ZRRUs1N1l0U3Rrd1JjXy02U1A4QTdDeVNDMzIyay1MSUw1LTVHWG9UTjFUM3gxYkltclVlVHk?oc=5",
+          "date": "Sun, 20 Dec 2026 09:50:00 GMT"
+        },
+        {
+          "title": "إصابة 8 طلاب بمدرسة تمريض المنوفية في انقلاب ميكروباص على طريق السادات",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxOQlhPX0JWcVFZZzlnaG1iTGpmcmNta21CYUhtMWZoNUR3a0tHNEdVM1NBQlhWRDMtRHNTbF84QmZudldBTXFIbkk3MG0wR0ctZy1RN2pGV3cwU0kxNHllZEJPUmpPS0J1WlMzeGNDRlhLcU5XU2V5TnBveEh2TVNDZGtmc0ZEZ1pXeEFLNGxONGJ1am9vZ2N4YUtlSGt5bjVnSjJKei1PWEhWMXVzTlJHR3g4RE1tYTJWTVZ1OFNJdFBnOTlXdlRBTkRhMkdPN3RoeVFuek80bXdubTdjV0Q4ak1QcWs4MXZGTzJIbFV6SnZLU1hJZVZBZk1ZdncxMnh0a1pTaEFfR3hJdnVoTTNtUkNfS0p3N0FFSnk4YUdYaVBZbVkzY010MWl5WHZuRHVmYk5PY2g2WDJzelJCbUdBY2k3VTF5SUlQZnNjdDRxTkRqc2VNN2VCT2UwdlpDdnlHR29wMjdRbDNLMGx1T2xPUWEzajR3dk43dzRYWlA4MjFveFpTSzhwWmx0QWs1blJpT0h1LWxOZ3ZUMG82S3NTdlRqWnVLZm40UW5wN29xaGx0OVBOUnZPMXhtT3ROd3RzaWRlTXJ4TzJXZGZOWkZhZWtxYm5MQkJYUlZ5U1l3ckR2YXRkWDhZdXMzQm9LSlJDOXhxVmlxM1lDN3puc0FYQXBXdS1ycHdWUE1tNWJvOUluelhWM2ZZVllxTHR4aHExbm9oVjFUYzRBWThDdTRFZlVpZFJuVVE5UzNiMEZfTlg0Q0JacjVqY2pjWHQtMHhkWUZTeS1aRlTSAd4EQVVfeXFMTVg1QkZtUHFKNjRURkpvSEZoLWFINWpybEthOTFDUHBPY2lMLTdvVnlGaDBpRmJHRFRZQTA3cks2QlhFMDNCTVk2ejFBUTV3ZGdvb0wyTXdJV0VDM2h2Nkl6eHdlbFY2VTgzM190elN5cXlrMUtKcUVIUmNwbTNHX2RvREZkSTZuVC02MVpxOTBhYXhXd2hFZ1lHSVI3WXEtcDViS1d2OHBVUmFqUmdhenFaVmE5eEJNVnBEcHA0bDE2VzZ0VEVrR3dOSDJaMU5acGhuOEg0Z2gyYndIelFCck00bmt3dy1tZnRRX2tMZmZPNm43TGVZTE44Q2x0c3NKYVVuOWJGT1h6akh2bEExcEdXMy1Hb2N2TWFCZ01SYVlHYS1WRlhLdFI0VWZ6TXE3Q1dnSXcxMlp3NkhCR3hrOEQ0akRTV2NPaVVmUzJleUY5am5qcFVjYzdpSVA0LUx2UzVsSk12REo2alFoSFFrUWJMTWdIanlFRHlRNldqaGdaOHdEeURZd3ZWUXhrblFlVUhfaEpjU2pOdGhyd0tVNUJ0LXNNS2dXU1F0bXJWLV9TVV95ZW5nbm9CdldrUFp6YzZaN2pDVm9SZlBINWFvaGMtNE94a3J1QXZXamttUEVWVEtGQXMzaUdvZ19wd1N5WjRyc19oSGtFNWxfd2VQYlJVOTQ2WklrS2NiazFRc1QyUExmaXVENkN4MW9RS1JiR3FVQnZVTTRlWDN1ajNBMklSQkN5UkJCWDZIbTdaLXNpbUVhQy01MU1NcUhHLW05VlZhY3k0MW01amhRZ1RB?oc=5",
+          "date": "Sun, 20 Dec 2026 09:40:11 GMT"
+        },
+        {
+          "title": "مطالب بحل أزمة مزلقان بركة السبع بالمنوفية: المدينة تتوقف مع كل قطار",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPQi01X3NMSnZlVVhTSE9rM3AydG5PaDNxLXlwdm9HVWgzMHdnTVdGZEFTU25jWXB2WVRqWFFBV2s1MmRZWjZoZnNVRnc4aUh4Z0V4Zi1WeHRHeHVSdzVBZ2djT2dGUHlEQWN3WDN4NktBbTdRMTVJM0dRWDNJQnltWjB0bGJ0U1lqdmVETXNvallrS1NPU09OdFg5NWo0LU5LcF9lYXJFenpLQ0Q1dnNhOEVKVEtXR1ViZlVYTTlXYUQyTFpJMFhpQzloWGxMQ0lDLWpxSjZkdWpTSEZ5Qjg4MGNDaVNkZ3VsY3MyNkJ6QlA4OFpraFFmam1ZUjZ4Y081LUd6NzZEWFlrZGRGVzB5RVp6V25BaFl3N1hid21TdVBJZENKVkRtUmZGcG1NNWc0elVlSndsYkVPN3Q1NmpwbE1WRXBlbEQxZGZhYUJvTTU1eFZqV2V1NXdfNWhwZm5xU2l6SDFtaVo0Ym9PSHRqRDFNY3hyOVFEaUtkVmxSaG1vTDZJWmNqcWZuT1dndThGWXhjdWJmaWxaNW5QWmNnRUh5UHdiOWJHQlBXVDVfZGRMa0RHTHlBTHd4X25aaEdfek11bGRrRFdlV2dTT3pHR1JRMlhodUZSaWtuMUVXYXFlSVBhZUhhLTQwV3VJUG9SQ0RoY3kzWkxHemlyc256OXZlc1pLOS1JNUpBY0dSTllxWTdUUm1acVRSZHd1ZkpLYmdVSFZPWnc2QWU3eHN1TTExVzN3WERBU0ZWb2lHWGUxdTdoNkNn0gHMBEFVX3lxTE9MZWxVdG5TMTRFZllNYWx0cXVTUVVyN3FnUFVLQ2lEQkF2Sk9KSjZnR0FBN0dZbUQ4dGstcFJ6RC1WRDQwQWpLdnotMUQ1VEFQajhjZk14QWNkeGdWUnhNb09HdWh3TVBUOHF3Z1lzYzZHcDdQaFB0b0R3N1pvQ01DQUtCQUFfTUdSRlQwem1tSEJmUEpaRFJJdi1aVWVZSWwwT3RTcW81WmxPZERLdVRWZFZvVzhKYUk1dVdDaVpCZDYtdFJtY29jMndUSTVXdXQtSVllZjNyNlVPbDRrdUo3MHV4T2JmNkVHdWY0d2ZlcTZLQ0xMeEpLbzRJeUl1UnlXZkFNZExNRkVuZnQ5dDBEU1lpdHFPTE5lanFZbjZ5QUV4Nk1kYVF6NjJRN05PMGNlRXpJV09pZU4zdEpoNE12SXdyUjFNWUttM2xOeVZlMDJkMEtYalJWeWxrRDBFc3JKWTBUbHVZbG9NUktSNjRhMlZTY3ZvQllrRy1YbHVWX2piVlNjek4wbUwxSTdDVHlwbWxjcS1TNDlGTjlocnpIN0VTVnp6Q25jRnBFMUNsUGNDd05LQ0x4WjJiN2lIN3dLUjZTdDNXcWJjc2RCaFhFV1ZubkJJdmY2YXd0WXNwVmdKb1ZyR1hNUWhNMGRoYmwwOV9fTmdMcEtCMmMyRkkzeGZTcHVVVFB1andCMTZzZmxzQ0NuZ2FkQUJqQ0NjLWlJbC1mWlpiNFBESFloZnJERFVCcTFmNUg2OWVpTE9GUjdhZXNEWTJnSUJQNA?oc=5",
+          "date": "Sun, 20 Dec 2026 09:33:31 GMT"
         },
         {
           "title": "خروج 8 طلاب من المستشفى بعد تحسن حالتهم الصحية إثر انقلاب ميكروباص بالمنوفية",
@@ -196,30 +215,12 @@
           "src": "جريدة إسكان مصر",
           "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxPeTRvZjd1TVFWakN2YjNTT0o1UFBxc09DUTlWX0VEOWFuTHE0dnNkRHVSNDVHdGZiSkQtUjVVOEJMTEFpM0RxTExFWTJyWFRTcFBtTlpRbExfbllZMWpaZTRnS092ZWUySnJld1FWUVZVOUFFaEFvOFhDQWNSbWl5OXZhTjlTSzNnUUUtc1A0ZzBWN190LVN6VXlCZnZDVFRqcHQyUXBFQTkzWmoycGxRTGYtRzNmR3RpVTFadWp0RjJ1Qy15QWdGRzgxVmwzYngtX3hmQ0dvcGZ0cFZZc3RlUlJ2VURPZ3B3TG5RQjRQc1BQekJwaGlZQWFMNFl6SzdocTZXOHV3cmdKLTFXRS1IYTBpeWo1RlFsblV3YXExWGUwQmY4X1pja1dKdXpPNXhOcHlCU09aVmhhX0txb04wVTBnMnU3U2VaVDdJY2NCeEhpWVQxSXJYbG5hRnBveG53SkRqck94aTVFSTh6OUpkSEZGd2FiWDYwem5CdnMyU3U2ZzVuM2tySnZoNGhUU0huSkFwZEhLb2NSVlc3ZkdubjlocVRqeGVMTlJOYlJhZC0wLVBpeWtkLUYxUGxqM2VVUmZzNGo5SGJCX1ZDMm11WW5MYkdnN1NYdW9WRjQ3OEVZalFfWmJKb1VOS3FWWk9ldE1lY2NjRGdTZUo0bTBMQ3pjWG9CTVpvczlUak93aS1PYWpkTUJ2aXZhaHZmUGVOS2FlYjZUNEtRZzdYZlZpSVI5Rnk4WUc1UVRMc2lVR08wYXJlV094QXppcDNZMWJha0M4NUp4TElRaUJNdUNSc0tCckhjYlozVk1Yay11amR6emxEcmJjSEZyZHpScWlicXg2NWVJZkxpR1AxaEg1S1lTQVduYk9ab1NOVjlNamI?oc=5",
           "date": "Sun, 20 Dec 2026 09:19:02 GMT"
-        },
-        {
-          "title": "إصابة 10 أشخاص في حادث سيارة بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZalRNN0dDZEVXZXpnc3pOZXhRZmJ4S2xVbVlKeFNsWEs2bkM4d3kyQmx0bzJIVzY3amcyaWZPZlE1SlIxV3c?oc=5",
-          "date": "Sun, 20 Dec 2026 09:17:26 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يتفقد مصنع «إيجى فيكس» بمحافظة المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOVmgtMVowOXo1ckMwcFRKQ2ZMV2lHWm14SEx1ODhJS1gyS3NVdG1wMXpwV3lfMXJmWk9pNWFWclAwM2t2TGFtSHdweGxJWGEwQXRGbmdQRTdDcDFkbUw2WGNwOEd4MlV0aVdXUlVnakkzdVZRbE1KTWd2YzF6RXFma1o2R293UnFCUUhvdDlmeS1Dd1JIUjZRa0xXc3lNRkVhMGpFZFhXYnNtRzlUdTlGQnlSeV9OWVRVRS12eWdkN0w5c2NEdUZBVWc5R0wyY1pnRG1nTVJxODA1QkpVaDNBRDFWTDVqZ0pDQUdpNkJwM0lSVjJqd1o1SHJEbjQzS2xsbWNxUS1JOExibFltcElEZm02ZnhvM3l0Z2gzYjZ3VGc4bWZvQlM3NW9MTFBubktaMjNkaTd4WURnZkMwYjZZcmVRbVNJSTZxSHc0OUtQcnhvLVplcjkwUlFBVlZwSl83VTZjVTdTRGh0Z1AzSzZVc3EyQjNlY19Xc0VQSGpCWDNDMHZBMkVMRE1sVmFsVGxGRFhtaWxNYzVpRTZ4ajZBMGFLSElLUXc5RWYzeFBCQmtMeXlPcnRET0VadnVPbVQtQzVqTEZtQzNKOWx00gHHA0FVX3lxTE1Db3ctMjlQZWYyYnk5WUVXeWFUaFM0OExreklrbXlDejVGZzAtY0habFVfY242LXAweWRHcy1sVXVYTDk2RjkyVVBXOVBScjRldmNfR3AwWUVEcVJHb0owa0dwb3M1UG9xU3E4cGcxd3pMdEFDS3VDbGRITjRiQzg0Ym91MEE3WFh0RHVVWXk4OE82dExCYXhmRms2RTdoVEZFMXlvZXA1NjRmUFNEMTlfM0FpaThrdkZKSkJLekJXR21STTQ3NTlGZy00TWstMnM1VXZuTTRyUS0zRmp1LUlkeTVCM08yUmoxQ1lhaFZxUDdIWWNhb2Z6OVk5UkxiMGFYa3hobDFJVm9WUjBXb0NOcThoU0pQeHFJTjBTN0JTS1J0LVNhaHFZcDZZSVlKNUVfNDR6a3ZMSWRyRm1kSHN4ZGQ5QjNDY25vREpHVU5GMDhiNDJsaXFzMml2bFpaMUFkYUFtVzRPX2ZEdWlnNzhHa2tyY2Z6N3I3TF9FdURIY21jY3o1bEpzTlZYU2YzS2RQR3ZwZzNEelI4Y0trbHdpcmNkQW1SY0dlMHViNExSdjRoUk9WOEhMYkVXelZPT2tBWndFRTdJ?oc=5",
-          "date": "Sun, 20 Dec 2026 09:16:00 GMT"
-        },
-        {
-          "title": "مدير مستشفى السادات: استقرار الحالة الصحية لـ8 طلاب أصيبوا في انقلاب ميكروباص بالمنوفية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczlLNjBadzUxVkVNcFhtN2Ywa0VPdG9ocVJBbDI5Z25Bc1JhMG5QR095aVRTY3pGOXhSeTBYaFVMS25CNGhxLUI5QUNZRWd0Q0R4ZmxXVHlDMkw0TGhwUVlUOE0wMGhIVDh2Rk5GQVItT013dHFPOVlnRFhEdkZieWpvbTU1NUxRaWpLUnltcFA0MFBTbjVJRWVOeVd2eVdYcklpeURaVQ?oc=5",
-          "date": "Sun, 20 Dec 2026 09:13:54 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "11:00 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
