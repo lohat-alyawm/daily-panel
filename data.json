@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:05:05+02:00",
+  "generatedAt": "2026-12-21T01:35:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "01:05",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "01:05",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
         {
@@ -151,10 +151,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-20",
-      "updated": "01:05",
+      "asOf": "2026-12-21",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "طالبة بـ«STEM المنوفية» تحصد شهادة عالمية من وكالة ناسا 2026",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjbFA2d2JMWDByLWFkeTZPZXNMNXVFcm9xVXYtYlZEYWVwUHAzR0ZiVmFwbTRpYTNfbG1WQngzXzlOSF85MExlTnFXQW1nenBTMWNtWGdENlZRVnhj?oc=5",
+          "date": "Sun, 20 Dec 2026 23:15:55 GMT"
+        },
         {
           "title": "بسبب خلافات الجيرة.. ضبط طرفي مشاجرة بالسلاح الأبيض في المنوفية",
           "src": "بوابة الشروق",
@@ -184,18 +190,12 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nekt4NmgtTWxMZlQ2ZE9RdXNMMnRPOW1Pc3NiWktUMjc0UzExNDQ3bHpEY1pZa29VZEUwbE9MWERuT2ZrMFpB?oc=5",
           "date": "Sun, 20 Dec 2026 19:31:00 GMT"
-        },
-        {
-          "title": "رئاسة مجلس الوزراء المصري. Carvine · Born To Lead. جامعة المنوفية الأهلية.. نموذج متطور للتعليم الجامعي وإعداد كوادر…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
-          "date": "Sun, 20 Dec 2026 19:02:47 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "1:00 ص",
+      "updated": "1:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
