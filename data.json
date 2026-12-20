@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:06:04+02:00",
+  "generatedAt": "2026-12-20T05:36:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "05:00",
+      "updated": "05:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "05:06",
+      "updated": "05:36",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "05:06",
+      "updated": "05:37",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "05:06",
+      "updated": "05:37",
       "source": "Google News",
       "items": [
         {
@@ -198,12 +198,6 @@
           "date": "Sat, 19 Dec 2026 18:58:09 GMT"
         },
         {
-          "title": "جولة مفاجئة تكشف غياب وترك 6 أطباء العمل بالوحدة الصحية بشبرا زنجي في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsUFA4d1RqR2tXc2FlblYxYVhHZ2VOYkFCOFc0R1RpZ3hwUm5mazNTT3g5cW5STll5X0NoY3JORWwwQUp5ZGc?oc=5",
-          "date": "Sat, 19 Dec 2026 18:35:34 GMT"
-        },
-        {
           "title": "ضبط طرفي مشاجرة بسبب خلافات عائلية منظورة أمام القضاء في المنوفية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTFU5eV9KZGVzeTZDSGZKZC1fdkZmT0FzQ0RSVVMzSHdJZllvUmVRYkJMX043NE5BQ0w1OHBiZXJaSHFUQl83cE9RT1VabHVtM3FkR2lLaExSMEpEM3Jn?oc=5",
@@ -214,12 +208,18 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SnhzMHhzVGRjYS03anFsTWRMTlRnVVJtNWt3c1FQaDVsTHF5SGpQeWJDNmdpcEV5bDQ4MkJLVnh5ajRoT0lMakpYcjNQV21MbUE?oc=5",
           "date": "Sat, 19 Dec 2026 17:25:55 GMT"
+        },
+        {
+          "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeGtfbWVVd0ZZY1BNZDY5b0RjWEx4TEU3RWxLdVJJQlhkdmNMUG93YzZpSEprNWJiWlZXU0dXZkd5Y3pUYWFLd2o3MGY4OXRUTWc?oc=5",
+          "date": "Sat, 19 Dec 2026 16:50:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "4:45 ص",
+      "updated": "5:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
