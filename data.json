@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:05:05+02:00",
+  "generatedAt": "2026-12-20T02:43:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "02:00",
+      "updated": "02:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "02:05",
+      "updated": "02:43",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
           "title": "رأس السنة.. غلاء الأسعار يضع حماية المستهلك أمام اختبار جديد",
           "src": "https://inews.ma/",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8wWnN0NUpNSjl5NE8xa0gwRzJnU19jY3JaaE5JcldVZlhJWUFwSnZSaE9BRGVHeXlNSVplb1VVb3JHdFE?oc=5",
-          "date": "Sat, 19 Dec 2026 18:10:04 GMT"
+          "date": "Sat, 19 Dec 2026 18:13:05 GMT"
         },
         {
           "title": "رأس السنة.. غلاء الأسعار يضع حماية المستهلك أمام اختبار جديد",
@@ -117,24 +117,31 @@
           "date": "Sat, 19 Dec 2026 15:42:36 GMT"
         },
         {
-          "title": "وزارة الصناعة: التسعير بالليرة السورية لضبط الأسعار وحماية المستهلك وتعزيز الثقة بالعملة",
-          "src": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVlR6OFRCTE50bXUtZlkwT21OM3JwYk1BWjRGV0VkRzlSMXRZd0twbkEyaXYxNElVbTRhSjA1LV82ZVl5ZTJ2WGdMUjZTZV8zWnlVTC11SGNtNlU?oc=5",
-          "date": "Sat, 19 Dec 2026 13:02:51 GMT"
-        },
-        {
           "title": "ضبط 346 منتجًا مخالفًا من السجائر والتبغ في شمال الباطنة",
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
           "date": "Sat, 19 Dec 2026 12:47:51 GMT"
+        },
+        {
+          "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 20:50:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "02:05",
+      "updated": "02:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -165,18 +172,12 @@
           "src": "https://www.elzmannews.com/",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XcTg0VGVpeFcydHBSQWR4ejdIbnQxWTE3VmJPLTdqMTBVRWZ4UzJUSkdtT1JtVHcyanlMdzJKQkZJZVR4VVV1cA?oc=5",
           "date": "Sat, 19 Dec 2026 11:40:01 GMT"
-        },
-        {
-          "title": "الجامعة البريطانية في مصر توقّع بروتوكول تعاون مع حكومة زامبيا لتعزيز فرص التعليم والمنح الدراسية للطلاب الزامبيين",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNa0NSWjhaS2Z5Q2Rwa3VfWTlxMzJ1RTIzMjRTMGZ5MDc3YVd3WnlGcjMwTGhUV3UzUGhxVjdVTnc5ZTVqaHBTYm5HRlBmdWF2R0p0TWFLd2kwQlpZNmZrQ0lTRFNucndfY1pMZVZ1ejNTb28yamNKcnFzbTRBY3Y0SnZBNzQzam1vZXJOWG14SXVqcXlmOFkwMGM1eVRvZEwtMGgyckp2Um5fT1lLT2N3UmQzRlVFLU1aMW9nVzduS0x1aC1Ea2xrbV8yVFBGUU0zY3NYc21wcWhUYlBqc21VR0VlTEFlckhjaHE2ZkpBeWs5ck5rODBTWVhVV2tFUTktZ3ZpS3ZQUDU0ak5NWGtDUS1VZWZ5Zw?oc=5",
-          "date": "Sat, 19 Dec 2026 10:45:31 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-19",
-      "updated": "02:05",
+      "updated": "02:43",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +220,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "1:30 ص",
+      "updated": "2:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
