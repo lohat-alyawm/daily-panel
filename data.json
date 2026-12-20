@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:49:24+02:00",
+  "generatedAt": "2026-12-20T16:03:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "15:49",
+      "updated": "16:03",
       "source": "Google News",
       "items": [
         {
@@ -111,6 +111,12 @@
           "date": "Sun, 20 Dec 2026 11:56:00 GMT"
         },
         {
+          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
+          "date": "Sun, 20 Dec 2026 10:52:54 GMT"
+        },
+        {
           "title": "مصير ثلثي الوظائف بيده.. برايان جونسون رئيساً لمكتب حماية المستهلك الأمريكي",
           "src": "الإمارات نيوز",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQLTVWU1VqdVZ6LWdtSmgxQkJEOTBhUk9CN0pLYXFSYmxkQi1lZk4waks1LWp0Y0lHQVZ2WEd4c3hTOHlqWDJMVHNnNk9peWJBdjZPbEtFcDRydHNScjFvbEtUM2ZWeDJkMldKVjhHeTZoTTB4Z3U3YlVzWmNqR1VrU2cwbHhHbW1rTTRja0FUeGZxZlI0YjAxYjl3V01RR3lBVm82cVJkUnlySHM0dTc2UUxuQV9ydGIzcEtFbFlTN0xqdWxGV2g5QW92M0ZCb3NSaWpIdlVSM0UxNDFOMWUybWdlRU1FR2ZvaTFlNllpZ1ZoN1Bic3UxWHdPUVUzeTFzcTRDMDZ5TGtoVE9KT1hKMnBMY0J0c3c0cno5R1ZuMDMxaXM2Ql9sbWlRTFM2N25oai1UNUlTRUtkVDhqV3htSjB6Q2hpYS1tWHd0UDlkYw?oc=5",
@@ -121,20 +127,20 @@
           "src": "elghad.news",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yQlFMaGhVQkNWNGdDS2hOQVY5aGpNRDVNOVhIRkFvb1Q0QjZKX2dEdURhU2VwbXJBUlVVdWN4S0s?oc=5",
           "date": "Sun, 20 Dec 2026 09:44:14 GMT"
-        },
-        {
-          "title": "بيان صادر عن جهاز حماية المستهلك: تُطبق لأول مرة في مصر منظومة متكاملة لتقييم الموردين ومنح شهادات التميز وعلامات الث…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxPTzZDLWk2Ulo2eFF2QTFIc3lNUUFONnhqR2FFS0VJcGI3SVBuRWZVaUdYbEkyLWE2SmdhellHTFBGbGEyZVBiSWEyajF2TnlmOENWVlFaTHdlMU5IZW40aG9ScWNNSUdXQ3kzQWxDSWlzeFJiN2pWTjBUQW9BNUY3TFgzYmFITXZzRExzdFBucG81b0tIejdzaVB0UU5YelVUX0xlTVFrV1RsWlE1SXRCd25Pd2FlOHNFM1V4aUR0NG1LcTNvRFNiY1l6SUxUTko3NkJrakhJN3B3Q3AxcHN3d2pDVVM2bTluQVdYZ1pFbnRpY2tzMnZrN2FVNEJqSUZVSnppZ3VtZHlaX0VWd0Q2ZTBIaXBnYXVDY3NiSm1kTTNYZzk1QXdWU1VZblJzM29IWEZCbjdUN2U3UHJHRDU1ckliOUxmM2dMT1dObXMyeENVczNJa0V0Vm1OVnlRbU5Oek90LTQ2eWFFZmV2cVUwb3pxQnNwWXVyNU4yTHBtZkxsSVREZWtTU2VjdEYxTjN0MndmOEtBNHVjQnlzbm1QdTMtaWNkZkRlU2hTb0hCYnFJSkFqVmIxaFhRcm5CVkR6RWo0Vk1FbzNQSGV1aW1OUXNsLURIaTA1elJ5dldXME5oMThocUtaTVVzc281M2pCNVpwWGhLalktQ25MdEdnUFA0aWNLQXVfMWFlRVNxZVZRVGdBcld1X0kzNEYybUNGeE9KbEktLUlhYThMNjQxZjZ4VGxRamJsb1psM2VONHBTWlVLeTFEZl9CT1llRDl5WkJsQWdudFhXNnJQUjdPa0o0V241dG43Yy1Cd2RqSEJqNEI0aERyTDU3X0U1S29DbVpORVdVSEVnRklqY0p3TnkwcWpUSXJDbmx6XzBB?oc=5",
-          "date": "Sun, 20 Dec 2026 09:10:02 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "15:49",
+      "updated": "16:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "قرار عاجل من وزير التعليم بشأن المصروفات الدراسية في مصر",
+          "src": "شبكة رؤية الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPcEhoR19FQnFBN1lCRFRUTTNvQlFyX0hLNlZXUUlhR250WGFybGgtdTRxTGt0YWRTM25DS3dHOHJLYXdLSEpOVU1oa2R3Yi1aMWl5aTVfYjIwOVJvSFJjX2xBTW5ZUEM1NzUzMnlpMzE2bzhBRmx1OC1NbEJxRXlkdmpWVGN4a1g2Z1FFbFdFZ0N6SFNJWk1GWHF3NjgzdkFheE0zVzRZRDVNRUFwYnEtT2xJZGZwQ093NkwyTkRLbUd0VGRSSVRDTTU2REtQR1NEd0prQ3pUellxeG1sTVM3Y2VNWkluUkZheVMwN0ItZDhyNUNZVWVpWHJFczVlTUhNUURma1pZQWFSaS1ZREZFQUtOR2xObjIzcURleXVsT2tpSmM1SmdScXNCbEJOQm1tTWI2d29nXzhFTDUtN29iR1dlQ2U?oc=5",
+          "date": "Sun, 20 Dec 2026 13:34:16 GMT"
+        },
         {
           "title": "«إعلام الجيزة» يناقش «التعليم الفني ركيزة البناء والتنمية» لدعم رؤية مصر 2030",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -164,62 +170,55 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GZFFqdXMwYUpoX21oa2dJeHRZMkNocnBVWktFZUlPT0NSM0VodU9nYVM4dWZnQjVNZWxQUmFtQlU0Ujl1Q1lV?oc=5",
           "date": "Sun, 20 Dec 2026 08:31:00 GMT"
-        },
-        {
-          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
-          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "15:49",
+      "updated": "16:03",
       "source": "Google News",
       "items": [
         {
-          "title": "ردًا على سؤال طالبة.. رئيس الوزراء يكشف عن حلمه عندما كان طالبًا",
+          "title": "يخدم مرضى محافظات الدلتا.. رئيس الوزراء يتفقد مشروع توسعات معهد الأورام بجامعة المنوفية بشبين الكوم",
           "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CV2c2ZG5BWDk3R1ZQSTE4M2dvMGlTaV9jX0xscXY1M1g2cU5vUFNFbWNXak9PeVFqRW5sTzZLTWNWbWdneVBkZXJzdGhvdlRPZGY3UWJLTFNkY2QyNjBr?oc=5",
-          "date": "Sun, 20 Dec 2026 13:42:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YMjdKc29IT3JzTVY3Y2ZQQ1NCZGV2SHNiRzczaDNlWEN6M05qSm9uczhSVUJvLUhpZTd3eDZjT1oyOURGUlB4dlc0SUx4Zl8yOVBPRzFLQ053WXdrRHBB?oc=5",
+          "date": "Sun, 20 Dec 2026 14:01:00 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي خلال جولة رئيس الوزراء بجامعة المنوفية الأهلية: المرحلة الحالية تتطلب مواصلة تطوير البرامج والتخص…",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92WHlHem9UZ1VndkJQUTRsZTlOQWVRbGg5Y25kc2lYRmNhSG5kakU0OTI0TzFEaWhvNV9lcUlEUXBMV3pDVVE?oc=5",
+          "date": "Sun, 20 Dec 2026 13:58:21 GMT"
         },
         {
           "title": "رئيس الوزراء يتفقد مشروع توسعات معهد الأورام بجامعة المنوفية بشبين الكوم",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NMElfVVBrdVpkMWxHZGhoTlBLb21ZTzF5TlZHUmhRSHVmNWhaaUNsUWVZeGhMLVJwOEotYVBXX2VDOTdRNTBF?oc=5",
-          "date": "Sun, 20 Dec 2026 13:39:00 GMT"
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GUXhKWHpqNnEyWHJ1QU5rR21mbWVuOW50NXJzTjJxVDI0ZWxKRnp1MHR4WWVVRXMwelZTQkJOcmhfRHNSS29pWmF6OXJXZ2R4UVo3bnJB?oc=5",
+          "date": "Sun, 20 Dec 2026 13:58:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد مشروع توسعات معهد الأورام بجامعة المنوفية بشبين الكوم.. صور",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKMWZXb2pPZW5XdDJDbktMZXczWmEtZ01RRWl5TTdKVlVCZmhUSU5Cc0hUWHdHUUJLeXBweDYyRDd0MmtjNlNEQjR3blY?oc=5",
-          "date": "Sun, 20 Dec 2026 13:38:00 GMT"
+          "title": "التعليم العالي تدعم مشروع طالبات بجامعة المنوفية الأهلية لتصنيع مستحضرات التجميل",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOWnpjNVNNWjdlcXMxRzBHd1gtSU1mNnFGUjBadm9HYnIwYVoxV1d4MTd4SkNVdVNVUFlFRnZSOWxseGpXYnNtbHVJWmhBQmhjcE1ZX1dDT0psZjAwMm9sWlNJQkM3TFBiVDc4dDJlODFsajVBcmVESE1JNEJjb3RicmdTQjVLRTlRWkY5UUxvU1BsWjk4WEluQTdUY1hNNHdDZEYzLXFRRGFSZUlwWWN2WEk5czgyX0VXbzZCOUF6VUo0YUpaNTJ0clM1a1VvR3hBRXUzZThsazhVLUNSdGZEWnRUZUJPdFJZR0tyRFRSX09IOEExUXctcjBJQ09tV0JPYjFyZkdGSlA1WUl6c0xzSWVPODNNOG9USlEwOVVXZmw5R1d0bDVHZXJTZndUWFdSdmxIQ2NrYjRmWDdvOHpDcmo4bk9rclFnRkVjZHAwelcyZkhuS1BWeHVPT1oyUmJPSHJIdVo2c0ZKMzZ6N3dWWU1hbWJCZmdlcGxYV3EtR0g4Z3M4TGxRV00wMTNfeXB3eUpFb25uYVYzRDc1S1E?oc=5",
+          "date": "Sun, 20 Dec 2026 13:57:41 GMT"
         },
         {
-          "title": "ضبط عامل بشبين الكوم يدير صفحة لبيع صواعق كهربائية أونلاين",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNQkZTWF9HbGIwTkpNWFQzTzFnOHVsLUNWU2FnQXRNN2FGUWZlTWRzWW80R2VpNzhvdVhxWnFkUzdtZ1Z1bkxkMTJZbi13Q3Bnb1J6ZkVmdU1fWUlGNDNGSmVPZ3B2VHAtRWdDRmtEcVcyaHRQN3lRN1ZWMDNlU1I0OVJfYnhKeWRFLUNsblNndVdhdTFyVUZMdmlFZmNONzQ3dUwyTlR2VkROdlc3Ml8ybDQtRkNRZlpPSFpxWnJLZjliWDVWU29pS05OSWlEVURPZGtMWkU3OThWN0JOdndnRVByNlp3dDFwd2lySmxTdHBuX05ySG5LQWl1UlRoa2NHQkZONnhJRmVORTlFSUlHZXIwWFhmYkFWUmg0RHpNc3NpYnF5V05nWG5fcDN1VlNTRmtKVzhhaVljTjhDbFFqY3BKazVmckhIczV4QUJtR2hNZHpuUW9LLXcwdkg3RzhraFlYQ3hfYTBBZ0dJWFZNeU5lMWRKcU1NVjBLVmlpRXMzMEJvVDNUYVpSUjN1dVlKQlpIT0JsQk91WlVyQ2xBd2VBTV9IRVQzaWtUUlZ0dlphR05KaV9OQk5tSm1leWxVVGZGemtkMmszVWNZNG8tUmxrZFBUTWtlYVpVUDh6T3MyN09Da3JWWjBzZG1sQjJkbHVTZms1Q0FqcjJzSGdTSHNLNkYwMXNCV1HSAY8EQVVfeXFMTW1OT09zT1c5aUFmNk1IWWNkWjdwQVdkQzdrSGt2MXBfZHpVd05ud2JQUHVTR294Wnl6Z0ZjUmlTNWx1aDZNcjlhX2hYSWQ5SW4zWmNaNlVqNUxiWVRiZHUxQ1pOdzRmRVpiS1ZQejRGS0RjczdnTVpJWnNCY3NMYS1PX2xiT2JWUnVwQmtPRjhPbFVyb0R0eHo1LVpvV3NILWRNY0h6NVAxNDV6b2ZKQVo4dHo4d0laNlJYZ2NIcU5hdDBSRndxU2xFUVF5MXFNWThkZU82MV9SNHZIVndLZmtOVkZ2dFRtQVozZmtIV1ZpdmJfMW5ZVWZXQzdEUnV4SVA1MmtlSUdsNFpYYVhHeFhDenNWN3cwMDV0RUU3bENNaGJKU25VTHVpTXlYWVlqaFNsUGRBTHZpVFRzbjFVRlFOQm9KLTVsZ19pM2c4WUdaZ21RZlZQYmtRTDQ5UEZiVE91UTI2eGI5U1N6b3F5MXpxWlJ0OG9NREdtT2tZMHdzTXpLajdXVXg1UTFCNHdSWjhvRkljR0lrTDlpa3FvVGVxcmpqSXRyem9QbXhZbEpiTFJQbXFpU2I5QjZlMExidllOdXVfMmJQcjY0cG9EcGpZcGR2MHVxV0w3ZW9tVDZoQzByZWFqSU1LS2NrQ0xYdWJ5dXh3TEJzQlN5cTFzYlRDYTZnYXR6WnFBd21PcG8?oc=5",
-          "date": "Sun, 20 Dec 2026 13:30:20 GMT"
+          "title": "خلال جولته بالمنوفية، مدبولي يتفقد مشروع «رؤية.. دارة» السكني بقرية الراهب بشبين الكوم",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HQ0k0TXROX0IwbVZ3QW9ua1VuS00xNEhNeHdrY2RCd1hYaHVocEQ0ejMtWFkzZEJwVVBKX0VlSDVMbGV5WnVB?oc=5",
+          "date": "Sun, 20 Dec 2026 13:46:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد مشروع «رؤية.. دارة» بالمنوفية.. ويؤكد: التوسع في تطوير عواصم المحافظات للارتقاء بمعيشة المواطنين",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWHUwUE1iTG5Cd1RQdloxTDQxcmJEeUo2eGxXTWlVb0ptSC14ci1MZjY4eEFCYThoVVNtcThHNUJKUVRTRk9DSGRnZ0UxOWF3Y0doS2lvSm1QNFZD?oc=5",
-          "date": "Sun, 20 Dec 2026 13:22:29 GMT"
-        },
-        {
-          "title": "14 فصلًا ومساحة 4600 متر.. تفاصيل جولة رئيس الوزراء بالمدرسة اليابانية في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pblJEQWt2SVFnMWgwbmswZ01PSFNSaFFHeFFXdzEteUE1NkxOU2wxdFNRVUxKb2FBNXNYLThYNGdJRHoxS3FWZWE1S0hfMHZIV2hoY254SnQyQXoweGpv?oc=5",
-          "date": "Sun, 20 Dec 2026 13:21:00 GMT"
+          "title": "رئيس الوزراء يتفقد عددا من المشروعات التنموية والخدمية بمحافظة المنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMkVLVmp4V2FVcmhQMHNrZEVqamg5SDVTY0E4RDlKQ2VHVjRxWHNQekw5aUg0LTlFbU54ZTZobHNyenpfVjhxT3ZrdGhoVXhJWGh1Z3pOaVR1MW9uYkVJ?oc=5",
+          "date": "Sun, 20 Dec 2026 13:45:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "3:00 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
