@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:02:05+02:00",
+  "generatedAt": "2026-12-20T22:48:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "22:00",
+      "updated": "22:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,27 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "22:02",
+      "updated": "22:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "«صديق المستهلك».. علامة ثقة جديدة بالأسواق",
+          "src": "الجريدة العقارية",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdxQldGRWNOREJha0FsYlNnWWdnSFNwalZhUmp5Tmc0Y0haM0ZqZkNDUU9EMzg0QUFlRmdLaTl0Q0YydW44ZFVld1NHR0ExN2szUWhOZ2VxQUZCOHZoa18tdXo3Mm02Mmt5czE3dnNLY1VLbjRiREdlazBoQ3UzUmp4cy04REdVSFhQTkM4X29iejRaTFEwNXdiMUlobDJ3TTVFRDI0VUpxcXcwZTk1UEd1N25CZzND?oc=5",
+          "date": "Sun, 20 Dec 2026 20:38:55 GMT"
+        },
+        {
+          "title": "تلاعب بتواريخ الصلاحية.. ضبط 1.25 طن من معجون الخوخ الشوكي بريف دمشق",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOTHlPOV9fOVRtN3JnUlU3LUQwTE1YbENyWHZLSGhNYUlyZEZHSmg1MV8zRWdqREF2M2dWdkhWRC1UNjhMak5ibkdYb2tsNVNyVWduU3haS1JNMGlkT18zTVFJYXZCNlVlQ0tWMVJIbGoydVROSmljSnl5ZjZrTWpScXBNMlpWdC15VzNyZFBreEY0a3AtS2JhcUZmdU03cVk5LUVjdk9EbkpCQXVLZHA3Wkphc1Q4MlhRbGRGQTJrbTcwbk83VTlOZDBzZ0lLVGpFaFJ6VjhkaHJHQTNqWHBubUJKcUJ3T2JhVTRqUDB0bElVanZwRG1fUDVueUdqam1VUFJEb0o5NEoydDRaXzNfWVg5dTNoT1kzR19GSWlyeXhtTjdJVlc4OEJBTkZnOWY2SDVvejNkZjhfdkE0WTZRMmFFQVV1U045RTdWdEVrNjhVY1hpWnVPU0VvSFlSU3pfZXczOUZwSGQ4SllFc1FXb1pnTkhmckZhYm5ZNHdVanBFbHZ5RmptVWZzeTlIaEhIVS1kcDZvWXZnY3dzbThqTlNUZ1cwRGZDamdnVkppaE1CZGRGVG45VDgxS1J3QWM2bVNIenFiSmtOUDloVGpwWEx2UTRfekx4N2pDZEpmejlnc2_SAegDQVVfeXFMUG1CNkdmX2xsVkNsVmh0d0hSU3RiS1Z4eGxBUDJQb1F6d1UyMzhqbzRpVlVfUGJTSERsRkNtSnRpSmN2QlRQLXZhdU85R1VoTnBOTjNtRXZ4bk5mTVd2U25HdXA4d01HRVFTODluSG80ZmNrUXc2QUEzd3VuT2ZJOWtwLWx5SHNKUEJHMjFHcFhYc1BzOXRmTmx2LVhTOFl5Q2NMXzNUVmFvLWhvV1VXZWZodFBzZGVLT2lBdU9JYjN0VnBsQzZISFFCczVyaEJwTHhEdHlmVVplb0NMaGZTUmVJOEE5ZGVsb190TUsxM3pFLVZHTTRDNjJlTE1mcll4MkhUMXZZUDE0SG5maThrRHRWWUxUMXpCNHM3d2Y3QzVLZW1oWHFvZm8yQjZuV1lrSEpwVkdmdTBNSk80eURCa1c1dF9oeERUcDhPTl95dW5vdDBpUTUyQ1lVZjYzRHEyVU1MbldkMVoyZ25fay1RUGM5NkVyOHRwUmJfREtjcWxqLS05bTduVENnVjJfd1JTYXJYRDVtdEhrcVNJbFBfcFJZeDJvYS1ZMFlyM2dnS0JxVm9NRTcwVEpUYkt6ZlZBNklQVDdFXzhsMGNhZlNFcnhtSHplcWFwd1ZMZEU0LWRGT3V3OWVpdWU?oc=5",
+          "date": "Sun, 20 Dec 2026 20:20:56 GMT"
+        },
+        {
+          "title": "قضية واحدة في 18 شهراً.. رقيب المستهلك الأميركي بلا أنياب",
+          "src": "العربي الجديد",
+          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVGRNNFZDQUJZNVBxdks3S3JvaVUySlVrRUtLalp1RmZVWjJKWjdyTnd1dDZZLVpNb21XQWk0d3U5YmFKRTJtUEhQT1d5RlBTUGR6bmVYRmNtcWdjUFh0c1QzWlJGRjdkOF9QeG8xdHZQRzJJMFdhZDlUTUh6SnkzNGctVEwtWEUyY2FXU3VKRG5Ja2pLRWNUdWtPQVJxLUhRQW1OanBjS00wbXJJZTZFcXRIRGdraFpYQTRxMXhyTXZ0NWhwQW15YVZIT0hSUlAweTY0TlFxaEU0aFo5cUVKVEJnUDYwdUt5cF96aGg3a1pnMVhFNnEtTm9LTno3UlRUbVBpTXpKQTFKZGxvRHdvM0Rya3V1ZUMtc1dtV3Bhc2VJU3U5SXVqVTZfNzRKYm1xQmRXNkVaNzUwdUwwMGpJbVZVWE8tQW5La3JNMzhMTDl4a1duM2dYNFp0cktyTG5wME1JQzlnbVN0SldMbTFnZE1EUGhzUmhnLVhVTTdUaS1pc01vSkQ5VHZSVkt4V3k4NldlSVBZcl9lZVVqaGFmeVRQclZpRmxhVWNMVV9JNHp6eDA4NmVfRNIBvgNBVV95cUxPZGdzMzdjUFUtSndDMjN1TE1JeXVoNzJFb0E5RXZyR1VDd013OTJKd3ZRQ2tXM25jZ1FVd1o3ZUdJby1kSFB3bVRwbnFWRHNOUm5xcUxZNGMyN1BsYnVGWEJlYWZrR09mbTg3YURMYUl6TXBDX2J5LWxDT3BFb2NZRGxfVGkydmZRMjlTRmpDUDVmUzVTVU9qWm14a2VRdDN0TXFiSlBGYVB4SVNsQ0hRYUUyWk4ydHczSTVEb0xLVVg5dTRrbEVwMXpyMkNHc2M3dEh5RXNjd3FsUFJXb1VGZGpvbnpLVUNkT2xqTXdIQ1pMdjhpYmV1RnJfWXlTbmxsdEhpOTRlM3BlU2FVeERHX3BvQTEtM0R1a08wdmRjVllPMXgxS2JPVFhfRDdMQzM2TE1UNHdoWUhCQmR6d193dUdSajAyWkdjTTdrSTZ0Um9OaGpGb3RLejVLV3plQ3JxT2IxajFxZXhOdjF0QTNyaVB6ZTF1TmZmR2pCc3NfRUtOeXFKa2dHYTNUclhpUGxSQ0FhbkZPMTNlWHcwY2pjbF9HNTcwQmhxMkcxN0d2ajdlWTR5YXlJVkJNdUtRUQ?oc=5",
+          "date": "Sun, 20 Dec 2026 20:05:07 GMT"
+        },
         {
           "title": "مجلس الشيوخ الأمريكي يرفض مرشح ترامب للجنة التجارة",
           "src": "جريدة الأهالي المصرية",
@@ -109,30 +127,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
           "date": "Sun, 20 Dec 2026 16:52:54 GMT"
-        },
-        {
-          "title": "جمعية حماية المستهلك تكرم القائم بأعمال وزير الاقتصاد والصناعة والاستثمار",
-          "src": "وكالة سبأ",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sNVV0MHVNN3NXZHdQdkhITldBeW9Hcm5OaWZJUHZGUFBiMktIS21yN2dOS3hQdHNyc3Y1bDZWdVJvUnk2TzNCLUZYdnVIWmc?oc=5",
-          "date": "Sun, 20 Dec 2026 15:46:31 GMT"
-        },
-        {
-          "title": "إيمان عز الدين: «صديق المستهلك» خطوة ذكية لحماية حقوق المواطنين",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNaGNNZUw5bVRhaWdwOFZDT1NUVUQ3MHVfeUYzc3JxNVNFS1E0bHoyOEdXYnd2cExlMUk2bUg1aXVka2tVc3R4MkZ0dGdNVTVfUmlveGQ4NnlYYS13el9hOUd1c0prU2ZxaDI4Mk9BWHItMnBMVWw1ODdUdGdETk1yRXByeC1oLVZXMzY3bGV2RC05dDY1UktVVEE0VGJqZzBVTExkTGFZQlJjY0lCNHVFUWhGNm9pbFFRbjYzNFpLMXVPZHNuUkdOZkd1dEZHeWMzUTkzT1Rwc0pibnJCN0ZCR3VGWm1lWUdkY3duNmJjbm5qZ05Qbk12WVkxQ1ROQUtPalB6Smd0TV8wZFpfZFRFTkoydmNKSmZ4UTRBSG40NjBPUlJzZ3FaNHl3cE9HVTVyNG9qUXZwRUJ4V052dXhGa29aSjVNUktSZWNHakp4TUpZRGFETktBZDVKWDExa2xNRFdnNnM1NGVRN0xiOFZRS0tJOWxXTk9NYjNHaklmb1VqTWVGTWxrdGRkbkRnX2s0bDdkTkl4N1BILTNLVzdjLVhZZTV4TWw0cDFrNFFmM0pRN3laQXVxSEhwNnd3eHFzY1F3QVdnUFlpMFgySks4bWYyN1VveGlBVFhua3p4UzBRMTVDYllFNXJ5ZUZuWjlkaGVnYWczZGcwM2xXcXNWQWFWX0RoSHhJejQ0T0piTdIBigRBVV95cUxQbHRSQ29nYk9GdTdELWlMcGNtdGlzaWVidUctb1lyb2gxc3JiZE1wUjR0WDB3UGRBcVZkd3JSeFZvWkt6YkF3SC02a1hOZEoycTViM3Y0dlVDSjZxd2k4TEx4d2l0Tk1rUEczSWxoVE1fQmpPZnY3NXBSYmpXUlRHb2o3bnZHX3ZGcWtkZE1Nb09jOFNndnliTm83ZFFwdkhDajJEdHU3WUxyY0NVdUhxZnB5YnZhRW1YVkJoWkYyVnV5UHIyWWg4dUFxS2tJUlo2YTVCc1VOVmNWOGdPVV9PN1ppQWZRUVpVeXZrM1Y1WnYzd21HTUZsOG56V0ZPYm84UFB1aXpQSVRWVElGM0doY1Roc3ZKV0JNdjNYLUgtSkhaSThETXRlZXk0WVJmU3RNSzBrSzlFNkZOOVkzNlR6dF9ZVzF5cDV6eXA5MjBlSEllS2k5NEtBRFdTSXluUkoyU3VsUTJkMzVJTThPZENhSnpVQlVkTmttMnA3R0FDREk0Tkk3VDkxaXdPY2JudWZfbk12LVFtMHp0MWMxeUNySUtkWU15REl6d0VYamZJRjVwTFBkNFNJRlVsdlh2ajJKN1Q4NnpPeUtRQzM2b1VBWjJuM0QyTzlqWjRnUDRmV1JTZDZvRlJMdzU1TVhlSjJOYV9sTmZXQU91ZmRKS1Q2MXZ6NEwxSU92SlE?oc=5",
-          "date": "Sun, 20 Dec 2026 15:03:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك تطلق شهادة «صديق المستهلك» للتجار والمنصات الرقمية.. ومنحها يبدأ يناير 2027",
-          "src": "بوابة الغد",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yQlFMaGhVQkNWNGdDS2hOQVY5aGpNRDVNOVhIRkFvb1Q0QjZKX2dEdURhU2VwbXJBUlVVdWN4S0s?oc=5",
-          "date": "Sun, 20 Dec 2026 14:13:51 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "22:02",
+      "updated": "22:48",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "22:02",
+      "updated": "22:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "مشروع تطوير عواصم المحافظات.. نموذج متكامل للارتقاء بجودة الحياة شاهد هذا الفيديو من داخل مشروع «رؤية.. دارة» السكني…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxPQV9JUFppTmJZZGF0Y21SdS1uSDdDajRYMVlYbHlnM0JXLW81S3N4Vk8wdVduMnd3bUVDNU0yVUk1cFJFNmQtOV92Zm52bE9ZNUVVa0lBa2Z0TWFWV01zYUR0cGlKYVkzWmU0eXhreDJBZVhYbkpYeC1ocEdVbDZnc24zWXI5TDBuTjJpV3ZMOXAzVjU5MjNMSVp6RVNOei1NZTRFQnJxaktNeEJoLXdMd2gzSmJ6RllkTDFFUkVNUjJMWjJ4QU9XdF9xREdjRU9wRW9DNUlxQXluRmtYZ08wMzZiMS1fWUVwNnRCdHZRNjFpUmUtQUJLLU1aM3pyaVJTZGVwWFlqc0p2dWNKUVItZ200bHA5UTlXVG5sMnhRRk1lRUpSY2xnOG1rU1FVa2RsblFKc2NUTlJsMHk2NjJuc3VfVmU0M01YdUhkVFlGS09yZWtob0dGUVRiWVpDaVBIQTQwUUVZZFRNcTNsX2I4Qk51SVhqT3FUcHN1eGZtS0N5TnVSQlE2TktrSTlWOXhHTmxrbklqOC1PZlZXWnNsZE55NUY1SlhneFpNV1MzdkFMZDh3RFBlbnpEakttM25Xamc1YTZRWWZaNS1aR2c5UTJ0X2NOdGZPXzFrY2V0Q3UyNk5oRzVSYjVPb3cxd3Vkem0yODFYQ2tQeVp3RTU4TS1QbzhiV1VSb0Q0MmpKa2JyQTdEQUdJSElQTEduOEhHcVdEUHhXNVhTYTNSWDRhcGFfLVhiaEZuOGdweVBkWWZZZ2hkRG50WlI3UTBsV2xWdTV5bXc3QVVWYmphMEZtT1NaUS11TnBuUmdmSXQ5RHV6SlpSRVlFN3JpV1dyWVg1U0lZVDl5dmwxb3FwQjNTbjBvbTVjbkR3bDIyR2JDb1MyQmM?oc=5",
+          "date": "Sun, 20 Dec 2026 20:20:03 GMT"
+        },
+        {
+          "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ejBNUElxckNUOGZuOWI0NEF6LW1nNGo0QVVoX0trRlVySENqOE9MLVlkYkQ2TDllTUF5aDVtbS1rNEdoa2lKN3JSTWoyVkVZZjhaQ2xn?oc=5",
+          "date": "Sun, 20 Dec 2026 20:05:00 GMT"
+        },
         {
           "title": "الداخلية تعلن ضبط طرفي مشاجرة بسبب الجيرة في المنوفية",
           "src": "اليوم السابع",
@@ -201,24 +213,12 @@
           "src": "أخبار الناس اليوم",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43MXdSQU9QVFZMS3Y2M19UcjlIa3BYSmxHYmlUSGFIdzJSS0FMNENoUUZzemJEYUtUNlRwbEhHcmgtbkJXV1ZPX1FlaXI3T1pLZ0U5ZG16NlZGaG9YWlE?oc=5",
           "date": "Sun, 20 Dec 2026 18:56:06 GMT"
-        },
-        {
-          "title": "خلال تفقده جامعة المنوفية الأهلية ضمن جولته بالمحافظة: رئيس الوزراء: التوسع في إنشاء الجامعات الأهلية يأتي تنفيذًا لل…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxPZWdKdVRnWjZSdGNXcm9FcGxPcnBJaW5QM3RCUExGYzNTX29HLTZEMlA3Vm1tdnlJelFYazh3elB3ZTNGOV9JWWc5YVpKallaR3NzRE1fTTA5cnhsNHR4Uk9QT0s4LVNNS1dfRHZIeTVXSVRtTW45LWVQZ1NWRF9WYU53SEp1b1Jyc053alN3RWlxZGs5OC1oVEpub2VxZ2pfRVp0RFhYdlBoN3lMRDI3MXlmUDFSN0lhbDE5NjVvaGhrSmZSeDRWMlQxNS1Ja3NUa1YtbjlaQ1FiYmJzNFQwQllveUpRZTdUUHU5SEFPZ3NvaUw4d1VfQmJEaUdhaGQ5V3FJZWNtcVVaNS16Z09qOFJZSkE4ZnlKLTkyZlZQbXZSOGtIbVhObko4VlM1TWlnd1FBN0Q3WkN5ZzI2bFlGeVV0RlpXTFNMNGpFTWxKeDkxMWlZWGVlUDY5V1owcldScmRuQVJaQThGN1k4aFZ4NExKVUxweFpxSm02SjhlUm92VGFsbUg0Unoxa3g2THNhaUxZMXd3R0p1MHE2SUJEOUZGY1FFRDV4b1JxNHR5bTJOcG9hckJYbXkxU3BVVmQwd1dYaFdQNHB2QU0yV2pwVlNWR3FsNXh1eU9QNDluc1ZVN21SdDM5akZKVVVOQ3JXeGFLcW1tRzhNUVZQZThjd2lBdzRyZmFpeHNLWGZDZ3JJZVhnN083NFM1eFdVYUFranlRODRvUDYtcFF3ZFhJazhrZ3hiZ0w4c2lNUTRiSnFnY00xMzJ6dlNnRnJ3M0duZDVmeGJLRWhMM3h0a3czdTNWdV9yR2FDZnJqSlZOS2NISXhDOC1FVnRNaXpmUDFNVVpTV25ELWZXM0h4TkRnaUdvOXZsazBOc0NTVVN5eFRNZUk?oc=5",
-          "date": "Sun, 20 Dec 2026 18:53:22 GMT"
-        },
-        {
-          "title": "العثور على جثمان شخص مجهول الهوية بمياه بحر شبشير طملاي في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pVTA0a1RrZEtGQTVTWTFDNnBDZ2VoR0VaVVpEa0RfREtVRkZsZWdnUW14RjlkUVZWdXdfTHhOeEtVVW9pRnhR?oc=5",
-          "date": "Sun, 20 Dec 2026 17:49:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "9:45 م",
+      "updated": "10:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
