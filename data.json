@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:48:29+02:00",
+  "generatedAt": "2026-12-20T23:04:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "22:45",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غايم"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,13 +89,13 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "22:48",
+      "updated": "23:04",
       "source": "Google News",
       "items": [
         {
           "title": "«صديق المستهلك».. علامة ثقة جديدة بالأسواق",
           "src": "الجريدة العقارية",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdxQldGRWNOREJha0FsYlNnWWdnSFNwalZhUmp5Tmc0Y0haM0ZqZkNDUU9EMzg0QUFlRmdLaTl0Q0YydW44ZFVld1NHR0ExN2szUWhOZ2VxQUZCOHZoa18tdXo3Mm02Mmt5czE3dnNLY1VLbjRiREdlazBoQ3UzUmp4cy04REdVSFhQTkM4X29iejRaTFEwNXdiMUlobDJ3TTVFRDI0VUpxcXcwZTk1UEd1N25CZzND?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnppcEhpQmpIX1dXUU9qUEs5ajY1N0xvb3ZYTXNJOTVMTlcxV1FRcFNzb1l0SGtoMHB4QXhTdk9GVkJDeEwyejg4bTh5TDFfbkRGU0FkQ0RoeUNDR0hFYWpHSGFRSHNES014QUFQWV8wYVdKN2tUWnFpZUhSSDFBenRQc0EtZ2JSVzFRVWxTTGRCNXltOGtkbnJHTWgwSE8xYjZHZFQ2NTRiN1pEcVhUQnVOQXpQV0VmSHV5X1NB?oc=5",
           "date": "Sun, 20 Dec 2026 20:38:55 GMT"
         },
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "22:48",
+      "updated": "23:04",
       "source": "Google News",
       "items": [
         {
@@ -166,16 +166,16 @@
           "date": "Sun, 20 Dec 2026 15:56:32 GMT"
         },
         {
-          "title": "مدبولي: تطوير التعليم العالي والبحث العلمي أولوية استراتيجية لتحقيق رؤية مصر 2030",
-          "src": "elmaser.com",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyMkctdUVQUUo5TG1OS3RjOVE0T1ZtQTluZGF4SnNDd0lsUmktc19kRDcxanlJUmJRZGtaU3o0OXdrRHRHZmdiTlJB?oc=5",
-          "date": "Sun, 20 Dec 2026 15:41:49 GMT"
+          "title": "مصر.. التعليم تعدّل رسمياً نسبة زيادة مصروفات المدارس الخاصة والدولية",
+          "src": "صحيفة الخليج",
+          "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxONmxzU1NkZ3RMZGVGTDhqRVlNZnUtMWNlR2JPcGVzQTJQSDVtSlZwMGE2WU5vMmJoT0JQVWtXbUVwTm1XX3k4ckJnOXZRU2NMejE3RFFxdjBlbkUzQTFIOE5ZZS1fUGNYMWM5LTBsZk5iOVdTN1loT25sclBYUXY1V0pUNTRELTZxWmthSHZqRWphbUlEWWFzQU1IT09MQ0l6ek8yRzhUNmNtTklZWl9yV0FndGJuWVdBd19Ob3dic0Uya2tCWW5lNThoU2hrNDg2VTQ4czI1T21UcDVhQk5iM3AzcFZ6SUxYSXlST3NMSU0yZm95SWVBZ196STB4UzBuNUR2U056b0hSdGhFLXY3UG10OG1tQkJIaFc2VDZ6TENPSFNrRWd4bmdmVUxkaWg4NV9FZzMtamktdTZ6bVE3aVFFU3Jobl9uVGl4QXJ3ZUNDWWJYQW1DeEVpZmk2MlRRb0kyUnF5b2YzWXVHVG1Od2VOVkV0UmtaMXEwQ2NRTS1HLTktQi1xRExZSUl1WHNRZ1RBbWpobDQtaHNpLWNHM3VKTEEwY19vVTFpQk9QVW9DdkkwVjFfZFlnVXh6VjZkYmc5Vk1XbHdyVm9PQnpXLXRLbGZnVHdHYTdjbEtqV0lmeVFVZTVZdllMbVcydDdnSDV4X0JHR2tnYzlRYi1vaUNDdm1vUlpDc2JZNTV3REFuSzdOZ3F0Y1F0VlV4OExCT29Fc1hnTWlKRmh3MGpvVUFSRHA2a0pMeW5lemFBb2Z1TmdBNmc4eFo4cnozQmhaN3FiZzBIVnl0eHBRY2liUnBocHpyanAySURoWTJjWG16TDg?oc=5",
+          "date": "Sun, 20 Dec 2026 15:52:03 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "22:48",
+      "updated": "23:04",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "10:15 م",
+      "updated": "10:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
