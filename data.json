@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:36:25+02:00",
+  "generatedAt": "2026-12-20T05:06:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "04:30",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "04:36",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "04:36",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "04:36",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "إجراء عاجل بشأن مساجين المنوفية بسبب زيارة رئيس الوزراء للمحافظة اليوم الأحد",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94MmtneXBKSVB3X3hJSW1ZSjI3MERGN3VlY3BJcWZHRHlPUEN5QVp5TnAyQk5EY2NrWm9kTTJRNWNXWl9IODQwLU9TeE9iblQtUHJRRWJOVjZpY01YTWp3?oc=5",
+          "date": "Sun, 20 Dec 2026 02:46:00 GMT"
+        },
         {
           "title": "الداخلية تكشف تفاصيل مشاجرة عائلية في المنوفية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -208,18 +214,12 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SnhzMHhzVGRjYS03anFsTWRMTlRnVVJtNWt3c1FQaDVsTHF5SGpQeWJDNmdpcEV5bDQ4MkJLVnh5ajRoT0lMakpYcjNQV21MbUE?oc=5",
           "date": "Sat, 19 Dec 2026 17:25:55 GMT"
-        },
-        {
-          "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeGtfbWVVd0ZZY1BNZDY5b0RjWEx4TEU3RWxLdVJJQlhkdmNMUG93YzZpSEprNWJiWlZXU0dXZkd5Y3pUYWFLd2o3MGY4OXRUTWc?oc=5",
-          "date": "Sat, 19 Dec 2026 16:50:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "4:00 ص",
+      "updated": "4:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
