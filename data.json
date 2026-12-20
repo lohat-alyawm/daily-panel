@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:46:18+02:00",
+  "generatedAt": "2026-12-20T10:07:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -88,10 +88,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-19",
-      "updated": "09:46",
+      "asOf": "2026-12-20",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
+          "date": "Sun, 20 Dec 2026 07:10:53 GMT"
+        },
         {
           "title": "لجنة حماية المستهلك تنجح في ابعاد لحم دجاج فاسد عن موائد أهل وزان !",
           "src": "ANFASPRESS",
@@ -121,18 +127,12 @@
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
           "date": "Sat, 19 Dec 2026 12:47:51 GMT"
-        },
-        {
-          "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 20:50:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "09:46",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
         {
@@ -176,50 +176,50 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "09:46",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
         {
-          "title": "استعدادات مكثفة بالمنوفية لاستقبال رئيس الوزراء اليوم",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmS0dQV3NPVWFzVGxrYU9veW9SSEdJeTRoQmhhWVZGU3h2THhodGlXNERXMmxlTFRDand5aFhsTzNwV0paU25NVWJTV1JCSEdWNGpsR2ZLbjl3SW45NnlZ?oc=5",
-          "date": "Sun, 20 Dec 2026 07:44:00 GMT"
-        },
-        {
-          "title": "لأعمال الصيانة.. قطع المياه عن مدينة شبين الكوم بالمنوفية وضواحيها غدًا",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WRFVmVE4taXh5a2lDZU9TLXBDUlBvX2hxRjFrY1kxZ2I2TzdaYXdyZ0tLZFNSUXBCeDB1RFMxSGU2OTl4UkE?oc=5",
-          "date": "Sun, 20 Dec 2026 07:38:46 GMT"
-        },
-        {
-          "title": "أسعار الدواجن اليوم الأحد 20 -12-2026 في المنوفية.. الفراخ البيضاء بـ71 جنيها",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeGpmSG5LM2VnODU2VDVmeHZ3Nm5uUUtpTk9ObUhKVC1ONnpraWRvU3RBcW5scjhyZUlmTS1JTmJUM2ltVHNQMUVBS0NGQW9qd2o1bFFiRloyaU94YlNmVkM1NmJXa0xEYmQ5RkgwR0NPMXloTG5UeEVuQmpfUEsxN1FjU0ttUzZFa2NVeXdFOE9xQXFNZVhka0JFRVdPMFVEN3pKckJnYTloNS1BcUs5NXRvZ2tOVlk0ZzBQM3hRTlFLSDlSSEVQaFNXWmN6QVRZbHIzcE9ON1ZkeG9QbUd3Q0pDVTNJa2xQZXVmV3VCX3QySDVQdi1wM0QzRFFqVHhPQ1pVWW12S1pBY3F0SkE1RVByeU5VbUlLcnF5RlJNdjU4eFlhOFV6ZWY2M0JQUkpDNm1VZER1UDgwMTJ4LUFTaXpFeUZkdVMtMHJjcS1YV1dyRU1fYVMtNnp1MXZaeVFESVJiSUp0SkhPUFNQZFNrMXZSejFYUC01UW0xbE9SVXN0NVlfbWRfbTdkTTY0aF9HUWpsSDhTdUJiajlUMms5WFdB0gGcA0FVX3lxTE9rS18zYXlfZk5ESHZOdm9TZUt4YjRldlRDZWpsanNpb25CLUx6TV9feFkyMFQxLVdrS09MNVI1SVk2Q1I5eU5GZ3FTTXVwck9valpTNUF0QkN6SkFPU2EtcElkaE5wUkNSdktBMXFweEZRTXRKUFNYQW1IN3BERFdfdEl4Y0JXU2hkWWtOZG9lbExsWEFOajlBRUtxWmx4cmFRTFJJaFhLbE9MRzlELVJJd0NyUldibE9YODg5eVF3WkJKcXpkVUlzRU9uS2ZhR29TRW1HYmtnQi1wN0ZTT0VZUDFsbTdXX1NtVlRRN2d1cDFNU1FIdV91ZUtvTW1wUHk1aUpwb1Y1OWw2OWM5VFgwZmM5eFluZG1BSU0wQWF5R0tpNkRJeVQ2QkZQNzRyZzF5YVJ1LUZIaVV5UmZnVmVyQnZHZzVpZUV2QjhQY0JtZ1M4S3RoaE82OGZjZEREZnNJZ2hDdmYtdzI0enJ4bEo0c2czbEstMHphVXhNNXVieE1xOFdlamJOZjU2MG5tZEVDbUN5SG9jSURyYXI?oc=5",
-          "date": "Sun, 20 Dec 2026 07:33:10 GMT"
-        },
-        {
           "title": "رئيس الوزراء يزور المنوفية اليوم لافتتاح عدد من المشروعات التنموية",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNRklVTWVLaWVBQjNWZlV1NnNhUGJ6cWFTOUlQa1FpNTVNSk5rTjN1V1VzQVNGOHRIVl95LUdDc05EdVlDLWJqYTlpZURQYnF5NDdsZTJvb0R3V1h0My1RNVBZb2xrQ0Z6anROdUQ5Y1lsTXUzRTU1NkUzUVdhTUcwVXJBR0F2anlIX2xxMGhpQmI2X2NTaWpFbm5yN3YtMThZSUZueXUtOFFLelJPTEpndWtSWW9rUG13eHJtRTEybmczeWx4UEtTUkNKZ0hNOVlKY1pSMDRrWEgyYnNfSzgwa1JkR0xzbkwwT0tQd1hHTHBHbVBVdE9CSWlhVm5xUGt5QW9Gc1hZdXV2aWRuemlwUTlGRGJVTGFYQkRtN1ZCYnpwNUMtc1JVYTYwZDlCTzlVRHZXY1BEcUhhQVdSajZibXNmY3BpVWlqN21hNUVFNkVEUnp5TlBKN2htV0g3NVBtdXhNd1dfVmFzS2oyazd1YWdaU2hlTTFvbF8xcmxWNDNSazhpTHVGMQ?oc=5",
+          "date": "Sun, 20 Dec 2026 07:58:25 GMT"
+        },
+        {
+          "title": "«حياة كريمة» و«المنطقة الصناعية بقويسنا».. أبرز محطات زيارة مدبولي للمنوفية اليوم",
           "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zYUVHdDdIdnZ4UGI3bnU5WXFPeUhiWWZGMm1oS21sMEZETi1na2pEeGxaek1iX3RXWDE2dV9wVUhGVE84eXVGb1BySDN3WFhDbl9PSFFOZWVqM0dTSUMw?oc=5",
-          "date": "Sun, 20 Dec 2026 07:02:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81a3pldHJCcndYeWRQa3R0SS1OS3BiejNvZ2RJanhHOWdQRENRMURpZlBMdEVEQ2Q5SmRwNk1uNUMtdWRXamZSdHBCNlhtUmxyY29ibzRMZjExVG5EWEdn?oc=5",
+          "date": "Sun, 20 Dec 2026 07:58:00 GMT"
         },
         {
-          "title": "اليوم.. مدبولي يتفقد عددا من المشروعات التنموية والخدمية في محافظة المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HeWYyWTdqUUNzdnU5WWtnQm9lUTh0V1J5M05NT1J5d3lkc1Rzdm55azYxdGNtM0FwNXozd0ZzUkxNRXU5OGo4?oc=5",
-          "date": "Sun, 20 Dec 2026 07:00:00 GMT"
+          "title": "إصابة 8 طلاب بمدرسة التمريض فى انقلاب ميكروباص على طريق السادات بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQNzRTckM4VU1FTjNvWmNXOENjZmFZU2R1ZFBVTzBqQUotMWVRNmlKOFRJR1Z4dXNqYnBSSlZoYUR5NThzTU1PSHR0MVFhSFdnVW1zYVkzMWs4M3RHUkNSZ2xnOEtrTGpGZEExWldfWkJUOFlPUlh5eDNkWUt2c2VXUFF5d0FHaWMwY09wWGU0bXpoNjEzZnJuaFN3OGtQUUZxaFBNMFQ2Wm9YZF9kYnFQbklNbnEwQjBudkY2NHlJZmRxLVlscDFFa1M0d2RDSFItNVJHMng5UzNUS3FsWi14LVh0RVE1eVRad25BanlZcWw5dU52dE9SRXNFZTNXMVJiaTRrelJqc2FOcVdsOWd6NEE4emNmSms4WWxETVJkUXV1YnQ2R2F5ZnB6bHpYRXdObm5qdDNkU1JDMXJWZVV3RlZBZGdjWlNsQXllTmtBc21JU1FoRG4temZvSFNfYWZZMUk5Mm5PNy1JRE16WDB3eDRmMVFWaFNWOWIyTlp6Rll0aUFTZTNOeXJvekNfMk5ZNFYzdXpmTXNfYVpzMXFLOHlzYUlJZGhSZVJ2bTROQjRuaDRpWi13RzEwMVdCUTZkWHZPLU5pRm9Ld18xRHlPMNIBywNBVV95cUxNVTlWb1F6VjJ6Qm40NnF2Ym8xODBYQmYxME1IcXpUM2NlV3h2cXlPcElFMW15dnZiOXBiQVhTQWFFSHNOMEJGT1RVMmNiM0pWd2tuZ0JsRlBqU09DaG9qdERLLXIzMlNhVGtJNVhWZ1lqT2hTcHJ5VndqaXVaMG1nSThBeTlLM3F1WkphM2VXZmJoZ1BrYXJMQ0ZJa2ZSaXNfRGFJT3JGNkg4T054Rk80TlhYaHJ0Q29NeEc0bzNRdm9XUEZaN1cxb1J2THg5OERsdUxoYUxnVUJ6blNYVkxsUlpBd1dTOUpGbFlWQ0NQWlYyT1MwUktmY0JfZUNRWGNjTjN5Z3RoSm9EZDY5VUNRRHF2Y0FKZm1vRGJvNUFKcVJuUDU0TE9fZWJpNDFMQW80RnRYZ0E1NmtxRFcydW1uZ044N0g0dXczUmdOcjMxTTh5LW9mZFZZdGV3bUdBV2NwQy1QSF9WRmVUTTg1dXRfZUw5a2Y3Zm42WWlJSmNXZllDQU9WZnIyQXJGV3pWTWFucnRhLVVHNWwyM3hPSk9rMnhFdExUZlowMktzTFNVWm9OSjZ4eGlrM3hhM0k4bHNLVnk5ZHZDUzg3cms?oc=5",
+          "date": "Sun, 20 Dec 2026 07:57:00 GMT"
         },
         {
-          "title": "اليوم.. رئيس الوزراء يتفقد عددًا من المشروعات بمحافظة المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQQXZNMkI2ZE1QWWY2UkVPUzJ0LVJvTFU5dDZSRTlRZGprcU81VVNMOWQwUkJhcDBESDJrcWo2blRkeDB0U1VCaDd2NGtCOXJFYVFpZ2I2U0RZX000SVlUOFpiSUZfX2EyMDZIQWpDTWFWSms4OTVtMkhJN0V0UWZMdUdXMjlLemEyb3lrZWRPZExoMnhSeFJSVUFNUnJmcEtPUDNCcW12TFVockJCc2lYSGQ3SmlVU1ZYeVAwOG1FZE9TbFlQSldoekgwcGw2YThGVFBYb0lDN1lkc1JtWVpOOG1hTFY2UmxRaVhZT2RaMW9wWHdsRmhweDR3T1pLVHhFNmpCcE9aRDh5X2x3WWU0SjF2T2duSW1XWm5NOU04ekxzZk9aVC0ybHZHcy11OGxYaDBWNnRwTmNzN0QyNDdiSlZLQnhqSFhaOXEzWTJjRS1DV1U4bGc2emlyb3V3ZTRLblBHNFIxUlEtc094U2NKYjRjazJMLVhPcmR0VUEzamRveWF5VjFxa3JoSXVYWU52N21nakNSR1JESEJxY1M1MVZsRklOckp1dDNOVHRNVHQ2aHB4QlRISnM2YlRqanJiNk85LXBoX25XVXhWMzUxOE9hQ3c5ZHBmUDJTZUlpZFdscUxCUENZQkFZQjdtNFdqWTlFbXdVNS1jZmdkaFA5NTVsWFhHaUdDS2FMdVFReFR4Q0l0ZHJPLWdR0gGfBEFVX3lxTFBFRG03UkZ6YWxYZUkxMkEtR0JzZXVoQUhHTGFrdUREYW1kaEhpMUxOMjVCUkJ6aWNjMWFuT1JDS0l5M0xrbzg4eVhGNHBGRkNKNDdJcGRBRUUzV0x1WUE1RlBZd29XQ3pNWjN0WkZFdEMxMGptS2R4MkFMcEtLUkRfbnhfU2RXQWRSXzFzMkFRSDJpZExfOGFWRC1Sa3RHUV9FR1lXX2FZNzk0SjJ1aGszaEZrVlZoSlpwOGtvSVZzM2tHVmxLOV9rNnN1cVFDV1JPVHFOUVpYTkRKSGtFaVdtLWlmQnlGZDR1dGV4bTUxRHZlRFo5RDNnMUZ4eGRMYjZjTWd4bnhNakZVb2F0cUhxWVFZYlVBTWJtMDI5RGdHMDVhcEpST3VNdHZ5eWlTWDBLSVJ0cXBBVFFFeFZNV29GZmRoMDFjTzMtX3RmOEFvZXlaNHE5a2lxU1g5eDZuWHF2M0Jrckx5TVBWTkp6c0lBM0pZUGd1Xy1sTHp5RGR3eDB2TnNDU3U5cWxOWU10aGpSMy1KSXlXWGtVaktmUHA1WFhhUXNXNUNqMGtDbXkxS3ZObG1WcVNrM1AtRGFOV2JDaEFzQjlUaDRmVTY1U054OXRnMUEtb0FfQXRvbG44M1UtelA5eGlIelBtdHRwU19jZ19qMDEtYVd3NG5UWDZYQ2xfOFR1dUJpcDZqcmxxTXpIaXREOWUzdGFhYTFuOA?oc=5",
-          "date": "Sun, 20 Dec 2026 06:30:00 GMT"
+          "title": "رئيس الوزراء يتفقد اليوم عددا من المشروعات بالمنطقة الصناعية بمحافظة المنوفية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxONTM0aWdUdk9lOGVxYldWbXpWdTZxaml2ZzdHRXJoNEtaY2dGWEhzVHp4c0w0a1ZldjlMemMxSW1oSi1YWFJ3MUpGUFRhQjZReFo3YmJJc2dTcUxHV2RvOGt5eG5TdHRkbUQ5VW15aHBUWmpFZmNwTWFDb1lLeXhnUGt4ZElBRXZHVXdEdGMzNHRja1ZtYlpnMUR6Sk8zRmpETXI0aUhSLVA3Tlp4THNYMUlrZ002cGRUMm4zS2hvTk9JUTE2RktYUnJBQVVNNFJlZzJlb00xSG5mMVdoT3dQT2t6eEpucFotUXhkUWU0MXNPa0dQaXJLVlhEZHh2bzg0TUpHdENlbzN6Z2d2VE1GTHJnSDg2UjR4QXdqVFNUR2dJdXBMT19lMTZLbW5ZZnNUeGJYUWFGNklfX3F4LUhsQVRac2U2YmhwUU1nRUNOMzJDY2d6aEhrQkpRVGI1OEo4eU01MTNEU09zaEV2Y3NseWMxbDVLdGlQTmd2d2VIQUEya0oySkRwcFlVMU54WW4xXzlkWmkxelRIZ0tncjlrcVZFeTVFWEFQQkdLdmZZSkE4MFJjLUVybVRkQWJmRlhBUXBJYWJIWWdaZk0tRG1QZUVqbEdZaU42Um9ERGF1ZjlwR0RXcUJNNGt0Q25LdVJuM2lPX0czcFN4bEpibjNJX0tNVXB5WG9VeHNqXzBWVlV4VVVFS2Q4YmFHS2dSOTkwWkhsbFZuVDJhV0NGSWRRTjF1MGM0emZGOGc?oc=5",
+          "date": "Sun, 20 Dec 2026 07:54:00 GMT"
+        },
+        {
+          "title": "70 جولة ميدانية وتفقد 500 موقع خدمي.. كشف حساب محافظ المنوفية قبل زيارة مدبولي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HSlhiLUxIdTNPUG5YN01RTUFMU2ZnRFdFLXJ1Z243SmRzUGZGM0NMZERxZFQxRXhqd1VCRE9mVklZXzhnZUxQaHJxaFdCV2JvRUEtV2lKeHRTbWFYdTU0?oc=5",
+          "date": "Sun, 20 Dec 2026 07:53:00 GMT"
+        },
+        {
+          "title": "قبل زيارة رئيس الوزراء.. «كلنا عندك» تقدم خدماتها لمئات المواطنين بالمنوفية خلال 7 أشهر",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zcTBsQU0zSDFrYnNyZDdnbks2QThiWGIxaFRZTWNuejdSTVVrOWZWTV9YdjkyTXFtM2hxdGg1THdHMEppWHlUcWY4Rk5sNFUxeGEtX3R3V1hWN1FRWldV?oc=5",
+          "date": "Sun, 20 Dec 2026 07:51:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "9:00 ص",
+      "updated": "10:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
