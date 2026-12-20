@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:36:51+02:00",
+  "generatedAt": "2026-12-20T22:02:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غايم"
+          "value": "11° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "21:36",
+      "updated": "22:02",
       "source": "Google News",
       "items": [
         {
@@ -103,6 +103,12 @@
           "src": "صوت المغرب",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNUg5clp3VTZERVVzR05xOVBLcU1qTGstYVpLZFFnSUstdndoRm41VmtaQ0VrY2tWbWNBSlNxU1ZkamNucFpIdnNNdVhDQnBuNWR6dzl1blE0ZkM3QnRtc3lBVW1OMGZVUVNxclMzVGlEdXdmZFcyOHZjZmp6a2doVko4eXp2SlJGT1kwN1dxbXRWNG0wWWdpcDNqTkNoUVYzTVoycjVmVHd3NUdSUW9jeUxIbTFpRVcyN2k1ZlV4OHJYdnRfWTNiS043a1dkb2RGem5YRTYtUHowWURGY2gwUTAtQ2pPMkRrUEpxS2luTDVmT01VbHNULTlNSXZ6WnRPbF9FVTU3RDZOdHQ1dkE?oc=5",
           "date": "Sun, 20 Dec 2026 17:00:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
+          "date": "Sun, 20 Dec 2026 16:52:54 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تكرم القائم بأعمال وزير الاقتصاد والصناعة والاستثمار",
@@ -121,18 +127,12 @@
           "src": "بوابة الغد",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1yQlFMaGhVQkNWNGdDS2hOQVY5aGpNRDVNOVhIRkFvb1Q0QjZKX2dEdURhU2VwbXJBUlVVdWN4S0s?oc=5",
           "date": "Sun, 20 Dec 2026 14:13:51 GMT"
-        },
-        {
-          "title": "قبل ما تشتري مؤشر يساعدك تعرف الشركة الملتزمة من غيرها.. إطلاق برنامج «صديق المستهلك».. حماية المستهلك: شهادة «صديق ا…",
-          "src": "برلمانى",
-          "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPbnMyWGdYMlBBN3BzZ0ZneWhmUE41eW5XbF9hYjM2Rk5zTnNfMEhieTBUTzlSTEc0ZDhPOEY1UmFuU2pHeTBNS1dGaUlVNllodGgxRjlMOVR5VDltcmtKRDFSdkZoTnlUeF9vSXItUmZwSUNyYWUtNUxwdklHZ1JIQU5JblZDemlpT21uRXhMMUJCNGRsOGU5ZXNhaG03cHZwR1pWdldWNVFzVzU2Ymxwb2dVb2xSMUQtUV9kOURCOHNDTEdyNjlXZUl2OGVRN0Y4YTBTQ0xySkZPNmpFd3dSajBtSk02UzY5dTdpNkpJbVNNbTBfS3JzN2FzbjRqdWhIWmpCLWRocEFfOW8zQUxLbG11WjJjUnJYOVRvZGtFeXlHRUF1M09fOW5lZVVwLUVzeFhfeEJacG1RTjFsWWFISTQ4elM1aVZ1ZVlIWUtuQW5Bdi1FTFl5cHV3UDlOS3NBeWdWdnFEZFVoblI5eVZIdExqOFRvQjItY3owQUtYUU9BT0daVEZQY3JFSk9STEwwS2kycXIzcTJ3dGk1TGE3VVBULXFlVDN6N3ZqZkZPdWc2QjNMdmQtQnowendFSU55SGpSRg?oc=5",
-          "date": "Sun, 20 Dec 2026 14:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "21:36",
+      "updated": "22:02",
       "source": "Google News",
       "items": [
         {
@@ -166,30 +166,35 @@
           "date": "Sun, 20 Dec 2026 15:56:32 GMT"
         },
         {
-          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
-          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
-          "tag": "بكالوريا"
+          "title": "مدبولي: تطوير التعليم العالي والبحث العلمي أولوية استراتيجية لتحقيق رؤية مصر 2030",
+          "src": "elmaser.com",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyMkctdUVQUUo5TG1OS3RjOVE0T1ZtQTluZGF4SnNDd0lsUmktc19kRDcxanlJUmJRZGtaU3o0OXdrRHRHZmdiTlJB?oc=5",
+          "date": "Sun, 20 Dec 2026 15:41:49 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "21:37",
+      "updated": "22:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "الداخلية تعلن ضبط طرفي مشاجرة بسبب الجيرة في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRzUyN0g5dG9xZTJaUUxVYW1ZQWgzNVNRc3pHc1BpV0hxclIyTEpjbjlFMkttM3BLLXU2SjlzMkItNzdHNlJGQ2VXSjZkM2pldjhIR01jOF9Vd25MMjIwb0pJWHlvOFFNN2N3NmM4MFVrb2ZROFdIMWVjQXdRYTMxM3U3UTBOR1drSXVBczVPdm9iTWxfQ1JNcUJfQ1R6eDZHcng1Zk80ZlZBRE1oOGZHNWtOczZUakRJUGZsSnNmWWRvS08zdnF2bTNLaGxUWVRjZ1I5NWtWa1JybEE2SHpFT1dPemwza3FvbE5SVkVpazJIRkNQVkhiMWdPWDZaRVgzTWJjd25sRnV3SzBJbmFIYTZWcWVOcWtMaXdFSW1HRzMzTllUTXpqZ3JnTHRLeUY0ZE5BY3BmdkJWUFBEWjcySl82VlVrYUtkeHdld3JzN3J5Sk90SWloRl9nel9zaVRHRnJRWlA2U29COWF3dGhvR0FxUkxjRG1wcnNzSGFjR3AwS1YyN2FRNGpOSEh0aWlaMHlQNzM3cnRoam54SVNjVkVWVHR1cjJ3cjBJZUt1QUc0ejFvVmx3ZjJPaldra1RKN09iVDk2QnpZQkNKU1HSAcgDQVVfeXFMTmFZdU5FdjFWUVBGU1NNeEpCVnI1LXBBbktJdDUyYWlBRXQxajdLNURGQUU0LXE5Q0xtdHlOWTluQjdUQUN3eDVsZnpEbFBlRjE0MnJoNkl3TS05VmZWSWFkLV96eVRGWU1IWFM4Z3NWUGQ1WC12MUE2ZzJkY0F2SGpFT1Vzd1YxRFE3UmRyQXVvd0s4QXlFbjFvZ2c2Y3Q2SXZqemMzVlFjVFFuazFrSFFaWkcwM19TdHI5THpIOGlVU3RWRWVjbXk5UjNxMm1MWVBDYVM4TVJvUXRZd2VIamw5Z0dEcW5yRnlBNXdBQWlSbVh6Z2FCd1BWZ0ozRFk0cy1IUnBLQVBDazhEQlVHVTVLTjIwWDh1blpqODlYNVdielo3aVBPcDVReE9uV0pjT3U4dy1mc3hfLVg3Y21GWmZZeXJPZHdWSnl5aFhUUnMxakhTOHNXcHY4ZUJrNEp3YWtKa3AwS2FjQnlYVkRydDJ6LWZ1OWRoclVORGlVaW51QmNfVk5KWVJfeXV4clQyYjR6NVh1YmcxU2VVSV90T0M5cjNUY3RJekY1b0NKVEZucEJESXRsdEhHSU1DaVItUHkwMGFxdUph?oc=5",
+          "date": "Sun, 20 Dec 2026 19:37:00 GMT"
+        },
+        {
+          "title": "خلافات الجيرة تشعل مشاجرة بسلاح أبيض في المنوفية والأمن يضبط طرفيها",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nekt4NmgtTWxMZlQ2ZE9RdXNMMnRPOW1Pc3NiWktUMjc0UzExNDQ3bHpEY1pZa29VZEUwbE9MWERuT2ZrMFpB?oc=5",
+          "date": "Sun, 20 Dec 2026 19:31:00 GMT"
+        },
         {
           "title": "رئاسة مجلس الوزراء المصري. Carvine · Born To Lead. جامعة المنوفية الأهلية.. نموذج متطور للتعليم الجامعي وإعداد كوادر…",
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
           "date": "Sun, 20 Dec 2026 19:02:47 GMT"
-        },
-        {
-          "title": "رضا حجازي يشارك في احتفالية جامعة المنوفية باليوبيل الذهبي بمناسبة مرور 50 عامًا على تأسيسها",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EeWlnN09vWW9ESTY3TTdCa3o2TEpXUklOZnUyMGc1Z3YwS0c3YkpVYXJWNTdPNUdLT25QR1VGRVlyaHZKcXdfckZpQjg0WjRxZ3c?oc=5",
-          "date": "Sun, 20 Dec 2026 18:56:22 GMT"
         },
         {
           "title": "رئيس الوزراء وزير التعليم العالي يشاركون باليوبيل الذهبي لمحافظة المنوفية",
@@ -208,18 +213,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pVTA0a1RrZEtGQTVTWTFDNnBDZ2VoR0VaVVpEa0RfREtVRkZsZWdnUW14RjlkUVZWdXdfTHhOeEtVVW9pRnhR?oc=5",
           "date": "Sun, 20 Dec 2026 17:49:00 GMT"
-        },
-        {
-          "title": "ننشر أبرز تصريحات “مدبولي” خلال احتفالية اليوبيل الذهبي لجامعة المنوفية .. اليوم",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdF93UGNRc0FyLUFUVUJMbVN3OWR0dS1hQU1QM1Noam1BRk9PYmhnX19hX3c3SU9FSVk0NHNDWTJmN2RfWW5xRmxNbXozWjdwUFBHSkdsZWpKMURsUkFrMm1rQ1paRDFGMnFrQ2dsdFpBbmVmTXFtNm1sM0hFd0J4N0VfOGgzVFYzcmNwSDlpSTczaWdHYjI0UDNyQlV4VThxc1FfdzFDTGxKWDk0TDZPc25PYWM3aGR3Z2lOeXNKVlFEcVM0VHY1N1VUNG9vUUdhMDZwVTN4a054TFMydWlJV1RZN1FKQ1hmWG42NDNBUmRfeHJ1NUR1NWRCZkVYZW9XMUpqcmp2YjAxYlpkRTBZVVozbEJBZUNQZkpMOUJZbUk2bGlZSnVwTkZsZ3cyN2FWVzRSX1UwNjNFakxMdlM4MVo4MEdvNnVJakpoNQ?oc=5",
-          "date": "Sun, 20 Dec 2026 17:48:33 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "9:15 م",
+      "updated": "9:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
