@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:42:22+02:00",
+  "generatedAt": "2026-12-20T15:07:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "14:30",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "14:42",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "قبل ما تشتري مؤشر يساعدك تعرف الشركة الملتزمة من غيرها.. إطلاق برنامج «صديق المستهلك».. حماية المستهلك: شهادة «صديق ا…",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOMDNLY0hpbXl1aWZkNElLc016N2QxUzQ3aEZ3RVpSU253ZVphM2pPQm82d01jLUlQajE4eVF0QXhjdTVCd2lJTzFUeUJSSUl4MEVacjN3aktTNmd5c0x2R2l1dEFUWVBEVmJNUndCZVI3RGVpS2hOYW9SVEZnSDRqTEtpVkFJMEVOV1lHVGRITUVhX0tRbEVVdkZmT0xla2ZWNnFNRHhpVzdKeU8tV2pkV1dQV1dSbXB4U1RlVHF3WldIaW10WmpMR0N3M28tYzNlc005dEJvQTg5N1Z4bEp6Smhsek14ak5pTEFvYUNSMnNKMWFZVktDaWxpVjlxdFdMODhFaDdmUjA5UzhwdjU5OE5GbEVUa2lQVzBWZHJEWTlUVDhyTmVHSm5PN3hWQ2pfd2ZxLTJpZlZzSEwwZ0tJbHZ4eUE0SGpwRUd5X1N1NUNZUG1MdV9FM254ZjAydVFZT0RUWmRjLVYxTTVTRWQ1bU1yREc5U2hGT1N3TEFKOXFqbENINnV2MkpWLTZpM0M1dzBSTzNHZEZBcHJ5YW1xWDIxYzZsMEtlWElvR0V3clZqTUdWbng3dENXRkJ0dnhwdUd6dTZ6TDFmTlRITzIw0gHKA0FVX3lxTE80cmZ1ejBqQ29WVkNJR1BGMnUwa1ZGSGYxdWR2Wnh1NXhkeUZkaGJvc29mRGhwWEtQc3lBcjZldGJzOHZPS1YzcHVGVDlBSkFrVUNPZTRFSjFRRFpVVmlzVXFsMDZ6Mk5rRldVSWZyaTRiVkZzSEppTXFIWS05bG4yN0hYSFpmUmM5QTNlbzhmR29vU2tRSE1WZ3dpWG04cDlnYjFmNFotSHdGaldjWnl3RG1KblJ0NDJQV3FMOU1FUTRlUWF4LXRSNGZrWkFQZ3o0TGtqN1czV2JKOEpoQTBEakpVY21oNDRJeGwyRmY1NmdMYURTNVhoYnhab3NxYUh4VlhkZXJ3WnNuX01ZTm5McURYb19TSzVhTmtxMW0xT3NSalppeGJDUzVsNU9mRTk2cXF4ZmVlSHc0RkpaSGhqMFJTVXhXQmZDTjZPNVdUVXlVbVJDd2lwcEhIN2ladVdkWW5YN18weDlCTkdSUHVFczZrTm1jdld4clhUMTFoUkxYY0hPRmdJX2VRNXV5bmpvTEZmdlR0SlliQlVnM3NlQ1ZIYVdJN0RNcDQzeTlnU09MQUlCTGNPaDI1NmRSa3pLMi1jdllBQlBR?oc=5",
+          "date": "Sun, 20 Dec 2026 13:00:00 GMT"
+        },
         {
           "title": "سلامة الغذاء تضبط 23.4 ألف قرص مشبك و120 طن منتجات مجهولة المصدر في حملات رقابية",
           "src": "جريدة المال",
@@ -117,12 +123,6 @@
           "date": "Sun, 20 Dec 2026 09:44:14 GMT"
         },
         {
-          "title": "«حماية المستهلك» يطلق أول منظومة لمنح علامات الثقة للشركات ومنصات التجارة الإلكترونية بمصر",
-          "src": "بوابة التكنولوجيا المالية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02UkpONUdZbUVNdjlMZDBGbDlPc0NZcm4tOGRUY0pvVzhWbmxUcVNEZmxiLVFsUFFFLWhvamM2UFI5bEprS2NJMnpB?oc=5",
-          "date": "Sun, 20 Dec 2026 09:15:09 GMT"
-        },
-        {
           "title": "بيان صادر عن جهاز حماية المستهلك: تُطبق لأول مرة في مصر منظومة متكاملة لتقييم الموردين ومنح شهادات التميز وعلامات الث…",
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxPTzZDLWk2Ulo2eFF2QTFIc3lNUUFONnhqR2FFS0VJcGI3SVBuRWZVaUdYbEkyLWE2SmdhellHTFBGbGEyZVBiSWEyajF2TnlmOENWVlFaTHdlMU5IZW40aG9ScWNNSUdXQ3kzQWxDSWlzeFJiN2pWTjBUQW9BNUY3TFgzYmFITXZzRExzdFBucG81b0tIejdzaVB0UU5YelVUX0xlTVFrV1RsWlE1SXRCd25Pd2FlOHNFM1V4aUR0NG1LcTNvRFNiY1l6SUxUTko3NkJrakhJN3B3Q3AxcHN3d2pDVVM2bTluQVdYZ1pFbnRpY2tzMnZrN2FVNEJqSUZVSnppZ3VtZHlaX0VWd0Q2ZTBIaXBnYXVDY3NiSm1kTTNYZzk1QXdWU1VZblJzM29IWEZCbjdUN2U3UHJHRDU1ckliOUxmM2dMT1dObXMyeENVczNJa0V0Vm1OVnlRbU5Oek90LTQ2eWFFZmV2cVUwb3pxQnNwWXVyNU4yTHBtZkxsSVREZWtTU2VjdEYxTjN0MndmOEtBNHVjQnlzbm1QdTMtaWNkZkRlU2hTb0hCYnFJSkFqVmIxaFhRcm5CVkR6RWo0Vk1FbzNQSGV1aW1OUXNsLURIaTA1elJ5dldXME5oMThocUtaTVVzc281M2pCNVpwWGhLalktQ25MdEdnUFA0aWNLQXVfMWFlRVNxZVZRVGdBcld1X0kzNEYybUNGeE9KbEktLUlhYThMNjQxZjZ4VGxRamJsb1psM2VONHBTWlVLeTFEZl9CT1llRDl5WkJsQWdudFhXNnJQUjdPa0o0V241dG43Yy1Cd2RqSEJqNEI0aERyTDU3X0U1S29DbVpORVdVSEVnRklqY0p3TnkwcWpUSXJDbmx6XzBB?oc=5",
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "14:42",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
@@ -176,50 +176,50 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "14:42",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
-          "title": "رئيس الوزراء يتفقد المدرسة المصرية اليابانية الجديدة بشبين الكوم",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPVmZFUXVXdno1TTFtZll0c2JPU0tTMzRyTnl6LUJCTG5pWUE3T0dDVWZjX1c0bF9SS2JKOHcxNjNsY1Y5Y2dPallmZlhMY3I3UU9lS0dScWNReXRkZ2s1SDdFR245R2tXUjl2Qlc1YlhreVBKLWh3dEJwM0hpSElRZXhtbGU4dEhsRjVqOU9nVGdtNXZtazNZODRCeVhQcUt1N1BKWG9haXdlY3QycVo4SjludW9ZRGRzanJCSlllclBnRUpYMWVUUmx6VXFWb2V4SmJlN3Jaa1RJclR1SGRKY2ZtTnVPU1U5Qmx5ZjFCdDdkSjRUWmZBa3gzcHRpLV8zY3V6NmVUNzFGd2RVaDVoR0ZaN3d0T1hpeHNaNnVGRXVOWlFHcnN3WHhwOHFrZmJGX3BVWUd6X3pJYlJ5LUdXWHZuZjQ5QzJldWJydmY4M1pIQkJ5R0c1cV9JRlJaSXR6Q2EzcFZYeWdyaXAwQ1JSeXlJLW5hSE9Xc3I4MUNldWc3TXpXTHBKQUozWWp2SjlpVjEyLWhNUFduSjlCeE1WWVdUTS1ZS3luSzNzN0ZLRDk3ZXBqRmF5SnZqYktDYjk4RGRBM1NjYVF4VThLd3g5VUdZYTlOVGhlSWhENjlOMm93WkZHcDNRU2dFVlA1TVdJNURUV0k0UlpFRW85TFA3b25wbkd0SFkteTJFcTdkbkh6alJQZmlpdHpjc0VDTGkzMzE2Rl930gGgBEFVX3lxTE9scVlrMHNBZW1vaVRPR0dZZ2hVZC1qLWkwWHpUV2tnWkpKUGx5WldEYm1SOW1jd1FUMkYta0lRN3NSVUw2NUZ0SE4xODdEX0JPM2pnTG5IZDkzNXNFeElHbHYtTE5RSnhiLVRTeXUtYXkwaDRscnJ2R2VvcnlVWDAtUDZ2T0tXRmd4SnZpXzMta0RqVnFzbGRyU3hCeTgxTnBBVVlBekVYek01VnFuT2ttUi1lZjA2cmVsdDljUDNrOTBLdl9SX0FxVlltUFBBWHVWYWtfU2MxUUNZWG04cjZBaGRuYVBYUmJhNnZkbkVjWVZtdXFqZGpPbTRyOTA3U0xCbWJjRzJFZjBQLXEzQXY3U3hBWWxKeWtyc2pURHlWQ0lxT2RGdmtxUFQtbkxnTTcwTGh5U0NkRHV2VW9JOTlmT3RXYWpQQ2xxckFvNTRvQnMtV1Q5QmFFNHlNbFJBV2RkbUdtZlltbWI3ZGtKVXpFSHhZdTdraVpoTldRT2UyVGlCS0NTX2dfTHVITmtycWJGUlRhN0R5cjhqSGFQRVdGY29xQWFJN296Y1VkMXU3ekJjem5MT1RCRFF5enNHU18xM3Bkb3QxQWxjRVVXQlFmQ3VPbWdmblhqYXFhLVVaaDVpdUFadzBsTVhxcnJCZjRQUHVqX1hJejdfelRSTjdmOFhXellCS2dlSWxBUndFaVh5WGxpS0x3ZXN6eWNLNEc?oc=5",
-          "date": "Sun, 20 Dec 2026 12:37:00 GMT"
+          "title": "«ده شرف ليا».. «مدبولى» يستجيب لطلب شخص من ذوي الهمم بجامعة المنوفية الأهلية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PZXZGVk1raTdHcWVTZF95QjdFSk1pVEwtYm50dzI0OU5lOVotY2NqTmIzTUtRN0lWQ0U4ZlJ5LWpDQmo1TXZKWEgtR2dMR1oxU3Q4WC01LUFtYUpZQU5v?oc=5",
+          "date": "Sun, 20 Dec 2026 13:04:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد جامعة المنوفية الأهلية.. مدبولي: التوسع في إنشاء الجامعات الأهلية بمختلف المحافظات يأتي تنفيذًا لت…",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxNYW01Q1J5TnA1cWRCVTdMNXB1TlpVLVM4WWtWcXllRE9pX0N6Qng0anJZS3pySGttQm8xdkp5TW5YUGI4bzhBZFhoVTlXWUJWZ2l2eUdVUWY5VFljNTZNZDR2U1JhZ1ozNmlnT3Y2TUFBWEZFclNfbVdSWHk0Mk9DTkxYU2YzOElncU9xOUd3eGtDbVUtWF9ZMHc5WUVHWkdxQWd1RHgtYU93U0pEVjUtUmE4OTVDU1dUM0E5bVMtVjk0bXREWml4bzl3U2ZaVnpfYmx0Y19BQTY1cllxSWdRa25jUlZ0YXI2TUt4c2RmbFRMc2IxXzhyeEFOWk90M1UzcGhRWFRQNjBZb1hvNDQ2bWhFa21GdV9lWGdPUWVGQUdoS29QQ3pPd3RnSzR0ejR5YVBHVTc3V2lzVGlFWl9nQVVmMkg4dG90MnVSNTRMU3lPZllCNWpPZ3B2TXZjOWN6R3VSMTFFVGdPcEN6NkxsbjdZZzYwSmxtenpQbHFVQS10LWZmYkJJZmZNeVRiQ29HUmpoUkhIbmJody1qM1JIeHA0UkZKZDBmSEhDRWMwbk54dTBreEItVFZzdHRZWVVER0V6dk44QzdvcmR1c2p5MzZlSTBkUUZMR0xqbm9oNHo2bjRFVURTc0VZQ1cxekM2SVBBWWhuamlOX19sX2p3WHZ0SVJ6ZktSOS1sVG10NmZIbHlYRll3MU0zb1RWbU3SAZoEQVVfeXFMT3lmdHB3TGNsRUJpSXBaRmthME5PWmZEZU9mc3FyNUd2NkJEWTNxVVgtekNUbG1QLVJSVGxvYS1PQnlJUWhRVHZDejRic1c2SWFUNy11bXE5R2VpSXBaQ0RYNVQtVldXSVRwWVJXZ3JVLURBdGtUVXBIc2UyYTd2d1lGRm4zYlpMSWp4UW12bmhtT0hDY21WaFFuNHdNZmNYaEdjQW1aTTZ5cXpZaTRWMU54a1dZWVlTRV9CeWdOWjl1bFlzVV9kS2hxQ05fYnVGVllocV9zNEI3VHhJWUU3bUZPUVlhUEZ3M2xHN1o2b1hvR25PT0lNcFZGaUtjNm00RUQ1cXRkV2pqNWJraEluWDFnRHNfU0ZaOEVHUmtYdG41SElPMzN0cDlLVjJQSnl5S3BvNnF3eERnS3h5aUZ0b1h1WlFmRUs5TVNxTVBaY2FuZ0FFdXNvd2FGNkZBUUtZbGlmRU1jOFJYc2x1YUNiZ1JMWDZwdnQ1VlNUUXhERG9IcjJVZE1IRFNhUng5bVNteHBwQXcxUU5FUndCN2FxNDRKOUNiZWxWQ3IzYUNFZnFRNGJPUWNRdGp3aWhzOTJSRjNia09TRWFPdEhFZnZsb1FLcENaZzV0WU1haXpZa01SVGczekJPdUhPd1owZEdGdU5QMWtwQmtEaFFJVFVDWG84WndnRFBSbjZCTEJ5MnQ1SDlqZXBieHpudw?oc=5",
-          "date": "Sun, 20 Dec 2026 12:35:00 GMT"
+          "title": "رئيس الوزراء يتفقد جامعة المنوفية الأهلية ويستعرض تطور أعداد الطلاب ومشروعات التوسعات",
+          "src": "أموال الغد",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTE1GZFR4LUVrNVJUX0JuODNYWWh0UDRoRkp5MDlIVTUxbElmYk9IcTc0Z090alJfMGFxSjI3aVZQV1hISG9FRGZZeDJTZE1ILUlMdXlZdHpIRjhKMXF0Q05nQVFCQzV5am1wcmJYT20weXJUc0ZSclAtcV9uaXZOTnExMXJEMGU1R21OOWpPOVloaG9LemJUTHl0cEJiczVNOGIzQk1DMWZ3eUtEd0RrajZjS1p3MzBEZHpWMUFQRDIxQ3dpYTVPeXpMZVlvX0o1WkpLNWJ0T1FDdzFqMDBka3IzcDNzZ0R0SjNpZHhVNjRQWXpJRjg5MnVyYm5fY1I3V1ZRVFpYRGt0aHhFd01XSThDbXg2TzVWNDBER0duRE5rbTdjbXpCT2lRa2JWb25FNGMzblZOemZyX2NKLWEzSngwRVA5WUVSNEJTMEdGMTE0ek0?oc=5",
+          "date": "Sun, 20 Dec 2026 13:01:51 GMT"
         },
         {
-          "title": "للتأكد من سير العملية التعليمية.. رئيس الوزراء يتفقد المدرسة المصرية اليابانية في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0RC0zM2JKUnBYM1libk9yWkJkR19sakRkelZGVFdSaS1qQWE5b09fNWZOa040YzBPcnRESm5pU0trWWpFUERn?oc=5",
-          "date": "Sun, 20 Dec 2026 12:29:00 GMT"
+          "title": "مدبولي يتفقد أنشطة «التوكاتسو» بالمدرسة المصرية اليابانية الجديدة في المنوفية",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeXc1NUZqQnd5TTVtM1l2MjVwcGh2WF9abFdIdkNpei05UzNNOTV2ZmRXVzBoOUk3S2U1eGRUeTN0LWdxT2NmWVdTWUtwY2dsRk5VQWdHY0MwUkdkcF9KS3ZidlJQQjJuUzZlT0F4SkFJdkdQYnc3MXg3blQ2anl3ZzU5Z25aQlpOOE1SYnBEb25IQzFUUWVxVjNQcEFZcG5KaHlQT3Q0cWJNam15Q281Rkp2SW5nNFBldlg2RjhPRURGVHpKMk12b0Y1Y3dVenBRcEZEdl9MMFpTUmRJakhRMEt3TF9RamxvdDNBOUkyQTk2MkNwam1TMFhzYlVKZVhsaXNYZWNBaUlvWFgtdDh5ZTZoNU5keHlydVVTTUpjQTdHOGVjZy01MzhvSm56SEk?oc=5",
+          "date": "Sun, 20 Dec 2026 12:58:31 GMT"
         },
         {
-          "title": "رئيس جامعة المنوفية ووزير التعليم العالي يتفقدان قصري ثقافة شبين الكوم| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qNEFYN2gxNDlnVmJmSGdaSmlLNjlCeXk2MzlhM0N2VF9nOGlqdVpkUnViaERUYmxETjZiazY3bTRNaWlMZUFYdzVLV2s0V3pKNVBxbUxn?oc=5",
-          "date": "Sun, 20 Dec 2026 12:22:00 GMT"
-        },
-        {
-          "title": "حوار طريف بين رئيس الوزراء وطالبة فى كي جي بالمدرسة اليابانية بالمنوفية",
+          "title": "مدبولي يتفقد المدرسة اليابانية بالمنوفية وشبين الكوم الحديثة الرسمية للغات",
           "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNMWY0akUwS3ZHRXkzZ2FMYUx4UF81YjMxQlZRVm1xX0JvNTY2dGlJc2JyX25sNGd1QnB6VTFPSHlXM3ZqMG5Fa0FRMWh2VzVrVWZ6UVA0cXZ2RjNVNG9QWEVoTENrUzhCUlZ2Nk0zUTNJNmRITUJ1VG9TVEhEQk4wdGc0NW92NWFQRUs5Nmw0X1dDZ3pvQXFhY1BTd1FwNkQ0TjFfTUpYVVl4Y1hBdVNuVGFLNjA0YU9XRldlVFMyTk9uSV90T21VcXNKRlhPTzc2eHZOdXNqaERSeFJ6c2NVUm4zd3RYXzIwODcwaHNRTTZuNWRrb010ZDBpcEFBX1NfUTZXaTBzU3NIV1RTTUZkQ3lBY05QdHFEdnJQSFN5ZFRJSDBPeExyZVFTYkN6VjN5c0xWWUZyVklCM3dEeURiVnpjVWNBZTh5a0pvM1BiNXF2SVJYLW5oNm9CenMzUEhqejhqeElOajJBMDJValFReTFWSmkwdVRmWHJ0ZjVKSUo5VmNtTS1zUEVWbmp0c2pQaDZUUWNjOURqQlhMR0RpV2haejlqTnZoSVBnOFRTdk1hUQ?oc=5",
-          "date": "Sun, 20 Dec 2026 12:14:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxPMjBtWUs0Ymlmb01RUlpNUmdIWUMxX3h2VE5GU3M0aWhDT1dnSnhMT2N3RzN0LUh2NXFEX0hEaHNINHg4RlRqaUJRZTlucTFuTnFERFZacHJ6UUlUdkhNOHl4NjRha0JTWE5LOEgwV1hkeGp0dE9LbllPQ09RVHRRSnVPWUNKendmdlAxblhGa1NNTjk5ekcyeWVONTVSTUh3SHhpbm95ZThMbk9ZYXB1TXhYYk1JOTlRRnlJUm9pWk95YXJrQURIMUZjZnd4UnhDUWVWNWFmVFVMSHl2ZFVFdXlpY3BTbUxXY25ObklqZEcyWjByVl9hUEVjUWV4UDI2d05EV0VzajRMY05zUUxRV0pPUVU2M21LUk1iV194bHVlT0hmMDNpRDdUN3dzbzQxX3A2d1E1dUZXUWUwTm9RTDZMYzB2MWQ0Q05oME5jR2Y5N196dU9Ib0lLOGFmajJQT01jbWNySXpCVGNhS0E2WVlwLTdZbGhvdFg4UWhRdi12ZE9KSzBCTm9uQkNWSlF0ekZOcnZDUUVUcmVNNXpPTzJtUC1ySXRnUWRSV3BDNDZXakRMZUlRSnBUVlE0dkQyT1BCazJEbTZaVHlBcExjeVhFVEU5TnMzdm42Q3N4am9sYTNYTGlxRl9aRjdrb0xpQzYwMW1aRFRUckNSZ2J5Vlcxa01ncFFYVXVORkYyOU53RldTQlNEXzBPYmUzWDBBMTZsM21vLVJBcXhldm1WQ1dKMlludDAyd2tQOHNKMjRBbXZVblFxQmtUT2ZHTjhneElhUUYxNGNLU3ExOFRjNHB0TEZibVRaTHc?oc=5",
+          "date": "Sun, 20 Dec 2026 12:58:00 GMT"
         },
         {
-          "title": "رئيس الوزراء يتفقد جامعة المنوفية الأهلية ويطلع على تطور برامجها الأكاديمية ومعاملها الحديثة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxbkJEREpnREpzTGx0bGhCeUNfY0VrTUE1SzFpN2lXdGJPaXU5UTZEWVpqOGJIdzRaaW9IZDlzWE9qNGFyTFE?oc=5",
-          "date": "Sun, 20 Dec 2026 12:08:44 GMT"
+          "title": "مدبولي يتفقد جامعة المنوفية الأهلية.. 15.2 ألف طالب و17 برنامجًا أكاديميًا",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQUm9fT0dNbFA1ZzVVWW9yREQza0FVWTVkN29taDNGaUJqbzJ0d2FyQUtFdlYxaWprcndKSHNQUTlRbDg3MTF2SW5PYkhBdkN2X3VCX3BkVnZNTU9zSHhjOGxVSGxKRWJxUU9wcm5XZkhtU01oRjZxbEh3a3FJNmRub1h6Vm5tZVhtaWVXV250Ykc4WWxCaG12OVVPeHgxZlhGbDZodWpXN2wtTlBNSFVNS3ZhejBhNE9WZ21vUnBadXJKQ2JOZkJvZ09STUtNcEltTTg2RVN6SjZaRXNJeFdjYUptTVh6NW5ycm14UUpyS2xGeWpxeEM2a3FSejZGOHp3Tkppc2JHQ1FGZ0dGVk9LWFN6YW9oOE5BNlBiNE1TQzJ1SFBvNHFpckxqRkFkV3l6QmJxT3hMRlg5THA1X3lBYnQwdDNCNHR1alNRTnQybFRyeDJoUGRvNTZxTmlqOEdiOExZX1VXQ3dyNHNob2FxTk1zd25DbHQzSWZ4RmJJdkRfTnNnNGtLQ1hoaHNwVkg5VE9BLUJraUczRHBWMjUwc2haandLR0x2TTc3OC1UUVY2OUZGQWE3OFdjQ3RGQTZXWW9nR28xd0dWbm9ZMUczY2dKd2I4dm80Vjkyc1FKVUFHLUFOVW4tTjBkWGdWZ3BRQzFPVDBBTnZTQjg1eWV5b00wd084OHZCRk5hTVNRTzV5QzkzdzR0RVU5ODF0REh2WHFydVJnX096UEU2Q3lzNl9nY1ZjQ01MTmpFX0NR0gHDBEFVX3lxTFBrM3lkWFJXX2RLYzlBeEFtaGdTRjdaLVBxbVkzeDBCeWRWLVFjb2tGblZldUN4SW1QZVFRMmU5emtyVVF2aDBQQ2wyeVBwWVNWVHJvNXo1bEMzUXFHcDJtcmpScmMzWkpQTjlLV04zaVhDNk85OVZTQU8tLVR3S0FpZjhCckFUMDRlVEt1VTEzQ2NjUXc2Z1B3bHRkOF9XNE4xcG5rUUdwQU9MMlhYbXVrZ0xYS2RJNjNkX3dWSGtSNE5vekpBYzFaUlZkbTVMcVpMWTd5cGk1MkNqZ1pvTlpvRHF3ZnYtbkJXU0hjTlJ3MEljY3dCT21tbENRdll2VzhmMVdaNUVIMWpCaFBtZndheDFWYzJHMmRZZENtYWtucHg3ai1YeW9ZLUEwa29wWnNBUW55a09TTk1tVGQwWG9wTUZ0X0UzdDd3T29ZUEs5eHpDR2NWS1NmREhuSXFVUVVUZm11cmhoMnFMelNhR2JZMGRiaHNjTS15NGRmNVhOT0V6V19MMS1XWUlrWGdxTXRwclVndWxacUhwaUswNUhucEU5RjVva01pZmN1VHdRU041b1ZLWk8tYk9ld3JtQ1FTZGVtMTNvNW50ZVF1eXRaUWctbWJlWlRCYURLY3JwOXl2ZDBPV2tqeU1CeTVXYk5RXzNtazdFbHNnbFVaMnpibDR5U2Z1bmoyXzVFMFdxTzI1dWFSNkxRODFZaHZRVHloMmNIR2JyT1dyb2l2TUxSTnV5TWV4YTFLLUxKM2FCR0xROA?oc=5",
+          "date": "Sun, 20 Dec 2026 12:54:13 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يتفقد جامعة المنوفية الأهلية ويوجه بدعم مشروع طلابي لمستحضرات التجميل",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWTlTT2loUVAtRmFMeXdqcWQ3QnlOb19EUFlaa0otS0ZrX1Vaa29laFR0MWcwUWtrQ2tQY3p3Q1FsMXZiMTJCZ1BnUDN4Sm1QWjFkMVdQSGNibl91SDA1SHlBcDFicWxMYmllc0F3MzNKSjVDMjQ1RFJQRGtuclNRM2xNaXl5SGVOai0xekN4Z2hzdGxMSlptRE5ObHhyY2luaXlPQ2NlbUNUV3BvUm9UUHBWQ2h5dFF6Z01TSWJLNUtmWGlxQm1MaXlhZWlsa3lzOU1zMTZvTVQ0bE9sN2xyQ2FZcTlINVNZQVNCZEY1QkxPQXhra1FNSmFxMVFXV2RtVXBXUm1MeWVpMmFPUXlDWlU1MTRoWmlmQTNETnZWWXQ0QUJCV2JxRUtpdGFaWE8wMy1UY2E1VzMtWHpzbmhPbw?oc=5",
+          "date": "Sun, 20 Dec 2026 12:51:45 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "2:00 م",
+      "updated": "2:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
