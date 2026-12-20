@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:07:08+02:00",
+  "generatedAt": "2026-12-20T08:45:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,17 +69,17 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "21° / 7°"
+          "value": "21° / 6°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -88,10 +88,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-19",
-      "updated": "08:07",
+      "asOf": "2026-12-20",
+      "updated": "08:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "خطوة بخطوة.. طريقة تقديم شكوى رسمية لجهاز حماية المستهلك عبر «واتساب» والتطبيق الإلكتروني",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBESUhnSTZSZGhrSmMwbmpaN2NKSHp4VkRqVWNYcUduUHcwanQ0MEQ5Q3A0RUFQZ3JYcFpBMFFLYVltbGVuQ3hQdThLWEhUa2k4bEFNZENDdkNJcjNBNkRJ?oc=5",
+          "date": "Sun, 20 Dec 2026 00:41:00 GMT"
+        },
         {
           "title": "لجنة حماية المستهلك تنجح في ابعاد لحم دجاج فاسد عن موائد أهل وزان !",
           "src": "ANFASPRESS",
@@ -121,18 +127,12 @@
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
           "date": "Sat, 19 Dec 2026 12:47:51 GMT"
-        },
-        {
-          "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
-          "date": "Fri, 18 Dec 2026 20:50:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "08:07",
+      "updated": "08:46",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "08:07",
+      "updated": "08:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "اليوم.. رئيس الوزراء يتفقد عددًا من المشروعات بمحافظة المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQQXZNMkI2ZE1QWWY2UkVPUzJ0LVJvTFU5dDZSRTlRZGprcU81VVNMOWQwUkJhcDBESDJrcWo2blRkeDB0U1VCaDd2NGtCOXJFYVFpZ2I2U0RZX000SVlUOFpiSUZfX2EyMDZIQWpDTWFWSms4OTVtMkhJN0V0UWZMdUdXMjlLemEyb3lrZWRPZExoMnhSeFJSVUFNUnJmcEtPUDNCcW12TFVockJCc2lYSGQ3SmlVU1ZYeVAwOG1FZE9TbFlQSldoekgwcGw2YThGVFBYb0lDN1lkc1JtWVpOOG1hTFY2UmxRaVhZT2RaMW9wWHdsRmhweDR3T1pLVHhFNmpCcE9aRDh5X2x3WWU0SjF2T2duSW1XWm5NOU04ekxzZk9aVC0ybHZHcy11OGxYaDBWNnRwTmNzN0QyNDdiSlZLQnhqSFhaOXEzWTJjRS1DV1U4bGc2emlyb3V3ZTRLblBHNFIxUlEtc094U2NKYjRjazJMLVhPcmR0VUEzamRveWF5VjFxa3JoSXVYWU52N21nakNSR1JESEJxY1M1MVZsRklOckp1dDNOVHRNVHQ2aHB4QlRISnM2YlRqanJiNk85LXBoX25XVXhWMzUxOE9hQ3c5ZHBmUDJTZUlpZFdscUxCUENZQkFZQjdtNFdqWTlFbXdVNS1jZmdkaFA5NTVsWFhHaUdDS2FMdVFReFR4Q0l0ZHJPLWdR0gGfBEFVX3lxTFBFRG03UkZ6YWxYZUkxMkEtR0JzZXVoQUhHTGFrdUREYW1kaEhpMUxOMjVCUkJ6aWNjMWFuT1JDS0l5M0xrbzg4eVhGNHBGRkNKNDdJcGRBRUUzV0x1WUE1RlBZd29XQ3pNWjN0WkZFdEMxMGptS2R4MkFMcEtLUkRfbnhfU2RXQWRSXzFzMkFRSDJpZExfOGFWRC1Sa3RHUV9FR1lXX2FZNzk0SjJ1aGszaEZrVlZoSlpwOGtvSVZzM2tHVmxLOV9rNnN1cVFDV1JPVHFOUVpYTkRKSGtFaVdtLWlmQnlGZDR1dGV4bTUxRHZlRFo5RDNnMUZ4eGRMYjZjTWd4bnhNakZVb2F0cUhxWVFZYlVBTWJtMDI5RGdHMDVhcEpST3VNdHZ5eWlTWDBLSVJ0cXBBVFFFeFZNV29GZmRoMDFjTzMtX3RmOEFvZXlaNHE5a2lxU1g5eDZuWHF2M0Jrckx5TVBWTkp6c0lBM0pZUGd1Xy1sTHp5RGR3eDB2TnNDU3U5cWxOWU10aGpSMy1KSXlXWGtVaktmUHA1WFhhUXNXNUNqMGtDbXkxS3ZObG1WcVNrM1AtRGFOV2JDaEFzQjlUaDRmVTY1U054OXRnMUEtb0FfQXRvbG44M1UtelA5eGlIelBtdHRwU19jZ19qMDEtYVd3NG5UWDZYQ2xfOFR1dUJpcDZqcmxxTXpIaXREOWUzdGFhYTFuOA?oc=5",
+          "date": "Sun, 20 Dec 2026 06:30:00 GMT"
+        },
         {
           "title": "إجراء عاجل بشأن مساجين المنوفية بسبب زيارة رئيس الوزراء للمحافظة اليوم الأحد",
           "src": "المصري اليوم",
@@ -208,18 +214,12 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SnhzMHhzVGRjYS03anFsTWRMTlRnVVJtNWt3c1FQaDVsTHF5SGpQeWJDNmdpcEV5bDQ4MkJLVnh5ajRoT0lMakpYcjNQV21MbUE?oc=5",
           "date": "Sat, 19 Dec 2026 17:25:55 GMT"
-        },
-        {
-          "title": "مدبولي يتفقد عددًا من المشروعات بمحافظة المنوفية غدًا",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeGtfbWVVd0ZZY1BNZDY5b0RjWEx4TEU3RWxLdVJJQlhkdmNMUG93YzZpSEprNWJiWlZXU0dXZkd5Y3pUYWFLd2o3MGY4OXRUTWc?oc=5",
-          "date": "Sat, 19 Dec 2026 16:50:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "7:45 ص",
+      "updated": "8:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
