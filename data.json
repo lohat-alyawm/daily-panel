@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:04:06+02:00",
+  "generatedAt": "2026-12-20T23:43:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "23:04",
+      "updated": "23:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصر: قانون حماية المنافسة يمنح الحكومة صلاحية تحديد أسعار المنتجات الأساسية ويتوسع في معاقبة المخالفين",
+          "src": "بوابة التكنولوجيا المالية",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaTm9wbm44T1E5YjBDZkxOTUJwWWdFVTVsdWtNYkZFYlNsdmFyU3lKdW9uM0R5bGFlQ3pDc25nMWtRNnY5?oc=5",
+          "date": "Sun, 20 Dec 2026 20:59:59 GMT"
+        },
         {
           "title": "«صديق المستهلك».. علامة ثقة جديدة بالأسواق",
           "src": "الجريدة العقارية",
@@ -121,37 +127,25 @@
           "src": "صوت المغرب",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNUg5clp3VTZERVVzR05xOVBLcU1qTGstYVpLZFFnSUstdndoRm41VmtaQ0VrY2tWbWNBSlNxU1ZkamNucFpIdnNNdVhDQnBuNWR6dzl1blE0ZkM3QnRtc3lBVW1OMGZVUVNxclMzVGlEdXdmZFcyOHZjZmp6a2doVko4eXp2SlJGT1kwN1dxbXRWNG0wWWdpcDNqTkNoUVYzTVoycjVmVHd3NUdSUW9jeUxIbTFpRVcyN2k1ZlV4OHJYdnRfWTNiS043a1dkb2RGem5YRTYtUHowWURGY2gwUTAtQ2pPMkRrUEpxS2luTDVmT01VbHNULTlNSXZ6WnRPbF9FVTU3RDZOdHQ1dkE?oc=5",
           "date": "Sun, 20 Dec 2026 17:00:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك: استرجاع 14 ألف ريال واستدعاء 243 مركبة في أسبوع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNRDN3QkN4VTZSM1d2dVZWd0VQZEEtYWlIcDNKcXpXcHBHNG83dGpHUy0zQmxMbkpFakNOeGlqRldySmtRQ2thclQtRm5RdkZUbDFQS2ZsczRrbC1UeE5vd2JnTjRSQ08tTDY0cDRaTDhwYTI5dmpiV1JUbEZRaUxwWlpPWGZPVHJsRTZIOFRSQ0NIUmF6TlR4WGxJWWhDNVUxemdPWGlDNC1raWF5SmV0SEJ5cWdrVktDN2k5c0FnN3FNaTR5VzNweXVPNzB0S01LOElOdGNIYUhfTGQ3bFIyVGkwS0RvVzI1ZVU4eGpaYkRaeDFyaTZpMEJGM3FiZm4xY3dsU1N2WGZMVGRhd3FKX0RfTVUyV2REeTU1clJkR05YR0VPVUdNTDBydExuMG9LUnVlYWhrWWkyMWpqTnhpekJVQVR0bE5udTNXWVYzdzYxc2ViZVNZNmIxVUZHeEgtUlByQ1RLbGxxei1mb1B2ME41c3BYQ2c3RWxHQk1CWEdNUVBrR1JIcGtGVzJLNW1ENm40M3hLRVV6OE41ZmhEeVhVaTdpUm1NNDVuYnFwcThHa2wxam1VcVRiWkh3akhIVXYzNGg0dFRiY2JqZ25j?oc=5",
-          "date": "Sun, 20 Dec 2026 16:52:54 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "23:04",
+      "updated": "23:43",
       "source": "Google News",
       "items": [
         {
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52ODVZZXJFenhRLXlmOWE1aFdtQWx3X3dSS2JzcHEweHprSW1Sbk85Nm00VDdNejlSS09n?oc=5",
-          "date": "Sun, 20 Dec 2026 19:35:36 GMT"
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
+          "date": "Sun, 20 Dec 2026 20:19:12 GMT"
         },
         {
-          "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
-          "src": "أموال الغد",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaUN2VE5UZXZZdHFfVU1EVXhWMHZLM2JjUEtqdl81VWYyYVdKWVdGYTljSlRBSmkyUmwydUkwNG9KU0N0NFlVZjNmcTZzQjg4MklQOTZwM0pSSHppVDNoWkxfQ1lTazRLbDQ3Tk5HeXZncUNKVFlDc2NEZWp3NUo1Wk4tVEpRTzV1S3lGeTR2bWM4S2g0b051anRpcVNVcXJWOG83RUlEcWQ2RDNDRnRCMGdITm5nYnByWE5JczNuNTdrcXdSWExzRFJhVnp6aEVqZW54LXZEUnNPamxDSHc5QURyNEdTYl9FYlpNRXhsQkp5U1pKdTlyTHlLc0FQc1MxNjJRRkhvM182eUNsem55cG1uN0NDQy1kSmt4emJnTkNpdDd3aG1UVmdTc20wTTROS1hndHhhSVdkNXN6T0RNTS1NSzJkYVFTMEtLbFEtOHhFMFk?oc=5",
-          "date": "Sun, 20 Dec 2026 18:11:15 GMT"
-        },
-        {
-          "title": "اتحاد أولياء الأمور: قرار وزير التعليم بتنظيم زيادات مصروفات المدارس الخاصة طال انتظاره",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxPUk94YmpYRGlXMjEtbkFtcjB3R2xEYlhrTGNlVEtvb0pTOG9jZGNITHVzR2M3ZWdvTmVoeGdadVZQREpmYlAwYlJ4cjl4TlVwYmV2OFRlZUxKdHdUQ0p5U05FRFBhVWJiRDVEVm83clRudnVEcHo0cHM2akVKb3ExRnV4NkJVUTN5VXgwSnhpLUUyUy1nc3FXMDdXVENkMHRiQ2lfR294c1h4ajZaQTd4WGhFR2diSThhUWJ0WXBwNHprWVNGZnJyR0NyeWoxNnF4M3d3enYtLVk1eDA4Q1VZY0FJNnFud1RXMTExLUQ5bmQ1NkJkV0hyZVJLU3B6clV1NjJEVjMyc2M1V1FuWFhUWmtubnVyX3hqdjdIZTVsYjNadW5pTnpINGVLM1BhZzh4ZnhJWUZJdnV6MVZmR29tbEI3OUFzbTZqV0xYMEpzOERqakt2endYdFZhYWVPdUU1M00yX0tfbzRDeXJ6OXJQQmdnMm9Tc28xc0VHTlJJUGtLWExLbjk5Wm1weXV1Q1JHLUZIRzdOaVVUaUM2YWcxSjFyaW5yNk01T3pPakM0NERWenU0dnJQVVVIeThUZ3lkTkFRU2FBRFdsR0hmTTFURTJiX193M1JNLUxEUkJpeW5aUGNIX1hleHpTTmNUWVlRNVNCZ0ZrU0tBTWg0eUVJQUlWTmU4WnM5SG40RDZ2WHMwVTVyY2pPdmNpaE5keTBqN2UtdTdLZ1NhVzZXZlpySlJXaFZUcEtHcndLNUtwb0hBX1dlTTYzR3M1WEhDUWJ3SEJrUjNnNGdLbjlic2t4M1FNZnl5VUhZTmdwbmZCSkpXaDFsWWRCVzhIcUUtcTlvUGJTUDEwenh2SkFibU5Fc3JCb0REbDZKbHNYR0Z1SmU2RXJoY0h3Ynk0aWMwZ00?oc=5",
-          "date": "Sun, 20 Dec 2026 17:26:34 GMT"
+          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
+          "date": "Sun, 20 Dec 2026 17:46:00 GMT"
         },
         {
           "title": "\"أمهات مصر\" يشيد بقرار \"التعليم\" بشأن رسوم مصروفات المدارس الخاصة والدولية",
@@ -160,22 +154,29 @@
           "date": "Sun, 20 Dec 2026 17:18:08 GMT"
         },
         {
-          "title": "مدبولي من جامعة المنوفية: تطوير التعليم العالي والمشروعات الطبية أولوية للدولة لتحقيق رؤية مصر 2030",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14eHpfdjA0YkVpclBIMmI2U1JPM2JXbzZ6NkVwU2JvRUUzcnBPb2x1bjNYb1FYcjNoQVFqZHlHZHZfYWpidUh0YVk0eDZ1SG1sYjdHYy1lMl8xcXNX?oc=5",
-          "date": "Sun, 20 Dec 2026 15:56:32 GMT"
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Sun, 20 Dec 2026 17:16:32 GMT"
         },
         {
-          "title": "مصر.. التعليم تعدّل رسمياً نسبة زيادة مصروفات المدارس الخاصة والدولية",
-          "src": "صحيفة الخليج",
-          "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxONmxzU1NkZ3RMZGVGTDhqRVlNZnUtMWNlR2JPcGVzQTJQSDVtSlZwMGE2WU5vMmJoT0JQVWtXbUVwTm1XX3k4ckJnOXZRU2NMejE3RFFxdjBlbkUzQTFIOE5ZZS1fUGNYMWM5LTBsZk5iOVdTN1loT25sclBYUXY1V0pUNTRELTZxWmthSHZqRWphbUlEWWFzQU1IT09MQ0l6ek8yRzhUNmNtTklZWl9yV0FndGJuWVdBd19Ob3dic0Uya2tCWW5lNThoU2hrNDg2VTQ4czI1T21UcDVhQk5iM3AzcFZ6SUxYSXlST3NMSU0yZm95SWVBZ196STB4UzBuNUR2U056b0hSdGhFLXY3UG10OG1tQkJIaFc2VDZ6TENPSFNrRWd4bmdmVUxkaWg4NV9FZzMtamktdTZ6bVE3aVFFU3Jobl9uVGl4QXJ3ZUNDWWJYQW1DeEVpZmk2MlRRb0kyUnF5b2YzWXVHVG1Od2VOVkV0UmtaMXEwQ2NRTS1HLTktQi1xRExZSUl1WHNRZ1RBbWpobDQtaHNpLWNHM3VKTEEwY19vVTFpQk9QVW9DdkkwVjFfZFlnVXh6VjZkYmc5Vk1XbHdyVm9PQnpXLXRLbGZnVHdHYTdjbEtqV0lmeVFVZTVZdllMbVcydDdnSDV4X0JHR2tnYzlRYi1vaUNDdm1vUlpDc2JZNTV3REFuSzdOZ3F0Y1F0VlV4OExCT29Fc1hnTWlKRmh3MGpvVUFSRHA2a0pMeW5lemFBb2Z1TmdBNmc4eFo4cnozQmhaN3FiZzBIVnl0eHBRY2liUnBocHpyanAySURoWTJjWG16TDg?oc=5",
-          "date": "Sun, 20 Dec 2026 15:52:03 GMT"
+          "title": "«تقييمات البكالوريا» تُربك الطلاب المصريين قبل أيام من بدء الدراسة",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPVkY3RlRfNVV1UklaY053X1BTNFk3TFY4Q3NLVlgxT0VfcnNLcWZka3FmM082bDVLQjQzYzF4cnBqTGZveGZ3cWY1MGNEX29DVnp5WHhkM3ZLUjVsV0dxTjJyb1YyQllvZUE5X3JnQ3gzb2lEMktWc2pzcXFCOHVSWHA0dXY1OEFnMDJPZWk0VGhsQlJKUUx5ZktIOVhOQkhsd05FRE1vdmhmcEhJeExiRmRuNTRGVEdoOFlXVDFNeWZxb2ZFckdOYUowWklvbE9ZUURmUlhOdzVGVTZqX21mV0xseXpyZkVjUWItRUZydHhuTmtDejJjRWt5VGRTdmRrZ0RCSXlRajc2SGZWVkR3TkdtN0g0Zk13TXp0Q243UzF5R2s4dHZ5dUJlN2RSdV9PQUc3aTJXcmNLSy0wdVJXbGljWWJFc1BxaDRRalFCQVducFR5QWFQREhUX25CNjlFXzhGWnBmb2tlQ21SdnhsQU0ybnZvZ3htVlo1dTMyZWtobWxhdVVWelk1WFdKQ3U1NDlEcGY2U0RVRmNydFZaZ1d1MHpfZGZrQ0FxMTE1QzBfWlNyT3JGWVY5cEJIaUIzZXFOOUk5SmVYNXdEYVFGbzMtVmk1WFd4N3h5VE14bk55SVRabDg2dVpOaUNTb1c1U2dMT2ZIb2JQcU1wVVJ3YkNZdEV2LUlSa1FCV21YS3ZpQVo2a1ZJTGphS0xJSTBhekxRS3RjYm5mZkU3YXpCeDY2YWRfbmhqblN6QlI1b3lIWHQ4empQQ2JQc3pad2kwcFRnejV2YnlBcVRBYktJN0tYX2xSejFhQTZxSTlWeDJFdkdNdHJrZzZhWGU5TUtObVdvOGhiU0hhaDNvU2hfSjV0czRvN05lQVJXZFJGU3ROMUpBR1g1SUlIcjRwU0tleElMbW10VG9ua1Y2Tjc2TkRB?oc=5",
+          "date": "Sun, 20 Dec 2026 16:42:08 GMT"
+        },
+        {
+          "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
+          "date": "Sat, 19 Dec 2026 18:45:00 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "23:04",
+      "updated": "23:43",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "10:45 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
