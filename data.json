@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:03:07+02:00",
+  "generatedAt": "2026-12-20T09:46:18+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "09:00",
+      "updated": "09:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -88,16 +88,10 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-20",
-      "updated": "09:03",
+      "asOf": "2026-12-19",
+      "updated": "09:46",
       "source": "Google News",
       "items": [
-        {
-          "title": "خطوة بخطوة.. طريقة تقديم شكوى رسمية لجهاز حماية المستهلك عبر «واتساب» والتطبيق الإلكتروني",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBESUhnSTZSZGhrSmMwbmpaN2NKSHp4VkRqVWNYcUduUHcwanQ0MEQ5Q3A0RUFQZ3JYcFpBMFFLYVltbGVuQ3hQdThLWEhUa2k4bEFNZENDdkNJcjNBNkRJ?oc=5",
-          "date": "Sun, 20 Dec 2026 00:41:00 GMT"
-        },
         {
           "title": "لجنة حماية المستهلك تنجح في ابعاد لحم دجاج فاسد عن موائد أهل وزان !",
           "src": "ANFASPRESS",
@@ -127,12 +121,18 @@
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSNWU0eXJQbksyVEdYQ21PSFBiaDhMdVlrdjJiQUctMTVaeGFXWGlkS0NIbF9IaWs2bHZr?oc=5",
           "date": "Sat, 19 Dec 2026 12:47:51 GMT"
+        },
+        {
+          "title": "حماية المستهلك تؤكد إلزام الأسواق بالليرة السورية واستثناء التجارة الخارجية",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQRjBsUTRaZEQxQndJWmxEWXRqWHZhT184T2FHdTQxOFBqSjQ3ZE1qSXhlRGVtX0dXTTRBSzVVWktnc21WXzB2b2NyVDNQelJ4ZjFVeDJzdThnb0tYX0FCRDEwSTNvZDBodzlQTF9RLXNrYnBmS19pLWZGWVFPclhxRUVfRk14TGo3Q19QSTdxMS1BWFVfN3hjQWV6VUtjRHhVcFBtdloxbTN5VXpjMUNHOE43b0lOMWZJeWJuNGZ3UlFWZnFYdVIyTTcyeTg0NTh5MHpvaTRiN1ZaZDYxejZ6OF9oYUNIeTRheElvWkFkb29JSTJtM0lnOUVPekRpNlV4SzVQZU9BVFpwVEwyLU5pVXlESjRaUWtUbkpDQlBTVDl5UlVuZkhpbkpjYmtvbzFIRGc2NVAzaDl6N1pNalhWaVViRnVUSXVYVXZ5NDZUYVF4SF9pQ1hMTzNBTFFVNF81SjdYMkN4WE1rMVdZRUhaOUdSWERJVFFQelRXUHptRW9IYmtaMGRUdnBOUVpoc0d1MkJCWW1ZTk44LXRlVS04djliODRaR2dLdm42RFJxcHhzR2JfRk96LVN5TFhfRW5iWHoxWFVpaHF1Zl9jTldoSUNHTUdwZ1U3cXQxTl9LanJkOHA2MkdPR2RSUENINk9YZWozWU5VYmM0MFg3VW9namFha3hPb0FCYjVGSTJXMVF5eHVDU2lXYXZESER4bTFWYXB1VFQxYUNjWmFGZGwtUW5GTUp6UHhKdXU1M0pZd1dsUTRJU1ZkdHhua1pqaV9rdU1PUdIB2gRBVV95cUxOWWpWNTdhdFFlMVBOQ0p3UzFtN09Kc2VUc0t3OUl5d05nNGwySS1FSmhLdnJvTG5CTFFBVzVHSzlGbDhHSDJLU3lGZVpmamF1YVVlR2ZjUjk1YmhOdzR3MU9OWGlUcEplcjVqQUNZSWRvcHFEbm9aSElqVXhUTGtzbGw3bW5wclhvXzY2M08wdXg2MEJveDZCOS1Ccnh2VzVqMDYtNkJTTkMyZ2dUZnhfc3VmakQwX2hXNlh1LXN2RGNzbmhtMDZnZFQwdEJfSDZERzJSZFhrOFBWS3c3R1pablctOHVuZlhrd2UzR3dyVXhlYjBtb1BUdjBTcmV4RzBNXzdudWhqTDlmMGFqLWVLaDhwdXV1ZkxUUlJCcVBJcGRhMEdEb1pIeEdyMnpFRnZMVXZoSDZtanQ4Slg3cEo3T05zdnpRbW5vZGkyZEVsRXh5OVowaXdjU0dMX1dDSEljVWJQcmx2VVVsRVhuVmt1Y2ZOdktEU1NHekUxZmxfUU92SzNlVTZlQWJhRDNiNkNnNnZhbEdEbHZFTzM2MjR2YzFMOHpETFB3OGVkempKcjVJdG43M205WDFyMWJMN2pZbHAzU2JBbzlSM3ZOb0xXWGNJMDRrRWhhQTdBTXY1SHV4eWRMT2ZObzV6S0o3X1hEbXh6N2laemxsUkZyaUNzWmd1NDNEY2JLd3pLYWNVM24wUkxBUm5ITkxVdFpGc0cyaGY4QTVHNDdSUTJIbzNTdkFrazhuTjRkVWhvdEdiLWFSa0QzbllMcHFiWmN1dDA4VGRIYzRGVkxmQQ?oc=5",
+          "date": "Fri, 18 Dec 2026 20:50:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "09:03",
+      "updated": "09:46",
       "source": "Google News",
       "items": [
         {
@@ -155,6 +155,12 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "شكاوى من جداول امتحانات الترم الأول 2027.. اتحاد أمهات مصر يناشد التعليم إعادة توزيع المواد",
+          "src": "https://www.elzmannews.com/",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XcTg0VGVpeFcydHBSQWR4ejdIbnQxWTE3VmJPLTdqMTBVRWZ4UzJUSkdtT1JtVHcyanlMdzJKQkZJZVR4VVV1cA?oc=5",
+          "date": "Sat, 19 Dec 2026 11:40:01 GMT"
+        },
+        {
           "title": "الجامعة البريطانية في مصر توقّع بروتوكول تعاون مع حكومة زامبيا لتعزيز فرص التعليم والمنح الدراسية للطلاب الزامبيين",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNa0NSWjhaS2Z5Q2Rwa3VfWTlxMzJ1RTIzMjRTMGZ5MDc3YVd3WnlGcjMwTGhUV3UzUGhxVjdVTnc5ZTVqaHBTYm5HRlBmdWF2R0p0TWFLd2kwQlpZNmZrQ0lTRFNucndfY1pMZVZ1ejNTb28yamNKcnFzbTRBY3Y0SnZBNzQzam1vZXJOWG14SXVqcXlmOFkwMGM1eVRvZEwtMGgyckp2Um5fT1lLT2N3UmQzRlVFLU1aMW9nVzduS0x1aC1Ea2xrbV8yVFBGUU0zY3NYc21wcWhUYlBqc21VR0VlTEFlckhjaHE2ZkpBeWs5ck5rODBTWVhVV2tFUTktZ3ZpS3ZQUDU0ak5NWGtDUS1VZWZ5Zw?oc=5",
@@ -165,21 +171,38 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
           "date": "Fri, 18 Dec 2026 17:23:29 GMT"
-        },
-        {
-          "title": "التعليم توجه بعقد اجتماع لتوحيد الرؤى بشأن تدريس مواد 2 ثانوي البكالوريا- مستند",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxNanMtTXZLcWdSMURtaVRsM2V1V045NnJMY0x4UUdMRjZQLUI1SW9HTmtqc2VuTGVSajQwVU1DQXJqTU5rSGlFb0hURnM0cmotd3JLMDE3NXNyZzVQUlBxTTdWMGdsZ3l0Y0RfcEE4V055eFVWeXhzdHpWc2RJLS1JajN0bXBLRFNUaWZfOUtIZWxjeTVkV1RqN2xia3U0T0FjczFFanlLMjVDYmtvZ2ZXYlJYRTBXRXk4MWpiclFNR2s3c0gzZzcyOU1DU0ktSG5leFFoWm1MNFUzNHduei1aazZDbDFIZmJKTE13ZUhEOWQ2VktLY1RMZThPQ1hUdzVhakNYRXFWZU1DYVJmbDhvZDYwa3VvdjJkQURFOGM2dmVEc0pqZjJvcEl1cDdmT3pZUzJYT0pESXZMNFkwTnUtY3JDN1ViWmN6aXRPRFh5SWFBaG90dXhkSXdKME5NdTA1eEd3SHREWTE1MFFyNnNyNTBydEczVUQ2bmQ5elM0Q2tWQ0FnMEg4RHAyOVdwYnVmSmlqT3UwNGthdkp2a0dXb2NjSjEyaGMtUjc3QlVLWVp3SnA3Qml5ZXVkOVp4X1U0bXBvQlRHZmRtYU82dllVSzA4SXlpWGZhUmNKRXhDdkZSUjdjb3ZsaWU5d2dyTTRtcjRfQkRwVGJQYnhnc2swNXJ3QjJlWEJ2YlY4WVZVdmpXMjRRVG1qYlhxeUZLcWpteVZCUnZHUUs0NFNRaEhrbm9oaTFkeTMtTVo3SnlobUd3MThzUDYtTllYZHNqT1IzRkU0QkNScEo2SEtCTlNhRk5NUGt2TjBpSlU3YmtyNUV3ZU1nMnpCUkhLZnVDSFlmN3RwWURIYVNhQW1vUjI2eDhSRDBkZ2NqeTZ0eWlMTEFyM1Zr0gGqBUFVX3lxTFBBNmVKOUdDRkxiS1ota3pHVVJIVXQxS096cmVoQlRubDBuazhOZUNudjg3SU44bEdHUF9NZGdzc2RZOHlXN2VtTlBLb2tuVGwwdU80Sll1WmE0UVJOZDMzcWR3N2xfV0c0T1RqaFJIM0RyeVJMVFRVc2EyZnpucDRDaENxSjdpYjVuZjNKeG5OZ3JBSDR5aExDQ3lZS3BhTkJ4emFfMEVldE9GbDA3VGRXUHZpMjNlcmc3ZkpSMFZ2Si1HNDJoeFhyMUhFdVpyYU9NbGFMTDBxMlJCR1k0SXFqZDVfT0RUNXJiYW5HVHhvUWlwRFFOZEtFeXZWelFaaVJ0NmhDeWIta212VzRiY3VaeW45THplaGlHUnYzSzBWN0NMWXpFS01TUVpvUUEwNlYtbDVNZ19VMHpJQUVuSlNCT1NUQ0NfelZDT3plek5DMmdZUE9nQTBtQlZ3UGkxdkNHdERPUERHbU54cWtVRzdnb2JiR25qQjZYSlB6STh5cEZfTXV1MDEwZWNZNExCR25FNk9KaDVkaTdxSnhNQUJYdkxPWkxtUUNhOHNtdmJrdjVLWFBpdEtyZTMtM1c0Zm5hVEVoMENfdXdqdUFIMVNXRk9xWFBmNzltMTBqNG1KS0pJZFlvd3RDRnE0VHBHTC0xWFh2aGZlaEJzZTBid2NYM3gyS3oyQ3RhQjduUjAwWUVtLVpnS09QOU1UcnUxdHUwTklNMFN0SjVlQ202eE1RcktpT2RYQkl6RE95bWFRd3hjNUdkRmNqT0F3cHczcE5qclROZHM3cklrTDV4RWZoRWFNam0xNzlFMFA3S1R2WUpxVHNsMi1UNm40eXVmWXpwZFdSRUdKekgtM2FWUEIwUU1YU3UyZU1FclZzbHFidDJWdE1IZWl0UEE?oc=5",
-          "date": "Fri, 18 Dec 2026 14:09:47 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "09:03",
+      "updated": "09:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "استعدادات مكثفة بالمنوفية لاستقبال رئيس الوزراء اليوم",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmS0dQV3NPVWFzVGxrYU9veW9SSEdJeTRoQmhhWVZGU3h2THhodGlXNERXMmxlTFRDand5aFhsTzNwV0paU25NVWJTV1JCSEdWNGpsR2ZLbjl3SW45NnlZ?oc=5",
+          "date": "Sun, 20 Dec 2026 07:44:00 GMT"
+        },
+        {
+          "title": "لأعمال الصيانة.. قطع المياه عن مدينة شبين الكوم بالمنوفية وضواحيها غدًا",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WRFVmVE4taXh5a2lDZU9TLXBDUlBvX2hxRjFrY1kxZ2I2TzdaYXdyZ0tLZFNSUXBCeDB1RFMxSGU2OTl4UkE?oc=5",
+          "date": "Sun, 20 Dec 2026 07:38:46 GMT"
+        },
+        {
+          "title": "أسعار الدواجن اليوم الأحد 20 -12-2026 في المنوفية.. الفراخ البيضاء بـ71 جنيها",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeGpmSG5LM2VnODU2VDVmeHZ3Nm5uUUtpTk9ObUhKVC1ONnpraWRvU3RBcW5scjhyZUlmTS1JTmJUM2ltVHNQMUVBS0NGQW9qd2o1bFFiRloyaU94YlNmVkM1NmJXa0xEYmQ5RkgwR0NPMXloTG5UeEVuQmpfUEsxN1FjU0ttUzZFa2NVeXdFOE9xQXFNZVhka0JFRVdPMFVEN3pKckJnYTloNS1BcUs5NXRvZ2tOVlk0ZzBQM3hRTlFLSDlSSEVQaFNXWmN6QVRZbHIzcE9ON1ZkeG9QbUd3Q0pDVTNJa2xQZXVmV3VCX3QySDVQdi1wM0QzRFFqVHhPQ1pVWW12S1pBY3F0SkE1RVByeU5VbUlLcnF5RlJNdjU4eFlhOFV6ZWY2M0JQUkpDNm1VZER1UDgwMTJ4LUFTaXpFeUZkdVMtMHJjcS1YV1dyRU1fYVMtNnp1MXZaeVFESVJiSUp0SkhPUFNQZFNrMXZSejFYUC01UW0xbE9SVXN0NVlfbWRfbTdkTTY0aF9HUWpsSDhTdUJiajlUMms5WFdB0gGcA0FVX3lxTE9rS18zYXlfZk5ESHZOdm9TZUt4YjRldlRDZWpsanNpb25CLUx6TV9feFkyMFQxLVdrS09MNVI1SVk2Q1I5eU5GZ3FTTXVwck9valpTNUF0QkN6SkFPU2EtcElkaE5wUkNSdktBMXFweEZRTXRKUFNYQW1IN3BERFdfdEl4Y0JXU2hkWWtOZG9lbExsWEFOajlBRUtxWmx4cmFRTFJJaFhLbE9MRzlELVJJd0NyUldibE9YODg5eVF3WkJKcXpkVUlzRU9uS2ZhR29TRW1HYmtnQi1wN0ZTT0VZUDFsbTdXX1NtVlRRN2d1cDFNU1FIdV91ZUtvTW1wUHk1aUpwb1Y1OWw2OWM5VFgwZmM5eFluZG1BSU0wQWF5R0tpNkRJeVQ2QkZQNzRyZzF5YVJ1LUZIaVV5UmZnVmVyQnZHZzVpZUV2QjhQY0JtZ1M4S3RoaE82OGZjZEREZnNJZ2hDdmYtdzI0enJ4bEo0c2czbEstMHphVXhNNXVieE1xOFdlamJOZjU2MG5tZEVDbUN5SG9jSURyYXI?oc=5",
+          "date": "Sun, 20 Dec 2026 07:33:10 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يزور المنوفية اليوم لافتتاح عدد من المشروعات التنموية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zYUVHdDdIdnZ4UGI3bnU5WXFPeUhiWWZGMm1oS21sMEZETi1na2pEeGxaek1iX3RXWDE2dV9wVUhGVE84eXVGb1BySDN3WFhDbl9PSFFOZWVqM0dTSUMw?oc=5",
+          "date": "Sun, 20 Dec 2026 07:02:00 GMT"
+        },
         {
           "title": "اليوم.. مدبولي يتفقد عددا من المشروعات التنموية والخدمية في محافظة المنوفية",
           "src": "صدى البلد",
@@ -191,36 +214,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQQXZNMkI2ZE1QWWY2UkVPUzJ0LVJvTFU5dDZSRTlRZGprcU81VVNMOWQwUkJhcDBESDJrcWo2blRkeDB0U1VCaDd2NGtCOXJFYVFpZ2I2U0RZX000SVlUOFpiSUZfX2EyMDZIQWpDTWFWSms4OTVtMkhJN0V0UWZMdUdXMjlLemEyb3lrZWRPZExoMnhSeFJSVUFNUnJmcEtPUDNCcW12TFVockJCc2lYSGQ3SmlVU1ZYeVAwOG1FZE9TbFlQSldoekgwcGw2YThGVFBYb0lDN1lkc1JtWVpOOG1hTFY2UmxRaVhZT2RaMW9wWHdsRmhweDR3T1pLVHhFNmpCcE9aRDh5X2x3WWU0SjF2T2duSW1XWm5NOU04ekxzZk9aVC0ybHZHcy11OGxYaDBWNnRwTmNzN0QyNDdiSlZLQnhqSFhaOXEzWTJjRS1DV1U4bGc2emlyb3V3ZTRLblBHNFIxUlEtc094U2NKYjRjazJMLVhPcmR0VUEzamRveWF5VjFxa3JoSXVYWU52N21nakNSR1JESEJxY1M1MVZsRklOckp1dDNOVHRNVHQ2aHB4QlRISnM2YlRqanJiNk85LXBoX25XVXhWMzUxOE9hQ3c5ZHBmUDJTZUlpZFdscUxCUENZQkFZQjdtNFdqWTlFbXdVNS1jZmdkaFA5NTVsWFhHaUdDS2FMdVFReFR4Q0l0ZHJPLWdR0gGfBEFVX3lxTFBFRG03UkZ6YWxYZUkxMkEtR0JzZXVoQUhHTGFrdUREYW1kaEhpMUxOMjVCUkJ6aWNjMWFuT1JDS0l5M0xrbzg4eVhGNHBGRkNKNDdJcGRBRUUzV0x1WUE1RlBZd29XQ3pNWjN0WkZFdEMxMGptS2R4MkFMcEtLUkRfbnhfU2RXQWRSXzFzMkFRSDJpZExfOGFWRC1Sa3RHUV9FR1lXX2FZNzk0SjJ1aGszaEZrVlZoSlpwOGtvSVZzM2tHVmxLOV9rNnN1cVFDV1JPVHFOUVpYTkRKSGtFaVdtLWlmQnlGZDR1dGV4bTUxRHZlRFo5RDNnMUZ4eGRMYjZjTWd4bnhNakZVb2F0cUhxWVFZYlVBTWJtMDI5RGdHMDVhcEpST3VNdHZ5eWlTWDBLSVJ0cXBBVFFFeFZNV29GZmRoMDFjTzMtX3RmOEFvZXlaNHE5a2lxU1g5eDZuWHF2M0Jrckx5TVBWTkp6c0lBM0pZUGd1Xy1sTHp5RGR3eDB2TnNDU3U5cWxOWU10aGpSMy1KSXlXWGtVaktmUHA1WFhhUXNXNUNqMGtDbXkxS3ZObG1WcVNrM1AtRGFOV2JDaEFzQjlUaDRmVTY1U054OXRnMUEtb0FfQXRvbG44M1UtelA5eGlIelBtdHRwU19jZ19qMDEtYVd3NG5UWDZYQ2xfOFR1dUJpcDZqcmxxTXpIaXREOWUzdGFhYTFuOA?oc=5",
           "date": "Sun, 20 Dec 2026 06:30:00 GMT"
-        },
-        {
-          "title": "إجراء عاجل بشأن مساجين المنوفية بسبب زيارة رئيس الوزراء للمحافظة اليوم الأحد",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94MmtneXBKSVB3X3hJSW1ZSjI3MERGN3VlY3BJcWZHRHlPUEN5QVp5TnAyQk5EY2NrWm9kTTJRNWNXWl9IODQwLU9TeE9iblQtUHJRRWJOVjZpY01YTWp3?oc=5",
-          "date": "Sun, 20 Dec 2026 02:46:00 GMT"
-        },
-        {
-          "title": "الداخلية تكشف تفاصيل مشاجرة عائلية في المنوفية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNT1Z0RndpYi1lWEVVR1k3N3ZtUkZhTkdrMGhkX2M4bjVld1NieTREYnZ2YmtGMnJibFVnRkRhYjZ1M3RKNWpScDQ3dklwVEhlQ0hsV0FlZE84bFFoU2ZEa29RaS0xWmZfZ0lkY2lBNnpkUWFOQUZSVWh5N3Ztbm9lUFowMEtZTVp6TURRamVSZkU0NTdSVzk1X2VTV2ZJZ3pORHlpcGdaMnpLd1Y5ckQweFQ3RngzVk5MYzRBNnpxblBTRlZJSF9KaGR2Z1AyeGgwVlNTeHg5cjZZMkwyWkZ3MmRmdWdHOTFuTVNpNlIwU1h5dFlkeFZFRGdBYU1OX0hzdTlDSU1EU3RkM0w2SHNINHRUaUR2M3FiUG51ZjlRUGVZQXBDalN4dmVSbktoWlZ0eVNKMngyZjdUaE5EOG9CRGo5a29heTExSTBrZ2NXV0xpd3cwRDk5dXYxZE5iUW9SOGh6UVdjYjdPcnB6OUs2bU9POVpSNUU?oc=5",
-          "date": "Sun, 20 Dec 2026 01:46:56 GMT"
-        },
-        {
-          "title": "لاستكمال أعمال تجديد الميدان.. قطع المياه 4 ساعات عن عدة مناطق بالباجور في المنوفية غدًا",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HNDE4WFpubUJmWGR6bnBGekhOcllYbV9uV0JMaGFIRlBrSi1LeTlqREF0TTdoODE1VjBCM1VWYmd3dXJVWlE?oc=5",
-          "date": "Sat, 19 Dec 2026 18:58:09 GMT"
-        },
-        {
-          "title": "ضبط طرفي مشاجرة بسبب خلافات عائلية منظورة أمام القضاء في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTFU5eV9KZGVzeTZDSGZKZC1fdkZmT0FzQ0RSVVMzSHdJZllvUmVRYkJMX043NE5BQ0w1OHBiZXJaSHFUQl83cE9RT1VabHVtM3FkR2lLaExSMEpEM3Jn?oc=5",
-          "date": "Sat, 19 Dec 2026 17:59:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "8:45 ص",
+      "updated": "9:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
