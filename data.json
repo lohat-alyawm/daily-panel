@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:28:40+02:00",
+  "generatedAt": "2026-12-20T13:07:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "12:15",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي"
+          "value": "21° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "12:28",
+      "updated": "13:07",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "12:28",
+      "updated": "13:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد ضبط زيادات مصروفات المدارس الخاصة والدولية|أمهات مصر: قرارات التعليم تصب في مصلحة الأهالي",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwdDVxX2JMcDdrLXJuLXFMM3ZOV3JaQXc3ZGVKNDFfZ3lXMlo1TzhtNDFQRlEzRThqRUZVQmNXbjBKeHprVTlv?oc=5",
+          "date": "Sun, 20 Dec 2026 10:58:00 GMT"
+        },
         {
           "title": "مصر.. التعليم تعدّل رسمياً نسبة زيادة مصروفات المدارس الخاصة والدولية",
           "src": "صحيفة الخليج",
@@ -165,61 +171,55 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Sat, 19 Dec 2026 17:29:13 GMT"
-        },
-        {
-          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
-          "date": "Sat, 19 Dec 2026 16:28:10 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "12:28",
+      "updated": "13:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس الوزراء يبدأ جولة تفقدية بعدد من المشروعات التنموية والخدمية بمحافظة المنوفية",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQWkJvMEliS0F4UnhpY3RUMWM1dDRaQVVSVndmS0lCbEJzd2F2czZkMnFtVFB1enYyQm1IbFQxQThDZDlkYldDcjRieDlPZVlwNGpoV3FXWk8xNDZFOGVpcUwwXzdGMFoxMnpNYVQzeXNyZUNnWm5TT1BHSnQtMXVSLWpSRnp1d2hBVlNoY3EzQnJyYWFmOU1Yd0dxOGVaSmUtTnFpTlcwd0hpcnJ3Zm00dGJwZ1ExQUR3c2Etc0tycTNBWUJ3Zm03azV4NWJfWW5pZk41bjRwUC1kTi1KVjZLOTA5alZRbi1Fd3MwamJSQmZpUVJFWnI3WU10V0hoTmZsSm1BaXV2aXdKNnBmZUxsQmRBTWVBWXdsanZJcDB4aEF0ZmFseWlWTm1QUE9GTmV4YlIxTzVSY1dHclgtdG5HdU1MSWttcHhSLWZuc21HTWxuOEVyc2M3OTlraWhvVnYweE9iZmpBQU5McUJNM0pxRkVZbjY2ajVVWkZnOGVObzF3WjdDS19zeGVvOGlOZllBN1RMRy0wekFzdmpSNTR0M1o1ZGNkUllpR0g2M1AzV21mLUxBNnRjMTNuZ3N4TExteDRLb3ZqV0k1QTJfQjIxU1FLaUZvYkttc1A2eTRtT1NzUGdnMzB1ejViMHVPcVFtUEppeTFhZlVCUjFSZ245XzRhWkRRYTJJb0NwNm1TQjd0VHVTSDVLWUFEdGVGZWZDRGdYMnJ1LUFJVlZSc3ZWQjY3OVUtWWdDU2R0REg3a0I2QlNqM21HS1NadnFRQ1BPYkRISEo2bEFWZnAyTlV4aTlRWUdLQ1N6RXdyZ01WX014anVsT1pGUTBGSkI0ZFVZSUprWm5va1dXaWJiWmVkTzQtTWVqV2lTM1huMW5jVQ?oc=5",
+          "date": "Sun, 20 Dec 2026 10:56:50 GMT"
+        },
+        {
+          "title": "مدبولي يبدأ جولة تفقدية بمشروعات المنوفية.. مصانع قويسنا وصوامع القمح وجامعة المنوفية الأهلية",
+          "src": "elghad.news",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCNTBueGRlWURUczNVY3pfZERKSm1NRzlBU0tXTk9MWk93dGEyUWpJcW1aUU9vZDJFbGROVk45cVE?oc=5",
+          "date": "Sun, 20 Dec 2026 10:53:59 GMT"
+        },
+        {
+          "title": "طمنوني الجامعة أخبارها إيه؟.. التفاف طلاب جامعة المنوفية الأهلية حول رئيس الوزراء",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQQ1BjdkZvVjc3cFQ2X1pyN1ktVGgwOFZLVEQtYUZZT2lTd2t0ZGFjcDFWaFR0alNoUW9JWDZZQzJScm84VVgzVkt0Q3F5bUdLNWVZdlVLM3JFZW1sSTVKeWR4QnlPU1ZFSk1MalB6dEw5ckpnQ19kZ3lnU1NfZ3BvWm4zZkpIdThWaXVuTUlwMTRlV0dfR0lwWDJJbEZZTkw0Y25rWHU0dG5idGNrVFc3QkxYV09oRzNGd2pZVlllaXFCaTlQTzFOVU9Ec0tpanE1NmFKTXN0SDJxaWFyX2xyYkJMVDI3MW8yQWxxX2tYaFBoTldRR0tVZnlWckNEZUNpZ3ZUOUtrN1d6Vk9TRXdacW9LUHNSdHZCYkNEVmxjem1tU1NFVlN0bUs4SC12RnBXRE9PaWdSRWZnMGliM0Zab09YUzhYS2M4N0JmUjB4ems3eEhoV0RfV3d1bEVYYU1NVmVsMGdaV0o4Skh3UThXZXkyM1lQSFZUTVZpSmVRYWdQNklER092eWV6czhDLVhTM3Q0eld4VktjLTZuUDMzWVdYUFlsVlFQMmIxUV85UGVORG96NlFXRGhrUEFUQjgwbWpzQVpQWUNfNUZoMGg3OVZUS3hiZGlCVUJadXEtX2s1UTB6cXlwQ1plal80YVhVOTRKMENNclliN1dudG50cVRPeGJhOGYtdmdRZzlFRFV1Z0R2Mm1YZi1EbkxVMUYteGVhcXRjWdIBogRBVV95cUxOTWdDYWI2RFZQVlpKNjFBQ3pFbmZiMWdocDIzWmhsbUk1cU1VclVuTEItY0FncFBLWThOSXdEMjVUd2xtRTlLa3lDR0lJVkVJTi1RMkZ1cWpoMTVMUzRZS1RVeWNCd0RzY2RWSk9QME9tVnpFTVRBZkpLYVRSMV9fampyUFRFSnZONHMteFdQZGF1MUd4d0hqMlZscVZwdU9qN1pFVTdoSmV1VDN5d2FIbDBRYXhCbUotNnUwdnZLcFBSdXpRTHlLVVZCSFhnd2NfRGxxZng5OS1IVjc5TkRaSDFQMl85a1dRZ2diZVYtN0ZvVDJIMHdrbkVKdkxzWUM5OG1mRzVaTURBRTExak9Ud1FHMkFDQkpzNzJabXFBX2p1TEx5QjJrT2FBeXhMWXpLVDZhcEc1VVV1UDNrdXR5WE44UWRsNWxHSFYzVTlaMFBnTEk1Vy10OThibUhFS0FpaVNiRFBZTTJEclF2SE5lZnFZVTZjWTZCSzRqOGo0dHRUZ2ozUi1oc21BazV0SVZTUHdMdkpLeEtGZEpnY2VZVkprNU9rTEpDczVldm1oRDZYaDd0aW11THdSTDBpb0lITWtYNmp3ODdaRUVSWmxyTjdJWG9QQjYydUtDOXZ3b3ZfZWw0cHBSSk0zalktZEIzZ3U3WmhzZmdfNFVVa0M0ejNNaE1ENUpMVW5OeTl0WFNaaEhmaktxR1ViQkhmVnktLVE?oc=5",
+          "date": "Sun, 20 Dec 2026 10:53:00 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يتفقد مصنع إيجي فكس ميديكال بالمنوفية باستثمارات 500 مليون جنيه لإنتاج مستلزمات العظام الصناعية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNWnBpa21KOFFfWlJtUl9KSlQ4UmJWQk1VSndhUldPVHhCbmhmd0VDdU9VMy1TNDF6Y2lsUl9NRk55TmowRUw1RWFYTEJjWU5EVzlIcTFGeE4zdDFTbEV2d3NxNkM0eHl2Y25KcFpDRUl6THJLNnJhY3ZqMnNycUlZU0tIN1h2Yklvd3lJX2lGdFpwMW9aZmlfTG1jbmxhVGpoV3BZS1U4ck5mMEYwaHkwQ1puSFpfWHpCb3ZaUUFMMzlSckZKRW1NQkdmZ24wWm5FUFlEbDBvcTdCbVhZVTdEQmdseUpvc1U5S3NFeEtieFBsQVBoVkZHeWctN1FudG9nZ2xjT0VqMldlQmhiZTJsUXJRNFJvRkw5MmlCRENONjlPVXFUYkhabG9tdV9CdWNEd2NRdVdUOGFQbWFva1A2VTdsVU5EWTV0alh0NUpoR29IVThyZHY1OElZaEQ3Zw?oc=5",
+          "date": "Sun, 20 Dec 2026 10:51:14 GMT"
+        },
         {
           "title": "تحسن حالة 8 طلاب مصابين في حادث انقلاب ميكروباص بالمنوفية",
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmFPLVNOLU5XXzdTRk5UQmRFQ0hnY0E3anZPY01aR3ExSUpOVFZZM1dkWENva2VyQ2Q2SHlkMFNmVGVjSnFqejRvNnJseV9QMmptVjVOdGZFejRJWlEwamx0R1VkYlJVajhqM0JVeDFocjBsa05LaHh0NE5SOFhRa1BLS1JNcGhUbTNWUUI0R2EwcVZXZUN3cW1SeXRFZ2RqRG5IZ3dvUQ?oc=5",
-          "date": "Sun, 20 Dec 2026 10:24:16 GMT"
+          "date": "Sun, 20 Dec 2026 10:24:15 GMT"
         },
         {
           "title": "رئيس الوزراء يتفقد صومعة قويسنا الحقلية بمحافظة المنوفية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JM1NfUzMxZU5KQWxRMjBISFBMQ0I4SnZ0YmRGY3NGdFJ5OVZveFgyTDY2Y3plQWxOTE1hRmRxbFZ1TlNzZUZ3?oc=5",
           "date": "Sun, 20 Dec 2026 10:18:00 GMT"
-        },
-        {
-          "title": "باستثمارات 500 مليون جنيه.. مدبولي يتفقد مصنع «إيجي فكس ميديكال» بالمنوفية لتوطين صناعة المفاصل الصناعية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmQ2lycXUtaXVEenpqd3RvTXR1Sl9RZWloVnJtS0ZhVzJPU1lBUlpkM2ktLXV3aVMwREhfSkhqUmFQdTR1Y2c?oc=5",
-          "date": "Sun, 20 Dec 2026 10:13:44 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يتفقد مصنع \"إيجي فكس ميديكال\" لصناعة مسامير وشرائح العظام والمفاصل الصناعية",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNRDZwcVRWN3p2Wng2YU9mcEdueDkzUXZVQkQ2bk44c0xqeWNyWG95aHJFTHlkMENZQjJfNUFndlhoYnlqX0xGclZrb3IydUtxcTBBeXlTblVSQVRXM09saGRJejlCcTdDcVR1a2JfNDIzRDVwX0lIcEs0UWVJUW1uOXVaQXU5WlBUdzd3dnBKYW9ieEZ1YUltdmJqNHhYSDFqUTRuZF84SVd4YWpJczBJdFZ0Vzc3M1NDZlVUMmVPVGc0RkVmQl9uNjlPa0xkZm9PcGVxMHd1MTEtM0xWX2VfRWg0OVI4bHVBUjdvRlI5dm1Ea2dza1pFQlY0X1QweXd1NlJMR1VRekdCMko5M1Y3SHNhMmNnVzJpeGU3ai0xX3RSd2JZV01Ob290NzV2V1BwaS0zWFhlUlRrWFhBZWc0Yk5kbkU1MW1qSmR3RUd5V1VVRzNFc0RkUG9JUktEemFBTDhJOW9zU2NDdW9WbGM1dUl2bzgtamVmaU44TjF3?oc=5",
-          "date": "Sun, 20 Dec 2026 10:12:13 GMT"
-        },
-        {
-          "title": "لمدة 4 ساعات.. قطع المياه عن شبين الكوم وكفر المصيلحة وميت خاقان غدا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZWVhZVRDcFBuYTFGV1pwSG9SQkw5cUc0ejUzcWFqRzJCZ0d6ZlhPb2plS0lsNEoyUFpId0Rzc3lJSmE1Z2l4bVZHVUIyTEZmMjZlTEQ1Z01jdmRFbHc4?oc=5",
-          "date": "Sun, 20 Dec 2026 10:10:00 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة اليوم 20-12-2026 فى المنوفية.. الطماطم بـ25 جنيها",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQdVZFTGRiSklLZUtVUi1oUjQtQjk0aFY5Y2lqNWdfaVZQUFZaNkxKTWRUV1JsRHhkMmhtaHpjR202UGxvTjlaV2F3cjJRMGdobHp3Um5TNnFrNjkxdFAtWU9VODNwd1hLanhnbUlIbFpVUHB6OHItYW1qNFR3TTBPQnlTMmNUQlpMZE81QUlQa1A5SU1Yd2dWVFVyaGw4MW82TF8wSFNsNlNQU25xd2p5dXlBQ3R1Z0Z6cmtGeWRGdWxwR3hXa19JVmNMTXF3eEQ5TXBpZVBWMGdZaUJudklTVzJzZWlSNnZ3OHlyRnAyU3UtYy1iRHJqS1FuWTNCZ0RmUUZnMVpwR0ozNU1MRndQMy15RW9ZbTR3dkpBWjZEX2FQdnp6UFJYZ3k2TFdKWmxlY3lEcXphMk1SQUhOQ1JYR0l3Q1F4dklRbmN0dFpxc0JDQmNwbllmNWp0U1BZcFViZ0c1bnB3cTJnOC14cVA0TEY5M2t2REpQVzBwNFJPdXFSWDgyS2FGUjEwbmNYVzZLci12NXVYTGY0aUlmUklvZ2xBX0YwOXRNQ1lqbVRrVHYzRUQ2QjVDUkcwcTd1YVpJNEFGTTRmUzJyVWxiaHdxeXFR0gHMA0FVX3lxTE9KT2M3Q0I4Y1lnLTVfdVpreUtHeWpYWHBRY19mQ0lPWEtIbDloWlphWnlIbk14dHdCc3MyZTFFN0tva2dFMm9fSjJvR0VhNi1SUE5uOEEzZGlaOGV1dFNCcURjM2Eta3NzeEttb3o0dEtlbGhaZU5RdGVvdEQ5aThMNjhwblpkbFFFdTBLTUZZel9zN3d6eEk1VmVtNGJKaFZjLUx0enB3X0hfTWRIazFsdXIwaFRoY1h0M3ljOUctZFpOUzJvN2NsNVkxaGFnUHpKYlFIMUo1UEZiVThCN1k4MGFqWXJyblYwYW0tM2hOZEMxSW5zU3V2eGQ2Wko2U1J3ZEZ1OVhPN2xlQjlHMGZ3dTVLWmczOHYyZENRUV9KWDlwdWY4VTJlVzctMXhzQS1ZZURvZDFBSXNMZVpOeU51QTVOZnhMelZTRkVhTldRUmF1V3VzOXUzdkRYX1RvRUZXdUxUWE44VEZyLTgzY19TWlF2SWJqSHU3R2tFZGlYX2RzNExSYmxjOFpQMUY4cTdoV1kxZ190UmwtSkNJTFEwLWdqczFaOFIyblFhSnNZaEVVTUx0VzV3ak1xb05QempuMnFfeDB6cnRSZkY?oc=5",
-          "date": "Sun, 20 Dec 2026 10:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "12:00 م",
+      "updated": "1:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
