@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:31:12+02:00",
+  "generatedAt": "2026-12-20T08:07:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-20",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-20",
-      "updated": "07:30",
+      "updated": "08:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "7° · صافي"
+          "value": "8° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-19",
-      "updated": "07:31",
+      "updated": "08:07",
       "source": "Google News",
       "items": [
         {
@@ -132,15 +132,9 @@
     },
     "education": {
       "asOf": "2026-12-19",
-      "updated": "07:31",
+      "updated": "08:07",
       "source": "Google News",
       "items": [
-        {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Sat, 19 Dec 2026 18:05:55 GMT"
-        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -171,12 +165,18 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNa0NSWjhaS2Z5Q2Rwa3VfWTlxMzJ1RTIzMjRTMGZ5MDc3YVd3WnlGcjMwTGhUV3UzUGhxVjdVTnc5ZTVqaHBTYm5HRlBmdWF2R0p0TWFLd2kwQlpZNmZrQ0lTRFNucndfY1pMZVZ1ejNTb28yamNKcnFzbTRBY3Y0SnZBNzQzam1vZXJOWG14SXVqcXlmOFkwMGM1eVRvZEwtMGgyckp2Um5fT1lLT2N3UmQzRlVFLU1aMW9nVzduS0x1aC1Ea2xrbV8yVFBGUU0zY3NYc21wcWhUYlBqc21VR0VlTEFlckhjaHE2ZkpBeWs5ck5rODBTWVhVV2tFUTktZ3ZpS3ZQUDU0ak5NWGtDUS1VZWZ5Zw?oc=5",
           "date": "Sat, 19 Dec 2026 10:45:31 GMT"
+        },
+        {
+          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
+          "date": "Fri, 18 Dec 2026 17:23:29 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "07:31",
+      "updated": "08:07",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "7:00 ص",
+      "updated": "7:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
