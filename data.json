@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:41:09+02:00",
+  "generatedAt": "2026-12-21T01:05:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "00:30",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غايم"
+          "value": "9° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "00:41",
+      "updated": "01:05",
       "source": "Google News",
       "items": [
         {
@@ -107,15 +107,21 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-20",
-      "updated": "00:41",
+      "asOf": "2026-12-21",
+      "updated": "01:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "أخبار مصر: \"التعليم\" تضع حدًا للمصروفات الدراسية بالمدارس الخاصة والدولية.. والتموين تستهدف استيراد 4 ملايين طن قمح",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ocFdjdG4tNkFQdGV4ZVpnRjNjZUNHQmdKUXpFTXA5bXNRQ3o0NlFiVTJpaDRJX0drU2dhVGZraUhoamZZS2dr?oc=5",
+          "date": "Sun, 20 Dec 2026 22:11:00 GMT"
+        },
         {
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Sun, 20 Dec 2026 20:19:12 GMT"
+          "date": "Sun, 20 Dec 2026 20:26:07 GMT"
         },
         {
           "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
@@ -136,12 +142,6 @@
           "date": "Sun, 20 Dec 2026 17:18:08 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Sun, 20 Dec 2026 17:16:32 GMT"
-        },
-        {
           "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
           "src": "صوت الأمة",
           "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "00:41",
+      "updated": "01:05",
       "source": "Google News",
       "items": [
         {
@@ -194,8 +194,8 @@
       ]
     },
     "gold": {
-      "asOf": "2026-12-20",
-      "updated": "12:15 ص",
+      "asOf": "2026-12-21",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
