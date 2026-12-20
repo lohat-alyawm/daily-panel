@@ -1,75 +1,51 @@
 {
-  "generatedAt": "2026-12-20T23:43:49+02:00",
+  "generatedAt": "2026-12-21T00:05:06+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-20",
+      "asOf": "2026-12-21",
       "source": "FilGoal",
       "items": [
         {
-          "t": "13:30",
-          "home": "فيورنتينا",
-          "away": "بولونيا",
-          "comp": "الدوري الإيطالي"
+          "t": "16:45",
+          "home": "الرياض",
+          "away": "الهلال",
+          "comp": "الدوري السعودي للمحترفين"
         },
         {
-          "t": "15:00",
-          "home": "رايو فايكانو",
-          "away": "مالاجا",
+          "t": "19:00",
+          "home": "الاتحاد",
+          "away": "الشباب",
+          "comp": "الدوري السعودي للمحترفين"
+        },
+        {
+          "t": "20:45",
+          "home": "ريو أفي",
+          "away": "بنفيكا",
+          "comp": "الدوري البرتغالي"
+        },
+        {
+          "t": "22:00",
+          "home": "أتليتك بلباو",
+          "away": "ريال بيتيس",
           "comp": "الدوري الإسباني"
         },
         {
-          "t": "16:00",
-          "home": "فينيسيا",
-          "away": "مونزا",
-          "comp": "الدوري الإيطالي"
-        },
-        {
-          "t": "16:00",
-          "home": "تورينو",
-          "away": "كالياري",
-          "comp": "الدوري الإيطالي"
-        },
-        {
-          "t": "16:00",
-          "home": "سندرلاند",
-          "away": "كريستال بالاس",
+          "t": "22:00",
+          "home": "تشيلسي",
+          "away": "أستون فيلا",
           "comp": "الدوري الإنجليزي الممتاز"
         },
         {
-          "t": "16:00",
-          "home": "نوتنجهام فورست",
-          "away": "إيفرتون",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "16:00",
-          "home": "برايتون",
-          "away": "إبسويتش تاون",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "16:30",
-          "home": "فرايبورج",
-          "away": "شتوتجارت",
-          "comp": "الدوري الألماني"
-        },
-        {
-          "t": "17:15",
-          "home": "سيلتا فيجو",
-          "away": "أتلتيكو مدريد",
-          "comp": "الدوري الإسباني"
-        },
-        {
-          "t": "17:30",
-          "home": "ناسيونال ماديرا",
-          "away": "موريرينسي",
+          "t": "22:45",
+          "home": "فاماليكاو",
+          "away": "بورتو",
           "comp": "الدوري البرتغالي"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-20",
-      "updated": "23:30",
+      "asOf": "2026-12-21",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -79,19 +55,31 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "21° / 6°"
+          "value": "22° / 7°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "22° / 7° · غايم"
+          "value": "24° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-20",
-      "updated": "23:43",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "«مراجعة كل 3 أشهر وسحب فوري للمخالفين».. متحدث حماية المستهلك يكشف آلية الرقابة على شهادة «صديق المستهلك»",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRHc2OGZzcU8xSlBlYjVlalAxQlF6LXlTOVF2cVJLb1lTakN3ZXZQZGt2cDQxYUhuSlh1VTRfdkgtV0F5Nm11bmRIMUdqc0tmY3gtd1NELXk3REVWMmw0?oc=5",
+          "date": "Sun, 20 Dec 2026 21:52:00 GMT"
+        },
+        {
+          "title": "شهادة «صديق المستهلك» للتجار والمصنعين الملتزمين",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNSnR4UnlHNXJRTVkxYkVaMUloZzl0N0pxNlBYZ1JDYjM1ZW9kSU15SU9DQmtVZUlGNFR0SEVpVEZVdkpvQ1FVUHcyM2NfVkw4RHFDTkJWcHl4VmRrajVrT0FwRnpteGVTaFdmYjR2Zm1VVEFSNWRHc1dpTlRTV3BjRUU0NDdVYmtSZ3g5a1U4QXVZNFI3WWM5aVNoSGFrdFNBd3dqSHp6MC10dTgxWWtSUlNJX2NWcGpZMXdRTlJSNUdKNXNaMWJrQktxYTdWWkxLcGJBQ3ZXaDIzN2lad1JLUXNtUS1iaHZHeHEyWXV2M3pNaXQtU0dfT2pjSTFEMlhPZk94RDc2Y245X1B1S1ZnTEdNMlVpbHFUdnZ5UE9YbzNvTjRILTBnWGJRa01ROGhxUFdMdW1yVE5oM3dmZkJsc2U2eEhsSndlQVpmLTdLV1R5TVREckMyS2RIQ3NWSmRmRV9KcXEwd1RvN1oycjVIT2JvSmQ2UFFnUlplN3luM2xvNGtCSDBTcnBXaVdNelRscHdQTTlpWjNSdVBHb1lDbGZseEpvRHo0NzktTG8yUDREZ1hLZ0lsZnBsWTMxT0oybmhHcDlaZExtMC1SdnhuU2J5WnlKWVBHUnBfdEpuNG5iLXRpbGFONm4wdkdaZzRRYVhfQ19zLVpwbjA?oc=5",
+          "date": "Sun, 20 Dec 2026 21:45:02 GMT"
+        },
         {
           "title": "مصر: قانون حماية المنافسة يمنح الحكومة صلاحية تحديد أسعار المنتجات الأساسية ويتوسع في معاقبة المخالفين",
           "src": "بوابة التكنولوجيا المالية",
@@ -115,24 +103,12 @@
           "src": "العربي الجديد",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVGRNNFZDQUJZNVBxdks3S3JvaVUySlVrRUtLalp1RmZVWjJKWjdyTnd1dDZZLVpNb21XQWk0d3U5YmFKRTJtUEhQT1d5RlBTUGR6bmVYRmNtcWdjUFh0c1QzWlJGRjdkOF9QeG8xdHZQRzJJMFdhZDlUTUh6SnkzNGctVEwtWEUyY2FXU3VKRG5Ja2pLRWNUdWtPQVJxLUhRQW1OanBjS00wbXJJZTZFcXRIRGdraFpYQTRxMXhyTXZ0NWhwQW15YVZIT0hSUlAweTY0TlFxaEU0aFo5cUVKVEJnUDYwdUt5cF96aGg3a1pnMVhFNnEtTm9LTno3UlRUbVBpTXpKQTFKZGxvRHdvM0Rya3V1ZUMtc1dtV3Bhc2VJU3U5SXVqVTZfNzRKYm1xQmRXNkVaNzUwdUwwMGpJbVZVWE8tQW5La3JNMzhMTDl4a1duM2dYNFp0cktyTG5wME1JQzlnbVN0SldMbTFnZE1EUGhzUmhnLVhVTTdUaS1pc01vSkQ5VHZSVkt4V3k4NldlSVBZcl9lZVVqaGFmeVRQclZpRmxhVWNMVV9JNHp6eDA4NmVfRNIBvgNBVV95cUxPZGdzMzdjUFUtSndDMjN1TE1JeXVoNzJFb0E5RXZyR1VDd013OTJKd3ZRQ2tXM25jZ1FVd1o3ZUdJby1kSFB3bVRwbnFWRHNOUm5xcUxZNGMyN1BsYnVGWEJlYWZrR09mbTg3YURMYUl6TXBDX2J5LWxDT3BFb2NZRGxfVGkydmZRMjlTRmpDUDVmUzVTVU9qWm14a2VRdDN0TXFiSlBGYVB4SVNsQ0hRYUUyWk4ydHczSTVEb0xLVVg5dTRrbEVwMXpyMkNHc2M3dEh5RXNjd3FsUFJXb1VGZGpvbnpLVUNkT2xqTXdIQ1pMdjhpYmV1RnJfWXlTbmxsdEhpOTRlM3BlU2FVeERHX3BvQTEtM0R1a08wdmRjVllPMXgxS2JPVFhfRDdMQzM2TE1UNHdoWUhCQmR6d193dUdSajAyWkdjTTdrSTZ0Um9OaGpGb3RLejVLV3plQ3JxT2IxajFxZXhOdjF0QTNyaVB6ZTF1TmZmR2pCc3NfRUtOeXFKa2dHYTNUclhpUGxSQ0FhbkZPMTNlWHcwY2pjbF9HNTcwQmhxMkcxN0d2ajdlWTR5YXlJVkJNdUtRUQ?oc=5",
           "date": "Sun, 20 Dec 2026 20:05:07 GMT"
-        },
-        {
-          "title": "مجلس الشيوخ الأمريكي يرفض مرشح ترامب للجنة التجارة",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcUNFWDBpN0xUNUgwVmM1T1lQQmlXSm5ldjFTN2d2bTBCUHRhZjN2VnBlc2hmN1BvYWpEemNsR2N4UktwTXI2b251dURZY0Fj?oc=5",
-          "date": "Sun, 20 Dec 2026 17:54:16 GMT"
-        },
-        {
-          "title": "استخراج بصمات الأصابع من صور السيلفي.. تحذير من مخاطر محتملة",
-          "src": "صوت المغرب",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNUg5clp3VTZERVVzR05xOVBLcU1qTGstYVpLZFFnSUstdndoRm41VmtaQ0VrY2tWbWNBSlNxU1ZkamNucFpIdnNNdVhDQnBuNWR6dzl1blE0ZkM3QnRtc3lBVW1OMGZVUVNxclMzVGlEdXdmZFcyOHZjZmp6a2doVko4eXp2SlJGT1kwN1dxbXRWNG0wWWdpcDNqTkNoUVYzTVoycjVmVHd3NUdSUW9jeUxIbTFpRVcyN2k1ZlV4OHJYdnRfWTNiS043a1dkb2RGem5YRTYtUHowWURGY2gwUTAtQ2pPMkRrUEpxS2luTDVmT01VbHNULTlNSXZ6WnRPbF9FVTU3RDZOdHQ1dkE?oc=5",
-          "date": "Sun, 20 Dec 2026 17:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-20",
-      "updated": "23:43",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
         {
@@ -140,6 +116,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
           "date": "Sun, 20 Dec 2026 20:19:12 GMT"
+        },
+        {
+          "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
+          "src": "أموال الغد",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaUN2VE5UZXZZdHFfVU1EVXhWMHZLM2JjUEtqdl81VWYyYVdKWVdGYTljSlRBSmkyUmwydUkwNG9KU0N0NFlVZjNmcTZzQjg4MklQOTZwM0pSSHppVDNoWkxfQ1lTazRLbDQ3Tk5HeXZncUNKVFlDc2NEZWp3NUo1Wk4tVEpRTzV1S3lGeTR2bWM4S2g0b051anRpcVNVcXJWOG83RUlEcWQ2RDNDRnRCMGdITm5nYnByWE5JczNuNTdrcXdSWExzRFJhVnp6aEVqZW54LXZEUnNPamxDSHc5QURyNEdTYl9FYlpNRXhsQkp5U1pKdTlyTHlLc0FQc1MxNjJRRkhvM182eUNsem55cG1uN0NDQy1kSmt4emJnTkNpdDd3aG1UVmdTc20wTTROS1hndHhhSVdkNXN6T0RNTS1NSzJkYVFTMEtLbFEtOHhFMFk?oc=5",
+          "date": "Sun, 20 Dec 2026 18:11:15 GMT"
         },
         {
           "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
@@ -160,12 +142,6 @@
           "date": "Sun, 20 Dec 2026 17:16:32 GMT"
         },
         {
-          "title": "«تقييمات البكالوريا» تُربك الطلاب المصريين قبل أيام من بدء الدراسة",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPVkY3RlRfNVV1UklaY053X1BTNFk3TFY4Q3NLVlgxT0VfcnNLcWZka3FmM082bDVLQjQzYzF4cnBqTGZveGZ3cWY1MGNEX29DVnp5WHhkM3ZLUjVsV0dxTjJyb1YyQllvZUE5X3JnQ3gzb2lEMktWc2pzcXFCOHVSWHA0dXY1OEFnMDJPZWk0VGhsQlJKUUx5ZktIOVhOQkhsd05FRE1vdmhmcEhJeExiRmRuNTRGVEdoOFlXVDFNeWZxb2ZFckdOYUowWklvbE9ZUURmUlhOdzVGVTZqX21mV0xseXpyZkVjUWItRUZydHhuTmtDejJjRWt5VGRTdmRrZ0RCSXlRajc2SGZWVkR3TkdtN0g0Zk13TXp0Q243UzF5R2s4dHZ5dUJlN2RSdV9PQUc3aTJXcmNLSy0wdVJXbGljWWJFc1BxaDRRalFCQVducFR5QWFQREhUX25CNjlFXzhGWnBmb2tlQ21SdnhsQU0ybnZvZ3htVlo1dTMyZWtobWxhdVVWelk1WFdKQ3U1NDlEcGY2U0RVRmNydFZaZ1d1MHpfZGZrQ0FxMTE1QzBfWlNyT3JGWVY5cEJIaUIzZXFOOUk5SmVYNXdEYVFGbzMtVmk1WFd4N3h5VE14bk55SVRabDg2dVpOaUNTb1c1U2dMT2ZIb2JQcU1wVVJ3YkNZdEV2LUlSa1FCV21YS3ZpQVo2a1ZJTGphS0xJSTBhekxRS3RjYm5mZkU3YXpCeDY2YWRfbmhqblN6QlI1b3lIWHQ4empQQ2JQc3pad2kwcFRnejV2YnlBcVRBYktJN0tYX2xSejFhQTZxSTlWeDJFdkdNdHJrZzZhWGU5TUtObVdvOGhiU0hhaDNvU2hfSjV0czRvN05lQVJXZFJGU3ROMUpBR1g1SUlIcjRwU0tleElMbW10VG9ua1Y2Tjc2TkRB?oc=5",
-          "date": "Sun, 20 Dec 2026 16:42:08 GMT"
-        },
-        {
           "title": "موعد اختيار المسار لطلاب شهادة البكالوريا المصرية",
           "src": "صوت الأمة",
           "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQSnRSVFdsZkxrWFh5NWhlaHo3NjhvSV9fa2trQW1hQzFuMm4wcWQ0d2xwQ25KOTZCQzB4eGtGOUpLLWpmUEoyU1hvT05NSDFaWjRJR3BEdWkwTEFsM0RKWUJUUjd0a0dubmRkT2hfRFdKLWZwVmNqVEN3Y3lEVjA2Q3dLRW41SG9Jbl9sd0NiN3BFS3FpVjVQMlpEY3NNcmlnLXRXUkFLcHNxTnFhazM4eG4zSnRZTXAtNU1Yb3dyUUtTOEdyd3ZUMTJYUzUtVHVvczVLRGs4UGo0ckdNbkRmQjBfQkt1eXRQNDZtNTJFbk5BRVBvQnZJNWVQbUFQRU9USG5CMXg1Yko2anN6TWluNi1TNTNPTEV3MnY5Q1ozaVZwbXpjWUtpWnBtSndrZ3B0NkJXVTItUXo1anNsMzlMdHNsbkFZMmRUNUg5V0dMVmNUTmhnWXl0VFl5UnlWX2tTOU5RRDVBRUcybzRocW52c0ktTEI3dEo4QWI0UHRsVm9odHVLT0hkanJZUVljSHpWRWtjQ1NQellsenp1RFJXa184QmdUYW9MZG1xbkQ0RGg?oc=5",
@@ -176,9 +152,15 @@
     },
     "mn": {
       "asOf": "2026-12-20",
-      "updated": "23:43",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "بسبب خلافات الجيرة.. ضبط طرفي مشاجرة بالسلاح الأبيض في المنوفية",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzhKdFRPREZHZ0JsT01URF9Mc2sybWY1c05Dc0FEZEs4UXlvMEljbVNjNW5qbnFVVnRNNnp0RTRUNWo2dWN0R0dHajE2Rm5wWWo0VW41UF9GbmJLNmhEUmVyZUNGWnVQbDdfbjd2cGJobE9xcU4wb01fWVY1SnJ0ajFLZWlIWXB1RXpSUFVfbWVZM0ZiNUhHa3hwbGZhWjRNRGtGUG00Yw?oc=5",
+          "date": "Sun, 20 Dec 2026 21:56:15 GMT"
+        },
         {
           "title": "مشروع تطوير عواصم المحافظات.. نموذج متكامل للارتقاء بجودة الحياة شاهد هذا الفيديو من داخل مشروع «رؤية.. دارة» السكني…",
           "src": "Facebook",
@@ -208,18 +190,12 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
           "date": "Sun, 20 Dec 2026 19:02:47 GMT"
-        },
-        {
-          "title": "رئيس الوزراء وزير التعليم العالي يشاركون باليوبيل الذهبي لمحافظة المنوفية",
-          "src": "أخبار الناس اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43MXdSQU9QVFZMS3Y2M19UcjlIa3BYSmxHYmlUSGFIdzJSS0FMNENoUUZzemJEYUtUNlRwbEhHcmgtbkJXV1ZPX1FlaXI3T1pLZ0U5ZG16NlZGaG9YWlE?oc=5",
-          "date": "Sun, 20 Dec 2026 18:56:06 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-20",
-      "updated": "11:15 م",
+      "updated": "11:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
