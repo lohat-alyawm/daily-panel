@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:03:11+02:00",
+  "generatedAt": "2026-12-22T00:36:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "00:03",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "00:03",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -151,10 +151,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-21",
-      "updated": "00:03",
+      "asOf": "2026-12-22",
+      "updated": "00:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شاب في تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5md0FxbE1RX25CblNzS2k0dHlNWVliSTRkdkFYaW9jRGFMeVF3RmxNakVXMURqT3h0bndseUpvbmtrVGhEdF9Wam44WW13czg1RUVtY3VtUXFmQThR?oc=5",
+          "date": "Mon, 21 Dec 2026 22:19:53 GMT"
+        },
         {
           "title": "جراحة دقيقة تنقذ ذراع شاب من البتر في المنوفية بعد قطع الشريان العضدي",
           "src": "الوطن",
@@ -184,18 +190,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWmM5blJPZUo2U2tHYmE5akU4bVJsN0RkZ2FmQkw2OEY3Y0g5eWVKQTJsSFV6bTA0ekZnUjVVeXh1d0VlRkVoWk5NMS1zdldISHVhcHREbU1pWUxidm1RVmw5QUx1YVdvYW1fbTYybHZvclcwZ1p2QXA1Z3g0ZjBDaGMwa0h5bnJOM0FVcjZKN2J4X2RGcUMwb3BxYzRVSzROV2liSzRhYWdycHlvREc0c1pqSTg2Z2xsM2xOd3JRc2d2ZEZyYU5qN0t5VHdxYmRlRVNqd05UbG5pSGpPZGxJVmFjOWRGTVFlcHlndEtxZFVaOG9MSGtrcFJHTC0wUVhDTGk4V2Iwa1d5aExPTWxKMFdhVUZTS3IxdXNOZmZKdk5PTVIxVFp5eFFZNHlOeXhuOXd1U29pa0h0X3dwRTVtcWNHbjE5eGJLRmYxYllMOTZ6QzdFODRVUVd5TU83MWlwVzBDb3VibE05ZWhYbUdubmhUWEJqek0?oc=5",
           "date": "Mon, 21 Dec 2026 20:02:54 GMT"
-        },
-        {
-          "title": "كانت راجعه من فرح.. مصرع سيدة إصطدم بها ميكروباص في المنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGk2VGp6YzRjQVk2NlA3TEtVSGc1bDBHN1czemhPZVNIUnNDTkFDcm92OWJSeGZ6V3FqdkhjWHd5ZVViZmFNUnhqdjNvdkM0dVY0TU5zb0JsUjA2YkwzSm5pSUZSSERwRktQVmlMZGJfZk43SFNJV05nLWRITjFMR0t5dVozSE1uTjNzUXVsdUo5SXQ0Y29sMkJpbUVFeW5Sa1hRZzlpd01HblhBdktDU0hZLXBpN0xNTUlsTE1aV3BQSEdSWGozQS01ZFRtWUd5dEtnZ3pOc04yT1U4SHc5RVZqckdzbmVObC1WVWV5Y0lwM1dPWXhSSGFsbHNnSGllRWMxUjQxNHMtSHFlMm80STRtaHk0ckZROGlpOHAwak1ZQUNqWEVXWkpCWVpoc1U2Wl9iVmdOMnlUUllXOGVIX3FJVXBMWUlHVTFkM05EenQzYVJ2MndXNVpvd0RnN1lsNDdYY2dRSDhncGUwY0dmd2xxWmhXaG5nWlVyTHBYem8wQlI2Q3VxcFdDV2Z4dVp5YnVpTGI5bGgwNGFzSU04NnFjN3FkcWg1UGYwQkpCXzVaME1wNlQzTjQ3RzRtQjZqcmd5Mi01c1FIWjMxeEpvM2xNOWFCTG5IbWZydG9jbzRNNFNkZTJjQndzbw?oc=5",
-          "date": "Mon, 21 Dec 2026 19:25:56 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "11:30 م",
+      "updated": "12:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
