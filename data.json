@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:02:07+02:00",
+  "generatedAt": "2026-12-21T05:52:30+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "05:00",
+      "updated": "05:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "7° · صافي تقريبًا"
+          "value": "7° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "05:02",
+      "updated": "05:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "إغلاق منشأة غذائية بريف دمشق بعد التلاعب بتواريخ الصلاحية",
+          "src": "سوريا كما نحلم",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6dENFV1JUYVpTSTBjNjBETHRjblVsTENkNlhzMVdIVElTd1VFdURKSDVabzYzSVluT1Aza0lyb3BQN2gwQU1uVFJ3?oc=5",
+          "date": "Mon, 21 Dec 2026 00:03:44 GMT"
+        },
         {
           "title": "جهاز حماية المستهلك يطلق برنامجا لمنح الشركات والتجار شهادة ثقة.. والإعلان عن الملتزمين يناير المقبل",
           "src": "بوابة الشروق",
@@ -97,18 +103,12 @@
           "src": "العربي الجديد",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVGRNNFZDQUJZNVBxdks3S3JvaVUySlVrRUtLalp1RmZVWjJKWjdyTnd1dDZZLVpNb21XQWk0d3U5YmFKRTJtUEhQT1d5RlBTUGR6bmVYRmNtcWdjUFh0c1QzWlJGRjdkOF9QeG8xdHZQRzJJMFdhZDlUTUh6SnkzNGctVEwtWEUyY2FXU3VKRG5Ja2pLRWNUdWtPQVJxLUhRQW1OanBjS00wbXJJZTZFcXRIRGdraFpYQTRxMXhyTXZ0NWhwQW15YVZIT0hSUlAweTY0TlFxaEU0aFo5cUVKVEJnUDYwdUt5cF96aGg3a1pnMVhFNnEtTm9LTno3UlRUbVBpTXpKQTFKZGxvRHdvM0Rya3V1ZUMtc1dtV3Bhc2VJU3U5SXVqVTZfNzRKYm1xQmRXNkVaNzUwdUwwMGpJbVZVWE8tQW5La3JNMzhMTDl4a1duM2dYNFp0cktyTG5wME1JQzlnbVN0SldMbTFnZE1EUGhzUmhnLVhVTTdUaS1pc01vSkQ5VHZSVkt4V3k4NldlSVBZcl9lZVVqaGFmeVRQclZpRmxhVWNMVV9JNHp6eDA4NmVfRNIBvgNBVV95cUxPZGdzMzdjUFUtSndDMjN1TE1JeXVoNzJFb0E5RXZyR1VDd013OTJKd3ZRQ2tXM25jZ1FVd1o3ZUdJby1kSFB3bVRwbnFWRHNOUm5xcUxZNGMyN1BsYnVGWEJlYWZrR09mbTg3YURMYUl6TXBDX2J5LWxDT3BFb2NZRGxfVGkydmZRMjlTRmpDUDVmUzVTVU9qWm14a2VRdDN0TXFiSlBGYVB4SVNsQ0hRYUUyWk4ydHczSTVEb0xLVVg5dTRrbEVwMXpyMkNHc2M3dEh5RXNjd3FsUFJXb1VGZGpvbnpLVUNkT2xqTXdIQ1pMdjhpYmV1RnJfWXlTbmxsdEhpOTRlM3BlU2FVeERHX3BvQTEtM0R1a08wdmRjVllPMXgxS2JPVFhfRDdMQzM2TE1UNHdoWUhCQmR6d193dUdSajAyWkdjTTdrSTZ0Um9OaGpGb3RLejVLV3plQ3JxT2IxajFxZXhOdjF0QTNyaVB6ZTF1TmZmR2pCc3NfRUtOeXFKa2dHYTNUclhpUGxSQ0FhbkZPMTNlWHcwY2pjbF9HNTcwQmhxMkcxN0d2ajdlWTR5YXlJVkJNdUtRUQ?oc=5",
           "date": "Sun, 20 Dec 2026 20:05:07 GMT"
-        },
-        {
-          "title": "مجلس الشيوخ الأمريكي يرفض مرشح ترامب للجنة التجارة",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcUNFWDBpN0xUNUgwVmM1T1lQQmlXSm5ldjFTN2d2bTBCUHRhZjN2VnBlc2hmN1BvYWpEemNsR2N4UktwTXI2b251dURZY0Fj?oc=5",
-          "date": "Sun, 20 Dec 2026 17:54:16 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "05:02",
+      "updated": "05:52",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "05:02",
+      "updated": "05:52",
       "source": "Google News",
       "items": [
         {
@@ -165,12 +165,6 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzhKdFRPREZHZ0JsT01URF9Mc2sybWY1c05Dc0FEZEs4UXlvMEljbVNjNW5qbnFVVnRNNnp0RTRUNWo2dWN0R0dHajE2Rm5wWWo0VW41UF9GbmJLNmhEUmVyZUNGWnVQbDdfbjd2cGJobE9xcU4wb01fWVY1SnJ0ajFLZWlIWXB1RXpSUFVfbWVZM0ZiNUhHa3hwbGZhWjRNRGtGUG00Yw?oc=5",
           "date": "Sun, 20 Dec 2026 21:58:05 GMT"
-        },
-        {
-          "title": "رئيس مجلس الوزراء خلال جولته بعدد من المشروعات التعليمية والصحية والعمرانية بالمنوفية تطوير الصناعة وتعميق المكون الم…",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV0U1dWRzNVNMQTdjdG9OTzBhSHo4X0VLRjBIQXUyaWVlNlhfUl9oUnhTWkNSTjVRWEFBNDVSYUlGVWNDdjU1X25IZEliS1k1QV81RG00TkUtNmxSSGFKanAxOWdCcVRhVE5aMDctRVNfajd5QVZzOVpOY3Vrb0FmUWJtM2FCRW9fMTlkOEdWTzBfcUN1Q3Q4YmY2WWZfdmRLU3JqaWtWcVhrTHR1N1dsMVc5MHpFbV9PQWtnQUZwLW4xUVlhWE9FSFB2NXBRTzc4QWRodVFWNDFxTDRUVWo4azZyZDh1cmVXT29BeDFrMWVyMFFlQ2EtajVOZkVPcm9OUVI5RUtkRGpkV1FrdDVzSzViUXFXQ25fOXFDZFRBWFBQVEJyTll2eEYxaVhjTkdjQWlYZUN0algtSFBHTjNHTFZlVVA2ZjZsRnRraTFDZWUxQU0yUHdqeEh2Mm5vRnE5NXRMZFpCdGJZVW5OdmVxbWsxZ2FDSkg0U1FSQjI3amhyelpDdndHVENKSnpYM3lwbW5TMFVmUENab0F3aGJkRlhyX3VodUpQZEVCY1VLRUhmRkZWQ2xVX3c2dTVhZzctMEVvbERicU9jcTRsT1BNMVNxS3FkRDRrazZUZXNrSEo?oc=5",
-          "date": "Sun, 20 Dec 2026 21:46:04 GMT"
         },
         {
           "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
@@ -189,12 +183,18 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nekt4NmgtTWxMZlQ2ZE9RdXNMMnRPOW1Pc3NiWktUMjc0UzExNDQ3bHpEY1pZa29VZEUwbE9MWERuT2ZrMFpB?oc=5",
           "date": "Sun, 20 Dec 2026 19:31:00 GMT"
+        },
+        {
+          "title": "رئاسة مجلس الوزراء المصري. Carvine · Born To Lead. جامعة المنوفية الأهلية.. نموذج متطور للتعليم الجامعي وإعداد كوادر…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
+          "date": "Sun, 20 Dec 2026 19:02:47 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "4:45 ص",
+      "updated": "5:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
