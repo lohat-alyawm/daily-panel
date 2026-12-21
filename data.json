@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:03:08+02:00",
+  "generatedAt": "2026-12-21T19:38:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "19:03",
+      "updated": "19:38",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "19:03",
+      "updated": "19:38",
       "source": "Google News",
       "items": [
         {
@@ -116,6 +116,12 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbVhhMkIzcHdqaHhXYkVYb29hVXhUYTN2cDVBTXdXVlBBVmlkcTVYZHZxb19Fb1c3X2FrX2l3Z1U2Q0hMTG15dmQ4bzF3WW12Sjk2bU45MDl3VEo1OWtFaU1MSzdnaTRqRW9kSDNnMmFmVjlxLUljRzZTb2FkcGE3T0tqckdJdXRqWm9KZ3luRm10My0xQU1RVXQzMFJQel9EdzdLMHZhTjhYU3Y2LVlJZUNONS1adUNodnNhNVlkOUdBVXpmNll5OHltUU9OUEdBaTg5SzVRSV8wdlhHOTd4T01NT1hlMkt3YVp6Y3Z0SGpIUGxOZUJpaEZpM3A5MGtlMWx6amcxel9xa0RQQUR4eXlmR2c1QmVuSlZjV1BZblp0V3VKMHh1ajdrWFVMTmU5T2pkYlZDamt2c1Y0ZEF5bENadG9UbDVWQTdoN0Y1UlpNZGE1ZHMwbERNd0xzX0paOU9PeWtn?oc=5",
           "date": "Mon, 21 Dec 2026 13:40:22 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Mon, 21 Dec 2026 13:23:31 GMT"
         },
         {
           "title": "وزير التعليم يوجه بربط ابتكارات طلاب «WE» بالقطاع الخاص",
@@ -136,24 +142,42 @@
           "date": "Mon, 21 Dec 2026 12:42:31 GMT"
         },
         {
-          "title": "التعليم العالي: إضافة 3 أفرع للجامعات الأجنبية في مصر خلال 2026 وطرح 31 برنامجًا دراسيًا جديدًا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eU5BbEktZFV2NW44cVItU3k1MWJiRzNKa0VpT3JseWVjRVdzaW1DZ3JwUWcwRGUzNW9IdEZIQmc0MmVGZkEtbWphR0JpcDFiZnJOLVY2eFU3YkxpRDY4?oc=5",
-          "date": "Mon, 21 Dec 2026 08:23:00 GMT"
-        },
-        {
-          "title": "التعليم العالي:جامعة الإسكندرية تختتم هاكاثون «مدن مصر» بمشاركة أكثر من 550 باحثًا وطالبًا وخريجًا وتكريم 8 فرق فائزة",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOHo2Wm50YVRhTnBMMTBnTmZEamZ2MnVVUktQOEl6LXJMMzNyTVhKS0VhM1JsNE1XRXJTRjNtLXhoU2VETmdHbzlzSFVfeFY5?oc=5",
-          "date": "Mon, 21 Dec 2026 03:52:57 GMT"
+          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
+          "date": "Mon, 21 Dec 2026 12:41:57 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "19:03",
+      "updated": "19:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "37 ألف متر و9 طوابق.. تفاصيل توسعات معهد الأورام بجامعة المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMGxKNXlMUWVwVF90QWtYbjFkeDFZMFJiZDhtM2NQakpQcnRhMUxCQzB2VFNuSS1xMDFuclRsVFpWeldnQUtuZjA3SnZjcy1oUC10TFYwWExmY21Y?oc=5",
+          "date": "Mon, 21 Dec 2026 17:29:30 GMT"
+        },
+        {
+          "title": "إصابة مسن ونجله بجروح قطعية في مشاجرة بقرية كفر دنشواي بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzVkZNNVVfX0htYlk1X2ZfUEUyV3M1Vlp6UmVVdVhWV2JNX1A0aUhoTElzM2lDd1BqdHkxNjVKbTRKUUVTUS1MY0pWUmhxN2hXbkQ0SzRwM0xSZG9odGhj?oc=5",
+          "date": "Mon, 21 Dec 2026 17:18:00 GMT"
+        },
+        {
+          "title": "مشاجرة بسلاح أبيض بسبب خلافات الجيرة في المنوفية.. النيابة تباشر التحقيق",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xem1mb19oRWhwZFpaTUIxaF9hakEtNTVxQXJ1R285d1E0Z0tRb25ZMzh2RF9DbkFyMHFlZGtRdzdJcm9pdjFfUFRMc0FlMHU1UGxpZXItUmRINDFNanpV?oc=5",
+          "date": "Mon, 21 Dec 2026 17:01:00 GMT"
+        },
+        {
+          "title": "مصرع سيدة دهسًا أسفل عجلات ميكروباص بالمنوفية.. وابنها: كانت راجعة من فرح",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNX1J2dl8wZzdJMnRjTWZCQ2ZmeTBuTjhCQ1FWd01QQ0IxeU14eHNDeTljeDBZbGZDOG1BaFRKb0lCV19XWEVlZHFENGE5Vk1MU3IwcHVZQlhTaGc1NkNVblhsMHE2SmtEbldGWkNkX0dsLVZUWVVqZnRPREV2NG8wZW94a1ZjdDJZWElWYy12bUxyUm1pVkpRalg1bVNuYkpSRDlkZl9Ib1RvSTNlR0xpcFU5VHYtUExnR0lVSS0wX253Umswd3hRVUd4OGNXa3pkd2hwcmtGWmxoc2lleHJ2aUhpdGlqcjhZeTFEalp1S0loNXNIR0hZcDRCck5MREhQWkdpcmNSc19qTEI3X1FGVU05WDBrLXpTcEhTeDdNMXRNdUUzV0xkU1N1OFoyQ0RSU05kY3hqM2daaEdmRXdwTDJ4VWx6S0ZyVEJVd1F3RmxvX19lN2hvOHJLZHg4alB3MzVPa2F6YkRRcmp3MVhhRzlaRzhXVXpUekJ5d0FKeENZa3ZaU3NJdmozWHJRMEtEUkpfbjB6Z0pmTUFkM2pJdDg5SjZmWUFjdnRlWWZOOTlvSTZJblZZTW4tZ3dqSHVoNVJYWDlaY1ZsRFpnOHJoZE43MFR4QmlhVnZsbWlleFFEZWhNVnhhTGxKaUVMcm1VaWFIcjkxM3h0TllSb3A1TXFGUXFSVE9jVVVQVkkydUNYWjJkclVrcW5qbTdlTkh2N0FQLUF6bU1oWXZsR1oyazRXbkVoZXdPVV9WNFBHS0ZtTVZJWU80RWVkZ08xby1aT0F5UDhaU0TSAd4EQVVfeXFMUG5jZGNkY0lYR1VqTGNhVWozeWpXUGx3Z2NBSDZEYVhVdjFFOWpiRmp2QjJXa2NYQ0xaMnc5cVFyWGNQVlVzUmdyWkVCRW1vdUxURmt4VXQ2dGdydndXM2ttT21hTFFHQzFpbmItTUhybWZJWHlZbm1aUDRrc3laaUUzc05OQmM0cWpBeGZ2UGRUanNDYlhRbmo1Zktha2daWGVpUUZSN0ZvcXl3NHdod1Jkc3NPMHNfdlFzQTVTRW5TcVg3cW5Ec3d6MmN3V2FoaGFzWWp2bUNKV19mcVluMkdzTlNVMXdkeU8zMkp6M1g5QTlIcVZRaEdhWVRWQWVNUW9Ma3NRLVRJYklJUHVWcWZtQUVkLU1Rb1B5NzhIbmdPbVVRckxTZGZ1QldCN1pBSDRtMVp3N2U1RkxtdkRUakJzX2NYTVU5YVhRcC05WVM4OGlPd2tFZHBMT0lrVFhSeWNrUUFOZE5JVTBwS0JHNThmNE5EZXJWUDZ0NDlNN3psZmhHV0dfS2NUMUVZdVFobnlTQzdmWGowWW9XZnBUanRSUkZ3NTRLSjlQdHJ6TXJWYjhVQ08xN3BaQTZ3aGR5N3FROE0wM3l4QlVkVF9UZW51SWtwYldIeXlVMVlseTA1TXc1ZUZWbmJ6M2JrT0ViQ3p3YjZpNXdTaUpJWHhYcVRnV2FQRExDaDhhR3VRY2JVeENydU9XTFF0ZnBYYmZVcUNyTnBadmduWkFqZDBtYnNSVWJwc3p3blVnRV8yZ0IwVjBGQ3JCN2c4QTZtOFFSZmpXRkdtQU1VMHBlb2p3?oc=5",
+          "date": "Mon, 21 Dec 2026 16:33:47 GMT"
+        },
         {
           "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
           "src": "الهيئة الوطنية للإعلام",
@@ -165,36 +189,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
           "date": "Mon, 21 Dec 2026 15:00:01 GMT"
-        },
-        {
-          "title": "تنظيم قافلة طبية للكشف على 110 مواطنا مجانا بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5seXR2bktDT3VnUlFsUmN5TnhyRFFBai1xV2p4RlJidW9Tdzl4SFhtajZ2bVBXWGxFdmVQVjlKYVNHRmtjci11R2RVS2JkNFpQc0hMY0hJaVBBQjB4?oc=5",
-          "date": "Mon, 21 Dec 2026 13:41:47 GMT"
-        },
-        {
-          "title": "برعاية وزير الصحة ومحافظ المنوفية.. حميات شبين الكوم تستضيف المؤتمر القومي الـ33 لأمراض الحميات والكبد",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BQkdWNFYwbzN1bWRqc1cyZDNFbzZQNWtDNzlOM21BZGpBTXJOekxHNzB4SFRqdl9mY2liMWFpWEthbk1ZdWc?oc=5",
-          "date": "Mon, 21 Dec 2026 13:25:08 GMT"
-        },
-        {
-          "title": "بمشاركة حسام موافي.. المنوفية تستضيف المؤتمر القومي الـ33 لأمراض الحميات والجهاز الهضمي والكبد",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOSldyZ2hHaHRpbDI3T281NElfVGhVWWstWmJwdFNXVGJVNERQelVUOHd6b0tVckc2NG5sS05oR2dIaVBtY0hTV09QV0ViTlVKWUE?oc=5",
-          "date": "Mon, 21 Dec 2026 13:21:41 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتابع صيانة الإنارة العامة بمدن الشهداء وبركة السبع وشبين الكوم",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNeXFHZld0SlY1THVTNVFpSHRKQUkzVmktRndGampQenlfN3JfQkhfWnJ1RDlfclR1TmltRFFjOGJsdzBWMjBoc0lnRS1aOWk0NlNlbGN0UjQ2ZTF3dnJGSG9ya2xIeFlXUGxqRVJLbHRZS3B3eUY3MXF6b2ZSWDRZdU9vS2J6Vm52WVdZbkpSWUtsWGZ6RXBjSzBHWFJpR0YzYS1ZVW1Lak15a3I2MW1CZjN2bTcxS2NPV2NkeFltRTNGbnlmY3ZmUzV1ZHNpWnA0cXRfVFhiWkZKaEFNdHNkQ3ZNc3FmVUhiZHNmbEhhOTUwdkM4cEZtX2lYRkthdnZXSjJ1ZmlmT0c1OS1udHNmdGhibjJKM29jVVZzZzJyQnF1Q3FpNHVMZjl6c0VmckJyNWFaLUs3eEhEU2Q2eEJyRVBGck1FOU92MTBBUjB3NkJsNGtXclVld0ltN2h4bFZXOFBsLXFqSmFZRE4xX1c2VDFpekNjODR5Sy1FOXUxek9vdklET3l5NjFOQlYtWGpzVUtBbUVfR2RzSjh3ckttZHhVc2g5QkN3ZTBTRVR6NFBkNVlfRGVKcjkyRjdUOFhidkY5aTNnMnZTUjJxb1JxZ3I2MVUwV0tBVnRIS2plUGxndlc0dzV4enlfMUVJX0NzVkltMWtoRnA3b08tbmJZdFlOU0taYl93ajZWcTB2ZGJGSmxXTS1kUjNsWS1YdDhWVGloSGs3bnpZMkFWcEJyM2U2NEFJWFBtaU5FV2dxUE1ydUZQTHE4Tjh4cFFMZGRRNHRxQmdyRUtNdGtzVjI2VmhfdEw1YTBfVUY2cU0xeGJVeFk2VDhSNkluOWNOY004dlhCWG1CRlp5WXpLYWc?oc=5",
-          "date": "Mon, 21 Dec 2026 13:17:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "6:45 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -204,13 +204,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5735.0,
-          "bid": 5715.0
+          "ask": 5730.0,
+          "bid": 5710.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4916.0,
-          "bid": 4899.0
+          "ask": 4911.0,
+          "bid": 4894.0
         }
       ]
     },
