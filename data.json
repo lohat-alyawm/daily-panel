@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:02:07+02:00",
+  "generatedAt": "2026-12-21T11:54:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "20° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "11:02",
+      "updated": "11:54",
       "source": "Google News",
       "items": [
+        {
+          "title": "شهادة «صديق المستهلك» 2027.. شروط التقديم ومعايير التقييم ومدة الاعتماد",
+          "src": "صدى العرب",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSUdhSktETHJ3eDdWbEtVcUFObmlHT0JlNEZoODRjZFZnVWh3Nkc3cFRTbi0xbHJqRWE2eDFQQVYwS0J3Wl9CbQ?oc=5",
+          "date": "Mon, 21 Dec 2026 09:49:00 GMT"
+        },
         {
           "title": "إغلاق منشأة غذائية بريف دمشق بعد التلاعب بتواريخ الصلاحية",
           "src": "سوريا كما نحلم",
@@ -97,18 +103,12 @@
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOTHlPOV9fOVRtN3JnUlU3LUQwTE1YbENyWHZLSGhNYUlyZEZHSmg1MV8zRWdqREF2M2dWdkhWRC1UNjhMak5ibkdYb2tsNVNyVWduU3haS1JNMGlkT18zTVFJYXZCNlVlQ0tWMVJIbGoydVROSmljSnl5ZjZrTWpScXBNMlpWdC15VzNyZFBreEY0a3AtS2JhcUZmdU03cVk5LUVjdk9EbkpCQXVLZHA3Wkphc1Q4MlhRbGRGQTJrbTcwbk83VTlOZDBzZ0lLVGpFaFJ6VjhkaHJHQTNqWHBubUJKcUJ3T2JhVTRqUDB0bElVanZwRG1fUDVueUdqam1VUFJEb0o5NEoydDRaXzNfWVg5dTNoT1kzR19GSWlyeXhtTjdJVlc4OEJBTkZnOWY2SDVvejNkZjhfdkE0WTZRMmFFQVV1U045RTdWdEVrNjhVY1hpWnVPU0VvSFlSU3pfZXczOUZwSGQ4SllFc1FXb1pnTkhmckZhYm5ZNHdVanBFbHZ5RmptVWZzeTlIaEhIVS1kcDZvWXZnY3dzbThqTlNUZ1cwRGZDamdnVkppaE1CZGRGVG45VDgxS1J3QWM2bVNIenFiSmtOUDloVGpwWEx2UTRfekx4N2pDZEpmejlnc2_SAegDQVVfeXFMUG1CNkdmX2xsVkNsVmh0d0hSU3RiS1Z4eGxBUDJQb1F6d1UyMzhqbzRpVlVfUGJTSERsRkNtSnRpSmN2QlRQLXZhdU85R1VoTnBOTjNtRXZ4bk5mTVd2U25HdXA4d01HRVFTODluSG80ZmNrUXc2QUEzd3VuT2ZJOWtwLWx5SHNKUEJHMjFHcFhYc1BzOXRmTmx2LVhTOFl5Q2NMXzNUVmFvLWhvV1VXZWZodFBzZGVLT2lBdU9JYjN0VnBsQzZISFFCczVyaEJwTHhEdHlmVVplb0NMaGZTUmVJOEE5ZGVsb190TUsxM3pFLVZHTTRDNjJlTE1mcll4MkhUMXZZUDE0SG5maThrRHRWWUxUMXpCNHM3d2Y3QzVLZW1oWHFvZm8yQjZuV1lrSEpwVkdmdTBNSk80eURCa1c1dF9oeERUcDhPTl95dW5vdDBpUTUyQ1lVZjYzRHEyVU1MbldkMVoyZ25fay1RUGM5NkVyOHRwUmJfREtjcWxqLS05bTduVENnVjJfd1JTYXJYRDVtdEhrcVNJbFBfcFJZeDJvYS1ZMFlyM2dnS0JxVm9NRTcwVEpUYkt6ZlZBNklQVDdFXzhsMGNhZlNFcnhtSHplcWFwd1ZMZEU0LWRGT3V3OWVpdWU?oc=5",
           "date": "Sun, 20 Dec 2026 20:20:56 GMT"
-        },
-        {
-          "title": "قضية واحدة في 18 شهراً.. رقيب المستهلك الأميركي بلا أنياب",
-          "src": "العربي الجديد",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVGRNNFZDQUJZNVBxdks3S3JvaVUySlVrRUtLalp1RmZVWjJKWjdyTnd1dDZZLVpNb21XQWk0d3U5YmFKRTJtUEhQT1d5RlBTUGR6bmVYRmNtcWdjUFh0c1QzWlJGRjdkOF9QeG8xdHZQRzJJMFdhZDlUTUh6SnkzNGctVEwtWEUyY2FXU3VKRG5Ja2pLRWNUdWtPQVJxLUhRQW1OanBjS00wbXJJZTZFcXRIRGdraFpYQTRxMXhyTXZ0NWhwQW15YVZIT0hSUlAweTY0TlFxaEU0aFo5cUVKVEJnUDYwdUt5cF96aGg3a1pnMVhFNnEtTm9LTno3UlRUbVBpTXpKQTFKZGxvRHdvM0Rya3V1ZUMtc1dtV3Bhc2VJU3U5SXVqVTZfNzRKYm1xQmRXNkVaNzUwdUwwMGpJbVZVWE8tQW5La3JNMzhMTDl4a1duM2dYNFp0cktyTG5wME1JQzlnbVN0SldMbTFnZE1EUGhzUmhnLVhVTTdUaS1pc01vSkQ5VHZSVkt4V3k4NldlSVBZcl9lZVVqaGFmeVRQclZpRmxhVWNMVV9JNHp6eDA4NmVfRNIBvgNBVV95cUxPZGdzMzdjUFUtSndDMjN1TE1JeXVoNzJFb0E5RXZyR1VDd013OTJKd3ZRQ2tXM25jZ1FVd1o3ZUdJby1kSFB3bVRwbnFWRHNOUm5xcUxZNGMyN1BsYnVGWEJlYWZrR09mbTg3YURMYUl6TXBDX2J5LWxDT3BFb2NZRGxfVGkydmZRMjlTRmpDUDVmUzVTVU9qWm14a2VRdDN0TXFiSlBGYVB4SVNsQ0hRYUUyWk4ydHczSTVEb0xLVVg5dTRrbEVwMXpyMkNHc2M3dEh5RXNjd3FsUFJXb1VGZGpvbnpLVUNkT2xqTXdIQ1pMdjhpYmV1RnJfWXlTbmxsdEhpOTRlM3BlU2FVeERHX3BvQTEtM0R1a08wdmRjVllPMXgxS2JPVFhfRDdMQzM2TE1UNHdoWUhCQmR6d193dUdSajAyWkdjTTdrSTZ0Um9OaGpGb3RLejVLV3plQ3JxT2IxajFxZXhOdjF0QTNyaVB6ZTF1TmZmR2pCc3NfRUtOeXFKa2dHYTNUclhpUGxSQ0FhbkZPMTNlWHcwY2pjbF9HNTcwQmhxMkcxN0d2ajdlWTR5YXlJVkJNdUtRUQ?oc=5",
-          "date": "Sun, 20 Dec 2026 20:05:07 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "11:02",
+      "updated": "11:54",
       "source": "Google News",
       "items": [
         {
@@ -122,12 +122,6 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOHo2Wm50YVRhTnBMMTBnTmZEamZ2MnVVUktQOEl6LXJMMzNyTVhKS0VhM1JsNE1XRXJTRjNtLXhoU2VETmdHbzlzSFVfeFY5?oc=5",
           "date": "Mon, 21 Dec 2026 03:52:57 GMT"
-        },
-        {
-          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52ODVZZXJFenhRLXlmOWE1aFdtQWx3X3dSS2JzcHEweHprSW1Sbk85Nm00VDdNejlSS09n?oc=5",
-          "date": "Sun, 20 Dec 2026 19:35:36 GMT"
         },
         {
           "title": "هل تصب إطالة مدة «العام الدراسي» في مصلحة التعليم بمصر؟",
@@ -146,14 +140,26 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Sun, 20 Dec 2026 17:46:00 GMT"
+        },
+        {
+          "title": "\"أمهات مصر\" يشيد بقرار \"التعليم\" بشأن رسوم مصروفات المدارس الخاصة والدولية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOc1YzRE1WbXVqLXFpbjVJWGNXMGh6WF84eUp1RnFZYUNWaEg3R0tPelRxWU5BOXlIWVc0bWtfdkNCal9pN0RudE1VeDhXX3YwYUVRc0RpbEJXQUd1a05MWGRzeGJ1ekxCaE9OWjhPUlp0Z0RKLUxDdDAxanZpbU80MmVwa3c0bXVZRUZlV0dvaUJkUjBVQ083MUJreHdna09KQ3VSUmN2VlFELTFXai14Y1Zmd3laLV8yWGhjOVAzZTRYWEx2ZXY0VXcwVjJHY3d1bnlPajN5U0pFVnczVlB4azZqazMtTHZMU3h2c3ZrZjJYVEc2XzBQeHB3MDlkLTdieHR4TFZjRHlYNXFVbmY3TWJYUGlINU1PcHVmMU1WdlhScWtkTEVVakpQQ1RjRHhTaUZRUTdCWThiTUpsSHdFX0g5YmQ3ZHVUVjRCaEl5aEtTZlA1WmJYcEM5c3pxbVlZaVBVbzdJazdjZVUwX1k2eGhsaG1xVGZQWi1PX0dQRWlWTkN3RjR4QS0yQkRsOW1PWHNSNkg0RXllM0F2MjFwQVdMSmg4N05pWU5aZkQ1R3IzUXVSMUNHQ0xJRTg0bjBXdU5lRTRaMERlSldxemdGUmdhSUZQV2huWV9yWkNQeC04c2JEUGhYZXpDYl95eVhLQk5DZDVTX3RuNXA5S0oza3ZnT1Y0S05EcURTbEw5eUFLVnR2UDNpR1c3cnVNTlhlRjFwenJzS0hkTTNiMi1YV09SNWk1ek1aMDVpRQ?oc=5",
+          "date": "Sun, 20 Dec 2026 17:18:08 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "11:02",
+      "updated": "11:54",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 21-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNN2pURjJPVzRoMXNFMXU1bmVJWlFlLTVycG1PdktDUWtRbjRIalU0MlRBS0I2TzlYSE1kVmE1cUdKbnptME9GcElfSTlrRkE5SXgzN2xNZTBDYm5YOXlOV2JvblBjUHF3Q0hLOUdMcmNtUXkyQjIzZXpiQlA5ZU5PUDQxdFJ5YjEwQ3pQVVNyNGtFNUxDWWVNbjVDMVNpWk44WUR0bGx3NEpUTTdZWWNDRWYtb1lOVGw2ekhYOF8waGstd2J6YTNkYjlueVoxeGNXd0J4WTd0N3Nxc0Z1MkJXYWI4VlAxWV9reFMzRXNwM0IxSm00cF9WUmhhMjc3ZjR1XzFta2ZyanVwN2dEY2VKVXlOeXVCRXJQYnFSN0NxZmdyNzQ5SmEtZmpKZ1BYcDZuTTdMeDkyQ3BqQ1RzTG9zRG9zU3V3Z1ZOcEMxUnUyVXJSeFZkX0NJNi1hMGtQNW1sWVdEbl8tLXNRYlFoLURkeWFxV2M0WnEtbFB6QUp0Q3FXdG8xMnlVMGFjQjFDRktLUzJwRk5yTkdLVWd3bEZ2VS1NNklpVHVPa2xuUVV2SVZuX0owTzgxSnVtRDZJY0pWaDRxOHBKSVEybzQ4WUZHX2lB0gHMA0FVX3lxTE1xeDNZaVliN01fZUh0bU82WnZobXloUmh0eWk1QXBYWENyRGM1NnFsSXpUNDFzS0NsTW5pLVBkSjFWcnV4dEFmbWloM3ZLYTZaNmlvWTFDS1gtcG1OTWJLejZFTl9CZThmYmJVSjlpTERSSWE5TVlwQnYxM0c0c0xtU0Q5VWlobXVwblZZWV9fYjR6cmFoR2l6SjFOZkJKRl93dWFLMm9Jb28xRV95cndlRkxuN1BPZWFoTUdoZ1NKMGNRNEhSLWdkUU1UUE9COEpVLTZPNnE3ZURJek9EdjFsM0tHSTdYdkphcFFtNGxTOHA0dkphTFBUb0ctZms0RHlNNkNRanotMm4tSy1DT2U0QmltM3k5UTdtOTZ4c3dzazFFTDlZcGw3Mkg0aGFzVGpyRXluLXVEZzlNS3FsZzZGM2JsbXZuRXJySnJSYWVMQ09LU19jODVoeFdXeGY5R2JSQUZFbUF1c2ptdWZpVV9GVzdlNG53WnhmaFVwZ2JDbjdMbVZ3TElVOWQtZ1RzTHZjSGo2a3hwVTU3RGVBSjlHRFVOZUctcmllU2VjQnlTeVFkYWdUcm5QTE13ZlhidXhwSzI5dklwbnRBdnc?oc=5",
+          "date": "Mon, 21 Dec 2026 09:03:00 GMT"
+        },
         {
           "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب خلافات الجيرة في المنوفية",
           "src": "المصري اليوم",
@@ -173,28 +179,22 @@
           "date": "Sun, 20 Dec 2026 21:58:05 GMT"
         },
         {
+          "title": "رئيس مجلس الوزراء خلال جولته بعدد من المشروعات التعليمية والصحية والعمرانية بالمنوفية تطوير الصناعة وتعميق المكون الم…",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV0U1dWRzNVNMQTdjdG9OTzBhSHo4X0VLRjBIQXUyaWVlNlhfUl9oUnhTWkNSTjVRWEFBNDVSYUlGVWNDdjU1X25IZEliS1k1QV81RG00TkUtNmxSSGFKanAxOWdCcVRhVE5aMDctRVNfajd5QVZzOVpOY3Vrb0FmUWJtM2FCRW9fMTlkOEdWTzBfcUN1Q3Q4YmY2WWZfdmRLU3JqaWtWcVhrTHR1N1dsMVc5MHpFbV9PQWtnQUZwLW4xUVlhWE9FSFB2NXBRTzc4QWRodVFWNDFxTDRUVWo4azZyZDh1cmVXT29BeDFrMWVyMFFlQ2EtajVOZkVPcm9OUVI5RUtkRGpkV1FrdDVzSzViUXFXQ25fOXFDZFRBWFBQVEJyTll2eEYxaVhjTkdjQWlYZUN0algtSFBHTjNHTFZlVVA2ZjZsRnRraTFDZWUxQU0yUHdqeEh2Mm5vRnE5NXRMZFpCdGJZVW5OdmVxbWsxZ2FDSkg0U1FSQjI3amhyelpDdndHVENKSnpYM3lwbW5TMFVmUENab0F3aGJkRlhyX3VodUpQZEVCY1VLRUhmRkZWQ2xVX3c2dTVhZzctMEVvbERicU9jcTRsT1BNMVNxS3FkRDRrazZUZXNrSEo?oc=5",
+          "date": "Sun, 20 Dec 2026 21:46:04 GMT"
+        },
+        {
           "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ejBNUElxckNUOGZuOWI0NEF6LW1nNGo0QVVoX0trRlVySENqOE9MLVlkYkQ2TDllTUF5aDVtbS1rNEdoa2lKN3JSTWoyVkVZZjhaQ2xn?oc=5",
           "date": "Sun, 20 Dec 2026 20:05:00 GMT"
-        },
-        {
-          "title": "الداخلية تعلن ضبط طرفي مشاجرة بسبب الجيرة في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRzUyN0g5dG9xZTJaUUxVYW1ZQWgzNVNRc3pHc1BpV0hxclIyTEpjbjlFMkttM3BLLXU2SjlzMkItNzdHNlJGQ2VXSjZkM2pldjhIR01jOF9Vd25MMjIwb0pJWHlvOFFNN2N3NmM4MFVrb2ZROFdIMWVjQXdRYTMxM3U3UTBOR1drSXVBczVPdm9iTWxfQ1JNcUJfQ1R6eDZHcng1Zk80ZlZBRE1oOGZHNWtOczZUakRJUGZsSnNmWWRvS08zdnF2bTNLaGxUWVRjZ1I5NWtWa1JybEE2SHpFT1dPemwza3FvbE5SVkVpazJIRkNQVkhiMWdPWDZaRVgzTWJjd25sRnV3SzBJbmFIYTZWcWVOcWtMaXdFSW1HRzMzTllUTXpqZ3JnTHRLeUY0ZE5BY3BmdkJWUFBEWjcySl82VlVrYUtkeHdld3JzN3J5Sk90SWloRl9nel9zaVRHRnJRWlA2U29COWF3dGhvR0FxUkxjRG1wcnNzSGFjR3AwS1YyN2FRNGpOSEh0aWlaMHlQNzM3cnRoam54SVNjVkVWVHR1cjJ3cjBJZUt1QUc0ejFvVmx3ZjJPaldra1RKN09iVDk2QnpZQkNKU1HSAcgDQVVfeXFMTmFZdU5FdjFWUVBGU1NNeEpCVnI1LXBBbktJdDUyYWlBRXQxajdLNURGQUU0LXE5Q0xtdHlOWTluQjdUQUN3eDVsZnpEbFBlRjE0MnJoNkl3TS05VmZWSWFkLV96eVRGWU1IWFM4Z3NWUGQ1WC12MUE2ZzJkY0F2SGpFT1Vzd1YxRFE3UmRyQXVvd0s4QXlFbjFvZ2c2Y3Q2SXZqemMzVlFjVFFuazFrSFFaWkcwM19TdHI5THpIOGlVU3RWRWVjbXk5UjNxMm1MWVBDYVM4TVJvUXRZd2VIamw5Z0dEcW5yRnlBNXdBQWlSbVh6Z2FCd1BWZ0ozRFk0cy1IUnBLQVBDazhEQlVHVTVLTjIwWDh1blpqODlYNVdielo3aVBPcDVReE9uV0pjT3U4dy1mc3hfLVg3Y21GWmZZeXJPZHdWSnl5aFhUUnMxakhTOHNXcHY4ZUJrNEp3YWtKa3AwS2FjQnlYVkRydDJ6LWZ1OWRoclVORGlVaW51QmNfVk5KWVJfeXV4clQyYjR6NVh1YmcxU2VVSV90T0M5cjNUY3RJekY1b0NKVEZucEJESXRsdEhHSU1DaVItUHkwMGFxdUph?oc=5",
-          "date": "Sun, 20 Dec 2026 19:37:00 GMT"
-        },
-        {
-          "title": "رئاسة مجلس الوزراء المصري. Carvine · Born To Lead. جامعة المنوفية الأهلية.. نموذج متطور للتعليم الجامعي وإعداد كوادر…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPQ1pDcUpKTjBqQ2N2Vm44V2x2Z01qaXpNMHhucTJkNmRKLWl6bzZVUkVxUUNSdEoxOUpGWEtrT2gwc0c1dHY0aGhCaDZEMnNiOVVNVTJaR0JuVW91T2ZRQ1d0REU2TzZKM0dvanVCaVZtOXVENTJmLUlYMzBTTDlFc0xjM2dodm96TnQwYzVpd0R1SUlaRUZHakJGRTJ5dGhUR1BJLUxPeExlMUd5NGVaMXZMZnJWUTM1c3h2N25ocDFmd1lsc1hmaXI3VjBpMDNyV01GU293RktVa3JSRWw0NnF0YjlCbmtHMU4yQXA5eDJCYmZ1QkdQd0FnY1BpYVNtRTRNcFM0QXFsLTJVXzZzcS1TcFpVRERua1p4UXJ6WWQyS2F2emp3YTQ3QjhFaFg2T2poUWhzWWRLeHoydThWeGUyemllMGp5c2tWNlJpdnBsbUFPMjFIZDNzY184UG9KdzBJdnBaclc5TVB3VXRFaXU2OVN0RWtMV2psOC1Rd2VhTWpwdXB2MWtYRnVDNHNxUVdoRXB4QWFHX0FNSTItZ0Etc3lrbFgwdGlmZjk4aGVlM1A4R2xZNFVFejJWeDR0RVlFdGFQUkxqRFUzZ0dIMXBoVEZ4UWFZVm1XTldqZVd5M0FIWjNuTFdHbW5WTXNFWU8waUlmb05HZHRoQjdwSmYxTUFnYV80enhURFdkWWJYRFVucnF5MGduRFA5M2lJMjJyZU45X3ktdEg4MHVFT2NYcW81aXAyTThMTXd3Q0hqVGtKTGlrMmIzUGRKalhmQy02dlB0dEs4YkRaQmNFM1JOaFJoZ25QMnNsNHBqdmxlejZZc0U2QkhRQzR3R2JGQjgteEdmVUYyMW9vX1R5bEdzSjA0aThUcEFEOEVpejdGdXNRLW1rNWdIaw?oc=5",
-          "date": "Sun, 20 Dec 2026 19:02:47 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "10:45 ص",
+      "updated": "11:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
