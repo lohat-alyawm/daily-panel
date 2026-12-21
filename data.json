@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:07:09+02:00",
+  "generatedAt": "2026-12-21T23:37:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "10° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "24° / 7° · غايم"
+          "value": "24° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "23:07",
+      "updated": "23:37",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,21 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "23:07",
+      "updated": "23:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
+          "date": "Mon, 21 Dec 2026 18:18:37 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Mon, 21 Dec 2026 18:00:42 GMT"
+        },
         {
           "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
           "src": "وطنى",
@@ -124,34 +136,23 @@
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
         },
         {
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Mon, 21 Dec 2026 14:28:58 GMT",
+          "tag": "بكالوريا"
+        },
+        {
           "title": "تقرير: فروع الجامعات الأجنبية في مصر ترتفع إلى 12 خلال 2026",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbVhhMkIzcHdqaHhXYkVYb29hVXhUYTN2cDVBTXdXVlBBVmlkcTVYZHZxb19Fb1c3X2FrX2l3Z1U2Q0hMTG15dmQ4bzF3WW12Sjk2bU45MDl3VEo1OWtFaU1MSzdnaTRqRW9kSDNnMmFmVjlxLUljRzZTb2FkcGE3T0tqckdJdXRqWm9KZ3luRm10My0xQU1RVXQzMFJQel9EdzdLMHZhTjhYU3Y2LVlJZUNONS1adUNodnNhNVlkOUdBVXpmNll5OHltUU9OUEdBaTg5SzVRSV8wdlhHOTd4T01NT1hlMkt3YVp6Y3Z0SGpIUGxOZUJpaEZpM3A5MGtlMWx6amcxel9xa0RQQUR4eXlmR2c1QmVuSlZjV1BZblp0V3VKMHh1ajdrWFVMTmU5T2pkYlZDamt2c1Y0ZEF5bENadG9UbDVWQTdoN0Y1UlpNZGE1ZHMwbERNd0xzX0paOU9PeWtn?oc=5",
           "date": "Mon, 21 Dec 2026 13:40:22 GMT"
-        },
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Mon, 21 Dec 2026 13:23:31 GMT"
-        },
-        {
-          "title": "وزير التعليم يوجه بربط ابتكارات طلاب «WE» بالقطاع الخاص",
-          "src": "موقع مصر الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSGtRc3Vra25xNUxSOXZsXzVweGJReFRFRVRoZTN4MUVWeWxWc1A4V3VrMEN2YUhHOENvWlR1cUN2SDl6UFdmdTd3cHlhbmRFNld5ZEc1VXBIOHFIZnBpZTRRTU1iRU9aOWJhRks5aW9HQ3BiZkQxTjlDU0VOTUUtN09vRVU1SHpoRG1OcXN0aGExVUN5NDhqVGZaSGFlUkk2enNORE5Pbm5vNzlJWXFETk44dmg0dDRhc0tzaWVFdWl3c3l0VGlNUVo1N0dKTG9qZGdzZEt6cGhCQUZRVjlvSG9tU0VMaThXODJKczlwcFFUTkY4dThjc2o1dDN2dVNvZVNhajM1QmhrVlpUUWlzRkVHUjlFMFZxUUNLVm1QYVBVcHc1YTdfZDdhVGtJaWtLWEF5ZEZJWkhTQ2My?oc=5",
-          "date": "Mon, 21 Dec 2026 13:11:54 GMT"
-        },
-        {
-          "title": "التعليم العالي: ارتفاع أفرع الجامعات الأجنبية في مصر إلى 12 فرعًا تضم 155 برنامجًا",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMWN3aXVHUnFteEl4LTJJb3R6eVVhOVA5RG05Q1hueF83TDFodEVYYW9tS0hYWmxtbFphVWt3TjIxeFpxUXoyX2FfNVM?oc=5",
-          "date": "Mon, 21 Dec 2026 13:03:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "23:07",
+      "updated": "23:37",
       "source": "Google News",
       "items": [
         {
@@ -194,7 +195,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "11:00 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -209,8 +210,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4903.0,
-          "bid": 4886.0
+          "ask": 4899.0,
+          "bid": 4882.0
         }
       ]
     },
