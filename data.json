@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:45:02+02:00",
+  "generatedAt": "2026-12-21T18:07:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "17:45",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -136,22 +136,22 @@
           "date": "Mon, 21 Dec 2026 12:42:31 GMT"
         },
         {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Mon, 21 Dec 2026 12:41:57 GMT"
-        },
-        {
           "title": "التعليم العالي: إضافة 3 أفرع للجامعات الأجنبية في مصر خلال 2026 وطرح 31 برنامجًا دراسيًا جديدًا",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eU5BbEktZFV2NW44cVItU3k1MWJiRzNKa0VpT3JseWVjRVdzaW1DZ3JwUWcwRGUzNW9IdEZIQmc0MmVGZkEtbWphR0JpcDFiZnJOLVY2eFU3YkxpRDY4?oc=5",
           "date": "Mon, 21 Dec 2026 08:23:00 GMT"
+        },
+        {
+          "title": "التعليم العالي:جامعة الإسكندرية تختتم هاكاثون «مدن مصر» بمشاركة أكثر من 550 باحثًا وطالبًا وخريجًا وتكريم 8 فرق فائزة",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOHo2Wm50YVRhTnBMMTBnTmZEamZ2MnVVUktQOEl6LXJMMzNyTVhKS0VhM1JsNE1XRXJTRjNtLXhoU2VETmdHbzlzSFVfeFY5?oc=5",
+          "date": "Mon, 21 Dec 2026 03:52:57 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -194,23 +194,23 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "5:30 م",
+      "updated": "5:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6549.0,
-          "bid": 6526.0
+          "ask": 6543.0,
+          "bid": 6520.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5735.0,
-          "bid": 5715.0
+          "ask": 5725.0,
+          "bid": 5705.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4916.0,
-          "bid": 4899.0
+          "ask": 4907.0,
+          "bid": 4890.0
         }
       ]
     },
