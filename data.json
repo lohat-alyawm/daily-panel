@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:18:34+02:00",
+  "generatedAt": "2026-12-21T10:05:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "09:15",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "16° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "09:18",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
         {
@@ -107,10 +107,16 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-20",
-      "updated": "09:18",
+      "asOf": "2026-12-21",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي:جامعة الإسكندرية تختتم هاكاثون «مدن مصر» بمشاركة أكثر من 550 باحثًا وطالبًا وخريجًا وتكريم 8 فرق فائزة",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOHo2Wm50YVRhTnBMMTBnTmZEamZ2MnVVUktQOEl6LXJMMzNyTVhKS0VhM1JsNE1XRXJTRjNtLXhoU2VETmdHbzlzSFVfeFY5?oc=5",
+          "date": "Mon, 21 Dec 2026 03:52:57 GMT"
+        },
         {
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
           "src": "Howl.link",
@@ -140,18 +146,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOc1YzRE1WbXVqLXFpbjVJWGNXMGh6WF84eUp1RnFZYUNWaEg3R0tPelRxWU5BOXlIWVc0bWtfdkNCal9pN0RudE1VeDhXX3YwYUVRc0RpbEJXQUd1a05MWGRzeGJ1ekxCaE9OWjhPUlp0Z0RKLUxDdDAxanZpbU80MmVwa3c0bXVZRUZlV0dvaUJkUjBVQ083MUJreHdna09KQ3VSUmN2VlFELTFXai14Y1Zmd3laLV8yWGhjOVAzZTRYWEx2ZXY0VXcwVjJHY3d1bnlPajN5U0pFVnczVlB4azZqazMtTHZMU3h2c3ZrZjJYVEc2XzBQeHB3MDlkLTdieHR4TFZjRHlYNXFVbmY3TWJYUGlINU1PcHVmMU1WdlhScWtkTEVVakpQQ1RjRHhTaUZRUTdCWThiTUpsSHdFX0g5YmQ3ZHVUVjRCaEl5aEtTZlA1WmJYcEM5c3pxbVlZaVBVbzdJazdjZVUwX1k2eGhsaG1xVGZQWi1PX0dQRWlWTkN3RjR4QS0yQkRsOW1PWHNSNkg0RXllM0F2MjFwQVdMSmg4N05pWU5aZkQ1R3IzUXVSMUNHQ0xJRTg0bjBXdU5lRTRaMERlSldxemdGUmdhSUZQV2huWV9yWkNQeC04c2JEUGhYZXpDYl95eVhLQk5DZDVTX3RuNXA5S0oza3ZnT1Y0S05EcURTbEw5eUFLVnR2UDNpR1c3cnVNTlhlRjFwenJzS0hkTTNiMi1YV09SNWk1ek1aMDVpRQ?oc=5",
           "date": "Sun, 20 Dec 2026 17:18:08 GMT"
-        },
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Sun, 20 Dec 2026 17:16:32 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "09:18",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
         {
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "9:00 ص",
+      "updated": "9:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
