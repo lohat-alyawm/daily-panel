@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:36:10+02:00",
+  "generatedAt": "2026-12-21T23:07:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "22:36",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eS1lRVRZQmh4d050RHhpUkFValpSUDhZcmdBMGdQWWltWklEUk9Pc1BsUmNfY3BWZmYyQ2kwZC1yWVlUWjBDNk5iTGFMMi04NGc?oc=5",
+          "date": "Mon, 21 Dec 2026 20:59:05 GMT"
+        },
         {
           "title": "«صديق المستهلك».. كيف يحصل التجار والشركات والمنصات الرقمية على شهادة التميز؟",
           "src": "صدى البلد",
@@ -97,18 +103,12 @@
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52dTdZcDA2c1BMMEtyTk5Jc1lLUnNnc1hMTl9mb1JYeDFhTzk5NkpFQ2ZPc1VlN0luVWpDa1prdmJIanJ2VHZ0ZVhJR0tIaXBNMXd3ZQ?oc=5",
           "date": "Mon, 21 Dec 2026 11:56:00 GMT"
-        },
-        {
-          "title": "ضبط 2 طن مواد غذائية مجهولة المصدر داخل منشآت دون ترخيص بالشرقية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQcm5UVUZkSGx2RGlNeU1Mc3hlc0c4YTBmS1JFRW1HSGNpYU1iYTBoN05fV1B2Q0tPeXBVSmMzZnFaZkc0QWlFQzR5a0lvRUlMVzgzN0l4b0Uxem5wSkpvcUo5LV9Ta0hxaHU5OWpZUEk1aFoxQXJ1N19KZnJ0Wk1ld29SY0JLLTY0Z3FCNHp1M01HOW9WcWgxZHNzUy11TlhzN1lZUEZ4Z3BVZ2UwSzJjM3NvMTVydGRVRFFwUDZJN3JQQkI0RGpqRHh5dFpGdTY1NUN4MldsTTdEeU93cjlIc3Y0WWNVUnVDS01mS2l3bThYVjJENVotdGxTOUF5V3VIUFhvOXU1UURuaUxFNklRd3BIZU10XzhYMjZJaHpQUHVWTWl4RjhYNHpoaGxUdExwbEZwVF8xdDBtalg5dURZV2dMR0JGTGJiVDVYNjRvMExNcTBsN3U2ajl1OFdldTZpbldnRHBubjZVd1FaRnFBQUtCZ2pwaXg5S3BWUXBJbTNjcWJiNUVMbUFPZm1NUndIZ0MzeFl0UlMzUjNHanUtZ9IBmwNBVV95cUxQc0VkN1pzbkdGdk1PZmhyb3IzdlZLQ0Yxam9Pd3MyTVZBWlF4MS0xUl8zWGVuLWZZUEpDVERmdHB5U3FFekc2OURaVm1LaHpGYUlDMkVTd1Z2MEplTXplWTBvZGpueUdiRFNwWTVYT3RWV2RnMDRpN0REeTlDNGNXNW1US2Z4cDJrS0N1OFZFbUlKZGY4am1QbFdOZ2pkazdBTWRpWWgwZEFGVVl1enA1M2RrNEVEZ0kzcnV2SHp2QjVjVDY3YVFCVVlaQW84ZFVSRUNqR1d3QmNndWVaeUViRFRZd0F6RjZFYTNjUThVeXJWQ2FLbzVNaG42ZXFZQW01MTNyMWFBTDl0ZkZGWnRRTWdaTlZCR3hGUnM1bkZKMGNLTTMtTVBOMHdRbkdnS21CeTlwMHpsWmFFV3BDT2RZUGxLS2h1TDJOc2dyX2FPdDBVTzlJMnp6dE9lUEo4WEhNbllKM1VSQ3lFamlXVXdERHhTN3MtdzhfZWZDZEZZd2xHMklrcDEtWWY1SVd0TTZ2RnZfd2dKT2JfNm8?oc=5",
-          "date": "Mon, 21 Dec 2026 11:13:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "22:36",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,21 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "22:36",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "جراحة دقيقة تنقذ ذراع شاب من البتر في المنوفية بعد قطع الشريان العضدي",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51c210d1BvWTYzZ3JuRDlTUkY5cGszREZWTlFiUURsdGhvMC1ZWGJ2clFpc05ycDBjV210bHBLMVFkZkVRd215M0FqM01qaXV5TGkzR2U3dl9jWnVN?oc=5",
+          "date": "Mon, 21 Dec 2026 21:01:15 GMT"
+        },
+        {
+          "title": "مياه المنوفية: متابعة ميدانية لمحطات مياه الشرب والصرف الصحي بمركز أشمون",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWV9Dek80cmZaazR0dXVxbDN6aTF1bGdtVjh4NG9aNjBTQnRpM2s4dUhveHZSV1ZSQTJlZld6M3NGU0x5WWw2Z1dLS0dFTGRLM0FfUHJOOW0tQUp1WVRudzdPOGw4NXdDR0JyV2EyRTlQdmN3eTd4NU41Z0UtTzhFN3NjY1EwN0FjRFpMY2xzUmhWVXNmRjJrWXZpcFBxNy1NbHhuSklrbjFPbklsVjdtWXZDcEQ3WkdISWZLZTdmVFE1dVBud0NfM1Bqak1iRkg4eFIwejNhY0NncTlWcUszRnVjT3dOMmQwM05Wcy1KUFBPYm5Ca3FrcTN1UlBYVHhpUlJtVTFDVjlpYjZUUkVicU5pdTdvSXVDTXJtSU9TNmQ5NDJ4bWUydjI2NUJRYXd6T2lfVzdOZXRkOG9HWGJMajhGU1JGMHBwV1dDNnI5SzJaOVZyWGJPNEZzZF9XOW45T0V2dlEzS2lRR3dqSVUtNGhDakZCUmVLVlBZYzR3?oc=5",
+          "date": "Mon, 21 Dec 2026 21:01:12 GMT"
+        },
         {
           "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
           "src": "المصري اليوم",
@@ -177,35 +189,23 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQQmc4ZEo1MkRzMlN2bFVmcXJKYWdzY09lUnBVa0VfUWxCTlFNeC1sY1pIR05YNGVwVHFTb3p5bS1TcEV5dHBua3RRQ1liWXdqRlhjd3lac3NEMEF0OHdvT1hjS3JGYTFWWkItRUh6YW9VSU95Wm9WRDVhSWpKbFRpbW1JU0dLYy1iMDIxT2pKd09oa1QwdEszVWhIcVhIUTJZZGQtVExUcmhXcWRYOXJ3NFd6bm5pTFlrdVFfZl84U29zSXc1MXZDQndpcjgzOFY5NWlycTZNRlVIelZESzhVMEFTZ09NTmVNT0paNGJLdUw1WUxmTUEtT2ZLRzc2bnkySWFWMzgyQTd2Q3lySHBBazVLanFhWW53YjdhNUJMbEhKOVhTb2t6SHVXT2V6Rm9iaHJUZzlXWjRDUUVuOVZ0dGwzcUtDMVN1dm1odFh3amo3OWl3R0pKdzdTNVQxbzBHYWs5ekFKQW15U2lWQUQ4bEo2TTQtQ05OYWktU1JOYndVNWdWLVE1WFA0MldYa0NOQ0tBX0hha3pQZlN4bm1fZjdmZDFRcGs0c0pxR1dmLXF4UUNPTld4Wg?oc=5",
           "date": "Mon, 21 Dec 2026 19:25:00 GMT"
-        },
-        {
-          "title": "انهيار سقف منزل خالٍ من السكان بمدينة تلا في المنوفية دون إصابات",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHZmam0xUk0tZ3k2b202aDRDUm9HblRManFXRzBkcllud1JTR281VDJ3OFpYWEdDWFhuNi1rTGpSX0kyQ0NQdzZYV1N3SzVsdW1IN2g5WncyTVVfcUJr?oc=5",
-          "date": "Mon, 21 Dec 2026 18:54:00 GMT"
-        },
-        {
-          "title": "بمشاركة حسام موافي.. خبراء الطب يناقشون أحدث طرق علاج أمراض الكبد والحميات بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzOWl6Qy1GdElHQmhLekVqdHh3dm5kUnNjdEJ5dENLd19IYzNwZDFadjVxcU5SNlQ4VUJKdEdra2ZmQTAzdGpDUjJHbU5ibnd6T0tqeS0tR3N6YWxqOVF3?oc=5",
-          "date": "Mon, 21 Dec 2026 18:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "10:30 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6537.0,
-          "bid": 6514.0
+          "ask": 6531.0,
+          "bid": 6508.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5720.0,
-          "bid": 5700.0
+          "ask": 5715.0,
+          "bid": 5695.0
         },
         {
           "k": "عيار ١٨",
