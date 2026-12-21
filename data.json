@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:02:14+02:00",
+  "generatedAt": "2026-12-21T20:41:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي تقريبًا"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "20:02",
+      "updated": "20:41",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "20:02",
+      "updated": "20:42",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,21 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "20:02",
+      "updated": "20:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "بمشاركة حسام موافي.. خبراء الطب يناقشون أحدث طرق علاج أمراض الكبد والحميات بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzOWl6Qy1GdElHQmhLekVqdHh3dm5kUnNjdEJ5dENLd19IYzNwZDFadjVxcU5SNlQ4VUJKdEdra2ZmQTAzdGpDUjJHbU5ibnd6T0tqeS0tR3N6YWxqOVF3?oc=5",
+          "date": "Mon, 21 Dec 2026 18:01:00 GMT"
+        },
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الاثنين 21-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxORUoxUEJhQ1lVSjRLNkQ2eExIZGR1dlVEblVrcTVWUUE2Qzk2anJMQnRmak05R2ZXSEhiTzhib2Fza0l6WElHYUctdEVFTEtxa2lGN0VFY3hwd3JvdnA4aE0ydTNuRUhDRnJJc2MyeWFGZDhobkwwTHNMTmdqWXBHeXdXYlk2NVR0R0FTbDc2SkE5NThVNkd4ME9ZQkM2aFRQR1YyMEJCTGdCSGZzNlNvaGl1bThPbVFkYWIwZVZ2ZjA5N3ZDZ0xISWNzeXp4RmliTmM5MUNBcGppSkl3eFVmb3E1SjFnTkFRenNIN0NPb1F3TGlyYXMwX0IzRS1fZmxLZ3BzSDlpZFhCVGxKWTh1MW5ZNjJnc25qV2IwTVQ4dFBkelVaVFBUQURGVWhBdmxaV04wSy1Cb04zS2hqLV9PREZ3R2ZTRlh3Q2c1Y3NkaWl3aUVIRWRBejl1WFI4MXZ0OThSVUdEaUU1Qk50NHZBRHVsWk5ZMDZkcUo1cHlQX2J1ck1NMHJNU01RYXVwNzlUM0NyZzM2bHNialVYdS1uZ3NialZXWG9GNzZCQXlzb0F4QdIBrANBVV95cUxNd2hCYkFhelYzdFpQbE1STUZKYkdRekQ4REp4YjZsNnN0R1otQ3NxcU9ubnhucFUwRGUxYXN2akFLa0M2SWVvSnJxc3p0S2ZyY0hUeVVnZnpnSEdBc0NEd3RQWDBGcXVJdm92aGlqNWNfTE5fNGh5R19ENENSLTJueW1qaXphY2xfRlBaTkE2Y2VCaktkcF9HYjU4cDJuM19MQU9xS2JLWVE1UmFTZzh0ZkJMU3llTmJJdE9nZDJOQUtaVG9SVlRvTXdTeXh4TUVTaUVIRUpMNjAwZDlzaV9UM3Bjd1VINlBHWmRHZW9BVkE0WUZkOC1SalJON0k3Zm9YSlhDU3J6RlVKN2JwYkZpUmNtczBQZ3M1eEthaFVTaW4za05yRTdPY29ZSGRXc2NuUktDbjVlWDVJaWludF9kN3pwUFBuQzlNaC11MEZCWW5CWU1SaFc5S3Z3SlZBZlJ0RjNzeFJmXzlSY01KWVNXX1pLS3p5N3E3eHBhN0VMa0U2ejdfaFliZ25ielFSN2dudVJsWEtuTWo4VnI2T0hQUXAyQUwzUjBPNTdXYw?oc=5",
+          "date": "Mon, 21 Dec 2026 18:00:00 GMT"
+        },
         {
           "title": "37 ألف متر و9 طوابق.. تفاصيل توسعات معهد الأورام بجامعة المنوفية",
           "src": "الوطن",
@@ -173,28 +185,16 @@
           "date": "Mon, 21 Dec 2026 17:01:00 GMT"
         },
         {
-          "title": "مصرع سيدة دهسًا أسفل عجلات ميكروباص بالمنوفية.. وابنها: كانت راجعة من فرح",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNX1J2dl8wZzdJMnRjTWZCQ2ZmeTBuTjhCQ1FWd01QQ0IxeU14eHNDeTljeDBZbGZDOG1BaFRKb0lCV19XWEVlZHFENGE5Vk1MU3IwcHVZQlhTaGc1NkNVblhsMHE2SmtEbldGWkNkX0dsLVZUWVVqZnRPREV2NG8wZW94a1ZjdDJZWElWYy12bUxyUm1pVkpRalg1bVNuYkpSRDlkZl9Ib1RvSTNlR0xpcFU5VHYtUExnR0lVSS0wX253Umswd3hRVUd4OGNXa3pkd2hwcmtGWmxoc2lleHJ2aUhpdGlqcjhZeTFEalp1S0loNXNIR0hZcDRCck5MREhQWkdpcmNSc19qTEI3X1FGVU05WDBrLXpTcEhTeDdNMXRNdUUzV0xkU1N1OFoyQ0RSU05kY3hqM2daaEdmRXdwTDJ4VWx6S0ZyVEJVd1F3RmxvX19lN2hvOHJLZHg4alB3MzVPa2F6YkRRcmp3MVhhRzlaRzhXVXpUekJ5d0FKeENZa3ZaU3NJdmozWHJRMEtEUkpfbjB6Z0pmTUFkM2pJdDg5SjZmWUFjdnRlWWZOOTlvSTZJblZZTW4tZ3dqSHVoNVJYWDlaY1ZsRFpnOHJoZE43MFR4QmlhVnZsbWlleFFEZWhNVnhhTGxKaUVMcm1VaWFIcjkxM3h0TllSb3A1TXFGUXFSVE9jVVVQVkkydUNYWjJkclVrcW5qbTdlTkh2N0FQLUF6bU1oWXZsR1oyazRXbkVoZXdPVV9WNFBHS0ZtTVZJWU80RWVkZ08xby1aT0F5UDhaU0TSAd4EQVVfeXFMUG5jZGNkY0lYR1VqTGNhVWozeWpXUGx3Z2NBSDZEYVhVdjFFOWpiRmp2QjJXa2NYQ0xaMnc5cVFyWGNQVlVzUmdyWkVCRW1vdUxURmt4VXQ2dGdydndXM2ttT21hTFFHQzFpbmItTUhybWZJWHlZbm1aUDRrc3laaUUzc05OQmM0cWpBeGZ2UGRUanNDYlhRbmo1Zktha2daWGVpUUZSN0ZvcXl3NHdod1Jkc3NPMHNfdlFzQTVTRW5TcVg3cW5Ec3d6MmN3V2FoaGFzWWp2bUNKV19mcVluMkdzTlNVMXdkeU8zMkp6M1g5QTlIcVZRaEdhWVRWQWVNUW9Ma3NRLVRJYklJUHVWcWZtQUVkLU1Rb1B5NzhIbmdPbVVRckxTZGZ1QldCN1pBSDRtMVp3N2U1RkxtdkRUakJzX2NYTVU5YVhRcC05WVM4OGlPd2tFZHBMT0lrVFhSeWNrUUFOZE5JVTBwS0JHNThmNE5EZXJWUDZ0NDlNN3psZmhHV0dfS2NUMUVZdVFobnlTQzdmWGowWW9XZnBUanRSUkZ3NTRLSjlQdHJ6TXJWYjhVQ08xN3BaQTZ3aGR5N3FROE0wM3l4QlVkVF9UZW51SWtwYldIeXlVMVlseTA1TXc1ZUZWbmJ6M2JrT0ViQ3p3YjZpNXdTaUpJWHhYcVRnV2FQRExDaDhhR3VRY2JVeENydU9XTFF0ZnBYYmZVcUNyTnBadmduWkFqZDBtYnNSVWJwc3p3blVnRV8yZ0IwVjBGQ3JCN2c4QTZtOFFSZmpXRkdtQU1VMHBlb2p3?oc=5",
-          "date": "Mon, 21 Dec 2026 16:33:47 GMT"
-        },
-        {
           "title": "صحة المنوفية ترفع كفاءة الرعاية الأساسية وتذلل عقبات نفقة الدولة وتفعّل برنامج قلبك أمانة بجميع المنشآت",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
           "date": "Mon, 21 Dec 2026 15:00:01 GMT"
-        },
-        {
-          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOanpYZm9HYXliY2F0QlU3Z0VicVMxeW94emtjQkotODBmbTZyT05PYkI4SDFXZzY2b1pQZjBMTjhFYWp0QjRYLXNkLWk3Q1h4aEdOZkhEOFVVUnZqbkdNTnc5eWpTeEg5ekRMT3dsT0ZUYldESjhLT0gycGRBY0Z5OHpzTGQzclZiWjByT0dHU3BqSWZVWlozbFZvclhodHpkTVJmVUtYMWFwMFFNS1d1WHl4YW9vcGZlMDVrMGZ1SlZhakNDVGN0WWZsVC1vd0JZWk16Y3VQQUFIYXBobGlhZXlpdThnZHloY2k3V1gxVVBXaWg1YkdOT1I1S1RBWUlyRjNtOHltSHZINjN4a0ZDaU81Um1hRG5yeVFGSGZXajVkTDlHRVNOY0lRWEQ1TWp5dFk4S1FLRWVhaXY5Um1OdUpDcVZ6TnpXN25FRWg1Y0pyZXpZeVR4R2xYN0pOczhRZ3U5QW5rWk1nTkt4cldrdDF6TnYzMUFYSWhJR1Z0blZFbnlGa3JXZnNiUHg1M3ZqeXBaTWdNanV5RlNWUDZIRmtuMzN0eVd2VWtvUndEcFBWNmphOFRnaXN2c0V5eTBaQ2hjdDNfNzVFWXpncW1IdGZtQXRTWFMxYXozeGFhVkRsTFBGdW5CUEhXb1BCb3dHSExTZ0xpYkpZeHRrTHF2cngyZ2dNQjZXZFpqbkRMdG5JTENfdXBXYXlPcXM?oc=5",
-          "date": "Mon, 21 Dec 2026 14:57:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "7:30 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
