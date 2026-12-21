@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:05:12+02:00",
+  "generatedAt": "2026-12-21T10:55:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي"
+          "value": "18° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "10:05",
+      "updated": "10:55",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "10:05",
+      "updated": "10:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: إضافة 3 أفرع للجامعات الأجنبية في مصر خلال 2026 وطرح 31 برنامجًا دراسيًا جديدًا",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eU5BbEktZFV2NW44cVItU3k1MWJiRzNKa0VpT3JseWVjRVdzaW1DZ3JwUWcwRGUzNW9IdEZIQmc0MmVGZkEtbWphR0JpcDFiZnJOLVY2eFU3YkxpRDY4?oc=5",
+          "date": "Mon, 21 Dec 2026 08:23:00 GMT"
+        },
         {
           "title": "التعليم العالي:جامعة الإسكندرية تختتم هاكاثون «مدن مصر» بمشاركة أكثر من 550 باحثًا وطالبًا وخريجًا وتكريم 8 فرق فائزة",
           "src": "جريدة الأهالي المصرية",
@@ -140,18 +146,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
           "date": "Sun, 20 Dec 2026 17:46:00 GMT"
-        },
-        {
-          "title": "\"أمهات مصر\" يشيد بقرار \"التعليم\" بشأن رسوم مصروفات المدارس الخاصة والدولية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOc1YzRE1WbXVqLXFpbjVJWGNXMGh6WF84eUp1RnFZYUNWaEg3R0tPelRxWU5BOXlIWVc0bWtfdkNCal9pN0RudE1VeDhXX3YwYUVRc0RpbEJXQUd1a05MWGRzeGJ1ekxCaE9OWjhPUlp0Z0RKLUxDdDAxanZpbU80MmVwa3c0bXVZRUZlV0dvaUJkUjBVQ083MUJreHdna09KQ3VSUmN2VlFELTFXai14Y1Zmd3laLV8yWGhjOVAzZTRYWEx2ZXY0VXcwVjJHY3d1bnlPajN5U0pFVnczVlB4azZqazMtTHZMU3h2c3ZrZjJYVEc2XzBQeHB3MDlkLTdieHR4TFZjRHlYNXFVbmY3TWJYUGlINU1PcHVmMU1WdlhScWtkTEVVakpQQ1RjRHhTaUZRUTdCWThiTUpsSHdFX0g5YmQ3ZHVUVjRCaEl5aEtTZlA1WmJYcEM5c3pxbVlZaVBVbzdJazdjZVUwX1k2eGhsaG1xVGZQWi1PX0dQRWlWTkN3RjR4QS0yQkRsOW1PWHNSNkg0RXllM0F2MjFwQVdMSmg4N05pWU5aZkQ1R3IzUXVSMUNHQ0xJRTg0bjBXdU5lRTRaMERlSldxemdGUmdhSUZQV2huWV9yWkNQeC04c2JEUGhYZXpDYl95eVhLQk5DZDVTX3RuNXA5S0oza3ZnT1Y0S05EcURTbEw5eUFLVnR2UDNpR1c3cnVNTlhlRjFwenJzS0hkTTNiMi1YV09SNWk1ek1aMDVpRQ?oc=5",
-          "date": "Sun, 20 Dec 2026 17:18:08 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "10:05",
+      "updated": "10:55",
       "source": "Google News",
       "items": [
         {
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "9:45 ص",
+      "updated": "10:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
