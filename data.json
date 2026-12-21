@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:02:10+02:00",
+  "generatedAt": "2026-12-21T21:41:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "21:02",
+      "updated": "21:41",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "21:02",
+      "updated": "21:41",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,27 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "21:02",
+      "updated": "21:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "تحرير 25 محضرًا تموينيًا خلال حملات رقابية بالمنوفية",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ja0VlaWFjQ1RHc1o4dGdDcFJyN3ZoSlFXdExsN25oMHpnYzB0bmxJN2lHSm5uU25NY3lLS3YyRkRSQlZGaUtZY2tqSTFpcEc1aWc?oc=5",
+          "date": "Mon, 21 Dec 2026 19:33:55 GMT"
+        },
+        {
+          "title": "كانت راجعه من فرح.. مصرع سيدة إصطدم بها ميكروباص في المنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGk2VGp6YzRjQVk2NlA3TEtVSGc1bDBHN1czemhPZVNIUnNDTkFDcm92OWJSeGZ6V3FqdkhjWHd5ZVViZmFNUnhqdjNvdkM0dVY0TU5zb0JsUjA2YkwzSm5pSUZSSERwRktQVmlMZGJfZk43SFNJV05nLWRITjFMR0t5dVozSE1uTjNzUXVsdUo5SXQ0Y29sMkJpbUVFeW5Sa1hRZzlpd01HblhBdktDU0hZLXBpN0xNTUlsTE1aV3BQSEdSWGozQS01ZFRtWUd5dEtnZ3pOc04yT1U4SHc5RVZqckdzbmVObC1WVWV5Y0lwM1dPWXhSSGFsbHNnSGllRWMxUjQxNHMtSHFlMm80STRtaHk0ckZROGlpOHAwak1ZQUNqWEVXWkpCWVpoc1U2Wl9iVmdOMnlUUllXOGVIX3FJVXBMWUlHVTFkM05EenQzYVJ2MndXNVpvd0RnN1lsNDdYY2dRSDhncGUwY0dmd2xxWmhXaG5nWlVyTHBYem8wQlI2Q3VxcFdDV2Z4dVp5YnVpTGI5bGgwNGFzSU04NnFjN3FkcWg1UGYwQkpCXzVaME1wNlQzTjQ3RzRtQjZqcmd5Mi01c1FIWjMxeEpvM2xNOWFCTG5IbWZydG9jbzRNNFNkZTJjQndzbw?oc=5",
+          "date": "Mon, 21 Dec 2026 19:25:56 GMT"
+        },
+        {
+          "title": "د. أحمد فرج : جامعة المنوفية تحتفل باليوبيل الذهبي",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQQmc4ZEo1MkRzMlN2bFVmcXJKYWdzY09lUnBVa0VfUWxCTlFNeC1sY1pIR05YNGVwVHFTb3p5bS1TcEV5dHBua3RRQ1liWXdqRlhjd3lac3NEMEF0OHdvT1hjS3JGYTFWWkItRUh6YW9VSU95Wm9WRDVhSWpKbFRpbW1JU0dLYy1iMDIxT2pKd09oa1QwdEszVWhIcVhIUTJZZGQtVExUcmhXcWRYOXJ3NFd6bm5pTFlrdVFfZl84U29zSXc1MXZDQndpcjgzOFY5NWlycTZNRlVIelZESzhVMEFTZ09NTmVNT0paNGJLdUw1WUxmTUEtT2ZLRzc2bnkySWFWMzgyQTd2Q3lySHBBazVLanFhWW53YjdhNUJMbEhKOVhTb2t6SHVXT2V6Rm9iaHJUZzlXWjRDUUVuOVZ0dGwzcUtDMVN1dm1odFh3amo3OWl3R0pKdzdTNVQxbzBHYWs5ekFKQW15U2lWQUQ4bEo2TTQtQ05OYWktU1JOYndVNWdWLVE1WFA0MldYa0NOQ0tBX0hha3pQZlN4bm1fZjdmZDFRcGs0c0pxR1dmLXF4UUNPTld4Wg?oc=5",
+          "date": "Mon, 21 Dec 2026 19:25:00 GMT"
+        },
         {
           "title": "انهيار سقف منزل خالٍ من السكان بمدينة تلا في المنوفية دون إصابات",
           "src": "المصري اليوم",
@@ -171,30 +189,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxORUoxUEJhQ1lVSjRLNkQ2eExIZGR1dlVEblVrcTVWUUE2Qzk2anJMQnRmak05R2ZXSEhiTzhib2Fza0l6WElHYUctdEVFTEtxa2lGN0VFY3hwd3JvdnA4aE0ydTNuRUhDRnJJc2MyeWFGZDhobkwwTHNMTmdqWXBHeXdXYlk2NVR0R0FTbDc2SkE5NThVNkd4ME9ZQkM2aFRQR1YyMEJCTGdCSGZzNlNvaGl1bThPbVFkYWIwZVZ2ZjA5N3ZDZ0xISWNzeXp4RmliTmM5MUNBcGppSkl3eFVmb3E1SjFnTkFRenNIN0NPb1F3TGlyYXMwX0IzRS1fZmxLZ3BzSDlpZFhCVGxKWTh1MW5ZNjJnc25qV2IwTVQ4dFBkelVaVFBUQURGVWhBdmxaV04wSy1Cb04zS2hqLV9PREZ3R2ZTRlh3Q2c1Y3NkaWl3aUVIRWRBejl1WFI4MXZ0OThSVUdEaUU1Qk50NHZBRHVsWk5ZMDZkcUo1cHlQX2J1ck1NMHJNU01RYXVwNzlUM0NyZzM2bHNialVYdS1uZ3NialZXWG9GNzZCQXlzb0F4QdIBrANBVV95cUxNd2hCYkFhelYzdFpQbE1STUZKYkdRekQ4REp4YjZsNnN0R1otQ3NxcU9ubnhucFUwRGUxYXN2akFLa0M2SWVvSnJxc3p0S2ZyY0hUeVVnZnpnSEdBc0NEd3RQWDBGcXVJdm92aGlqNWNfTE5fNGh5R19ENENSLTJueW1qaXphY2xfRlBaTkE2Y2VCaktkcF9HYjU4cDJuM19MQU9xS2JLWVE1UmFTZzh0ZkJMU3llTmJJdE9nZDJOQUtaVG9SVlRvTXdTeXh4TUVTaUVIRUpMNjAwZDlzaV9UM3Bjd1VINlBHWmRHZW9BVkE0WUZkOC1SalJON0k3Zm9YSlhDU3J6RlVKN2JwYkZpUmNtczBQZ3M1eEthaFVTaW4za05yRTdPY29ZSGRXc2NuUktDbjVlWDVJaWludF9kN3pwUFBuQzlNaC11MEZCWW5CWU1SaFc5S3Z3SlZBZlJ0RjNzeFJmXzlSY01KWVNXX1pLS3p5N3E3eHBhN0VMa0U2ejdfaFliZ25ielFSN2dudVJsWEtuTWo4VnI2T0hQUXAyQUwzUjBPNTdXYw?oc=5",
           "date": "Mon, 21 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "title": "37 ألف متر و9 طوابق.. تفاصيل توسعات معهد الأورام بجامعة المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMGxKNXlMUWVwVF90QWtYbjFkeDFZMFJiZDhtM2NQakpQcnRhMUxCQzB2VFNuSS1xMDFuclRsVFpWeldnQUtuZjA3SnZjcy1oUC10TFYwWExmY21Y?oc=5",
-          "date": "Mon, 21 Dec 2026 17:29:30 GMT"
-        },
-        {
-          "title": "إصابة مسن ونجله بجروح قطعية في مشاجرة بقرية كفر دنشواي بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzVkZNNVVfX0htYlk1X2ZfUEUyV3M1Vlp6UmVVdVhWV2JNX1A0aUhoTElzM2lDd1BqdHkxNjVKbTRKUUVTUS1MY0pWUmhxN2hXbkQ0SzRwM0xSZG9odGhj?oc=5",
-          "date": "Mon, 21 Dec 2026 17:18:00 GMT"
-        },
-        {
-          "title": "مشاجرة بسلاح أبيض بسبب خلافات الجيرة في المنوفية.. النيابة تباشر التحقيق",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xem1mb19oRWhwZFpaTUIxaF9hakEtNTVxQXJ1R285d1E0Z0tRb25ZMzh2RF9DbkFyMHFlZGtRdzdJcm9pdjFfUFRMc0FlMHU1UGxpZXItUmRINDFNanpV?oc=5",
-          "date": "Mon, 21 Dec 2026 17:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "8:30 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
