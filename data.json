@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:56:54+02:00",
+  "generatedAt": "2026-12-21T16:04:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "15:56",
+      "updated": "16:04",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "15:57",
+      "updated": "16:04",
       "source": "Google News",
       "items": [
         {
@@ -116,6 +116,12 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMWN3aXVHUnFteEl4LTJJb3R6eVVhOVA5RG05Q1hueF83TDFodEVYYW9tS0hYWmxtbFphVWt3TjIxeFpxUXoyX2FfNVM?oc=5",
           "date": "Mon, 21 Dec 2026 13:03:00 GMT"
+        },
+        {
+          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
+          "date": "Mon, 21 Dec 2026 12:42:31 GMT"
         },
         {
           "title": "التعليم العالي: إضافة 3 أفرع للجامعات الأجنبية في مصر خلال 2026 وطرح 31 برنامجًا دراسيًا جديدًا",
@@ -140,18 +146,12 @@
           "src": "أموال الغد",
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaUN2VE5UZXZZdHFfVU1EVXhWMHZLM2JjUEtqdl81VWYyYVdKWVdGYTljSlRBSmkyUmwydUkwNG9KU0N0NFlVZjNmcTZzQjg4MklQOTZwM0pSSHppVDNoWkxfQ1lTazRLbDQ3Tk5HeXZncUNKVFlDc2NEZWp3NUo1Wk4tVEpRTzV1S3lGeTR2bWM4S2g0b051anRpcVNVcXJWOG83RUlEcWQ2RDNDRnRCMGdITm5nYnByWE5JczNuNTdrcXdSWExzRFJhVnp6aEVqZW54LXZEUnNPamxDSHc5QURyNEdTYl9FYlpNRXhsQkp5U1pKdTlyTHlLc0FQc1MxNjJRRkhvM182eUNsem55cG1uN0NDQy1kSmt4emJnTkNpdDd3aG1UVmdTc20wTTROS1hndHhhSVdkNXN6T0RNTS1NSzJkYVFTMEtLbFEtOHhFMFk?oc=5",
           "date": "Sun, 20 Dec 2026 18:11:15 GMT"
-        },
-        {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Sun, 20 Dec 2026 17:46:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "15:57",
+      "updated": "16:04",
       "source": "Google News",
       "items": [
         {
@@ -209,8 +209,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4924.0,
-          "bid": 4907.0
+          "ask": 4920.0,
+          "bid": 4903.0
         }
       ]
     },
