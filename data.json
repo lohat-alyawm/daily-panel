@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:03:07+02:00",
+  "generatedAt": "2026-12-21T17:45:02+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "17:00",
+      "updated": "17:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "17° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "17:03",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "17:03",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
         {
@@ -116,6 +116,12 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbVhhMkIzcHdqaHhXYkVYb29hVXhUYTN2cDVBTXdXVlBBVmlkcTVYZHZxb19Fb1c3X2FrX2l3Z1U2Q0hMTG15dmQ4bzF3WW12Sjk2bU45MDl3VEo1OWtFaU1MSzdnaTRqRW9kSDNnMmFmVjlxLUljRzZTb2FkcGE3T0tqckdJdXRqWm9KZ3luRm10My0xQU1RVXQzMFJQel9EdzdLMHZhTjhYU3Y2LVlJZUNONS1adUNodnNhNVlkOUdBVXpmNll5OHltUU9OUEdBaTg5SzVRSV8wdlhHOTd4T01NT1hlMkt3YVp6Y3Z0SGpIUGxOZUJpaEZpM3A5MGtlMWx6amcxel9xa0RQQUR4eXlmR2c1QmVuSlZjV1BZblp0V3VKMHh1ajdrWFVMTmU5T2pkYlZDamt2c1Y0ZEF5bENadG9UbDVWQTdoN0Y1UlpNZGE1ZHMwbERNd0xzX0paOU9PeWtn?oc=5",
           "date": "Mon, 21 Dec 2026 13:40:22 GMT"
+        },
+        {
+          "title": "وزير التعليم يوجه بربط ابتكارات طلاب «WE» بالقطاع الخاص",
+          "src": "موقع مصر الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSGtRc3Vra25xNUxSOXZsXzVweGJReFRFRVRoZTN4MUVWeWxWc1A4V3VrMEN2YUhHOENvWlR1cUN2SDl6UFdmdTd3cHlhbmRFNld5ZEc1VXBIOHFIZnBpZTRRTU1iRU9aOWJhRks5aW9HQ3BiZkQxTjlDU0VOTUUtN09vRVU1SHpoRG1OcXN0aGExVUN5NDhqVGZaSGFlUkk2enNORE5Pbm5vNzlJWXFETk44dmg0dDRhc0tzaWVFdWl3c3l0VGlNUVo1N0dKTG9qZGdzZEt6cGhCQUZRVjlvSG9tU0VMaThXODJKczlwcFFUTkY4dThjc2o1dDN2dVNvZVNhajM1QmhrVlpUUWlzRkVHUjlFMFZxUUNLVm1QYVBVcHc1YTdfZDdhVGtJaWtLWEF5ZEZJWkhTQ2My?oc=5",
+          "date": "Mon, 21 Dec 2026 13:11:54 GMT"
         },
         {
           "title": "التعليم العالي: ارتفاع أفرع الجامعات الأجنبية في مصر إلى 12 فرعًا تضم 155 برنامجًا",
@@ -130,41 +136,35 @@
           "date": "Mon, 21 Dec 2026 12:42:31 GMT"
         },
         {
+          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
+          "date": "Mon, 21 Dec 2026 12:41:57 GMT"
+        },
+        {
           "title": "التعليم العالي: إضافة 3 أفرع للجامعات الأجنبية في مصر خلال 2026 وطرح 31 برنامجًا دراسيًا جديدًا",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eU5BbEktZFV2NW44cVItU3k1MWJiRzNKa0VpT3JseWVjRVdzaW1DZ3JwUWcwRGUzNW9IdEZIQmc0MmVGZkEtbWphR0JpcDFiZnJOLVY2eFU3YkxpRDY4?oc=5",
           "date": "Mon, 21 Dec 2026 08:23:00 GMT"
-        },
-        {
-          "title": "التعليم العالي:جامعة الإسكندرية تختتم هاكاثون «مدن مصر» بمشاركة أكثر من 550 باحثًا وطالبًا وخريجًا وتكريم 8 فرق فائزة",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOHo2Wm50YVRhTnBMMTBnTmZEamZ2MnVVUktQOEl6LXJMMzNyTVhKS0VhM1JsNE1XRXJTRjNtLXhoU2VETmdHbzlzSFVfeFY5?oc=5",
-          "date": "Mon, 21 Dec 2026 03:52:57 GMT"
-        },
-        {
-          "title": "هل تصب إطالة مدة «العام الدراسي» في مصلحة التعليم بمصر؟",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
-          "date": "Sun, 20 Dec 2026 18:41:55 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "17:03",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOUFh5UEZuXzlub2JGQ2hXNzJ5MHRVbjV2V19OLTg5dG04ZWRJWkVVZWRPR01mX2V6aWQteElUN1ozTWItMzZwUVkyeGhldm5QSUE2Q0pjY0NDWDJRdGdPdXVyamU4Rkpfa0FxWHJXSktBZU1ZSUt1VGlWcnYyYl9HbmlnZnJSRzRLYURWS01jVGN6eE1tZFljc1JQS1c5UURkYkxFVVVRR3JubWtLMDBnc1lwREZqV1VsNHI5NVpJVFJNVWx6ZWdwRXU3cmxaVjBzRnV3NG5Qb1Q0eWFwem9HVThCYWpDVVF5aFhTaWVWYUV6aGxMX3cwVkwza3ZTVFFRdnNvQmZNXzY0NVdKd1JRNUtvLXhNRjVnR2ZtS0EtTVdYeWJVbnZta0RMdlNpTXdZeDc0SDBpbm5pNnVXSHdLc0ROQnN2NXBxRGNGUlZBTWUwdWtJdTVEUVZZTVRTcE10UkhiMFA4UC03OTZ5SXdiYWxlTmtVbUpqOVRDOG52U0l6ZXhSSXNtWHA2ZHFTcmNhWWlXTlpSenBRWnNHMDlCb0pRN1pfR0UzbHlVWHNNM1V6QS1LX1Q0NUEzTVppS1VqdWxfQU9RVVhNcWxERFpGZ1NvZEk1cnhzTWI2ZG5DTWhXRXZ6SENwczY1eW40Zk9ERUFQeG1HcTRyVmpud0t1VENOejgxdml2Q1hhcy1UemFCWTUyeTFrNENSN2M1SXFkTlVNMQ?oc=5",
+          "date": "Mon, 21 Dec 2026 15:04:00 GMT"
+        },
         {
           "title": "صحة المنوفية ترفع كفاءة الرعاية الأساسية وتذلل عقبات نفقة الدولة وتفعّل برنامج قلبك أمانة بجميع المنشآت",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
           "date": "Mon, 21 Dec 2026 15:00:01 GMT"
-        },
-        {
-          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOanpYZm9HYXliY2F0QlU3Z0VicVMxeW94emtjQkotODBmbTZyT05PYkI4SDFXZzY2b1pQZjBMTjhFYWp0QjRYLXNkLWk3Q1h4aEdOZkhEOFVVUnZqbkdNTnc5eWpTeEg5ekRMT3dsT0ZUYldESjhLT0gycGRBY0Z5OHpzTGQzclZiWjByT0dHU3BqSWZVWlozbFZvclhodHpkTVJmVUtYMWFwMFFNS1d1WHl4YW9vcGZlMDVrMGZ1SlZhakNDVGN0WWZsVC1vd0JZWk16Y3VQQUFIYXBobGlhZXlpdThnZHloY2k3V1gxVVBXaWg1YkdOT1I1S1RBWUlyRjNtOHltSHZINjN4a0ZDaU81Um1hRG5yeVFGSGZXajVkTDlHRVNOY0lRWEQ1TWp5dFk4S1FLRWVhaXY5Um1OdUpDcVZ6TnpXN25FRWg1Y0pyZXpZeVR4R2xYN0pOczhRZ3U5QW5rWk1nTkt4cldrdDF6TnYzMUFYSWhJR1Z0blZFbnlGa3JXZnNiUHg1M3ZqeXBaTWdNanV5RlNWUDZIRmtuMzN0eVd2VWtvUndEcFBWNmphOFRnaXN2c0V5eTBaQ2hjdDNfNzVFWXpncW1IdGZtQXRTWFMxYXozeGFhVkRsTFBGdW5CUEhXb1BCb3dHSExTZ0xpYkpZeHRrTHF2cngyZ2dNQjZXZFpqbkRMdG5JTENfdXBXYXlPcXM?oc=5",
-          "date": "Mon, 21 Dec 2026 14:57:00 GMT"
         },
         {
           "title": "تنظيم قافلة طبية للكشف على 110 مواطنا مجانا بالمنوفية",
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "4:30 م",
+      "updated": "5:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -212,11 +212,10 @@
           "ask": 4916.0,
           "bid": 4899.0
         }
-      ],
-      "carried": "ValueError: section returned no items"
+      ]
     },
     "goods": {
-      "asOf": null,
+      "asOf": "2026-12-20",
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
