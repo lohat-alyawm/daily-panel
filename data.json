@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:04:08+02:00",
+  "generatedAt": "2026-12-21T13:43:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "21° · غايم"
+          "value": "22° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "13:04",
+      "updated": "13:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 2 طن مواد غذائية مجهولة المصدر داخل منشآت دون ترخيص بالشرقية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQcm5UVUZkSGx2RGlNeU1Mc3hlc0c4YTBmS1JFRW1HSGNpYU1iYTBoN05fV1B2Q0tPeXBVSmMzZnFaZkc0QWlFQzR5a0lvRUlMVzgzN0l4b0Uxem5wSkpvcUo5LV9Ta0hxaHU5OWpZUEk1aFoxQXJ1N19KZnJ0Wk1ld29SY0JLLTY0Z3FCNHp1M01HOW9WcWgxZHNzUy11TlhzN1lZUEZ4Z3BVZ2UwSzJjM3NvMTVydGRVRFFwUDZJN3JQQkI0RGpqRHh5dFpGdTY1NUN4MldsTTdEeU93cjlIc3Y0WWNVUnVDS01mS2l3bThYVjJENVotdGxTOUF5V3VIUFhvOXU1UURuaUxFNklRd3BIZU10XzhYMjZJaHpQUHVWTWl4RjhYNHpoaGxUdExwbEZwVF8xdDBtalg5dURZV2dMR0JGTGJiVDVYNjRvMExNcTBsN3U2ajl1OFdldTZpbldnRHBubjZVd1FaRnFBQUtCZ2pwaXg5S3BWUXBJbTNjcWJiNUVMbUFPZm1NUndIZ0MzeFl0UlMzUjNHanUtZ9IBmwNBVV95cUxQc0VkN1pzbkdGdk1PZmhyb3IzdlZLQ0Yxam9Pd3MyTVZBWlF4MS0xUl8zWGVuLWZZUEpDVERmdHB5U3FFekc2OURaVm1LaHpGYUlDMkVTd1Z2MEplTXplWTBvZGpueUdiRFNwWTVYT3RWV2RnMDRpN0REeTlDNGNXNW1US2Z4cDJrS0N1OFZFbUlKZGY4am1QbFdOZ2pkazdBTWRpWWgwZEFGVVl1enA1M2RrNEVEZ0kzcnV2SHp2QjVjVDY3YVFCVVlaQW84ZFVSRUNqR1d3QmNndWVaeUViRFRZd0F6RjZFYTNjUThVeXJWQ2FLbzVNaG42ZXFZQW01MTNyMWFBTDl0ZkZGWnRRTWdaTlZCR3hGUnM1bkZKMGNLTTMtTVBOMHdRbkdnS21CeTlwMHpsWmFFV3BDT2RZUGxLS2h1TDJOc2dyX2FPdDBVTzlJMnp6dE9lUEo4WEhNbllKM1VSQ3lFamlXVXdERHhTN3MtdzhfZWZDZEZZd2xHMklrcDEtWWY1SVd0TTZ2RnZfd2dKT2JfNm8?oc=5",
+          "date": "Mon, 21 Dec 2026 11:13:00 GMT"
+        },
         {
           "title": "حماية المستهلك بالشرقية تضبط 2 طن مواد غذائية مجهولة المصدر | صور",
           "src": "بوابة الأهرام",
@@ -97,18 +103,12 @@
           "src": "سوريا كما نحلم",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6dENFV1JUYVpTSTBjNjBETHRjblVsTENkNlhzMVdIVElTd1VFdURKSDVabzYzSVluT1Aza0lyb3BQN2gwQU1uVFJ3?oc=5",
           "date": "Mon, 21 Dec 2026 00:03:44 GMT"
-        },
-        {
-          "title": "شهادة «صديق المستهلك» للتجار والمصنعين الملتزمين",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNSnR4UnlHNXJRTVkxYkVaMUloZzl0N0pxNlBYZ1JDYjM1ZW9kSU15SU9DQmtVZUlGNFR0SEVpVEZVdkpvQ1FVUHcyM2NfVkw4RHFDTkJWcHl4VmRrajVrT0FwRnpteGVTaFdmYjR2Zm1VVEFSNWRHc1dpTlRTV3BjRUU0NDdVYmtSZ3g5a1U4QXVZNFI3WWM5aVNoSGFrdFNBd3dqSHp6MC10dTgxWWtSUlNJX2NWcGpZMXdRTlJSNUdKNXNaMWJrQktxYTdWWkxLcGJBQ3ZXaDIzN2lad1JLUXNtUS1iaHZHeHEyWXV2M3pNaXQtU0dfT2pjSTFEMlhPZk94RDc2Y245X1B1S1ZnTEdNMlVpbHFUdnZ5UE9YbzNvTjRILTBnWGJRa01ROGhxUFdMdW1yVE5oM3dmZkJsc2U2eEhsSndlQVpmLTdLV1R5TVREckMyS2RIQ3NWSmRmRV9KcXEwd1RvN1oycjVIT2JvSmQ2UFFnUlplN3luM2xvNGtCSDBTcnBXaVdNelRscHdQTTlpWjNSdVBHb1lDbGZseEpvRHo0NzktTG8yUDREZ1hLZ0lsZnBsWTMxT0oybmhHcDlaZExtMC1SdnhuU2J5WnlKWVBHUnBfdEpuNG5iLXRpbGFONm4wdkdaZzRRYVhfQ19zLVpwbjA?oc=5",
-          "date": "Sun, 20 Dec 2026 21:45:02 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "13:04",
+      "updated": "13:43",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "13:04",
+      "updated": "13:43",
       "source": "Google News",
       "items": [
         {
@@ -194,23 +194,23 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "12:45 م",
+      "updated": "1:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6594.0,
-          "bid": 6560.0
+          "ask": 6589.0,
+          "bid": 6555.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5770.0,
-          "bid": 5740.0
+          "ask": 5760.0,
+          "bid": 5730.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4946.0,
-          "bid": 4920.0
+          "ask": 4941.0,
+          "bid": 4915.0
         }
       ]
     },
