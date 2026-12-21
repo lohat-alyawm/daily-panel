@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:38:10+02:00",
+  "generatedAt": "2026-12-21T20:02:14+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "19:38",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,21 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "19:38",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
+          "date": "Mon, 21 Dec 2026 17:28:26 GMT"
+        },
+        {
+          "title": "التعليم العالي: هاكاثون «مدن مصر» يحوّل 169 فريقًا جامعيًا إلى 8 شركات ناشئة تحصل على منح تمويلية وتأهيلية بقيمة 685…",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
+          "date": "Mon, 21 Dec 2026 15:04:29 GMT"
+        },
         {
           "title": "تقرير: فروع الجامعات الأجنبية في مصر ترتفع إلى 12 خلال 2026",
           "src": "جريدة المال",
@@ -134,24 +146,12 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMWN3aXVHUnFteEl4LTJJb3R6eVVhOVA5RG05Q1hueF83TDFodEVYYW9tS0hYWmxtbFphVWt3TjIxeFpxUXoyX2FfNVM?oc=5",
           "date": "Mon, 21 Dec 2026 13:03:00 GMT"
-        },
-        {
-          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Mon, 21 Dec 2026 12:42:31 GMT"
-        },
-        {
-          "title": "«تعافي» التعليم يسرّع عودة السودانيين من مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPZTczbXVmOElqdV9CQUhtVG5EU2xkWGVSSW00d2E1SWh1Y2JTMnEzWWRIN1IxcGl3S1oya2pyR2k0SG9DWlpUSXhaRWdNYmFmQk1SUmtqUXRveGpKYk9ybVhFSF9oQzRuYnF4VUJfcjJic25QdjFvMzRvVEEyaDlOZlNDa3RFTm5hOFVlaGtFd1dST2Vleko2WnNjY0VRUHBuMWJXUlhvd1liTTY4WnRFN3ZubEFHV3NkUWhDYnFRS253WmhsclpSQVV4U0ZZVllNWndHQUtRSXJrRHlmME5LSTI2WWJKMHppWEJiQzFRclljaV93aElXN2t0WVN3OFJqY0NCRGNfRkpBeFhLNmV4TE9vdXg5OFB2di1YOVFLakRyUnI3ZUVlaDNTb1BUb2p2dTFQYlJIV2pobnNYTEQ2VlFsNGQ5Nm9LdWJObWJmYVFNZnV5V0xKWjRpbVBqS0psMGdxWEd2eVd2RVJkbXFFaXF1aV91VnlGWlpzYzljSUdNMXlEeVpXZ0l0djFhUExzNlAycXBQeFc2SF9vajVWZ3F3aG9YWGV5VG9MMllYZ3E0VTktSXEydE1NTU1GUHotVlp4WFpjZFNvZzVyeW54ekxzNzNoLTVxWlB6M0x4MTJFdHljb3dnby1CTWh1azhkU2N2SmhiUVFKdXZ6V1lvemZmMEM5aFZkemo2RF9rSWVMRHJxOGQ0RjZvR3V5TEEwcDRpMmN3?oc=5",
-          "date": "Mon, 21 Dec 2026 12:41:57 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "19:38",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
         {
@@ -179,38 +179,38 @@
           "date": "Mon, 21 Dec 2026 16:33:47 GMT"
         },
         {
-          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOUFh5UEZuXzlub2JGQ2hXNzJ5MHRVbjV2V19OLTg5dG04ZWRJWkVVZWRPR01mX2V6aWQteElUN1ozTWItMzZwUVkyeGhldm5QSUE2Q0pjY0NDWDJRdGdPdXVyamU4Rkpfa0FxWHJXSktBZU1ZSUt1VGlWcnYyYl9HbmlnZnJSRzRLYURWS01jVGN6eE1tZFljc1JQS1c5UURkYkxFVVVRR3JubWtLMDBnc1lwREZqV1VsNHI5NVpJVFJNVWx6ZWdwRXU3cmxaVjBzRnV3NG5Qb1Q0eWFwem9HVThCYWpDVVF5aFhTaWVWYUV6aGxMX3cwVkwza3ZTVFFRdnNvQmZNXzY0NVdKd1JRNUtvLXhNRjVnR2ZtS0EtTVdYeWJVbnZta0RMdlNpTXdZeDc0SDBpbm5pNnVXSHdLc0ROQnN2NXBxRGNGUlZBTWUwdWtJdTVEUVZZTVRTcE10UkhiMFA4UC03OTZ5SXdiYWxlTmtVbUpqOVRDOG52U0l6ZXhSSXNtWHA2ZHFTcmNhWWlXTlpSenBRWnNHMDlCb0pRN1pfR0UzbHlVWHNNM1V6QS1LX1Q0NUEzTVppS1VqdWxfQU9RVVhNcWxERFpGZ1NvZEk1cnhzTWI2ZG5DTWhXRXZ6SENwczY1eW40Zk9ERUFQeG1HcTRyVmpud0t1VENOejgxdml2Q1hhcy1UemFCWTUyeTFrNENSN2M1SXFkTlVNMQ?oc=5",
-          "date": "Mon, 21 Dec 2026 15:04:00 GMT"
-        },
-        {
           "title": "صحة المنوفية ترفع كفاءة الرعاية الأساسية وتذلل عقبات نفقة الدولة وتفعّل برنامج قلبك أمانة بجميع المنشآت",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
           "date": "Mon, 21 Dec 2026 15:00:01 GMT"
+        },
+        {
+          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOanpYZm9HYXliY2F0QlU3Z0VicVMxeW94emtjQkotODBmbTZyT05PYkI4SDFXZzY2b1pQZjBMTjhFYWp0QjRYLXNkLWk3Q1h4aEdOZkhEOFVVUnZqbkdNTnc5eWpTeEg5ekRMT3dsT0ZUYldESjhLT0gycGRBY0Z5OHpzTGQzclZiWjByT0dHU3BqSWZVWlozbFZvclhodHpkTVJmVUtYMWFwMFFNS1d1WHl4YW9vcGZlMDVrMGZ1SlZhakNDVGN0WWZsVC1vd0JZWk16Y3VQQUFIYXBobGlhZXlpdThnZHloY2k3V1gxVVBXaWg1YkdOT1I1S1RBWUlyRjNtOHltSHZINjN4a0ZDaU81Um1hRG5yeVFGSGZXajVkTDlHRVNOY0lRWEQ1TWp5dFk4S1FLRWVhaXY5Um1OdUpDcVZ6TnpXN25FRWg1Y0pyZXpZeVR4R2xYN0pOczhRZ3U5QW5rWk1nTkt4cldrdDF6TnYzMUFYSWhJR1Z0blZFbnlGa3JXZnNiUHg1M3ZqeXBaTWdNanV5RlNWUDZIRmtuMzN0eVd2VWtvUndEcFBWNmphOFRnaXN2c0V5eTBaQ2hjdDNfNzVFWXpncW1IdGZtQXRTWFMxYXozeGFhVkRsTFBGdW5CUEhXb1BCb3dHSExTZ0xpYkpZeHRrTHF2cngyZ2dNQjZXZFpqbkRMdG5JTENfdXBXYXlPcXM?oc=5",
+          "date": "Mon, 21 Dec 2026 14:57:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "7:15 م",
+      "updated": "7:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6549.0,
-          "bid": 6526.0
+          "ask": 6543.0,
+          "bid": 6520.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5730.0,
-          "bid": 5710.0
+          "ask": 5725.0,
+          "bid": 5705.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4911.0,
-          "bid": 4894.0
+          "ask": 4907.0,
+          "bid": 4890.0
         }
       ]
     },
