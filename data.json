@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:07:11+02:00",
+  "generatedAt": "2026-12-21T22:36:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "22:07",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "«صديق المستهلك».. كيف يحصل التجار والشركات والمنصات الرقمية على شهادة التميز؟",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9TR2dMWmZESHVWZzlKSWlfcE5WREZRbXZiVlVPSWNEbnFlSV94WDk4U2lsZUc5dUxqWkE2NGFteHpwWGJHWjZF?oc=5",
+          "date": "Mon, 21 Dec 2026 19:58:00 GMT"
+        },
         {
           "title": "هيئة حماية المستهلك تستدعي مركبات هينو بسبب خلل فني",
           "src": "Howl.link",
@@ -97,18 +103,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQcm5UVUZkSGx2RGlNeU1Mc3hlc0c4YTBmS1JFRW1HSGNpYU1iYTBoN05fV1B2Q0tPeXBVSmMzZnFaZkc0QWlFQzR5a0lvRUlMVzgzN0l4b0Uxem5wSkpvcUo5LV9Ta0hxaHU5OWpZUEk1aFoxQXJ1N19KZnJ0Wk1ld29SY0JLLTY0Z3FCNHp1M01HOW9WcWgxZHNzUy11TlhzN1lZUEZ4Z3BVZ2UwSzJjM3NvMTVydGRVRFFwUDZJN3JQQkI0RGpqRHh5dFpGdTY1NUN4MldsTTdEeU93cjlIc3Y0WWNVUnVDS01mS2l3bThYVjJENVotdGxTOUF5V3VIUFhvOXU1UURuaUxFNklRd3BIZU10XzhYMjZJaHpQUHVWTWl4RjhYNHpoaGxUdExwbEZwVF8xdDBtalg5dURZV2dMR0JGTGJiVDVYNjRvMExNcTBsN3U2ajl1OFdldTZpbldnRHBubjZVd1FaRnFBQUtCZ2pwaXg5S3BWUXBJbTNjcWJiNUVMbUFPZm1NUndIZ0MzeFl0UlMzUjNHanUtZ9IBmwNBVV95cUxQc0VkN1pzbkdGdk1PZmhyb3IzdlZLQ0Yxam9Pd3MyTVZBWlF4MS0xUl8zWGVuLWZZUEpDVERmdHB5U3FFekc2OURaVm1LaHpGYUlDMkVTd1Z2MEplTXplWTBvZGpueUdiRFNwWTVYT3RWV2RnMDRpN0REeTlDNGNXNW1US2Z4cDJrS0N1OFZFbUlKZGY4am1QbFdOZ2pkazdBTWRpWWgwZEFGVVl1enA1M2RrNEVEZ0kzcnV2SHp2QjVjVDY3YVFCVVlaQW84ZFVSRUNqR1d3QmNndWVaeUViRFRZd0F6RjZFYTNjUThVeXJWQ2FLbzVNaG42ZXFZQW01MTNyMWFBTDl0ZkZGWnRRTWdaTlZCR3hGUnM1bkZKMGNLTTMtTVBOMHdRbkdnS21CeTlwMHpsWmFFV3BDT2RZUGxLS2h1TDJOc2dyX2FPdDBVTzlJMnp6dE9lUEo4WEhNbllKM1VSQ3lFamlXVXdERHhTN3MtdzhfZWZDZEZZd2xHMklrcDEtWWY1SVd0TTZ2RnZfd2dKT2JfNm8?oc=5",
           "date": "Mon, 21 Dec 2026 11:13:00 GMT"
-        },
-        {
-          "title": "كيف تتحول حقوق العملاء إلى أرباح وميزة تنافسية؟.. تفاصيل برنامج صديق المستهلك للموردين",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTjFRQnhVaHN6dzlnUkNrNjF0N3ZwRU9KQzhfeF9tN1RJLWZadDB2b2Q0aW9TbGJMTjFWeURIQU1GXzRBVUdWNXlKZjItZ0dqR1hSVU43MGJiaVRIZE16X1B0Vkt0dGFvYjJ2Z0xvU1pSb0VvdEF0WVdHU2t6U01vNnYtVzZfX1Z5QnhXNHZkOF8ta1VRQl96NTlTSVExRHJteGYtY241SHRLNFlGUkVIaWhxYmZsc2daWnFHd0ZpTFlEUjhGb1RUdVM5Mkp1ZHdpd1pyS0NMeFNXSDhpLWV5bS1acm5MSmI0Y01ickFsZVp4a3g0SjhPaWxWUFhQclJWSVZTNGdWaHYxNXpwSk54NEhDVkxSUkVQaGhFbnpOSjhHS2NWUW92TzhxaW5nZXpRcHBOelk5R0xGUnpVUHF5RldkaUhPQ0ItU1NEUWdIaDBYVHRIOWVNWExHc1JTdmRtOS04Rkl2a0tCak9QS29DWUVEUGgzTnFzRUYzdVpTcWJaY0RGSWQtcGZTS1Q1el9PS0J4cnczMXdRdGVkNTQ4eDU0cjZQXzZrdG5kZllCbC0wemFFamVBblpVS1VxUmxUdWEwbGQwOTFwXzlPcDd1WkhEdG51NE5ZektYQS1XSXNfZzFINzljNS0zWG5KUldVUEFJZTZ3WS1qck8yMndR0gH6A0FVX3lxTFBLLThtaVhwb2xPejFoSERlR1lHbmRNc29lQ1JveXVIZ1NRa0lGeng4VWpneDlyc3Fqc09IREdlSTJybW9lV21KU3RPMlBsT1VDaWMySWdjYlNPWWduVDQ0bzVsNmlXamJOeWVkMG1xTDh6ckxYWjFFV2JIczhKNk5iSnh4ZTd6V3AybHUzOXBpMDBDZnBSZEUxbTM3OEI3X2FjSW9ub3Q3OVVuTFh6TG84Y0I3NkJnRzNjYTFsVjVZY0tfR05rTkQyZFc2NUlMcUUtelVjLTBiSWc0V29WLTdidjNXNXRjbTZrS1ZCSjJMNnJZbWJfeHJuWk1xSlBPQWVDVHhFQzBlOWh1WnQ0WGZYem9sZTk2WlNNeE5ua1BiQzZyVThnQzcxeG1xcDV2a3RTNm53QTU2eG5PaE9Pd0p0ZS1hU2J6aHZFTnRTam0yODFxc2o1Y1MxZE9NOEF4M2ZrTm8wOG9xR1ZaVDQ2dklkZHJEUXJETXBUUFVnQTdOUkRmQlVaSi1NZ1hWQkhfU0ZjalRqVFk1X3R3TUhxaTRWVGRoR0JJdkRIS2YwemJrVlVWbl9NVzhSVlFmTEstcGRHRm1NUEtDUmstak1iblVKWmNrSVBLUW53NGpUOGVOQkFpU2kzYTQ1c0w4UDVjUWRTVlVZMV9XdDZn?oc=5",
-          "date": "Mon, 21 Dec 2026 10:55:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "22:07",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
         {
@@ -122,12 +122,6 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
-        },
-        {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Mon, 21 Dec 2026 14:29:46 GMT"
         },
         {
           "title": "تقرير: فروع الجامعات الأجنبية في مصر ترتفع إلى 12 خلال 2026",
@@ -146,25 +140,31 @@
           "src": "موقع مصر الإخباري",
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSGtRc3Vra25xNUxSOXZsXzVweGJReFRFRVRoZTN4MUVWeWxWc1A4V3VrMEN2YUhHOENvWlR1cUN2SDl6UFdmdTd3cHlhbmRFNld5ZEc1VXBIOHFIZnBpZTRRTU1iRU9aOWJhRks5aW9HQ3BiZkQxTjlDU0VOTUUtN09vRVU1SHpoRG1OcXN0aGExVUN5NDhqVGZaSGFlUkk2enNORE5Pbm5vNzlJWXFETk44dmg0dDRhc0tzaWVFdWl3c3l0VGlNUVo1N0dKTG9qZGdzZEt6cGhCQUZRVjlvSG9tU0VMaThXODJKczlwcFFUTkY4dThjc2o1dDN2dVNvZVNhajM1QmhrVlpUUWlzRkVHUjlFMFZxUUNLVm1QYVBVcHc1YTdfZDdhVGtJaWtLWEF5ZEZJWkhTQ2My?oc=5",
           "date": "Mon, 21 Dec 2026 13:11:54 GMT"
+        },
+        {
+          "title": "التعليم العالي: ارتفاع أفرع الجامعات الأجنبية في مصر إلى 12 فرعًا تضم 155 برنامجًا",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMWN3aXVHUnFteEl4LTJJb3R6eVVhOVA5RG05Q1hueF83TDFodEVYYW9tS0hYWmxtbFphVWt3TjIxeFpxUXoyX2FfNVM?oc=5",
+          "date": "Mon, 21 Dec 2026 13:03:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "22:07",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMkhEenBQS3ptamtKX1c0aW5LOGFDQXRNYW9PX08xUE1JbHBTaEhVWmRMOUhwMHd0ZmJxTTBNQzlhOUtRNnhLVDRMVDRfZXRBcXk5b1FXZlY3clBZakQw?oc=5",
+          "date": "Mon, 21 Dec 2026 20:10:00 GMT"
+        },
         {
           "title": "رئيس جامعة المنوفية يثمن زيارة رئيس الوزراء وإشادته بمشروع توسعات معهد الأورام والمدينة الطبية",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWmM5blJPZUo2U2tHYmE5akU4bVJsN0RkZ2FmQkw2OEY3Y0g5eWVKQTJsSFV6bTA0ekZnUjVVeXh1d0VlRkVoWk5NMS1zdldISHVhcHREbU1pWUxidm1RVmw5QUx1YVdvYW1fbTYybHZvclcwZ1p2QXA1Z3g0ZjBDaGMwa0h5bnJOM0FVcjZKN2J4X2RGcUMwb3BxYzRVSzROV2liSzRhYWdycHlvREc0c1pqSTg2Z2xsM2xOd3JRc2d2ZEZyYU5qN0t5VHdxYmRlRVNqd05UbG5pSGpPZGxJVmFjOWRGTVFlcHlndEtxZFVaOG9MSGtrcFJHTC0wUVhDTGk4V2Iwa1d5aExPTWxKMFdhVUZTS3IxdXNOZmZKdk5PTVIxVFp5eFFZNHlOeXhuOXd1U29pa0h0X3dwRTVtcWNHbjE5eGJLRmYxYllMOTZ6QzdFODRVUVd5TU83MWlwVzBDb3VibE05ZWhYbUdubmhUWEJqek0?oc=5",
           "date": "Mon, 21 Dec 2026 20:02:54 GMT"
-        },
-        {
-          "title": "تحرير 25 محضرًا تموينيًا خلال حملات رقابية بالمنوفية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ja0VlaWFjQ1RHc1o4dGdDcFJyN3ZoSlFXdExsN25oMHpnYzB0bmxJN2lHSm5uU25NY3lLS3YyRkRSQlZGaUtZY2tqSTFpcEc1aWc?oc=5",
-          "date": "Mon, 21 Dec 2026 19:35:48 GMT"
         },
         {
           "title": "كانت راجعه من فرح.. مصرع سيدة إصطدم بها ميكروباص في المنوفية",
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "9:45 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
