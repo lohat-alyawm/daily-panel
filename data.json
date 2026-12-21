@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:07:05+02:00",
+  "generatedAt": "2026-12-21T04:50:02+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "04:00",
+      "updated": "04:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · صافي تقريبًا"
+          "value": "7° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,14 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "04:07",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
         {
           "title": "جهاز حماية المستهلك يطلق برنامجا لمنح الشركات والتجار شهادة ثقة.. والإعلان عن الملتزمين يناير المقبل",
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWs2eEtMWWoyWllYVXM4c3Q3Xy1SU3h2ektNeFI4Umd5M2VsNFRpTzhBd3RRdWJRZlM1Y1JxbU1ZcTVFNExLb2dVbGRqUWlqSENwZlNsdFl4YzgzTDhrSUFrR3gxWmw4ZE9HVVU0eENaMHdtOXpKSVZ1WUxBdjEyVzdfRzh0N0daa3RFaHI0M2c1Ym03SDhTc2d3eUZnV3dGN3ZOM0ZzVQ?oc=5",
-          "date": "Sun, 20 Dec 2026 23:42:43 GMT"
+          "date": "Sun, 20 Dec 2026 23:43:55 GMT"
         },
         {
           "title": "مصر: قانون حماية المنافسة يمنح الحكومة صلاحية تحديد أسعار المنتجات الأساسية ويتوسع في معاقبة المخالفين",
@@ -83,7 +83,7 @@
         {
           "title": "«صديق المستهلك».. علامة ثقة جديدة بالأسواق",
           "src": "الجريدة العقارية",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdxQldGRWNOREJha0FsYlNnWWdnSFNwalZhUmp5Tmc0Y0haM0ZqZkNDUU9EMzg0QUFlRmdLaTl0Q0YydW44ZFVld1NHR0ExN2szUWhOZ2VxQUZCOHZoa18tdXo3Mm02Mmt5czE3dnNLY1VLbjRiREdlazBoQ3UzUmp4cy04REdVSFhQTkM4X29iejRaTFEwNXdiMUlobDJ3TTVFRDI0VUpxcXcwZTk1UEd1N25CZzND?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnppcEhpQmpIX1dXUU9qUEs5ajY1N0xvb3ZYTXNJOTVMTlcxV1FRcFNzb1l0SGtoMHB4QXhTdk9GVkJDeEwyejg4bTh5TDFfbkRGU0FkQ0RoeUNDR0hFYWpHSGFRSHNES014QUFQWV8wYVdKN2tUWnFpZUhSSDFBenRQc0EtZ2JSVzFRVWxTTGRCNXltOGtkbnJHTWgwSE8xYjZHZFQ2NTRiN1pEcVhUQnVOQXpQV0VmSHV5X1NB?oc=5",
           "date": "Sun, 20 Dec 2026 20:38:55 GMT"
         },
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "04:07",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "04:07",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
         {
@@ -167,10 +167,10 @@
           "date": "Sun, 20 Dec 2026 21:58:05 GMT"
         },
         {
-          "title": "مشروع تطوير عواصم المحافظات.. نموذج متكامل للارتقاء بجودة الحياة شاهد هذا الفيديو من داخل مشروع «رؤية.. دارة» السكني…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxPQV9JUFppTmJZZGF0Y21SdS1uSDdDajRYMVlYbHlnM0JXLW81S3N4Vk8wdVduMnd3bUVDNU0yVUk1cFJFNmQtOV92Zm52bE9ZNUVVa0lBa2Z0TWFWV01zYUR0cGlKYVkzWmU0eXhreDJBZVhYbkpYeC1ocEdVbDZnc24zWXI5TDBuTjJpV3ZMOXAzVjU5MjNMSVp6RVNOei1NZTRFQnJxaktNeEJoLXdMd2gzSmJ6RllkTDFFUkVNUjJMWjJ4QU9XdF9xREdjRU9wRW9DNUlxQXluRmtYZ08wMzZiMS1fWUVwNnRCdHZRNjFpUmUtQUJLLU1aM3pyaVJTZGVwWFlqc0p2dWNKUVItZ200bHA5UTlXVG5sMnhRRk1lRUpSY2xnOG1rU1FVa2RsblFKc2NUTlJsMHk2NjJuc3VfVmU0M01YdUhkVFlGS09yZWtob0dGUVRiWVpDaVBIQTQwUUVZZFRNcTNsX2I4Qk51SVhqT3FUcHN1eGZtS0N5TnVSQlE2TktrSTlWOXhHTmxrbklqOC1PZlZXWnNsZE55NUY1SlhneFpNV1MzdkFMZDh3RFBlbnpEakttM25Xamc1YTZRWWZaNS1aR2c5UTJ0X2NOdGZPXzFrY2V0Q3UyNk5oRzVSYjVPb3cxd3Vkem0yODFYQ2tQeVp3RTU4TS1QbzhiV1VSb0Q0MmpKa2JyQTdEQUdJSElQTEduOEhHcVdEUHhXNVhTYTNSWDRhcGFfLVhiaEZuOGdweVBkWWZZZ2hkRG50WlI3UTBsV2xWdTV5bXc3QVVWYmphMEZtT1NaUS11TnBuUmdmSXQ5RHV6SlpSRVlFN3JpV1dyWVg1U0lZVDl5dmwxb3FwQjNTbjBvbTVjbkR3bDIyR2JDb1MyQmM?oc=5",
-          "date": "Sun, 20 Dec 2026 20:20:03 GMT"
+          "title": "رئيس مجلس الوزراء خلال جولته بعدد من المشروعات التعليمية والصحية والعمرانية بالمنوفية تطوير الصناعة وتعميق المكون الم…",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV0U1dWRzNVNMQTdjdG9OTzBhSHo4X0VLRjBIQXUyaWVlNlhfUl9oUnhTWkNSTjVRWEFBNDVSYUlGVWNDdjU1X25IZEliS1k1QV81RG00TkUtNmxSSGFKanAxOWdCcVRhVE5aMDctRVNfajd5QVZzOVpOY3Vrb0FmUWJtM2FCRW9fMTlkOEdWTzBfcUN1Q3Q4YmY2WWZfdmRLU3JqaWtWcVhrTHR1N1dsMVc5MHpFbV9PQWtnQUZwLW4xUVlhWE9FSFB2NXBRTzc4QWRodVFWNDFxTDRUVWo4azZyZDh1cmVXT29BeDFrMWVyMFFlQ2EtajVOZkVPcm9OUVI5RUtkRGpkV1FrdDVzSzViUXFXQ25fOXFDZFRBWFBQVEJyTll2eEYxaVhjTkdjQWlYZUN0algtSFBHTjNHTFZlVVA2ZjZsRnRraTFDZWUxQU0yUHdqeEh2Mm5vRnE5NXRMZFpCdGJZVW5OdmVxbWsxZ2FDSkg0U1FSQjI3amhyelpDdndHVENKSnpYM3lwbW5TMFVmUENab0F3aGJkRlhyX3VodUpQZEVCY1VLRUhmRkZWQ2xVX3c2dTVhZzctMEVvbERicU9jcTRsT1BNMVNxS3FkRDRrazZUZXNrSEo?oc=5",
+          "date": "Sun, 20 Dec 2026 21:46:04 GMT"
         },
         {
           "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "3:30 ص",
+      "updated": "4:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
