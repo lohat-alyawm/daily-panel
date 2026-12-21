@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:04:07+02:00",
+  "generatedAt": "2026-12-21T16:51:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · صافي تقريبًا"
+          "value": "20° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "16:04",
+      "updated": "16:51",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "16:04",
+      "updated": "16:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "تقرير: فروع الجامعات الأجنبية في مصر ترتفع إلى 12 خلال 2026",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbVhhMkIzcHdqaHhXYkVYb29hVXhUYTN2cDVBTXdXVlBBVmlkcTVYZHZxb19Fb1c3X2FrX2l3Z1U2Q0hMTG15dmQ4bzF3WW12Sjk2bU45MDl3VEo1OWtFaU1MSzdnaTRqRW9kSDNnMmFmVjlxLUljRzZTb2FkcGE3T0tqckdJdXRqWm9KZ3luRm10My0xQU1RVXQzMFJQel9EdzdLMHZhTjhYU3Y2LVlJZUNONS1adUNodnNhNVlkOUdBVXpmNll5OHltUU9OUEdBaTg5SzVRSV8wdlhHOTd4T01NT1hlMkt3YVp6Y3Z0SGpIUGxOZUJpaEZpM3A5MGtlMWx6amcxel9xa0RQQUR4eXlmR2c1QmVuSlZjV1BZblp0V3VKMHh1ajdrWFVMTmU5T2pkYlZDamt2c1Y0ZEF5bENadG9UbDVWQTdoN0Y1UlpNZGE1ZHMwbERNd0xzX0paOU9PeWtn?oc=5",
+          "date": "Mon, 21 Dec 2026 13:40:22 GMT"
+        },
         {
           "title": "التعليم العالي: ارتفاع أفرع الجامعات الأجنبية في مصر إلى 12 فرعًا تضم 155 برنامجًا",
           "src": "البوابة نيوز",
@@ -140,18 +146,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
           "date": "Sun, 20 Dec 2026 18:41:55 GMT"
-        },
-        {
-          "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
-          "src": "أموال الغد",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaUN2VE5UZXZZdHFfVU1EVXhWMHZLM2JjUEtqdl81VWYyYVdKWVdGYTljSlRBSmkyUmwydUkwNG9KU0N0NFlVZjNmcTZzQjg4MklQOTZwM0pSSHppVDNoWkxfQ1lTazRLbDQ3Tk5HeXZncUNKVFlDc2NEZWp3NUo1Wk4tVEpRTzV1S3lGeTR2bWM4S2g0b051anRpcVNVcXJWOG83RUlEcWQ2RDNDRnRCMGdITm5nYnByWE5JczNuNTdrcXdSWExzRFJhVnp6aEVqZW54LXZEUnNPamxDSHc5QURyNEdTYl9FYlpNRXhsQkp5U1pKdTlyTHlLc0FQc1MxNjJRRkhvM182eUNsem55cG1uN0NDQy1kSmt4emJnTkNpdDd3aG1UVmdTc20wTTROS1hndHhhSVdkNXN6T0RNTS1NSzJkYVFTMEtLbFEtOHhFMFk?oc=5",
-          "date": "Sun, 20 Dec 2026 18:11:15 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "16:04",
+      "updated": "16:51",
       "source": "Google News",
       "items": [
         {
@@ -194,23 +194,23 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "3:45 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6560.0,
-          "bid": 6537.0
+          "ask": 6549.0,
+          "bid": 6526.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5740.0,
-          "bid": 5720.0
+          "ask": 5735.0,
+          "bid": 5715.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4920.0,
-          "bid": 4903.0
+          "ask": 4916.0,
+          "bid": 4899.0
         }
       ]
     },
