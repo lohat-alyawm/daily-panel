@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:48:35+02:00",
+  "generatedAt": "2026-12-21T13:04:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "12:45",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "12:48",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
         {
@@ -99,16 +99,16 @@
           "date": "Mon, 21 Dec 2026 00:03:44 GMT"
         },
         {
-          "title": "جهاز حماية المستهلك يطلق برنامجا لمنح الشركات والتجار شهادة ثقة.. والإعلان عن الملتزمين يناير المقبل",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWs2eEtMWWoyWllYVXM4c3Q3Xy1SU3h2ektNeFI4Umd5M2VsNFRpTzhBd3RRdWJRZlM1Y1JxbU1ZcTVFNExLb2dVbGRqUWlqSENwZlNsdFl4YzgzTDhrSUFrR3gxWmw4ZE9HVVU0eENaMHdtOXpKSVZ1WUxBdjEyVzdfRzh0N0daa3RFaHI0M2c1Ym03SDhTc2d3eUZnV3dGN3ZOM0ZzVQ?oc=5",
-          "date": "Sun, 20 Dec 2026 23:43:55 GMT"
+          "title": "شهادة «صديق المستهلك» للتجار والمصنعين الملتزمين",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNSnR4UnlHNXJRTVkxYkVaMUloZzl0N0pxNlBYZ1JDYjM1ZW9kSU15SU9DQmtVZUlGNFR0SEVpVEZVdkpvQ1FVUHcyM2NfVkw4RHFDTkJWcHl4VmRrajVrT0FwRnpteGVTaFdmYjR2Zm1VVEFSNWRHc1dpTlRTV3BjRUU0NDdVYmtSZ3g5a1U4QXVZNFI3WWM5aVNoSGFrdFNBd3dqSHp6MC10dTgxWWtSUlNJX2NWcGpZMXdRTlJSNUdKNXNaMWJrQktxYTdWWkxLcGJBQ3ZXaDIzN2lad1JLUXNtUS1iaHZHeHEyWXV2M3pNaXQtU0dfT2pjSTFEMlhPZk94RDc2Y245X1B1S1ZnTEdNMlVpbHFUdnZ5UE9YbzNvTjRILTBnWGJRa01ROGhxUFdMdW1yVE5oM3dmZkJsc2U2eEhsSndlQVpmLTdLV1R5TVREckMyS2RIQ3NWSmRmRV9KcXEwd1RvN1oycjVIT2JvSmQ2UFFnUlplN3luM2xvNGtCSDBTcnBXaVdNelRscHdQTTlpWjNSdVBHb1lDbGZseEpvRHo0NzktTG8yUDREZ1hLZ0lsZnBsWTMxT0oybmhHcDlaZExtMC1SdnhuU2J5WnlKWVBHUnBfdEpuNG5iLXRpbGFONm4wdkdaZzRRYVhfQ19zLVpwbjA?oc=5",
+          "date": "Sun, 20 Dec 2026 21:45:02 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "12:48",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
         {
@@ -151,14 +151,14 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "12:48",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
         {
           "title": "فتح التقديم لشغل منصب مدير إدارة التمريض بصحة المنوفية.. الشروط والمستندات",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPWjZDdnVxMkpja2NpdkJtUjZUMGpUa1hSTXJRcTlBODc1Y2ttdDBjV3laNm1EaXN4U2ViaGpoUzVaRVhJd3NDNTF2QTViczlkMGg1N3NYcF9OWlBqVjg1azNFTW5tRXV2OGNPYkNpNlhGdzZBUHRHcjBxOURMVDJZQVJrbkFOTENhOW5iYlB3WDhhYnhCWFZpRVE5ZTJzX0FTV2pWTDZnSmhJN2FQVWdORnB4ZUhvT3EtSTV5cC16cTQtelVkOEozLXRrTkhUR1N5NlV4T21xeXRqN0d0a0R6dlphalNkZmlMVmp6UFFDcjdtTXNwekJid3J4REh2ZTlGS3R6M1NFWWRiUEd6cF8xXzZKcER4eGxmTEx3djBLQV9fVW52Q0sxZlR1Q3pZNnFjQnc1dVYxWEw4WUk1dzFiX0Q5Nk5RbUZXWWdibXhWbnQ0cUZtLWN0T0MxZlBoVVI2d1oxZ3A3YllRRkFXUFlCZmIwMmhkN0d2ZmRmUERTaF82VXBKU0xSSl9USmNRam1admFmQ0ZZREoyZEZyWGpZOFpqaXk3S19seVBQdGJXRTA2QVVjM3FQekpuY1Q4UE9WTElVM1psTGUyMjVGRkxWSjRFYnoxY1Zjdzk2Y2wtMGwwM1lCTDhsSk1HTXRNelo5eURRQ3JJUDd4M184QTlrZWg5TV9ucEXSAYIEQVVfeXFMUFZhVXhVQ2g0WjRxNVZ3cC1WNS1kNE1ONHhoay1WNFk0dWZxYk4zY3pyc2NQM1FBT3BGdXNCdG56ckJaQXUzcUo0cXJ3NS1GajF6NWVmSzNPOHY5ZEhuaVpBLU85Qi1CanZmSFZsX01ab3A0c0ZHX0QySl85SUZaaWJEdmUyWjh0b0lZcTQ2QnlKWUhBM1ZBaG10ckdrclozelZqcWlqbkI5SnVYUGJTRjB2YzdlbmRFa2dYa3RLRE1uak1VMGJRUzRRbk5aQWFpdmtCQVRPZGZNVEZBRmF1RFJWdWhXdG9FUmlEb1dpcjhSb0FmZDd0c0U5cUllWG1vVWxBM0lNODhuMkdOaTNUYXFEVU9ZSUNRenpqTEQtQW1WWFlrR2V2bFdpeXVSbUVaUEc1clZ4Mkx3cFlZcHo0aHhmaUY4MWdMbjdzQjNMbUhMRmhiN2ZFaTU0dVl5b1pGU2ZDWnl5Y0ZEdlU3dFJYU0d6UlY2Yy1YaTRvVmdhZnc0M3dGWkRidnpDci1MaWdFVUZLdWtXLTY4WVhweUZOenE4dzFHUXVGMDVKckMxUlZOQXhET3BzM3RDMzdjdWd0eG9mWEwzT2lqeWNXRWVjU3U1c2RlcUJWT2tWWjBBUjhmajNieEpmcFpyanBmX0JoakM5aEd6MFRjYzZBWUI4T2pHUQ?oc=5",
-          "date": "Mon, 21 Dec 2026 10:41:54 GMT"
+          "date": "Mon, 21 Dec 2026 10:39:00 GMT"
         },
         {
           "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 21-12-2026 في المنوفية",
@@ -194,13 +194,13 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "12:00 م",
+      "updated": "12:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6600.0,
-          "bid": 6566.0
+          "ask": 6594.0,
+          "bid": 6560.0
         },
         {
           "k": "عيار ٢١",
@@ -209,8 +209,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4950.0,
-          "bid": 4924.0
+          "ask": 4946.0,
+          "bid": 4920.0
         }
       ]
     },
