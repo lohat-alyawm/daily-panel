@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:54:12+02:00",
+  "generatedAt": "2026-12-21T12:03:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "11:54",
+      "updated": "12:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 2 طن مواد غذائية مجهولة المصدر في حملات رقابية بالشرقية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNXRTXzczaEpvMGY4ZzRUZUc4T3ZYX096eGhRWDNubHh5MkhpTk9PZGZfUTBTR0tueHlEMXVDUGxjaC0xblItY3d3OTdDaE40c1dDM1ptNllmVGQ1elln?oc=5",
+          "date": "Mon, 21 Dec 2026 09:53:00 GMT"
+        },
         {
           "title": "شهادة «صديق المستهلك» 2027.. شروط التقديم ومعايير التقييم ومدة الاعتماد",
           "src": "صدى العرب",
@@ -97,18 +103,12 @@
           "src": "الجريدة العقارية",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnppcEhpQmpIX1dXUU9qUEs5ajY1N0xvb3ZYTXNJOTVMTlcxV1FRcFNzb1l0SGtoMHB4QXhTdk9GVkJDeEwyejg4bTh5TDFfbkRGU0FkQ0RoeUNDR0hFYWpHSGFRSHNES014QUFQWV8wYVdKN2tUWnFpZUhSSDFBenRQc0EtZ2JSVzFRVWxTTGRCNXltOGtkbnJHTWgwSE8xYjZHZFQ2NTRiN1pEcVhUQnVOQXpQV0VmSHV5X1NB?oc=5",
           "date": "Sun, 20 Dec 2026 20:38:55 GMT"
-        },
-        {
-          "title": "تلاعب بتواريخ الصلاحية.. ضبط 1.25 طن من معجون الخوخ الشوكي بريف دمشق",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOTHlPOV9fOVRtN3JnUlU3LUQwTE1YbENyWHZLSGhNYUlyZEZHSmg1MV8zRWdqREF2M2dWdkhWRC1UNjhMak5ibkdYb2tsNVNyVWduU3haS1JNMGlkT18zTVFJYXZCNlVlQ0tWMVJIbGoydVROSmljSnl5ZjZrTWpScXBNMlpWdC15VzNyZFBreEY0a3AtS2JhcUZmdU03cVk5LUVjdk9EbkpCQXVLZHA3Wkphc1Q4MlhRbGRGQTJrbTcwbk83VTlOZDBzZ0lLVGpFaFJ6VjhkaHJHQTNqWHBubUJKcUJ3T2JhVTRqUDB0bElVanZwRG1fUDVueUdqam1VUFJEb0o5NEoydDRaXzNfWVg5dTNoT1kzR19GSWlyeXhtTjdJVlc4OEJBTkZnOWY2SDVvejNkZjhfdkE0WTZRMmFFQVV1U045RTdWdEVrNjhVY1hpWnVPU0VvSFlSU3pfZXczOUZwSGQ4SllFc1FXb1pnTkhmckZhYm5ZNHdVanBFbHZ5RmptVWZzeTlIaEhIVS1kcDZvWXZnY3dzbThqTlNUZ1cwRGZDamdnVkppaE1CZGRGVG45VDgxS1J3QWM2bVNIenFiSmtOUDloVGpwWEx2UTRfekx4N2pDZEpmejlnc2_SAegDQVVfeXFMUG1CNkdmX2xsVkNsVmh0d0hSU3RiS1Z4eGxBUDJQb1F6d1UyMzhqbzRpVlVfUGJTSERsRkNtSnRpSmN2QlRQLXZhdU85R1VoTnBOTjNtRXZ4bk5mTVd2U25HdXA4d01HRVFTODluSG80ZmNrUXc2QUEzd3VuT2ZJOWtwLWx5SHNKUEJHMjFHcFhYc1BzOXRmTmx2LVhTOFl5Q2NMXzNUVmFvLWhvV1VXZWZodFBzZGVLT2lBdU9JYjN0VnBsQzZISFFCczVyaEJwTHhEdHlmVVplb0NMaGZTUmVJOEE5ZGVsb190TUsxM3pFLVZHTTRDNjJlTE1mcll4MkhUMXZZUDE0SG5maThrRHRWWUxUMXpCNHM3d2Y3QzVLZW1oWHFvZm8yQjZuV1lrSEpwVkdmdTBNSk80eURCa1c1dF9oeERUcDhPTl95dW5vdDBpUTUyQ1lVZjYzRHEyVU1MbldkMVoyZ25fay1RUGM5NkVyOHRwUmJfREtjcWxqLS05bTduVENnVjJfd1JTYXJYRDVtdEhrcVNJbFBfcFJZeDJvYS1ZMFlyM2dnS0JxVm9NRTcwVEpUYkt6ZlZBNklQVDdFXzhsMGNhZlNFcnhtSHplcWFwd1ZMZEU0LWRGT3V3OWVpdWU?oc=5",
-          "date": "Sun, 20 Dec 2026 20:20:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "11:54",
+      "updated": "12:03",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "11:54",
+      "updated": "12:03",
       "source": "Google News",
       "items": [
         {
@@ -179,38 +179,38 @@
           "date": "Sun, 20 Dec 2026 21:58:05 GMT"
         },
         {
-          "title": "رئيس مجلس الوزراء خلال جولته بعدد من المشروعات التعليمية والصحية والعمرانية بالمنوفية تطوير الصناعة وتعميق المكون الم…",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV0U1dWRzNVNMQTdjdG9OTzBhSHo4X0VLRjBIQXUyaWVlNlhfUl9oUnhTWkNSTjVRWEFBNDVSYUlGVWNDdjU1X25IZEliS1k1QV81RG00TkUtNmxSSGFKanAxOWdCcVRhVE5aMDctRVNfajd5QVZzOVpOY3Vrb0FmUWJtM2FCRW9fMTlkOEdWTzBfcUN1Q3Q4YmY2WWZfdmRLU3JqaWtWcVhrTHR1N1dsMVc5MHpFbV9PQWtnQUZwLW4xUVlhWE9FSFB2NXBRTzc4QWRodVFWNDFxTDRUVWo4azZyZDh1cmVXT29BeDFrMWVyMFFlQ2EtajVOZkVPcm9OUVI5RUtkRGpkV1FrdDVzSzViUXFXQ25fOXFDZFRBWFBQVEJyTll2eEYxaVhjTkdjQWlYZUN0algtSFBHTjNHTFZlVVA2ZjZsRnRraTFDZWUxQU0yUHdqeEh2Mm5vRnE5NXRMZFpCdGJZVW5OdmVxbWsxZ2FDSkg0U1FSQjI3amhyelpDdndHVENKSnpYM3lwbW5TMFVmUENab0F3aGJkRlhyX3VodUpQZEVCY1VLRUhmRkZWQ2xVX3c2dTVhZzctMEVvbERicU9jcTRsT1BNMVNxS3FkRDRrazZUZXNrSEo?oc=5",
-          "date": "Sun, 20 Dec 2026 21:46:04 GMT"
-        },
-        {
           "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ejBNUElxckNUOGZuOWI0NEF6LW1nNGo0QVVoX0trRlVySENqOE9MLVlkYkQ2TDllTUF5aDVtbS1rNEdoa2lKN3JSTWoyVkVZZjhaQ2xn?oc=5",
           "date": "Sun, 20 Dec 2026 20:05:00 GMT"
+        },
+        {
+          "title": "الداخلية تعلن ضبط طرفي مشاجرة بسبب الجيرة في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRzUyN0g5dG9xZTJaUUxVYW1ZQWgzNVNRc3pHc1BpV0hxclIyTEpjbjlFMkttM3BLLXU2SjlzMkItNzdHNlJGQ2VXSjZkM2pldjhIR01jOF9Vd25MMjIwb0pJWHlvOFFNN2N3NmM4MFVrb2ZROFdIMWVjQXdRYTMxM3U3UTBOR1drSXVBczVPdm9iTWxfQ1JNcUJfQ1R6eDZHcng1Zk80ZlZBRE1oOGZHNWtOczZUakRJUGZsSnNmWWRvS08zdnF2bTNLaGxUWVRjZ1I5NWtWa1JybEE2SHpFT1dPemwza3FvbE5SVkVpazJIRkNQVkhiMWdPWDZaRVgzTWJjd25sRnV3SzBJbmFIYTZWcWVOcWtMaXdFSW1HRzMzTllUTXpqZ3JnTHRLeUY0ZE5BY3BmdkJWUFBEWjcySl82VlVrYUtkeHdld3JzN3J5Sk90SWloRl9nel9zaVRHRnJRWlA2U29COWF3dGhvR0FxUkxjRG1wcnNzSGFjR3AwS1YyN2FRNGpOSEh0aWlaMHlQNzM3cnRoam54SVNjVkVWVHR1cjJ3cjBJZUt1QUc0ejFvVmx3ZjJPaldra1RKN09iVDk2QnpZQkNKU1HSAcgDQVVfeXFMTmFZdU5FdjFWUVBGU1NNeEpCVnI1LXBBbktJdDUyYWlBRXQxajdLNURGQUU0LXE5Q0xtdHlOWTluQjdUQUN3eDVsZnpEbFBlRjE0MnJoNkl3TS05VmZWSWFkLV96eVRGWU1IWFM4Z3NWUGQ1WC12MUE2ZzJkY0F2SGpFT1Vzd1YxRFE3UmRyQXVvd0s4QXlFbjFvZ2c2Y3Q2SXZqemMzVlFjVFFuazFrSFFaWkcwM19TdHI5THpIOGlVU3RWRWVjbXk5UjNxMm1MWVBDYVM4TVJvUXRZd2VIamw5Z0dEcW5yRnlBNXdBQWlSbVh6Z2FCd1BWZ0ozRFk0cy1IUnBLQVBDazhEQlVHVTVLTjIwWDh1blpqODlYNVdielo3aVBPcDVReE9uV0pjT3U4dy1mc3hfLVg3Y21GWmZZeXJPZHdWSnl5aFhUUnMxakhTOHNXcHY4ZUJrNEp3YWtKa3AwS2FjQnlYVkRydDJ6LWZ1OWRoclVORGlVaW51QmNfVk5KWVJfeXV4clQyYjR6NVh1YmcxU2VVSV90T0M5cjNUY3RJekY1b0NKVEZucEJESXRsdEhHSU1DaVItUHkwMGFxdUph?oc=5",
+          "date": "Sun, 20 Dec 2026 19:37:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "11:00 ص",
+      "updated": "11:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6617.0,
-          "bid": 6594.0
+          "ask": 6594.0,
+          "bid": 6560.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5790.0,
-          "bid": 5770.0
+          "ask": 5770.0,
+          "bid": 5740.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4963.0,
-          "bid": 4946.0
+          "ask": 4946.0,
+          "bid": 4920.0
         }
       ]
     },
