@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:41:56+02:00",
+  "generatedAt": "2026-12-21T21:02:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "20:41",
+      "updated": "21:02",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "20:42",
+      "updated": "21:02",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "20:42",
+      "updated": "21:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "انهيار سقف منزل خالٍ من السكان بمدينة تلا في المنوفية دون إصابات",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHZmam0xUk0tZ3k2b202aDRDUm9HblRManFXRzBkcllud1JTR281VDJ3OFpYWEdDWFhuNi1rTGpSX0kyQ0NQdzZYV1N3SzVsdW1IN2g5WncyTVVfcUJr?oc=5",
+          "date": "Mon, 21 Dec 2026 18:54:00 GMT"
+        },
         {
           "title": "بمشاركة حسام موافي.. خبراء الطب يناقشون أحدث طرق علاج أمراض الكبد والحميات بالمنوفية",
           "src": "المصري اليوم",
@@ -183,34 +189,28 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xem1mb19oRWhwZFpaTUIxaF9hakEtNTVxQXJ1R285d1E0Z0tRb25ZMzh2RF9DbkFyMHFlZGtRdzdJcm9pdjFfUFRMc0FlMHU1UGxpZXItUmRINDFNanpV?oc=5",
           "date": "Mon, 21 Dec 2026 17:01:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية ترفع كفاءة الرعاية الأساسية وتذلل عقبات نفقة الدولة وتفعّل برنامج قلبك أمانة بجميع المنشآت",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
-          "date": "Mon, 21 Dec 2026 15:00:01 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "8:00 م",
+      "updated": "8:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6543.0,
-          "bid": 6520.0
+          "ask": 6537.0,
+          "bid": 6514.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5725.0,
-          "bid": 5705.0
+          "ask": 5720.0,
+          "bid": 5700.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4907.0,
-          "bid": 4890.0
+          "ask": 4903.0,
+          "bid": 4886.0
         }
       ]
     },
