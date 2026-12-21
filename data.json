@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-21T23:37:10+02:00",
+  "generatedAt": "2026-12-22T00:03:11+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "FilGoal",
       "items": [
         {
-          "t": "16:45",
-          "home": "الرياض",
-          "away": "الهلال",
-          "comp": "الدوري السعودي للمحترفين"
+          "t": "17:00",
+          "home": "أبو قير للأسمدة",
+          "away": "وادي دجلة",
+          "comp": "الدوري المصري"
         },
         {
-          "t": "19:00",
-          "home": "الاتحاد",
-          "away": "الشباب",
-          "comp": "الدوري السعودي للمحترفين"
+          "t": "17:00",
+          "home": "بترول أسيوط",
+          "away": "الشرقية إنبي",
+          "comp": "الدوري المصري"
+        },
+        {
+          "t": "20:00",
+          "home": "البنك الأهلي",
+          "away": "القناة",
+          "comp": "الدوري المصري"
+        },
+        {
+          "t": "20:00",
+          "home": "غزل المحلة",
+          "away": "المقاولون العرب",
+          "comp": "الدوري المصري"
         },
         {
           "t": "20:45",
-          "home": "ريو أفي",
-          "away": "بنفيكا",
+          "home": "سبورتنج براجا",
+          "away": "أكاديميكو فيزيو",
           "comp": "الدوري البرتغالي"
         },
         {
-          "t": "22:00",
-          "home": "أتليتك بلباو",
-          "away": "ريال بيتيس",
-          "comp": "الدوري الإسباني"
-        },
-        {
-          "t": "22:00",
-          "home": "تشيلسي",
-          "away": "أستون فيلا",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
           "t": "22:45",
-          "home": "فاماليكاو",
-          "away": "بورتو",
+          "home": "سبورتنج لشبونة",
+          "away": "إشتوريل برايا",
           "comp": "الدوري البرتغالي"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-21",
-      "updated": "23:30",
+      "asOf": "2026-12-22",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -55,17 +55,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "22° / 7°"
+          "value": "24° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "24° / 8° · غايم"
+          "value": "23° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "23:37",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "23:37",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "23:37",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -166,6 +166,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWV9Dek80cmZaazR0dXVxbDN6aTF1bGdtVjh4NG9aNjBTQnRpM2s4dUhveHZSV1ZSQTJlZld6M3NGU0x5WWw2Z1dLS0dFTGRLM0FfUHJOOW0tQUp1WVRudzdPOGw4NXdDR0JyV2EyRTlQdmN3eTd4NU41Z0UtTzhFN3NjY1EwN0FjRFpMY2xzUmhWVXNmRjJrWXZpcFBxNy1NbHhuSklrbjFPbklsVjdtWXZDcEQ3WkdISWZLZTdmVFE1dVBud0NfM1Bqak1iRkg4eFIwejNhY0NncTlWcUszRnVjT3dOMmQwM05Wcy1KUFBPYm5Ca3FrcTN1UlBYVHhpUlJtVTFDVjlpYjZUUkVicU5pdTdvSXVDTXJtSU9TNmQ5NDJ4bWUydjI2NUJRYXd6T2lfVzdOZXRkOG9HWGJMajhGU1JGMHBwV1dDNnI5SzJaOVZyWGJPNEZzZF9XOW45T0V2dlEzS2lRR3dqSVUtNGhDakZCUmVLVlBZYzR3?oc=5",
           "date": "Mon, 21 Dec 2026 21:01:12 GMT"
+        },
+        {
+          "title": "مصرع شاب في حادث تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
+          "date": "Mon, 21 Dec 2026 20:40:54 GMT"
         },
         {
           "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
@@ -184,18 +190,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGk2VGp6YzRjQVk2NlA3TEtVSGc1bDBHN1czemhPZVNIUnNDTkFDcm92OWJSeGZ6V3FqdkhjWHd5ZVViZmFNUnhqdjNvdkM0dVY0TU5zb0JsUjA2YkwzSm5pSUZSSERwRktQVmlMZGJfZk43SFNJV05nLWRITjFMR0t5dVozSE1uTjNzUXVsdUo5SXQ0Y29sMkJpbUVFeW5Sa1hRZzlpd01HblhBdktDU0hZLXBpN0xNTUlsTE1aV3BQSEdSWGozQS01ZFRtWUd5dEtnZ3pOc04yT1U4SHc5RVZqckdzbmVObC1WVWV5Y0lwM1dPWXhSSGFsbHNnSGllRWMxUjQxNHMtSHFlMm80STRtaHk0ckZROGlpOHAwak1ZQUNqWEVXWkpCWVpoc1U2Wl9iVmdOMnlUUllXOGVIX3FJVXBMWUlHVTFkM05EenQzYVJ2MndXNVpvd0RnN1lsNDdYY2dRSDhncGUwY0dmd2xxWmhXaG5nWlVyTHBYem8wQlI2Q3VxcFdDV2Z4dVp5YnVpTGI5bGgwNGFzSU04NnFjN3FkcWg1UGYwQkpCXzVaME1wNlQzTjQ3RzRtQjZqcmd5Mi01c1FIWjMxeEpvM2xNOWFCTG5IbWZydG9jbzRNNFNkZTJjQndzbw?oc=5",
           "date": "Mon, 21 Dec 2026 19:25:56 GMT"
-        },
-        {
-          "title": "د. أحمد فرج : جامعة المنوفية تحتفل باليوبيل الذهبي",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQQmc4ZEo1MkRzMlN2bFVmcXJKYWdzY09lUnBVa0VfUWxCTlFNeC1sY1pIR05YNGVwVHFTb3p5bS1TcEV5dHBua3RRQ1liWXdqRlhjd3lac3NEMEF0OHdvT1hjS3JGYTFWWkItRUh6YW9VSU95Wm9WRDVhSWpKbFRpbW1JU0dLYy1iMDIxT2pKd09oa1QwdEszVWhIcVhIUTJZZGQtVExUcmhXcWRYOXJ3NFd6bm5pTFlrdVFfZl84U29zSXc1MXZDQndpcjgzOFY5NWlycTZNRlVIelZESzhVMEFTZ09NTmVNT0paNGJLdUw1WUxmTUEtT2ZLRzc2bnkySWFWMzgyQTd2Q3lySHBBazVLanFhWW53YjdhNUJMbEhKOVhTb2t6SHVXT2V6Rm9iaHJUZzlXWjRDUUVuOVZ0dGwzcUtDMVN1dm1odFh3amo3OWl3R0pKdzdTNVQxbzBHYWs5ekFKQW15U2lWQUQ4bEo2TTQtQ05OYWktU1JOYndVNWdWLVE1WFA0MldYa0NOQ0tBX0hha3pQZlN4bm1fZjdmZDFRcGs0c0pxR1dmLXF4UUNPTld4Wg?oc=5",
-          "date": "Mon, 21 Dec 2026 19:25:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "11:15 م",
+      "updated": "11:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
