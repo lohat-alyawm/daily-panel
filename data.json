@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:52:31+02:00",
+  "generatedAt": "2026-12-21T15:02:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "14:52",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "هيئة حماية المستهلك تستدعي مركبات هينو بسبب خلل فني",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zMUhZYmtPaVhMNDV3WjBXdVFaRGJLSVN2b1Q2RnFGMG91V0pWbDR6OEYzUElaakhWbWFv?oc=5",
+          "date": "Mon, 21 Dec 2026 13:00:04 GMT"
+        },
         {
           "title": "حجز أسماك مجهولة المصدر في الداخلة.. “حماية المستهلك” تطالب بتشديد مقاربة مسارات التسويق",
           "src": "كيفاش",
@@ -97,18 +103,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUjE3TEtEVC14dUZnX0F5SFZLU0NGdTZUdkg0TVhNVi0xaVRCYUo5Y2RfaHQzVm9qV0xJMjhiU3hTdklWT0x3TmQ4N19HQUQ0MTE2TG9n?oc=5",
           "date": "Mon, 21 Dec 2026 10:25:00 GMT"
-        },
-        {
-          "title": "\"حماة المستهلك\" يحذرون من الكحول مجهول المصدر قبيل \"رأس السنة\"",
-          "src": "Hespress",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMlNDSlZkOGI1T3piWWNyLWZtUVE0bFB4czVISW9BemRxdXpQRy02b0FLUTBBSW16NVlzZEVFbXM5WEpxcWdaV3pqdDAwblpibG1wT08wQlg2TWlaZDlPSFQxMWx5WmxBRUsyUGJEVVhPLTZ3NzNMbUtXRUJZZUN6T0hkZkhvUmZfcGtQemZBdVAwY2puRkxjeVV6LVhzWjhBSlo0T2NUMEZOdzEyVlo1OUExY1d0VWZEaTBtX21PUFhidXF6OVpKOGZBSi1RcHY4RXFQdzJyMTJySlZCTURkUGJlTWxmdXI5WTRtR2pEc2JPX0ZmS3Zsb3FLX3JURmVaSHZ2elI5Wml6S0JNQkpKVDRlNlVuYjFaUmIyaTNYdm0yZm9qUUtiT05ybzdMcDgtaDBReXpGTHh2R0U5LXZra3Q0MzF1eEducXZRMURB?oc=5",
-          "date": "Mon, 21 Dec 2026 10:04:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "14:52",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "14:52",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -194,23 +194,23 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "2:15 م",
+      "updated": "2:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6571.0,
-          "bid": 6548.0
+          "ask": 6566.0,
+          "bid": 6543.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5750.0,
-          "bid": 5730.0
+          "ask": 5745.0,
+          "bid": 5725.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4933.0,
-          "bid": 4916.0
+          "ask": 4924.0,
+          "bid": 4907.0
         }
       ]
     },
