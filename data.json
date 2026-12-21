@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:03:08+02:00",
+  "generatedAt": "2026-12-21T12:48:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "12:00",
+      "updated": "12:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غايم"
+          "value": "21° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "12:03",
+      "updated": "12:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك بالشرقية تضبط 2 طن مواد غذائية مجهولة المصدر | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUjE3TEtEVC14dUZnX0F5SFZLU0NGdTZUdkg0TVhNVi0xaVRCYUo5Y2RfaHQzVm9qV0xJMjhiU3hTdklWT0x3TmQ4N19HQUQ0MTE2TG9n?oc=5",
+          "date": "Mon, 21 Dec 2026 10:25:00 GMT"
+        },
+        {
+          "title": "\"حماة المستهلك\" يحذرون من الكحول مجهول المصدر قبيل \"رأس السنة\"",
+          "src": "Hespress",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMlNDSlZkOGI1T3piWWNyLWZtUVE0bFB4czVISW9BemRxdXpQRy02b0FLUTBBSW16NVlzZEVFbXM5WEpxcWdaV3pqdDAwblpibG1wT08wQlg2TWlaZDlPSFQxMWx5WmxBRUsyUGJEVVhPLTZ3NzNMbUtXRUJZZUN6T0hkZkhvUmZfcGtQemZBdVAwY2puRkxjeVV6LVhzWjhBSlo0T2NUMEZOdzEyVlo1OUExY1d0VWZEaTBtX21PUFhidXF6OVpKOGZBSi1RcHY4RXFQdzJyMTJySlZCTURkUGJlTWxmdXI5WTRtR2pEc2JPX0ZmS3Zsb3FLX3JURmVaSHZ2elI5Wml6S0JNQkpKVDRlNlVuYjFaUmIyaTNYdm0yZm9qUUtiT05ybzdMcDgtaDBReXpGTHh2R0U5LXZra3Q0MzF1eEducXZRMURB?oc=5",
+          "date": "Mon, 21 Dec 2026 10:04:38 GMT"
+        },
         {
           "title": "ضبط 2 طن مواد غذائية مجهولة المصدر في حملات رقابية بالشرقية",
           "src": "المصري اليوم",
@@ -91,24 +103,12 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWs2eEtMWWoyWllYVXM4c3Q3Xy1SU3h2ektNeFI4Umd5M2VsNFRpTzhBd3RRdWJRZlM1Y1JxbU1ZcTVFNExLb2dVbGRqUWlqSENwZlNsdFl4YzgzTDhrSUFrR3gxWmw4ZE9HVVU0eENaMHdtOXpKSVZ1WUxBdjEyVzdfRzh0N0daa3RFaHI0M2c1Ym03SDhTc2d3eUZnV3dGN3ZOM0ZzVQ?oc=5",
           "date": "Sun, 20 Dec 2026 23:43:55 GMT"
-        },
-        {
-          "title": "مصر: قانون حماية المنافسة يمنح الحكومة صلاحية تحديد أسعار المنتجات الأساسية ويتوسع في معاقبة المخالفين",
-          "src": "بوابة التكنولوجيا المالية",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaTm9wbm44T1E5YjBDZkxOTUJwWWdFVTVsdWtNYkZFYlNsdmFyU3lKdW9uM0R5bGFlQ3pDc25nMWtRNnY5?oc=5",
-          "date": "Sun, 20 Dec 2026 20:59:59 GMT"
-        },
-        {
-          "title": "«صديق المستهلك».. علامة ثقة جديدة بالأسواق",
-          "src": "الجريدة العقارية",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnppcEhpQmpIX1dXUU9qUEs5ajY1N0xvb3ZYTXNJOTVMTlcxV1FRcFNzb1l0SGtoMHB4QXhTdk9GVkJDeEwyejg4bTh5TDFfbkRGU0FkQ0RoeUNDR0hFYWpHSGFRSHNES014QUFQWV8wYVdKN2tUWnFpZUhSSDFBenRQc0EtZ2JSVzFRVWxTTGRCNXltOGtkbnJHTWgwSE8xYjZHZFQ2NTRiN1pEcVhUQnVOQXpQV0VmSHV5X1NB?oc=5",
-          "date": "Sun, 20 Dec 2026 20:38:55 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "12:03",
+      "updated": "12:48",
       "source": "Google News",
       "items": [
         {
@@ -151,14 +151,26 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "12:03",
+      "updated": "12:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "فتح التقديم لشغل منصب مدير إدارة التمريض بصحة المنوفية.. الشروط والمستندات",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPWjZDdnVxMkpja2NpdkJtUjZUMGpUa1hSTXJRcTlBODc1Y2ttdDBjV3laNm1EaXN4U2ViaGpoUzVaRVhJd3NDNTF2QTViczlkMGg1N3NYcF9OWlBqVjg1azNFTW5tRXV2OGNPYkNpNlhGdzZBUHRHcjBxOURMVDJZQVJrbkFOTENhOW5iYlB3WDhhYnhCWFZpRVE5ZTJzX0FTV2pWTDZnSmhJN2FQVWdORnB4ZUhvT3EtSTV5cC16cTQtelVkOEozLXRrTkhUR1N5NlV4T21xeXRqN0d0a0R6dlphalNkZmlMVmp6UFFDcjdtTXNwekJid3J4REh2ZTlGS3R6M1NFWWRiUEd6cF8xXzZKcER4eGxmTEx3djBLQV9fVW52Q0sxZlR1Q3pZNnFjQnc1dVYxWEw4WUk1dzFiX0Q5Nk5RbUZXWWdibXhWbnQ0cUZtLWN0T0MxZlBoVVI2d1oxZ3A3YllRRkFXUFlCZmIwMmhkN0d2ZmRmUERTaF82VXBKU0xSSl9USmNRam1admFmQ0ZZREoyZEZyWGpZOFpqaXk3S19seVBQdGJXRTA2QVVjM3FQekpuY1Q4UE9WTElVM1psTGUyMjVGRkxWSjRFYnoxY1Zjdzk2Y2wtMGwwM1lCTDhsSk1HTXRNelo5eURRQ3JJUDd4M184QTlrZWg5TV9ucEXSAYIEQVVfeXFMUFZhVXhVQ2g0WjRxNVZ3cC1WNS1kNE1ONHhoay1WNFk0dWZxYk4zY3pyc2NQM1FBT3BGdXNCdG56ckJaQXUzcUo0cXJ3NS1GajF6NWVmSzNPOHY5ZEhuaVpBLU85Qi1CanZmSFZsX01ab3A0c0ZHX0QySl85SUZaaWJEdmUyWjh0b0lZcTQ2QnlKWUhBM1ZBaG10ckdrclozelZqcWlqbkI5SnVYUGJTRjB2YzdlbmRFa2dYa3RLRE1uak1VMGJRUzRRbk5aQWFpdmtCQVRPZGZNVEZBRmF1RFJWdWhXdG9FUmlEb1dpcjhSb0FmZDd0c0U5cUllWG1vVWxBM0lNODhuMkdOaTNUYXFEVU9ZSUNRenpqTEQtQW1WWFlrR2V2bFdpeXVSbUVaUEc1clZ4Mkx3cFlZcHo0aHhmaUY4MWdMbjdzQjNMbUhMRmhiN2ZFaTU0dVl5b1pGU2ZDWnl5Y0ZEdlU3dFJYU0d6UlY2Yy1YaTRvVmdhZnc0M3dGWkRidnpDci1MaWdFVUZLdWtXLTY4WVhweUZOenE4dzFHUXVGMDVKckMxUlZOQXhET3BzM3RDMzdjdWd0eG9mWEwzT2lqeWNXRWVjU3U1c2RlcUJWT2tWWjBBUjhmajNieEpmcFpyanBmX0JoakM5aEd6MFRjYzZBWUI4T2pHUQ?oc=5",
+          "date": "Mon, 21 Dec 2026 10:41:54 GMT"
+        },
         {
           "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 21-12-2026 في المنوفية",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNN2pURjJPVzRoMXNFMXU1bmVJWlFlLTVycG1PdktDUWtRbjRIalU0MlRBS0I2TzlYSE1kVmE1cUdKbnptME9GcElfSTlrRkE5SXgzN2xNZTBDYm5YOXlOV2JvblBjUHF3Q0hLOUdMcmNtUXkyQjIzZXpiQlA5ZU5PUDQxdFJ5YjEwQ3pQVVNyNGtFNUxDWWVNbjVDMVNpWk44WUR0bGx3NEpUTTdZWWNDRWYtb1lOVGw2ekhYOF8waGstd2J6YTNkYjlueVoxeGNXd0J4WTd0N3Nxc0Z1MkJXYWI4VlAxWV9reFMzRXNwM0IxSm00cF9WUmhhMjc3ZjR1XzFta2ZyanVwN2dEY2VKVXlOeXVCRXJQYnFSN0NxZmdyNzQ5SmEtZmpKZ1BYcDZuTTdMeDkyQ3BqQ1RzTG9zRG9zU3V3Z1ZOcEMxUnUyVXJSeFZkX0NJNi1hMGtQNW1sWVdEbl8tLXNRYlFoLURkeWFxV2M0WnEtbFB6QUp0Q3FXdG8xMnlVMGFjQjFDRktLUzJwRk5yTkdLVWd3bEZ2VS1NNklpVHVPa2xuUVV2SVZuX0owTzgxSnVtRDZJY0pWaDRxOHBKSVEybzQ4WUZHX2lB0gHMA0FVX3lxTE1xeDNZaVliN01fZUh0bU82WnZobXloUmh0eWk1QXBYWENyRGM1NnFsSXpUNDFzS0NsTW5pLVBkSjFWcnV4dEFmbWloM3ZLYTZaNmlvWTFDS1gtcG1OTWJLejZFTl9CZThmYmJVSjlpTERSSWE5TVlwQnYxM0c0c0xtU0Q5VWlobXVwblZZWV9fYjR6cmFoR2l6SjFOZkJKRl93dWFLMm9Jb28xRV95cndlRkxuN1BPZWFoTUdoZ1NKMGNRNEhSLWdkUU1UUE9COEpVLTZPNnE3ZURJek9EdjFsM0tHSTdYdkphcFFtNGxTOHA0dkphTFBUb0ctZms0RHlNNkNRanotMm4tSy1DT2U0QmltM3k5UTdtOTZ4c3dzazFFTDlZcGw3Mkg0aGFzVGpyRXluLXVEZzlNS3FsZzZGM2JsbXZuRXJySnJSYWVMQ09LU19jODVoeFdXeGY5R2JSQUZFbUF1c2ptdWZpVV9GVzdlNG53WnhmaFVwZ2JDbjdMbVZ3TElVOWQtZ1RzTHZjSGo2a3hwVTU3RGVBSjlHRFVOZUctcmllU2VjQnlTeVFkYWdUcm5QTE13ZlhidXhwSzI5dklwbnRBdnc?oc=5",
           "date": "Mon, 21 Dec 2026 09:03:00 GMT"
+        },
+        {
+          "title": "القاصد: اليوبيل الذهبي لجامعة المنوفية خمسون عامًا من العطاء والإنجاز.. ومسيرة ممتدة من التميز العلمي وخدمة المجتمع و…",
+          "src": "جريدة النهار المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzSlJZd0hfdEJfTGdnN2wzSS14UFg2V1g2eVhic0VGdjFzWGVFMlJ2eHh4aEljYm1QRS1RS3J4WndKVmpXdmNiNkFDenQ?oc=5",
+          "date": "Mon, 21 Dec 2026 07:44:50 GMT"
         },
         {
           "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب خلافات الجيرة في المنوفية",
@@ -177,30 +189,18 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzhKdFRPREZHZ0JsT01URF9Mc2sybWY1c05Dc0FEZEs4UXlvMEljbVNjNW5qbnFVVnRNNnp0RTRUNWo2dWN0R0dHajE2Rm5wWWo0VW41UF9GbmJLNmhEUmVyZUNGWnVQbDdfbjd2cGJobE9xcU4wb01fWVY1SnJ0ajFLZWlIWXB1RXpSUFVfbWVZM0ZiNUhHa3hwbGZhWjRNRGtGUG00Yw?oc=5",
           "date": "Sun, 20 Dec 2026 21:58:05 GMT"
-        },
-        {
-          "title": "خلافات الجيرة تنتهي بمشاجرة وسلاح أبيض في المنوفية.. وضبط المتورطين",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ejBNUElxckNUOGZuOWI0NEF6LW1nNGo0QVVoX0trRlVySENqOE9MLVlkYkQ2TDllTUF5aDVtbS1rNEdoa2lKN3JSTWoyVkVZZjhaQ2xn?oc=5",
-          "date": "Sun, 20 Dec 2026 20:05:00 GMT"
-        },
-        {
-          "title": "الداخلية تعلن ضبط طرفي مشاجرة بسبب الجيرة في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQRzUyN0g5dG9xZTJaUUxVYW1ZQWgzNVNRc3pHc1BpV0hxclIyTEpjbjlFMkttM3BLLXU2SjlzMkItNzdHNlJGQ2VXSjZkM2pldjhIR01jOF9Vd25MMjIwb0pJWHlvOFFNN2N3NmM4MFVrb2ZROFdIMWVjQXdRYTMxM3U3UTBOR1drSXVBczVPdm9iTWxfQ1JNcUJfQ1R6eDZHcng1Zk80ZlZBRE1oOGZHNWtOczZUakRJUGZsSnNmWWRvS08zdnF2bTNLaGxUWVRjZ1I5NWtWa1JybEE2SHpFT1dPemwza3FvbE5SVkVpazJIRkNQVkhiMWdPWDZaRVgzTWJjd25sRnV3SzBJbmFIYTZWcWVOcWtMaXdFSW1HRzMzTllUTXpqZ3JnTHRLeUY0ZE5BY3BmdkJWUFBEWjcySl82VlVrYUtkeHdld3JzN3J5Sk90SWloRl9nel9zaVRHRnJRWlA2U29COWF3dGhvR0FxUkxjRG1wcnNzSGFjR3AwS1YyN2FRNGpOSEh0aWlaMHlQNzM3cnRoam54SVNjVkVWVHR1cjJ3cjBJZUt1QUc0ejFvVmx3ZjJPaldra1RKN09iVDk2QnpZQkNKU1HSAcgDQVVfeXFMTmFZdU5FdjFWUVBGU1NNeEpCVnI1LXBBbktJdDUyYWlBRXQxajdLNURGQUU0LXE5Q0xtdHlOWTluQjdUQUN3eDVsZnpEbFBlRjE0MnJoNkl3TS05VmZWSWFkLV96eVRGWU1IWFM4Z3NWUGQ1WC12MUE2ZzJkY0F2SGpFT1Vzd1YxRFE3UmRyQXVvd0s4QXlFbjFvZ2c2Y3Q2SXZqemMzVlFjVFFuazFrSFFaWkcwM19TdHI5THpIOGlVU3RWRWVjbXk5UjNxMm1MWVBDYVM4TVJvUXRZd2VIamw5Z0dEcW5yRnlBNXdBQWlSbVh6Z2FCd1BWZ0ozRFk0cy1IUnBLQVBDazhEQlVHVTVLTjIwWDh1blpqODlYNVdielo3aVBPcDVReE9uV0pjT3U4dy1mc3hfLVg3Y21GWmZZeXJPZHdWSnl5aFhUUnMxakhTOHNXcHY4ZUJrNEp3YWtKa3AwS2FjQnlYVkRydDJ6LWZ1OWRoclVORGlVaW51QmNfVk5KWVJfeXV4clQyYjR6NVh1YmcxU2VVSV90T0M5cjNUY3RJekY1b0NKVEZucEJESXRsdEhHSU1DaVItUHkwMGFxdUph?oc=5",
-          "date": "Sun, 20 Dec 2026 19:37:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "11:45 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6594.0,
-          "bid": 6560.0
+          "ask": 6600.0,
+          "bid": 6566.0
         },
         {
           "k": "عيار ٢١",
@@ -209,8 +209,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4946.0,
-          "bid": 4920.0
+          "ask": 4950.0,
+          "bid": 4924.0
         }
       ]
     },
