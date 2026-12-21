@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:51:46+02:00",
+  "generatedAt": "2026-12-21T17:03:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "16:51",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "16:51",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,21 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "16:51",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "صحة المنوفية ترفع كفاءة الرعاية الأساسية وتذلل عقبات نفقة الدولة وتفعّل برنامج قلبك أمانة بجميع المنشآت",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2RjAzbVdVWGh0Q3BpNlp4azVzRlZzVXA2cUx5N2RldDdFQmpNdFV2aEEtMmFuZm5JU2MwdlhCLUVUTGFlOVE?oc=5",
+          "date": "Mon, 21 Dec 2026 15:00:01 GMT"
+        },
+        {
+          "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOanpYZm9HYXliY2F0QlU3Z0VicVMxeW94emtjQkotODBmbTZyT05PYkI4SDFXZzY2b1pQZjBMTjhFYWp0QjRYLXNkLWk3Q1h4aEdOZkhEOFVVUnZqbkdNTnc5eWpTeEg5ekRMT3dsT0ZUYldESjhLT0gycGRBY0Z5OHpzTGQzclZiWjByT0dHU3BqSWZVWlozbFZvclhodHpkTVJmVUtYMWFwMFFNS1d1WHl4YW9vcGZlMDVrMGZ1SlZhakNDVGN0WWZsVC1vd0JZWk16Y3VQQUFIYXBobGlhZXlpdThnZHloY2k3V1gxVVBXaWg1YkdOT1I1S1RBWUlyRjNtOHltSHZINjN4a0ZDaU81Um1hRG5yeVFGSGZXajVkTDlHRVNOY0lRWEQ1TWp5dFk4S1FLRWVhaXY5Um1OdUpDcVZ6TnpXN25FRWg1Y0pyZXpZeVR4R2xYN0pOczhRZ3U5QW5rWk1nTkt4cldrdDF6TnYzMUFYSWhJR1Z0blZFbnlGa3JXZnNiUHg1M3ZqeXBaTWdNanV5RlNWUDZIRmtuMzN0eVd2VWtvUndEcFBWNmphOFRnaXN2c0V5eTBaQ2hjdDNfNzVFWXpncW1IdGZtQXRTWFMxYXozeGFhVkRsTFBGdW5CUEhXb1BCb3dHSExTZ0xpYkpZeHRrTHF2cngyZ2dNQjZXZFpqbkRMdG5JTENfdXBXYXlPcXM?oc=5",
+          "date": "Mon, 21 Dec 2026 14:57:00 GMT"
+        },
         {
           "title": "تنظيم قافلة طبية للكشف على 110 مواطنا مجانا بالمنوفية",
           "src": "الوطن",
@@ -177,18 +189,6 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNeXFHZld0SlY1THVTNVFpSHRKQUkzVmktRndGampQenlfN3JfQkhfWnJ1RDlfclR1TmltRFFjOGJsdzBWMjBoc0lnRS1aOWk0NlNlbGN0UjQ2ZTF3dnJGSG9ya2xIeFlXUGxqRVJLbHRZS3B3eUY3MXF6b2ZSWDRZdU9vS2J6Vm52WVdZbkpSWUtsWGZ6RXBjSzBHWFJpR0YzYS1ZVW1Lak15a3I2MW1CZjN2bTcxS2NPV2NkeFltRTNGbnlmY3ZmUzV1ZHNpWnA0cXRfVFhiWkZKaEFNdHNkQ3ZNc3FmVUhiZHNmbEhhOTUwdkM4cEZtX2lYRkthdnZXSjJ1ZmlmT0c1OS1udHNmdGhibjJKM29jVVZzZzJyQnF1Q3FpNHVMZjl6c0VmckJyNWFaLUs3eEhEU2Q2eEJyRVBGck1FOU92MTBBUjB3NkJsNGtXclVld0ltN2h4bFZXOFBsLXFqSmFZRE4xX1c2VDFpekNjODR5Sy1FOXUxek9vdklET3l5NjFOQlYtWGpzVUtBbUVfR2RzSjh3ckttZHhVc2g5QkN3ZTBTRVR6NFBkNVlfRGVKcjkyRjdUOFhidkY5aTNnMnZTUjJxb1JxZ3I2MVUwV0tBVnRIS2plUGxndlc0dzV4enlfMUVJX0NzVkltMWtoRnA3b08tbmJZdFlOU0taYl93ajZWcTB2ZGJGSmxXTS1kUjNsWS1YdDhWVGloSGs3bnpZMkFWcEJyM2U2NEFJWFBtaU5FV2dxUE1ydUZQTHE4Tjh4cFFMZGRRNHRxQmdyRUtNdGtzVjI2VmhfdEw1YTBfVUY2cU0xeGJVeFk2VDhSNkluOWNOY004dlhCWG1CRlp5WXpLYWc?oc=5",
           "date": "Mon, 21 Dec 2026 13:17:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية جهود الوحدات المحلية فى رفع القمامة بعدد من المراكز والمدن",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOdGdDR05iTWh4NDN4Y1gwdHpFbGgyRTRjcktMQno5OWdkaXJWWDhhT1p3T2VwVWwtRFlJUGFURkdJUjZudkJ5R1RyZU9BZ2ZVNHZOX0g1cVJqWDFTX2RPV1RJcy1EdEtTZ29pbWZtMlVpLTRnaVBZQm5XaXJkaVdkX1lwZGFOLUhfMWRPZk1UU0ZRb3FNTzZGVi1SVC04NzRubnhiUWdGM0VPZFZxSGZLSmVTZ2NRelR3R1p2ZDdhaTJScEI2N0diSHBpZzJMTzlidGpBakZHMGJ1RnIxSG5jYXJfZU1QQUxteVJSd0dtbmhocXJEbHdGa2FwMXRYbkI1Rld1bkY0X3FBMzYtclJ5X1lvNHNaTC1Bb08wX3hsMHh3dW1laS1KMENiOW00eUlKa1lCQk1tS0ZIa29UVnJmbkhwakxzRVFPbkRIaVgwb1hvNVFiOHBpU2U5c0x4djZnTUlnSkdHdjFRTG45RkEteWZxOURLNkZlMm1CdEs2LUxfRWZTSlNxdlBIbVVmRVR4cG1ubzFaZi1uMVVZVkZPaWdXR002b2Y5Uk1zcWZHSzUydGV4Nmw4bFIycVpSZGJvM1JGMUNZbXVpbzNoczZKQnRUQ1psdU1FcWxRVDJwWXZtVHlRam0zMklhSDVfQWk1ZlQ0ei1uejBtMm1sSV9TaGVLb2pLb1R3bG56SWs4UmNaYnd3VG1KVFJoZ25XNldSOFVPRWQ3TmV3d1BRT3VGZzFfMkNSaWxNdnNsS2FTTndvTmlsb2ZHY0xKTUZxUWUyVzlER09RTGM4NnRidGtMdUg4eGEyZw?oc=5",
-          "date": "Mon, 21 Dec 2026 12:35:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية تعلن فتح باب التقديم لشغل وظيفة مدير إدارة التمريض.. الشروط والمستندات المطلوبة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSF9OdmUtMWQ0cXFLUmNkekJUNHdFVVFDbnVVcmctRllSbGV0cGNGUzdjT3NsbVFPNG1uZERCcmlnc19KZU80eHpza2pmRVlYRlNkMy10VHhwM0RC?oc=5",
-          "date": "Mon, 21 Dec 2026 11:55:48 GMT"
         }
       ]
     },
@@ -212,10 +212,11 @@
           "ask": 4916.0,
           "bid": 4899.0
         }
-      ]
+      ],
+      "carried": "ValueError: section returned no items"
     },
     "goods": {
-      "asOf": "2026-12-20",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
