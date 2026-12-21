@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:41:01+02:00",
+  "generatedAt": "2026-12-21T22:07:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "21:41",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "21:41",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -122,6 +122,12 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
+        },
+        {
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Mon, 21 Dec 2026 14:29:46 GMT"
         },
         {
           "title": "تقرير: فروع الجامعات الأجنبية في مصر ترتفع إلى 12 خلال 2026",
@@ -140,25 +146,25 @@
           "src": "موقع مصر الإخباري",
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSGtRc3Vra25xNUxSOXZsXzVweGJReFRFRVRoZTN4MUVWeWxWc1A4V3VrMEN2YUhHOENvWlR1cUN2SDl6UFdmdTd3cHlhbmRFNld5ZEc1VXBIOHFIZnBpZTRRTU1iRU9aOWJhRks5aW9HQ3BiZkQxTjlDU0VOTUUtN09vRVU1SHpoRG1OcXN0aGExVUN5NDhqVGZaSGFlUkk2enNORE5Pbm5vNzlJWXFETk44dmg0dDRhc0tzaWVFdWl3c3l0VGlNUVo1N0dKTG9qZGdzZEt6cGhCQUZRVjlvSG9tU0VMaThXODJKczlwcFFUTkY4dThjc2o1dDN2dVNvZVNhajM1QmhrVlpUUWlzRkVHUjlFMFZxUUNLVm1QYVBVcHc1YTdfZDdhVGtJaWtLWEF5ZEZJWkhTQ2My?oc=5",
           "date": "Mon, 21 Dec 2026 13:11:54 GMT"
-        },
-        {
-          "title": "التعليم العالي: ارتفاع أفرع الجامعات الأجنبية في مصر إلى 12 فرعًا تضم 155 برنامجًا",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMWN3aXVHUnFteEl4LTJJb3R6eVVhOVA5RG05Q1hueF83TDFodEVYYW9tS0hYWmxtbFphVWt3TjIxeFpxUXoyX2FfNVM?oc=5",
-          "date": "Mon, 21 Dec 2026 13:03:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "21:41",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس جامعة المنوفية يثمن زيارة رئيس الوزراء وإشادته بمشروع توسعات معهد الأورام والمدينة الطبية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWmM5blJPZUo2U2tHYmE5akU4bVJsN0RkZ2FmQkw2OEY3Y0g5eWVKQTJsSFV6bTA0ekZnUjVVeXh1d0VlRkVoWk5NMS1zdldISHVhcHREbU1pWUxidm1RVmw5QUx1YVdvYW1fbTYybHZvclcwZ1p2QXA1Z3g0ZjBDaGMwa0h5bnJOM0FVcjZKN2J4X2RGcUMwb3BxYzRVSzROV2liSzRhYWdycHlvREc0c1pqSTg2Z2xsM2xOd3JRc2d2ZEZyYU5qN0t5VHdxYmRlRVNqd05UbG5pSGpPZGxJVmFjOWRGTVFlcHlndEtxZFVaOG9MSGtrcFJHTC0wUVhDTGk4V2Iwa1d5aExPTWxKMFdhVUZTS3IxdXNOZmZKdk5PTVIxVFp5eFFZNHlOeXhuOXd1U29pa0h0X3dwRTVtcWNHbjE5eGJLRmYxYllMOTZ6QzdFODRVUVd5TU83MWlwVzBDb3VibE05ZWhYbUdubmhUWEJqek0?oc=5",
+          "date": "Mon, 21 Dec 2026 20:02:54 GMT"
+        },
         {
           "title": "تحرير 25 محضرًا تموينيًا خلال حملات رقابية بالمنوفية",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ja0VlaWFjQ1RHc1o4dGdDcFJyN3ZoSlFXdExsN25oMHpnYzB0bmxJN2lHSm5uU25NY3lLS3YyRkRSQlZGaUtZY2tqSTFpcEc1aWc?oc=5",
-          "date": "Mon, 21 Dec 2026 19:33:55 GMT"
+          "date": "Mon, 21 Dec 2026 19:35:48 GMT"
         },
         {
           "title": "كانت راجعه من فرح.. مصرع سيدة إصطدم بها ميكروباص في المنوفية",
@@ -183,18 +189,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzOWl6Qy1GdElHQmhLekVqdHh3dm5kUnNjdEJ5dENLd19IYzNwZDFadjVxcU5SNlQ4VUJKdEdra2ZmQTAzdGpDUjJHbU5ibnd6T0tqeS0tR3N6YWxqOVF3?oc=5",
           "date": "Mon, 21 Dec 2026 18:01:00 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الاثنين 21-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxORUoxUEJhQ1lVSjRLNkQ2eExIZGR1dlVEblVrcTVWUUE2Qzk2anJMQnRmak05R2ZXSEhiTzhib2Fza0l6WElHYUctdEVFTEtxa2lGN0VFY3hwd3JvdnA4aE0ydTNuRUhDRnJJc2MyeWFGZDhobkwwTHNMTmdqWXBHeXdXYlk2NVR0R0FTbDc2SkE5NThVNkd4ME9ZQkM2aFRQR1YyMEJCTGdCSGZzNlNvaGl1bThPbVFkYWIwZVZ2ZjA5N3ZDZ0xISWNzeXp4RmliTmM5MUNBcGppSkl3eFVmb3E1SjFnTkFRenNIN0NPb1F3TGlyYXMwX0IzRS1fZmxLZ3BzSDlpZFhCVGxKWTh1MW5ZNjJnc25qV2IwTVQ4dFBkelVaVFBUQURGVWhBdmxaV04wSy1Cb04zS2hqLV9PREZ3R2ZTRlh3Q2c1Y3NkaWl3aUVIRWRBejl1WFI4MXZ0OThSVUdEaUU1Qk50NHZBRHVsWk5ZMDZkcUo1cHlQX2J1ck1NMHJNU01RYXVwNzlUM0NyZzM2bHNialVYdS1uZ3NialZXWG9GNzZCQXlzb0F4QdIBrANBVV95cUxNd2hCYkFhelYzdFpQbE1STUZKYkdRekQ4REp4YjZsNnN0R1otQ3NxcU9ubnhucFUwRGUxYXN2akFLa0M2SWVvSnJxc3p0S2ZyY0hUeVVnZnpnSEdBc0NEd3RQWDBGcXVJdm92aGlqNWNfTE5fNGh5R19ENENSLTJueW1qaXphY2xfRlBaTkE2Y2VCaktkcF9HYjU4cDJuM19MQU9xS2JLWVE1UmFTZzh0ZkJMU3llTmJJdE9nZDJOQUtaVG9SVlRvTXdTeXh4TUVTaUVIRUpMNjAwZDlzaV9UM3Bjd1VINlBHWmRHZW9BVkE0WUZkOC1SalJON0k3Zm9YSlhDU3J6RlVKN2JwYkZpUmNtczBQZ3M1eEthaFVTaW4za05yRTdPY29ZSGRXc2NuUktDbjVlWDVJaWludF9kN3pwUFBuQzlNaC11MEZCWW5CWU1SaFc5S3Z3SlZBZlJ0RjNzeFJmXzlSY01KWVNXX1pLS3p5N3E3eHBhN0VMa0U2ejdfaFliZ25ielFSN2dudVJsWEtuTWo4VnI2T0hQUXAyQUwzUjBPNTdXYw?oc=5",
-          "date": "Mon, 21 Dec 2026 18:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "9:30 م",
+      "updated": "9:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
