@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:06:08+02:00",
+  "generatedAt": "2026-12-21T14:52:31+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · صافي"
+          "value": "22° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,26 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "14:06",
+      "updated": "14:52",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ الشرقية: لن نسمح بالتلاعب بصحة المواطنين.. واستمرار الحملات الرقابية لضبط الأسواق ومواجهة الغش والتدليس وحماية…",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTkxvSHRpSnBKZ0lJSE8wQVJpRi1USkNmTDlZUHBNYndzZ19QMG4ycWhxcktOQWxHQXFqeFduODdiYnhxVU9ZUmdka1dkQQ?oc=5",
-          "date": "Mon, 21 Dec 2026 11:45:58 GMT"
+          "title": "حجز أسماك مجهولة المصدر في الداخلة.. “حماية المستهلك” تطالب بتشديد مقاربة مسارات التسويق",
+          "src": "كيفاش",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaWxLZnFQR0hRdVo1RUxrREh3YkVKUFBEYWQxVFVtcV9tckwwWVB6THVDQjdvYW95TVVVQVdrMlVMVktmLXFERFlXSUlWU2NYMHN1dEhLRnFaVnFrMlcxdXRaSjU0cS1HRTR5a1ZPY1dKYm9UdG5NVmFkQUNCOTgxakkzaURiQjhYZ3NzUW90WmZHMElqRmlySURKOTRpZktQRW5tOVhtczY4RUZ1SUFUSTJIYUJfNUstQUE2MTNlV3VhTm5leTR5c040bUNxZUVTYlpVUFNYamgySG1Ic19QbFNTcmE0SlhrWGhHTWhWWlVsODF0bk13czRleXlkMlJJbU51ZUhJdUtKNzhibHhtVHNaUUtLMkxBeTNuaklaZDBGNVpaT0gwUlJvREdVSjNRTlUteG9sUEVTdms1Y0dGb0JR?oc=5",
+          "date": "Mon, 21 Dec 2026 12:33:45 GMT"
+        },
+        {
+          "title": "تموين الأقصر يضبط 405 عبوات عصير مجهولة المصدر ويحرر 15 مخالفة خلال حملة بالزينية",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yR2UtekMyZ194TVlVb2RmVlNpRXVxOTVWd0NzRDBsQktjd01CWjVBbGRtc2ZTUGNoNjJ4a1piX184TTkxOG80LXNEVnJlR3hGbjRPTA?oc=5",
+          "date": "Mon, 21 Dec 2026 12:13:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك بالشرقية: يضبط (٢ طن) مواد غذائية مجهولة المصدر داخل مخزن مواد غذائية ومصنع لمصنعات الدواجن",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52dTdZcDA2c1BMMEtyTk5Jc1lLUnNnc1hMTl9mb1JYeDFhTzk5NkpFQ2ZPc1VlN0luVWpDa1prdmJIanJ2VHZ0ZVhJR0tIaXBNMXd3ZQ?oc=5",
+          "date": "Mon, 21 Dec 2026 11:56:00 GMT"
         },
         {
           "title": "ضبط 2 طن مواد غذائية مجهولة المصدر داخل منشآت دون ترخيص بالشرقية",
@@ -91,24 +103,12 @@
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMlNDSlZkOGI1T3piWWNyLWZtUVE0bFB4czVISW9BemRxdXpQRy02b0FLUTBBSW16NVlzZEVFbXM5WEpxcWdaV3pqdDAwblpibG1wT08wQlg2TWlaZDlPSFQxMWx5WmxBRUsyUGJEVVhPLTZ3NzNMbUtXRUJZZUN6T0hkZkhvUmZfcGtQemZBdVAwY2puRkxjeVV6LVhzWjhBSlo0T2NUMEZOdzEyVlo1OUExY1d0VWZEaTBtX21PUFhidXF6OVpKOGZBSi1RcHY4RXFQdzJyMTJySlZCTURkUGJlTWxmdXI5WTRtR2pEc2JPX0ZmS3Zsb3FLX3JURmVaSHZ2elI5Wml6S0JNQkpKVDRlNlVuYjFaUmIyaTNYdm0yZm9qUUtiT05ybzdMcDgtaDBReXpGTHh2R0U5LXZra3Q0MzF1eEducXZRMURB?oc=5",
           "date": "Mon, 21 Dec 2026 10:04:38 GMT"
-        },
-        {
-          "title": "ضبط 2 طن مواد غذائية مجهولة المصدر في حملات رقابية بالشرقية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tNXRTXzczaEpvMGY4ZzRUZUc4T3ZYX096eGhRWDNubHh5MkhpTk9PZGZfUTBTR0tueHlEMXVDUGxjaC0xblItY3d3OTdDaE40c1dDM1ptNllmVGQ1elln?oc=5",
-          "date": "Mon, 21 Dec 2026 09:53:00 GMT"
-        },
-        {
-          "title": "شهادة «صديق المستهلك» 2027.. شروط التقديم ومعايير التقييم ومدة الاعتماد",
-          "src": "صدى العرب",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSUdhSktETHJ3eDdWbEtVcUFObmlHT0JlNEZoODRjZFZnVWh3Nkc3cFRTbi0xbHJqRWE2eDFQQVYwS0J3Wl9CbQ?oc=5",
-          "date": "Mon, 21 Dec 2026 09:49:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "14:06",
+      "updated": "14:52",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "14:06",
+      "updated": "14:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية جهود الوحدات المحلية فى رفع القمامة بعدد من المراكز والمدن",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOdGdDR05iTWh4NDN4Y1gwdHpFbGgyRTRjcktMQno5OWdkaXJWWDhhT1p3T2VwVWwtRFlJUGFURkdJUjZudkJ5R1RyZU9BZ2ZVNHZOX0g1cVJqWDFTX2RPV1RJcy1EdEtTZ29pbWZtMlVpLTRnaVBZQm5XaXJkaVdkX1lwZGFOLUhfMWRPZk1UU0ZRb3FNTzZGVi1SVC04NzRubnhiUWdGM0VPZFZxSGZLSmVTZ2NRelR3R1p2ZDdhaTJScEI2N0diSHBpZzJMTzlidGpBakZHMGJ1RnIxSG5jYXJfZU1QQUxteVJSd0dtbmhocXJEbHdGa2FwMXRYbkI1Rld1bkY0X3FBMzYtclJ5X1lvNHNaTC1Bb08wX3hsMHh3dW1laS1KMENiOW00eUlKa1lCQk1tS0ZIa29UVnJmbkhwakxzRVFPbkRIaVgwb1hvNVFiOHBpU2U5c0x4djZnTUlnSkdHdjFRTG45RkEteWZxOURLNkZlMm1CdEs2LUxfRWZTSlNxdlBIbVVmRVR4cG1ubzFaZi1uMVVZVkZPaWdXR002b2Y5Uk1zcWZHSzUydGV4Nmw4bFIycVpSZGJvM1JGMUNZbXVpbzNoczZKQnRUQ1psdU1FcWxRVDJwWXZtVHlRam0zMklhSDVfQWk1ZlQ0ei1uejBtMm1sSV9TaGVLb2pLb1R3bG56SWs4UmNaYnd3VG1KVFJoZ25XNldSOFVPRWQ3TmV3d1BRT3VGZzFfMkNSaWxNdnNsS2FTTndvTmlsb2ZHY0xKTUZxUWUyVzlER09RTGM4NnRidGtMdUg4eGEyZw?oc=5",
+          "date": "Mon, 21 Dec 2026 12:35:00 GMT"
+        },
         {
           "title": "صحة المنوفية تعلن فتح باب التقديم لشغل وظيفة مدير إدارة التمريض.. الشروط والمستندات المطلوبة",
           "src": "الوطن",
@@ -183,34 +189,28 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mby1vdVFwamlNS3hKdXpPR1BNaGtrcWNGV3hUUUYwS2xkLWdKRTlGSVNCU2ZZREpub09GcjM0RGI1SGM3enhyYmprS0E0TWpnR2NoRnRXMkgyUVp2cG80?oc=5",
           "date": "Mon, 21 Dec 2026 06:09:00 GMT"
-        },
-        {
-          "title": "طالبة بـ«STEM المنوفية» تحصد شهادة عالمية من وكالة ناسا 2026",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjbFA2d2JMWDByLWFkeTZPZXNMNXVFcm9xVXYtYlZEYWVwUHAzR0ZiVmFwbTRpYTNfbG1WQngzXzlOSF85MExlTnFXQW1nenBTMWNtWGdENlZRVnhj?oc=5",
-          "date": "Sun, 20 Dec 2026 23:15:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "1:30 م",
+      "updated": "2:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6583.0,
-          "bid": 6549.0
+          "ask": 6571.0,
+          "bid": 6548.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5760.0,
+          "ask": 5750.0,
           "bid": 5730.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4937.0,
-          "bid": 4911.0
+          "ask": 4933.0,
+          "bid": 4916.0
         }
       ]
     },
