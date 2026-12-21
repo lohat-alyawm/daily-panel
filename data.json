@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:35:06+02:00",
+  "generatedAt": "2026-12-21T02:05:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "9° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,26 +59,20 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "24° / 8° · غايم"
+          "value": "24° / 7° · غايم"
         }
       ]
     },
     "cpa": {
-      "asOf": "2026-12-20",
-      "updated": "01:35",
+      "asOf": "2026-12-21",
+      "updated": "02:05",
       "source": "Google News",
       "items": [
         {
-          "title": "«مراجعة كل 3 أشهر وسحب فوري للمخالفين».. متحدث حماية المستهلك يكشف آلية الرقابة على شهادة «صديق المستهلك»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRHc2OGZzcU8xSlBlYjVlalAxQlF6LXlTOVF2cVJLb1lTakN3ZXZQZGt2cDQxYUhuSlh1VTRfdkgtV0F5Nm11bmRIMUdqc0tmY3gtd1NELXk3REVWMmw0?oc=5",
-          "date": "Sun, 20 Dec 2026 21:52:00 GMT"
-        },
-        {
-          "title": "شهادة «صديق المستهلك» للتجار والمصنعين الملتزمين",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNSnR4UnlHNXJRTVkxYkVaMUloZzl0N0pxNlBYZ1JDYjM1ZW9kSU15SU9DQmtVZUlGNFR0SEVpVEZVdkpvQ1FVUHcyM2NfVkw4RHFDTkJWcHl4VmRrajVrT0FwRnpteGVTaFdmYjR2Zm1VVEFSNWRHc1dpTlRTV3BjRUU0NDdVYmtSZ3g5a1U4QXVZNFI3WWM5aVNoSGFrdFNBd3dqSHp6MC10dTgxWWtSUlNJX2NWcGpZMXdRTlJSNUdKNXNaMWJrQktxYTdWWkxLcGJBQ3ZXaDIzN2lad1JLUXNtUS1iaHZHeHEyWXV2M3pNaXQtU0dfT2pjSTFEMlhPZk94RDc2Y245X1B1S1ZnTEdNMlVpbHFUdnZ5UE9YbzNvTjRILTBnWGJRa01ROGhxUFdMdW1yVE5oM3dmZkJsc2U2eEhsSndlQVpmLTdLV1R5TVREckMyS2RIQ3NWSmRmRV9KcXEwd1RvN1oycjVIT2JvSmQ2UFFnUlplN3luM2xvNGtCSDBTcnBXaVdNelRscHdQTTlpWjNSdVBHb1lDbGZseEpvRHo0NzktTG8yUDREZ1hLZ0lsZnBsWTMxT0oybmhHcDlaZExtMC1SdnhuU2J5WnlKWVBHUnBfdEpuNG5iLXRpbGFONm4wdkdaZzRRYVhfQ19zLVpwbjA?oc=5",
-          "date": "Sun, 20 Dec 2026 21:45:02 GMT"
+          "title": "جهاز حماية المستهلك يطلق برنامجا لمنح الشركات والتجار شهادة ثقة.. والإعلان عن الملتزمين يناير المقبل",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWs2eEtMWWoyWllYVXM4c3Q3Xy1SU3h2ektNeFI4Umd5M2VsNFRpTzhBd3RRdWJRZlM1Y1JxbU1ZcTVFNExLb2dVbGRqUWlqSENwZlNsdFl4YzgzTDhrSUFrR3gxWmw4ZE9HVVU0eENaMHdtOXpKSVZ1WUxBdjEyVzdfRzh0N0daa3RFaHI0M2c1Ym03SDhTc2d3eUZnV3dGN3ZOM0ZzVQ?oc=5",
+          "date": "Sun, 20 Dec 2026 23:42:43 GMT"
         },
         {
           "title": "مصر: قانون حماية المنافسة يمنح الحكومة صلاحية تحديد أسعار المنتجات الأساسية ويتوسع في معاقبة المخالفين",
@@ -103,12 +97,18 @@
           "src": "العربي الجديد",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPVGRNNFZDQUJZNVBxdks3S3JvaVUySlVrRUtLalp1RmZVWjJKWjdyTnd1dDZZLVpNb21XQWk0d3U5YmFKRTJtUEhQT1d5RlBTUGR6bmVYRmNtcWdjUFh0c1QzWlJGRjdkOF9QeG8xdHZQRzJJMFdhZDlUTUh6SnkzNGctVEwtWEUyY2FXU3VKRG5Ja2pLRWNUdWtPQVJxLUhRQW1OanBjS00wbXJJZTZFcXRIRGdraFpYQTRxMXhyTXZ0NWhwQW15YVZIT0hSUlAweTY0TlFxaEU0aFo5cUVKVEJnUDYwdUt5cF96aGg3a1pnMVhFNnEtTm9LTno3UlRUbVBpTXpKQTFKZGxvRHdvM0Rya3V1ZUMtc1dtV3Bhc2VJU3U5SXVqVTZfNzRKYm1xQmRXNkVaNzUwdUwwMGpJbVZVWE8tQW5La3JNMzhMTDl4a1duM2dYNFp0cktyTG5wME1JQzlnbVN0SldMbTFnZE1EUGhzUmhnLVhVTTdUaS1pc01vSkQ5VHZSVkt4V3k4NldlSVBZcl9lZVVqaGFmeVRQclZpRmxhVWNMVV9JNHp6eDA4NmVfRNIBvgNBVV95cUxPZGdzMzdjUFUtSndDMjN1TE1JeXVoNzJFb0E5RXZyR1VDd013OTJKd3ZRQ2tXM25jZ1FVd1o3ZUdJby1kSFB3bVRwbnFWRHNOUm5xcUxZNGMyN1BsYnVGWEJlYWZrR09mbTg3YURMYUl6TXBDX2J5LWxDT3BFb2NZRGxfVGkydmZRMjlTRmpDUDVmUzVTVU9qWm14a2VRdDN0TXFiSlBGYVB4SVNsQ0hRYUUyWk4ydHczSTVEb0xLVVg5dTRrbEVwMXpyMkNHc2M3dEh5RXNjd3FsUFJXb1VGZGpvbnpLVUNkT2xqTXdIQ1pMdjhpYmV1RnJfWXlTbmxsdEhpOTRlM3BlU2FVeERHX3BvQTEtM0R1a08wdmRjVllPMXgxS2JPVFhfRDdMQzM2TE1UNHdoWUhCQmR6d193dUdSajAyWkdjTTdrSTZ0Um9OaGpGb3RLejVLV3plQ3JxT2IxajFxZXhOdjF0QTNyaVB6ZTF1TmZmR2pCc3NfRUtOeXFKa2dHYTNUclhpUGxSQ0FhbkZPMTNlWHcwY2pjbF9HNTcwQmhxMkcxN0d2ajdlWTR5YXlJVkJNdUtRUQ?oc=5",
           "date": "Sun, 20 Dec 2026 20:05:07 GMT"
+        },
+        {
+          "title": "مجلس الشيوخ الأمريكي يرفض مرشح ترامب للجنة التجارة",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcUNFWDBpN0xUNUgwVmM1T1lQQmlXSm5ldjFTN2d2bTBCUHRhZjN2VnBlc2hmN1BvYWpEemNsR2N4UktwTXI2b251dURZY0Fj?oc=5",
+          "date": "Sun, 20 Dec 2026 17:54:16 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "01:35",
+      "updated": "02:05",
       "source": "Google News",
       "items": [
         {
@@ -121,7 +121,7 @@
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Sun, 20 Dec 2026 20:26:07 GMT"
+          "date": "Sun, 20 Dec 2026 20:19:32 GMT"
         },
         {
           "title": "رئيس الوزراء: الدولة المصرية تضع تطوير التعليم العالي والبحث العلمي ضمن أولوياتها",
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "01:35",
+      "updated": "02:05",
       "source": "Google News",
       "items": [
         {
@@ -195,7 +195,7 @@
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "1:15 ص",
+      "updated": "1:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -216,84 +216,83 @@
       ]
     },
     "goods": {
-      "asOf": "2026-12-14",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
         {
           "name": "الأرز",
-          "price": 34.97,
-          "chg": -0.4,
+          "price": 35.06,
+          "chg": 0.83,
           "unit": "كجم"
         },
         {
           "name": "الزيت",
-          "price": 110.14,
-          "chg": -1.0,
+          "price": 110.28,
+          "chg": -3.51,
           "unit": "لتر"
         },
         {
           "name": "السكر",
-          "price": 34.79,
-          "chg": 2.75,
+          "price": 35.58,
+          "chg": -0.17,
           "unit": "كجم"
         },
         {
           "name": "الفراخ",
-          "price": 100.57,
-          "chg": -0.23,
+          "price": 100.4,
+          "chg": -0.34,
           "unit": "كجم"
         },
         {
           "name": "اللحمة",
-          "price": 440.8,
-          "chg": 0.16,
+          "price": 435.28,
+          "chg": -4.14,
           "unit": "كجم"
         },
         {
           "name": "البيض",
-          "price": 126.5,
-          "chg": -0.89,
+          "price": 121.56,
+          "chg": -0.39,
           "unit": "كرتونة"
         },
         {
           "name": "الطماطم",
-          "price": 21.63,
-          "chg": -0.23,
+          "price": 20.86,
+          "chg": 14.99,
           "unit": "كجم"
         },
         {
           "name": "البطاطس",
-          "price": 32.83,
-          "chg": 1.64,
+          "price": 30.0,
+          "chg": 5.63,
           "unit": "كجم"
         },
         {
           "name": "البصل",
-          "price": 22.48,
-          "chg": -2.89,
+          "price": 23.43,
+          "chg": -5.14,
           "unit": "كجم"
         },
         {
           "name": "الملوخية",
-          "price": 19.19,
-          "chg": -0.47,
+          "price": 20.63,
+          "chg": -2.09,
           "unit": "كجم"
         },
         {
           "name": "الخيار",
-          "price": 22.67,
-          "chg": 0.09,
+          "price": 23.97,
+          "chg": -2.32,
           "unit": "كجم"
         },
         {
           "name": "الليمون",
-          "price": 31.34,
-          "chg": -4.01,
+          "price": 32.73,
+          "chg": 3.31,
           "unit": "كجم"
         }
-      ],
-      "carried": "ValueError: section returned no items"
+      ]
     }
   }
 }
