@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:43:42+02:00",
+  "generatedAt": "2026-12-21T14:06:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-21",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-21",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "13:43",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ الشرقية: لن نسمح بالتلاعب بصحة المواطنين.. واستمرار الحملات الرقابية لضبط الأسواق ومواجهة الغش والتدليس وحماية…",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTkxvSHRpSnBKZ0lJSE8wQVJpRi1USkNmTDlZUHBNYndzZ19QMG4ycWhxcktOQWxHQXFqeFduODdiYnhxVU9ZUmdka1dkQQ?oc=5",
+          "date": "Mon, 21 Dec 2026 11:45:58 GMT"
+        },
         {
           "title": "ضبط 2 طن مواد غذائية مجهولة المصدر داخل منشآت دون ترخيص بالشرقية",
           "src": "اليوم السابع",
@@ -97,18 +103,12 @@
           "src": "صدى العرب",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSUdhSktETHJ3eDdWbEtVcUFObmlHT0JlNEZoODRjZFZnVWh3Nkc3cFRTbi0xbHJqRWE2eDFQQVYwS0J3Wl9CbQ?oc=5",
           "date": "Mon, 21 Dec 2026 09:49:00 GMT"
-        },
-        {
-          "title": "إغلاق منشأة غذائية بريف دمشق بعد التلاعب بتواريخ الصلاحية",
-          "src": "سوريا كما نحلم",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6dENFV1JUYVpTSTBjNjBETHRjblVsTENkNlhzMVdIVElTd1VFdURKSDVabzYzSVluT1Aza0lyb3BQN2gwQU1uVFJ3?oc=5",
-          "date": "Mon, 21 Dec 2026 00:03:44 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "13:43",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -151,9 +151,15 @@
     },
     "mn": {
       "asOf": "2026-12-21",
-      "updated": "13:43",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "صحة المنوفية تعلن فتح باب التقديم لشغل وظيفة مدير إدارة التمريض.. الشروط والمستندات المطلوبة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSF9OdmUtMWQ0cXFLUmNkekJUNHdFVVFDbnVVcmctRllSbGV0cGNGUzdjT3NsbVFPNG1uZERCcmlnc19KZU80eHpza2pmRVlYRlNkMy10VHhwM0RC?oc=5",
+          "date": "Mon, 21 Dec 2026 11:55:48 GMT"
+        },
         {
           "title": "فتح التقديم لشغل منصب مدير إدارة التمريض بصحة المنوفية.. الشروط والمستندات",
           "src": "اليوم السابع",
@@ -183,24 +189,18 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjbFA2d2JMWDByLWFkeTZPZXNMNXVFcm9xVXYtYlZEYWVwUHAzR0ZiVmFwbTRpYTNfbG1WQngzXzlOSF85MExlTnFXQW1nenBTMWNtWGdENlZRVnhj?oc=5",
           "date": "Sun, 20 Dec 2026 23:15:55 GMT"
-        },
-        {
-          "title": "بسبب خلافات الجيرة.. ضبط طرفي مشاجرة بالسلاح الأبيض في المنوفية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzhKdFRPREZHZ0JsT01URF9Mc2sybWY1c05Dc0FEZEs4UXlvMEljbVNjNW5qbnFVVnRNNnp0RTRUNWo2dWN0R0dHajE2Rm5wWWo0VW41UF9GbmJLNmhEUmVyZUNGWnVQbDdfbjd2cGJobE9xcU4wb01fWVY1SnJ0ajFLZWlIWXB1RXpSUFVfbWVZM0ZiNUhHa3hwbGZhWjRNRGtGUG00Yw?oc=5",
-          "date": "Sun, 20 Dec 2026 21:58:05 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-21",
-      "updated": "1:00 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6589.0,
-          "bid": 6555.0
+          "ask": 6583.0,
+          "bid": 6549.0
         },
         {
           "k": "عيار ٢١",
@@ -209,8 +209,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4941.0,
-          "bid": 4915.0
+          "ask": 4937.0,
+          "bid": 4911.0
         }
       ]
     },
