@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:07:09+02:00",
+  "generatedAt": "2026-12-23T00:37:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,27 +27,27 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غيوم متفرقة"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "23° / 9°"
+          "value": "23° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "28° / 11° · غايم"
+          "value": "28° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "00:07",
+      "updated": "00:37",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "00:07",
+      "updated": "00:37",
       "source": "Google News",
       "items": [
         {
@@ -98,6 +98,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQMEtqM0FWVl9YYlpwR2x4TS1MMkQ4ZmlQMGxUa1BlcGY2YWVzMDQ4MUxWTlBFM2V0RmQyd0x6eWJJTDJBWGZMWGNKZ0FKMDF3TlFJbDA5UHMwU2JNUmVnbmx2MzZDMGQwXzJiUWt6QmRDc05IUWhZRHEyVFBfSXF0RkhwX1Zua0FoNXlHYWhyWmxzb091Ykd1T05kRF9qUFZlZER3TlVvTW5zN0loc2JjT1dVSWpoOWEzMXJhWDFtRzRNRFR3S2pELWdEYUtWVFZsQVFwcy1HUmJNcXo3MUw2aVI0VkJPZklvYVNzZlRyZDdUWnJJbmx5T1o4bXZhbWw3VWFpb1B6aXllMWVYSjB3Q3BSLUQxOEcwaHVCRHJnaWxUdHZNaklXOVlNZFExTkdhcnY4YXM5OUY2UGZzaDYyeDctRnFuVTN3MjdXcGtJTm5zMTE0MlUxZjdIWmN6T2w3RnpxWHJCMlJKbjdyRFdQVVFtdjdsbXJTRVB3UEp2a09YTEJEQklHQlk1ZmExWXRqcUNQYlYzOUtsTGJKU29qclpZYVNENUJhM1BlMW5QVFlkMks0Nl9zTV9PSE1HalZpR1RCUjVrdE9qR0RnM1JBNmtlekNzeFIxWUlhX2U1R3AyRjZXSWJ6VndHSzdzOHNhbGppTUlqN29FdGNyVXlNaHRlV09tcDBUMHBtemg2VWVZNmFOS2V0NkpEYng0bi03QndSSzB3M2lVRzVYU183RHVoVU9wU25Jakp5Y09CQjEwRThlcFd6V3VSbWVlcktVLTE1aU4xd0pEMmhwa1pmYUIyLWQyV2toLThWSzdGNFBRLTBKclJtZEl3b0J0d3lhTHRORE5hQ3ZKUC11YUc4UnhmYXVXUTdJZE1uTks2TUpzRTBNX0YzSg?oc=5",
           "date": "Tue, 22 Dec 2026 22:00:11 GMT"
+        },
+        {
+          "title": "إكسترا نيوز: «مدرسة مصر التعليمية 16» تقدم وجبات ساخنة للطلاب في شمال غزة.. فيديو",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNejZQMDVXSzUxMjV2cElKSmxBaEFIU3hIdEpBb2FBdjR2WDVmd0RxNzVkcVJncVdpQi05VnNiRHRMeWpBaF9GYXVkQjZ5ekFWV3hLYkV1MnRMZ3paRUFxU2dMaWdOem5JaUJxV3JTOUtyTHdBUXRzdUhvS3IyNGdZb0ZqN1YyMEZYa2dhTE5kWXZQOC12OV83TVg1Z1QzNExPMWgwc250eEljcDRiay1yb1d2N25OOXlHdEtmTjJub1RTM2daczFxbmZfSVNvWVFTcEFPRVl4b240T054cF9oTldnZ0NZQ0JaZl91aFQwR0R5c1k5cGpuNkxEVHdQRGlEWFNnVVp2bUtCN1FRam1YeGp2dGJOcVJXMERjWW1weFcycnMtRUJ5dFM2SjJ1dG5xNHliR2RjTFMxYTB0M3Zhd3VoV1pJLU5RYTgyblNiTnl5d0FoeTN3OWtRcGRpXy1HaGRtNWJ6NjZjbDhhcVB1Y21XeDlROVlKRWhQMFJxZXlDQktydGhObU45c0dCVGZ1OUJlR3JkZDUxRHpvZlVrRmdBaGIta3lyczJJdFJwLWgzTWdudUs2eU93ZXVsR0paYkhPRTlob3hrc2dmWWM1SF9aY1pGSzU1X1ZTYUFZS2h0MFktNmRmb2tKa3J4WTd2dGfSAewDQVVfeXFMUEFibklZcDA2bGdDQUUzbTZsbmZrNGl3Ry1CcE1ISlZ6NXliVlk0VS1mYzJibTNVcnZ0TFFJX2JHcjFkbVd6b2l2MU5URHpWcjBIVWdCakNfU1A0RU9aQkhrSF9CSVhZQ0oxR3FnQzZvVllqMlFwLTQ1T2hhcUp6MEpPWFdJS1BzWjAxVlBtS0pWSjJDaC1lWEhoME8wS3dnaU9pdG5qM05meWoyWjk1bnhzaUUzMUdLdjF2VG1iR2JPV0dhN1RlUXl0V3JtODBVR0FaTk5HXzRCMVJSVHA1UmJaWWxtWmg1VFl5b0ZhX0t4M0NtNE5nSUh2aDdzNzR4Wk8wRHBJSVpPQ0dzTjBiS0gtNElJTjdaWkZETTNrbnd1YXNreFRTU3dsT2tZeWhwN1NRcDU3R1FIVzB1dmpQSzBra0diMTNpYlpONGNlYWRHd1huTVRIVlpUaklUMFFSQUk4cGVPS255WWNKN1RVdDFsbTBhTk1ManNtRWdXWWw4UmFjQ2drQTU2THk2LUJhdFBJUnZLdktXRDl0bE15T2kyMUYwQzVfcG9fNVJoUHhpZ21uVVZXYkl4UEFGT0dmSXNGTVV2SklobElWaDdhcGp5cEpVclFDUkQteDd5b3lwREdnWHRYQ3lodkh6?oc=5",
+          "date": "Tue, 22 Dec 2026 20:57:00 GMT"
         },
         {
           "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
@@ -123,19 +129,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
           "date": "Tue, 22 Dec 2026 16:34:11 GMT"
-        },
-        {
-          "title": "بعد 100 يوم.. نظام البكالوريا المصرية في أرقام",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQU2pKSGF1R3FRc2FGLXFZVXFYQ3ZBMUk2OXdIQTJqSk9Gd1NGenpQTVVaLTUxTUhxQ0tiVG52Zk44b19aVDRSZWxCMjhTcFNpYV91UldxcTZhSzF4SGpmdmtzeFpuS0lMb0RFV3Ayd3pZMTN5WFJ2WGxVdEZXYW5yQk9UbURZZnA2dXloVTU4bVJkRkhHZ3Q3LXlDaXl6WTZCd3Q2bzdRUkJSa0ZFS3M2UVZDTUt5cFBGdk5MZjF4WFI5YjdQY0gwdk5yTTJQZVFldEdhOWUzNDNFX2Z3NGt2LTAxVnJMMWpmTE04T3dRZ1c2aXdtQk5FcVdxYzNQN3BxN0g1MjBab2FHMHFlX0g4NmZuMS1PQkhKMHRsRUZPOGdsLUdOYlVVdTlZZEpwaXgzaGhrbHR5VVgxNS04RFJiQmpMQm5HU3cwNVBzZjBSai1NZ1RNbXNNV2dqMlRIRDlLbGJNZW1xR3JuRVlt?oc=5",
-          "date": "Tue, 22 Dec 2026 16:20:59 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "00:07",
+      "updated": "00:37",
       "source": "Google News",
       "items": [
         {
@@ -178,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "11:30 م",
+      "updated": "12:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
