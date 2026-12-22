@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:06:40+02:00",
+  "generatedAt": "2026-12-22T04:50:30+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "04:00",
+      "updated": "04:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · صافي"
+          "value": "8° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "04:06",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "نظام حماية المستهلك يعتمد ضوابط ضمان المنتج والتعويض والاستبدال.. «عكاظ» تنشر التفاصيل",
+          "src": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
+          "date": "Mon, 21 Dec 2026 21:05:00 GMT"
+        },
+        {
+          "title": "بعد 155 يوماً.. للمستهلك حق المطالبة بخفض سعر السلعة والمنتج عند الإخلال بـ الضمان",
+          "src": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVzhtY3BPTFRpTHpfUGxqMHhyRGxKQk9ndDZuNU9TMUp0RmphdHB6T2ZDUHFMcjl5eGo4dnZvMk1LTDg4QzN3U3hsVWxOSVA4bkHSAVRBVV95cUxNVDlvRzNfWjBDYWE4MzdiM2ZwVVJXVEQzaTlUZ2ZrN0ZjcHJyZ0NTbU9mNks1QXJWODh2eks1Tlc1SmxaVGhmOWtkNTE4cXp6OUo2WXE?oc=5",
+          "date": "Mon, 21 Dec 2026 21:04:00 GMT"
+        },
         {
           "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
           "src": "بوابة دار الهلال",
@@ -91,24 +103,12 @@
           "src": "كيفاش",
           "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaWxLZnFQR0hRdVo1RUxrREh3YkVKUFBEYWQxVFVtcV9tckwwWVB6THVDQjdvYW95TVVVQVdrMlVMVktmLXFERFlXSUlWU2NYMHN1dEhLRnFaVnFrMlcxdXRaSjU0cS1HRTR5a1ZPY1dKYm9UdG5NVmFkQUNCOTgxakkzaURiQjhYZ3NzUW90WmZHMElqRmlySURKOTRpZktQRW5tOVhtczY4RUZ1SUFUSTJIYUJfNUstQUE2MTNlV3VhTm5leTR5c040bUNxZUVTYlpVUFNYamgySG1Ic19QbFNTcmE0SlhrWGhHTWhWWlVsODF0bk13czRleXlkMlJJbU51ZUhJdUtKNzhibHhtVHNaUUtLMkxBeTNuaklaZDBGNVpaT0gwUlJvREdVSjNRTlUteG9sUEVTdms1Y0dGb0JR?oc=5",
           "date": "Mon, 21 Dec 2026 12:33:45 GMT"
-        },
-        {
-          "title": "تموين الأقصر يضبط 405 عبوات عصير مجهولة المصدر ويحرر 15 مخالفة خلال حملة بالزينية",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yR2UtekMyZ194TVlVb2RmVlNpRXVxOTVWd0NzRDBsQktjd01CWjVBbGRtc2ZTUGNoNjJ4a1piX184TTkxOG80LXNEVnJlR3hGbjRPTA?oc=5",
-          "date": "Mon, 21 Dec 2026 12:13:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك بالشرقية: يضبط (٢ طن) مواد غذائية مجهولة المصدر داخل مخزن مواد غذائية ومصنع لمصنعات الدواجن",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52dTdZcDA2c1BMMEtyTk5Jc1lLUnNnc1hMTl9mb1JYeDFhTzk5NkpFQ2ZPc1VlN0luVWpDa1prdmJIanJ2VHZ0ZVhJR0tIaXBNMXd3ZQ?oc=5",
-          "date": "Mon, 21 Dec 2026 11:56:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "04:06",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
         {
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "04:06",
+      "updated": "04:50",
       "source": "Google News",
       "items": [
         {
@@ -183,7 +183,7 @@
           "title": "مصرع شاب في حادث تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
-          "date": "Mon, 21 Dec 2026 20:40:54 GMT"
+          "date": "Mon, 21 Dec 2026 20:45:19 GMT"
         },
         {
           "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
