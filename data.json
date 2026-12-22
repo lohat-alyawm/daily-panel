@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:46:37+02:00",
+  "generatedAt": "2026-12-22T12:05:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي"
+          "value": "21° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "11:46",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "11:46",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
+          "date": "Mon, 21 Dec 2026 21:33:33 GMT"
+        },
         {
           "title": "تفاصيل الجلسة الثانية للمشروعات البحثية لطلاب البكالوريا",
           "src": "القاهرة 24",
@@ -125,12 +131,6 @@
           "date": "Mon, 21 Dec 2026 18:54:27 GMT"
         },
         {
-          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Mon, 21 Dec 2026 18:18:37 GMT"
-        },
-        {
           "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
@@ -143,19 +143,24 @@
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
         },
         {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Mon, 21 Dec 2026 14:28:58 GMT",
-          "tag": "بكالوريا"
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Mon, 21 Dec 2026 14:29:46 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "11:46",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "جدول امتحانات الصف الثاني الثانوي 2027 في محافظة المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZQkxfclFKTUR0ZFdFcHdUQ01jRUpwNVhpSHNfOU9aZnp6VXNOalZwUWNLdW5oRl92OUpJa1FsZ3JXNlR3OEtxeDR1WVhmMmpEdk54MlFOdVk1WnBp?oc=5",
+          "date": "Tue, 22 Dec 2026 09:47:04 GMT"
+        },
         {
           "title": "المنوفية تستعد لتشييع جثمان \"الحلاق الصغير\" ضحية حادث أشمون",
           "src": "Masrawy",
@@ -185,34 +190,28 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmamEwWmFob1o2aTBIQjRJNjBQV1Q2YlczYm9FclctY1FOQWMyaFN6UTJSUGJYUzBkWDh2My1aQzBoUVhodU50VjRJQ0dLUmNsS0IxSllmYzhseGRt?oc=5",
           "date": "Mon, 21 Dec 2026 23:48:34 GMT"
-        },
-        {
-          "title": "بعد طعنه بآلة حادة.. أطباء مستشفى قويسنا المركزي بالمنوفية ينقذون ذراع شاب من البتر",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNTXpZVjNRRHByREFtc2FydmQxU01VVVpGZ3NaNFRkQ3UzXzZydEl5N1VDXzBHdF8yN3F3b21yemlpWjRiQVc0dE5XVmNBYVE4MTZBRzJsY3ktcldzazR2SGRFQkZvbXlfLTgxWUw3SHZNajV3SHVrWVJPMzI4c0lQa2txWm1MbDJzaUZQZS1CalJjLW8zWkRWZDFiZHpNVl9CUmFtZzM0RGNHMVlZZktDNFBpU05PMHRoSnVhT1M5dlZYTWt6NDQ0d3ZQdHVhOFhaRy1McUVael9LcEFoRDZlbF83YVVZdlE4dURSaFV6SUlVbkZIOXJKcFloV19KU2QwY2JCSW1pQzI1NGFSU0dleE9xVVFhbS1SanVWaEExWktNbWZ4Y3hlQ1RGbXRoc3VYZGRuQ1JBanBJSHhUdTVtSndwdTBUOEhLdkI5U3J5MUFWWHRIXzFwdkUtZkNfT2FJbmJtUEdyV0ZacEs2cTY0TDgxdjlYNmt1VGtjS0pVNFBPQ0pxbXZJT1MxcXd2dUVsQkxoQkItdEtGYkY0R3I5Uk9hMTltbXJQM1hfWVE1by1CQTdObnN1X0t3Rlh5SFBjS21YOTR0UXV4RFAyaDFndkFBYm1POC01QUdleTYtQTJzOGpZbUh4MjYwTi1RcFlHODBLVE9fdXQzR2pxMEZCRlI4eUQ5Z1N4RVJ0dGVraHZHU2haY2NDbzNOeklha0pOQjRFX0o2VGVpOGgtU1lGV3BNVFBIeEFwMG5CVno0YmVWWnNKRmxhN09wTHhVcG16NXNhemxCNGEyWWR4QmlVU2JUUk9FaVF3SGtQYzg4MlYxX01jTUZiMmRabUZ1eUNZTUNva2t6MkR0RlZVeTJ3?oc=5",
-          "date": "Mon, 21 Dec 2026 23:35:28 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "11:15 ص",
+      "updated": "11:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6514.0,
-          "bid": 6480.0
+          "ask": 6491.0,
+          "bid": 6457.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5715.0,
-          "bid": 5695.0
+          "ask": 5680.0,
+          "bid": 5650.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4899.0,
-          "bid": 4882.0
+          "ask": 4869.0,
+          "bid": 4843.0
         }
       ]
     },
