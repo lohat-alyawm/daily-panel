@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:06:10+02:00",
+  "generatedAt": "2026-12-22T22:38:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "22:06",
+      "updated": "22:39",
       "source": "Google News",
       "items": [
         {
@@ -87,12 +87,6 @@
           "date": "Tue, 22 Dec 2026 15:52:21 GMT"
         },
         {
-          "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
-          "src": "اقتصادكم",
-          "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPTWdFX2ZWMks3XzJkVW5XMUlicGNiNG9aWThfWGZOV09BMGNwYzNJbV9jN0c0YmJLcVZra190NjRRWHNIRFhib3RSbG0wUERLSVEyOUNlY0pwQjFHdDM1Y0E2emZnYVA1S0NLS21XbHhRWE1ub1ZqRmlfNEJfV0lpVHRJNkNwVjU2NGUxQm81R2UxZ1FsYnJRS005cm1lQllBUnZxeFI5YmM4LTZoT0pfMWR5VnhzRkZGZ2NsZUZYWWVUaTI3eUQyUnJzZC0tVEN0dXBMeDBuWVhLcmpldnhrYTU2bzFkT0Yxb2VjQmVXblc4UGI4d0FyRUJTRnItVHlLaTBaZXZlalAydGpBai1YMFZGZXRMSVJUaW9PclZQRXkySm1BSGxYeWpwSUZfMHNDVzRaQktkWWo2VHhfUWQxTzhaVks5eU0zaWhXbU5GWnZGU3dXZ1E0RGR2d0JRSDZyYXh0UVNGd3VROTh5MkhfV0RrVUxPSnB2ckVzei03NWRKRjB2b08wem82MEN3RFU0cmlNR1BibTNyX045ZXlRR3ZIYl96dDdiSjVUa3lLZGdmNFRwM3lIbnRCUmFUZzl0a1Nhb09ya2xmM0ZHbkdRVThkbWRzU29sTHpKdi0yQWxKQzNyRmhOU0czcHdrTGM2MXA0Q25UbWRTR2pZN090Q0dUZ0Y2bUJNdml4LWplT2RkMEt4WUlURlNyYUN4NE9mdTBwTDJwRDlPQkJnU0REUHgwS2RNNjNzcFR3THAwaGQxeTV5NmlYLTFEYnR5STZJeVA3QXFFMm9KcFRFZmhScF9HR05yN2lLemRLc0FnLVpVRlhwUVp6THVMdTQtdXN3S2VpRWhTU3RCdWNQcDQwMWYtUXAxMHI0bXBKMW9DUFgxZUpUdXMwZDV5aVdXZnlnQXhjQlZsNEtySUVWb05WbXBjVzFWVVZSalgtZEJPTmYteVpCUVNkd2hUTGd5Z1Rqc0E?oc=5",
-          "date": "Tue, 22 Dec 2026 14:49:10 GMT"
-        },
-        {
           "title": "حماية المستهلك تنفذ أمرًا قضائيًا بإغلاق ورشة مطابخ بالداخلية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQTlR1OUEwT2V2SWVTU3dRSW5ON1Q1TG9aazlvQlU1MHNJVkN6WW5Kb0RaMXBmczRpTTNzaEJ4T3EydUZzRWxPM2RXSDBrRGx0YmFmVnFqemZyUU1ka0VMVHI3RlFZYkNQQkZSbWFkMjl4V3BnZlhITnY2U01LTDVwamZfOVFYZjlpYkdteHk1dWM1UmREMDNIb3Y2NFhvVl9HUHQ0OW9Jd05TUWk3RU5BQmNOYkxmdzVVcUJ5dDB1dE54cVI3d2s1a1g1RUE4VTY0Sm5fTUhMMTJkVVRmN1F4dlIxdE1LLV9sQ1l2UmZWYVpiOFE5UW1UV0VVcnhoU0VyU0ZTZVhxbkF6ZDRQNEZnVEVDMl8taV9vakxrVHJFTUFxN2pZZVQwUHJ0YUF4a0FBd1JlaHRaNUtxWExBdTRGNmJmaVI1RU14ZUxSNG1SSW1fcmxCSlJqM3NFT3MtSUYwZjU0OGZmc09NOWFreHZPa2o5VXpTZGROUFpjLUtMZFBHZUpQSlRGaG94UEJsUWxJcHZuVU9wa28tSldCRHA5SnoyQlc2WTJmTzZaMUViZ21OenZtYlp1SmswS0J6ZXhTRXRfdW43bThFdnFDWHEzalZNcHdqaFNXWk5CTUpGMExIOXhQd2JpZ2dHaEpEdw?oc=5",
@@ -103,12 +97,18 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
+        },
+        {
+          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
+          "src": "https://inews.ma/",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
+          "date": "Tue, 22 Dec 2026 12:07:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "22:06",
+      "updated": "22:39",
       "source": "Google News",
       "items": [
         {
@@ -123,12 +123,6 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yM0FmSVBiaVAwVFNYM09LekZEeXhhbkstUXljN25naUVkUGFoY3lxb1g1d192VmxwZlZfNDFTc3pHREYwa3c?oc=5",
           "date": "Tue, 22 Dec 2026 17:06:30 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "وزير التعليم العالي يفتتح منتدى هواوي مصر للتعليم العالي الذكي 2026.. ويؤكد تنفيذ مبادرة لتحويل 8 جامعات حكومية إلى ج…",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMiuApBVV95cUxPR2MxbWdXVlQ3TGNDNHNZTzNfUGdDT3ptNVJPb0tJQkJ2R0tkMXhtb3ZxXzlVV2EtbXRQUU1EdFZOSHdxVllsYklfbTJ5WjQxUEFZS3laellkcVNKTWRtVFR4a0p4b3hYNkI2STZSTi1BemFrSVpVb2xHVVVEOWE1a2dyZEZKMUdoTlZua21mdkR5WXREbi1rWDhxX1JNcGRkbnZUelRRaDMwZHdJMFM5WHN1bHA4U2tGUkJ4NFlUcWtvMUlQaGVjenlwSDhfaDNTRERKSEdsaU5lVDdIOF83T01RcTlCRE1VVzBfZFc2M1dXR0dlaWw1VDVQTEc5eDlLYmRvVWJXbTJfQlNEam9CdmMxWTVWNkI3SmtJd194cjF0TDNCSnNpenVfdk5ObXYxeFpHbHNWSFZDWEFDY2xyYUlKeG5aU1paRU9xaTlnSDFLdUg4NDIySGQtWDIxM2FGTjhMNnZudVJxajVBMC1IcTVZaElWZEY2NTQwTWJYbzAtak5nV21FallYN2dGWlNQaGFnOUU4TEhUdjBfbS16WkxTWUVuTGxMaXp5LUE2cVRGV0Q4d1FpZV9HVzE3YUdjUGRFdWtJX1dobHdvWEh5MENCQ21ETjVzaF9zdXl0R0sxUFRSYW5Kc3E5RmMwcFRrQzBJYmE5M2xmaEJlLXB4eHlURTVRcllEcjZzYndVT3lqNmVoZm1JRS1WZW10SmF3MjBlT05qM1JyZUw0ZkRhOVBSbnRKZGtfT1hVT3pOMzNBaG1UZWtwczJ6eTZtOTZQN2lYZ1RyQlM0Q0Y0QWNiQW9FbWZ4Y3h6UEVqRk9Kb05pNkZsalUtdkhFc0pjMWFRanJ2Z2pkbXc5V0QwNVlWNmVCSV9HaktUQkhvZjgzVEg3QVJ6NlppNVF2SnZXTU10T3NyR1k0cUNiVDJVdDg3c2d6WWhQQmtmd1R2OTl0NjYtdnNBUy04QVBXcDhIUkZnbXg2elYyakhLX1VSdXRrc3U4b1g5WnNpcXQ3QTNTUk9QaC13ekFGRHkxN19TUFg5aFAwWFNuQ192S0s0aklyMGRlMEJWZDludzdCWWQ5T2lvbmYxeFZHdjJ4blN6UjV4VmViNkxuMlJJZ0VISXYza0o4LWpBQ1NDb3hOVnBTdjZxdUhJRDhsUnVPbEJIVC15Z1ZXLXFYNndpTFVvUUxkeWgyNWZqcF9NUV9McW1rYlJRQkFoc1BCa3A0UUtESjFpN3QzYWJzZzFqZFFUODNxLVJSZEVHZENtZjBBYy1EcENCNnRremJILVVibXRtUGxZdEFLd0doZXhMcFhFRkctYlBOQmkyUXkzVDlzUEk5ZlIxR2JJVU5NcHFHcDI3ZFRjWDlMdmRPLTJSQzZFNFpTU2hYaFlJbXBDR25rRVBZQXVGRzRjOUpzX0NsVUlWSHdyOXdMU0o1MUVrY3dDdzcxdnJTT193X3VKX0VmZVo2ZUdMNUlHUm5lbnlBRkljRlNPQi1UeGtpNGdnWTIzdmUySGRBalVGX29SaHdHZUFHaG9rdUhOTGI2ejVJSDhJM2VFRGZ2cFl2cFp1T0RwdzNqNjdiWlpWZkg2eVpKRkQyTEJWUnJ3RVdWNUFaZVNURmVPcEFtVTU2Y1Y1YThVRG9GdmNuQXZ0OWhmMVkyMmlSUWJSQ2QxTmNwNTdvQlJQeDFTRzM4am9WLUxKRUl5UGRQTldtMjVaSnlhRUtfT0hpcTJrZy0zYjlZVmE5MVYtckRKalJzcXJNangzak9RVlBRUjdETHJNUFl6?oc=5",
-          "date": "Tue, 22 Dec 2026 16:41:35 GMT"
         },
         {
           "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
@@ -148,12 +142,18 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYktlUDZlVmw4dEZ5cUFjZ1A3aTVnVnlGYlFrNnhFU0lFRTliZHpPeXNpVTVoOVF5ZS0yc0IzZU4wRGY4WWpiNDZjdzVkTlNucnVNb3QzZUhSc2VRX2gtQXJNUWZaVEVBcHowb21NZkZmNERjZm1HdUZVVmZrOUU4ak9QS2ZEZWFlel96a09UOWxMVWx5cWNyVl8zMzEzeGNxSlg2b0t5ZmZCZnhLYnp0SVN5UDgtSkdaMTBlWnBvR2xZdHZzN25fSnNGaTYwT1BtUzgtd0VyU1dRX2VRRTdLWkdXZm1GcWxLeUVxNVU2ajZ6V2Z1aWlZMlFyNkF4c0lDZW0xcm5NVndEdTM0ZktTcnB6ZDFzRXhVaTlXYmZQQ0wwUTZuS3dhWU5JbmlZRG94QUZRbksxVkRPRzJEaHk1VzBxNENnalBUY2d0UkdIaGtIenNfQlNmSC1pVUUzR3hkODBNaVZMaW4zUkU0YzlXWHpla0RwTkhqTUZQQzhINUJNTGtiZHZmVWQzQVo1dTBJdWZGN2VB?oc=5",
           "date": "Tue, 22 Dec 2026 15:31:35 GMT"
+        },
+        {
+          "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcjFGM1FFaG1lY1ZVQzNVV0R0dkJDbURvcldlRzVadldOLWtPSmo2RldpZFpxNC1HUl9kT0M5Um0yc0tYdzhkQUQ5YnZwS2dRUW1peUtGQVhVbEFvMGdDSTg0TWpKeE1ldV8wQkdzUVJRSkJnelJyYWI2OVVtd3U4TzNtMkNfaXh0X1I4NHhESHYtUDU0cGVGOVRFdmZtblNYWFJ3T2hTUkVDbEY2azYyWU9fWXBUOWFKcjAzOE5DVC04WDUxcnJDaGRuY2xJeXJnOU45Q3N5b21zMnBRZjliaTFfRWM4ajg2ZXZ3djVBRGtkVzV5M3FKTjdESDA1WjU1S3p6SkZ1cmNuOHQ3NWstazktY3R5d0UwREltSHl2S2lDSHo2QzA0TVFGZkt3a293NG56alByeEpZVU15NlJSOXlabnh3R3ZuN1VUX2JwWENfangyQ3ZNSHNKSUxfNFE?oc=5",
+          "date": "Tue, 22 Dec 2026 15:21:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "22:06",
+      "updated": "22:39",
       "source": "Google News",
       "items": [
         {
