@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:04:08+02:00",
+  "generatedAt": "2026-12-23T01:31:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "01:04",
+      "updated": "01:31",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "01:04",
+      "updated": "01:32",
       "source": "Google News",
       "items": [
         {
@@ -112,12 +112,6 @@
           "date": "Tue, 22 Dec 2026 18:55:00 GMT"
         },
         {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Tue, 22 Dec 2026 17:56:40 GMT"
-        },
-        {
           "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
@@ -129,12 +123,18 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yM0FmSVBiaVAwVFNYM09LekZEeXhhbkstUXljN25naUVkUGFoY3lxb1g1d192VmxwZlZfNDFTc3pHREYwa3c?oc=5",
           "date": "Tue, 22 Dec 2026 17:06:30 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
+          "date": "Tue, 22 Dec 2026 16:34:11 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "01:04",
+      "updated": "01:32",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "12:30 ص",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
