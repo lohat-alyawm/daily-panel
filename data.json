@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:55:32+02:00",
+  "generatedAt": "2026-12-22T09:05:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "08:45",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -64,21 +64,21 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-21",
-      "updated": "08:55",
+      "asOf": "2026-12-22",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» تناقش استقرار الأسواق وحماية المستهلكين وتكثيف الرقابة على منافذ البيع",
+          "src": "البيان",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FT2JzU0IzS0xjZjBYT2tOdVdtUU9id1cxcUt0QVdhQmgtZ2YybE00WHA2NjBVUFdHOWhlVVhTSVAyMzNpMV9iSTNyM1dNeC1FUk5Zal9leWEzVDA1Zl9oTk9UVVM4dVBuTkIw?oc=5",
+          "date": "Tue, 22 Dec 2026 06:55:00 GMT"
+        },
         {
           "title": "نظام حماية المستهلك يعتمد ضوابط ضمان المنتج والتعويض والاستبدال.. «عكاظ» تنشر التفاصيل",
           "src": "عكاظ",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
           "date": "Mon, 21 Dec 2026 21:05:00 GMT"
-        },
-        {
-          "title": "بعد 155 يوماً.. للمستهلك حق المطالبة بخفض سعر السلعة والمنتج عند الإخلال بـ الضمان",
-          "src": "عكاظ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVzhtY3BPTFRpTHpfUGxqMHhyRGxKQk9ndDZuNU9TMUp0RmphdHB6T2ZDUHFMcjl5eGo4dnZvMk1LTDg4QzN3U3hsVWxOSVA4bkHSAVRBVV95cUxNVDlvRzNfWjBDYWE4MzdiM2ZwVVJXVEQzaTlUZ2ZrN0ZjcHJyZ0NTbU9mNks1QXJWODh2eks1Tlc1SmxaVGhmOWtkNTE4cXp6OUo2WXE?oc=5",
-          "date": "Mon, 21 Dec 2026 21:04:00 GMT"
         },
         {
           "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "08:55",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "08:55",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -166,12 +166,6 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNTXpZVjNRRHByREFtc2FydmQxU01VVVpGZ3NaNFRkQ3UzXzZydEl5N1VDXzBHdF8yN3F3b21yemlpWjRiQVc0dE5XVmNBYVE4MTZBRzJsY3ktcldzazR2SGRFQkZvbXlfLTgxWUw3SHZNajV3SHVrWVJPMzI4c0lQa2txWm1MbDJzaUZQZS1CalJjLW8zWkRWZDFiZHpNVl9CUmFtZzM0RGNHMVlZZktDNFBpU05PMHRoSnVhT1M5dlZYTWt6NDQ0d3ZQdHVhOFhaRy1McUVael9LcEFoRDZlbF83YVVZdlE4dURSaFV6SUlVbkZIOXJKcFloV19KU2QwY2JCSW1pQzI1NGFSU0dleE9xVVFhbS1SanVWaEExWktNbWZ4Y3hlQ1RGbXRoc3VYZGRuQ1JBanBJSHhUdTVtSndwdTBUOEhLdkI5U3J5MUFWWHRIXzFwdkUtZkNfT2FJbmJtUEdyV0ZacEs2cTY0TDgxdjlYNmt1VGtjS0pVNFBPQ0pxbXZJT1MxcXd2dUVsQkxoQkItdEtGYkY0R3I5Uk9hMTltbXJQM1hfWVE1by1CQTdObnN1X0t3Rlh5SFBjS21YOTR0UXV4RFAyaDFndkFBYm1POC01QUdleTYtQTJzOGpZbUh4MjYwTi1RcFlHODBLVE9fdXQzR2pxMEZCRlI4eUQ5Z1N4RVJ0dGVraHZHU2haY2NDbzNOeklha0pOQjRFX0o2VGVpOGgtU1lGV3BNVFBIeEFwMG5CVno0YmVWWnNKRmxhN09wTHhVcG16NXNhemxCNGEyWWR4QmlVU2JUUk9FaVF3SGtQYzg4MlYxX01jTUZiMmRabUZ1eUNZTUNva2t6MkR0RlZVeTJ3?oc=5",
           "date": "Mon, 21 Dec 2026 23:35:28 GMT"
-        },
-        {
-          "title": "مصرع شاب في تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5md0FxbE1RX25CblNzS2k0dHlNWVliSTRkdkFYaW9jRGFMeVF3RmxNakVXMURqT3h0bndseUpvbmtrVGhEdF9Wam44WW13czg1RUVtY3VtUXFmQThR?oc=5",
-          "date": "Mon, 21 Dec 2026 22:19:53 GMT"
         },
         {
           "title": "جراحة دقيقة تنقذ ذراع شاب من البتر في المنوفية بعد قطع الشريان العضدي",
@@ -190,12 +184,18 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
           "date": "Mon, 21 Dec 2026 20:45:19 GMT"
+        },
+        {
+          "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMkhEenBQS3ptamtKX1c0aW5LOGFDQXRNYW9PX08xUE1JbHBTaEhVWmRMOUhwMHd0ZmJxTTBNQzlhOUtRNnhLVDRMVDRfZXRBcXk5b1FXZlY3clBZakQw?oc=5",
+          "date": "Mon, 21 Dec 2026 20:10:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "8:30 ص",
+      "updated": "9:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
