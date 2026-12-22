@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:05:15+02:00",
+  "generatedAt": "2026-12-22T11:46:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "20° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "24° / 8° · غايم"
+          "value": "24° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
@@ -131,12 +131,6 @@
           "date": "Mon, 21 Dec 2026 18:18:37 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Mon, 21 Dec 2026 18:01:01 GMT"
-        },
-        {
           "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
@@ -147,14 +141,33 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
+        },
+        {
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Mon, 21 Dec 2026 14:28:58 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تستعد لتشييع جثمان \"الحلاق الصغير\" ضحية حادث أشمون",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPTEplbVZhMFVzVkZSZUJYOEJXSlFqVlk0S1FFUVAtZGZrR1d0ZldJNHU2UXE4MlEtREFxVjM5WTMzc2lhTUdxLW9rcmFXSURtZnpxU19TQUktcGNmWENfYl9EZklNaENORURWSEJwV2xkd2xNejdmXzhpU19FOExUOGtjNXF4NkpVTVNueUV4UHRsZ1hFQVlhdWdHVEQ0RU5WdzBOWXFSRmdhMldwM05IYmZVSzlRbG1IZFF1X0RBUW5sSWlST29kWFNXZW9Ic1hvLU1lX0d0eFRBUi1kTGdEdHlPbDNvOUFRb0hNbjZYQXhTdjJyc2VDbTJmd1l3djNXbXBzWHczZm1Hbzh1WXdEV3ZLNENNODAtVkNKaEpjRGlmZ3d3V3prcGQ5UDFpQTdaanNOVVFPTThUYy10a3ZKV1VOazExNV82UkdmbGRkTHpRcmZpS2dma2ZZWXdnbjlqOFdfWEJhM0lOWEtjaXZyQkhtaXNBZTlaQ29NdVZ2LVZtYnFCLWU3RjdXLUNYdXlobVdUNy0xNFV4aGJFZG5XUEdRMHI3Sm5ybXZGMnljVGxFVGJIOFptLTBZYUlmUzhZbHp2VXJIT1hmajJjVkdITDljM1NDNHd3ZDJ2MkNEdGgwTWg2SndHd2NrM0ZzNGNiaXVBTjJlUjlpTmJpNmFUeFhSb29pYk1kUmZn0gGQBEFVX3lxTE5peEx5ZVdobmRqSE9USHVZbmZ0bGhzZzlxOFZacTVha1NMejJSamxEZnlxSkxDbDQ0R3Fubi1XZUJBVG5zbHUtSl9DZm5YZHF0QUM5TExscm10XzllTjFnQUR4NTQ0QzlJV3B4RDJZRmVtYXVIdXNFNWxIM2YweTNpN2lFX0Q3MXdxbHk3N1FldFE1UXg4dEFob0pFa1BiWVcwcm9DanhKX1k5Sm9HMjBkbTB6a3NGOUJLMzEwWHZaSkN1OWVRRHVnSEFFRVB2cXJJUUx2bktvSlpsbjRLU0RuX0JSVmoyS0JIZEc1ZkVmUjY3TV9GOHhCc24zYVpxZ05ya0ZrNDAzeG8zUXJTTXZTQmlTRGppc0xlNU5DZlE4WXRPRWxoUHN0VnBmVXlZWW9iR0NpTm90NzZlZ2dlVFZiS2U4eDdBR1BNZ25NZ3VzMzJieVFKRGpyWmdjcW9CYmhEWjllR25CZTRDNkswQ1dxV0F1VkZhWXMzRWx1OFhqM2ZKeEFJU2dCRENVeG1hV01SX2p6QXNaU0xWQU9kR05GSmtCZkhYRjBIWG45Um8zUHlqcDhYelZpdzh6Ry1ZbFhRYXd5clpTWXFGajlKSWY0aEs1ckVjazlMTi1jTG5aeVdMY2E3VjNnbTNDNTdvUTN5U2dsamU0U0JUTHdKU08tRkZOai1McklJbldDcnNTLQ?oc=5",
+          "date": "Tue, 22 Dec 2026 09:32:53 GMT"
+        },
+        {
+          "title": "وكيل تعليم المنوفية يتابع انتظام الدراسة بمدرسة المساعي المشكورة ويكرم الطلاب المتفوقين",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1l1aXBqTmNWREF4bEYwLUdYN0FyWlRwUEZRdE1VbkFnUDlvd0ZiVkx0MVhYTlJJWmNLbnJJNVgwVk1rc1JyQ0pNVF8zQndHN083UEhXMFJoWXRoSjRvZHJ2UWhPWnBqelNLbWlWd05kaXpDd1hFVGxDSTY0RHdHajFzOHVkX2ktNEsyYWtoZVJwOXhuSVV3SVhNczk2YmdzZkxjSDZKOA?oc=5",
+          "date": "Tue, 22 Dec 2026 09:05:22 GMT"
+        },
         {
           "title": "إصابة شخصين إثر تصادم سيارتين على الطريق الإقليمي في المنوفية",
           "src": "القاهرة 24",
@@ -178,30 +191,18 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNTXpZVjNRRHByREFtc2FydmQxU01VVVpGZ3NaNFRkQ3UzXzZydEl5N1VDXzBHdF8yN3F3b21yemlpWjRiQVc0dE5XVmNBYVE4MTZBRzJsY3ktcldzazR2SGRFQkZvbXlfLTgxWUw3SHZNajV3SHVrWVJPMzI4c0lQa2txWm1MbDJzaUZQZS1CalJjLW8zWkRWZDFiZHpNVl9CUmFtZzM0RGNHMVlZZktDNFBpU05PMHRoSnVhT1M5dlZYTWt6NDQ0d3ZQdHVhOFhaRy1McUVael9LcEFoRDZlbF83YVVZdlE4dURSaFV6SUlVbkZIOXJKcFloV19KU2QwY2JCSW1pQzI1NGFSU0dleE9xVVFhbS1SanVWaEExWktNbWZ4Y3hlQ1RGbXRoc3VYZGRuQ1JBanBJSHhUdTVtSndwdTBUOEhLdkI5U3J5MUFWWHRIXzFwdkUtZkNfT2FJbmJtUEdyV0ZacEs2cTY0TDgxdjlYNmt1VGtjS0pVNFBPQ0pxbXZJT1MxcXd2dUVsQkxoQkItdEtGYkY0R3I5Uk9hMTltbXJQM1hfWVE1by1CQTdObnN1X0t3Rlh5SFBjS21YOTR0UXV4RFAyaDFndkFBYm1POC01QUdleTYtQTJzOGpZbUh4MjYwTi1RcFlHODBLVE9fdXQzR2pxMEZCRlI4eUQ5Z1N4RVJ0dGVraHZHU2haY2NDbzNOeklha0pOQjRFX0o2VGVpOGgtU1lGV3BNVFBIeEFwMG5CVno0YmVWWnNKRmxhN09wTHhVcG16NXNhemxCNGEyWWR4QmlVU2JUUk9FaVF3SGtQYzg4MlYxX01jTUZiMmRabUZ1eUNZTUNva2t6MkR0RlZVeTJ3?oc=5",
           "date": "Mon, 21 Dec 2026 23:35:28 GMT"
-        },
-        {
-          "title": "جراحة دقيقة تنقذ ذراع شاب من البتر في المنوفية بعد قطع الشريان العضدي",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51c210d1BvWTYzZ3JuRDlTUkY5cGszREZWTlFiUURsdGhvMC1ZWGJ2clFpc05ycDBjV210bHBLMVFkZkVRd215M0FqM01qaXV5TGkzR2U3dl9jWnVN?oc=5",
-          "date": "Mon, 21 Dec 2026 21:01:15 GMT"
-        },
-        {
-          "title": "مياه المنوفية: متابعة ميدانية لمحطات مياه الشرب والصرف الصحي بمركز أشمون",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWV9Dek80cmZaazR0dXVxbDN6aTF1bGdtVjh4NG9aNjBTQnRpM2s4dUhveHZSV1ZSQTJlZld6M3NGU0x5WWw2Z1dLS0dFTGRLM0FfUHJOOW0tQUp1WVRudzdPOGw4NXdDR0JyV2EyRTlQdmN3eTd4NU41Z0UtTzhFN3NjY1EwN0FjRFpMY2xzUmhWVXNmRjJrWXZpcFBxNy1NbHhuSklrbjFPbklsVjdtWXZDcEQ3WkdISWZLZTdmVFE1dVBud0NfM1Bqak1iRkg4eFIwejNhY0NncTlWcUszRnVjT3dOMmQwM05Wcy1KUFBPYm5Ca3FrcTN1UlBYVHhpUlJtVTFDVjlpYjZUUkVicU5pdTdvSXVDTXJtSU9TNmQ5NDJ4bWUydjI2NUJRYXd6T2lfVzdOZXRkOG9HWGJMajhGU1JGMHBwV1dDNnI5SzJaOVZyWGJPNEZzZF9XOW45T0V2dlEzS2lRR3dqSVUtNGhDakZCUmVLVlBZYzR3?oc=5",
-          "date": "Mon, 21 Dec 2026 21:01:12 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "10:30 ص",
+      "updated": "11:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6531.0,
-          "bid": 6508.0
+          "ask": 6514.0,
+          "bid": 6480.0
         },
         {
           "k": "عيار ٢١",
