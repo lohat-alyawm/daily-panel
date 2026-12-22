@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:05:10+02:00",
+  "generatedAt": "2026-12-22T12:44:02+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "21° · صافي"
+          "value": "22° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "12:05",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
+          "date": "Tue, 22 Dec 2026 09:33:23 GMT"
+        },
+        {
+          "title": "الشمالي يؤكد أهمية حماية المستهلك وخدمات ما بعد البيع",
+          "src": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOQ1IzOWxjZHJKV2hvcGNDQzhmV1dNd0l3WV96SlpNQ0lvU292bGNBaGl0Uzl5SE1fYm9SRU1IeGZXbFRhYnJCWEllUUFPSTNVTFNndWc5ZlR6WVFtSldYakhEN25reVpqMkE1SXRpcnpMckNncVVha3pCX3lxMkJ3eXRVSW9GelFjRDJiWUloMjlRQ3JwYXRiYzhCcU5OZW9iczBGLVhsSDE1N1RFNzVmOU1CS1RaZkVRZTdXMlVzWG1hTmpoamFMbm91Wl9DcGNQb2RaVXA1MFgza0RKLXBkdHUwMnY3LXhDUFNDZWw0UnR0Z19jeUs3cDJIQWhkQkdodG5HSmswQ0VuM1ZkZEF2bjFYOTVYWGZyTWxqY0ktQlVRUkRLNTE5NTU2Qk94Ui1yN0d5WHRxdnJmWGx6Y1l1LVM5U1NlYTEtLV9ReFFVMVpCbHA3WURUaVlvZHc3Tkk2NmhRRmtGSDNSQWZYS0oyOGdTTHI1RmRxQmFLLVZpZkRKWWgwYTJuTG1STHdxN1pyOGM1ZlJqVVJhN1FuYzdiUkhwVm93WU1ieUlHbW8tYmlfVVlXUHU1TkhOcTdqNkFBeXlMbmdBLUVaMWpSbHFQcW0xcw?oc=5",
+          "date": "Tue, 22 Dec 2026 08:38:54 GMT"
+        },
         {
           "title": "السويد: تشديد مرتقب لقانون المقامرة الإلكترونية لحماية المستهلكين",
           "src": "Howl.link",
@@ -91,24 +103,12 @@
           "src": "عكاظ",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
           "date": "Mon, 21 Dec 2026 21:05:00 GMT"
-        },
-        {
-          "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eS1lRVRZQmh4d050RHhpUkFValpSUDhZcmdBMGdQWWltWklEUk9Pc1BsUmNfY3BWZmYyQ2kwZC1yWVlUWjBDNk5iTGFMMi04NGc?oc=5",
-          "date": "Mon, 21 Dec 2026 20:59:05 GMT"
-        },
-        {
-          "title": "«صديق المستهلك».. كيف يحصل التجار والشركات والمنصات الرقمية على شهادة التميز؟",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9TR2dMWmZESHVWZzlKSWlfcE5WREZRbXZiVlVPSWNEbnFlSV94WDk4U2lsZUc5dUxqWkE2NGFteHpwWGJHWjZF?oc=5",
-          "date": "Mon, 21 Dec 2026 19:58:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "12:05",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
         {
@@ -152,9 +152,33 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "12:05",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يحيل مسؤولين بالوحدات الزراعية فى 3 مراكز للنيابة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNVlpEZXpOMXRldXA1S00wZEJGVE5zeUhDeEdsSUdpdWFGYjE5X2xKUGVYRlZkQVM0ZmNabDdtcWJwWWxUVU82ZTkwWVQ5UlV2Q3VJY3ZHcE1SdWJUNkpwcHlzVS1jZS1TNV9NcU5TRlFwdEdOUmpZRTFDZGtWeFN6Q2laM202TlVxREZiSEd5Ulk5VGhXdUxyQVBYeGE3MGJaMXJsTDZzR1p0eVB2QU9ZYldvSDlTOHlPdndSRTNrTllaRk1MaGliSUZfd21tRTNRQ2pRMjd3WWlpMEp4RjlQMllWejVtcFo0VGxaSGxCUmUyTWQyY0ZFYmlOeUpmZWZNOUEzemFNYVdKaFZtd201RGN4azJWYm9fQjRZSXdRUkpEd3NFdzV3amZGYmloNUJ2STR3UHJwTXlQWnNQM0VsM3lwR3ZaNHNmZFpPSGZhOFVhSldDYk1ya3BFSWF6ZVNDbHUzaUxTMzYxNVJwbWZHd0RDWV80ZEE4MGtUbTdjb1hJUW5udEttT285cVNSdmV0b2d1Rnl1ZDF6VW01NWYzMGdIR3ZyNVl6OXJKZGd2R1lxaGVmM1gwa3ZSYjFpa1VJSWRsQzY0RWlCRl9RLTRlVDVQcDVTbzloM0tpRnNTS2xmV3hVbG1pYnRwaVZzR00xeXBfem00cXZKb25PeEdqWmxxOTh0TFNubUxkOHVMaUZkMDMxQl9JONIBkwRBVV95cUxQR3M3MXlYbkdMVndJTUw0VzFGam5TT3liNkhKOG5odEFHQkU1VnpFNUh3WHc5TlVKWS1EUkl2cmZhS1lGUzFZV3FDU2NQYlpicFdneVBuUVJIRnAwTTd4QmV2MC13LVZpcGFjOHNheUJXeUtSNHNROU5KNTVGZy1KazAzb2VnZVZHdGFvYS1GdnJ3QmZ0WmZxNkQyTTdlQWN2Wi1VTlhmc2hGS2JQTkduYTV5RDRIUENQc0h2N0ZuUlh6SlF4Z1RXbU5VYl90eXVYWVhlRjZYMHRMWF81U3lZY28zSWtQNV9YM0c4N3VCZWNpRE5Mb3V4cU10aXo4Vm85R0dOd19ZTEQxLXNGVHpzUFk4VlQtS3VBbWhNZHI0S1dHS1ZIU0JhVTkwVkJwVlVRem8zaHZuNk5xdnNYNnpfNlA3U3lscjZ3WXpvb0IwMWFDSHc4QzVKdnNBeGhqQjkySjRYMU5BRjhsbmxPV0lzS2VPTzdrQ0drQmpITmxWMmsyVkhnamxfc0kyYWRmS0JYQjdLWXlPRUJtSEFpaVVmRjloV1NUWF8xLWV5bWVZMXdRYlhkUUZvb2g0TlBYWUEyUXVvLXJEZWVMcmk1TDVLOWJmWF9uVlozWDdHMXdya1pVTHdKa3pSMjFLbEl0Nm9XRi1VTDlpRS1wdVh2RmZDUTNsZlpJRzRESVpiNkhKWC1TMTQ?oc=5",
+          "date": "Tue, 22 Dec 2026 10:37:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يحيل عدد من المختصين بالوحدات الزراعية بالباجور وشبين الكوم والشهداء للنيابة العامة",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxQOC1KVG9ya2RrOXFnTHQ4My01aE9wZ21jdHc3eFluTEduaVdEeWI4Ukluakd2dHA4dFd5S0dWZ2RkN2ZkOWp0M3BLQnFiRkM3VmpsLU5QMmlZdHVYRU9TNThTU3paRjQ4QVRnYVlLaXJHRDJwSTl1OElJaVdMQm8xMFN4X0VxVzBSQTFWLWFZWldlMVJTeWxSbDZ4VnNjSlNEM2dVWEVmRGswUWw5cmFGcjBFR3ltYlROaW5zdVJmSlNhRklZendZNWJWSnBCZzJKd1M1VXUzeU10WW1PMkY1Q24wQVJPc09PU2hlS0V4WG50MVVWOUh4dFA0eXA5UmFtb1lMUXhJd1B5enpNU2ZMRzFzTWVYbk9OaWQ0dlV5UUVPcm0xcmx1MVZDWlNPNWVUbTh1OXpOM2FKRjhOY2R2UmlRc1NDV3VnQk9mZFR0MExMdXJ0MzZkY3NCempjOTRaSVo4STg4LWFZUzR6Tkp5NVRFQjE0c0FhQnFHRThuYnBNNHZnWm1SUUxJZWxkSl96UENFX3RaUjdTOV9VVUFPMlI3UDloTFRfMm9vRFk1UkZKaHFwTnVPX1FScFVRR0ltMExVUFRoUVlFaUdJTVo0SkVWanZVS0NEVHhZTFlELVFmeFFuX19aTnIwNWFpeFNGVWRFTjdxNGR6a2ppMEl1dWpuRVhtVDdHMGlkS0twYmtUWDlwYXdtN2FUODVkdm53N0VmbVpDT1lYTm9hNFRNS2d2aHNaMFNsNzkwNEx0aHZrZVVRSnN2cVllcmlJRWNKbEFCaGNfbXMxZjVFaElYX1ZreXpUS1pGS0xXNWQ4ZTVZYWs3bHFEZVZ3R3pENzQ3Q1pfbzJUSWZBdUNlemU2OXZRLUdMalI2OGt0RFdrcGlraG5DTWlXdUpuZlUtUUl6RjlqVTVxcWhsamJCYTJvVFFXQmxNdDJOLWhXWE8xbmhfM3RFaEtaRXVDNVlCWnlqSnBxTmV1QlNueFAxa3FJNjcwQlJSSHNsSlZCNno0MjFucktjSUhJZUhfT1oxR1E3V1lzUFEtZw?oc=5",
+          "date": "Tue, 22 Dec 2026 10:35:49 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يحيل مسؤولين بالوحدات الزراعية للنيابة العامة لتقاعسهم عن مواجهة التعديات",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MeGkySGtmQnh6VEdBVC1EallIb2JCZjVhN0x2Tzl5Z0hIc2V3dXZNZUlxbEpRRDBTX2V6ODJhVnMyampGZXc?oc=5",
+          "date": "Tue, 22 Dec 2026 10:35:41 GMT"
+        },
+        {
+          "title": "تفاصيل وفاة ممرضة بمستشفى بركة السبع في المنوفية بعد معاناة مع السرطان",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNV3BETS13QkVScjVoR0RJNG11V2dyYUR0bGh1N1o3N2hKejRVdEQ2LVZPVTBRMkhXT3NodnhEOGFYQUMxU3R1QUtjdHc2a0pFaUtBOXBlcVlFVG1jcVlVLWlPTlFzRE43dVdaWTFFd1lfUzJIOU9FZGdjallpWTlVLS1tWDNVWUJjbUJrMTBaSG9ZaHBjbXhlT2Y3T1puNWlMd3hja1hrQ211TTN0WGJra2hMTEhNLUc4U1hqRmdrc3lhQTNEMHVUbmxrNmxQNW94X3Bic3pLdXlUbmI0MXhPbVNfc09paEtFemdqd0huenhZYTB2aEZ1Njd5dThWMjVDaFIwZ3FzNEd2VUNLNm51VjgwVEdfcjEwY1k5d3EyZHNYb2l5bDRQRUl2RzZuTk1oLXdSdDg4blZfMWxKbm9LRWpqdW5kcU91ZlFaNkxxS05ab0NmdWE4b2VxcWU1aUpGSU9FSkozTktNcXhaRmlHS2xacVMxa1dKczJfNkRfanFoR1FlZENkTGFsM2c0VmpDT3VTUFVkQmp0eU5YVjVvSXBmV0xXanNBUjMwVUIyQTNwY0N1U3QxSWx5MTRicXIzSWl6T2xMdXlXSERsZEE5aExFWHZHWU1JNzFtbmlFXy1iendURnZIRy1yUVR6VnQ2MUQxTjBNRmZ1QnZ1Z1FxTHV1WWxYa2RDcUhtOG1mbndaMmo5ODJMcXdXTGlJMWhYVmszc2hxQl96SXpndVRjNDR5NWxEc3ItREUwMEZIaElqR3JDaGRmNFc0Z25oUnBwYkxEYzRNR042WHZpM29n0gHkBEFVX3lxTFBtby1pLXh0QTJxVG1Ib3VOR0ZhODRaZTRZVE9EN1ZjTGg3Q1M4c1VtTWVPSmJ3ZVZnRVB2WEwxSFBpSXplU0tETWw2QkRPTFhPbzN5TXllVTlqcURiSFQxblh6REhURVdpSmFSaXJScFI5UnBjY3VGZmxiS1FJbW9ETy1RTUg2c19qUHNPbVdUYUdIN29fVnlER0c4SlI1UTRiVi1NMDdhOHlwUFhfR08tRldERnZSZkNQZU5lT2NMbHhIZGlfNlBVNTNubTRyZVFaeFMxTlN5SFRfaWxhWEk5Rk9oT1NWR2swdHpDeHloMGlvbWpRR01SdHhTQ1hVbWxqMUZLQTZKU1FTQ3RrUnZnMHN0RWlaUUZHd1FYeDd6QWZVanFnVm5TMmZZTEFqU1gxTWxEY0RHSjBKTXkydFdITG40ZjRZZlpNcGs5TndrMmxOSnhUdmF0Y1JVd2p4NU50cHkwUmM5TVNUb2lQTkpCejRkQV92d1Q1SF8ycjN0VDFjSndUM0VMSm16aWFSOVEyNlJDblAtRUk4UE12bndKUnpNcVM1NlkzQVhWUTdsQ2Q5SnI0RDNSdnJKZnRWZ1FiendjZmRsVFpVRl9ndDNBTThsTnpsc2tjV3BXdGstQmJYb2JOZzNCS1g2d1pmNkQwSlFUajRoS0ZtNUd4VkJWemg1cFJ4YnB2RlA2QThHQUotektuZ1BXc3NDSWd4aWJkU3BSeklCb3I1amJQS2VwbVpyWmhBbGJvQWJQNUpkS3NxeTR2TzBzczhFSVlKX1d4NmtmMlQzWGVPemtNMEhhcmRHSw?oc=5",
+          "date": "Tue, 22 Dec 2026 10:06:39 GMT"
+        },
         {
           "title": "جدول امتحانات الصف الثاني الثانوي 2027 في محافظة المنوفية",
           "src": "الوطن",
@@ -166,52 +190,28 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPTEplbVZhMFVzVkZSZUJYOEJXSlFqVlk0S1FFUVAtZGZrR1d0ZldJNHU2UXE4MlEtREFxVjM5WTMzc2lhTUdxLW9rcmFXSURtZnpxU19TQUktcGNmWENfYl9EZklNaENORURWSEJwV2xkd2xNejdmXzhpU19FOExUOGtjNXF4NkpVTVNueUV4UHRsZ1hFQVlhdWdHVEQ0RU5WdzBOWXFSRmdhMldwM05IYmZVSzlRbG1IZFF1X0RBUW5sSWlST29kWFNXZW9Ic1hvLU1lX0d0eFRBUi1kTGdEdHlPbDNvOUFRb0hNbjZYQXhTdjJyc2VDbTJmd1l3djNXbXBzWHczZm1Hbzh1WXdEV3ZLNENNODAtVkNKaEpjRGlmZ3d3V3prcGQ5UDFpQTdaanNOVVFPTThUYy10a3ZKV1VOazExNV82UkdmbGRkTHpRcmZpS2dma2ZZWXdnbjlqOFdfWEJhM0lOWEtjaXZyQkhtaXNBZTlaQ29NdVZ2LVZtYnFCLWU3RjdXLUNYdXlobVdUNy0xNFV4aGJFZG5XUEdRMHI3Sm5ybXZGMnljVGxFVGJIOFptLTBZYUlmUzhZbHp2VXJIT1hmajJjVkdITDljM1NDNHd3ZDJ2MkNEdGgwTWg2SndHd2NrM0ZzNGNiaXVBTjJlUjlpTmJpNmFUeFhSb29pYk1kUmZn0gGQBEFVX3lxTE5peEx5ZVdobmRqSE9USHVZbmZ0bGhzZzlxOFZacTVha1NMejJSamxEZnlxSkxDbDQ0R3Fubi1XZUJBVG5zbHUtSl9DZm5YZHF0QUM5TExscm10XzllTjFnQUR4NTQ0QzlJV3B4RDJZRmVtYXVIdXNFNWxIM2YweTNpN2lFX0Q3MXdxbHk3N1FldFE1UXg4dEFob0pFa1BiWVcwcm9DanhKX1k5Sm9HMjBkbTB6a3NGOUJLMzEwWHZaSkN1OWVRRHVnSEFFRVB2cXJJUUx2bktvSlpsbjRLU0RuX0JSVmoyS0JIZEc1ZkVmUjY3TV9GOHhCc24zYVpxZ05ya0ZrNDAzeG8zUXJTTXZTQmlTRGppc0xlNU5DZlE4WXRPRWxoUHN0VnBmVXlZWW9iR0NpTm90NzZlZ2dlVFZiS2U4eDdBR1BNZ25NZ3VzMzJieVFKRGpyWmdjcW9CYmhEWjllR25CZTRDNkswQ1dxV0F1VkZhWXMzRWx1OFhqM2ZKeEFJU2dCRENVeG1hV01SX2p6QXNaU0xWQU9kR05GSmtCZkhYRjBIWG45Um8zUHlqcDhYelZpdzh6Ry1ZbFhRYXd5clpTWXFGajlKSWY0aEs1ckVjazlMTi1jTG5aeVdMY2E3VjNnbTNDNTdvUTN5U2dsamU0U0JUTHdKU08tRkZOai1McklJbldDcnNTLQ?oc=5",
           "date": "Tue, 22 Dec 2026 09:32:53 GMT"
-        },
-        {
-          "title": "وكيل تعليم المنوفية يتابع انتظام الدراسة بمدرسة المساعي المشكورة ويكرم الطلاب المتفوقين",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1l1aXBqTmNWREF4bEYwLUdYN0FyWlRwUEZRdE1VbkFnUDlvd0ZiVkx0MVhYTlJJWmNLbnJJNVgwVk1rc1JyQ0pNVF8zQndHN083UEhXMFJoWXRoSjRvZHJ2UWhPWnBqelNLbWlWd05kaXpDd1hFVGxDSTY0RHdHajFzOHVkX2ktNEsyYWtoZVJwOXhuSVV3SVhNczk2YmdzZkxjSDZKOA?oc=5",
-          "date": "Tue, 22 Dec 2026 09:05:22 GMT"
-        },
-        {
-          "title": "إصابة شخصين إثر تصادم سيارتين على الطريق الإقليمي في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLTG1FSEhlck5LMTFfSU5YTldSX3lPVW82b0tCZkVPTERHeWJ1OHVBdzYtX0ZkU294SXJTaUhnUi1ac0pPY3c?oc=5",
-          "date": "Tue, 22 Dec 2026 08:19:41 GMT"
-        },
-        {
-          "title": "برودة فى الجو على معظم الأنحاء.. مباشر حالة الطقس من المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOVFRvOHNhQ3VUY2RFVXF4SDltejN3VVNMaXUxSmVIMjNybVg3RWM1Z0ozZVF4Ty1tNi14eUk3dmhmeWtTc201Wl8ycjE1MllxTGFfRlpzTUM5WFhDT21kVTRsejFmWU5UaWUweGwzc0E1TEFOUDRZbzFseExSNW1nTmJvZDA3MVZoZV9rZEhaVzhLZzVxTGpjUUVIeWxXbnd5VzhLaTRMUEljYVNodU5ZNjcxLVJfaVpsYmZsN1hPV2ZnbmtFcDF1OFRLeG1fRHo3c3llQ2ZJYjVoRUloeVU2NXJLQUlrYjVFY0JQOEJMM0JDMkhUSGRubEc1T0Fjdkx4d012cVB4MG85ajZCQU52SThNd3pEQi03QS0tdE1icVhhVWlOOEJSTXZuczlaa0lkZFRncVNXRXNLLWw3R3kwdTlfazExTFV6N1AyZS0tN3ZUa2hydmZXaUk4cFJ6Q25QQkVKRG5fWVB0b1lzYm16UnF1RU9ySHFZVzRob01RMmJEc1FPRzBsVEx4WGVWSEFVU3pNU3pnUXpob0VKY096V3pDb0laT1FnZ3QtRnlNVdIBqgNBVV95cUxQN29YaDk0TnJBR3pSSjNaVGtlb0ZrVS10Sl9qUWMxck5tb0oyM0NrZVhQVkFOdTQ0dllNcmpMZnhuVXNsX2NJLWdOTjU1T01xTU5wS3M4R0ZxNFVFaHE3b2VIZ0dKdTl3Z3ZOYlpIM043REdRMFNiLWVERG8zXzRvRWFNanh3MVJOeXZpelh4d3dGbHJPUVNrN20xV2RHR2NIQ2pWZDdVNDR1aU1GVU8tY2VKV3kyM1NOQkZ0X3FvcEpYSnBkVS1CbjJoTGpPVGlGNWhGYXVubWloMzBLOTZfZmFtWHdhVUkxTTQtVm9Hcms5OUxfQmNkWkFzX2piNDV2cVV6ZUZqWGwwLWh6SVZXOEhxQmRzS2NxbUVoT20taUI3eTBKWV9ZQ2xrQ2JuRjNONzdXdjVvSkR3TF9VRHBBNkhrYS1BYjZVRTJaSXdRb05pN2tUc0lUcGVwXzY2a3RyQ0d1eTZNR3lyVk5uQ3hnU1Nfc0xMUVdsUFRMWDM1ZTZVTlR3RnlCY3hEanEyaEZJX3M5VmZSZTVxZnlHNnpaUFdHc0gxY0NjUEE?oc=5",
-          "date": "Tue, 22 Dec 2026 07:54:00 GMT"
-        },
-        {
-          "title": "خريطة قطع المياه اليوم عن 24 قرية بالمنوفية بسبب الصيانة الدورية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmamEwWmFob1o2aTBIQjRJNjBQV1Q2YlczYm9FclctY1FOQWMyaFN6UTJSUGJYUzBkWDh2My1aQzBoUVhodU50VjRJQ0dLUmNsS0IxSllmYzhseGRt?oc=5",
-          "date": "Mon, 21 Dec 2026 23:48:34 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "11:45 ص",
+      "updated": "12:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6491.0,
-          "bid": 6457.0
+          "ask": 6474.0,
+          "bid": 6440.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5680.0,
-          "bid": 5650.0
+          "ask": 5665.0,
+          "bid": 5635.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4869.0,
-          "bid": 4843.0
+          "ask": 4864.0,
+          "bid": 4838.0
         }
       ]
     },
