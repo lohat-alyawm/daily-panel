@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:04:09+02:00",
+  "generatedAt": "2026-12-22T07:45:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "7° · غايم"
+          "value": "8° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "07:04",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "07:04",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
         {
@@ -137,22 +137,22 @@
           "date": "Mon, 21 Dec 2026 18:01:01 GMT"
         },
         {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Mon, 21 Dec 2026 18:00:42 GMT"
-        },
-        {
           "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
           "date": "Mon, 21 Dec 2026 17:28:26 GMT"
+        },
+        {
+          "title": "التعليم العالي: هاكاثون «مدن مصر» يحوّل 169 فريقًا جامعيًا إلى 8 شركات ناشئة تحصل على منح تمويلية وتأهيلية بقيمة 685…",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
+          "date": "Mon, 21 Dec 2026 15:04:29 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "07:04",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
         {
@@ -160,6 +160,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmamEwWmFob1o2aTBIQjRJNjBQV1Q2YlczYm9FclctY1FOQWMyaFN6UTJSUGJYUzBkWDh2My1aQzBoUVhodU50VjRJQ0dLUmNsS0IxSllmYzhseGRt?oc=5",
           "date": "Mon, 21 Dec 2026 23:48:34 GMT"
+        },
+        {
+          "title": "بعد طعنه بآلة حادة.. أطباء مستشفى قويسنا المركزي بالمنوفية ينقذون ذراع شاب من البتر",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNTXpZVjNRRHByREFtc2FydmQxU01VVVpGZ3NaNFRkQ3UzXzZydEl5N1VDXzBHdF8yN3F3b21yemlpWjRiQVc0dE5XVmNBYVE4MTZBRzJsY3ktcldzazR2SGRFQkZvbXlfLTgxWUw3SHZNajV3SHVrWVJPMzI4c0lQa2txWm1MbDJzaUZQZS1CalJjLW8zWkRWZDFiZHpNVl9CUmFtZzM0RGNHMVlZZktDNFBpU05PMHRoSnVhT1M5dlZYTWt6NDQ0d3ZQdHVhOFhaRy1McUVael9LcEFoRDZlbF83YVVZdlE4dURSaFV6SUlVbkZIOXJKcFloV19KU2QwY2JCSW1pQzI1NGFSU0dleE9xVVFhbS1SanVWaEExWktNbWZ4Y3hlQ1RGbXRoc3VYZGRuQ1JBanBJSHhUdTVtSndwdTBUOEhLdkI5U3J5MUFWWHRIXzFwdkUtZkNfT2FJbmJtUEdyV0ZacEs2cTY0TDgxdjlYNmt1VGtjS0pVNFBPQ0pxbXZJT1MxcXd2dUVsQkxoQkItdEtGYkY0R3I5Uk9hMTltbXJQM1hfWVE1by1CQTdObnN1X0t3Rlh5SFBjS21YOTR0UXV4RFAyaDFndkFBYm1POC01QUdleTYtQTJzOGpZbUh4MjYwTi1RcFlHODBLVE9fdXQzR2pxMEZCRlI4eUQ5Z1N4RVJ0dGVraHZHU2haY2NDbzNOeklha0pOQjRFX0o2VGVpOGgtU1lGV3BNVFBIeEFwMG5CVno0YmVWWnNKRmxhN09wTHhVcG16NXNhemxCNGEyWWR4QmlVU2JUUk9FaVF3SGtQYzg4MlYxX01jTUZiMmRabUZ1eUNZTUNva2t6MkR0RlZVeTJ3?oc=5",
+          "date": "Mon, 21 Dec 2026 23:35:28 GMT"
         },
         {
           "title": "مصرع شاب في تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
@@ -184,18 +190,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
           "date": "Mon, 21 Dec 2026 20:45:19 GMT"
-        },
-        {
-          "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMkhEenBQS3ptamtKX1c0aW5LOGFDQXRNYW9PX08xUE1JbHBTaEhVWmRMOUhwMHd0ZmJxTTBNQzlhOUtRNnhLVDRMVDRfZXRBcXk5b1FXZlY3clBZakQw?oc=5",
-          "date": "Mon, 21 Dec 2026 20:10:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "6:45 ص",
+      "updated": "7:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
