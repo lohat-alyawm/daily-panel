@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:38:59+02:00",
+  "generatedAt": "2026-12-22T23:02:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "22:39",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
         {
@@ -87,6 +87,12 @@
           "date": "Tue, 22 Dec 2026 15:52:21 GMT"
         },
         {
+          "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
+          "src": "اقتصادكم",
+          "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPTWdFX2ZWMks3XzJkVW5XMUlicGNiNG9aWThfWGZOV09BMGNwYzNJbV9jN0c0YmJLcVZra190NjRRWHNIRFhib3RSbG0wUERLSVEyOUNlY0pwQjFHdDM1Y0E2emZnYVA1S0NLS21XbHhRWE1ub1ZqRmlfNEJfV0lpVHRJNkNwVjU2NGUxQm81R2UxZ1FsYnJRS005cm1lQllBUnZxeFI5YmM4LTZoT0pfMWR5VnhzRkZGZ2NsZUZYWWVUaTI3eUQyUnJzZC0tVEN0dXBMeDBuWVhLcmpldnhrYTU2bzFkT0Yxb2VjQmVXblc4UGI4d0FyRUJTRnItVHlLaTBaZXZlalAydGpBai1YMFZGZXRMSVJUaW9PclZQRXkySm1BSGxYeWpwSUZfMHNDVzRaQktkWWo2VHhfUWQxTzhaVks5eU0zaWhXbU5GWnZGU3dXZ1E0RGR2d0JRSDZyYXh0UVNGd3VROTh5MkhfV0RrVUxPSnB2ckVzei03NWRKRjB2b08wem82MEN3RFU0cmlNR1BibTNyX045ZXlRR3ZIYl96dDdiSjVUa3lLZGdmNFRwM3lIbnRCUmFUZzl0a1Nhb09ya2xmM0ZHbkdRVThkbWRzU29sTHpKdi0yQWxKQzNyRmhOU0czcHdrTGM2MXA0Q25UbWRTR2pZN090Q0dUZ0Y2bUJNdml4LWplT2RkMEt4WUlURlNyYUN4NE9mdTBwTDJwRDlPQkJnU0REUHgwS2RNNjNzcFR3THAwaGQxeTV5NmlYLTFEYnR5STZJeVA3QXFFMm9KcFRFZmhScF9HR05yN2lLemRLc0FnLVpVRlhwUVp6THVMdTQtdXN3S2VpRWhTU3RCdWNQcDQwMWYtUXAxMHI0bXBKMW9DUFgxZUpUdXMwZDV5aVdXZnlnQXhjQlZsNEtySUVWb05WbXBjVzFWVVZSalgtZEJPTmYteVpCUVNkd2hUTGd5Z1Rqc0E?oc=5",
+          "date": "Tue, 22 Dec 2026 14:49:10 GMT"
+        },
+        {
           "title": "حماية المستهلك تنفذ أمرًا قضائيًا بإغلاق ورشة مطابخ بالداخلية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQTlR1OUEwT2V2SWVTU3dRSW5ON1Q1TG9aazlvQlU1MHNJVkN6WW5Kb0RaMXBmczRpTTNzaEJ4T3EydUZzRWxPM2RXSDBrRGx0YmFmVnFqemZyUU1ka0VMVHI3RlFZYkNQQkZSbWFkMjl4V3BnZlhITnY2U01LTDVwamZfOVFYZjlpYkdteHk1dWM1UmREMDNIb3Y2NFhvVl9HUHQ0OW9Jd05TUWk3RU5BQmNOYkxmdzVVcUJ5dDB1dE54cVI3d2s1a1g1RUE4VTY0Sm5fTUhMMTJkVVRmN1F4dlIxdE1LLV9sQ1l2UmZWYVpiOFE5UW1UV0VVcnhoU0VyU0ZTZVhxbkF6ZDRQNEZnVEVDMl8taV9vakxrVHJFTUFxN2pZZVQwUHJ0YUF4a0FBd1JlaHRaNUtxWExBdTRGNmJmaVI1RU14ZUxSNG1SSW1fcmxCSlJqM3NFT3MtSUYwZjU0OGZmc09NOWFreHZPa2o5VXpTZGROUFpjLUtMZFBHZUpQSlRGaG94UEJsUWxJcHZuVU9wa28tSldCRHA5SnoyQlc2WTJmTzZaMUViZ21OenZtYlp1SmswS0J6ZXhTRXRfdW43bThFdnFDWHEzalZNcHdqaFNXWk5CTUpGMExIOXhQd2JpZ2dHaEpEdw?oc=5",
@@ -97,20 +103,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
-        },
-        {
-          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
-          "src": "https://inews.ma/",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
-          "date": "Tue, 22 Dec 2026 12:07:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "22:39",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Tue, 22 Dec 2026 17:56:40 GMT"
+        },
         {
           "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
           "src": "بوابة الأهرام",
@@ -142,20 +148,20 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYktlUDZlVmw4dEZ5cUFjZ1A3aTVnVnlGYlFrNnhFU0lFRTliZHpPeXNpVTVoOVF5ZS0yc0IzZU4wRGY4WWpiNDZjdzVkTlNucnVNb3QzZUhSc2VRX2gtQXJNUWZaVEVBcHowb21NZkZmNERjZm1HdUZVVmZrOUU4ak9QS2ZEZWFlel96a09UOWxMVWx5cWNyVl8zMzEzeGNxSlg2b0t5ZmZCZnhLYnp0SVN5UDgtSkdaMTBlWnBvR2xZdHZzN25fSnNGaTYwT1BtUzgtd0VyU1dRX2VRRTdLWkdXZm1GcWxLeUVxNVU2ajZ6V2Z1aWlZMlFyNkF4c0lDZW0xcm5NVndEdTM0ZktTcnB6ZDFzRXhVaTlXYmZQQ0wwUTZuS3dhWU5JbmlZRG94QUZRbksxVkRPRzJEaHk1VzBxNENnalBUY2d0UkdIaGtIenNfQlNmSC1pVUUzR3hkODBNaVZMaW4zUkU0YzlXWHpla0RwTkhqTUZQQzhINUJNTGtiZHZmVWQzQVo1dTBJdWZGN2VB?oc=5",
           "date": "Tue, 22 Dec 2026 15:31:35 GMT"
-        },
-        {
-          "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcjFGM1FFaG1lY1ZVQzNVV0R0dkJDbURvcldlRzVadldOLWtPSmo2RldpZFpxNC1HUl9kT0M5Um0yc0tYdzhkQUQ5YnZwS2dRUW1peUtGQVhVbEFvMGdDSTg0TWpKeE1ldV8wQkdzUVJRSkJnelJyYWI2OVVtd3U4TzNtMkNfaXh0X1I4NHhESHYtUDU0cGVGOVRFdmZtblNYWFJ3T2hTUkVDbEY2azYyWU9fWXBUOWFKcjAzOE5DVC04WDUxcnJDaGRuY2xJeXJnOU45Q3N5b21zMnBRZjliaTFfRWM4ajg2ZXZ3djVBRGtkVzV5M3FKTjdESDA1WjU1S3p6SkZ1cmNuOHQ3NWstazktY3R5d0UwREltSHl2S2lDSHo2QzA0TVFGZkt3a293NG56alByeEpZVU15NlJSOXlabnh3R3ZuN1VUX2JwWENfangyQ3ZNSHNKSUxfNFE?oc=5",
-          "date": "Tue, 22 Dec 2026 15:21:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "22:39",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "العثور على مسن متوفي بالمنوفية فى ظروف غامضه",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPakN4TUQwZExMR1BTRkFoY3RONlFrdnVMeExUOXZNV3NVTTdhVEs2UTVnY2duMDd4ai04MGdlNnhqVEdWOVlQdWVjbnVGLVBDdWVQM0tmbTFFcTduNTUyOFVWN3d2czk2VnhWcHh5TjU5SUxPUkxMQVhJOU5ZRWdqYkZVXzRWTmNicS1vOFBSTXpqeVRrd012bDlhSENwT01VNUtvbThXZVBKRW9aZjFDMWNpa2x3di1JeFVDZHRjLUJHOWFYc1ZPMDB1MTU2cXppVF9fVWFIOE9QRlJ2UHBiWjlrS01neUFrekRpMUc4WmZmdFBDbkRncHN2dHQyUkV0V3hXdmtXLUdxSHB1MlZJV05hZUJjdHlsemdGVE1wUnI4NEJPN3c5YzVrUlgtampPbmFRaG1PUDhKWXdlRDdINEwxS056azMycHZrQmQ3RExXMXdJaU9veFNHVFoxQnN1RG01NGtfUEhQTm1ZM25BUjVtRERTeWdrM3kyWGxIYw?oc=5",
+          "date": "Tue, 22 Dec 2026 20:56:34 GMT"
+        },
         {
           "title": "«صحة المنوفية» تُكثّف الرقابة الميدانية على مستشفى قويسنا المركزي",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -185,18 +191,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3OUZqRmR3blQwZ0E5cXdLZ2hnMW05RkQtdkQ0c0ZnNlJLbE1HcU5ydG14YXkzQy1KYW9YM2h4UE90YWdlYUdF?oc=5",
           "date": "Tue, 22 Dec 2026 16:50:00 GMT"
-        },
-        {
-          "title": "220 سريرًا وعيادات متخصصة.. 300 مليون جنيه لإنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtTDdJa1VESXByWW1hYWQ5QmJrdmdSSXBEenk1X0Z2OW1uUUdxQnBnQW5vZmg5eGZDWExhZklCYWxFQ0dPRnlZ?oc=5",
-          "date": "Tue, 22 Dec 2026 16:48:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "10:00 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
