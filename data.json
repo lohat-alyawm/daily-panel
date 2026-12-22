@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:45:07+02:00",
+  "generatedAt": "2026-12-22T19:06:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "18:45",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "18:45",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -79,6 +79,12 @@
           "src": "EDDIWAN",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOMFI4UTRnMmJsQUVrZjd4V1hHR0VFSFViajc1eWxzUzdzWHNiY1R0Tmx2TFJPeXA3TmdJdllXdks5UWZtWU5Id0NDQjJvajY5bEF2VjR5NG1ybmJRS1dBb0Z5ZnFGZjFFREJNYnBWSmY2SWxULWt0UzdHaTRsWGpMUW9pWkowclkwbV9EV1d1NHNNcm4wem40RHRja1hCZkhTQ0dFVzVrSThieV9NTU5hOHF2ejhwRHozUTlmVThtVVdwN19yR2xVT2NPVGZwU2sxMXlOdnVuZWxBZG90Rkg0aHFRYURadjV6TjBiNEItUTFHQ3M2UWdqbUJBek9reXdfcVFxZFJZOHVTc0o4WHAzTnB0WHdFRFpYUHh3NmhrQUszcklxWm84X3lvek5Da3RUSnpvNE0xRE43UktyS2gtOGJ3RQ?oc=5",
           "date": "Tue, 22 Dec 2026 15:44:51 GMT"
+        },
+        {
+          "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTzlXcEVCZzJrMkFMT1FsU1pXUUZ4ZEp2dlFuZDhwUnZKeHVYa2k4NGhzNXN1UVM5ai1DS3hkb0d2MmJZUTIzRWd1SzN0UkQ2TGFWcUVuUTJnZndMZWNJ?oc=5",
+          "date": "Tue, 22 Dec 2026 15:28:00 GMT"
         },
         {
           "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
@@ -97,18 +103,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
-        },
-        {
-          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
-          "src": "https://inews.ma/",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
-          "date": "Tue, 22 Dec 2026 12:04:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "18:45",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,27 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "18:45",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين المنوفية تحرر 805 محاضر وتضبط سلعًا ومواد بترولية مجهولة المصدر خلال أسبوع",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3OUZqRmR3blQwZ0E5cXdLZ2hnMW05RkQtdkQ0c0ZnNlJLbE1HcU5ydG14YXkzQy1KYW9YM2h4UE90YWdlYUdF?oc=5",
+          "date": "Tue, 22 Dec 2026 16:50:00 GMT"
+        },
+        {
+          "title": "220 سريرًا وعيادات متخصصة.. 300 مليون جنيه لإنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtTDdJa1VESXByWW1hYWQ5QmJrdmdSSXBEenk1X0Z2OW1uUUdxQnBnQW5vZmg5eGZDWExhZklCYWxFQ0dPRnlZ?oc=5",
+          "date": "Tue, 22 Dec 2026 16:48:00 GMT"
+        },
+        {
+          "title": "بدء إنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية بتكلفة 300 مليون جنيه",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxQc0VJdndhSjRLSmVHbk1oN2ptSUJEcGYxRVZjdW9zSjNBLVJzamNiTzNpd1c1VUpKSDNlY3cwU1FpRlhxa2p2dU5tT1hyZV81V2xIaWZjeTVfN0hLWDBUNGNTMS16cTd5MUotQWNLQnV3RDBWa1dKdUhZMlNob1ZSSDJVdUxnTFNxa1dhcVBkR3h3Y2VWN1kwdUxpbkM0Tld6elhyTklZbnJxMHgyQVVsOUxNTjdwWWJsemxSNkdFaDY0UkVFb0haN0t3SkNnLWNPa1A5M2pPdTVvX0dGcS05UGNPbnM3OTJzQmU5bXF0YUdaN2FFY2dJc1E2RTNlNzlEZ1lwM2lhbXJBOUIwZ1dVc2RhcmNHTUVWZVdRUExIY3ZJbW9lNTFFYlJMeE9ULXlkQ2V1c2gxU1lMc1Jzb0lOUWdMRDhHMURLT1JxY1VPcEIza1pDNGxla1ZmS1VzemxGWE9HUElqMGtCdU9Xc0xQaFdXWHdVeURadS1WX2FwdDZULTl6LXVFU2N3NmZGS092N1FVcXpNNFRGNS1lcnBHZ1FqcjRKb3RodHlNV1A5eG4tcUhLVFhvTVAxbDdrdUVKMFhWYmxpTFdGZTZxcmN1V01RbDI4dUQ4UlkzMDQ2N3lYSW1jZ2JKMnlxQjBFV05FMmlJY20wYWtZRWpIaFI0bFNib1dDM3YyQU51ejlCb1BfYlp4c3BFOEpSdElSM01YVGRIV1ktMTM0WWRGUHE5aFhVcEM3NzFPS0dEUUZhTnh1QkEwREoxRVFQWW5YRVRubFdVckpTWVVrMi13T21wMg?oc=5",
+          "date": "Tue, 22 Dec 2026 16:41:55 GMT"
+        },
         {
           "title": "جامعة المنوفية تكرّم المئات من أعضاء هيئة التدريس والعاملين والخريجين| صور",
           "src": "بوابة الأهرام",
@@ -173,24 +191,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NZGZtck1ZYnNqOE1EZnlGTWRLaUpBbWI3T2VnU0FxZ3F2c2tIRWxZNXBHOGNpSHV0UWZBZVVRaDlQcDU0TXNtNnNMbTFmeDVOZ0ktQVBn?oc=5",
           "date": "Tue, 22 Dec 2026 15:40:00 GMT"
-        },
-        {
-          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب خلافات الجيرة ولهو الأطفال في المنوفية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPR21Rajh5SEdvUEsteEhNLTdyZnZnRWZJQXhKdG5PUHJidGotWWhPR3dodF9xdFNaWm0tTDk4TTZsb3FDdFNzUXJkdWRQOHNqV0dZd2VJVmJsY1hVaGNld0ctMkxfMmQ0eWZ0eld2bjMxMlBERkc0d1RVSVBoN1N6YkVkN0MzZW96NXJRWDRpT3lmdzJMak4xNDFtWmVoMEt6Q0c2aGU3NGtqSDlxQmVxN1Jud0NpcnhWRmRKRTgtajl5aF9lYVYxVnRaQzZJSHQ4ZkVlRk1KVlNwMXpFbGZMMWo5YWQzY1dIOU9oQVd2UHhwZnplRFJEWDNuU3h6dFc0YUIwM0MyRU1MRXZpbm1CekRpaWp1cmphdk0wc21oNGV5d3loQjdtZjhMYjhEck5HbW9rRExQM0NWTkpvLVpiaUtkTXNJWUNUN2V4bG5TWWltcTBCV0NnN2FyZExiN1o4aHdUSHJ3SDhXUWVqQV9rNFpiLTQ5NXhLQ21XZnhmTktpVG45NENzZE9XOFZYSVFoNWpObVhva29iZEllZVduZmhMV0NtaWlCVlNFdDVpUE9PYVdXbmVTZFFmVlB4NDhKLUZScmZHR1Z2Tk45WUJHUnRvVG5MdHFEemZxU1lhaEUyWjBKTGNMYVlxWDYwa1E5WTFIX1N4TDFfV1A4dXJZd0hYSFhFYWFDNVJJLThKbTFEVGQxZkdXeUkyMUNuMXdCN0g4WHNxYnFzeXlWU05rUUVZMnBxc3BHUEJDOWtLZDR1WUNySXVDZjhoTFdNVzVPVjVQbmdkU0dpbXJoWUUyc2lFd3Ewdw?oc=5",
-          "date": "Tue, 22 Dec 2026 15:28:50 GMT"
-        },
-        {
-          "title": "جامعة المنوفية تكرم 68 عضو هيئة تدريس و266 من العاملين",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZDJFNzlNMWdLdjZNVkphZkh6VTdkUjlxLXJxVmZKYVpEMm8xaUZEeVJ1eGVxX093MFJWSExVVG5ycl82VlNvRHFjcUpsUEVSZ3ROWWNBT1FZU21l?oc=5",
-          "date": "Tue, 22 Dec 2026 15:25:12 GMT"
-        },
-        {
-          "title": "مدبولي يتابع وضع مصرف البحر الفرعوني بالمنوفية",
-          "src": "سي نيوز",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNU2hnNVRiM3ZDYWNpajNFQl8zSUpSZV8tOG9Yck5ua0VQQnp0ZkdTNUZFbW44R0dQaDhoMDJjcGpaZHAyZXBsdWd4Sm01V2hWWDVROWZCcjV6aXdfa3M2WHRrWDYyRjFMVnNHQlprRExtMk9QdTEwbk9fWjlTeTJPRGo4VU04LWhZWTVQcHlaUDJsejlwZG5pTFl1emlKTy1OdmQySi1mOVYycmQzTXNldHBLY2RKTjV1M2dkMEd4SGdUMEZkMURiY3ZkcnBiOFowNENrZ21UbG4wNUZDSEFQYTNvUVUzU0stV0V3NmxKOElkMnZPSW00TjNoYWExMUdmVHZVY25KWV9BZENUSDBqYWlvQ2xIU0ItanB5b3BWRTBUWTM2dlRLMUxJUUtTdWVhSzNMUGNOSEpjUVdZdGc?oc=5",
-          "date": "Tue, 22 Dec 2026 15:16:20 GMT"
         }
       ]
     },
@@ -211,8 +211,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4830.0,
-          "bid": 4813.0
+          "ask": 4826.0,
+          "bid": 4809.0
         }
       ]
     },
