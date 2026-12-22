@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:05:12+02:00",
+  "generatedAt": "2026-12-22T10:01:28+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "09:00",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "09:05",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "«لجنة حماية المستهلك»: جهود كبيرة لاستقرار الأسواق",
+          "src": "صحيفة الخليج",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNVExmcWhkc0YyZmgyVFZiRzl5ZTZPaEpRZ2U4VGtKSlpseGw2MEptSXI0S2Z1RFFXODI0MWFWd3UtaE1KRmRRMEhGM0twVTJIekxGdlYzaXlUVG9vcTBwTk1welU2bzdORFZyVERxQ1dDSU9vcVJDQXF6RzBzVVZGSklzNTZsNE9JM0x2dWhqeE1TUWNCSmRmcUhZN2ZDOXNZMTUwSXFxOFVFek0zU295YnpjOXBNdjRINjR5ck5vS0IwX1pRWW5meDl1X2xySEY4RVVocUIxLUdyMGphcDJ5UWlkQ3cyNTVyUms4ajVJNldhTzJmY2h0QXBLM1RweENKYVRMNjFLRE8wcVNza3ZuMnQ2Y2pkWDFGMXF4V2tJNjFkZ2NxM0xCUFE1ZWoxUFFyY3dMWjJOc0l1UUVrZENZNG1SQ2tLZGY1UFZza0F6ZU0tTzIzQUc3SkJGQ0pvVURVV3JQRXVxelc2dm9RTWxZZURzeU1STUsycndVR3piLVJpYjh0d2tCcFpxUXRNdG55OHo2b2NGVXpxaGR4RVVPQXM3Y1FtUjM1QlN2d3N5dWFkemN4bkIyUGh2ZGhJSXFqTWYwd1JSUU9WM1U4a0hBclNUVnJnUl9JSnRWcThmQUN6bm5hT2V0enhGZ09jLU5ZbGplT21zQkVXeV93c3Rjd1pDMFl3dWVWTml3UXBHeWZxLUtCMEdwZHUtYUJuX0hCcVhfYTR6bXVQOGp0T2MwZEVRVzNxTVAz?oc=5",
+          "date": "Tue, 22 Dec 2026 07:12:22 GMT"
+        },
         {
           "title": "«حماية المستهلك» تناقش استقرار الأسواق وحماية المستهلكين وتكثيف الرقابة على منافذ البيع",
           "src": "البيان",
@@ -81,6 +87,12 @@
           "date": "Mon, 21 Dec 2026 21:05:00 GMT"
         },
         {
+          "title": "بعد 155 يوماً.. للمستهلك حق المطالبة بخفض سعر السلعة والمنتج عند الإخلال بـ الضمان",
+          "src": "عكاظ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVzhtY3BPTFRpTHpfUGxqMHhyRGxKQk9ndDZuNU9TMUp0RmphdHB6T2ZDUHFMcjl5eGo4dnZvMk1LTDg4QzN3U3hsVWxOSVA4bkHSAVRBVV95cUxNVDlvRzNfWjBDYWE4MzdiM2ZwVVJXVEQzaTlUZ2ZrN0ZjcHJyZ0NTbU9mNks1QXJWODh2eks1Tlc1SmxaVGhmOWtkNTE4cXp6OUo2WXE?oc=5",
+          "date": "Mon, 21 Dec 2026 21:04:00 GMT"
+        },
+        {
           "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eS1lRVRZQmh4d050RHhpUkFValpSUDhZcmdBMGdQWWltWklEUk9Pc1BsUmNfY3BWZmYyQ2kwZC1yWVlUWjBDNk5iTGFMMi04NGc?oc=5",
@@ -91,18 +103,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9TR2dMWmZESHVWZzlKSWlfcE5WREZRbXZiVlVPSWNEbnFlSV94WDk4U2lsZUc5dUxqWkE2NGFteHpwWGJHWjZF?oc=5",
           "date": "Mon, 21 Dec 2026 19:58:00 GMT"
-        },
-        {
-          "title": "هيئة حماية المستهلك تستدعي مركبات هينو بسبب خلل فني",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zMUhZYmtPaVhMNDV3WjBXdVFaRGJLSVN2b1Q2RnFGMG91V0pWbDR6OEYzUElaakhWbWFv?oc=5",
-          "date": "Mon, 21 Dec 2026 13:00:04 GMT"
-        },
-        {
-          "title": "حجز أسماك مجهولة المصدر في الداخلة.. “حماية المستهلك” تطالب بتشديد مقاربة مسارات التسويق",
-          "src": "كيفاش",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPaWxLZnFQR0hRdVo1RUxrREh3YkVKUFBEYWQxVFVtcV9tckwwWVB6THVDQjdvYW95TVVVQVdrMlVMVktmLXFERFlXSUlWU2NYMHN1dEhLRnFaVnFrMlcxdXRaSjU0cS1HRTR5a1ZPY1dKYm9UdG5NVmFkQUNCOTgxakkzaURiQjhYZ3NzUW90WmZHMElqRmlySURKOTRpZktQRW5tOVhtczY4RUZ1SUFUSTJIYUJfNUstQUE2MTNlV3VhTm5leTR5c040bUNxZUVTYlpVUFNYamgySG1Ic19QbFNTcmE0SlhrWGhHTWhWWlVsODF0bk13czRleXlkMlJJbU51ZUhJdUtKNzhibHhtVHNaUUtLMkxBeTNuaklaZDBGNVpaT0gwUlJvREdVSjNRTlUteG9sUEVTdms1Y0dGb0JR?oc=5",
-          "date": "Mon, 21 Dec 2026 12:33:45 GMT"
         }
       ]
     },
@@ -148,13 +148,20 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
           "date": "Mon, 21 Dec 2026 15:04:29 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "09:05",
+      "updated": "10:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "برودة فى الجو على معظم الأنحاء.. مباشر حالة الطقس من المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOVFRvOHNhQ3VUY2RFVXF4SDltejN3VVNMaXUxSmVIMjNybVg3RWM1Z0ozZVF4Ty1tNi14eUk3dmhmeWtTc201Wl8ycjE1MllxTGFfRlpzTUM5WFhDT21kVTRsejFmWU5UaWUweGwzc0E1TEFOUDRZbzFseExSNW1nTmJvZDA3MVZoZV9rZEhaVzhLZzVxTGpjUUVIeWxXbnd5VzhLaTRMUEljYVNodU5ZNjcxLVJfaVpsYmZsN1hPV2ZnbmtFcDF1OFRLeG1fRHo3c3llQ2ZJYjVoRUloeVU2NXJLQUlrYjVFY0JQOEJMM0JDMkhUSGRubEc1T0Fjdkx4d012cVB4MG85ajZCQU52SThNd3pEQi03QS0tdE1icVhhVWlOOEJSTXZuczlaa0lkZFRncVNXRXNLLWw3R3kwdTlfazExTFV6N1AyZS0tN3ZUa2hydmZXaUk4cFJ6Q25QQkVKRG5fWVB0b1lzYm16UnF1RU9ySHFZVzRob01RMmJEc1FPRzBsVEx4WGVWSEFVU3pNU3pnUXpob0VKY096V3pDb0laT1FnZ3QtRnlNVdIBqgNBVV95cUxQN29YaDk0TnJBR3pSSjNaVGtlb0ZrVS10Sl9qUWMxck5tb0oyM0NrZVhQVkFOdTQ0dllNcmpMZnhuVXNsX2NJLWdOTjU1T01xTU5wS3M4R0ZxNFVFaHE3b2VIZ0dKdTl3Z3ZOYlpIM043REdRMFNiLWVERG8zXzRvRWFNanh3MVJOeXZpelh4d3dGbHJPUVNrN20xV2RHR2NIQ2pWZDdVNDR1aU1GVU8tY2VKV3kyM1NOQkZ0X3FvcEpYSnBkVS1CbjJoTGpPVGlGNWhGYXVubWloMzBLOTZfZmFtWHdhVUkxTTQtVm9Hcms5OUxfQmNkWkFzX2piNDV2cVV6ZUZqWGwwLWh6SVZXOEhxQmRzS2NxbUVoT20taUI3eTBKWV9ZQ2xrQ2JuRjNONzdXdjVvSkR3TF9VRHBBNkhrYS1BYjZVRTJaSXdRb05pN2tUc0lUcGVwXzY2a3RyQ0d1eTZNR3lyVk5uQ3hnU1Nfc0xMUVdsUFRMWDM1ZTZVTlR3RnlCY3hEanEyaEZJX3M5VmZSZTVxZnlHNnpaUFdHc0gxY0NjUEE?oc=5",
+          "date": "Tue, 22 Dec 2026 07:54:00 GMT"
+        },
         {
           "title": "خريطة قطع المياه اليوم عن 24 قرية بالمنوفية بسبب الصيانة الدورية",
           "src": "الوطن",
@@ -184,18 +191,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
           "date": "Mon, 21 Dec 2026 20:45:19 GMT"
-        },
-        {
-          "title": "3 أيام أسبوعيًا.. خطة لتيسير إجراءات العلاج على نفقة الدولة في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMkhEenBQS3ptamtKX1c0aW5LOGFDQXRNYW9PX08xUE1JbHBTaEhVWmRMOUhwMHd0ZmJxTTBNQzlhOUtRNnhLVDRMVDRfZXRBcXk5b1FXZlY3clBZakQw?oc=5",
-          "date": "Mon, 21 Dec 2026 20:10:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "9:00 ص",
+      "updated": "9:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
