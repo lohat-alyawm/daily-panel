@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:39:24+02:00",
+  "generatedAt": "2026-12-22T14:08:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "23° · صافي"
+          "value": "24° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "24° / 9° · غايم"
+          "value": "23° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "13:39",
+      "updated": "14:08",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,30 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "13:39",
+      "updated": "14:08",
       "source": "Google News",
       "items": [
+        {
+          "title": "طلاب البكالوريا يعرضون نتائج مشروعاتهم البحثية.. وبدء المحطة الثانية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPRlc0OUNQQ29MRnlJWFpGbWc1M1J2MWhQbVJ1MjRFWktkSFZOTjNKRC1HN1pBSFVKYmJzTUd1eGdRTlpha01qS0JNajdLa0gwM0hMYVVVMEhDNGpRU25QdnBURmlTelZ2N1paNHhOM0Z1WUdzZDdXZDl2YlUxcVZqdjN0TGNDNWlFYkhiN0FNZHlVUm4yYWR2VUxsQ3ljSmlMYmh2ZGJBQzFhSXVob2hKdHlXSmstQWh0WG50V0pIMGRYb0dYVjYwQWtsbG5sMmo5bXFCZW1GSElLdnc1Y0o5Vm9QOUhJQThUeFN6aWJMNmlfdVd5ODdrWGlxTWtGMHUxdDA4dHBiR2lyV3BvckxtYkJWaUpPT3ZSTnN4Rk1MZHJpa0wtcXVFd2Y0MGFFNldtVDczdTRmbjRPOWJOa2duTkRJU3BMVVdjdmFnLVBNbVVldHlXOUJvQ2RhMzdIZG45ampZZm4yWmhmenU0dXVRZ3VtRWpDbzVIdXZ2SW42T2dYOGNRd21IQlY4MmNZdGRCN3lCQ21TWElCeE5tR2FBeXZiQkdHRUEyc0pGeURjMUFkVVZRZ3c?oc=5",
+          "date": "Tue, 22 Dec 2026 12:05:09 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "«التعليم» تتابع تنفيذ مشروعات البكالوريا البحثية في 9 محافظات",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNaVlBeGdwUlFLZmR3ZVI1TVVGQWhSd3VZbFY1aDJERk1KY2tiTVFON1BCdWo0NGM1bTI3WGQ0RjFFSks5RFVQeUpvaDFYZ1NwZ1liYkhLNG5XR3RqajdmUEZUSmVnYU5YNjNwZ2xGc21uT2I2cFAwQ2l0NjBmQlQ2enlkbG1zRURGcnpGTUluX3Rfa1RTRjJvR3NacWtVdjFDRlpmUXFxV1NWZThnR0RxWndfWXctVWhIZmFCREl1ZlY2V3hTWXFjYjNGVU5aWnNuRFlLUDBBTEp2RXFMeXY3d0lnemQtdF9fSk9rbUFxd2NCVjc0ZzFfQzIzdFI0bzY1UzU0Q05QazB3bG5ET3pYbnYwQ3FkQTJ5azluUHBwYVhUTXdLVk5wbk5CT0pON3lhNVo2NzRIam5vTGxXYUx2XzFkOERHRHliRFF3SXkwYlpyQTJJdkVHdGRuYkZVU1d6SWxQLUZibl9lTWE3TUVmM0VNVHJpTU1wQU9PanFEN1NiNVV4T0duenFHcDF4VmlPNTRXYWR1Qi1lSjRzQkZZUkRiUEZaT2hoeXdzR2FXcnFoUXBCMGc?oc=5",
+          "date": "Tue, 22 Dec 2026 11:58:31 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "البكالوريا المصرية».. انطلاق المرحلة الثانية من المشروعات البحثية اليوم وماذا ينتظر الطلاب؟",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPN0VzdUdQLTgyTnNPUVJFRzdQVTY2bXhfUWZDd0JSMFFYak44MVZZMGhtd2ZlSDdtWEtReUtHV3Z4aFNHbDE1VHhkN2FGdzhqNWNYVl9LU2dYak1yZkk0OVk1bkhpVDY5aGdJNTNaZGVTSkRialgxWUxLd1dJYm03SjJJZlZtSUxyLXU4WE9VZG5WVzNZNkhPM28yOW9idEJULXlOU3piaW96M1FWUkVLd2xpSmV3bVNFSXpWdXFRclNoTWdsTE5CZWRtREFZWEZtMlkxRkZZRERIT2VZVUtZU25nY1BIVGlXOXpmMmw5X0pXaXdBQmtSLVUxYW1pVnhUM04tLURlN3QzaW9aMEVDSUNwLTU3OEljWHJqdllXM0t5bDZsUk5ac3d3TDU3QTMyNVIxWXJnMTVINGt6TkZyX0hDY1dXMnRvQUMtVzNsWjRFYzFSbHpkVXR4ME4ya0NpUHVETHJrQUtqblM5SkZBQ0k4QTVPYTFRcmM3OTBOT2ZTREVpLVV5V0lVdFhBbW1oMUk4ZFY4X2NnT0R6OTBrYzQ1b3UtNlhfWFI5bDl3Ny15NzVVMXNqU3lqdHpaQjNFUy04VGIzdWxzUV9DdUF2X2dqWWVCUlY2V0tGVS1aUEtmODdBUXBNcG1EZGhhMzlUSGZ3OVJDcjFHQm9jSHhHRDBTc0h4SjNoZHlDR2cxelpncHd5U3VkR0JmN2R0UWxGTXZ1ZndMNVlmZWxRRFQzdVg4bm1BZTYzYXd0cEJncXBEUS1sVmNNTVIyemNqY0hFZ3MzdFlMbW13N0tRUXJMX1BHNHE4d2dQNWFET3NYUGRFMldzSzZrSjdQZ1E1azVINlFWSHdLUHBOU0U5WElybjlFdjFYVzN1VDQ0c0l1WjRMZWNPOWE3TG1ReHdfUy1pMWVaY25OWk41RGQ2eVZOT2YyeGNvd3EzZDNCYg?oc=5",
+          "date": "Tue, 22 Dec 2026 11:47:07 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "جهود الدولة في بناء الإنسان المصري وتطوير التعليم والبحث العلمي| إنفوجراف",
           "src": "بوابة الأهرام",
@@ -129,31 +150,12 @@
           "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPcmJEdDJXZVFaa0Fhb0F6cUtYSENmRWhBVWd3Mm0ySU0xS0JxSDYxckZTOE9VRDFoMHVXdlV3SXpPcWNCQ2Etc0V3RlZDTElxaS04OE50eXRBWEg3dzV3ODhPMndHbXFmTWJ4cGU3aW5CbXBlRzQyWnQ2WFFJeDdSYjlYMV9FSGRBSDFLOWxKTldNOEZCdGMxNm53QlhPZHVkQmM5dnpzb0daTGltR0d6ejE0YVl1Xzdjd3M1WGlBRDk1LVpBYUxhSlRFMkZpX3BkbEhCSlhLYlMyWVhuV29IOVN2ekUtMWwzbjlVTWw3UGV4MXJQUC1YR2xvMWNRcERRbzFpNWpxcXhySVFqWHU4dkVzc09obml3VGthMGlXeHkwb21SZDg5RDRYNzAycHRFMTBZTzk1ckFONUtySnRIY3MyY3dWakh0c0YxMm9iX3lmdjdFUENOdXdyeGphYnVsWFVjS2psY1F4SWZ1TmtsNk1zM184YUV4RS1qbUxDdV9RazNNbEJKQk9ReDhxWjM1RFoyUjhOSWFSa29wSmhJalhWNDVGUmhnZGEzbzZmdlV1bmI4Nmt0VmthaXh3cVMwS2NkYWMzaXhNRlVPb1ZxLUZvUEY1Z2NEZHhCMmU3YXViVVF3UENNczVEaWhrZDB2RXEyaEZ6aEdDdV9ZeXZWWGhER1ltN1lITXRHMGtKd0dfbDZmN0l0Qk5Jc1BJOUlDZEJoeFphdmVadGtYV3fSAagEQVVfeXFMUEY3UVAtanhfbWNKOFI5NHZwWXh4akc5WXZ6TFVpbFViR0Nnc1JiQnlWbk4wdGhpTHkyV1BBS0pOQ0p3dERpVlhsVXdkMzEySC1fcU1KcThFNFpiakFNU2xXWlhiTkhQWFdCZHBGeHRQZWJ1dlJMcHluRS1vRTFBT2xkNWhvb3JMaVhNMURpbXdJckY0OUdWZ3JzeEVybkZNUUZ6aEtVV2RlcFBILXREX0pCMklBU2YxdFNNbDBpenlnODY1N1RoamNidUQzb2t4MmJEMnJLd01DMllwSG1xT1BqLXd6azRLN0ZqUEJOVVFyYU1IdkJpOERYNHRzY1hxR1J2eVJSWHhvbHRqa1RoNkp6S0pkU05wMXAyM3FtYmZodW1KWG5yOUFGT2JqTzNDMzlsYXM2UzdEc2NoYnYtNVB1cFN5S3FZVlQ0NmtrRGxtektUOWxDOUdxY1d3cnpLYzVYcldILWF0WTlrZW95UDlkbDNYQ2lIS0U3dUlFMXlweEc0dXhha2tNa3ExRVJqQ2FUUUlSY3FLYVBqaXNfQl9XdVhCeHNTZ0piSHBKS2lrTVlKV1YzZVI5QzJsTGFSZFRMTFRCZlNMaFQxMFRGMXllTHJvNHFUbVNTZFJaRFdZMTR1Y1Bsb0FqSV9lVDlnU3hoVlNxZ3pBd3pNcHhSclZPel9Xa1l4NnYyMlByZnBYM3NSVTNJWHoyMDdFeGMtOFI3aHd0Y3dp?oc=5",
           "date": "Tue, 22 Dec 2026 10:46:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
-          "date": "Mon, 21 Dec 2026 21:33:33 GMT"
-        },
-        {
-          "title": "تفاصيل الجلسة الثانية للمشروعات البحثية لطلاب البكالوريا",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02UkI0SXVhdjdnX3I0YUhMck9uaFY0Zm9xZHNhSHBMQ2pTQ1N1VVhjX2pkaWx2U2Z0S3pHbUVpMFEyS3FIakE?oc=5",
-          "date": "Mon, 21 Dec 2026 18:58:07 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
-          "date": "Mon, 21 Dec 2026 18:54:27 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "13:39",
+      "updated": "14:08",
       "source": "Google News",
       "items": [
         {
@@ -196,13 +198,13 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "1:30 م",
+      "updated": "2:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6469.0,
-          "bid": 6446.0
+          "ask": 6463.0,
+          "bid": 6440.0
         },
         {
           "k": "عيار ٢١",
