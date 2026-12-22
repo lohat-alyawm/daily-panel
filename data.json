@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:05:09+02:00",
+  "generatedAt": "2026-12-22T21:45:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "21:00",
+      "updated": "21:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "12° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "21:05",
+      "updated": "21:45",
       "source": "Google News",
       "items": [
         {
@@ -73,6 +73,12 @@
           "src": "صوت الأمة",
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
           "date": "Tue, 22 Dec 2026 18:05:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
+          "date": "Tue, 22 Dec 2026 16:39:10 GMT"
         },
         {
           "title": "«تجارية الجيزة» تستضيف وزير التموين ورئيس حماية المستهلك",
@@ -97,18 +103,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
-        },
-        {
-          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
-          "src": "https://inews.ma/",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
-          "date": "Tue, 22 Dec 2026 12:07:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "21:05",
+      "updated": "21:45",
       "source": "Google News",
       "items": [
         {
@@ -131,6 +131,12 @@
           "date": "Tue, 22 Dec 2026 16:41:35 GMT"
         },
         {
+          "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
+          "date": "Tue, 22 Dec 2026 16:34:11 GMT"
+        },
+        {
           "title": "بعد 100 يوم.. نظام البكالوريا المصرية في أرقام",
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQU2pKSGF1R3FRc2FGLXFZVXFYQ3ZBMUk2OXdIQTJqSk9Gd1NGenpQTVVaLTUxTUhxQ0tiVG52Zk44b19aVDRSZWxCMjhTcFNpYV91UldxcTZhSzF4SGpmdmtzeFpuS0lMb0RFV3Ayd3pZMTN5WFJ2WGxVdEZXYW5yQk9UbURZZnA2dXloVTU4bVJkRkhHZ3Q3LXlDaXl6WTZCd3Q2bzdRUkJSa0ZFS3M2UVZDTUt5cFBGdk5MZjF4WFI5YjdQY0gwdk5yTTJQZVFldEdhOWUzNDNFX2Z3NGt2LTAxVnJMMWpmTE04T3dRZ1c2aXdtQk5FcVdxYzNQN3BxN0g1MjBab2FHMHFlX0g4NmZuMS1PQkhKMHRsRUZPOGdsLUdOYlVVdTlZZEpwaXgzaGhrbHR5VVgxNS04RFJiQmpMQm5HU3cwNVBzZjBSai1NZ1RNbXNNV2dqMlRIRDlLbGJNZW1xR3JuRVlt?oc=5",
@@ -142,20 +148,20 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYktlUDZlVmw4dEZ5cUFjZ1A3aTVnVnlGYlFrNnhFU0lFRTliZHpPeXNpVTVoOVF5ZS0yc0IzZU4wRGY4WWpiNDZjdzVkTlNucnVNb3QzZUhSc2VRX2gtQXJNUWZaVEVBcHowb21NZkZmNERjZm1HdUZVVmZrOUU4ak9QS2ZEZWFlel96a09UOWxMVWx5cWNyVl8zMzEzeGNxSlg2b0t5ZmZCZnhLYnp0SVN5UDgtSkdaMTBlWnBvR2xZdHZzN25fSnNGaTYwT1BtUzgtd0VyU1dRX2VRRTdLWkdXZm1GcWxLeUVxNVU2ajZ6V2Z1aWlZMlFyNkF4c0lDZW0xcm5NVndEdTM0ZktTcnB6ZDFzRXhVaTlXYmZQQ0wwUTZuS3dhWU5JbmlZRG94QUZRbksxVkRPRzJEaHk1VzBxNENnalBUY2d0UkdIaGtIenNfQlNmSC1pVUUzR3hkODBNaVZMaW4zUkU0YzlXWHpla0RwTkhqTUZQQzhINUJNTGtiZHZmVWQzQVo1dTBJdWZGN2VB?oc=5",
           "date": "Tue, 22 Dec 2026 15:31:35 GMT"
-        },
-        {
-          "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcjFGM1FFaG1lY1ZVQzNVV0R0dkJDbURvcldlRzVadldOLWtPSmo2RldpZFpxNC1HUl9kT0M5Um0yc0tYdzhkQUQ5YnZwS2dRUW1peUtGQVhVbEFvMGdDSTg0TWpKeE1ldV8wQkdzUVJRSkJnelJyYWI2OVVtd3U4TzNtMkNfaXh0X1I4NHhESHYtUDU0cGVGOVRFdmZtblNYWFJ3T2hTUkVDbEY2azYyWU9fWXBUOWFKcjAzOE5DVC04WDUxcnJDaGRuY2xJeXJnOU45Q3N5b21zMnBRZjliaTFfRWM4ajg2ZXZ3djVBRGtkVzV5M3FKTjdESDA1WjU1S3p6SkZ1cmNuOHQ3NWstazktY3R5d0UwREltSHl2S2lDSHo2QzA0TVFGZkt3a293NG56alByeEpZVU15NlJSOXlabnh3R3ZuN1VUX2JwWENfangyQ3ZNSHNKSUxfNFE?oc=5",
-          "date": "Tue, 22 Dec 2026 15:21:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "21:05",
+      "updated": "21:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"عم فتحي\" يقاوم الوحدة والمرض على رصيف كوبري مبارك بالمنوفية: \"أنا شبعت من الدنيا\" -صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxPcnBWc1cwMmlEN1FDUUcwV2I0THFGT0FlU0F2ckF1M2wwNy1BTVFYVldZZ1Q5YzQ3Mkt6dk1oeHlMSkJnZV9UMFhUYVd0SkxaR3BuQXgwdjkzU3ZlU3J6MFNmM0w0bmtoVE4xMDJ0UVNQbFVHa21WSU1sbUNJUlE1a0dBVDBKb1ZKeHV5LUMxSVJEYXJtQW9qU25aMjM2eUdJdjdPVUNkbTJfVlQtRndQeU5WaDJXekRjV2prdnF3S0ZiNU5jbl8xVjBxRlpJUk4xWWg4XzdUN3NHdTFkdXdzMVdIalBPT1NQeFo2NlctUG5EczZNdkF1UDFkeV85c2RtZnZ2VXctY1p6SlhjSTJVM0FXaklJMm9IUlRZZnRORG1fS0trQ0kwUlRtcWl0UWZFM1owUzRDajFsRk9RM3pLSm5MM3lpbWhtU2lNc2FLQ2h0Sk9TdTZUWFZwblFuSk51Z2FoWjllSTd5RURPUGNmdV9zb0s4aF90TjJ1cHVRLWdmSUtMdGFvRE9WY1VJRTJSLUoyZkdBU29PWXZiM2g1WnQtMTYzOFh3emptS0lmNWZBRE00bXBKbnNSMFprMWMwOTl6WHlvVEVoZnUzSmY5Sjl0T2RHNXdlVGR2YVhXTlRNQ0lXWDI0X3R3UXBxbUx0MVFObkNxa01pYkYwRGwtSDFwelAwb0pNUlJSZ29lSVpDdHZWQXdJang5UmlHUlRBc0hacTZIYnRUOWRQbjFsUFRUZVJsX3lNa3RpdzhDRXFDeU9TM3pZQtIBqgVBVV95cUxQekZIM2pYMURIVEd5Uy1EM0tveGVVejM2cW1OQW00bVlRYVNaX28tMl9ENF9Cb0lqTTdFU01yOE56RkJCMUl4OVhGeU13SmYtODBtX19Zazhuc2NTaDkyTnRIanJvWGVDOUoySnBVSXFFUFQ5ZGxuTTh0OGpWcHhuZXVrMVZVeG5sVklpM3RaczJRamdNVVl1eHlPdVVwSHN3U3pPSTJ4R2JqQWFRczFwM2FWcGNqVUgxUWJEWEV5dEplQjJwZ3Vvc1JFTFhxaXVVU2pHeXV1SU8teV80MUs5R1lsQVladklTb2tMTmt4TTZjNUY0MHBkMlZwYVFseXBDdzJqQ1JCX3hNRHpTeWpYUWNjNDlFRmZYZkVBclR4d05RUUt6SFM5bThQMjZZdHc0cndFMnF0QUtBelA5eFVVQ2ktUU4xV2VUSWVRY0ZIQ3kzOEhsMjFZdEFMSHBQZFJqc3NuREROVUp1NnNpejZqSWxSbVhzZHNLa1hRekxwX2FTc2w2Q1BPSDRINXpnZVRQWi1tQWVXd19kM1YwWXB5bjhodmJvQzljWkdBamY2TVZTYmNySWRZRXhqQ2lfWFN4b2sxd25vXzl6U2xJV0lPbE1CZ2pKell5Q3pVOWdlX0pnb0R1YjJ1WHJXNF82WmFaSUJteHVxbGVGTUxPeThVRERNaHlmaEFWcVNzNUpjSnA3MHAyMGpyc0VwNjdsM0VrNXZSQlpwdlNDR1J2c3I2Si1IRTNzbkxCNk5tYkFYQkUxN3ZwVXNLaEd6aUtQTC0tY2pQYXFDZnFKVS1IRDIzcDU0dkhYT3BFUWxDUk1IQ3VVejdaTlN3TFNydzk4RGhmZDVuZUo2WjNfSUUzSHpkZTNaT2tNZjZOMTd6ZG85bXFtREZmbk5aM1ZR?oc=5",
+          "date": "Tue, 22 Dec 2026 18:52:22 GMT"
+        },
         {
           "title": "300 مليون جنيه لإنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية",
           "src": "بوابة دار المعارف",
@@ -185,24 +191,18 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nUmZiSERJSUtFMlNBMWt5RjdxcjhDM3lSLTZsclQxbWVCMkZ6dUZXTnU0QkFoV3N2MGZYSXI5Ti1iWjhUb2VhaHVrcTF4bHJURjE2YlN3?oc=5",
           "date": "Tue, 22 Dec 2026 15:49:00 GMT"
-        },
-        {
-          "title": "في اليوم الثالث لاحتفالات اليوبيل الذهبي.. جامعة المنوفية تحتفي بأبنا�",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQMk1KMjd3VndxekNWWHY0Y0RLdmJQdzVQUW8wMHJWdjU3YjdHNHg1cFhGT24tVlFKUkJjcG9XUFJGZHlRTElUX0kwX0NJQ2laOEo2dXEtZHVKMW1sZ1cyNjl0TkxJbDJ6dDZZdFBPR0VTUGZrbldpNkxVVWxsMVlvMVE2ejVhOFZnZzJNS0xMWU5XX1liRmFGZVNXNUNmOXo0eUFTZ0tidlRPVkg1N3FxVktxUjMyQWoxd0JZcFVZbmZORFhqN3FwOWc4UnZYajhxd1drYjNjR2FVak10eVdTSHRST25yRGNwc2U2anBWUE9TWjdhMzRZQmlURTQ4TkYzanRRWjdMQkprZ1lkLV9NNXJtNVVVZ2gwS1B6M3FyRlFLaG5WMlFMNlQteTYzOFRDQVczTWF2Wkk2NTNRcVBWTTlQRkdBa2o3VVd6WVhpZ0U3UQ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:44:53 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "8:45 م",
+      "updated": "9:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6423.0,
-          "bid": 6400.0
+          "ask": 6429.0,
+          "bid": 6406.0
         },
         {
           "k": "عيار ٢١",
