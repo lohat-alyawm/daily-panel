@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:43:45+02:00",
+  "generatedAt": "2026-12-22T18:04:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي"
+          "value": "19° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,20 +59,26 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "23° / 10° · غايم"
+          "value": "23° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "17:43",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
         {
-          "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTzlXcEVCZzJrMkFMT1FsU1pXUUZ4ZEp2dlFuZDhwUnZKeHVYa2k4NGhzNXN1UVM5ai1DS3hkb0d2MmJZUTIzRWd1SzN0UkQ2TGFWcUVuUTJnZndMZWNJ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:28:00 GMT"
+          "title": "«تجارية الجيزة» تستضيف وزير التموين ورئيس حماية المستهلك",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOMTVMa09tT0FpazVBTWl3TVhqZ2lDanlQem5BSFc1RmZYRnVyUFRFZXQ1WUxldjZiYmZFMWlUTUVIMDRnOC1PTkxLWl91OEVLUXpfSU5lMFd3aVVlMmdHTWxMT1BkUG5vaGpFUFlLYy1fOE5IalJZM0Vqd1kydGpNZXFTV21KZUVYUUswbDQzVW5rbXVZbkF1bUxIRXVEU09ZRFV0MGl4VVAwdHJiVDFKc0hwOXFDNi13SUF5VzlxWW1vSnhaMmVvMm9pSThRU3R5ZFlBTGNWS2R2ejhRekxxRnlvekl5UFgyb3ZTeDJFZk9HcUo3bzRhYS1QQkdLQ0hjZnliSjVjUncwa1RtZ1FVdFNnVy1TM0czZWVXWnJtclpnRzg3NjA4NUlZT1JFcG5DZER4RG5wZExjaUVuSXhLSU13VkJFOGNNNzNWWjRfUjlPNUhKY3NWMkgzd1o0NnYwWlpKN0RwWWJwbl95VGlxYlV0QjZWd00?oc=5",
+          "date": "Tue, 22 Dec 2026 15:52:21 GMT"
+        },
+        {
+          "title": "قرارات ردعية لمكافحة ظاهرة التهريب .. رفع درجات الرقابة على الشريط الحدودي",
+          "src": "EDDIWAN",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOMFI4UTRnMmJsQUVrZjd4V1hHR0VFSFViajc1eWxzUzdzWHNiY1R0Tmx2TFJPeXA3TmdJdllXdks5UWZtWU5Id0NDQjJvajY5bEF2VjR5NG1ybmJRS1dBb0Z5ZnFGZjFFREJNYnBWSmY2SWxULWt0UzdHaTRsWGpMUW9pWkowclkwbV9EV1d1NHNNcm4wem40RHRja1hCZkhTQ0dFVzVrSThieV9NTU5hOHF2ejhwRHozUTlmVThtVVdwN19yR2xVT2NPVGZwU2sxMXlOdnVuZWxBZG90Rkg0aHFRYURadjV6TjBiNEItUTFHQ3M2UWdqbUJBek9reXdfcVFxZFJZOHVTc0o4WHAzTnB0WHdFRFpYUHh3NmhrQUszcklxWm84X3lvek5Da3RUSnpvNE0xRE43UktyS2gtOGJ3RQ?oc=5",
+          "date": "Tue, 22 Dec 2026 15:44:51 GMT"
         },
         {
           "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
@@ -97,18 +103,12 @@
           "src": "https://inews.ma/",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
           "date": "Tue, 22 Dec 2026 12:04:29 GMT"
-        },
-        {
-          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
-          "date": "Tue, 22 Dec 2026 10:39:10 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "17:43",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,21 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "17:43",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "جامعة المنوفية تكرّم المئات من أعضاء هيئة التدريس والعاملين والخريجين| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nUmZiSERJSUtFMlNBMWt5RjdxcjhDM3lSLTZsclQxbWVCMkZ6dUZXTnU0QkFoV3N2MGZYSXI5Ti1iWjhUb2VhaHVrcTF4bHJURjE2YlN3?oc=5",
+          "date": "Tue, 22 Dec 2026 15:49:00 GMT"
+        },
+        {
+          "title": "في اليوم الثالث لاحتفالات اليوبيل الذهبي.. جامعة المنوفية تحتفي بأبنا�",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQMk1KMjd3VndxekNWWHY0Y0RLdmJQdzVQUW8wMHJWdjU3YjdHNHg1cFhGT24tVlFKUkJjcG9XUFJGZHlRTElUX0kwX0NJQ2laOEo2dXEtZHVKMW1sZ1cyNjl0TkxJbDJ6dDZZdFBPR0VTUGZrbldpNkxVVWxsMVlvMVE2ejVhOFZnZzJNS0xMWU5XX1liRmFGZVNXNUNmOXo0eUFTZ0tidlRPVkg1N3FxVktxUjMyQWoxd0JZcFVZbmZORFhqN3FwOWc4UnZYajhxd1drYjNjR2FVak10eVdTSHRST25yRGNwc2U2anBWUE9TWjdhMzRZQmlURTQ4TkYzanRRWjdMQkprZ1lkLV9NNXJtNVVVZ2gwS1B6M3FyRlFLaG5WMlFMNlQteTYzOFRDQVczTWF2Wkk2NTNRcVBWTTlQRkdBa2o3VVd6WVhpZ0U3UQ?oc=5",
+          "date": "Tue, 22 Dec 2026 15:44:53 GMT"
+        },
         {
           "title": "لهو الأطفال يشعل مشاجرة عنيفة بين أسرتين بالمنوفية.. وضبط المتورطين",
           "src": "بوابة الأهرام",
@@ -179,40 +191,28 @@
           "src": "سي نيوز",
           "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNU2hnNVRiM3ZDYWNpajNFQl8zSUpSZV8tOG9Yck5ua0VQQnp0ZkdTNUZFbW44R0dQaDhoMDJjcGpaZHAyZXBsdWd4Sm01V2hWWDVROWZCcjV6aXdfa3M2WHRrWDYyRjFMVnNHQlprRExtMk9QdTEwbk9fWjlTeTJPRGo4VU04LWhZWTVQcHlaUDJsejlwZG5pTFl1emlKTy1OdmQySi1mOVYycmQzTXNldHBLY2RKTjV1M2dkMEd4SGdUMEZkMURiY3ZkcnBiOFowNENrZ21UbG4wNUZDSEFQYTNvUVUzU0stV0V3NmxKOElkMnZPSW00TjNoYWExMUdmVHZVY25KWV9BZENUSDBqYWlvQ2xIU0ItanB5b3BWRTBUWTM2dlRLMUxJUUtTdWVhSzNMUGNOSEpjUVdZdGc?oc=5",
           "date": "Tue, 22 Dec 2026 15:16:20 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يُحيل عدد من المختصين بالوحدات الزراعية للنيابة العامة",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPZDIyNlRqWHF5S1lhSWVnSjR6SGpvZ1U5SDNjRWNpOWFpU05DMTk1RTU5b081WWo3a294MlRhTkdBc3VmMWI5eW5YSkw3OGVhb2pabmRZUmlmNHJOT3NxR2tSODY2WDdaZkhPNjQ1QUJsbkM0d3Bic2ItT1djUXZyS3RvWnY4MURkSkw4TWdGVU9DZm1wYmFkT0NDQmVJTEFtN21KdWNqZEkxaGFLcE5na1RVY2NQaklHS3NxVWVGTElkRXg2Nml2NXBlNmVrTlltMEdIWHRTVnpiY1hlWmFQZ0UxVWJfSFJJeE05cTBlSHRibGZmQ3FQV2hwTml1MlhEeC1RbmQ2dHdHcVJUUnNtZGQ0dXlyU1JiUGM4STZyU281OTl5WlktYk9FUUdqNVNYOTEzTDVKMWw2cDNVbWFONWNFZllkZk4xZTc0VGtlaER5Yl9ncGJhNmQzWVZKXzJmek1XRVZtaEEtejZCVmZlTXh3Yzlnb3lzOWVGWUQ4NEVBQ1RyeG1Mb2lobHV1NDVHWGlkSWFhM195YVNnekoteUVucXhTQlNfX1ZRblIySUxyZGVDcUtOLXpKQ3ctYUlnemJLQ0ItbVh1VjZSTVk5LV9qbE80NXA2UUViN2JPNGw5aGtYSEw5RWkyaUFOQklZb1hpWE9jaGhnenNwQ3BZQXpuQV94RFMwRHA3T3FCaXlBN3k0M01nZFI1bnFHUkFWaGdrUGlmd0JkSDlMQkJuU2FLbWxoLTNtdWZkRmxmM2l3WEo0WTRKT3I2NzhoYWJHNUs4?oc=5",
-          "date": "Tue, 22 Dec 2026 15:14:00 GMT"
-        },
-        {
-          "title": "صحة بالمنوفية: قرارات حاسمة لتذليل عقبات «نفقة الدولة»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOOWg0SUpqUjQyTklxX3p4ejBNaTNGN1Y0TTZGX2oxRXo1ZGxISnA3ZmE1OTdIQlZvR3dBMTNrd3poR1pxWVV0QTlYV0dNYk96MGpHa2lnWnM5bENFUnJFSmx6NTlhbE5FSmNXR2JBM1dyYlJqcXpBYWtsanRKZ08tY2dYYjA5bnlqdnNfeDItUXFJUWR2X0tiMkI2emNLU0VoN0NuZEloTWtJMmpTV0hacDFKWlQ2dGY2cGxIbTJlM1lCNjlNMjZPTS1GMzIycndFcjZZUWRNT0VuNnRIZFl6UWgwZF9tY1Q2U0d0aUR6bFhZUkd6akdSZWNBN0EwSnFLaTdPaGNGcVBITzRaem5IZ2ZTX3FHNWNNSklZRFE2dG5YNF8xcnk0bWVNRkRaMFFvOVdYLUQ1aERmcnViTmdLVi1fQ3JaTEFIaGxOV1BWWVp1VUpybkpHNjQzUV82QXFYeEFWTlZqSUhrRzczMjRqR044R01fT1E?oc=5",
-          "date": "Tue, 22 Dec 2026 15:10:46 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "5:30 م",
+      "updated": "6:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6451.0,
+          "ask": 6440.0,
           "bid": 6417.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5655.0,
-          "bid": 5625.0
+          "ask": 5645.0,
+          "bid": 5615.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4847.0,
-          "bid": 4821.0
+          "ask": 4839.0,
+          "bid": 4813.0
         }
       ]
     },
