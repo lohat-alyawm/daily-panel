@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:02:09+02:00",
+  "generatedAt": "2026-12-22T23:30:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "23:02",
+      "updated": "23:30",
       "source": "Google News",
       "items": [
         {
@@ -108,15 +108,9 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "23:02",
+      "updated": "23:30",
       "source": "Google News",
       "items": [
-        {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Tue, 22 Dec 2026 17:56:40 GMT"
-        },
         {
           "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
           "src": "بوابة الأهرام",
@@ -148,14 +142,32 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYktlUDZlVmw4dEZ5cUFjZ1A3aTVnVnlGYlFrNnhFU0lFRTliZHpPeXNpVTVoOVF5ZS0yc0IzZU4wRGY4WWpiNDZjdzVkTlNucnVNb3QzZUhSc2VRX2gtQXJNUWZaVEVBcHowb21NZkZmNERjZm1HdUZVVmZrOUU4ak9QS2ZEZWFlel96a09UOWxMVWx5cWNyVl8zMzEzeGNxSlg2b0t5ZmZCZnhLYnp0SVN5UDgtSkdaMTBlWnBvR2xZdHZzN25fSnNGaTYwT1BtUzgtd0VyU1dRX2VRRTdLWkdXZm1GcWxLeUVxNVU2ajZ6V2Z1aWlZMlFyNkF4c0lDZW0xcm5NVndEdTM0ZktTcnB6ZDFzRXhVaTlXYmZQQ0wwUTZuS3dhWU5JbmlZRG94QUZRbksxVkRPRzJEaHk1VzBxNENnalBUY2d0UkdIaGtIenNfQlNmSC1pVUUzR3hkODBNaVZMaW4zUkU0YzlXWHpla0RwTkhqTUZQQzhINUJNTGtiZHZmVWQzQVo1dTBJdWZGN2VB?oc=5",
           "date": "Tue, 22 Dec 2026 15:31:35 GMT"
+        },
+        {
+          "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcjFGM1FFaG1lY1ZVQzNVV0R0dkJDbURvcldlRzVadldOLWtPSmo2RldpZFpxNC1HUl9kT0M5Um0yc0tYdzhkQUQ5YnZwS2dRUW1peUtGQVhVbEFvMGdDSTg0TWpKeE1ldV8wQkdzUVJRSkJnelJyYWI2OVVtd3U4TzNtMkNfaXh0X1I4NHhESHYtUDU0cGVGOVRFdmZtblNYWFJ3T2hTUkVDbEY2azYyWU9fWXBUOWFKcjAzOE5DVC04WDUxcnJDaGRuY2xJeXJnOU45Q3N5b21zMnBRZjliaTFfRWM4ajg2ZXZ3djVBRGtkVzV5M3FKTjdESDA1WjU1S3p6SkZ1cmNuOHQ3NWstazktY3R5d0UwREltSHl2S2lDSHo2QzA0TVFGZkt3a293NG56alByeEpZVU15NlJSOXlabnh3R3ZuN1VUX2JwWENfangyQ3ZNSHNKSUxfNFE?oc=5",
+          "date": "Tue, 22 Dec 2026 15:21:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "23:02",
+      "updated": "23:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "وفاة مسن في ظروف غامضة بقرية بهناي في المنوفية.. والأجهزة الأمنية تكثف تحرياتها لكشف ملابسات الواقعة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9MVGp5XzYxSDlFZ0ZFeDdMVWJWSm94dUUwRlpybWJUSzVfRWtIblVreGtRNDZTWGNpZHNWZmNYQ09oSEtRQ1E?oc=5",
+          "date": "Tue, 22 Dec 2026 21:17:14 GMT"
+        },
+        {
+          "title": "صحة المنوفية تضع خطة شاملة لرفع الكفاءة بمستشفى قويسنا المركزي وضمان جودة الخدمة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpN2VjTXdfcldIc2FySm5ZSWRNTUFnMFdSemVmcFV1YlJVaHFKZzJ5ekFBaEVFQ2s0S3UxVVZsajJwWndnQ1E?oc=5",
+          "date": "Tue, 22 Dec 2026 21:12:14 GMT"
+        },
         {
           "title": "العثور على مسن متوفي بالمنوفية فى ظروف غامضه",
           "src": "أهل مصر",
@@ -169,12 +181,6 @@
           "date": "Tue, 22 Dec 2026 19:47:16 GMT"
         },
         {
-          "title": "تحرير 805 محاضر تموينية وضبط 10 أطنان دقيق و1.4 ألف لتر مواد بترولية في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2Nkk0Q3kxQndYSEJDRzZOc25wM01tZWk0N1pLeXNqcFlFcDd1QlowMkJ0eWx4T0h3Z0ZMbmVfaXgwTjJZVEE?oc=5",
-          "date": "Tue, 22 Dec 2026 19:31:42 GMT"
-        },
-        {
           "title": "\"عم فتحي\" يقاوم الوحدة والمرض على رصيف كوبري مبارك بالمنوفية: \"أنا شبعت من الدنيا\" -صور",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxNbGZxQk5kR0ZTS084QTRhSWo1WHg4UVNLVjRhb1JlaHd0VHlyN2ZXVzdETXphcDhYODFReTRISGNiVjBpMk5Wdms1Ym1SSncyY3RUZ094S0luR0g0OHZLTGlXbWdlTVFOX0ZIZEhnZmpJaXFsbTZyZ0JVMldsdUc4TmtoVWlfb1p0YkJlTUNPdXJQbFRZM1pYT2pSd0tvRHNtYjM2MmUwV2xNSEduR1Nwa2tkTWZ5eGV3cWlEUTZodzlLdHdZdy11T0hfUVVscGxQeWgyMVptUTV2WHZyX1JUQzZUOVR3Z0pfRjlwYmJwSFVVZHFaME9zMjc1YmlybjdUUXFQSXJxM05XQVIwLTBMUnN0VVRraDdicV9GSHBlV0t0d1dKREFkamV3by1XMWxJWDhMQmZ5c3h5aHRwYXVnZHdQTUxHbXAtRTFkZ0QyU2l6MFVTcGVnaU03VnNHRFUzUGI3WDVJdVh6a01PZkFVMXU5X3JKWldWU2tpMDl4SnNZeldDY0NVVEtNVGRBZXJWUklqY3hINExERFQ1a3RKbjN3V2ZQejU3Wm9FQU5xb2t3dTZXQlczRTg4WWN6WUxtU2NlajlLbVZxNDEwUkZPb3psNzVZMWMxc2dUZUxEZDEweDdsWVFQUkxzUmVCWXAydnJhaGZWMW5XbHN5QU1TTF9kWFluTzE2UGJwUjgzMGdvSWQyV1dHUi1JeXRFYlE3aGJTOE41VGtiSE5LaGEyZU9HVURjS1FPbkkwOXN5RlpGVTNQd3RlRGNNWUx1SnpKMHUwRWs5MndVNU5CdFZveG9fQkxzS2RFX1ZVSDlqUmF4RDBOVFBrLTdyai1FWWZlYTRIMlMySkNPY0pFUTA4ZVU2SS1GRExyUUpTbVF2X1dhVnVs0gGqBUFVX3lxTFB6RkgzalgxREhUR3lTLUQzS294ZVV6MzZxbU5BbTRtWVFhU1pfby0yX0Q0X0JvSWpNN0VTTXI4TnpGQkIxSXg5WEZ5TXdKZi04MG1fX1lrOG5zY1NoOTJOdEhqcm9YZUM5SjJKcFVJcUVQVDlkbG5NOHQ4alZweG5ldWsxVlV4bmxWSWkzdFpzMlFqZ01VWXV4eU91VXBIc3dTek9JMnhHYmpBYVFzMXAzYVZwY2pVSDFRYkRYRXl0SmVCMnBndW9zUkVMWHFpdVVTakd5dXVJTy15XzQxSzlHWWxBWVp2SVNva0xOa3hNNmM1RjQwcGQyVnBhUWx5cEN3MmpDUkJfeE1EelN5alhRY2M0OUVGZlhmRUFyVHh3TlFRS3pIUzltOFAyNll0dzRyd0UycXRBS0F6UDl4VVVDaS1RTjFXZVRJZVFjRkhDeTM4SGwyMVl0QUxIcFBkUmpzc25ERE5VSnU2c2l6NmpJbFJtWHNkc0trWFF6THBfYVNzbDZDUE9INEg1emdlVFBaLW1BZVd3X2QzVjBZcHluOGh2Ym9DOWNaR0FqZjZNVlNiY3JJZFlFeGpDaV9YU3hvazF3bm9fOXpTbElXSU9sTUJnakp6WXlDelU5Z2VfSmdvRHViMnVYclc0XzZaYVpJQm14dXFsZUZNTE95OFVERE1oeWZoQVZxU3M1SmNKcDcwcDIwanJzRXA2N2wzRWs1dlJCWnB2U0NHUnZzcjZKLUhFM3NuTEI2Tm1iQVhCRTE3dnBVc0toR3ppS1BMLS1jalBhcUNmcUpVLUhEMjNwNTR2SFhPcEVRbENSTUhDdVV6N1pOU3dMU3J3OThEaGZkNW5lSjZaM19JRTNIemRlM1pPa01mNk4xN3pkbzltcW1ERmZuTlozVlE?oc=5",
@@ -185,18 +191,12 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SS1CN3lLNEFyWXdjVFpadENmdjVON0JCRTJQQlo5Y0hla0ZmUm9GSV9iREpOWjZjT0pJUGVWSmcxZTRVaTVhbWgwTVdfeVk5OHc?oc=5",
           "date": "Tue, 22 Dec 2026 17:25:54 GMT"
-        },
-        {
-          "title": "تموين المنوفية تحرر 805 محاضر وتضبط سلعًا ومواد بترولية مجهولة المصدر خلال أسبوع",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3OUZqRmR3blQwZ0E5cXdLZ2hnMW05RkQtdkQ0c0ZnNlJLbE1HcU5ydG14YXkzQy1KYW9YM2h4UE90YWdlYUdF?oc=5",
-          "date": "Tue, 22 Dec 2026 16:50:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "10:30 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
