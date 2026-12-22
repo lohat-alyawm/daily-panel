@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:45:39+02:00",
+  "generatedAt": "2026-12-22T06:08:41+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,27 +45,27 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "05:45",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · غيوم متفرقة"
+          "value": "8° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "24° / 8°"
+          "value": "24° / 7°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "23° / 8° · غايم"
+          "value": "24° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "05:45",
+      "updated": "06:08",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "05:45",
+      "updated": "06:08",
       "source": "Google News",
       "items": [
         {
@@ -152,7 +152,7 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "05:45",
+      "updated": "06:08",
       "source": "Google News",
       "items": [
         {
@@ -195,7 +195,7 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "5:00 ص",
+      "updated": "5:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
