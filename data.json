@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:45:35+02:00",
+  "generatedAt": "2026-12-22T22:06:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "21:45",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "21:45",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "21:45",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -153,13 +153,25 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "21:45",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
+          "title": "«صحة المنوفية» تُكثّف الرقابة الميدانية على مستشفى قويسنا المركزي",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPdlBmLXFrTXkySG5OSUVDMDJvMzI1Y0lXNDQ5Q1hZbFRHUXBub05uQnFKQWpEYTJ4V25GWS1xUWJ1SzF1SFJCeF9DQ0VaYmxlMFdUNElMS0V0Y3JLb2wwQURycGd5aTVnQTN6SnhmZ3U2ODF3X1dCZ3FOaGhrblVORGdHQXVfVlpiNm9sY000ZGFOWGRCQzFwWDQ5YVQ3dnhiODR3ZU14c3g2TC1lSXF3RlVmUWNBcjhzWWxlMDVkckpyM2l5QzBkdGp5a0lLQWthckVMNEQtbjFLZjZieTRyRFNQVzFJMDFKbnR4a0VacG96dUh5UEFQMWVQZmhkREJvdW1ieGh5MkUtS0lhbWFDMlViTDBsOFd6aEFUT1hleXVmZDdmUGVLSXpjazkxQ0RyTVJtcHhMcGswLW5LM2lJMklOa1JMS0RLSTd1Q19KeGpRVmhjU01uUG91LTlRd1EyRHBOVVl3TUw2VzU4Nk9kbldUY09Ldnc?oc=5",
+          "date": "Tue, 22 Dec 2026 19:47:16 GMT"
+        },
+        {
+          "title": "تحرير 805 محاضر تموينية وضبط 10 أطنان دقيق و1.4 ألف لتر مواد بترولية في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2Nkk0Q3kxQndYSEJDRzZOc25wM01tZWk0N1pLeXNqcFlFcDd1QlowMkJ0eWx4T0h3Z0ZMbmVfaXgwTjJZVEE?oc=5",
+          "date": "Tue, 22 Dec 2026 19:31:42 GMT"
+        },
+        {
           "title": "\"عم فتحي\" يقاوم الوحدة والمرض على رصيف كوبري مبارك بالمنوفية: \"أنا شبعت من الدنيا\" -صور",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxPcnBWc1cwMmlEN1FDUUcwV2I0THFGT0FlU0F2ckF1M2wwNy1BTVFYVldZZ1Q5YzQ3Mkt6dk1oeHlMSkJnZV9UMFhUYVd0SkxaR3BuQXgwdjkzU3ZlU3J6MFNmM0w0bmtoVE4xMDJ0UVNQbFVHa21WSU1sbUNJUlE1a0dBVDBKb1ZKeHV5LUMxSVJEYXJtQW9qU25aMjM2eUdJdjdPVUNkbTJfVlQtRndQeU5WaDJXekRjV2prdnF3S0ZiNU5jbl8xVjBxRlpJUk4xWWg4XzdUN3NHdTFkdXdzMVdIalBPT1NQeFo2NlctUG5EczZNdkF1UDFkeV85c2RtZnZ2VXctY1p6SlhjSTJVM0FXaklJMm9IUlRZZnRORG1fS0trQ0kwUlRtcWl0UWZFM1owUzRDajFsRk9RM3pLSm5MM3lpbWhtU2lNc2FLQ2h0Sk9TdTZUWFZwblFuSk51Z2FoWjllSTd5RURPUGNmdV9zb0s4aF90TjJ1cHVRLWdmSUtMdGFvRE9WY1VJRTJSLUoyZkdBU29PWXZiM2g1WnQtMTYzOFh3emptS0lmNWZBRE00bXBKbnNSMFprMWMwOTl6WHlvVEVoZnUzSmY5Sjl0T2RHNXdlVGR2YVhXTlRNQ0lXWDI0X3R3UXBxbUx0MVFObkNxa01pYkYwRGwtSDFwelAwb0pNUlJSZ29lSVpDdHZWQXdJang5UmlHUlRBc0hacTZIYnRUOWRQbjFsUFRUZVJsX3lNa3RpdzhDRXFDeU9TM3pZQtIBqgVBVV95cUxQekZIM2pYMURIVEd5Uy1EM0tveGVVejM2cW1OQW00bVlRYVNaX28tMl9ENF9Cb0lqTTdFU01yOE56RkJCMUl4OVhGeU13SmYtODBtX19Zazhuc2NTaDkyTnRIanJvWGVDOUoySnBVSXFFUFQ5ZGxuTTh0OGpWcHhuZXVrMVZVeG5sVklpM3RaczJRamdNVVl1eHlPdVVwSHN3U3pPSTJ4R2JqQWFRczFwM2FWcGNqVUgxUWJEWEV5dEplQjJwZ3Vvc1JFTFhxaXVVU2pHeXV1SU8teV80MUs5R1lsQVladklTb2tMTmt4TTZjNUY0MHBkMlZwYVFseXBDdzJqQ1JCX3hNRHpTeWpYUWNjNDlFRmZYZkVBclR4d05RUUt6SFM5bThQMjZZdHc0cndFMnF0QUtBelA5eFVVQ2ktUU4xV2VUSWVRY0ZIQ3kzOEhsMjFZdEFMSHBQZFJqc3NuREROVUp1NnNpejZqSWxSbVhzZHNLa1hRekxwX2FTc2w2Q1BPSDRINXpnZVRQWi1tQWVXd19kM1YwWXB5bjhodmJvQzljWkdBamY2TVZTYmNySWRZRXhqQ2lfWFN4b2sxd25vXzl6U2xJV0lPbE1CZ2pKell5Q3pVOWdlX0pnb0R1YjJ1WHJXNF82WmFaSUJteHVxbGVGTUxPeThVRERNaHlmaEFWcVNzNUpjSnA3MHAyMGpyc0VwNjdsM0VrNXZSQlpwdlNDR1J2c3I2Si1IRTNzbkxCNk5tYkFYQkUxN3ZwVXNLaEd6aUtQTC0tY2pQYXFDZnFKVS1IRDIzcDU0dkhYT3BFUWxDUk1IQ3VVejdaTlN3TFNydzk4RGhmZDVuZUo2WjNfSUUzSHpkZTNaT2tNZjZOMTd6ZG85bXFtREZmbk5aM1ZR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxNbGZxQk5kR0ZTS084QTRhSWo1WHg4UVNLVjRhb1JlaHd0VHlyN2ZXVzdETXphcDhYODFReTRISGNiVjBpMk5Wdms1Ym1SSncyY3RUZ094S0luR0g0OHZLTGlXbWdlTVFOX0ZIZEhnZmpJaXFsbTZyZ0JVMldsdUc4TmtoVWlfb1p0YkJlTUNPdXJQbFRZM1pYT2pSd0tvRHNtYjM2MmUwV2xNSEduR1Nwa2tkTWZ5eGV3cWlEUTZodzlLdHdZdy11T0hfUVVscGxQeWgyMVptUTV2WHZyX1JUQzZUOVR3Z0pfRjlwYmJwSFVVZHFaME9zMjc1YmlybjdUUXFQSXJxM05XQVIwLTBMUnN0VVRraDdicV9GSHBlV0t0d1dKREFkamV3by1XMWxJWDhMQmZ5c3h5aHRwYXVnZHdQTUxHbXAtRTFkZ0QyU2l6MFVTcGVnaU03VnNHRFUzUGI3WDVJdVh6a01PZkFVMXU5X3JKWldWU2tpMDl4SnNZeldDY0NVVEtNVGRBZXJWUklqY3hINExERFQ1a3RKbjN3V2ZQejU3Wm9FQU5xb2t3dTZXQlczRTg4WWN6WUxtU2NlajlLbVZxNDEwUkZPb3psNzVZMWMxc2dUZUxEZDEweDdsWVFQUkxzUmVCWXAydnJhaGZWMW5XbHN5QU1TTF9kWFluTzE2UGJwUjgzMGdvSWQyV1dHUi1JeXRFYlE3aGJTOE41VGtiSE5LaGEyZU9HVURjS1FPbkkwOXN5RlpGVTNQd3RlRGNNWUx1SnpKMHUwRWs5MndVNU5CdFZveG9fQkxzS2RFX1ZVSDlqUmF4RDBOVFBrLTdyai1FWWZlYTRIMlMySkNPY0pFUTA4ZVU2SS1GRExyUUpTbVF2X1dhVnVs0gGqBUFVX3lxTFB6RkgzalgxREhUR3lTLUQzS294ZVV6MzZxbU5BbTRtWVFhU1pfby0yX0Q0X0JvSWpNN0VTTXI4TnpGQkIxSXg5WEZ5TXdKZi04MG1fX1lrOG5zY1NoOTJOdEhqcm9YZUM5SjJKcFVJcUVQVDlkbG5NOHQ4alZweG5ldWsxVlV4bmxWSWkzdFpzMlFqZ01VWXV4eU91VXBIc3dTek9JMnhHYmpBYVFzMXAzYVZwY2pVSDFRYkRYRXl0SmVCMnBndW9zUkVMWHFpdVVTakd5dXVJTy15XzQxSzlHWWxBWVp2SVNva0xOa3hNNmM1RjQwcGQyVnBhUWx5cEN3MmpDUkJfeE1EelN5alhRY2M0OUVGZlhmRUFyVHh3TlFRS3pIUzltOFAyNll0dzRyd0UycXRBS0F6UDl4VVVDaS1RTjFXZVRJZVFjRkhDeTM4SGwyMVl0QUxIcFBkUmpzc25ERE5VSnU2c2l6NmpJbFJtWHNkc0trWFF6THBfYVNzbDZDUE9INEg1emdlVFBaLW1BZVd3X2QzVjBZcHluOGh2Ym9DOWNaR0FqZjZNVlNiY3JJZFlFeGpDaV9YU3hvazF3bm9fOXpTbElXSU9sTUJnakp6WXlDelU5Z2VfSmdvRHViMnVYclc0XzZaYVpJQm14dXFsZUZNTE95OFVERE1oeWZoQVZxU3M1SmNKcDcwcDIwanJzRXA2N2wzRWs1dlJCWnB2U0NHUnZzcjZKLUhFM3NuTEI2Tm1iQVhCRTE3dnBVc0toR3ppS1BMLS1jalBhcUNmcUpVLUhEMjNwNTR2SFhPcEVRbENSTUhDdVV6N1pOU3dMU3J3OThEaGZkNW5lSjZaM19JRTNIemRlM1pPa01mNk4xN3pkbzltcW1ERmZuTlozVlE?oc=5",
           "date": "Tue, 22 Dec 2026 18:52:22 GMT"
         },
         {
@@ -179,24 +191,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtTDdJa1VESXByWW1hYWQ5QmJrdmdSSXBEenk1X0Z2OW1uUUdxQnBnQW5vZmg5eGZDWExhZklCYWxFQ0dPRnlZ?oc=5",
           "date": "Tue, 22 Dec 2026 16:48:00 GMT"
-        },
-        {
-          "title": "تعليم المنوفية تبحث حصر الطلاب الموهوبين والمتميزين في مختلف الأنشطة والتخصصات",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNWmUxeWxpaXFWV0J6aEkxNjZLWi1YNU9OWFo4NWZNVnU5X3g0aVRaVUhPeUoteFo5WGZTMXpJV3J6ZlBJVFcxZnlIVHVVT0pfNmFha0tzejZ5Z3NyZDV4YU1RZUktX1NuSWd3dVZSVG5ta3BicldGTHMxRWhocm9hbE96dlJtS2twZXBFSzZLdDJ0czZjVUFTbFRYNEt5X0NJWmNwRzlYVzI5V2NnY1F5eUZuOEwxSkZxOXdxX0kwQi02aWhtMU5xcjlkWU9nNWxmYndtSEgxM0dWYk5PRE41Y3FSVTFrdEdfbjg4LTNETW1ybHVuWDY5c012YmRRWG43UUs3bGFadUxhUVp3QzVqVU5lY3VHbXpwYURKU3Q0cWlmUUR2TG03WElmeGxwZGhrSld5T2R5NnJyUV9hWnVaLWxuNzdGTXVDLXpsZ04zY2YxaHpSbWJIUG92M1BlQkJuNWNJVl9ZMHE4TUg1Qk9zR1Y4M09OSUowaXY1YWlfYWduelJPQzlTYWhBZE9jZXBVZVJKbGk5VDJpTFhKQUV4bGF3eldYYXBkR0FaUlJoOEJaM0U0UHlpZVBMZkdtWG95dGItYUc1Ukc0cGRPbVZydXE0UzYyV2o4YjFmaVBjb1BIQkl5b1NPeTlmeXY0NjV2UXpUTktzb1Jxa19hUGVwaDN5Z0NCaWZXQnFWaFNpM2tsVlQ4czVnZnA0NDlXWEFnNXFQdXhhRjZ0Z3RHY09pdDhhd3pmRldUT1dhdlc5bXFfUmtmT2hHcHJEdlNfNElhOF9TLS10ZVNqc3IzclF6b19CSXplRThZQ21ZU1FCekJqRkFFNVg5NTNwYlliRTFmYUt6aFh3?oc=5",
-          "date": "Tue, 22 Dec 2026 16:41:54 GMT"
-        },
-        {
-          "title": "جامعة المنوفية تكرّم المئات من أعضاء هيئة التدريس والعاملين والخريجين| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nUmZiSERJSUtFMlNBMWt5RjdxcjhDM3lSLTZsclQxbWVCMkZ6dUZXTnU0QkFoV3N2MGZYSXI5Ti1iWjhUb2VhaHVrcTF4bHJURjE2YlN3?oc=5",
-          "date": "Tue, 22 Dec 2026 15:49:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "9:15 م",
+      "updated": "10:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -206,13 +206,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5620.0,
-          "bid": 5600.0
+          "ask": 5625.0,
+          "bid": 5605.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4817.0,
-          "bid": 4800.0
+          "ask": 4821.0,
+          "bid": 4804.0
         }
       ]
     },
