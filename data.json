@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:49:08+02:00",
+  "generatedAt": "2026-12-22T17:03:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · صافي"
+          "value": "21° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "16:49",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
+          "src": "اقتصادكم",
+          "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPTWdFX2ZWMks3XzJkVW5XMUlicGNiNG9aWThfWGZOV09BMGNwYzNJbV9jN0c0YmJLcVZra190NjRRWHNIRFhib3RSbG0wUERLSVEyOUNlY0pwQjFHdDM1Y0E2emZnYVA1S0NLS21XbHhRWE1ub1ZqRmlfNEJfV0lpVHRJNkNwVjU2NGUxQm81R2UxZ1FsYnJRS005cm1lQllBUnZxeFI5YmM4LTZoT0pfMWR5VnhzRkZGZ2NsZUZYWWVUaTI3eUQyUnJzZC0tVEN0dXBMeDBuWVhLcmpldnhrYTU2bzFkT0Yxb2VjQmVXblc4UGI4d0FyRUJTRnItVHlLaTBaZXZlalAydGpBai1YMFZGZXRMSVJUaW9PclZQRXkySm1BSGxYeWpwSUZfMHNDVzRaQktkWWo2VHhfUWQxTzhaVks5eU0zaWhXbU5GWnZGU3dXZ1E0RGR2d0JRSDZyYXh0UVNGd3VROTh5MkhfV0RrVUxPSnB2ckVzei03NWRKRjB2b08wem82MEN3RFU0cmlNR1BibTNyX045ZXlRR3ZIYl96dDdiSjVUa3lLZGdmNFRwM3lIbnRCUmFUZzl0a1Nhb09ya2xmM0ZHbkdRVThkbWRzU29sTHpKdi0yQWxKQzNyRmhOU0czcHdrTGM2MXA0Q25UbWRTR2pZN090Q0dUZ0Y2bUJNdml4LWplT2RkMEt4WUlURlNyYUN4NE9mdTBwTDJwRDlPQkJnU0REUHgwS2RNNjNzcFR3THAwaGQxeTV5NmlYLTFEYnR5STZJeVA3QXFFMm9KcFRFZmhScF9HR05yN2lLemRLc0FnLVpVRlhwUVp6THVMdTQtdXN3S2VpRWhTU3RCdWNQcDQwMWYtUXAxMHI0bXBKMW9DUFgxZUpUdXMwZDV5aVdXZnlnQXhjQlZsNEtySUVWb05WbXBjVzFWVVZSalgtZEJPTmYteVpCUVNkd2hUTGd5Z1Rqc0E?oc=5",
+          "date": "Tue, 22 Dec 2026 14:49:10 GMT"
+        },
         {
           "title": "حماية المستهلك تنفذ أمرًا قضائيًا بإغلاق ورشة مطابخ بالداخلية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -84,7 +90,7 @@
           "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
-          "date": "Tue, 22 Dec 2026 10:39:10 GMT"
+          "date": "Tue, 22 Dec 2026 11:37:55 GMT"
         },
         {
           "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
@@ -97,18 +103,12 @@
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QX3pQT2ZZNmxzeEZJbzFjTGt5UEY2U29XUTVsdUJTQTZXSTlTWDNUNEd6b0Jpa1hpZ0Zj?oc=5",
           "date": "Tue, 22 Dec 2026 08:30:52 GMT"
-        },
-        {
-          "title": "\"اللجنة العليا لحماية المستهلك\" تستعرض جهود الدولة لتعزيز استقرار الأسواق",
-          "src": "www.wam.ae",
-          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOQU5HNU9JZHJMR2pZcVlSTmFMVmtGcEtWYUE5dUVKd2hjXzdPVVUta2Y0Z1Q1WlB4OXB2UkF1cmlNeW9RVldOU19nNjNzVzJOWWpGaUlqaFVXbkZlUEtQX3Q5d2JrNmt3TnNwc1Fyd1JwMDJheVlEcFA4VklUZWUtY0IwQkdNRC1LWTdlOFdZUElVSy0xenNzd2ZHNmI1YW1NY3dXQWNlZmgtcnpEeGw4VlBvWTFfb3RKNU9iN1dPaE1fd3VwRTZGMTgtWG00SWxObGl1YllGNzQ2UGw2NUY2Y0ltOW5Wbnd1V2c3WnhTSWY3THZfODdaVGp3MXlSWm90NzRVWUdSTUwtY3ZuRG9VTi1wVnhENW1OS0pjX3hvMDBtRnA2NENhR3BwM3pydVE3d0trbmItNUxkUFk1cVFyaldnZ1k4T2FwcFJIMl9ObUxIOTJQeDJlLXBwVkc4OGJIYUN2ZUd3dnA4dzk3UE1sRjVYdWM2Z3FxOXZvOTQ4WTM4Szd2VDZiVmVkdnotbDZlRV85aVgyWi1iblc2bUtUcXlOODBzTkhvQzZpeE4zemp5aWpyVGZTaHI3aXRKN3ExYjkxOHd5OEU2OHVIR0ZjQVZ0WHZuUWdUeHFUWk90cERNVVJscGl4Zm9UWTF1REFvdU5qaHlaY21yRVJOUHFwSTlYTmhsUVBseFp6SlBVYy1XcFd2bVdwNjdYR3gxVFVBMmlBNWoxXzNmT0M4LTFHVUVVOEtCdmh1clE5aEgwLTBBZ1RCRGpoRC1Kby1HdGxEWldudzlLSEh4YmlMMzZJRURnbXFPaG1zM2tUNlBqM1hjaEVRNG1iZDRzMHl6dWlWV2lVV2xGbw?oc=5",
-          "date": "Tue, 22 Dec 2026 08:02:36 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "16:49",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
         {
@@ -155,9 +155,15 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "16:49",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "خلافات الجيرة ولهو الأطفال وراء مشاجرة بالأسلحة البيضاء في المنوفية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbTlTMFlsWFBtN2RuS1o3YXM3SmszVHNNem5MOFJDMWUzRm13NW0tVTRlQ0VoTlA3dHZEWlRrNTV0UWF0c244LWljdEYzUzM2N1E?oc=5",
+          "date": "Tue, 22 Dec 2026 14:48:45 GMT"
+        },
         {
           "title": "بـ 300 مليون جنيه وسعة 220 سرير.. بدء الأعمال الإنشائية بمستشفى المنوفية للصحة النفسية وعلاج الإدمان",
           "src": "أهل مصر",
@@ -165,10 +171,10 @@
           "date": "Tue, 22 Dec 2026 14:45:02 GMT"
         },
         {
-          "title": "خلافات الجيرة ولهو الأطفال وراء مشاجرة بالأسلحة البيضاء في المنوفية",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbTlTMFlsWFBtN2RuS1o3YXM3SmszVHNNem5MOFJDMWUzRm13NW0tVTRlQ0VoTlA3dHZEWlRrNTV0UWF0c244LWljdEYzUzM2N1E?oc=5",
-          "date": "Tue, 22 Dec 2026 14:42:08 GMT"
+          "title": "بدء إنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية بتكلفة 300 مليون جنيه",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlhvYWk5VUFqN2tCUmliX0YxOHN6WXY5bGMwSWN4RG9FYWpHV01oRGhUanpDSE52VFRFRC1USUEyVXJaTTluaENFRVkwUVVGQXpwTXgtdTh0MWttLXN0eDNtWVZSVUlVMWJyZzVSYlAwc01MeGR5S1BFeng0WjExWUpYNExMVXdrNTRYaWVtRVBRaWJ4M0w3Q09xRHlaSVYwREJtcDU2WQ?oc=5",
+          "date": "Tue, 22 Dec 2026 14:43:30 GMT"
         },
         {
           "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب لهو الأطفال فى المنوفية",
@@ -187,34 +193,28 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzhlM2JVQzNKSHpYVFBKZXFnMC1qZEFUUWVEMGRNUjRUNVUzNExhOHVhdUFyVTc3Y0RzcUhocXZsZGR1ZjdqdVZuMnVVajE0TE1OR2xaV3ZIUGlMdG9qSnJBNEhpRk9OQnRicmhQS2JRanVNQVFkWVN2emtZcVpCRDZLVU01WHBlN3MxdVZXR2gyc1VlOWpCOUJQNVZqMG80bkN2WkR5Zw?oc=5",
           "date": "Tue, 22 Dec 2026 14:19:53 GMT"
-        },
-        {
-          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب خلافات الجيرة في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40d0pxLU1uZW5hUTh6WVVHLXVoSWNpbTZTeldfTTM3UzNsc2tfZlpCUmxSa2cwbWFvSnh6NGpoYi1aa0l0OWpRWlNWblRCUEZKTUowNWI1Y0I4eEFG?oc=5",
-          "date": "Tue, 22 Dec 2026 14:19:36 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "4:30 م",
+      "updated": "4:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6446.0,
-          "bid": 6423.0
+          "ask": 6440.0,
+          "bid": 6417.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5630.0,
-          "bid": 5610.0
+          "ask": 5635.0,
+          "bid": 5615.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4826.0,
-          "bid": 4809.0
+          "ask": 4830.0,
+          "bid": 4813.0
         }
       ]
     },
