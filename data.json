@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:49:58+02:00",
+  "generatedAt": "2026-12-22T15:02:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -140,29 +140,30 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "جهود الدولة في بناء الإنسان المصري وتطوير التعليم والبحث العلمي| إنفوجراف",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUG5QZlM2R3dSVGpCaWJnNFRBRDNKMTRmZW12TXpTYURHVzBWcjVTX2oyeW1jVE1velJjRDU2OV9IS3paSU14UmJhOWdNV2NKck5hU2V3?oc=5",
-          "date": "Tue, 22 Dec 2026 11:08:00 GMT"
-        },
-        {
           "title": "جامعة الجلالة تحصد المركز الأول بين الجامعات الأهلية في مصر",
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNUjJzLVlVYzF2cFdfRm9MbjhLNmNJUXRxOXlKMFhZUlkydl9ONTctTjkzelhSNTFkekFGLUUweGlrREdsckQyb2JiRS1oWVFKenRDT3FnbVMxM21vd2puUlRjZXRuOVFrOUJsQ1BueVpROU1kTUxRWkRRZU9YZ1dmamFFeWFpZ2dXLUJPdGYxUGVnd2hvZVV4RHg2dVo0a1BkdjlrSDgycFRpQkppRWthX1BTUml4XzM0X1VyTmxmckhJYV9XVU5PdjJPN0hKUGJSNTFfNkJWSG1Jbmp0S3BiWmpzWFFXNXB0QndrMjVzNlRvdzNZSlIyREFCR2JSLUFfRWtPRkVwOTJiSXFhS1VwLTVzMEZkMXF3NEh5WmsxbXZIV3VMRGNjUEpyc0RfcXpfQkVWbC15RDZBYjBHeU90UG4yY1UwaDE1OTdha05TQlY5cTYtZE1lTXgwa2dTT19LVG5Jajh6YjdSd3U1czdlWjljZkdaY3RtMGxTVDhwTlBqZDd5YWlSZUYxMnRkay1qNTRHM3loQXN1bWMzako2LVJER0ktckRKb0J1RFZBZFpGbm5HcV9oTWJrU1pXaVRXUFVKVUpZb2xiRHJOcGdQRE9TbGxvZ2dDQURGdlpSdzNZTzNfaEJtXzM2Um5aU1lhWld6YUZmbHI?oc=5",
           "date": "Tue, 22 Dec 2026 10:47:00 GMT"
+        },
+        {
+          "title": "\"طلاب البكالوريا\" يعرضون مخرجات المرحلة الأولى من المشروعات البحثية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPcmJEdDJXZVFaa0Fhb0F6cUtYSENmRWhBVWd3Mm0ySU0xS0JxSDYxckZTOE9VRDFoMHVXdlV3SXpPcWNCQ2Etc0V3RlZDTElxaS04OE50eXRBWEg3dzV3ODhPMndHbXFmTWJ4cGU3aW5CbXBlRzQyWnQ2WFFJeDdSYjlYMV9FSGRBSDFLOWxKTldNOEZCdGMxNm53QlhPZHVkQmM5dnpzb0daTGltR0d6ejE0YVl1Xzdjd3M1WGlBRDk1LVpBYUxhSlRFMkZpX3BkbEhCSlhLYlMyWVhuV29IOVN2ekUtMWwzbjlVTWw3UGV4MXJQUC1YR2xvMWNRcERRbzFpNWpxcXhySVFqWHU4dkVzc09obml3VGthMGlXeHkwb21SZDg5RDRYNzAycHRFMTBZTzk1ckFONUtySnRIY3MyY3dWakh0c0YxMm9iX3lmdjdFUENOdXdyeGphYnVsWFVjS2psY1F4SWZ1TmtsNk1zM184YUV4RS1qbUxDdV9RazNNbEJKQk9ReDhxWjM1RFoyUjhOSWFSa29wSmhJalhWNDVGUmhnZGEzbzZmdlV1bmI4Nmt0VmthaXh3cVMwS2NkYWMzaXhNRlVPb1ZxLUZvUEY1Z2NEZHhCMmU3YXViVVF3UENNczVEaWhrZDB2RXEyaEZ6aEdDdV9ZeXZWWGhER1ltN1lITXRHMGtKd0dfbDZmN0l0Qk5Jc1BJOUlDZEJoeFphdmVadGtYV3fSAagEQVVfeXFMUEY3UVAtanhfbWNKOFI5NHZwWXh4akc5WXZ6TFVpbFViR0Nnc1JiQnlWbk4wdGhpTHkyV1BBS0pOQ0p3dERpVlhsVXdkMzEySC1fcU1KcThFNFpiakFNU2xXWlhiTkhQWFdCZHBGeHRQZWJ1dlJMcHluRS1vRTFBT2xkNWhvb3JMaVhNMURpbXdJckY0OUdWZ3JzeEVybkZNUUZ6aEtVV2RlcFBILXREX0pCMklBU2YxdFNNbDBpenlnODY1N1RoamNidUQzb2t4MmJEMnJLd01DMllwSG1xT1BqLXd6azRLN0ZqUEJOVVFyYU1IdkJpOERYNHRzY1hxR1J2eVJSWHhvbHRqa1RoNkp6S0pkU05wMXAyM3FtYmZodW1KWG5yOUFGT2JqTzNDMzlsYXM2UzdEc2NoYnYtNVB1cFN5S3FZVlQ0NmtrRGxtektUOWxDOUdxY1d3cnpLYzVYcldILWF0WTlrZW95UDlkbDNYQ2lIS0U3dUlFMXlweEc0dXhha2tNa3ExRVJqQ2FUUUlSY3FLYVBqaXNfQl9XdVhCeHNTZ0piSHBKS2lrTVlKV1YzZVI5QzJsTGFSZFRMTFRCZlNMaFQxMFRGMXllTHJvNHFUbVNTZFJaRFdZMTR1Y1Bsb0FqSV9lVDlnU3hoVlNxZ3pBd3pNcHhSclZPel9Xa1l4NnYyMlByZnBYM3NSVTNJWHoyMDdFeGMtOFI3aHd0Y3dp?oc=5",
+          "date": "Tue, 22 Dec 2026 10:46:00 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
-          "title": "رئيس الوزراء يتابع الوضع الحالى لمصرف البحر الفرعونى بمحافظة المنوفية",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPcmVHQk9zdEhyVnpRRjNiMWRBVWNmTTJCYlYyaEFmdnpTVGNoQTBlRWVGTWpPaEZkdWdvM2R6Y1FWZGNWNXNOZENOQ09Gd0JaTUZsTEl4ZkVWZlJtbnRJWEJrd1lJRHpHMWN4TkIxenB6ZG1nWWNiNzNtTzNKaHhPLTZtTTJXUGFRUDdfQ0pUb0NVTC1QU2JnQzNOV1d5WlAwdndRZ28wRng3cm1HQWFjZHBEZV9sY2I2a2c2VVFwQkt5MmlUSzFrT2NjQmMwOWhMX0xGRlNuWWxyTTgyazN3dFVscV9VLUotam1URVdmQkNEbUxmSzQzcUZmNUFDbHJDNmQ4M2NYV3VSdmtwX1dROHVaM1NnUWppQWhvaEdtSHNWNXlGZ01lVHA2RjBqcmE3QlZGN3UyRU0xU1VpQTRHdTgtNW1Na3VMSm13YS1BR09sOGNzeDN0OEx2Nm5JZ1M2RGJxbFZqN1NFRGV1aVEwSjV5WjJITklaYjZ1eVE3VWd5Q3hFdzRWZGtpc1ZkZE1HYnpnUllaR0ZoQVNXQzhrTkY0LThpZXNCcjNIdzlkUVliMk5iSDRFeHBCbWRaR3BMMFpuYnBPR3BMNTJXZU5hOVJQUDNsNy1mb3Z5STJUX1ItSjd1eDVLZUN4RWtRbjlOYWhkQmZVWEZhaUxTVS1pYXVieklTUk5GQTFkVlFrVmxaRzRjODIwZ3Q0VXpmRkpodG9rUmF0emE0VUdBdGF0bEpBaTB4Y1FPeFhRY1AtSFZaQQ?oc=5",
-          "date": "Tue, 22 Dec 2026 12:42:00 GMT"
+          "title": "«مدبولي» يتابع الوضع الحالي لمصرف البحر الفرعوني بالمنوفية.. ومقترحات تحسين حالة ونوعية المياه بالمجرى المائي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tUDlxd2lxN3hEazNWZzg4VTJRbk90TVVLa09iRlZoQzBZcmotelQyMWk0NlJMYkdGYUUwWER1NGxHRHk1RUNnbi1EVFJyM1ppNDVtMTFabElPMHFFb1hz?oc=5",
+          "date": "Tue, 22 Dec 2026 12:51:00 GMT"
         },
         {
           "title": "لجنة علمية بـ«الزراعة» تفحص محصول الموز في المنوفية لمكافحة الأمراض النباتية",
@@ -177,12 +178,6 @@
           "date": "Tue, 22 Dec 2026 12:37:00 GMT"
         },
         {
-          "title": "​سقوط المتقاعسين.. إحالة مختصّي 3 وحدات زراعية بالمنوفية للنيابة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcnhRaXBNbW9icnlaanlpNGs2N2pncEFzY2pfalJOU2Q5TG4tZHpsbUhLTjdYR3RtcEIwc2NabWVlcFVxWFd5NXcxeUsxQQ?oc=5",
-          "date": "Tue, 22 Dec 2026 11:42:10 GMT"
-        },
-        {
           "title": "محافظ المنوفية يحيل مسئولين بالوحدات الزراعية في 3 مراكز للنيابة بسبب التعدي على الأراضي",
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1YzdkhPcjl2MGtOUTFpQXU2MC1xbzczZUdrd1hKa0pWN2hfSGM3UU1XX0xVeWpWLTBBdjg4WWpIeXE2bkhJdWNuS1BDSzBRTkotMTg2bVRjTlJJMk5yQjJ0SEczN3F2ZXpxdkxfMmZnQU42SjRRejUxQ0RyTlRNQ0tYTllYd0gtN1dSaHpURnppVVQ0X1ItZEszTDhOWlZJbFZxRmVfNA?oc=5",
@@ -193,28 +188,34 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2hSckp1bzMtM3I0UGFJUlkwcWo2RTRfbGhqcFBIbThiR1dfOEJhLUxCdDJkR0pzeFVyd0liRmZzRFBqeVhYVmZyTXFvb0xpeUZEUTFn?oc=5",
           "date": "Tue, 22 Dec 2026 11:11:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يحيل عددا من المسؤولين بالوحدات الزراعية للنيابة العامة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBubVBTeEtsOW56QW5wUTF4MmNpN2RjenhMMkppOG15MTdjN1RPdjNkRG9NRXdHdEFwY3BXM2wyMV83TFRCMGxYcE1rWWVkQWV0MGxHdFlLbGdwaHVP?oc=5",
+          "date": "Tue, 22 Dec 2026 11:02:49 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "2:30 م",
+      "updated": "2:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6463.0,
-          "bid": 6440.0
+          "ask": 6451.0,
+          "bid": 6428.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5655.0,
-          "bid": 5635.0
+          "ask": 5645.0,
+          "bid": 5625.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4847.0,
-          "bid": 4830.0
+          "ask": 4839.0,
+          "bid": 4822.0
         }
       ]
     },
