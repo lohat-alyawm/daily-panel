@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:08:45+02:00",
+  "generatedAt": "2026-12-22T14:49:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "14:08",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
+          "src": "https://inews.ma/",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
+          "date": "Tue, 22 Dec 2026 12:04:29 GMT"
+        },
         {
           "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -97,20 +103,21 @@
           "src": "عكاظ",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
           "date": "Mon, 21 Dec 2026 21:05:00 GMT"
-        },
-        {
-          "title": "بعد 155 يوماً.. للمستهلك حق المطالبة بخفض سعر السلعة والمنتج عند الإخلال بـ الضمان",
-          "src": "عكاظ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVzhtY3BPTFRpTHpfUGxqMHhyRGxKQk9ndDZuNU9TMUp0RmphdHB6T2ZDUHFMcjl5eGo4dnZvMk1LTDg4QzN3U3hsVWxOSVA4bkHSAVRBVV95cUxNVDlvRzNfWjBDYWE4MzdiM2ZwVVJXVEQzaTlUZ2ZrN0ZjcHJyZ0NTbU9mNks1QXJWODh2eks1Tlc1SmxaVGhmOWtkNTE4cXp6OUo2WXE?oc=5",
-          "date": "Mon, 21 Dec 2026 21:04:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "14:08",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم توحد أدوات تنفيذ المشروعات البحثية لطلاب البكالوريا عبر 6 جلسات",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQdE5MUzRFaHA1WmJwWFNUSzhPY1ZnVjVzQzVRTThhbDd2XzBBZGdzZDExcWRMdFB3OGFyYlB4ZXJ3dHE5bmx1M21pdnFlM2dVWjdjTjVISnNqVDhVYjZMX0RJMHBPYkJQRTFYaU9MbU94T3ZxMWtTY1EtcVU3RDM0OEJ4a1U4WDJDVmtPRmFyS2diMVNzTlhwVjFmSS1pMVlhdS1UMVFzRXVCNFVuRUlaZnd0b0xmNmFaVUJSbUlWbHhRTGxDNzVnVVpyV0hmNEVKS3JLeFhtcjJXaFVmTVNrM0thZjYwb2NCUHRwUW9HMkVsSm9CZGtVenBsa1ZlUHlxSEFvZnE4NklyNk04dENOTDFFS3R5aWxZcmFaaFExOC1SQVhVWkNaRFpyd2o5Z290aHFGUE1HTDI1a2NUdEF1Wll5RENCQUtsc3hfRWw4X09xZUJ2aHZvb3AtR3JzMzdaYVExM1RiZEF4bndFSnpvaFlfclZfYTYzbnNwbk54d2pTN0hhVGhGYnYzQnJxOXdBSXFWNVdvYlRSU1doQkE?oc=5",
+          "date": "Tue, 22 Dec 2026 12:24:39 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "طلاب البكالوريا يعرضون نتائج مشروعاتهم البحثية.. وبدء المحطة الثانية",
           "src": "جريدة المال",
@@ -143,21 +150,38 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNUjJzLVlVYzF2cFdfRm9MbjhLNmNJUXRxOXlKMFhZUlkydl9ONTctTjkzelhSNTFkekFGLUUweGlrREdsckQyb2JiRS1oWVFKenRDT3FnbVMxM21vd2puUlRjZXRuOVFrOUJsQ1BueVpROU1kTUxRWkRRZU9YZ1dmamFFeWFpZ2dXLUJPdGYxUGVnd2hvZVV4RHg2dVo0a1BkdjlrSDgycFRpQkppRWthX1BTUml4XzM0X1VyTmxmckhJYV9XVU5PdjJPN0hKUGJSNTFfNkJWSG1Jbmp0S3BiWmpzWFFXNXB0QndrMjVzNlRvdzNZSlIyREFCR2JSLUFfRWtPRkVwOTJiSXFhS1VwLTVzMEZkMXF3NEh5WmsxbXZIV3VMRGNjUEpyc0RfcXpfQkVWbC15RDZBYjBHeU90UG4yY1UwaDE1OTdha05TQlY5cTYtZE1lTXgwa2dTT19LVG5Jajh6YjdSd3U1czdlWjljZkdaY3RtMGxTVDhwTlBqZDd5YWlSZUYxMnRkay1qNTRHM3loQXN1bWMzako2LVJER0ktckRKb0J1RFZBZFpGbm5HcV9oTWJrU1pXaVRXUFVKVUpZb2xiRHJOcGdQRE9TbGxvZ2dDQURGdlpSdzNZTzNfaEJtXzM2Um5aU1lhWld6YUZmbHI?oc=5",
           "date": "Tue, 22 Dec 2026 10:47:00 GMT"
-        },
-        {
-          "title": "\"طلاب البكالوريا\" يعرضون مخرجات المرحلة الأولى من المشروعات البحثية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPcmJEdDJXZVFaa0Fhb0F6cUtYSENmRWhBVWd3Mm0ySU0xS0JxSDYxckZTOE9VRDFoMHVXdlV3SXpPcWNCQ2Etc0V3RlZDTElxaS04OE50eXRBWEg3dzV3ODhPMndHbXFmTWJ4cGU3aW5CbXBlRzQyWnQ2WFFJeDdSYjlYMV9FSGRBSDFLOWxKTldNOEZCdGMxNm53QlhPZHVkQmM5dnpzb0daTGltR0d6ejE0YVl1Xzdjd3M1WGlBRDk1LVpBYUxhSlRFMkZpX3BkbEhCSlhLYlMyWVhuV29IOVN2ekUtMWwzbjlVTWw3UGV4MXJQUC1YR2xvMWNRcERRbzFpNWpxcXhySVFqWHU4dkVzc09obml3VGthMGlXeHkwb21SZDg5RDRYNzAycHRFMTBZTzk1ckFONUtySnRIY3MyY3dWakh0c0YxMm9iX3lmdjdFUENOdXdyeGphYnVsWFVjS2psY1F4SWZ1TmtsNk1zM184YUV4RS1qbUxDdV9RazNNbEJKQk9ReDhxWjM1RFoyUjhOSWFSa29wSmhJalhWNDVGUmhnZGEzbzZmdlV1bmI4Nmt0VmthaXh3cVMwS2NkYWMzaXhNRlVPb1ZxLUZvUEY1Z2NEZHhCMmU3YXViVVF3UENNczVEaWhrZDB2RXEyaEZ6aEdDdV9ZeXZWWGhER1ltN1lITXRHMGtKd0dfbDZmN0l0Qk5Jc1BJOUlDZEJoeFphdmVadGtYV3fSAagEQVVfeXFMUEY3UVAtanhfbWNKOFI5NHZwWXh4akc5WXZ6TFVpbFViR0Nnc1JiQnlWbk4wdGhpTHkyV1BBS0pOQ0p3dERpVlhsVXdkMzEySC1fcU1KcThFNFpiakFNU2xXWlhiTkhQWFdCZHBGeHRQZWJ1dlJMcHluRS1vRTFBT2xkNWhvb3JMaVhNMURpbXdJckY0OUdWZ3JzeEVybkZNUUZ6aEtVV2RlcFBILXREX0pCMklBU2YxdFNNbDBpenlnODY1N1RoamNidUQzb2t4MmJEMnJLd01DMllwSG1xT1BqLXd6azRLN0ZqUEJOVVFyYU1IdkJpOERYNHRzY1hxR1J2eVJSWHhvbHRqa1RoNkp6S0pkU05wMXAyM3FtYmZodW1KWG5yOUFGT2JqTzNDMzlsYXM2UzdEc2NoYnYtNVB1cFN5S3FZVlQ0NmtrRGxtektUOWxDOUdxY1d3cnpLYzVYcldILWF0WTlrZW95UDlkbDNYQ2lIS0U3dUlFMXlweEc0dXhha2tNa3ExRVJqQ2FUUUlSY3FLYVBqaXNfQl9XdVhCeHNTZ0piSHBKS2lrTVlKV1YzZVI5QzJsTGFSZFRMTFRCZlNMaFQxMFRGMXllTHJvNHFUbVNTZFJaRFdZMTR1Y1Bsb0FqSV9lVDlnU3hoVlNxZ3pBd3pNcHhSclZPel9Xa1l4NnYyMlByZnBYM3NSVTNJWHoyMDdFeGMtOFI3aHd0Y3dp?oc=5",
-          "date": "Tue, 22 Dec 2026 10:46:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "14:08",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس الوزراء يتابع الوضع الحالى لمصرف البحر الفرعونى بمحافظة المنوفية",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPcmVHQk9zdEhyVnpRRjNiMWRBVWNmTTJCYlYyaEFmdnpTVGNoQTBlRWVGTWpPaEZkdWdvM2R6Y1FWZGNWNXNOZENOQ09Gd0JaTUZsTEl4ZkVWZlJtbnRJWEJrd1lJRHpHMWN4TkIxenB6ZG1nWWNiNzNtTzNKaHhPLTZtTTJXUGFRUDdfQ0pUb0NVTC1QU2JnQzNOV1d5WlAwdndRZ28wRng3cm1HQWFjZHBEZV9sY2I2a2c2VVFwQkt5MmlUSzFrT2NjQmMwOWhMX0xGRlNuWWxyTTgyazN3dFVscV9VLUotam1URVdmQkNEbUxmSzQzcUZmNUFDbHJDNmQ4M2NYV3VSdmtwX1dROHVaM1NnUWppQWhvaEdtSHNWNXlGZ01lVHA2RjBqcmE3QlZGN3UyRU0xU1VpQTRHdTgtNW1Na3VMSm13YS1BR09sOGNzeDN0OEx2Nm5JZ1M2RGJxbFZqN1NFRGV1aVEwSjV5WjJITklaYjZ1eVE3VWd5Q3hFdzRWZGtpc1ZkZE1HYnpnUllaR0ZoQVNXQzhrTkY0LThpZXNCcjNIdzlkUVliMk5iSDRFeHBCbWRaR3BMMFpuYnBPR3BMNTJXZU5hOVJQUDNsNy1mb3Z5STJUX1ItSjd1eDVLZUN4RWtRbjlOYWhkQmZVWEZhaUxTVS1pYXVieklTUk5GQTFkVlFrVmxaRzRjODIwZ3Q0VXpmRkpodG9rUmF0emE0VUdBdGF0bEpBaTB4Y1FPeFhRY1AtSFZaQQ?oc=5",
+          "date": "Tue, 22 Dec 2026 12:42:00 GMT"
+        },
+        {
+          "title": "لجنة علمية بـ«الزراعة» تفحص محصول الموز في المنوفية لمكافحة الأمراض النباتية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53SHhUMERNZXBkdUV6U2VuYTNuSWU1UmI1RU4yN29XdHg3TklPQ1dfWjQ5eTdnWHVRcWYzQ3FwNDhwMF8wVFpVd3VPRGV2UEo5WXZoUG10SnB1Qllw?oc=5",
+          "date": "Tue, 22 Dec 2026 12:40:33 GMT"
+        },
+        {
+          "title": "رئيس الوزراء يتابع الوضع الحالى لمصرف البحر الفرعونى بمحافظة المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNTENsV2w1cTY3WFZ5Qkg5bDJQbEpYQXliOHpCOERTOElhVk9tc2NXaHluQjFWM2loSWxxaEhqQ1VoQW02OGdlRzFndzRQR01lUjBDRk5JNms3dzNVX1JLSi10Nnh1U0RPSEZwLVlvcmdnZDl2NnhfT1E0QWRKcHYydmxuSlIwaEN2LWY0eU9Ec1ZRckh0MU1JZGc5ZU1IaHZuakRoc3lqa0NFQmFiNVoteW5NaXJvNXV3MlUxNmJfNWUtaGx1bVlkRXhQMDB2S2drSGYwbjJ5OTV1M3VjSDhfUWl3cXZYQlBfT2UwTzY0b2ZKQ0hWVEdKSnBHRlZrc2ZhSkwyLVhxcHBlQ1c1YnBPZEhrU1JfdDFhMUNYZUhOeEh5eWZ0RzJYdmZQekhIdEVXbzlJc09uR2NwcFM2MjdQc1FhRENQX3NHbW9vNWVwVWdYaE9sc0lNUTJyLWdRNjQyWXJ6QkJzZnkwVFhRRldhMDZ5R201d2luVXdpVFBaYmNrWXlTS3RZelpVRlh1QVVYcjFvSHNzRXdkckllcFlpY0lTaXpnX3JZc0htbzBYeFpUMkhJUDU3N0hYRFhULXp0NE5Lcmp4YnNyMkY0UVpGLXh1Y2Rvdjh2NW8tRF9mWlkwRGo4d3NNaE9GaV9ZQkxwTzVma3JuSGhzc3VKMGRQZUdQR2VHY3FlTmNYLXRpRG5aR3pUQzNVUjE0ZGJmek10emJoZ1ZkTTdxZXBuTEJFdWRveGlMYTJQdTJDLVdGbjJhR0QzSDAw0gHCBEFVX3lxTE9veTNpeVVMb1I0R3kyQ0JpcjNRQmhjenkxeVB5OVZNX1dTdWRQZFhXelVZRmZkanoydUowY3pFTHhkdE5PcW5GTHVDcko1WUtXS0NTeTlndm1ua0Fyb0ZXbk5EampyejY0Z3c4SXFHQkRxVnczanpvUHNLWXptYlBtcVF0NDYxMjljYjVkOUQ3amRhZ21hMG9HaG02eFpQRVJIaGtIVThyek5MQnl2NDZLcWxCYWRjWDB5QzFlbnl4M08zY1JXT05mLU41VF8xUERPYl9FUC14OVR0UHJlbTJMX1BMRU8zOHM3M0JMeG5OOXFTUGN4N2hkcWk2NU5qXzYwa0RIX0cyeEU2TzB6ZTF6T0tFWThsX3JNcGV1Z2tzc2FLNWlyblhfRGwtRUJhX0ZIckxPUG10c1RhNjVzaGd0NUxULWpobHJ1ZE1GNFpMY1plYlJHc2xvMzRpNkhhc09fVUxzVlhmeVNFdzloaHphWlFaemEtR2E5TF9OVV9WeHBNd3NGdjBHQXAzZVUtX0NaVnVlZ0dxbExZc0t4aEc0enFMekxuYkdpZTBGT1J4Z082eE5aeHJEMnI1dElrUEx2aE5ybUw4a2NqY3I5dUZoU25OQW5nTzJtM1Q2UTc0VGl4VW1RWUdxc1FCMlVZS012dVlmYXVSYUtZZTk3T2tSYWJ5Z3dnd3E1LVNHSnVFZWZUTzlWQ1ZoOXdrbEtrTnhFb1NSX293bkhIaEU2bkNDQklNZlUwT0cyOUdvc1NsQjZB?oc=5",
+          "date": "Tue, 22 Dec 2026 12:37:00 GMT"
+        },
+        {
+          "title": "​سقوط المتقاعسين.. إحالة مختصّي 3 وحدات زراعية بالمنوفية للنيابة",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcnhRaXBNbW9icnlaanlpNGs2N2pncEFzY2pfalJOU2Q5TG4tZHpsbUhLTjdYR3RtcEIwc2NabWVlcFVxWFd5NXcxeUsxQQ?oc=5",
+          "date": "Tue, 22 Dec 2026 11:42:10 GMT"
+        },
         {
           "title": "محافظ المنوفية يحيل مسئولين بالوحدات الزراعية في 3 مراكز للنيابة بسبب التعدي على الأراضي",
           "src": "بوابة الشروق",
@@ -169,36 +193,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2hSckp1bzMtM3I0UGFJUlkwcWo2RTRfbGhqcFBIbThiR1dfOEJhLUxCdDJkR0pzeFVyd0liRmZzRFBqeVhYVmZyTXFvb0xpeUZEUTFn?oc=5",
           "date": "Tue, 22 Dec 2026 11:11:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل عددا من المسؤولين بالوحدات الزراعية للنيابة العامة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBubVBTeEtsOW56QW5wUTF4MmNpN2RjenhMMkppOG15MTdjN1RPdjNkRG9NRXdHdEFwY3BXM2wyMV83TFRCMGxYcE1rWWVkQWV0MGxHdFlLbGdwaHVP?oc=5",
-          "date": "Tue, 22 Dec 2026 11:02:49 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل عددا من المختصين بالوحدات الزراعية للنيابة العامة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kcWNsZk5XU0ROdXY3ZW92TXFKbXNwSi1zRTg5RzVmdTc5WFJ3WE95S0xwY1pGMndOWTFfNE9NTVByWjk2ZTFn?oc=5",
-          "date": "Tue, 22 Dec 2026 10:55:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مسؤولين بالزراعة للنيابة لشبهة التستر على تبوير الأراضي | مصراوي",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPS2I4QVhMYmJnV3VTQ1Z0NXBMZzR6STBxZWt5cWNFd2c2b3JFcm5zR0xiNWdnaVJFUzlGV0xhVWNqNDV3TWZqdG11MFVpb0dpbHcySWVTOFRkSWk5eFRCaE5CTWFoWE5WWDc4eUZydVdaY1RmTURZWEpwQUVZbF9jSDVESzhGT1ZGeWNaX2I1TzJqU1luOEQyaDlWSXppRFVVZzdQQVFVNHNLbklwNE9tWnZJZ0xlQmJBckx1Q2VteEZZM3VjRndVV2w5U1p3eTBGdjduX1JtNlBTLS01cENWbGtvTE9NU2tKSHoySjFtUlFtWGFSU2N3eTNtakUtOWwwdjVfbVFfdGdNUnZRaXNISXpkdHFTd1BlQjY3eFk4TjJlaE1kblBLVExfOWN6UmF0OVU3aGZNVmpmdXhWN0VzMUJmblJVTlVHRXBuV21zVGFpOEJfWnZyQVFHOUQ5dG1xNUVDaVNyVXdqMzM4Qk10T0MzU1lDcnRudVNoeWpsZUF1bVBGbWhYTW5GNzB3NTVLWlphOVUzLXZoUWpTWkFvem94VEgzY013cnQwU1p4a2pfcE05aVRqY3IwQWFfRG1TejBuaGxRYzZHdF91cUhIYV9kaGQwVlFqR2t5Mlh0RjctOVE4dzJiaUZsRk52Q2l6b0tQNDZlTUY3M3lBRFVZaHRCdS1zeXhlb2FlRDdwQUFpbVhLNnl0THlmX3diMHIyLU9JLU85c3FTT0phZEtwM3dXdWUyaUk?oc=5",
-          "date": "Tue, 22 Dec 2026 10:49:02 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مسؤولين بالوحدات الزراعية فى 3 مراكز للنيابة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNVlpEZXpOMXRldXA1S00wZEJGVE5zeUhDeEdsSUdpdWFGYjE5X2xKUGVYRlZkQVM0ZmNabDdtcWJwWWxUVU82ZTkwWVQ5UlV2Q3VJY3ZHcE1SdWJUNkpwcHlzVS1jZS1TNV9NcU5TRlFwdEdOUmpZRTFDZGtWeFN6Q2laM202TlVxREZiSEd5Ulk5VGhXdUxyQVBYeGE3MGJaMXJsTDZzR1p0eVB2QU9ZYldvSDlTOHlPdndSRTNrTllaRk1MaGliSUZfd21tRTNRQ2pRMjd3WWlpMEp4RjlQMllWejVtcFo0VGxaSGxCUmUyTWQyY0ZFYmlOeUpmZWZNOUEzemFNYVdKaFZtd201RGN4azJWYm9fQjRZSXdRUkpEd3NFdzV3amZGYmloNUJ2STR3UHJwTXlQWnNQM0VsM3lwR3ZaNHNmZFpPSGZhOFVhSldDYk1ya3BFSWF6ZVNDbHUzaUxTMzYxNVJwbWZHd0RDWV80ZEE4MGtUbTdjb1hJUW5udEttT285cVNSdmV0b2d1Rnl1ZDF6VW01NWYzMGdIR3ZyNVl6OXJKZGd2R1lxaGVmM1gwa3ZSYjFpa1VJSWRsQzY0RWlCRl9RLTRlVDVQcDVTbzloM0tpRnNTS2xmV3hVbG1pYnRwaVZzR00xeXBfem00cXZKb25PeEdqWmxxOTh0TFNubUxkOHVMaUZkMDMxQl9JONIBkwRBVV95cUxQR3M3MXlYbkdMVndJTUw0VzFGam5TT3liNkhKOG5odEFHQkU1VnpFNUh3WHc5TlVKWS1EUkl2cmZhS1lGUzFZV3FDU2NQYlpicFdneVBuUVJIRnAwTTd4QmV2MC13LVZpcGFjOHNheUJXeUtSNHNROU5KNTVGZy1KazAzb2VnZVZHdGFvYS1GdnJ3QmZ0WmZxNkQyTTdlQWN2Wi1VTlhmc2hGS2JQTkduYTV5RDRIUENQc0h2N0ZuUlh6SlF4Z1RXbU5VYl90eXVYWVhlRjZYMHRMWF81U3lZY28zSWtQNV9YM0c4N3VCZWNpRE5Mb3V4cU10aXo4Vm85R0dOd19ZTEQxLXNGVHpzUFk4VlQtS3VBbWhNZHI0S1dHS1ZIU0JhVTkwVkJwVlVRem8zaHZuNk5xdnNYNnpfNlA3U3lscjZ3WXpvb0IwMWFDSHc4QzVKdnNBeGhqQjkySjRYMU5BRjhsbmxPV0lzS2VPTzdrQ0drQmpITmxWMmsyVkhnamxfc0kyYWRmS0JYQjdLWXlPRUJtSEFpaVVmRjloV1NUWF8xLWV5bWVZMXdRYlhkUUZvb2g0TlBYWUEyUXVvLXJEZWVMcmk1TDVLOWJmWF9uVlozWDdHMXdya1pVTHdKa3pSMjFLbEl0Nm9XRi1VTDlpRS1wdVh2RmZDUTNsZlpJRzRESVpiNkhKWC1TMTQ?oc=5",
-          "date": "Tue, 22 Dec 2026 10:37:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "2:00 م",
+      "updated": "2:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -208,13 +208,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5660.0,
-          "bid": 5640.0
+          "ask": 5655.0,
+          "bid": 5635.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4851.0,
-          "bid": 4834.0
+          "ask": 4847.0,
+          "bid": 4830.0
         }
       ]
     },
