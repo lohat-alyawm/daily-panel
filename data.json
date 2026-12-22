@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:05:16+02:00",
+  "generatedAt": "2026-12-22T16:49:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "24° · صافي"
+          "value": "22° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "16:05",
+      "updated": "16:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تنفذ أمرًا قضائيًا بإغلاق ورشة مطابخ بالداخلية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQTlR1OUEwT2V2SWVTU3dRSW5ON1Q1TG9aazlvQlU1MHNJVkN6WW5Kb0RaMXBmczRpTTNzaEJ4T3EydUZzRWxPM2RXSDBrRGx0YmFmVnFqemZyUU1ka0VMVHI3RlFZYkNQQkZSbWFkMjl4V3BnZlhITnY2U01LTDVwamZfOVFYZjlpYkdteHk1dWM1UmREMDNIb3Y2NFhvVl9HUHQ0OW9Jd05TUWk3RU5BQmNOYkxmdzVVcUJ5dDB1dE54cVI3d2s1a1g1RUE4VTY0Sm5fTUhMMTJkVVRmN1F4dlIxdE1LLV9sQ1l2UmZWYVpiOFE5UW1UV0VVcnhoU0VyU0ZTZVhxbkF6ZDRQNEZnVEVDMl8taV9vakxrVHJFTUFxN2pZZVQwUHJ0YUF4a0FBd1JlaHRaNUtxWExBdTRGNmJmaVI1RU14ZUxSNG1SSW1fcmxCSlJqM3NFT3MtSUYwZjU0OGZmc09NOWFreHZPa2o5VXpTZGROUFpjLUtMZFBHZUpQSlRGaG94UEJsUWxJcHZuVU9wa28tSldCRHA5SnoyQlc2WTJmTzZaMUViZ21OenZtYlp1SmswS0J6ZXhTRXRfdW43bThFdnFDWHEzalZNcHdqaFNXWk5CTUpGMExIOXhQd2JpZ2dHaEpEdw?oc=5",
+          "date": "Tue, 22 Dec 2026 14:18:30 GMT"
+        },
         {
           "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
           "src": "https://inews.ma/",
@@ -97,20 +103,20 @@
           "src": "www.wam.ae",
           "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOQU5HNU9JZHJMR2pZcVlSTmFMVmtGcEtWYUE5dUVKd2hjXzdPVVUta2Y0Z1Q1WlB4OXB2UkF1cmlNeW9RVldOU19nNjNzVzJOWWpGaUlqaFVXbkZlUEtQX3Q5d2JrNmt3TnNwc1Fyd1JwMDJheVlEcFA4VklUZWUtY0IwQkdNRC1LWTdlOFdZUElVSy0xenNzd2ZHNmI1YW1NY3dXQWNlZmgtcnpEeGw4VlBvWTFfb3RKNU9iN1dPaE1fd3VwRTZGMTgtWG00SWxObGl1YllGNzQ2UGw2NUY2Y0ltOW5Wbnd1V2c3WnhTSWY3THZfODdaVGp3MXlSWm90NzRVWUdSTUwtY3ZuRG9VTi1wVnhENW1OS0pjX3hvMDBtRnA2NENhR3BwM3pydVE3d0trbmItNUxkUFk1cVFyaldnZ1k4T2FwcFJIMl9ObUxIOTJQeDJlLXBwVkc4OGJIYUN2ZUd3dnA4dzk3UE1sRjVYdWM2Z3FxOXZvOTQ4WTM4Szd2VDZiVmVkdnotbDZlRV85aVgyWi1iblc2bUtUcXlOODBzTkhvQzZpeE4zemp5aWpyVGZTaHI3aXRKN3ExYjkxOHd5OEU2OHVIR0ZjQVZ0WHZuUWdUeHFUWk90cERNVVJscGl4Zm9UWTF1REFvdU5qaHlaY21yRVJOUHFwSTlYTmhsUVBseFp6SlBVYy1XcFd2bVdwNjdYR3gxVFVBMmlBNWoxXzNmT0M4LTFHVUVVOEtCdmh1clE5aEgwLTBBZ1RCRGpoRC1Kby1HdGxEWldudzlLSEh4YmlMMzZJRURnbXFPaG1zM2tUNlBqM1hjaEVRNG1iZDRzMHl6dWlWV2lVV2xGbw?oc=5",
           "date": "Tue, 22 Dec 2026 08:02:36 GMT"
-        },
-        {
-          "title": "«لجنة حماية المستهلك»: جهود كبيرة لاستقرار الأسواق",
-          "src": "صحيفة الخليج",
-          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNVExmcWhkc0YyZmgyVFZiRzl5ZTZPaEpRZ2U4VGtKSlpseGw2MEptSXI0S2Z1RFFXODI0MWFWd3UtaE1KRmRRMEhGM0twVTJIekxGdlYzaXlUVG9vcTBwTk1welU2bzdORFZyVERxQ1dDSU9vcVJDQXF6RzBzVVZGSklzNTZsNE9JM0x2dWhqeE1TUWNCSmRmcUhZN2ZDOXNZMTUwSXFxOFVFek0zU295YnpjOXBNdjRINjR5ck5vS0IwX1pRWW5meDl1X2xySEY4RVVocUIxLUdyMGphcDJ5UWlkQ3cyNTVyUms4ajVJNldhTzJmY2h0QXBLM1RweENKYVRMNjFLRE8wcVNza3ZuMnQ2Y2pkWDFGMXF4V2tJNjFkZ2NxM0xCUFE1ZWoxUFFyY3dMWjJOc0l1UUVrZENZNG1SQ2tLZGY1UFZza0F6ZU0tTzIzQUc3SkJGQ0pvVURVV3JQRXVxelc2dm9RTWxZZURzeU1STUsycndVR3piLVJpYjh0d2tCcFpxUXRNdG55OHo2b2NGVXpxaGR4RVVPQXM3Y1FtUjM1QlN2d3N5dWFkemN4bkIyUGh2ZGhJSXFqTWYwd1JSUU9WM1U4a0hBclNUVnJnUl9JSnRWcThmQUN6bm5hT2V0enhGZ09jLU5ZbGplT21zQkVXeV93c3Rjd1pDMFl3dWVWTml3UXBHeWZxLUtCMEdwZHUtYUJuX0hCcVhfYTR6bXVQOGp0T2MwZEVRVzNxTVAz?oc=5",
-          "date": "Tue, 22 Dec 2026 07:12:22 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "16:05",
+      "updated": "16:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "https://www.facebook.com/share/p/1dWWf1rrvZ/",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15VDZtbTVxaDI5bW94dTk4ZXc0NHpZTnJuWDUxRTJhU052Sk1JYjRUM2V5UkZnRUFNUDhPZE4wdHhVdUZtVWh3WFlJVmdNNl8ybzJEQ0oxdEhLSVRxc0p6dzExeHdaUnJKaW9VT2pyRzZwMTA?oc=5",
+          "date": "Tue, 22 Dec 2026 14:35:45 GMT"
+        },
         {
           "title": "طلاب البكالوريا يعرضون نتائج المرحلة الأولى من المشروعات البحثية.. وانطلاق المرحلة الثانية",
           "src": "Masrawy",
@@ -144,68 +150,61 @@
           "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNaVlBeGdwUlFLZmR3ZVI1TVVGQWhSd3VZbFY1aDJERk1KY2tiTVFON1BCdWo0NGM1bTI3WGQ0RjFFSks5RFVQeUpvaDFYZ1NwZ1liYkhLNG5XR3RqajdmUEZUSmVnYU5YNjNwZ2xGc21uT2I2cFAwQ2l0NjBmQlQ2enlkbG1zRURGcnpGTUluX3Rfa1RTRjJvR3NacWtVdjFDRlpmUXFxV1NWZThnR0RxWndfWXctVWhIZmFCREl1ZlY2V3hTWXFjYjNGVU5aWnNuRFlLUDBBTEp2RXFMeXY3d0lnemQtdF9fSk9rbUFxd2NCVjc0ZzFfQzIzdFI0bzY1UzU0Q05QazB3bG5ET3pYbnYwQ3FkQTJ5azluUHBwYVhUTXdLVk5wbk5CT0pON3lhNVo2NzRIam5vTGxXYUx2XzFkOERHRHliRFF3SXkwYlpyQTJJdkVHdGRuYkZVU1d6SWxQLUZibl9lTWE3TUVmM0VNVHJpTU1wQU9PanFEN1NiNVV4T0duenFHcDF4VmlPNTRXYWR1Qi1lSjRzQkZZUkRiUEZaT2hoeXdzR2FXcnFoUXBCMGc?oc=5",
           "date": "Tue, 22 Dec 2026 11:58:31 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "البكالوريا المصرية».. انطلاق المرحلة الثانية من المشروعات البحثية اليوم وماذا ينتظر الطلاب؟",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPN0VzdUdQLTgyTnNPUVJFRzdQVTY2bXhfUWZDd0JSMFFYak44MVZZMGhtd2ZlSDdtWEtReUtHV3Z4aFNHbDE1VHhkN2FGdzhqNWNYVl9LU2dYak1yZkk0OVk1bkhpVDY5aGdJNTNaZGVTSkRialgxWUxLd1dJYm03SjJJZlZtSUxyLXU4WE9VZG5WVzNZNkhPM28yOW9idEJULXlOU3piaW96M1FWUkVLd2xpSmV3bVNFSXpWdXFRclNoTWdsTE5CZWRtREFZWEZtMlkxRkZZRERIT2VZVUtZU25nY1BIVGlXOXpmMmw5X0pXaXdBQmtSLVUxYW1pVnhUM04tLURlN3QzaW9aMEVDSUNwLTU3OEljWHJqdllXM0t5bDZsUk5ac3d3TDU3QTMyNVIxWXJnMTVINGt6TkZyX0hDY1dXMnRvQUMtVzNsWjRFYzFSbHpkVXR4ME4ya0NpUHVETHJrQUtqblM5SkZBQ0k4QTVPYTFRcmM3OTBOT2ZTREVpLVV5V0lVdFhBbW1oMUk4ZFY4X2NnT0R6OTBrYzQ1b3UtNlhfWFI5bDl3Ny15NzVVMXNqU3lqdHpaQjNFUy04VGIzdWxzUV9DdUF2X2dqWWVCUlY2V0tGVS1aUEtmODdBUXBNcG1EZGhhMzlUSGZ3OVJDcjFHQm9jSHhHRDBTc0h4SjNoZHlDR2cxelpncHd5U3VkR0JmN2R0UWxGTXZ1ZndMNVlmZWxRRFQzdVg4bm1BZTYzYXd0cEJncXBEUS1sVmNNTVIyemNqY0hFZ3MzdFlMbW13N0tRUXJMX1BHNHE4d2dQNWFET3NYUGRFMldzSzZrSjdQZ1E1azVINlFWSHdLUHBOU0U5WElybjlFdjFYVzN1VDQ0c0l1WjRMZWNPOWE3TG1ReHdfUy1pMWVaY25OWk41RGQ2eVZOT2YyeGNvd3EzZDNCYg?oc=5",
-          "date": "Tue, 22 Dec 2026 11:47:07 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "16:05",
+      "updated": "16:49",
       "source": "Google News",
       "items": [
         {
-          "title": "خلافات الجيرة ولهو الأطفال تشعل مشاجرة بين أسرتين في المنوفية | فيديو",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPWEF1MHpuMGctcHNuMHFSaXNLY3BWMTNKWFBPSDJOTUd5b2M0Zkpnbk5kdi1PV052QmRuWGJxRFFYSXFxSFZOYnNiSTZkWW9HWVR6SW5Ub2xCdmRoNjFXeWlaRUJNZmUzS0RSOFMyYWMxekdscFRRSkRLbEhnX1ZHR2Y2T0RnZjRIMEdkM1d1eHpJWUVtS0lURnY2bHRmQzgwUGtDbFpxWFRVUUVnYnIyczBOTjdTS3lEc2UxbmtLNEJTd0I1OUV3MGlqN25GSjF2Q0RvRXJkOG92NTFNTlh5clMxelU4OXVZVFZvNDlSaEtYRVAtYmtUeHFUREoxNVFHMHNaVXYwZVUxS1Y4c2pycTJkSlczeFJrNGhHc01NVzlsUFp6TU5IdThOSmJ5YjBpTHhsdmRNLTFaRGx5bzdhRDZ6MC1MbFpTZGpKUXh2Qkk5Nm1ycG9BNjBkV0ZRbjNralphcm80d0hna3ZwY3hZb2xJOGxBX2ZyUFBvemgxdFJxMk9NQ2JMOHotd2FTdE5xekJSUHNWR1p6S2s1d2l4RzQzbDBLQkhFUzVIQlJxeDMwQUNKYW1Jd0o0dmVoMUVmS3ZzRDN5WDk3dDdkandsTk9mTUVrOU1tLTRITTR3VmdUc3B4WFlvSXFiM0FPbEZBSVVGMDNvWk1yd0hPZG8wRFBGNlkxbjB4ZFlmSlYwWXRCb1ZYVlc0RlZYWEJvdHAwWkNuMUNiTm80Y0ZtZEkxWTVpZWc3b3FISmlCb1lMMlNwZXFFcjRqQ3gyWDA4UdIB0wRBVV95cUxQNTBxOEpNc2o5eF9MNHd2VTVLdm9tZGpuTmowTjk3dTdYVWg3Z1kyeHZBS0EwUHo1WXY3ZmN3ZGdETWZlaXp3VkoyX0twWDhxeE94NEJTZTU4MGFWcURqUXREQlNqUmkzdVp2Uk83YUhGb1d1Y1lnTDFFZ2RQYVVFVkdrVzFZMUZXUHNJd2JzS0FZYUw4dkxkTVJaVnlxSHZ4cEVCelN5NDZwSEFhdk5ZNEEtbUIxb2QtVXcyQjJxOWlfMU4zdWFhOWRlMEMyaDBzVGN4NDNIUF9oSjZwQ1BxUnY3TnRHT2k1a194cW1sci1HTzQ5Slpqdms1TnlzSGFnMzNQUzN0ZU9VYXVNM29XUHFqRTVoTVJqaXZnUXBjOEFsQmtRT004NkJLTVVlR05zZ0pvSmx5a1dZRE8yejI5MkQtWWlYQ0JfU0FZbTFxaUFOdkNhdkpoNzUxeVpwMFQ5ZERvcVRXNW5OZHRsZnpRNmhQdTNfUHhHZTZNdkR4THJCX0lkc3ZuY0ctZ2t4MnpiczBNT1VnZWpkSmQ0SjcyZXczUGhrQm1TTXdhQ29IWWxhUEw4TzIwX1lNVFNXbFFseTlNcFdJYjk5aW50TzQ5NmhiWXhOMmhnWFdybDc4aHNrcmpOWkt3T2lYb2RQNV9WRkp3ZW1FNXRlbmRtRHVjSFl0aXl4V1pEUThYR2pVN0RPd1RYaTVlNGRwX21RM05XSVptQnF1MHFQcllidV9KOUNuSGI3X0V2ZkRYNnpYMFBuMXVNaXZDUUN6aDlOVnV1NmxJ?oc=5",
-          "date": "Tue, 22 Dec 2026 13:52:53 GMT"
+          "title": "بـ 300 مليون جنيه وسعة 220 سرير.. بدء الأعمال الإنشائية بمستشفى المنوفية للصحة النفسية وعلاج الإدمان",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxPLVlJVW40WUdXUGpZS1FQOGpJdnZmOTRsY21KdnpPUUQydndNSmhuOWdnemxFTDc0TWI0M0M1QnB0OWp3NWxab2hjbHYyUEM1M3ZURjlvSDEtVzBKSVRTaGtOUWdsV2VyN25UbVFEOTdlOVEyTm0wNjdVRlZRZGJXUVp0Qm5GY09oZVJoUnJPVFliYmFYaGI5OTkyUXFxMzVMMWdWb3VWTjhyTUJaSmtkMjVUOXVTOUtJZng2bTZ3R1ZIdjdZWWdVX25KSVdlMjh4Y0JXN1dmZGZveEZCMS1KRWRUUEpHQVp3SE1xLWZ6bHVkUU9aTlAtei1XV25Rd0FNb0pmSU5jZFVpWXFfNjNaMG5KZ0JWVnBNRnZZOG5GWkpBRjhRWkVrT0dQeDJoeXNxcVNvU1haSXpBRHJvNFFlUE9OWlNWaG1reWNISGVsOFhDM3NJOVlsMTh3aXhEakVFcFRiUksyYm9iYlEzWTJGMm4tMEVyV2QzaEhxbTVsUl8wVlpKM1pvQmtaV3c2T1BXbERrMGIwLUtvZ3plZXU3Rk42VW5ON3IwOTVIYjIwQTZyNnNpdDJocEp5YVFyNGkxVUEzVm9yem1vTElYX0lYMERZVGdDSXEzV2VoOUozTUJCYnpySGg0TE5TWGVXMk00a1RNNkwxM3h1aUxZdUliSmNvb1FCT2dzMnhmSE9GcklzUEliR19aeDdrWTd1d2NFZmFaM2ZhV3Uwck4zQ0k5Z05NZDA0czVqRG5WN21oY2NBdGhfSlIxenNuUkxfUkFhS3VJLTJtTWhiYmRvelJCemQwYXJ3ZUJBQi0zZmFpNEtReFpMQ1ZlQTBxeW1BYjVNQUVHS3JSMlZVYzM4YmpEMGh2anNFX0RNbk1lZVkzb0J0V1dYX0tiQzgzNk9KSnotMllVMjhvRlFXQm9yS1hKRkt3UXRiN3FjMDBUQjhCWUZKcUdlcTZQYTFR?oc=5",
+          "date": "Tue, 22 Dec 2026 14:45:02 GMT"
         },
         {
-          "title": "بدء إنشاء مستشفى ميت سراج للصحة النفسية في المنوفية بتكلفة 300 مليون جنيه",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00NVBaaW5pN3ZkNUt4aktzVFRkUlpWaloyWkJCSlQ5NmstSjFWNU5WUkdlN2NlLTNZOUdKdUNJRjN3T25BLVpxVnpacnF5MUxZM0NrLVkyTGxsR1Jl?oc=5",
-          "date": "Tue, 22 Dec 2026 13:52:12 GMT"
+          "title": "خلافات الجيرة ولهو الأطفال وراء مشاجرة بالأسلحة البيضاء في المنوفية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbTlTMFlsWFBtN2RuS1o3YXM3SmszVHNNem5MOFJDMWUzRm13NW0tVTRlQ0VoTlA3dHZEWlRrNTV0UWF0c244LWljdEYzUzM2N1E?oc=5",
+          "date": "Tue, 22 Dec 2026 14:42:08 GMT"
         },
         {
-          "title": "خلافات الجيرة ولهو الأطفال تتسبب في مشاجرة بالأسلحة البيضاء بين أسرتين في المنوفية",
-          "src": "قناة صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNeG9tZDBLVXJHRVRsX0l5LWM5OF9LQ3I1bVhvdU1KcXJ2Mjd2MnBjT3Y4UUtjQ2NwRG9hUDZ2RmN4UGFjY3JqWUlINVU4UkQyZzVjeXNFUDh2LTN1QUgzdDlNYkpDZkhRQzQ2TjVzbjFUdE9pZy1Oc1hkc3ZlSTdLandZN0xPY192NGRrc3VVcHphLV9JX0I0c3hfMzNKZ1M5SUtDb3A2d011Rm9sQnRkdjBqYy1KcXo5SzhUeWxza1dZM1dra0dYVTdzSm1ma1lNVmpvOWdYaWpsYWFCZUJncTJ3MHNLZE9JMXRVNFpvaG1CdXRzSkVjdjlwY0tXdWFYNWRsdUl6YU4zMWRQMTlVSUd6Nm94Umt1Mk9GN2I2TnhiUmVfa0ZiNE9nQzY2RExOWUh0N1gtNGtyZ1hCN19mSS1R?oc=5",
-          "date": "Tue, 22 Dec 2026 13:42:27 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مسؤولين بالوحدات الزراعية للنيابة العامة في تعديات على 5835 مترًا مربعًا",
-          "src": "elghad.news",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5aQnE0T1VHTW1HMkZYYUtodDZKZk1JWjZKSVYyeEtPWERRdkdhN201cWk2REVpelZnQWhibjdsZzg?oc=5",
-          "date": "Tue, 22 Dec 2026 13:10:05 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الثلاثاء 22-12-2026 فى المنوفية",
+          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب لهو الأطفال فى المنوفية",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMXBIdVdBTV93eUl0cXpyUWhENUQtYW9qUzJQeVNoVGFobkVMWFdrWm1DcE9MNFkydGdlSjN4emxRLUJfY191MnhBaUlOWXpsVUF1RmFBbkt2NnJSYTZES05CZ0xicjVIM2FrSE1Wcnk2T3BLSllUVzBSUjdjMFdveUs0MzRxLWF2dzVCb3NYOEtJSldFanJkcms1ZXpFbTBFSFE5MkVDUUwyYTEwWElOd2ppRzZLLUE5TERsS2FKYzQzZnlzMnMtWkZVdjFPbjU4X01fMnQ2RmhQNnRCWV9BZkhPRTVheFdRM052NUlXaXVzRXJOSkxNTFdDeVZ0ZExLWXhsYV95QUxwd3RMN1RSZXdXWGd5V1pyektrZ3BYNVBqOVhnbmxzY1cwSS1vZ19zeGFaSkJfdklHRU5hcE5fZmoweWlQdHBFeVBVX3k3SE8yQks1NjczMHVPcnRmZHhCVWhkcGxSd004UDBvZjg3eUFMS1lUNTc3S2NyOVpkOWEwSW9Ea254SEFna21pRWpRTmZCUkVNUXEwNHkzQzdsbUNPTVVRS196VWNzVkpzNVRtanJEOEFiZTlR0gG0A0FVX3lxTE5JQ3VmdGNUX1BLV3hhWU5tcVRLZTZCNEFlOHhhTGVUM2p6MnNBSEQtMmpiOFhTbFRIZmJxMmxkcUVZMGloeWdUWGlKaW5aeHAyakNnZGdTdWZrNUo4U2VhbXEtRUUwT1p2QVhSb2lVU1BGV2JHWXo2Mjd6UmRvTGJXbEgwa2Q5LXhpN284cV84alFfSkpXcGUtSFBaZXlGNTI3OG10bURnZjloZ2JHUy1nZzk2TXdheENqX0xzMUpmeElnbGZ3eGN4YVM0YzZIQjhoQXpfTkdOWmtVQlhIcXUxak5OR2FmbWJTQWk2ZTlrRFBGVTdHZndoMTktSi0zdWhUTXFEc2lObUEzUmxDck4yYlZiczFKd19NbGtUdGRlZDlrNzlIdmxleXNyTnI5OXdnN2gxaTdmVEtmQTVfT3dUN1B5UVFhSlJ1X3hONUEtV0JoYlUzSXhqVDBiMVNiTVpreUNWMTJDNVdXaDFFdnA0TkVpRENybnc4RzM3YS1haG5lUHV6a0F4LUt0clJYdUR2cnRtNjhKa1JSYjBSbkFVVmNSREloZmVkSDBHOHN4T0ZwNUg?oc=5",
-          "date": "Tue, 22 Dec 2026 13:03:21 GMT"
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQamJEUjRVQzJkMGpSVS1TSGZmTFEyOEJkcW5VOTVfMVNmWGlWb0hSSURvVWRSNVpyMV9oNVh0TmJHdXdGZWJxb04wazJLR0VyVC15RHJidk8xN3dCSmN1R3ZBLVRlZ0N3eGg5RVR0VDA4am41SFlCbXRuUk1KS0RtcHQyZm1sd3pyZXdyWkIyZXRpMGRHMWhOT0Z6VE1oZHZrZkxCUEE3UzdnUnJhZFRnUnBVdktGMFAzSjhiR0NGemVUZXJuVDV1dm9YTEMtUVVMc1p1MEVBMHkyenpYa2RiQXNLWlNYLWE2ZThNVWtKYkU4V0NrVFlCeENFTlZIbHUyeEhjdTRSSGQtVjNXcGVIUW9zQkF1Zi1HMlVqUnhOTHZidlVXejRWN3pWT01YN09HS3EyQUd4Q2ZpX0RYY0kwQnBKeWplNEhkckdraHNlMnVMRUV4RGJkVEZZMkxneFZGcVFQQzdBdnUwXzFYNE1HS0ZOay1ZQi14NHJFQkwyWnpTbDVNaTVZbTlMQUplUkdueGRERE5Xa2pxVXBsa293UnZ1TXE0djlIM1RxVUYyVzJPc2NXT0x0WUEtNW5ScmNveDBUOE9LTmdrNGRyYzJ3QzlfQm50c1d4Mnd2Z25hSEhsZzQ4MVVHVkl0VmdhUlkzZ1VSWGlLR0duZEFXbDVGTGs1RnU3YUnSAYIEQVVfeXFMT3Z3ek5TOVRGWkNMTkhZR2NmRDZzQ3BLOUUzZ2pCMzFENU1ZdzJ6dzE4emEtMklaUm1odnRyYjNrRHdOOUZUSE5BODl5Qktla0xVbl9vN3BTTk9nVDJLcFBMSUo5MFd6TkpCUmd3OGtRQ3VQNDNVQVZIcC1LZ1ZIRWFfVDBUcGd4OTlPUVBSeGE0TXgwZHVmdkU5V2ZQRHdTMTdnbkxnT2ZEWlJlVnRLT2V2eGFWV1J4bmFZVTNDSkJmZ0tMeHBDUXBzMmpybGt6bFRkS2tCZHRVRVhmcVByVFNRaXUyQ3ZWRTRabHIyOFBBdWdwREhaSk1CdU9nVDRHOUN4Mk91czZzZ01Mdlh5TklYRzBkSEVVUXlVdmhlem5QMlpQQV9BaXdocHRJdl9LQ1ZOWHJndVQ3c0JWNUcxSGtSYVAzUUU4VVZmUnFUQWNpTGtycFQ1Vmk5M3l6WnFlbmVHVmNNbW9zRUVhYVk1cjlKWFI1cHhzdGtIaUx3TW1YTWpWTW91TFZ1RTV2NVdrUF9rVnl6TExQMGg2RlU3aGlXMjJDbFh4R3JtcFQtSnlTMjctbnVxWXhndTFUWUJibTBSX0hpeTRDam8temI0VExzWklQWHRrQnlucnlwalJ5SEd3UFVma3B1N3NCNTA0T3R4UlgtSkdwbm5WMzVjQk5wZw?oc=5",
+          "date": "Tue, 22 Dec 2026 14:31:00 GMT"
         },
         {
-          "title": "«مدبولي» يتابع الوضع الحالي لمصرف البحر الفرعوني بالمنوفية.. ومقترحات تحسين حالة ونوعية المياه بالمجرى المائي",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tUDlxd2lxN3hEazNWZzg4VTJRbk90TVVLa09iRlZoQzBZcmotelQyMWk0NlJMYkdGYUUwWER1NGxHRHk1RUNnbi1EVFJyM1ppNDVtMTFabElPMHFFb1hz?oc=5",
-          "date": "Tue, 22 Dec 2026 12:51:00 GMT"
+          "title": "تعليم المنوفية تبحث حصر الطلاب الموهوبين والمتميزين في مختلف الأنشطة والتخصصات",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkRWSGhzQ0Rqc1hVM2tidkRzcXAxYlNCdXJzNkI3R3lIbzNJVkN3RkxWYW9Xb191NnVvUExTMHB4YW4wQm5NamhXc3o3RU5icGNQcVlIa1BLdUNQYmhuQUc4RlBxQkZfWGFpZXQ3Q01zMmFrdm5QX21FWERaN3Q5eUN2UU1oREMzTFFCeG9mTGFhQUhROUlRdzRtdmlZQUpHSE90RnRWaw?oc=5",
+          "date": "Tue, 22 Dec 2026 14:23:05 GMT"
+        },
+        {
+          "title": "وكيل التعليم بالمنوفية يبحث تجديد الثقة في مديري المدارس المشاركين بالمبادرة الرئاسية للإعداد والتأهيل",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzhlM2JVQzNKSHpYVFBKZXFnMC1qZEFUUWVEMGRNUjRUNVUzNExhOHVhdUFyVTc3Y0RzcUhocXZsZGR1ZjdqdVZuMnVVajE0TE1OR2xaV3ZIUGlMdG9qSnJBNEhpRk9OQnRicmhQS2JRanVNQVFkWVN2emtZcVpCRDZLVU01WHBlN3MxdVZXR2gyc1VlOWpCOUJQNVZqMG80bkN2WkR5Zw?oc=5",
+          "date": "Tue, 22 Dec 2026 14:19:53 GMT"
+        },
+        {
+          "title": "ضبط طرفي مشاجرة بالأسلحة البيضاء بسبب خلافات الجيرة في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40d0pxLU1uZW5hUTh6WVVHLXVoSWNpbTZTeldfTTM3UzNsc2tfZlpCUmxSa2cwbWFvSnh6NGpoYi1aa0l0OWpRWlNWblRCUEZKTUowNWI1Y0I4eEFG?oc=5",
+          "date": "Tue, 22 Dec 2026 14:19:36 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "3:45 م",
+      "updated": "4:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6434.0,
-          "bid": 6411.0
+          "ask": 6446.0,
+          "bid": 6423.0
         },
         {
           "k": "عيار ٢١",
