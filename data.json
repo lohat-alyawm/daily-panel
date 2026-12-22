@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:07:37+02:00",
+  "generatedAt": "2026-12-22T11:05:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "10:00",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "10:07",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "السويد: تشديد مرتقب لقانون المقامرة الإلكترونية لحماية المستهلكين",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QX3pQT2ZZNmxzeEZJbzFjTGt5UEY2U29XUTVsdUJTQTZXSTlTWDNUNEd6b0Jpa1hpZ0Zj?oc=5",
+          "date": "Tue, 22 Dec 2026 08:30:52 GMT"
+        },
+        {
+          "title": "\"اللجنة العليا لحماية المستهلك\" تستعرض جهود الدولة لتعزيز استقرار الأسواق",
+          "src": "www.wam.ae",
+          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOQU5HNU9JZHJMR2pZcVlSTmFMVmtGcEtWYUE5dUVKd2hjXzdPVVUta2Y0Z1Q1WlB4OXB2UkF1cmlNeW9RVldOU19nNjNzVzJOWWpGaUlqaFVXbkZlUEtQX3Q5d2JrNmt3TnNwc1Fyd1JwMDJheVlEcFA4VklUZWUtY0IwQkdNRC1LWTdlOFdZUElVSy0xenNzd2ZHNmI1YW1NY3dXQWNlZmgtcnpEeGw4VlBvWTFfb3RKNU9iN1dPaE1fd3VwRTZGMTgtWG00SWxObGl1YllGNzQ2UGw2NUY2Y0ltOW5Wbnd1V2c3WnhTSWY3THZfODdaVGp3MXlSWm90NzRVWUdSTUwtY3ZuRG9VTi1wVnhENW1OS0pjX3hvMDBtRnA2NENhR3BwM3pydVE3d0trbmItNUxkUFk1cVFyaldnZ1k4T2FwcFJIMl9ObUxIOTJQeDJlLXBwVkc4OGJIYUN2ZUd3dnA4dzk3UE1sRjVYdWM2Z3FxOXZvOTQ4WTM4Szd2VDZiVmVkdnotbDZlRV85aVgyWi1iblc2bUtUcXlOODBzTkhvQzZpeE4zemp5aWpyVGZTaHI3aXRKN3ExYjkxOHd5OEU2OHVIR0ZjQVZ0WHZuUWdUeHFUWk90cERNVVJscGl4Zm9UWTF1REFvdU5qaHlaY21yRVJOUHFwSTlYTmhsUVBseFp6SlBVYy1XcFd2bVdwNjdYR3gxVFVBMmlBNWoxXzNmT0M4LTFHVUVVOEtCdmh1clE5aEgwLTBBZ1RCRGpoRC1Kby1HdGxEWldudzlLSEh4YmlMMzZJRURnbXFPaG1zM2tUNlBqM1hjaEVRNG1iZDRzMHl6dWlWV2lVV2xGbw?oc=5",
+          "date": "Tue, 22 Dec 2026 08:02:36 GMT"
+        },
         {
           "title": "«لجنة حماية المستهلك»: جهود كبيرة لاستقرار الأسواق",
           "src": "صحيفة الخليج",
@@ -75,22 +87,10 @@
           "date": "Tue, 22 Dec 2026 07:12:22 GMT"
         },
         {
-          "title": "«حماية المستهلك» تناقش استقرار الأسواق وحماية المستهلكين وتكثيف الرقابة على منافذ البيع",
-          "src": "البيان",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FT2JzU0IzS0xjZjBYT2tOdVdtUU9id1cxcUt0QVdhQmgtZ2YybE00WHA2NjBVUFdHOWhlVVhTSVAyMzNpMV9iSTNyM1dNeC1FUk5Zal9leWEzVDA1Zl9oTk9UVVM4dVBuTkIw?oc=5",
-          "date": "Tue, 22 Dec 2026 06:55:00 GMT"
-        },
-        {
           "title": "نظام حماية المستهلك يعتمد ضوابط ضمان المنتج والتعويض والاستبدال.. «عكاظ» تنشر التفاصيل",
           "src": "عكاظ",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
           "date": "Mon, 21 Dec 2026 21:05:00 GMT"
-        },
-        {
-          "title": "بعد 155 يوماً.. للمستهلك حق المطالبة بخفض سعر السلعة والمنتج عند الإخلال بـ الضمان",
-          "src": "عكاظ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVzhtY3BPTFRpTHpfUGxqMHhyRGxKQk9ndDZuNU9TMUp0RmphdHB6T2ZDUHFMcjl5eGo4dnZvMk1LTDg4QzN3U3hsVWxOSVA4bkHSAVRBVV95cUxNVDlvRzNfWjBDYWE4MzdiM2ZwVVJXVEQzaTlUZ2ZrN0ZjcHJyZ0NTbU9mNks1QXJWODh2eks1Tlc1SmxaVGhmOWtkNTE4cXp6OUo2WXE?oc=5",
-          "date": "Mon, 21 Dec 2026 21:04:00 GMT"
         },
         {
           "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "10:07",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
         {
@@ -152,9 +152,15 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "10:07",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة شخصين إثر تصادم سيارتين على الطريق الإقليمي في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLTG1FSEhlck5LMTFfSU5YTldSX3lPVW82b0tCZkVPTERHeWJ1OHVBdzYtX0ZkU294SXJTaUhnUi1ac0pPY3c?oc=5",
+          "date": "Tue, 22 Dec 2026 08:19:41 GMT"
+        },
         {
           "title": "برودة فى الجو على معظم الأنحاء.. مباشر حالة الطقس من المنوفية",
           "src": "اليوم السابع",
@@ -184,18 +190,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQWV9Dek80cmZaazR0dXVxbDN6aTF1bGdtVjh4NG9aNjBTQnRpM2s4dUhveHZSV1ZSQTJlZld6M3NGU0x5WWw2Z1dLS0dFTGRLM0FfUHJOOW0tQUp1WVRudzdPOGw4NXdDR0JyV2EyRTlQdmN3eTd4NU41Z0UtTzhFN3NjY1EwN0FjRFpMY2xzUmhWVXNmRjJrWXZpcFBxNy1NbHhuSklrbjFPbklsVjdtWXZDcEQ3WkdISWZLZTdmVFE1dVBud0NfM1Bqak1iRkg4eFIwejNhY0NncTlWcUszRnVjT3dOMmQwM05Wcy1KUFBPYm5Ca3FrcTN1UlBYVHhpUlJtVTFDVjlpYjZUUkVicU5pdTdvSXVDTXJtSU9TNmQ5NDJ4bWUydjI2NUJRYXd6T2lfVzdOZXRkOG9HWGJMajhGU1JGMHBwV1dDNnI5SzJaOVZyWGJPNEZzZF9XOW45T0V2dlEzS2lRR3dqSVUtNGhDakZCUmVLVlBZYzR3?oc=5",
           "date": "Mon, 21 Dec 2026 21:01:12 GMT"
-        },
-        {
-          "title": "مصرع شاب في حادث تصادم دراجتين ناريتين بقرية ساقية أبو شعرة بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9faUF5RXpFR2U4VXc2ZHNvZXlLZU9hMTAtZThGN09uYXdGTXdIMXdLRkh5bVRjcGNVbzdjcEt1R190N0psaUE?oc=5",
-          "date": "Mon, 21 Dec 2026 20:45:19 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "10:00 ص",
+      "updated": "10:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
