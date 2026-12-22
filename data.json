@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:07:08+02:00",
+  "generatedAt": "2026-12-22T20:43:23+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,20 +65,20 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
+          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
+        },
         {
           "title": "«تجارية الجيزة» تستضيف وزير التموين ورئيس حماية المستهلك",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOMTVMa09tT0FpazVBTWl3TVhqZ2lDanlQem5BSFc1RmZYRnVyUFRFZXQ1WUxldjZiYmZFMWlUTUVIMDRnOC1PTkxLWl91OEVLUXpfSU5lMFd3aVVlMmdHTWxMT1BkUG5vaGpFUFlLYy1fOE5IalJZM0Vqd1kydGpNZXFTV21KZUVYUUswbDQzVW5rbXVZbkF1bUxIRXVEU09ZRFV0MGl4VVAwdHJiVDFKc0hwOXFDNi13SUF5VzlxWW1vSnhaMmVvMm9pSThRU3R5ZFlBTGNWS2R2ejhRekxxRnlvekl5UFgyb3ZTeDJFZk9HcUo3bzRhYS1QQkdLQ0hjZnliSjVjUncwa1RtZ1FVdFNnVy1TM0czZWVXWnJtclpnRzg3NjA4NUlZT1JFcG5DZER4RG5wZExjaUVuSXhLSU13VkJFOGNNNzNWWjRfUjlPNUhKY3NWMkgzd1o0NnYwWlpKN0RwWWJwbl95VGlxYlV0QjZWd00?oc=5",
           "date": "Tue, 22 Dec 2026 15:52:21 GMT"
-        },
-        {
-          "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTzlXcEVCZzJrMkFMT1FsU1pXUUZ4ZEp2dlFuZDhwUnZKeHVYa2k4NGhzNXN1UVM5ai1DS3hkb0d2MmJZUTIzRWd1SzN0UkQ2TGFWcUVuUTJnZndMZWNJ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:28:00 GMT"
         },
         {
           "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
@@ -99,16 +99,16 @@
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
         },
         {
-          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
-          "date": "Tue, 22 Dec 2026 10:39:10 GMT"
+          "title": "مرصد حماية المستهلك يدعو إلى ضبط مسالك التوزيع وتقليص الوساطة في أسواق الجملة",
+          "src": "https://inews.ma/",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KSTh1c3p0ZUNQWEdNSVlpZWx6WS1nN0xDd1V0YW5wTmFqQ1VRc2szeHRXWkJaTzJvSWtXYVVFR0pub2c?oc=5",
+          "date": "Tue, 22 Dec 2026 12:07:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -153,7 +153,7 @@
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -175,10 +175,10 @@
           "date": "Tue, 22 Dec 2026 16:48:00 GMT"
         },
         {
-          "title": "بدء إنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية بتكلفة 300 مليون جنيه",
+          "title": "تعليم المنوفية تبحث حصر الطلاب الموهوبين والمتميزين في مختلف الأنشطة والتخصصات",
           "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxQc0VJdndhSjRLSmVHbk1oN2ptSUJEcGYxRVZjdW9zSjNBLVJzamNiTzNpd1c1VUpKSDNlY3cwU1FpRlhxa2p2dU5tT1hyZV81V2xIaWZjeTVfN0hLWDBUNGNTMS16cTd5MUotQWNLQnV3RDBWa1dKdUhZMlNob1ZSSDJVdUxnTFNxa1dhcVBkR3h3Y2VWN1kwdUxpbkM0Tld6elhyTklZbnJxMHgyQVVsOUxNTjdwWWJsemxSNkdFaDY0UkVFb0haN0t3SkNnLWNPa1A5M2pPdTVvX0dGcS05UGNPbnM3OTJzQmU5bXF0YUdaN2FFY2dJc1E2RTNlNzlEZ1lwM2lhbXJBOUIwZ1dVc2RhcmNHTUVWZVdRUExIY3ZJbW9lNTFFYlJMeE9ULXlkQ2V1c2gxU1lMc1Jzb0lOUWdMRDhHMURLT1JxY1VPcEIza1pDNGxla1ZmS1VzemxGWE9HUElqMGtCdU9Xc0xQaFdXWHdVeURadS1WX2FwdDZULTl6LXVFU2N3NmZGS092N1FVcXpNNFRGNS1lcnBHZ1FqcjRKb3RodHlNV1A5eG4tcUhLVFhvTVAxbDdrdUVKMFhWYmxpTFdGZTZxcmN1V01RbDI4dUQ4UlkzMDQ2N3lYSW1jZ2JKMnlxQjBFV05FMmlJY20wYWtZRWpIaFI0bFNib1dDM3YyQU51ejlCb1BfYlp4c3BFOEpSdElSM01YVGRIV1ktMTM0WWRGUHE5aFhVcEM3NzFPS0dEUUZhTnh1QkEwREoxRVFQWW5YRVRubFdVckpTWVVrMi13T21wMg?oc=5",
-          "date": "Tue, 22 Dec 2026 16:41:55 GMT"
+          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNWmUxeWxpaXFWV0J6aEkxNjZLWi1YNU9OWFo4NWZNVnU5X3g0aVRaVUhPeUoteFo5WGZTMXpJV3J6ZlBJVFcxZnlIVHVVT0pfNmFha0tzejZ5Z3NyZDV4YU1RZUktX1NuSWd3dVZSVG5ta3BicldGTHMxRWhocm9hbE96dlJtS2twZXBFSzZLdDJ0czZjVUFTbFRYNEt5X0NJWmNwRzlYVzI5V2NnY1F5eUZuOEwxSkZxOXdxX0kwQi02aWhtMU5xcjlkWU9nNWxmYndtSEgxM0dWYk5PRE41Y3FSVTFrdEdfbjg4LTNETW1ybHVuWDY5c012YmRRWG43UUs3bGFadUxhUVp3QzVqVU5lY3VHbXpwYURKU3Q0cWlmUUR2TG03WElmeGxwZGhrSld5T2R5NnJyUV9hWnVaLWxuNzdGTXVDLXpsZ04zY2YxaHpSbWJIUG92M1BlQkJuNWNJVl9ZMHE4TUg1Qk9zR1Y4M09OSUowaXY1YWlfYWduelJPQzlTYWhBZE9jZXBVZVJKbGk5VDJpTFhKQUV4bGF3eldYYXBkR0FaUlJoOEJaM0U0UHlpZVBMZkdtWG95dGItYUc1Ukc0cGRPbVZydXE0UzYyV2o4YjFmaVBjb1BIQkl5b1NPeTlmeXY0NjV2UXpUTktzb1Jxa19hUGVwaDN5Z0NCaWZXQnFWaFNpM2tsVlQ4czVnZnA0NDlXWEFnNXFQdXhhRjZ0Z3RHY09pdDhhd3pmRldUT1dhdlc5bXFfUmtmT2hHcHJEdlNfNElhOF9TLS10ZVNqc3IzclF6b19CSXplRThZQ21ZU1FCekJqRkFFNVg5NTNwYlliRTFmYUt6aFh3?oc=5",
+          "date": "Tue, 22 Dec 2026 16:41:54 GMT"
         },
         {
           "title": "جامعة المنوفية تكرّم المئات من أعضاء هيئة التدريس والعاملين والخريجين| صور",
@@ -196,7 +196,7 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "7:45 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -206,13 +206,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5625.0,
-          "bid": 5605.0
+          "ask": 5620.0,
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4821.0,
-          "bid": 4804.0
+          "ask": 4817.0,
+          "bid": 4800.0
         }
       ]
     },
