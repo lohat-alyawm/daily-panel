@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:07:11+02:00",
+  "generatedAt": "2026-12-22T03:56:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,15 +65,9 @@
     },
     "cpa": {
       "asOf": "2026-12-21",
-      "updated": "03:07",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
-        {
-          "title": "نظام حماية المستهلك يعتمد ضوابط ضمان المنتج والتعويض والاستبدال.. «عكاظ» تنشر التفاصيل",
-          "src": "عكاظ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZWF0WlhpSU8xZ1dSRzgwWWY5aF9QazBXX3YxNGI2WWhzNjV2WkpaTFd0bW95TmJBTmllS1JHNWNXbTVVZUpDYjhUTE02bjVVVFHSAVRBVV95cUxNZDZqREpMYmRzMUk0anZIcXlGQkNIckliTFRva3JtTkQ5eXI4QTNTdm5YaXhfdC1WOVN6YkhZMm9YNnk5ZjlOLXFnQy04aWhLbFM2cGQ?oc=5",
-          "date": "Mon, 21 Dec 2026 21:05:00 GMT"
-        },
         {
           "title": "تموين الأقصر يضبط عبوات عصير مجهولة المصدر وضبط 15 مخالفة بالاشتراك مع جهاز حماية المستهلك وهيئة سلامة الغذاء",
           "src": "بوابة دار الهلال",
@@ -103,12 +97,18 @@
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yR2UtekMyZ194TVlVb2RmVlNpRXVxOTVWd0NzRDBsQktjd01CWjVBbGRtc2ZTUGNoNjJ4a1piX184TTkxOG80LXNEVnJlR3hGbjRPTA?oc=5",
           "date": "Mon, 21 Dec 2026 12:13:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك بالشرقية: يضبط (٢ طن) مواد غذائية مجهولة المصدر داخل مخزن مواد غذائية ومصنع لمصنعات الدواجن",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52dTdZcDA2c1BMMEtyTk5Jc1lLUnNnc1hMTl9mb1JYeDFhTzk5NkpFQ2ZPc1VlN0luVWpDa1prdmJIanJ2VHZ0ZVhJR0tIaXBNMXd3ZQ?oc=5",
+          "date": "Mon, 21 Dec 2026 11:56:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-21",
-      "updated": "03:07",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
         {
@@ -119,10 +119,22 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
+          "date": "Mon, 21 Dec 2026 18:54:27 GMT"
+        },
+        {
           "title": "ضوابط مصرية لكبح زيادة مصروفات التعليم الخاص",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONEYzSjl3YXZSNnhpalFuaUlBVVNRTEUzOE1Ob000YjVnU3dfSi0tN2NlY2lBcTJlN2VzbzhzWVVjQ1VtaUlmcnNSb1FYaVJ1S0JDMVFveTN5VnVBLWlDWmN5U0JQemMyUV9zVjFyQlpuMEVMZHRhUzJKa1JEZUl0VS1oOGdKQk52WEE1dlpXakQ3eGRMV0FOOXZiaDYzVjhnRU1KckZ6b3JFNUJzeGVZZ3BRSGt6YmlzVllHTlhiSGRhektXLUNGRnZxU0JWY2dpT09jQW9jVUduTzZWN2ZDTjBDb1p5QUVPSnVoRjRCWG9pc0V6aE4wQkZpVUtfSlhUbVpicm1oMU9LaEtGbzRCdnZKOTBPVGhYRklCQ1Y0ZmI2UEVpbUxiZEtvVGhoY2VLQlY1ZGdWaDkzd2ZaWVJWdTJZNGZUM05nT2RnQVZqV3pYQVZwRTMyUDZFbnY0QUpKVC1SRHlXR3JZZnFLLUJCTlY3X0VsenFuR0M0dkNhaUdLMW5zVVoyRWtzcmRhanQ3dWJob2M1cDU1NjVoQld5eXd5bnZkU2tyQkViVElFNWY5TjlXcldiNGpUdmJhbmtfNnNWZE5jMUF4ZUZHVGw2ZU1idWJjU1Nfa0ZoLVJVY0tKUkpIWXBOUEV6M1pZdFNXdmZvV2xzUVlPVmhhUjFUbnRra1VXRXpBMmZsTnlBY1pfa2ZsLVhrdUNsMzBZdmM4SUl4T242X05ndjNTbE56SlVtelI5UQ?oc=5",
           "date": "Mon, 21 Dec 2026 18:18:37 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Mon, 21 Dec 2026 18:01:01 GMT"
         },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
@@ -135,25 +147,12 @@
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
           "date": "Mon, 21 Dec 2026 17:28:26 GMT"
-        },
-        {
-          "title": "التعليم العالي: هاكاثون «مدن مصر» يحوّل 169 فريقًا جامعيًا إلى 8 شركات ناشئة تحصل على منح تمويلية وتأهيلية بقيمة 685…",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVHdUZzVXcUZwWXBMaFFnM3pSYThKN1YzSEdXZlJWMjRNVkZ6T05zS2VuRU95YnBRLWpJempncmlmdFF0UEwwYUgxQkFVVWcy?oc=5",
-          "date": "Mon, 21 Dec 2026 15:04:29 GMT"
-        },
-        {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Mon, 21 Dec 2026 14:28:58 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "03:07",
+      "updated": "03:57",
       "source": "Google News",
       "items": [
         {
@@ -196,23 +195,13 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "2:45 ص",
+      "updated": "3:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
           "ask": 6531.0,
           "bid": 6508.0
-        },
-        {
-          "k": "عيار ٢١",
-          "ask": 5715.0,
-          "bid": 5695.0
-        },
-        {
-          "k": "عيار ١٨",
-          "ask": 4899.0,
-          "bid": 4882.0
         }
       ]
     },
