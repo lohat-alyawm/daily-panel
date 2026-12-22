@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:06:27+02:00",
+  "generatedAt": "2026-12-22T19:40:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "19:06",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
         {
@@ -73,12 +73,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOMTVMa09tT0FpazVBTWl3TVhqZ2lDanlQem5BSFc1RmZYRnVyUFRFZXQ1WUxldjZiYmZFMWlUTUVIMDRnOC1PTkxLWl91OEVLUXpfSU5lMFd3aVVlMmdHTWxMT1BkUG5vaGpFUFlLYy1fOE5IalJZM0Vqd1kydGpNZXFTV21KZUVYUUswbDQzVW5rbXVZbkF1bUxIRXVEU09ZRFV0MGl4VVAwdHJiVDFKc0hwOXFDNi13SUF5VzlxWW1vSnhaMmVvMm9pSThRU3R5ZFlBTGNWS2R2ejhRekxxRnlvekl5UFgyb3ZTeDJFZk9HcUo3bzRhYS1QQkdLQ0hjZnliSjVjUncwa1RtZ1FVdFNnVy1TM0czZWVXWnJtclpnRzg3NjA4NUlZT1JFcG5DZER4RG5wZExjaUVuSXhLSU13VkJFOGNNNzNWWjRfUjlPNUhKY3NWMkgzd1o0NnYwWlpKN0RwWWJwbl95VGlxYlV0QjZWd00?oc=5",
           "date": "Tue, 22 Dec 2026 15:52:21 GMT"
-        },
-        {
-          "title": "قرارات ردعية لمكافحة ظاهرة التهريب .. رفع درجات الرقابة على الشريط الحدودي",
-          "src": "EDDIWAN",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOMFI4UTRnMmJsQUVrZjd4V1hHR0VFSFViajc1eWxzUzdzWHNiY1R0Tmx2TFJPeXA3TmdJdllXdks5UWZtWU5Id0NDQjJvajY5bEF2VjR5NG1ybmJRS1dBb0Z5ZnFGZjFFREJNYnBWSmY2SWxULWt0UzdHaTRsWGpMUW9pWkowclkwbV9EV1d1NHNNcm4wem40RHRja1hCZkhTQ0dFVzVrSThieV9NTU5hOHF2ejhwRHozUTlmVThtVVdwN19yR2xVT2NPVGZwU2sxMXlOdnVuZWxBZG90Rkg0aHFRYURadjV6TjBiNEItUTFHQ3M2UWdqbUJBek9reXdfcVFxZFJZOHVTc0o4WHAzTnB0WHdFRFpYUHh3NmhrQUszcklxWm84X3lvek5Da3RUSnpvNE0xRE43UktyS2gtOGJ3RQ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:44:51 GMT"
         },
         {
           "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
@@ -103,14 +97,39 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
           "date": "Tue, 22 Dec 2026 14:17:23 GMT"
+        },
+        {
+          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
+          "date": "Tue, 22 Dec 2026 10:39:10 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "19:06",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
+          "date": "Tue, 22 Dec 2026 17:27:00 GMT"
+        },
+        {
+          "title": "قبل الاستبيانات والمقابلات والتجارب.. ضوابط جديدة لطلاب البكالوريا المصرية خلال تنفيذ المشروعات البحثية| خاص",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yM0FmSVBiaVAwVFNYM09LekZEeXhhbkstUXljN25naUVkUGFoY3lxb1g1d192VmxwZlZfNDFTc3pHREYwa3c?oc=5",
+          "date": "Tue, 22 Dec 2026 17:06:30 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "وزير التعليم العالي يفتتح منتدى هواوي مصر للتعليم العالي الذكي 2026.. ويؤكد تنفيذ مبادرة لتحويل 8 جامعات حكومية إلى ج…",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMiuApBVV95cUxPR2MxbWdXVlQ3TGNDNHNZTzNfUGdDT3ptNVJPb0tJQkJ2R0tkMXhtb3ZxXzlVV2EtbXRQUU1EdFZOSHdxVllsYklfbTJ5WjQxUEFZS3laellkcVNKTWRtVFR4a0p4b3hYNkI2STZSTi1BemFrSVpVb2xHVVVEOWE1a2dyZEZKMUdoTlZua21mdkR5WXREbi1rWDhxX1JNcGRkbnZUelRRaDMwZHdJMFM5WHN1bHA4U2tGUkJ4NFlUcWtvMUlQaGVjenlwSDhfaDNTRERKSEdsaU5lVDdIOF83T01RcTlCRE1VVzBfZFc2M1dXR0dlaWw1VDVQTEc5eDlLYmRvVWJXbTJfQlNEam9CdmMxWTVWNkI3SmtJd194cjF0TDNCSnNpenVfdk5ObXYxeFpHbHNWSFZDWEFDY2xyYUlKeG5aU1paRU9xaTlnSDFLdUg4NDIySGQtWDIxM2FGTjhMNnZudVJxajVBMC1IcTVZaElWZEY2NTQwTWJYbzAtak5nV21FallYN2dGWlNQaGFnOUU4TEhUdjBfbS16WkxTWUVuTGxMaXp5LUE2cVRGV0Q4d1FpZV9HVzE3YUdjUGRFdWtJX1dobHdvWEh5MENCQ21ETjVzaF9zdXl0R0sxUFRSYW5Kc3E5RmMwcFRrQzBJYmE5M2xmaEJlLXB4eHlURTVRcllEcjZzYndVT3lqNmVoZm1JRS1WZW10SmF3MjBlT05qM1JyZUw0ZkRhOVBSbnRKZGtfT1hVT3pOMzNBaG1UZWtwczJ6eTZtOTZQN2lYZ1RyQlM0Q0Y0QWNiQW9FbWZ4Y3h6UEVqRk9Kb05pNkZsalUtdkhFc0pjMWFRanJ2Z2pkbXc5V0QwNVlWNmVCSV9HaktUQkhvZjgzVEg3QVJ6NlppNVF2SnZXTU10T3NyR1k0cUNiVDJVdDg3c2d6WWhQQmtmd1R2OTl0NjYtdnNBUy04QVBXcDhIUkZnbXg2elYyakhLX1VSdXRrc3U4b1g5WnNpcXQ3QTNTUk9QaC13ekFGRHkxN19TUFg5aFAwWFNuQ192S0s0aklyMGRlMEJWZDludzdCWWQ5T2lvbmYxeFZHdjJ4blN6UjV4VmViNkxuMlJJZ0VISXYza0o4LWpBQ1NDb3hOVnBTdjZxdUhJRDhsUnVPbEJIVC15Z1ZXLXFYNndpTFVvUUxkeWgyNWZqcF9NUV9McW1rYlJRQkFoc1BCa3A0UUtESjFpN3QzYWJzZzFqZFFUODNxLVJSZEVHZENtZjBBYy1EcENCNnRremJILVVibXRtUGxZdEFLd0doZXhMcFhFRkctYlBOQmkyUXkzVDlzUEk5ZlIxR2JJVU5NcHFHcDI3ZFRjWDlMdmRPLTJSQzZFNFpTU2hYaFlJbXBDR25rRVBZQXVGRzRjOUpzX0NsVUlWSHdyOXdMU0o1MUVrY3dDdzcxdnJTT193X3VKX0VmZVo2ZUdMNUlHUm5lbnlBRkljRlNPQi1UeGtpNGdnWTIzdmUySGRBalVGX29SaHdHZUFHaG9rdUhOTGI2ejVJSDhJM2VFRGZ2cFl2cFp1T0RwdzNqNjdiWlpWZkg2eVpKRkQyTEJWUnJ3RVdWNUFaZVNURmVPcEFtVTU2Y1Y1YThVRG9GdmNuQXZ0OWhmMVkyMmlSUWJSQ2QxTmNwNTdvQlJQeDFTRzM4am9WLUxKRUl5UGRQTldtMjVaSnlhRUtfT0hpcTJrZy0zYjlZVmE5MVYtckRKalJzcXJNangzak9RVlBRUjdETHJNUFl6?oc=5",
+          "date": "Tue, 22 Dec 2026 16:41:35 GMT"
+        },
         {
           "title": "بعد 100 يوم.. نظام البكالوريا المصرية في أرقام",
           "src": "مبتدا",
@@ -119,43 +138,30 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "التعليم العالي تتيح الحوسبة عالية الأداء مجانًا لدعم أبحاث الذكاء الاصطناعي بالجامعات",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOYktlUDZlVmw4dEZ5cUFjZ1A3aTVnVnlGYlFrNnhFU0lFRTliZHpPeXNpVTVoOVF5ZS0yc0IzZU4wRGY4WWpiNDZjdzVkTlNucnVNb3QzZUhSc2VRX2gtQXJNUWZaVEVBcHowb21NZkZmNERjZm1HdUZVVmZrOUU4ak9QS2ZEZWFlel96a09UOWxMVWx5cWNyVl8zMzEzeGNxSlg2b0t5ZmZCZnhLYnp0SVN5UDgtSkdaMTBlWnBvR2xZdHZzN25fSnNGaTYwT1BtUzgtd0VyU1dRX2VRRTdLWkdXZm1GcWxLeUVxNVU2ajZ6V2Z1aWlZMlFyNkF4c0lDZW0xcm5NVndEdTM0ZktTcnB6ZDFzRXhVaTlXYmZQQ0wwUTZuS3dhWU5JbmlZRG94QUZRbksxVkRPRzJEaHk1VzBxNENnalBUY2d0UkdIaGtIenNfQlNmSC1pVUUzR3hkODBNaVZMaW4zUkU0YzlXWHpla0RwTkhqTUZQQzhINUJNTGtiZHZmVWQzQVo1dTBJdWZGN2VB?oc=5",
+          "date": "Tue, 22 Dec 2026 15:31:35 GMT"
+        },
+        {
           "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcjFGM1FFaG1lY1ZVQzNVV0R0dkJDbURvcldlRzVadldOLWtPSmo2RldpZFpxNC1HUl9kT0M5Um0yc0tYdzhkQUQ5YnZwS2dRUW1peUtGQVhVbEFvMGdDSTg0TWpKeE1ldV8wQkdzUVJRSkJnelJyYWI2OVVtd3U4TzNtMkNfaXh0X1I4NHhESHYtUDU0cGVGOVRFdmZtblNYWFJ3T2hTUkVDbEY2azYyWU9fWXBUOWFKcjAzOE5DVC04WDUxcnJDaGRuY2xJeXJnOU45Q3N5b21zMnBRZjliaTFfRWM4ajg2ZXZ3djVBRGtkVzV5M3FKTjdESDA1WjU1S3p6SkZ1cmNuOHQ3NWstazktY3R5d0UwREltSHl2S2lDSHo2QzA0TVFGZkt3a293NG56alByeEpZVU15NlJSOXlabnh3R3ZuN1VUX2JwWENfangyQ3ZNSHNKSUxfNFE?oc=5",
           "date": "Tue, 22 Dec 2026 15:21:50 GMT"
-        },
-        {
-          "title": "جامعة الدلتا التكنولوجية تشارك في قمة هواوي مصر للتعليم العالي الذكي",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbzZ3dE4yX21TeEY3enVjak1tNWxNbm9NbFM5dkdXM3V0NDB1bFk3amJOZUk2WFFHVTlFMnBkN1BZdkxQOXNKakVUWlh1bUpOM0ROOWgyVW55UzFhZWtRUFVjQVBCQ19oTFUySzlKcWc0RTV0MUlUTHlYclBINEk0ZlJsb3RJUTFTYXY0WDJjeGZmdnJPLXZXS0lBclJZMnJZZHpDZ1dqWTFHWXItZlVsNUF0Q0Zzb2RlcThCdC1PYmliLXFiOEVrTFhETnJWWjN0X3pPdkM3X0dBSWNCa1BJbFpMYzg3N2NxU1NNNDRFV1JKNmktSFZlUUZhc2YybFBOU1piQjc2TXJuWTdIUHF0SUJkMUk1U0piUkFEcEJkXzd4d0J0T3VMV1VhdGFwOGxQS0NoWTgtQm84d0JBdTN3ekNnNmxvX2tKNzVrdTh3T2EzaVM2WGJkc3Rrb3F4V3FoYXJlT3U3Vk9xVnZUdDhxT19XdUdvNDA?oc=5",
-          "date": "Tue, 22 Dec 2026 14:54:00 GMT"
-        },
-        {
-          "title": "https://www.facebook.com/share/p/1dWWf1rrvZ/",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15VDZtbTVxaDI5bW94dTk4ZXc0NHpZTnJuWDUxRTJhU052Sk1JYjRUM2V5UkZnRUFNUDhPZE4wdHhVdUZtVWh3WFlJVmdNNl8ybzJEQ0oxdEhLSVRxc0p6dzExeHdaUnJKaW9VT2pyRzZwMTA?oc=5",
-          "date": "Tue, 22 Dec 2026 14:35:45 GMT"
-        },
-        {
-          "title": "طلاب البكالوريا يعرضون نتائج المرحلة الأولى من المشروعات البحثية.. وانطلاق المرحلة الثانية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNSktPVTZMbC0wQ3B5NHlKU0s4RzJFT2gzRlk0bDRXNmxyRzFjQks3OGY2cGJUbHNNbmk0RWZUcU1RSkxYNmhxbEFqLWpXbW5jVlZwTkdxZ3hHU1BWT0Y1OFA0MFFiMDNMOGFZRzZMSlRKaEY0VENKcVVnQS13WVI4Vkl6TFVtRExxeXNVMVcxUkpHckRkM093STRjdWh4cVVveWtHYUoyTnAyNTVHRzJBYzRNZkxOeGloeXhsRUN3djVwZXEwVHNhU09mWEtua3d1b1BQdXZhVTNkNTBSTmxjaHgxMGNLUFRrWmhZVXNhcGpPRlFqVEZQN21lb3haVnZkX095d1ZZb2FtSXdRdDg5dEVYYVJvRWlpNzRGeTZtVWVnQm81SE1HVFJxRkd5SHdmOU5wdUEtdlZvSDMwb2Z1bTNBdGdsV0Z4Y2pjQzVIN2VyaGtuLS05cUotdkZreEhnZ0dDUk5WaE9CakNBRmFMMWFtX2tNOWdGVHdlQ0hTQlQ4aHlEY3RBTGNrMUh5Ukp4bVpQWEMwLU9PUGtDbkc4T1kxa3g2X01DOUtIYXQ2MXlrcmhYa2JOMHA5VUJwMkZTb3Q3ejFMaTlQaXNCdWJIYWlnRGhFT0JtMGgxRlJtSzBlOWI3Y3ZBOWFYYkJhdjdwOVhaTWpKeFVPUGU4anVCUENrQ29JQ0lyamtPUFZtYllWUXJKaEdOY1h0T1BTX3B0OEpWNF95WHI1ZTFyUmNJWS1TWml0UDd4a1g5YzJ4TlpWTnN5T2xRTkRHNkxldVVGd3BjajBNZTM0bHhjeHUzcVVjQWdQU1RtMmIySEdmU2hQVFRTRWFlX1RoZjJjWDBxb0FrS1M2LUJsNlBHZ0HSAYYGQVVfeXFMTkhKYnhYZUI4RWFoOGxQc095enRCOGlGajlZN1NoOS1pXzdOSkJ0OHY4RV91YjBwRWJSN3VEQ210ZENTUlZpZG1MQ2pCU3I5Z3I3NEgzRWZsQm9GQnZHZUFwVTZ2aGZqeWdvSk5JVmlwdE9PdWwtNmZfM3BKQ18wSS1Cd19GZGYwVEZmNDI3VVVHR1lxWU90SmRCMG1FY19VbU5HZVlVMmtMOUQ0QzlNelU2VUVBdXNDclNFTjcyRzU5SkNHdWNHSFJWcDBpZDE3dzM1czVFMUc3YnVPNzlRQmhqaExfejF4Nkxja2RSQmNPVXN5ZC1BRmlndnJBeU9QOFQ3Z3psYWViQ3Z4b3pSZmRUNGJERmJYcm9NYXZteDdDSng5U3dvRVNSbEhzdjhmMEJxVG9LNG9NZmVBeFZJQW1HbGU5M2toT3lzdHdrdjJEZTJ5OVM0ekNpLWJWMGMtNDNMNlRtTFBreHZLYlZ3TUJDYkFfZVd6aC15Y0ExcGRyQ19wdzl1TmtqTXhiXzFHb1pscGU5bXYwVHZQeGNnNVhBV0w4YUJtVGNicmx3cEQ5QldhODhNQjBOSmJuZnBhSHNuZHJnMkJzQzFJY1k4V2tBN1BJR2xMS2NmcGtndkRnMnViX29YNTFTQUdQZ2pzeVNwcE5qdDF5bDVsSVhIZ3RHSlFoeFJsbHhTUFdmYnZGQ2RoaEZKZm42bE5SQkE1alZReTVqLTlQT0NIV3pxU3RTbGZTV3dUUWdrdmd6ZlQ0V2Z2RGtIMHdfdkZZdFFxUnliRTFQWWhLRDVNenlRMU1ES0FTYVh0YndsY2c0ZERBVGVlWFg4S09WY3NlOXdDb0xHZ2lwNzl2UDdmYmhIS1VuWlp1UW0zZjVobnBxbVZtR25iNFZzMktVU2RhUEtRVzQ1c1RYTnItdlB3NnlkNXhESHIxXzJKbzRQRGNwUXB3NmU3ejkxTkNackhudG4yZE1nUDV1dDd1V0ZCRld3TnZMZ3plTVhHRUVMQTAwM2tJbGlvMmFB?oc=5",
-          "date": "Tue, 22 Dec 2026 13:33:58 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "«التعليم العالي»: نستهدف الارتقاء بـ8 جامعات حكومية إلى الفئة الأولى عالميًا",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPRE1SWFhiRURRNTRGSVkxSGVnYmxkOEFhTDZyTHJDWGpTYW5XdThtTXNrZWlTQkszZ3NwNGhnVzhkWXdITFVTMk40NmJMbXB1M0RJTlkzTVVpcUo4cTNPZW9UaGxiMlFTVC13V1lNVmpHN3BfLVJuNUQzRGRRbUdPbi1iaTFPTWszYkUta0gyR0J4WExucElTWTA5SlNUMFY4SDQxc3hmRkh1NXR0UERXZlBZRGZXNWxhelpleTlxWS0tQnA2SEktTTNMWGl1NlFYcUVlRGdXNXpOTHFhbkhQNllNRHNDN0tmbGdOMVd0NkEzRDMtSGdRclNXYzI2S2pjLTc1X3hpR1hZR1BiRFJocHhaNllOTnNBMVVnVXVoX0VrY3JIVkloZG5HWlBBY0pOTlhZQUlWSXFmd2xnNDQ0VkVidlVOMG1MaWhTUjdHN3c0QUNxS1luY0UxaDdxaXFmcHV0bjBHLVJha0dqTFBJcGotbVVaWkVPUUdHd0t4QUduOUpLVmduT0taQ2wtOWRmWDVrX1ZYRGZTSm45Nms1YXI3SEJONGloeUdJMU9qSEgySVBQNEtNbkNvTnNhSmRDRE9VcW9PS0FoTGRndEZwTzhtcTZMYnd4NVNKdXFvVjhpMnFwZjlueHpUSnMyTElsNy1OcXhuVVlHNHlkdm9QVTZjbEVCMFRoQTB4VWllbl9uc2Y3bkptc1lDX0Ffcl80Xy1mMGxqeWdLbjBiZk1TSmJ4WVVwTjVBdGxfMG1XMWRabjI2c3c?oc=5",
-          "date": "Tue, 22 Dec 2026 13:13:53 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "19:06",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "300 مليون جنيه لإنشاء مستشفى للصحة النفسية وعلاج الإدمان بالمنوفية",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SS1CN3lLNEFyWXdjVFpadENmdjVON0JCRTJQQlo5Y0hla0ZmUm9GSV9iREpOWjZjT0pJUGVWSmcxZTRVaTVhbWgwTVdfeVk5OHc?oc=5",
+          "date": "Tue, 22 Dec 2026 17:25:54 GMT"
+        },
         {
           "title": "تموين المنوفية تحرر 805 محاضر وتضبط سلعًا ومواد بترولية مجهولة المصدر خلال أسبوع",
           "src": "صدى البلد",
@@ -185,34 +191,28 @@
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQMk1KMjd3VndxekNWWHY0Y0RLdmJQdzVQUW8wMHJWdjU3YjdHNHg1cFhGT24tVlFKUkJjcG9XUFJGZHlRTElUX0kwX0NJQ2laOEo2dXEtZHVKMW1sZ1cyNjl0TkxJbDJ6dDZZdFBPR0VTUGZrbldpNkxVVWxsMVlvMVE2ejVhOFZnZzJNS0xMWU5XX1liRmFGZVNXNUNmOXo0eUFTZ0tidlRPVkg1N3FxVktxUjMyQWoxd0JZcFVZbmZORFhqN3FwOWc4UnZYajhxd1drYjNjR2FVak10eVdTSHRST25yRGNwc2U2anBWUE9TWjdhMzRZQmlURTQ4TkYzanRRWjdMQkprZ1lkLV9NNXJtNVVVZ2gwS1B6M3FyRlFLaG5WMlFMNlQteTYzOFRDQVczTWF2Wkk2NTNRcVBWTTlQRkdBa2o3VVd6WVhpZ0U3UQ?oc=5",
           "date": "Tue, 22 Dec 2026 15:44:53 GMT"
-        },
-        {
-          "title": "لهو الأطفال يشعل مشاجرة عنيفة بين أسرتين بالمنوفية.. وضبط المتورطين",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NZGZtck1ZYnNqOE1EZnlGTWRLaUpBbWI3T2VnU0FxZ3F2c2tIRWxZNXBHOGNpSHV0UWZBZVVRaDlQcDU0TXNtNnNMbTFmeDVOZ0ktQVBn?oc=5",
-          "date": "Tue, 22 Dec 2026 15:40:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "6:30 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6434.0,
-          "bid": 6411.0
+          "ask": 6429.0,
+          "bid": 6406.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5630.0,
-          "bid": 5610.0
+          "ask": 5625.0,
+          "bid": 5605.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4826.0,
-          "bid": 4809.0
+          "ask": 4821.0,
+          "bid": 4804.0
         }
       ]
     },
