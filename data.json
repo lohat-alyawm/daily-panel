@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:07:15+02:00",
+  "generatedAt": "2026-12-22T13:39:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "13:07",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "13:07",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "جهود الدولة في بناء الإنسان المصري وتطوير التعليم والبحث العلمي| إنفوجراف",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUG5QZlM2R3dSVGpCaWJnNFRBRDNKMTRmZW12TXpTYURHVzBWcjVTX2oyeW1jVE1velJjRDU2OV9IS3paSU14UmJhOWdNV2NKck5hU2V3?oc=5",
+          "date": "Tue, 22 Dec 2026 11:08:00 GMT"
+        },
         {
           "title": "جامعة الجلالة تحصد المركز الأول بين الجامعات الأهلية في مصر",
           "src": "الهيئة الوطنية للإعلام",
@@ -142,20 +148,26 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
           "date": "Mon, 21 Dec 2026 18:54:27 GMT"
-        },
-        {
-          "title": "التعليم العالي: إضافة 3 أفرع جديدة للجامعات الأجنبية في مصر خلال 2026.. وطرح 31 برنامجًا دراسيًا حديثًا",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMzBZdklieEw2LVJ3c0hUYWlnTEJ4VkN3bUNCZFFDREktRjRmb0d3YnFBN0trZDd1NjFNWGJqSjdPUXlGZklialNsdFhhRUI1Y0pSRHh3cU52U2hpTzgxZF92WmExakNwWS1aUG83WkJUWklveUFIbWpFX2dSc2J1UXdCUTVPNldsR2dxa3E3MThFY1Faa2o0RTI1R1ZObTFFMW1VUXk0d1B1WVd5UG55dzdKcW9DZ09pdVFOMnVRbjB5S1gtejB0UXF4VFlVN04zLXVNYTUwc3dYcFFnV2hJTlg5dTE1bTN2b292dXJ3M05MR1dTRzNld0VSQmZvdU01UXBRaTZmZU1uOTRfc1Q0cW9pOFlLRk1zN21wTDdqVURMWEJhWjJwMFNGUjd0d29GSEJBaUdmVWJFU0s3dkpQMXpWOWZLQ2toTm1CbUt2bWI1aEdD?oc=5",
-          "date": "Mon, 21 Dec 2026 17:28:26 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "13:07",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يحيل مسئولين بالوحدات الزراعية في 3 مراكز للنيابة بسبب التعدي على الأراضي",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1YzdkhPcjl2MGtOUTFpQXU2MC1xbzczZUdrd1hKa0pWN2hfSGM3UU1XX0xVeWpWLTBBdjg4WWpIeXE2bkhJdWNuS1BDSzBRTkotMTg2bVRjTlJJMk5yQjJ0SEczN3F2ZXpxdkxfMmZnQU42SjRRejUxQ0RyTlRNQ0tYTllYd0gtN1dSaHpURnppVVQ0X1ItZEszTDhOWlZJbFZxRmVfNA?oc=5",
+          "date": "Tue, 22 Dec 2026 11:29:35 GMT"
+        },
+        {
+          "title": "بسبب تعديات الأراضي.. محافظ المنوفية يحيل عاملين بالوحدات الزراعية إلى النيابة العامة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2hSckp1bzMtM3I0UGFJUlkwcWo2RTRfbGhqcFBIbThiR1dfOEJhLUxCdDJkR0pzeFVyd0liRmZzRFBqeVhYVmZyTXFvb0xpeUZEUTFn?oc=5",
+          "date": "Tue, 22 Dec 2026 11:11:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يحيل عددا من المسؤولين بالوحدات الزراعية للنيابة العامة",
           "src": "الوطن",
@@ -169,9 +181,9 @@
           "date": "Tue, 22 Dec 2026 10:55:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يحيل مسؤولي وحدات زراعية في 3 مراكز للنيابة العامة",
+          "title": "محافظ المنوفية يحيل مسؤولين بالزراعة للنيابة لشبهة التستر على تبوير الأراضي | مصراوي",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPS2I4QVhMYmJnV3VTQ1Z0NXBMZzR6STBxZWt5cWNFd2c2b3JFcm5zR0xiNWdnaVJFUzlGV0xhVWNqNDV3TWZqdG11MFVpb0dpbHcySWVTOFRkSWk5eFRCaE5CTWFoWE5WWDc4eUZydVdaY1RmTURZWEpwQUVZbF9jSDVESzhGT1ZGeWNaX2I1TzJqU1luOEQyaDlWSXppRFVVZzdQQVFVNHNLbklwNE9tWnZJZ0xlQmJBckx1Q2VteEZZM3VjRndVV2w5U1p3eTBGdjduX1JtNlBTLS01cENWbGtvTE9NU2tKSHoySjFtUlFtWGFSU2N3eTNtakUtOWwwdjVfbVFfdGdNUnZRaXNISXpkdHFTd1BlQjY3eFk4TjJlaE1kblBLVExfOWN6UmF0OVU3aGZNVmpmdXhWN0VzMUJmblJVTlVHRXBuV21zVGFpOEJfWnZyQVFHOUQ5dG1xNUVDaVNyVXdqMzM4Qk10T0MzU1lDcnRudVNoeWpsZUF1bVBGbWhYTW5GNzB3NTVLWlphOVUzLXZoUWpTWkFvem94VEgzY013cnQwU1p4a2pfcE05aVRqY3IwQWFfRG1TejBuaGxRYzZHdF91cUhIYV9kaGQwVlFqR2t5Mlh0RjctOVE4dzJiaUZsRk52Q2l6b0tQNDZlTUY3M3lBRFVZaHRCdS1zeXhlb2FlRDdwQUFpbVhLNnl0THlmX3diMHIyLU9JLU85c3FTT0phZEtwM3dXdWUyaUnSAbwEQVVfeXFMT0wzN2ZaT3YtcTJKNUYxS2E4MXdGUU1sNnpwRFY0UDRYVFB4OV95azhWeXd5OU9kdkN6a2JkeFY1bUctVzYwN2loZURvblpGOEt4X2g1OFZwYTQ4VXIwUWlpRlFWTElyM29OQ21mbnA3aGlkMHd4SWk5YVJZTF80VG9WLWIxYUtIUFJOQmsxekxDYTRGVmhJbjFQOUJvLXVLU0FCdUdfQjAxcXNhQlgtc3N2dFRmRXBBdkdtcE5nSXpJeGRFZE9ja2I1T1ZrYnBGd19lVFVYbnBUOS1pYW9BZTlhSXVpd3RGYk53aG01cEMzZ3B1bV84R0hZMlEwNDJweXJLZmM4R0xSSXVTRkhNMjZ4Smk2SEdrYkRwUGFSWU1UZkVKRndsRjJfdmlKZGI2UERxckM0dE82Sk91T0pPYzNXYVl6WHNGS3JaTWNXLXBCajQzNnVYRk5OLUs3SjdKYTI0dzZqQVZfYTZqX1JHLXpMQnVOang5ejVzNlNmWmVVLVd1ektYRVFwMjRNWnlhMzZBSUl6TlJGeTFuLXJOV0NMZmdwNENGYjdqMFdRa1YtbDVmYWRaYUUzdXo4ajg1N0lsSFRqc1hDQVpPVUlVN0tMQ0YzTXRnZkt3d2tBYXpxaDFCOVA2UEoxaHRsM0I5RWt1NVBwcC1Ra01Kb0NKUVdvMnlsT09FSE1YQm1JMTROME1Xb0VuVnk0S0h5ZjN5UUZQM01mcjJQb0RabGdjaG0wYXpHN0RGaFR5blU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPS2I4QVhMYmJnV3VTQ1Z0NXBMZzR6STBxZWt5cWNFd2c2b3JFcm5zR0xiNWdnaVJFUzlGV0xhVWNqNDV3TWZqdG11MFVpb0dpbHcySWVTOFRkSWk5eFRCaE5CTWFoWE5WWDc4eUZydVdaY1RmTURZWEpwQUVZbF9jSDVESzhGT1ZGeWNaX2I1TzJqU1luOEQyaDlWSXppRFVVZzdQQVFVNHNLbklwNE9tWnZJZ0xlQmJBckx1Q2VteEZZM3VjRndVV2w5U1p3eTBGdjduX1JtNlBTLS01cENWbGtvTE9NU2tKSHoySjFtUlFtWGFSU2N3eTNtakUtOWwwdjVfbVFfdGdNUnZRaXNISXpkdHFTd1BlQjY3eFk4TjJlaE1kblBLVExfOWN6UmF0OVU3aGZNVmpmdXhWN0VzMUJmblJVTlVHRXBuV21zVGFpOEJfWnZyQVFHOUQ5dG1xNUVDaVNyVXdqMzM4Qk10T0MzU1lDcnRudVNoeWpsZUF1bVBGbWhYTW5GNzB3NTVLWlphOVUzLXZoUWpTWkFvem94VEgzY013cnQwU1p4a2pfcE05aVRqY3IwQWFfRG1TejBuaGxRYzZHdF91cUhIYV9kaGQwVlFqR2t5Mlh0RjctOVE4dzJiaUZsRk52Q2l6b0tQNDZlTUY3M3lBRFVZaHRCdS1zeXhlb2FlRDdwQUFpbVhLNnl0THlmX3diMHIyLU9JLU85c3FTT0phZEtwM3dXdWUyaUk?oc=5",
           "date": "Tue, 22 Dec 2026 10:49:02 GMT"
         },
         {
@@ -179,40 +191,28 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNVlpEZXpOMXRldXA1S00wZEJGVE5zeUhDeEdsSUdpdWFGYjE5X2xKUGVYRlZkQVM0ZmNabDdtcWJwWWxUVU82ZTkwWVQ5UlV2Q3VJY3ZHcE1SdWJUNkpwcHlzVS1jZS1TNV9NcU5TRlFwdEdOUmpZRTFDZGtWeFN6Q2laM202TlVxREZiSEd5Ulk5VGhXdUxyQVBYeGE3MGJaMXJsTDZzR1p0eVB2QU9ZYldvSDlTOHlPdndSRTNrTllaRk1MaGliSUZfd21tRTNRQ2pRMjd3WWlpMEp4RjlQMllWejVtcFo0VGxaSGxCUmUyTWQyY0ZFYmlOeUpmZWZNOUEzemFNYVdKaFZtd201RGN4azJWYm9fQjRZSXdRUkpEd3NFdzV3amZGYmloNUJ2STR3UHJwTXlQWnNQM0VsM3lwR3ZaNHNmZFpPSGZhOFVhSldDYk1ya3BFSWF6ZVNDbHUzaUxTMzYxNVJwbWZHd0RDWV80ZEE4MGtUbTdjb1hJUW5udEttT285cVNSdmV0b2d1Rnl1ZDF6VW01NWYzMGdIR3ZyNVl6OXJKZGd2R1lxaGVmM1gwa3ZSYjFpa1VJSWRsQzY0RWlCRl9RLTRlVDVQcDVTbzloM0tpRnNTS2xmV3hVbG1pYnRwaVZzR00xeXBfem00cXZKb25PeEdqWmxxOTh0TFNubUxkOHVMaUZkMDMxQl9JONIBkwRBVV95cUxQR3M3MXlYbkdMVndJTUw0VzFGam5TT3liNkhKOG5odEFHQkU1VnpFNUh3WHc5TlVKWS1EUkl2cmZhS1lGUzFZV3FDU2NQYlpicFdneVBuUVJIRnAwTTd4QmV2MC13LVZpcGFjOHNheUJXeUtSNHNROU5KNTVGZy1KazAzb2VnZVZHdGFvYS1GdnJ3QmZ0WmZxNkQyTTdlQWN2Wi1VTlhmc2hGS2JQTkduYTV5RDRIUENQc0h2N0ZuUlh6SlF4Z1RXbU5VYl90eXVYWVhlRjZYMHRMWF81U3lZY28zSWtQNV9YM0c4N3VCZWNpRE5Mb3V4cU10aXo4Vm85R0dOd19ZTEQxLXNGVHpzUFk4VlQtS3VBbWhNZHI0S1dHS1ZIU0JhVTkwVkJwVlVRem8zaHZuNk5xdnNYNnpfNlA3U3lscjZ3WXpvb0IwMWFDSHc4QzVKdnNBeGhqQjkySjRYMU5BRjhsbmxPV0lzS2VPTzdrQ0drQmpITmxWMmsyVkhnamxfc0kyYWRmS0JYQjdLWXlPRUJtSEFpaVVmRjloV1NUWF8xLWV5bWVZMXdRYlhkUUZvb2g0TlBYWUEyUXVvLXJEZWVMcmk1TDVLOWJmWF9uVlozWDdHMXdya1pVTHdKa3pSMjFLbEl0Nm9XRi1VTDlpRS1wdVh2RmZDUTNsZlpJRzRESVpiNkhKWC1TMTQ?oc=5",
           "date": "Tue, 22 Dec 2026 10:37:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مسؤولين بالوحدات الزراعية للنيابة العامة لتقاعسهم عن مواجهة التعديات",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MeGkySGtmQnh6VEdBVC1EallIb2JCZjVhN0x2Tzl5Z0hIc2V3dXZNZUlxbEpRRDBTX2V6ODJhVnMyampGZXc?oc=5",
-          "date": "Tue, 22 Dec 2026 10:35:41 GMT"
-        },
-        {
-          "title": "تفاصيل وفاة ممرضة بمستشفى بركة السبع في المنوفية بعد معاناة مع السرطان",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNV3BETS13QkVScjVoR0RJNG11V2dyYUR0bGh1N1o3N2hKejRVdEQ2LVZPVTBRMkhXT3NodnhEOGFYQUMxU3R1QUtjdHc2a0pFaUtBOXBlcVlFVG1jcVlVLWlPTlFzRE43dVdaWTFFd1lfUzJIOU9FZGdjallpWTlVLS1tWDNVWUJjbUJrMTBaSG9ZaHBjbXhlT2Y3T1puNWlMd3hja1hrQ211TTN0WGJra2hMTEhNLUc4U1hqRmdrc3lhQTNEMHVUbmxrNmxQNW94X3Bic3pLdXlUbmI0MXhPbVNfc09paEtFemdqd0huenhZYTB2aEZ1Njd5dThWMjVDaFIwZ3FzNEd2VUNLNm51VjgwVEdfcjEwY1k5d3EyZHNYb2l5bDRQRUl2RzZuTk1oLXdSdDg4blZfMWxKbm9LRWpqdW5kcU91ZlFaNkxxS05ab0NmdWE4b2VxcWU1aUpGSU9FSkozTktNcXhaRmlHS2xacVMxa1dKczJfNkRfanFoR1FlZENkTGFsM2c0VmpDT3VTUFVkQmp0eU5YVjVvSXBmV0xXanNBUjMwVUIyQTNwY0N1U3QxSWx5MTRicXIzSWl6T2xMdXlXSERsZEE5aExFWHZHWU1JNzFtbmlFXy1iendURnZIRy1yUVR6VnQ2MUQxTjBNRmZ1QnZ1Z1FxTHV1WWxYa2RDcUhtOG1mbndaMmo5ODJMcXdXTGlJMWhYVmszc2hxQl96SXpndVRjNDR5NWxEc3ItREUwMEZIaElqR3JDaGRmNFc0Z25oUnBwYkxEYzRNR042WHZpM29n0gHkBEFVX3lxTFBtby1pLXh0QTJxVG1Ib3VOR0ZhODRaZTRZVE9EN1ZjTGg3Q1M4c1VtTWVPSmJ3ZVZnRVB2WEwxSFBpSXplU0tETWw2QkRPTFhPbzN5TXllVTlqcURiSFQxblh6REhURVdpSmFSaXJScFI5UnBjY3VGZmxiS1FJbW9ETy1RTUg2c19qUHNPbVdUYUdIN29fVnlER0c4SlI1UTRiVi1NMDdhOHlwUFhfR08tRldERnZSZkNQZU5lT2NMbHhIZGlfNlBVNTNubTRyZVFaeFMxTlN5SFRfaWxhWEk5Rk9oT1NWR2swdHpDeHloMGlvbWpRR01SdHhTQ1hVbWxqMUZLQTZKU1FTQ3RrUnZnMHN0RWlaUUZHd1FYeDd6QWZVanFnVm5TMmZZTEFqU1gxTWxEY0RHSjBKTXkydFdITG40ZjRZZlpNcGs5TndrMmxOSnhUdmF0Y1JVd2p4NU50cHkwUmM5TVNUb2lQTkpCejRkQV92d1Q1SF8ycjN0VDFjSndUM0VMSm16aWFSOVEyNlJDblAtRUk4UE12bndKUnpNcVM1NlkzQVhWUTdsQ2Q5SnI0RDNSdnJKZnRWZ1FiendjZmRsVFpVRl9ndDNBTThsTnpsc2tjV3BXdGstQmJYb2JOZzNCS1g2d1pmNkQwSlFUajRoS0ZtNUd4VkJWemg1cFJ4YnB2RlA2QThHQUotektuZ1BXc3NDSWd4aWJkU3BSeklCb3I1amJQS2VwbVpyWmhBbGJvQWJQNUpkS3NxeTR2TzBzczhFSVlKX1d4NmtmMlQzWGVPemtNMEhhcmRHSw?oc=5",
-          "date": "Tue, 22 Dec 2026 10:06:39 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "12:30 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6474.0,
-          "bid": 6440.0
+          "ask": 6469.0,
+          "bid": 6446.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5665.0,
-          "bid": 5645.0
+          "ask": 5660.0,
+          "bid": 5640.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4856.0,
-          "bid": 4830.0
+          "ask": 4851.0,
+          "bid": 4834.0
         }
       ]
     },
