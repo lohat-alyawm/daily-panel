@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:04:20+02:00",
+  "generatedAt": "2026-12-22T18:45:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-22",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-22",
-      "updated": "18:00",
+      "updated": "18:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي"
+          "value": "18° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "18:04",
+      "updated": "18:45",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,16 @@
     },
     "education": {
       "asOf": "2026-12-22",
-      "updated": "18:04",
+      "updated": "18:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد 100 يوم.. نظام البكالوريا المصرية في أرقام",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQU2pKSGF1R3FRc2FGLXFZVXFYQ3ZBMUk2OXdIQTJqSk9Gd1NGenpQTVVaLTUxTUhxQ0tiVG52Zk44b19aVDRSZWxCMjhTcFNpYV91UldxcTZhSzF4SGpmdmtzeFpuS0lMb0RFV3Ayd3pZMTN5WFJ2WGxVdEZXYW5yQk9UbURZZnA2dXloVTU4bVJkRkhHZ3Q3LXlDaXl6WTZCd3Q2bzdRUkJSa0ZFS3M2UVZDTUt5cFBGdk5MZjF4WFI5YjdQY0gwdk5yTTJQZVFldEdhOWUzNDNFX2Z3NGt2LTAxVnJMMWpmTE04T3dRZ1c2aXdtQk5FcVdxYzNQN3BxN0g1MjBab2FHMHFlX0g4NmZuMS1PQkhKMHRsRUZPOGdsLUdOYlVVdTlZZEpwaXgzaGhrbHR5VVgxNS04RFJiQmpMQm5HU3cwNVBzZjBSai1NZ1RNbXNNV2dqMlRIRDlLbGJNZW1xR3JuRVlt?oc=5",
+          "date": "Tue, 22 Dec 2026 16:20:59 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم العالي تحدد 6 محاور لتطوير البنية التكنولوجية بالجامعات المصرية",
           "src": "جريدة المال",
@@ -141,19 +148,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPRE1SWFhiRURRNTRGSVkxSGVnYmxkOEFhTDZyTHJDWGpTYW5XdThtTXNrZWlTQkszZ3NwNGhnVzhkWXdITFVTMk40NmJMbXB1M0RJTlkzTVVpcUo4cTNPZW9UaGxiMlFTVC13V1lNVmpHN3BfLVJuNUQzRGRRbUdPbi1iaTFPTWszYkUta0gyR0J4WExucElTWTA5SlNUMFY4SDQxc3hmRkh1NXR0UERXZlBZRGZXNWxhelpleTlxWS0tQnA2SEktTTNMWGl1NlFYcUVlRGdXNXpOTHFhbkhQNllNRHNDN0tmbGdOMVd0NkEzRDMtSGdRclNXYzI2S2pjLTc1X3hpR1hZR1BiRFJocHhaNllOTnNBMVVnVXVoX0VrY3JIVkloZG5HWlBBY0pOTlhZQUlWSXFmd2xnNDQ0VkVidlVOMG1MaWhTUjdHN3c0QUNxS1luY0UxaDdxaXFmcHV0bjBHLVJha0dqTFBJcGotbVVaWkVPUUdHd0t4QUduOUpLVmduT0taQ2wtOWRmWDVrX1ZYRGZTSm45Nms1YXI3SEJONGloeUdJMU9qSEgySVBQNEtNbkNvTnNhSmRDRE9VcW9PS0FoTGRndEZwTzhtcTZMYnd4NVNKdXFvVjhpMnFwZjlueHpUSnMyTElsNy1OcXhuVVlHNHlkdm9QVTZjbEVCMFRoQTB4VWllbl9uc2Y3bkptc1lDX0Ffcl80Xy1mMGxqeWdLbjBiZk1TSmJ4WVVwTjVBdGxfMG1XMWRabjI2c3c?oc=5",
           "date": "Tue, 22 Dec 2026 13:13:53 GMT"
-        },
-        {
-          "title": "التعليم توحد أدوات تنفيذ المشروعات البحثية لطلاب البكالوريا عبر 6 جلسات",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQdE5MUzRFaHA1WmJwWFNUSzhPY1ZnVjVzQzVRTThhbDd2XzBBZGdzZDExcWRMdFB3OGFyYlB4ZXJ3dHE5bmx1M21pdnFlM2dVWjdjTjVISnNqVDhVYjZMX0RJMHBPYkJQRTFYaU9MbU94T3ZxMWtTY1EtcVU3RDM0OEJ4a1U4WDJDVmtPRmFyS2diMVNzTlhwVjFmSS1pMVlhdS1UMVFzRXVCNFVuRUlaZnd0b0xmNmFaVUJSbUlWbHhRTGxDNzVnVVpyV0hmNEVKS3JLeFhtcjJXaFVmTVNrM0thZjYwb2NCUHRwUW9HMkVsSm9CZGtVenBsa1ZlUHlxSEFvZnE4NklyNk04dENOTDFFS3R5aWxZcmFaaFExOC1SQVhVWkNaRFpyd2o5Z290aHFGUE1HTDI1a2NUdEF1Wll5RENCQUtsc3hfRWw4X09xZUJ2aHZvb3AtR3JzMzdaYVExM1RiZEF4bndFSnpvaFlfclZfYTYzbnNwbk54d2pTN0hhVGhGYnYzQnJxOXdBSXFWNVdvYlRSU1doQkE?oc=5",
-          "date": "Tue, 22 Dec 2026 12:24:39 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-22",
-      "updated": "18:04",
+      "updated": "18:45",
       "source": "Google News",
       "items": [
         {
@@ -196,22 +196,22 @@
     },
     "gold": {
       "asOf": "2026-12-22",
-      "updated": "6:00 م",
+      "updated": "6:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6440.0,
-          "bid": 6417.0
+          "ask": 6434.0,
+          "bid": 6411.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5645.0,
-          "bid": 5615.0
+          "ask": 5630.0,
+          "bid": 5610.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4839.0,
+          "ask": 4830.0,
           "bid": 4813.0
         }
       ]
