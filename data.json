@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:47:51+02:00",
+  "generatedAt": "2026-12-23T17:04:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "16:47",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -81,16 +81,16 @@
           "date": "Wed, 23 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
+          "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
-          "date": "Tue, 22 Dec 2026 22:39:10 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
+          "date": "Tue, 22 Dec 2026 21:36:32 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "16:47",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -134,7 +134,7 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "16:47",
+      "updated": "17:04",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "4:15 م",
+      "updated": "4:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -187,13 +187,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5605.0,
-          "bid": 5585.0
+          "ask": 5600.0,
+          "bid": 5580.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4804.0,
-          "bid": 4787.0
+          "ask": 4800.0,
+          "bid": 4783.0
         }
       ]
     },
