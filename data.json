@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:02:09+02:00",
+  "generatedAt": "2026-12-23T07:45:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · غايم"
+          "value": "9° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,9 +47,15 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "07:02",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "البحرين.. غرامات تصل إلى 20 ألف دينار لمخالفي قانون حماية المستهلك وضوابط التخفيضات التجارية",
+          "src": "صحيفة اخبارنا",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03eVpPMDRpYmtycVYzelZFdkp1Q096THE2Q2ZUT05yS2pwRlI1U2pTeThMeGxHeGUzUDZjWEhmQmNYOThvRF9JRG1veDJlNzRHVHZxQWg0Mm80SEJBbXRIZktrU0R4eVZaRkdN?oc=5",
+          "date": "Wed, 23 Dec 2026 05:12:29 GMT"
+        },
         {
           "title": "حماية المستهلك لـ\"الثورة السورية\": حملة توعوية قبل تشديد الرقابة على التعامل بغير الليرة",
           "src": "صحيفة الثورة السورية",
@@ -79,20 +85,20 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQTnBKcXA2TnNodlFCQWVaa2ExQ1EyOXV1TlZma0Zlb0hQX2w3SFhLcWYwWl9YVjNreDFMVjFzTWZRTzBYZ3p6ME0xREFLY1VaWk9BRkFCc1V5Vjl5bFhHU3hlMlE1ZUt6MnRDRzN3QU9vbFJQb3RvcTJ2cWs3bVczcms5SW5NWlBkNExrQUdiWThramF4REo3VXZiRFZaVldBcS1PNTc4enZHLUs2M3g4b2NMVEZLYjZ0NkJ3elFQOFcwOWRQdWpUeEgyZ1pRbGxfS3dLWkI4b19NajVxZEIwTzd6N1FoYUhVUjNKRVh5MWlwNlJ4Sm5vLW1EZjlabkJCMFNFWkZtQURWbDB2bkJtenV2YTJlMS00SDNxdkFxQ01jNFhhblVpamg0SUJ3R2NuR25vbERyXzdYazVOV3daNDJoYlRaRXQ1dFUtZEdyUXlOTVJLNzNUWkF6WWdyTWR6cUloNHNsRHE2ajV1aHVYRjhpX05Cd0JSQXltbDRDNUQ3SWtVZ2NUd2FBSGJWbEgzd3RvLWoxWGhtbERfdW1oNnQxU3dWSmdDVEFiVDQ1VlZTOHBwQWVxZU1tdG10Y05QNzItVUFwUkRFWFZES1QyVk1WU3RHVmM4dmVFeWJjaW00bXVwZDB3ZU9FcXBrLS1RSnp2SUtJeUR6M1pjdFM2cFJpSW1ZeEx2NUlrcy1YdERqVjFuSFFMdWd5R1NWeU3SAZoEQVVfeXFMT1hEUUpVZ0dXdEt1QXhtOUIzNmVqSkVGY3RlSmxUY2c1ODJYN2R2TlhBM1JuRHdiUGl2NlpncDlIem1Od3pUaWpPT3o1RmlhYUFkX3Z6RHdOTmNoNk43ejhqWXhEZXBHSFRHM3RyZGEyODhHX3BYa2RPUC14SjJfemM2WkVuSFpZbGVMT3hBM3Y2Q1RKSXFfUjRDajNCcFM2WldxOW9UYlhscm1odzNOWlh5SHNWUFpsLUtDelpKZ3A5QTM4VXdvRUtXQ2NLbXpYaEdnR0drSGNPaE5HSmN5cjZQOEVhSGVzODA1dlNvUlZnNTRjOGRFZWNhcEc1Y3NRS2JkVnp5em9PdGh1RlpHeUpYczl1RXlqeGpENUZpaURVb0tFcWwtdFl6S19oczVwWnRYaDQyZTRVemlodTNzWUppWHM1X1Y5c2Jxb3J6cUUtYzE5VHljdzZzQUQyRW5lQTdwdUliTzJScVVqWU05eXV4WWFpdUxxUzNqWFdKN2pQYkFiT1MxWkxTME5jal9wOGZMbTU2RkNOaTdiUEUxZGEtLTFsRkVybFpBRkJfbDRMQVM5SnNCMm14UFdyTk9DRkdieVVRVHVwWF9kQUhVQ1lIRjVJV0RjandlWGJBQjl0ajd5YlZIbmFpX3NpQUplSzYyazFkakZDd1JSNmgzMWNJRk1mSFVzcjhrdXo4TGE4NDJJSjlzV1FLUQ?oc=5",
           "date": "Tue, 22 Dec 2026 17:43:00 GMT"
-        },
-        {
-          "title": "«تجارية الجيزة» تستضيف وزير التموين ورئيس حماية المستهلك",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOMTVMa09tT0FpazVBTWl3TVhqZ2lDanlQem5BSFc1RmZYRnVyUFRFZXQ1WUxldjZiYmZFMWlUTUVIMDRnOC1PTkxLWl91OEVLUXpfSU5lMFd3aVVlMmdHTWxMT1BkUG5vaGpFUFlLYy1fOE5IalJZM0Vqd1kydGpNZXFTV21KZUVYUUswbDQzVW5rbXVZbkF1bUxIRXVEU09ZRFV0MGl4VVAwdHJiVDFKc0hwOXFDNi13SUF5VzlxWW1vSnhaMmVvMm9pSThRU3R5ZFlBTGNWS2R2ejhRekxxRnlvekl5UFgyb3ZTeDJFZk9HcUo3bzRhYS1QQkdLQ0hjZnliSjVjUncwa1RtZ1FVdFNnVy1TM0czZWVXWnJtclpnRzg3NjA4NUlZT1JFcG5DZER4RG5wZExjaUVuSXhLSU13VkJFOGNNNzNWWjRfUjlPNUhKY3NWMkgzd1o0NnYwWlpKN0RwWWJwbl95VGlxYlV0QjZWd00?oc=5",
-          "date": "Tue, 22 Dec 2026 15:52:21 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "07:02",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSUtkVnBUemNJbTVkcllUd1JSX0V0WjNPZTJGSW9rbVJzN1psdlQ1WElvelp5S2Q5eWVuUTc5X1RoN29rYVE?oc=5",
+          "date": "Wed, 23 Dec 2026 05:11:38 GMT"
+        },
         {
           "title": "بعد وصول المشروعات البحثية إلى 15%.. “محققو المصادر” أبرز تكليفات طلاب البكالوريا المصرية في الجلسة الثانية",
           "src": "القاهرة 24",
@@ -123,18 +129,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
           "date": "Tue, 22 Dec 2026 19:25:09 GMT"
-        },
-        {
-          "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
-          "date": "Tue, 22 Dec 2026 17:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "07:02",
+      "updated": "07:45",
       "source": "Google News",
       "items": [
         {
