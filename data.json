@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:04:26+02:00",
+  "generatedAt": "2026-12-23T02:51:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "02:00",
+      "updated": "02:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · صافي تقريبًا"
+          "value": "9° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
         {
@@ -57,10 +57,10 @@
           "date": "Tue, 22 Dec 2026 21:36:32 GMT"
         },
         {
-          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
-          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
+          "title": "وزير التموين يبحث مع الغرفة التجارية بالجيزة استقرار الأسعار حتى نهاية رمضان",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQTnBKcXA2TnNodlFCQWVaa2ExQ1EyOXV1TlZma0Zlb0hQX2w3SFhLcWYwWl9YVjNreDFMVjFzTWZRTzBYZ3p6ME0xREFLY1VaWk9BRkFCc1V5Vjl5bFhHU3hlMlE1ZUt6MnRDRzN3QU9vbFJQb3RvcTJ2cWs3bVczcms5SW5NWlBkNExrQUdiWThramF4REo3VXZiRFZaVldBcS1PNTc4enZHLUs2M3g4b2NMVEZLYjZ0NkJ3elFQOFcwOWRQdWpUeEgyZ1pRbGxfS3dLWkI4b19NajVxZEIwTzd6N1FoYUhVUjNKRVh5MWlwNlJ4Sm5vLW1EZjlabkJCMFNFWkZtQURWbDB2bkJtenV2YTJlMS00SDNxdkFxQ01jNFhhblVpamg0SUJ3R2NuR25vbERyXzdYazVOV3daNDJoYlRaRXQ1dFUtZEdyUXlOTVJLNzNUWkF6WWdyTWR6cUloNHNsRHE2ajV1aHVYRjhpX05Cd0JSQXltbDRDNUQ3SWtVZ2NUd2FBSGJWbEgzd3RvLWoxWGhtbERfdW1oNnQxU3dWSmdDVEFiVDQ1VlZTOHBwQWVxZU1tdG10Y05QNzItVUFwUkRFWFZES1QyVk1WU3RHVmM4dmVFeWJjaW00bXVwZDB3ZU9FcXBrLS1RSnp2SUtJeUR6M1pjdFM2cFJpSW1ZeEx2NUlrcy1YdERqVjFuSFFMdWd5R1NWeU3SAZoEQVVfeXFMT1hEUUpVZ0dXdEt1QXhtOUIzNmVqSkVGY3RlSmxUY2c1ODJYN2R2TlhBM1JuRHdiUGl2NlpncDlIem1Od3pUaWpPT3o1RmlhYUFkX3Z6RHdOTmNoNk43ejhqWXhEZXBHSFRHM3RyZGEyODhHX3BYa2RPUC14SjJfemM2WkVuSFpZbGVMT3hBM3Y2Q1RKSXFfUjRDajNCcFM2WldxOW9UYlhscm1odzNOWlh5SHNWUFpsLUtDelpKZ3A5QTM4VXdvRUtXQ2NLbXpYaEdnR0drSGNPaE5HSmN5cjZQOEVhSGVzODA1dlNvUlZnNTRjOGRFZWNhcEc1Y3NRS2JkVnp5em9PdGh1RlpHeUpYczl1RXlqeGpENUZpaURVb0tFcWwtdFl6S19oczVwWnRYaDQyZTRVemlodTNzWUppWHM1X1Y5c2Jxb3J6cUUtYzE5VHljdzZzQUQyRW5lQTdwdUliTzJScVVqWU05eXV4WWFpdUxxUzNqWFdKN2pQYkFiT1MxWkxTME5jal9wOGZMbTU2RkNOaTdiUEUxZGEtLTFsRkVybFpBRkJfbDRMQVM5SnNCMm14UFdyTk9DRkdieVVRVHVwWF9kQUhVQ1lIRjVJV0RjandlWGJBQjl0ajd5YlZIbmFpX3NpQUplSzYyazFkakZDd1JSNmgzMWNJRk1mSFVzcjhrdXo4TGE4NDJJSjlzV1FLUQ?oc=5",
+          "date": "Tue, 22 Dec 2026 17:43:00 GMT"
         },
         {
           "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
         {
@@ -134,9 +134,15 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "حزن داخل مستشفى بركة السبع بالمنوفية.. تفاصيل وفاة ممرضة بعد صراع مع السرطان",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zYjFDMEpXQ1B1SGFrMk1YUzhnbmszS0VPeG02UGI1QU5ySTRjd0ZwQzA3S1pWdE9pekhJ?oc=5",
+          "date": "Tue, 22 Dec 2026 23:00:44 GMT"
+        },
         {
           "title": "صحة المنوفية تكثف استعدادات اعتماد وحدات الرعاية الأساسية وتوجه بتعويض نواقص الأدوية بالوحدة الصحية بالدبايبة",
           "src": "القاهرة 24",
@@ -166,18 +172,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPakN4TUQwZExMR1BTRkFoY3RONlFrdnVMeExUOXZNV3NVTTdhVEs2UTVnY2duMDd4ai04MGdlNnhqVEdWOVlQdWVjbnVGLVBDdWVQM0tmbTFFcTduNTUyOFVWN3d2czk2VnhWcHh5TjU5SUxPUkxMQVhJOU5ZRWdqYkZVXzRWTmNicS1vOFBSTXpqeVRrd012bDlhSENwT01VNUtvbThXZVBKRW9aZjFDMWNpa2x3di1JeFVDZHRjLUJHOWFYc1ZPMDB1MTU2cXppVF9fVWFIOE9QRlJ2UHBiWjlrS01neUFrekRpMUc4WmZmdFBDbkRncHN2dHQyUkV0V3hXdmtXLUdxSHB1MlZJV05hZUJjdHlsemdGVE1wUnI4NEJPN3c5YzVrUlgtampPbmFRaG1PUDhKWXdlRDdINEwxS056azMycHZrQmQ3RExXMXdJaU9veFNHVFoxQnN1RG01NGtfUEhQTm1ZM25BUjVtRERTeWdrM3kyWGxIYw?oc=5",
           "date": "Tue, 22 Dec 2026 20:56:34 GMT"
-        },
-        {
-          "title": "«صحة المنوفية» تُكثّف الرقابة الميدانية على مستشفى قويسنا المركزي",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPdlBmLXFrTXkySG5OSUVDMDJvMzI1Y0lXNDQ5Q1hZbFRHUXBub05uQnFKQWpEYTJ4V25GWS1xUWJ1SzF1SFJCeF9DQ0VaYmxlMFdUNElMS0V0Y3JLb2wwQURycGd5aTVnQTN6SnhmZ3U2ODF3X1dCZ3FOaGhrblVORGdHQXVfVlpiNm9sY000ZGFOWGRCQzFwWDQ5YVQ3dnhiODR3ZU14c3g2TC1lSXF3RlVmUWNBcjhzWWxlMDVkckpyM2l5QzBkdGp5a0lLQWthckVMNEQtbjFLZjZieTRyRFNQVzFJMDFKbnR4a0VacG96dUh5UEFQMWVQZmhkREJvdW1ieGh5MkUtS0lhbWFDMlViTDBsOFd6aEFUT1hleXVmZDdmUGVLSXpjazkxQ0RyTVJtcHhMcGswLW5LM2lJMklOa1JMS0RLSTd1Q19KeGpRVmhjU01uUG91LTlRd1EyRHBOVVl3TUw2VzU4Nk9kbldUY09Ldnc?oc=5",
-          "date": "Tue, 22 Dec 2026 19:47:16 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "1:30 ص",
+      "updated": "2:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
