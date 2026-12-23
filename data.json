@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:55:34+02:00",
+  "generatedAt": "2026-12-23T16:07:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "15:00",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -43,12 +43,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "28° / 9° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "15:55",
+      "updated": "16:07",
       "source": "Google News",
       "items": [
         {
@@ -91,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "15:55",
+      "updated": "16:07",
       "source": "Google News",
       "items": [
         {
@@ -135,9 +134,15 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "15:55",
+      "updated": "16:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "بالأسماء.. البحيرة تستقبل 16 مصابًا في حادث الطريق الصحراوي بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBZEVZR0I3WUNMY1lMdjNMLWFCaElLQml5SkxucGVpMWVSRFZYdXNHUjhyTmFOSjB4Vm1Ka0VrUVZNQmRqdVN0WnZRV3dHMTVubTZJS2J0RmRHRFVkQkZj?oc=5",
+          "date": "Wed, 23 Dec 2026 14:00:00 GMT"
+        },
         {
           "title": "حملات مرورية مكثفة في المنوفية لضبط المخالفين وتحقيق السيولة (صور)",
           "src": "الوطن",
@@ -163,12 +168,6 @@
           "date": "Wed, 23 Dec 2026 12:27:00 GMT"
         },
         {
-          "title": "اجتماعا هاما لمحافظ المنوفية لمتابعة الموقف التنفيذي لعدد من المشروعات أعرف التفاصيل",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxPempRejNQTmhjZFA1UEV4LUYtM1E2Ti02dlRESnRkal9MLVVsVFhHNmQ1RjM1XzBRcUVYZzN4SGY0SjZyRVBNbG9oRF9XN1dRZ1VYWnl5TjlKS0ctcF96LTA5dlJ5aEtGQk9HR1lPVnVoQzVLM0dwajBNZ09PWTNBbHVJLUJBdEJnc1E2Z3o2bWNydmN6NlRLMmc4emNTR3NhOF9fdFBkNVVGemZOTFV0V1JCdTBPb3RfVGJBaDkxOE5uN0tyQTBSWm43UWxMZV9iYmlwZjdHZXphZlI4TktqcEhUazMtc0RfMUZqX1FvOVFIM19IOFlxdU1oa1ZjaURJMEl1bTJhdUZlU3hlMnc3aFdSdWFvSmFGRjUwM0JDLXhfS2ozVHBPNmZHdWNCdFVqWXF2WmZpOHlyWnJNeE9PRko5ZzFsWnVYUFZPNGFrV0hpZmFrWGRWUWdUUHhraDhLSjBaRzVUUDZhQVBmcjF6VkhFNEQ1QkNNN3ZRNHVuRVpER3BTV2ExLXpSQmFKOUE4dGxEdU1PUW90X2pBam5BUmJTRXNLLVFnQ18yZ0hrclpka1E3cXQ5WlpCUHUwNFozaHA5LTh4RHpIM29jZVJBZF9wUW81M1I4SFdKZEJadWc2dW44YWJQc0E4OG1JV212d3g2RGxWd3FVdXJlV2NCNVM1Q21weWhaT09sbThjVXdULTJBWjBZQk9QUENUUmRfejlXazdhVjMtcnFxUGNVUXZkQlRNZ19iMDNzeVRuVkQ1SERoQXY1M05yb2o4dm5KU2NnUzBCd0xiQmg1Vk8zVExEMEZBSG5YSVh1X2tWWFhzYmRaX1hzWGMxbVZDUy12WFpMbG5fci1UZXBIYXl4Zk8za21jLUU4WmFST2lB?oc=5",
-          "date": "Wed, 23 Dec 2026 12:25:00 GMT"
-        },
-        {
           "title": "القصة الكاملة لحادث ميكروباص كارتة الخطاطبة: انعدام الرؤية على الطريق أوقع 12 مصابًا -صور",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOOFVYZXRmLWl5RTNjeE03TkpnZ1hlWV90dnhvVncybDlRS3I5bHdPVHk0cFM1RVc2dWJWck9rQ0JDMFoxaHRZemxJZFl1WmZIdDlaYjNSeG1TR1R6Yzc2aU1xaGxodXRSVW1yWl9ZcDN2aDA1Z1AxQzVqYW05dWNIQnNkeEhoX3hXOV9NUW9XX1ZiN1FpV01ETnpsQzFwVlJXQ0VjOS1LdmZ6TFZPQnpzWjV6cVdXckFHWFdndnVFTm9zZDZwWEN0c19QU0NyNXFhdmsxWEZzdGRqSENGY0JQcEpsaHN3UURtOEZXVVBsRTdGRmtueXpVbXN3VzVyS0trZEllRlNsYkFkMzMzWks5aHVxYlRFam9sVF8xbkVDS3h1RFZiazVPM092ZF94RzNKd2F0Mnp2NkFmYWQ0WDVGOHl5aGtZTmVUMDA0UjRnRkRFblNtUWplZVB6THlEUHRvYkZjMVdhOS1HZTlmbFdybXNubmZkLTFweV9oV2picFpKVmo1S3RoeS1NZnNHaDhYZjRRemo0bkN2OE93WTFwTmxhZFdFX1dMTU5pdEVUYl91YjEwVDJOaTAzNUlzaVlLcVdJcF9vcGpoNWJRaGcwX0JYc0VfZWoyYW50aWowa245d0llTUo0LUVEaVhqZld5THBBYk5IdnFVRG1KU2t4Z0RwOW9yS1pXbHlYcHlHQjhveXRCTkxnOVp5eFRjQkpsRjB2X1lXMlE1bFd2bS1INVR0ZXFMSHFITGZUeDFRM0tLbDRwdGQ3WEhoY09rUXdxRll3eEJya1dldVN5dGZlOTMxMVB0b1FwMmdBSlBPNklGbXFRZnYyc214TXNHd9IBzAVBVV95cUxNSVVfTlEzVFduazZPY3RIa2RUb3hYdFAyUG5PSmh1OEhCOGxUZkZoeUY2RE5xcmxONkQwalIxQURZWFRVeVk1VnhqN095cHJnQTQwMDh1YXl5TVgzSFNsc0hXRmt0WUc3R2ZhWXdLQ2VWZTRURXFPcG53OFUyWGtPYVZzZHZZVEFqTUJnbngyWVV1SEw0SWxkd2dCY3A5UUtWS2hlYXM2WHk5bG5ub0k3ZlhGWDBUZHZFR2RxZFRPTVh6T1NSSW5rR3lUSG9ZV05JcW45STY1T3BzUndKT3dFZ2RjS2xXMGhadDB6bTFkbXJzRm90VEFBRXo3TFhEbGdUMkJrelM0T2lhSDZ4Z2M3UHBkTzg0S1p0d3pQZFZYUkJGeGdnQWVvZHFrdWN0WWF4c0ptdXlQODR3MzN1dVBCZ1BWUlNDbDFiU3JKaENTMFM3UXZsZjhXSGw1UjNIcDI3NUdLbXFqT29HWk1EY19Vd0d4T3ROQjRUcTJxOG1sOFBYZjdJMzJTbUhoRXo0S1lXejBHSUd6OENuc2wyZ2FzN1JRYURiZHBQU2FkNER4ZWdpbkhkLXJ0TzY3a2Y2Ykd5alU4ZHdLaEtZTU9mSThzeHlQMERVRmxSX2otZFltVktVaGVpXzJMM0VXOGZERmphWXU2bHp1anNfUWlwM2hpTnNQc0xyVURZcFQ1bVh5eFNETFBGWkcxeU54WjNkLWRweTdCZGZZaGhZT0hIck40UW9UOWcxYnducWF3ME53LXBBMFJsRXBoa2lhM1RLS09rTnJLbVBFTnpqc25Pd3dEQ2V5a3dVWkhpTHdvQXN4TDdBSUI2aVFmNGhFUTBZdnphTDNmal9fYmdUR0hxTFFTNEZLUGxaZmh1NmVzTUR6UWVtR0x6QlJuMTkycmdyUER3RFIxYVF4UTNORzg0WUFuYXF1cldULUNaQUc1Tw?oc=5",
@@ -178,23 +177,23 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "3:00 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6423.0,
-          "bid": 6400.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5620.0,
-          "bid": 5600.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4817.0,
-          "bid": 4800.0
+          "ask": 4809.0,
+          "bid": 4792.0
         }
       ]
     },
