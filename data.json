@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:31:56+02:00",
+  "generatedAt": "2026-12-23T02:04:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,17 +27,17 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غايم"
+          "value": "9° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "23° / 8°"
+          "value": "22° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "01:31",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "01:32",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -125,23 +125,23 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "«جدل التجهيزات» يرافق انطلاق العام الدراسي الجديد في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOc0JPR19ITWN4V2JGTGpCVWRJNGpmRm1uSW95Vlhra0lKZEtCZVVvSWNjZzBqakFUOUtheHF5dWQxLXFON2VBLWxKb2hhY0V3emhUbUZYeWZsNFVFTFQybzQ5a0p3SFVmclI2NnFWNDRFT3d3ZDdxNXQxdldaaldpOS1zSHZ1cHptRUp0X1BKckZhdHNLZXdYOFV1Q05TeS1SX0xYb2MxTkpya2x3V3dpOVNzWmtqWDhYSGxEQ2NzdHJUZTVBbkdQUEhhNVljdUdjT3lONFFkZ2JsUTBqZ3ZTTmZjdng5anFnYXMzeFA1NUVtZGRmM1JnV29fbGZsWDdLbENHcnNlek1oZHYzYnFIZExxV21KaUFSa0kzR1lGU0REZzVyMmUxSHRRdTZwYUphcjhoUFVHRW1Bekp1c3pTTjZvME1Ia3Q2UFZkamUyUFJvSkNqTkRiQjQ0aWNoY0EzT0hHeEdnWXZjSU12U2RybGFmQVp6Z1JkTS1Hdk9SeGI3U1l5UVhDMGRBLW5kTW5xZnBVcEk5WXVfcTJoTlFKNXFrUEhta1hVUldyVG9pejV6allmOVZUN0NWNkE3V0pCRXYzY2tIc3pDdW1ZcEJyejM2c2pucEVZQXVlcVZleGFTZWZRMHBCMXVsU1Z3TVJmeFIwTlVLMWlVajh6TDRjLTYwRmwxQUxqUkJxdGkxQzZNU1Jad2E0TnhHUUZ3Zw?oc=5",
-          "date": "Tue, 22 Dec 2026 16:34:11 GMT"
+          "title": "وزير التعليم العالي يفتتح منتدى هواوي مصر للتعليم العالي الذكي 2026.. ويؤكد تنفيذ مبادرة لتحويل 8 جامعات حكومية إلى ج…",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMiuApBVV95cUxPR2MxbWdXVlQ3TGNDNHNZTzNfUGdDT3ptNVJPb0tJQkJ2R0tkMXhtb3ZxXzlVV2EtbXRQUU1EdFZOSHdxVllsYklfbTJ5WjQxUEFZS3laellkcVNKTWRtVFR4a0p4b3hYNkI2STZSTi1BemFrSVpVb2xHVVVEOWE1a2dyZEZKMUdoTlZua21mdkR5WXREbi1rWDhxX1JNcGRkbnZUelRRaDMwZHdJMFM5WHN1bHA4U2tGUkJ4NFlUcWtvMUlQaGVjenlwSDhfaDNTRERKSEdsaU5lVDdIOF83T01RcTlCRE1VVzBfZFc2M1dXR0dlaWw1VDVQTEc5eDlLYmRvVWJXbTJfQlNEam9CdmMxWTVWNkI3SmtJd194cjF0TDNCSnNpenVfdk5ObXYxeFpHbHNWSFZDWEFDY2xyYUlKeG5aU1paRU9xaTlnSDFLdUg4NDIySGQtWDIxM2FGTjhMNnZudVJxajVBMC1IcTVZaElWZEY2NTQwTWJYbzAtak5nV21FallYN2dGWlNQaGFnOUU4TEhUdjBfbS16WkxTWUVuTGxMaXp5LUE2cVRGV0Q4d1FpZV9HVzE3YUdjUGRFdWtJX1dobHdvWEh5MENCQ21ETjVzaF9zdXl0R0sxUFRSYW5Kc3E5RmMwcFRrQzBJYmE5M2xmaEJlLXB4eHlURTVRcllEcjZzYndVT3lqNmVoZm1JRS1WZW10SmF3MjBlT05qM1JyZUw0ZkRhOVBSbnRKZGtfT1hVT3pOMzNBaG1UZWtwczJ6eTZtOTZQN2lYZ1RyQlM0Q0Y0QWNiQW9FbWZ4Y3h6UEVqRk9Kb05pNkZsalUtdkhFc0pjMWFRanJ2Z2pkbXc5V0QwNVlWNmVCSV9HaktUQkhvZjgzVEg3QVJ6NlppNVF2SnZXTU10T3NyR1k0cUNiVDJVdDg3c2d6WWhQQmtmd1R2OTl0NjYtdnNBUy04QVBXcDhIUkZnbXg2elYyakhLX1VSdXRrc3U4b1g5WnNpcXQ3QTNTUk9QaC13ekFGRHkxN19TUFg5aFAwWFNuQ192S0s0aklyMGRlMEJWZDludzdCWWQ5T2lvbmYxeFZHdjJ4blN6UjV4VmViNkxuMlJJZ0VISXYza0o4LWpBQ1NDb3hOVnBTdjZxdUhJRDhsUnVPbEJIVC15Z1ZXLXFYNndpTFVvUUxkeWgyNWZqcF9NUV9McW1rYlJRQkFoc1BCa3A0UUtESjFpN3QzYWJzZzFqZFFUODNxLVJSZEVHZENtZjBBYy1EcENCNnRremJILVVibXRtUGxZdEFLd0doZXhMcFhFRkctYlBOQmkyUXkzVDlzUEk5ZlIxR2JJVU5NcHFHcDI3ZFRjWDlMdmRPLTJSQzZFNFpTU2hYaFlJbXBDR25rRVBZQXVGRzRjOUpzX0NsVUlWSHdyOXdMU0o1MUVrY3dDdzcxdnJTT193X3VKX0VmZVo2ZUdMNUlHUm5lbnlBRkljRlNPQi1UeGtpNGdnWTIzdmUySGRBalVGX29SaHdHZUFHaG9rdUhOTGI2ejVJSDhJM2VFRGZ2cFl2cFp1T0RwdzNqNjdiWlpWZkg2eVpKRkQyTEJWUnJ3RVdWNUFaZVNURmVPcEFtVTU2Y1Y1YThVRG9GdmNuQXZ0OWhmMVkyMmlSUWJSQ2QxTmNwNTdvQlJQeDFTRzM4am9WLUxKRUl5UGRQTldtMjVaSnlhRUtfT0hpcTJrZy0zYjlZVmE5MVYtckRKalJzcXJNangzak9RVlBRUjdETHJNUFl6?oc=5",
+          "date": "Tue, 22 Dec 2026 16:41:35 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "01:32",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
           "title": "صحة المنوفية تكثف استعدادات اعتماد وحدات الرعاية الأساسية وتوجه بتعويض نواقص الأدوية بالوحدة الصحية بالدبايبة",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fTWlpN0FzQkpydDBPeTd1SUMyVHBVQnRVbkhsdFdNWENmb1dhYTlLaEQ5M0Jmb1pyTjhreWhxaUZvRDJYNEE?oc=5",
-          "date": "Tue, 22 Dec 2026 22:01:06 GMT"
+          "date": "Tue, 22 Dec 2026 22:01:20 GMT"
         },
         {
           "title": "وفاة مسن بعد الاعتداء عليه بالمنوفية",
@@ -176,8 +176,8 @@
       ]
     },
     "gold": {
-      "asOf": "2026-12-22",
-      "updated": "1:00 ص",
+      "asOf": "2026-12-23",
+      "updated": "1:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
