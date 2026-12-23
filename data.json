@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:51:08+02:00",
+  "generatedAt": "2026-12-23T03:06:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "02:45",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-22",
-      "updated": "02:51",
+      "updated": "03:06",
       "source": "Google News",
       "items": [
         {
@@ -81,16 +81,16 @@
           "date": "Tue, 22 Dec 2026 15:28:00 GMT"
         },
         {
-          "title": "حماية المستهلك تحذر من مخاطر التدفئة المنزلية خلال الشتاء وتدعو إلى تشديد مراقبة سخانات الغاز",
-          "src": "اقتصادكم",
-          "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPTWdFX2ZWMks3XzJkVW5XMUlicGNiNG9aWThfWGZOV09BMGNwYzNJbV9jN0c0YmJLcVZra190NjRRWHNIRFhib3RSbG0wUERLSVEyOUNlY0pwQjFHdDM1Y0E2emZnYVA1S0NLS21XbHhRWE1ub1ZqRmlfNEJfV0lpVHRJNkNwVjU2NGUxQm81R2UxZ1FsYnJRS005cm1lQllBUnZxeFI5YmM4LTZoT0pfMWR5VnhzRkZGZ2NsZUZYWWVUaTI3eUQyUnJzZC0tVEN0dXBMeDBuWVhLcmpldnhrYTU2bzFkT0Yxb2VjQmVXblc4UGI4d0FyRUJTRnItVHlLaTBaZXZlalAydGpBai1YMFZGZXRMSVJUaW9PclZQRXkySm1BSGxYeWpwSUZfMHNDVzRaQktkWWo2VHhfUWQxTzhaVks5eU0zaWhXbU5GWnZGU3dXZ1E0RGR2d0JRSDZyYXh0UVNGd3VROTh5MkhfV0RrVUxPSnB2ckVzei03NWRKRjB2b08wem82MEN3RFU0cmlNR1BibTNyX045ZXlRR3ZIYl96dDdiSjVUa3lLZGdmNFRwM3lIbnRCUmFUZzl0a1Nhb09ya2xmM0ZHbkdRVThkbWRzU29sTHpKdi0yQWxKQzNyRmhOU0czcHdrTGM2MXA0Q25UbWRTR2pZN090Q0dUZ0Y2bUJNdml4LWplT2RkMEt4WUlURlNyYUN4NE9mdTBwTDJwRDlPQkJnU0REUHgwS2RNNjNzcFR3THAwaGQxeTV5NmlYLTFEYnR5STZJeVA3QXFFMm9KcFRFZmhScF9HR05yN2lLemRLc0FnLVpVRlhwUVp6THVMdTQtdXN3S2VpRWhTU3RCdWNQcDQwMWYtUXAxMHI0bXBKMW9DUFgxZUpUdXMwZDV5aVdXZnlnQXhjQlZsNEtySUVWb05WbXBjVzFWVVZSalgtZEJPTmYteVpCUVNkd2hUTGd5Z1Rqc0E?oc=5",
-          "date": "Tue, 22 Dec 2026 14:49:10 GMT"
+          "title": "حماية المستهلك تنفذ أمرًا قضائيًا بإغلاق ورشة مطابخ بالداخلية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQTlR1OUEwT2V2SWVTU3dRSW5ON1Q1TG9aazlvQlU1MHNJVkN6WW5Kb0RaMXBmczRpTTNzaEJ4T3EydUZzRWxPM2RXSDBrRGx0YmFmVnFqemZyUU1ka0VMVHI3RlFZYkNQQkZSbWFkMjl4V3BnZlhITnY2U01LTDVwamZfOVFYZjlpYkdteHk1dWM1UmREMDNIb3Y2NFhvVl9HUHQ0OW9Jd05TUWk3RU5BQmNOYkxmdzVVcUJ5dDB1dE54cVI3d2s1a1g1RUE4VTY0Sm5fTUhMMTJkVVRmN1F4dlIxdE1LLV9sQ1l2UmZWYVpiOFE5UW1UV0VVcnhoU0VyU0ZTZVhxbkF6ZDRQNEZnVEVDMl8taV9vakxrVHJFTUFxN2pZZVQwUHJ0YUF4a0FBd1JlaHRaNUtxWExBdTRGNmJmaVI1RU14ZUxSNG1SSW1fcmxCSlJqM3NFT3MtSUYwZjU0OGZmc09NOWFreHZPa2o5VXpTZGROUFpjLUtMZFBHZUpQSlRGaG94UEJsUWxJcHZuVU9wa28tSldCRHA5SnoyQlc2WTJmTzZaMUViZ21OenZtYlp1SmswS0J6ZXhTRXRfdW43bThFdnFDWHEzalZNcHdqaFNXWk5CTUpGMExIOXhQd2JpZ2dHaEpEdw?oc=5",
+          "date": "Tue, 22 Dec 2026 14:18:30 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "02:51",
+      "updated": "03:06",
       "source": "Google News",
       "items": [
         {
@@ -134,7 +134,7 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "02:51",
+      "updated": "03:06",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "2:30 ص",
+      "updated": "2:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
