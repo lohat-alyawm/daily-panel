@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:03:13+02:00",
+  "generatedAt": "2026-12-23T11:47:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "11:03",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "11:03",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
         {
@@ -125,18 +125,36 @@
           "date": "Tue, 22 Dec 2026 20:57:00 GMT"
         },
         {
-          "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
-          "date": "Tue, 22 Dec 2026 17:27:00 GMT"
+          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
+          "date": "Tue, 22 Dec 2026 18:08:52 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "11:03",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "الحماية المدنية تسيطر على حريق سوبر ماركت بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52TUU3RnFFaFJzM0lRbjBTU3JQMEFyMExkb1ZmWno1amtSYWU5N2FmYnJfdmhVSUxLMkpXOEk2WUI0amVHeER3?oc=5",
+          "date": "Wed, 23 Dec 2026 09:32:00 GMT"
+        },
+        {
+          "title": "نشوب حريق هائل بقرية الراهب بالمنوفية.. وقوات الحماية المدنية تتمكن من السيطرة عليه",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CNkIyZTVvNThzZUEzRklfOGk0N1BJZGFtN1psT01mOFEtbjVJU3RXOWF1T0hWZHh2SmpKWDZuRWZOTUNvcUlWMm4zeUNOVk5HUVBoenlB?oc=5",
+          "date": "Wed, 23 Dec 2026 09:16:00 GMT"
+        },
+        {
+          "title": "حادث مروع على الطريق الصحراوي قبل كارتة الخطاطبة في المنوفية بسبب الشبورة",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxOd0ROeWNuRGI1TXFrcjBrWHViVndzMjR2akZEREUzZEp2X2pGNGNOZHdWdHd5NDd0d1I5MEJtUUtiWW8tWEdPUmFBOUVaSFZpSmNySE43SG1ab0dmMkh6Y0EzcmpkUWlhc09QbTdYb1dHSkx3Y1FoZUtWMXEwNENvUWpobGRYZkpocU0wWkRva20yMlVMWEFZdDh0OXZMN0dzSW1hZEVpa2NlS2xuSWZmZ1NuRHlVLUs0NkR0Ql94S1BHZmhMVE96Y0xTZ1JfNUVEejRvQVRDM2RCSWc1RGFrc1lJZm5fWmpqckRpdDI3U2k1ck12aVpvTmlDOHVFVVRKVVJ3T3Q2ZUFvMktpTkZETDllbVF4VjFPellrTlI2VktrUmh6eWZXenJmcjhranFlX2FhRElRS3RrY200YW1Lb3Q2RWY2SWZMeFBQQ2d5NzZQb0NuM2xrbWlwOUhDQ2g4dGQ1NDBMVmVQZDdkVTkxVU5PSWRkS1phMDJrUGhDcHNQTkE4LTB6OHExbzRxdGY1RjBFV3JsbVpOeHFuWmQwM2xwemdKMmZfbjdxRUdNd1VKR1AybTYtZEhwVFJ2WFpkc245TzhsZDVWY1dEd2UwbThNMlR0QURtRjRnaHpEeVpMcTFKZ1FPQjZqc1NSQXdqYnFDMFBPeExkblBSN0k0NHlfc2RzcERNWkQyX0NMZGtfMU40WmxWc0Y5bnFZbm5KOEgxY1hoZG05MWtJMEFOeVpHSDNRWFpsY0JfUU5hOHZuMGRNemlvVnF6X3lhT3FZQWJlSEJacjFEb19Cc29hQTRnOGM3X0pHX3ktODVnMG9pLXBBQkZr0gH8BEFVX3lxTE1KZ3U2dlRnSEF1U2d1Qy0zakcxcld5TUhxZVdvU01HZ01ZcVJVTGtRLVpBUjgwcmpBRTk4eHBDYm5MOFlJMnNsanpXSkRZQXdkU01iaW04MWpxaTV5MGNoQVF1cVZBSGxHMjV6NzFkUHdfWjVEaXRnRlhNUnQ4SGQ3TEtfVktmUWtQRkExRVZUMy01Znp3WkZXMVlmOXlaMEV4X1psUUhDVnN4VE9kMmgtOV8wRDFtbjAxV3hQWk1nc3VFOFhCNlF6d1lLM3R4NVdXRHIyM3UyUDhtUWFTSExtdUdmMUNfYlNUTGFveTVnY2Q4QzR3Vm5wY0lrQ0Ztd2w1STg0UUJhMzNNeXBnM19DQ1Z5N2I0Q1doLUxmYXY3NnFzSjh3bzBlQ0J3VzJ3QWpmX2xNUjIxSm1HRHcwcVUzWm5ia2VET1gySFVwMnk4RGZpUzlGZlBqaEVBU3E5eEJwOV9QbFFZN25VNDZfazcxcXA3NnpNZ2ZlWXVjdHU3VU93blBNZVQ5RUZBcWd2NGpiYkNQVEFRcHFXMHB0RzdHeGZwOGs5R1NfREkxTHhJYUwySVk2TlUtU1FqTThMcUtiYS1tbXFlQmQxb0dyVWhYOFZ2TmFBUkZRZVNhSzJwUEhJY3Y4LW9OSy1vQVpRYmstVGM0VVAwZjhrMnctMmNLd0FIN2RKVERHUFBjYkRCMFJCNm9pdHlFY1RIOGZSN1RRQzQtYTJrVWdCaFBSdHp0QzE1Z2RXMDRtbjNXQmdHUXg2UjJBVXFta1VPUlpfWFNVd1ZnM295UjhhRDJ6WG80bE96dlNKX0hwQkZDNkl5U1RUX0Z2QzNrR1FUYQ?oc=5",
+          "date": "Wed, 23 Dec 2026 09:11:32 GMT"
+        },
         {
           "title": "السيطرة على حريق داخل سوبر ماركت بقرية الراهب فى المنوفية",
           "src": "اليوم السابع",
@@ -154,24 +172,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94NVYyQlhGNVFDWm8taGtyQS1uekw1bC1yWWZkdHJqUFpiODl6dWxVdy1XX2ZfejB2WXp3OWp3ZlZkaUNEeEE?oc=5",
           "date": "Wed, 23 Dec 2026 08:37:09 GMT"
-        },
-        {
-          "title": "قطع المياه اليوم عن 15 قرية بالمنوفية لمدة 4 ساعات بسبب الصيانة الدورية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4VVpoa21lbjgtdEVlNTM3SHo4ZGJNVDRyMjNJc1M0UklBeVNIZndQNC1QeWxEM0pLVlZVYUgwZl92SkFuamlTblMzN29rVDdLS1hRMERYaVF5dnNT?oc=5",
-          "date": "Wed, 23 Dec 2026 03:28:11 GMT"
-        },
-        {
-          "title": "حزن داخل مستشفى بركة السبع بالمنوفية.. تفاصيل وفاة ممرضة بعد صراع مع السرطان",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zYjFDMEpXQ1B1SGFrMk1YUzhnbmszS0VPeG02UGI1QU5ySTRjd0ZwQzA3S1pWdE9pekhJ?oc=5",
-          "date": "Tue, 22 Dec 2026 23:00:44 GMT"
-        },
-        {
-          "title": "صحة المنوفية تكثف استعدادات اعتماد وحدات الرعاية الأساسية وتوجه بتعويض نواقص الأدوية بالوحدة الصحية بالدبايبة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fTWlpN0FzQkpydDBPeTd1SUMyVHBVQnRVbkhsdFdNWENmb1dhYTlLaEQ5M0Jmb1pyTjhreWhxaUZvRDJYNEE?oc=5",
-          "date": "Tue, 22 Dec 2026 22:01:20 GMT"
         }
       ]
     },
