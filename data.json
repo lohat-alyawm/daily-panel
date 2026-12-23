@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:35:49+02:00",
+  "generatedAt": "2026-12-23T23:02:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "22:35",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "22:35",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
         {
@@ -124,16 +124,16 @@
           "date": "Wed, 23 Dec 2026 13:26:12 GMT"
         },
         {
-          "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSUtkVnBUemNJbTVkcllUd1JSX0V0WjNPZTJGSW9rbVJzN1psdlQ1WElvelp5S2Q5eWVuUTc5X1RoN29rYVE?oc=5",
-          "date": "Wed, 23 Dec 2026 05:11:38 GMT"
+          "title": "\"هواوي\" تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HRml0ZEZ3dk1od1pTNkhFX1FfcjFrRHRfMjhleWpLSWtRQkVFTHY0QWllR0dMeHNWNzNncWxvb3ZpR1RWQmQ2U0xnVWkwdw?oc=5",
+          "date": "Wed, 23 Dec 2026 09:55:29 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "22:35",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
         {
@@ -186,13 +186,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5620.0,
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4817.0,
+          "bid": 4800.0
         }
       ]
     },
