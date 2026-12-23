@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:07:27+02:00",
+  "generatedAt": "2026-12-23T14:51:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · غايم"
+          "value": "23° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,9 +47,15 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "14:07",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك يتحفظ على 16 طن منتجات غذائية ومخصبات زراعية مجهولة المصدر بالبحيرة",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Tb2ZLT1VaUjZzSDI5MzFXUlJxa1lNbGI5TDRybmdyZThoQ3lRVTRScFl4N1gzak5ucFAtZTB1a2hteklJclNMOVRNUnBXSUtsanRUNQ?oc=5",
+          "date": "Wed, 23 Dec 2026 12:22:00 GMT"
+        },
         {
           "title": "البحرين.. غرامات تصل إلى 20 ألف دينار لمخالفي قانون حماية المستهلك وضوابط التخفيضات التجارية",
           "src": "صحيفة اخبارنا",
@@ -79,18 +85,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQTnBKcXA2TnNodlFCQWVaa2ExQ1EyOXV1TlZma0Zlb0hQX2w3SFhLcWYwWl9YVjNreDFMVjFzTWZRTzBYZ3p6ME0xREFLY1VaWk9BRkFCc1V5Vjl5bFhHU3hlMlE1ZUt6MnRDRzN3QU9vbFJQb3RvcTJ2cWs3bVczcms5SW5NWlBkNExrQUdiWThramF4REo3VXZiRFZaVldBcS1PNTc4enZHLUs2M3g4b2NMVEZLYjZ0NkJ3elFQOFcwOWRQdWpUeEgyZ1pRbGxfS3dLWkI4b19NajVxZEIwTzd6N1FoYUhVUjNKRVh5MWlwNlJ4Sm5vLW1EZjlabkJCMFNFWkZtQURWbDB2bkJtenV2YTJlMS00SDNxdkFxQ01jNFhhblVpamg0SUJ3R2NuR25vbERyXzdYazVOV3daNDJoYlRaRXQ1dFUtZEdyUXlOTVJLNzNUWkF6WWdyTWR6cUloNHNsRHE2ajV1aHVYRjhpX05Cd0JSQXltbDRDNUQ3SWtVZ2NUd2FBSGJWbEgzd3RvLWoxWGhtbERfdW1oNnQxU3dWSmdDVEFiVDQ1VlZTOHBwQWVxZU1tdG10Y05QNzItVUFwUkRFWFZES1QyVk1WU3RHVmM4dmVFeWJjaW00bXVwZDB3ZU9FcXBrLS1RSnp2SUtJeUR6M1pjdFM2cFJpSW1ZeEx2NUlrcy1YdERqVjFuSFFMdWd5R1NWeU3SAZoEQVVfeXFMT1hEUUpVZ0dXdEt1QXhtOUIzNmVqSkVGY3RlSmxUY2c1ODJYN2R2TlhBM1JuRHdiUGl2NlpncDlIem1Od3pUaWpPT3o1RmlhYUFkX3Z6RHdOTmNoNk43ejhqWXhEZXBHSFRHM3RyZGEyODhHX3BYa2RPUC14SjJfemM2WkVuSFpZbGVMT3hBM3Y2Q1RKSXFfUjRDajNCcFM2WldxOW9UYlhscm1odzNOWlh5SHNWUFpsLUtDelpKZ3A5QTM4VXdvRUtXQ2NLbXpYaEdnR0drSGNPaE5HSmN5cjZQOEVhSGVzODA1dlNvUlZnNTRjOGRFZWNhcEc1Y3NRS2JkVnp5em9PdGh1RlpHeUpYczl1RXlqeGpENUZpaURVb0tFcWwtdFl6S19oczVwWnRYaDQyZTRVemlodTNzWUppWHM1X1Y5c2Jxb3J6cUUtYzE5VHljdzZzQUQyRW5lQTdwdUliTzJScVVqWU05eXV4WWFpdUxxUzNqWFdKN2pQYkFiT1MxWkxTME5jal9wOGZMbTU2RkNOaTdiUEUxZGEtLTFsRkVybFpBRkJfbDRMQVM5SnNCMm14UFdyTk9DRkdieVVRVHVwWF9kQUhVQ1lIRjVJV0RjandlWGJBQjl0ajd5YlZIbmFpX3NpQUplSzYyazFkakZDd1JSNmgzMWNJRk1mSFVzcjhrdXo4TGE4NDJJSjlzV1FLUQ?oc=5",
           "date": "Tue, 22 Dec 2026 17:43:00 GMT"
-        },
-        {
-          "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTzlXcEVCZzJrMkFMT1FsU1pXUUZ4ZEp2dlFuZDhwUnZKeHVYa2k4NGhzNXN1UVM5ai1DS3hkb0d2MmJZUTIzRWd1SzN0UkQ2TGFWcUVuUTJnZndMZWNJ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:28:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "14:07",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
         {
@@ -134,9 +134,27 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "14:07",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتابع ملف الاستثمار ويوجه بتعظيم الاستفادة من الأراضي والأصول غير المستغلة",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPWHRqNm5QV18wbmZQeTFFTkgxT3ZZVktPZlNpYl91OGVOOWJ0N2R4bDE5VC0yd3pZUnpTeUg1VGJ3aHJ2UWpHMmpvUFBUU2h2Z3JwcTc4WUZ2eTBXLVpzTWVwZ0VTTzl5cFc4M3dsMVNZeXVILVBWc2FuY3RoZmkwMHNaSnhvdnUwWHhMZElrRkg4RGNKbFRpSVVubGVSUXpiaTFfdkZ6WWZkb2llM040UDZGbGdfb09DS0ZfUk9qR1pVRTM1WFUyd2xtdGRwNWhGMkltYmRMZ1lwYzRDTThmOW5NQWhOQ0RRNzlmUkZfUTNLbi1XbnlmY2F6anlZSnlIY285bXFjR0lsOTMweDFtQ0Vfd0FZZVgyQ1V6QmVUTXdGWjJGUWJMYUNGOVlBYzFFalpRcVpWOEVzTVBWQ0VuMWtSbTdGaGdlQVVVLXY0N2VxQ2xLY1pNM0lmcTh2X0l0bnptWk9BY2lpSVY5QTF0Q0ljQzQxOG5WWjNPc3UzbTBjWXBJ?oc=5",
+          "date": "Wed, 23 Dec 2026 12:47:55 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتابع ملفات الاستثمار والمشروعات الخدمية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORUdBMGFVY3BDUEw3N2d5RzhMZEZGWTJmWVdTd0FUX19EaEhVX0tQaWpsSzRXSTVadEdLTl84UnVhX3phd2VhWFZ6QnJNUF8xbkJRNm1pY053clNHdHlnWVRZeXZTa0RVRmw1b2NUeWhOSEs3V05mNERONDFsNGFVcWdaamhLWnowczlVRDFuSGN6dzF2QkN2cXhpeEJVRVgwN3B0WjFqZXZyaFRKS3g5eHR1VmJka0diOUQ1WFVDVXN2YWNHZHpoSXNRc3U0c09Sd2VoWG9GSHp1aXpoY1E2ekRzc0FKdktMR3R2a0d0SHpGaURhUHRHMFBqT29DUkdTYll5bXBuR3BYZ3F4bjZIMGVnN1B5dWZnemE5WmIzMG1LdGhENU5QdDZ4QkR1VWZDZ0VKSDZvN20tRDBKQ2EwcG16Mnl4Y0FEMHotWVE3c1hkc2h0emtBVkoxeWhmcFFXVEx6aXNlYlJhTFVOMjNsODhkaGRuczNhZmxIX01KX0RNQlJaeTZTazAtX3ZaN2syUFRLWkRKWEhqX3ZtV2hfUlhiRFJmMVdMRXoxUTdDTWlNX0JXMFVLaWtZMUVjSlhWVTVpSWJMb1FyOGtseUF5YkMyNEF0S3EtM1FJbFdhRzFPc2gzTkV5Wm81UdIB5gNBVV95cUxQQUNHMEttWEtld1EyUTJIa1NfTl9zSFBXZWplOXpiaXd4TUtOMGk4NzJDTm41OTZ1aGdRd2UwRTZrUzRZZThjNl9STFl4RGVmV0h1TGlxeHNKd2xITTA3b2ItbGRRa21oVkZ2QmdzX2RGMEhLbGRUUmxidW4wb3NJdlR6dmdaV1ZQVVhISzd5OHk2aTVZdVYteVVWaTN4Sko1X01tdGdqMVl4VFBBbDMxTkhlNG8wNk81SnJ0bW9VT3hHWWRDbnBJTVk5ZTdwNjdGaVNTeHRaX2xjQmRHVjk4VU5FNkN5YzlZSGJXT0ZvQmFQa2NKSlBtemwzbWxOeWZKLWk4UnRMSjY5NWFNODNBbGFDLVpHbjdDNXBnZjFjT2xWV3hnVEJFYVROTTJqZlZicm1qb0NoZWNHeFlmQjF0VHJjeGlyanpqa1R2dkpNN2dRbnltZ1JzTVg2STdsVEk3YUJDMm5Nb0J2MUpZcXRDck41bS1MWTNIazlXRmU0TkVtS2pqc1gtemU3ZEN5U296MHFZbENhSkNSdXA4N2VhNTdfeUVnMll0RjFXMkV2ekM4Y2VHbC01UDhjdFRoQ0ZMQkk1RmR4aHdhWXo1WllSaTl5RDhNM3ZqUThhVHZMYWZPZ05hWlE?oc=5",
+          "date": "Wed, 23 Dec 2026 12:27:00 GMT"
+        },
+        {
+          "title": "اجتماعا هاما لمحافظ المنوفية لمتابعة الموقف التنفيذي لعدد من المشروعات أعرف التفاصيل",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxPempRejNQTmhjZFA1UEV4LUYtM1E2Ti02dlRESnRkal9MLVVsVFhHNmQ1RjM1XzBRcUVYZzN4SGY0SjZyRVBNbG9oRF9XN1dRZ1VYWnl5TjlKS0ctcF96LTA5dlJ5aEtGQk9HR1lPVnVoQzVLM0dwajBNZ09PWTNBbHVJLUJBdEJnc1E2Z3o2bWNydmN6NlRLMmc4emNTR3NhOF9fdFBkNVVGemZOTFV0V1JCdTBPb3RfVGJBaDkxOE5uN0tyQTBSWm43UWxMZV9iYmlwZjdHZXphZlI4TktqcEhUazMtc0RfMUZqX1FvOVFIM19IOFlxdU1oa1ZjaURJMEl1bTJhdUZlU3hlMnc3aFdSdWFvSmFGRjUwM0JDLXhfS2ozVHBPNmZHdWNCdFVqWXF2WmZpOHlyWnJNeE9PRko5ZzFsWnVYUFZPNGFrV0hpZmFrWGRWUWdUUHhraDhLSjBaRzVUUDZhQVBmcjF6VkhFNEQ1QkNNN3ZRNHVuRVpER3BTV2ExLXpSQmFKOUE4dGxEdU1PUW90X2pBam5BUmJTRXNLLVFnQ18yZ0hrclpka1E3cXQ5WlpCUHUwNFozaHA5LTh4RHpIM29jZVJBZF9wUW81M1I4SFdKZEJadWc2dW44YWJQc0E4OG1JV212d3g2RGxWd3FVdXJlV2NCNVM1Q21weWhaT09sbThjVXdULTJBWjBZQk9QUENUUmRfejlXazdhVjMtcnFxUGNVUXZkQlRNZ19iMDNzeVRuVkQ1SERoQXY1M05yb2o4dm5KU2NnUzBCd0xiQmg1Vk8zVExEMEZBSG5YSVh1X2tWWFhzYmRaX1hzWGMxbVZDUy12WFpMbG5fci1UZXBIYXl4Zk8za21jLUU4WmFST2lB?oc=5",
+          "date": "Wed, 23 Dec 2026 12:25:00 GMT"
+        },
         {
           "title": "القصة الكاملة لحادث ميكروباص كارتة الخطاطبة: انعدام الرؤية على الطريق أوقع 12 مصابًا -صور",
           "src": "Masrawy",
@@ -154,41 +172,23 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUFpKWVRqbjJlUjNlOGkwRkdiRWkwc3FVOEVKQ1BJMElramNEak9ncDAxNXNnNm1xRDVVOEhrLXdtSVl0Y09XdEpTd2VMYjA5anBjWlV3?oc=5",
           "date": "Wed, 23 Dec 2026 11:15:00 GMT"
-        },
-        {
-          "title": "خريطة قطع المياه عن 11 قرية في المنوفية غدا.. 4 ساعات للصيانة الدورية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13Um14bTRLWGIxWmF6Z3Rzd0w4SFc0aUhNN1NHTFFwNHVHN01RbExzdEFVWk00TUJkZC1WcjBCSTV4eDh2UVEyaVlid19oblF1R0NmVURnUG5BVHpB?oc=5",
-          "date": "Wed, 23 Dec 2026 11:07:32 GMT"
-        },
-        {
-          "title": "بالصور- حريق هائل يلتهم سوبر ماركت في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOLWRFQ2VvUnRvTllDZjZJQ3g5WU14RUx1N0pNSTFqMlk3Ym9OSUZwQTVHSXZkaFBhRGduV25KRmNIVTJKcXhlX1RzRXNPOXNjTk85U1RLczdLemh0YjMxMGNTTzJYdEU4RUtnUU5RRUFyU1oyQjJLSjVJbzY0aFc0UE5tM3pCcnBKM0pybUxDaThtVm5IMUw3cTNjeWtqV2NEMnYtUTgzS0VnZ2RiLWpEVFhwMXZhTkRIV1pyT1prZmdmeWtmRlpQOEVGZnItYUp2ZllhRFRpU0xWTWtwUFpDYTdhT2xkVV94N2dva1FyaUtOcWVVMU9fVWF0ZUtpcEFoWDBBc1MwMk9US0tSU2RGakhhNXpsNW1INmJUcHhYcS0zaUc1a3FoQTQ4U2NvRDRwU3VyYnFvWGZrVGpPbWg0U3RIZ2U1Y1BIQ1FFQUMxWkVlYS1HUFYxNlhSb1IxeE41b0ZHQUpFdTJHU1BwVmw0ald0UUhKUjY3azZUTTFhdTdTZmczZTNaRk4wYUtadFpYZmd6Q1hWNm4tSlhjNzhOdjgwTWJYcjNKTF9rUXllX29LZ9IBtwNBVV95cUxPSWhGNWVYX09TMWhKc0lIRHpLdWJJTmFNcUoxRDVzaVlMc2kwY1ZtMW1XQ3ZPdE1GRkV5ZHNadk9ZcDkwODdIcFZfbjJnVkF5bTV3ZzZYR0NJOUVGNTloWEU5aUxkbHBaNTJUMU9fQldwaHowd0JpVEFkSTlvTUw2SVd2R3Yzei01bUQ3WGdsNjR6czJ1c0VpUGU3dG4tZW1HRWJnY09oWG81VHdqd1FhSzBnRGFxN1d1MUc1aHhIekVVR19lY1dYMkNsV3hUZEd6UHRFLXpqTUgzM3kxUHJ5WGEySDFRbjVWYTZqX2h5NkZVYkZieE0wQXFnNTNPemxXNHZUVXNTSmJDLUs0UWwydmlIUzYwUmhpZUZ0MkJwdVBnUHZ3UDlfTW9zOXBzLXNlMzlzNUdiYmZYanZMRnVSdGNqUHRXMmk5UHo1WUFZSlUtYVhTdHM0THhUUkFjZ0MxdHhqbTJsM01fd1ZVdHAta1ZGYjZxRHNMNXNyYnV4N3lub1RJNUdtVVg0ZzloZ3ZjOHltQld1blo5OERkMFJ4b2VfemxlQV9IVlpGTnh3Slo4eWNwLVcw?oc=5",
-          "date": "Wed, 23 Dec 2026 10:21:57 GMT"
-        },
-        {
-          "title": "الإسكان الاجتماعي.. خبر سار لأهالي المنوفية (13 ألف وحدة سكنية)",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOYW0xNUk0YTAtWGJBb0U5em1zRUhkWlVUaFZFUlVwX0QyZVNLQm0tbXJDUVVfZFh2azNmOE9iOFR1QW56R05TUVhlUnFZMWloZHYwTDdsRVp6ZmhYdUtCTVZWTjQ1ZklkTkM5ZWJfRWlGR1NQTWNYb2wwR3Q5V2EtVUlMVUEzcndFN3JjSVZ5X3NjZDZ4Z0tWNjRSQmVKNVVkcTFUekhiTnZfRVdwQmZ5aEVPU2ZPT05IOE1RYld2TXN4OUphbXhXazBJWHRCNy1fM1lpajFSVXQycVpfMUJXX014alZSRFB4bVdfZXhJR3l3aXhmZGRmbG9lRDNMOTlWcEpYNkNDUmlqNjFXdTEzU0hERndydVByRHBsNjEzakoteFlXSFJTWGZJUHpabUJ6eGpGRzY5TEtWWHNXRXY1eUJCS3B1NkVWVi1XN0QzWmFZYjN5QkZ2TGp4Z0xBRU54cEdZVjJCM3pGYzRhNllzS0pxVTRZVTBaNnVmRnRkYmpVQ3hsQnNNeW1IaXgta3ZGaS1hbkYtMHJJUlNrWWVCcF9hSXJ2T2tVTmxYdUJESVJOTnVjR1NYRk13RG9za21IRERMcnc2SUxSTFZ0UXQ4dkRDbmlnbm44ZFllWnBtYXE?oc=5",
-          "date": "Wed, 23 Dec 2026 10:20:59 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "1:45 م",
+      "updated": "2:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6434.0,
-          "bid": 6411.0
+          "ask": 6429.0,
+          "bid": 6406.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5630.0,
-          "bid": 5610.0
+          "ask": 5620.0,
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
