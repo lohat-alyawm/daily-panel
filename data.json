@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:43:56+02:00",
+  "generatedAt": "2026-12-23T18:04:31+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "17:43",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
         {
@@ -90,9 +90,15 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "17:44",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي في مصر.. 750.9 ألف خريج خلال 2025.. الأعمال والإدارة والقانون تتصدر التخصصات بـ238.6 ألف جامعى.. الدرا…",
+          "src": "برلمانى",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT"
+        },
         {
           "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
           "src": "جريدة المال",
@@ -104,12 +110,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQUGktTGlPbGRGNEhMWG9EbU14TURZTERyNGx0R1c3bTJNSTAtUzh4UnZhMzVjYjdsWnZwRFd1YVVvaDQ1V0ZyNmxscTlNalVqRFpFWlFpV1BBXzNRRlRQTnRPY1ZiYnA4WEIxU1dEbVk4UjFXYW1QSUllLUFwVkJ3WUVia3RXRFVIN1BMc3JLcEhtSEdNU2c4OXFFN1B1dldnQXBuSWFXamphckRyQ0RtcTlTS1dqM2N6YU9kdzZmcTNhSTlhYXNSXzZfTmNRajE4V19KUjNpWDZaUm1xcm9Lalo1bzQ3MDRvd0FmTFk4NXM5Sk5RcXpBdXpOemozU1dXRWV5dlVQZTdjRDByLVlDbE5ILUVzVjA1c3dCRy1ZNTR1SmNFTFpRX2U0a2w5RWtmclFmWElGOWtDWkNEdmdCNVlrWXFBMHZVSmd4eUhnMVRsSW95WXdaenhueGlGdWY3aE5JY3djOTZpVmpuZzZjWEt3Mk81TmRlMlZTZktJTnBQSTBjZ3pPX2ZrWlJPN05PdmMzRC1JdXgtblUydnVVNldaS1o2V0JvZUZjT01FZVR2WjRIRUdFUzJDclNOY09SMVhxMV94Y1VQcUlrazFxdktab0E1dG1id3IwQUs4Uk04Vk1TT25GdWJScFY4TzZBaWZOYtIB-gNBVV95cUxPUTJJRDBMWkVSNU1NSFVBalgybTlqLUlkRzBMeUpIMDV5RUEzM1g4M2pzMUJWZVQyX3NraV9wU0pwaWhvOFk1ZVd2UGFmTlV3TU9DZEU1LUN3V1BTQmF2dGJMOGNMNk00Szg3Sk83ZG1Mbkh2bHE1QkduWURUME5Tcjk0ZXk1MEdMNk03b0k1ODhPRTJLdVJnd19rczItaDl6SUlrSktPZVRMbVN4cGdFTnp4TFRYR2g1cjhPVFFFZXE3bHpJTXAtaHBhb3podFJPNVpMWmNNRHVGUGJxZ3dSOTUyZmU5RnBIR0pfaHRwLXhoYTFXYlNsNG00Sk1FazkteWRrR2E2eGw1MnZWb3Vnckx3U3ZQbWZuU0U3WC1zTjdHVmIzd1pldDdEQTJvR294VFlLRmQ2a0JfaGpmSlVJOEw0ZnJDY0psVDN2OUdQMl8tYml3Q3hjZFFDU19HUjdzeEk5d3d2WUlJb1FBWFVaWmFpRGZiaTNmVFlDSEJ6ZlREeGZyczkxaGZ2YW95akJiUmRWMDBYLXZQa0c2ZzZnWnVuNWkzUFBwVWFvY3lhZmJIajBhMTExX1pTN1NGdlVaY3pEeWYybmI3bl8yMERXY1poLUhta00zV1JHRUxUTTJ0MDJuV3lGczY0V0NRVnNoXzBDb3RpejQ5QQ?oc=5",
           "date": "Wed, 23 Dec 2026 13:26:12 GMT"
-        },
-        {
-          "title": "التعليم العالي المصرية تتيح منصة الحوسبة مجاناً وتطلق بوابة الأمن السيبراني",
-          "src": "مباشر",
-          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTkp6ekc5aUV5bUJxYTUtbXUwUG5HcENuUEg4Z2RaeVAyOVhTZXBSZV9BZjdHeFlyNVdFSkJXZU9YOHdQQjR2T2tMOG1Xa19JeS1lQmt3Q2xKdXdqYUFUdVN1WmRrYy1YVWc0aE1mYm5uLXhjWFAzY2hyblhWNzNLMnVWUXlrVFg0SG55N3V1QS1CS0JkV2Vzc1pFQXZvUWdDazM1QnptMDNNdHRpWHlOUThmTW8xU2huZUhaOGRsdmVRU0puYnR4Wndac2pCZmN5a2hvcTk2SFpGMW8tQk12dHE4VnBIOGJOWjAzb2RrZjBpUEVBajA3ZFptY21CeTRZbTBtZkVNOWNWTjhvUWpRTDdjTzRtMlZCTzJCdDhuMnBFQ3h4NDBURkozVFp5X2xfaDN3ZW1DOGQ2eVFudXJnTGJnRkRVMEJUbks5dTBxaEdROHpVYzRLTTFjaWVLbmRTOTIySWZIaF82WHR1WUlySkJDRTRqOEQycFI4dVg4aF9MOHMyaUFkTWFLQU5CUHpZaTZkR2NlaWFhYWRmT3hBeWpxY0N3ZnZMQmd3d1pBckVRcENrWkQ5TDZ0RmJhM2pDX3ZrUDh5UkQxdkhHZ0hiWnRkMXVZU1NjZkxrNTdjeTFGcDJIMXBGUzJBdV9QdTNCbEZYN1NaLTVzZjRPMHJGQkYyS3RnQ1B0bXZVcnBkZkVzODItSkxFTUt6aGFublpKbDZlbXFHbTlPZkxXdmFTczg3RHluZEtHeFRqLTBVRUxJNmdncWticHluQzd4bU1Eb0h6aGltay1UWTZZV2Rv?oc=5",
-          "date": "Wed, 23 Dec 2026 11:29:23 GMT"
         },
         {
           "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
@@ -125,18 +125,24 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "إكسترا نيوز: «مدرسة مصر التعليمية 16» تقدم وجبات ساخنة للطلاب في شمال غزة.. فيديو",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNejZQMDVXSzUxMjV2cElKSmxBaEFIU3hIdEpBb2FBdjR2WDVmd0RxNzVkcVJncVdpQi05VnNiRHRMeWpBaF9GYXVkQjZ5ekFWV3hLYkV1MnRMZ3paRUFxU2dMaWdOem5JaUJxV3JTOUtyTHdBUXRzdUhvS3IyNGdZb0ZqN1YyMEZYa2dhTE5kWXZQOC12OV83TVg1Z1QzNExPMWgwc250eEljcDRiay1yb1d2N25OOXlHdEtmTjJub1RTM2daczFxbmZfSVNvWVFTcEFPRVl4b240T054cF9oTldnZ0NZQ0JaZl91aFQwR0R5c1k5cGpuNkxEVHdQRGlEWFNnVVp2bUtCN1FRam1YeGp2dGJOcVJXMERjWW1weFcycnMtRUJ5dFM2SjJ1dG5xNHliR2RjTFMxYTB0M3Zhd3VoV1pJLU5RYTgyblNiTnl5d0FoeTN3OWtRcGRpXy1HaGRtNWJ6NjZjbDhhcVB1Y21XeDlROVlKRWhQMFJxZXlDQktydGhObU45c0dCVGZ1OUJlR3JkZDUxRHpvZlVrRmdBaGIta3lyczJJdFJwLWgzTWdudUs2eU93ZXVsR0paYkhPRTlob3hrc2dmWWM1SF9aY1pGSzU1X1ZTYUFZS2h0MFktNmRmb2tKa3J4WTd2dGfSAewDQVVfeXFMUEFibklZcDA2bGdDQUUzbTZsbmZrNGl3Ry1CcE1ISlZ6NXliVlk0VS1mYzJibTNVcnZ0TFFJX2JHcjFkbVd6b2l2MU5URHpWcjBIVWdCakNfU1A0RU9aQkhrSF9CSVhZQ0oxR3FnQzZvVllqMlFwLTQ1T2hhcUp6MEpPWFdJS1BzWjAxVlBtS0pWSjJDaC1lWEhoME8wS3dnaU9pdG5qM05meWoyWjk1bnhzaUUzMUdLdjF2VG1iR2JPV0dhN1RlUXl0V3JtODBVR0FaTk5HXzRCMVJSVHA1UmJaWWxtWmg1VFl5b0ZhX0t4M0NtNE5nSUh2aDdzNzR4Wk8wRHBJSVpPQ0dzTjBiS0gtNElJTjdaWkZETTNrbnd1YXNreFRTU3dsT2tZeWhwN1NRcDU3R1FIVzB1dmpQSzBra0diMTNpYlpONGNlYWRHd1huTVRIVlpUaklUMFFSQUk4cGVPS255WWNKN1RVdDFsbTBhTk1ManNtRWdXWWw4UmFjQ2drQTU2THk2LUJhdFBJUnZLdktXRDl0bE15T2kyMUYwQzVfcG9fNVJoUHhpZ21uVVZXYkl4UEFGT0dmSXNGTVV2SklobElWaDdhcGp5cEpVclFDUkQteDd5b3lwREdnWHRYQ3lodkh6?oc=5",
-          "date": "Tue, 22 Dec 2026 20:57:00 GMT"
+          "title": "التعليم عن بُعد يصل إلى 4 إدارات بمطروح.. شاشات تفاعلية تربط المدارس بمكتبة مصر العامة",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kekttNFM2bWhjYVZIN0NzaWQySjdJOUFFSUxBQTFqcWljSnZnRUl4RlZQeW03NkdfZEJYZW1xNXVfOHVfSHBZN3NsQVAzSGlrX1B0Vjd0SER6TEVaTGww?oc=5",
+          "date": "Tue, 22 Dec 2026 20:30:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "17:44",
+      "updated": "18:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يهنئ محافظ بورسعيد بمناسبة العيد القومي الـ 70 للمحافظة",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOZjF5SzEyZ1UzZHZndkNFcnpVOW5MT2thRm9DeTFLQTF3QkpZZ3ZUX01vaFJMYTlvSEZfbWNaWWhEWlhEVDV5VmpOVFlSUGZXTlNNd1dFcmxRN0loMFlDZjJqS215TWgyNkdKYjU3ZU01MDBGeFdUazlXYUhSWFJrbW16eWxmdXg0RHBEREpHMFFKQVhYeDRiMHA4N1B3aXpJYjlXM0xpOTFJNjlMbDhfQ0VXWGI2SGQ2a1JVT0VKbzhjczYwbE1YTTh3U1RabWJGZ3dmdENqSElyR3dXWG9GMDdGTmNVMWNqQmV6Qk1ST01LODdxbXFKT3B3b3FULTYzazY2QVZfaGtWR2FtRVY1cGhVUFhLeWRyLWl5VDRsME5ZSWFLQW9UWjhHUmdkdHpTajNJSlVyN043ZmR2TF9EU0trVkdNZFBDaHpMaGlNeElLMGxoYk5Lb1JHRi0zRkI2Z1J0U1ZRdEphUjJtT2t6bUxIbXo2cm9YN0FkT01hb3N5UlRCbHlqMjlvSE5VZXI5bm9YWlIyakY4eUpkUG5PSi1VTEQ4QjE1N004VWU4bUpuaWt5dHdJNHVqU25SdTJaNGx0WS1CeXdnck9xTVRnRVlUMkxON0JRb0IxWHdoaVZ2MUlXWHlXWndJWERjZHBzR3lidmMyb3N6dUh6SXBXZEkyMm9pZlZ1azREX0VFOENRYk9lS1VlSG5GbTRDZFlyaUxvdnRwcnc0allaXzJ0RXpfdUE1T1luV0Y2Q1g1M3NiY1RpMTQ4?oc=5",
+          "date": "Wed, 23 Dec 2026 15:49:00 GMT"
+        },
         {
           "title": "رئيس جامعة المنوفية: نقلة نوعية في كلية طب الأسنان والارتقاء بالخدمات العلاجية للمواطنين",
           "src": "البوابة نيوز",
@@ -166,18 +172,12 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zb2M1SVZ0emJhX3hoZEJST1QycGZOSkgwRjN6NzNadXN2TXRPTnNRUTlSaTVMWFJlM1hacWVKYXFkUVRwclBXSVJwdzFzb1RDNmc?oc=5",
           "date": "Wed, 23 Dec 2026 12:52:08 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتابع ملف الاستثمار ويوجه بتعظيم الاستفادة من الأراضي والأصول غير المستغلة",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPWHRqNm5QV18wbmZQeTFFTkgxT3ZZVktPZlNpYl91OGVOOWJ0N2R4bDE5VC0yd3pZUnpTeUg1VGJ3aHJ2UWpHMmpvUFBUU2h2Z3JwcTc4WUZ2eTBXLVpzTWVwZ0VTTzl5cFc4M3dsMVNZeXVILVBWc2FuY3RoZmkwMHNaSnhvdnUwWHhMZElrRkg4RGNKbFRpSVVubGVSUXpiaTFfdkZ6WWZkb2llM040UDZGbGdfb09DS0ZfUk9qR1pVRTM1WFUyd2xtdGRwNWhGMkltYmRMZ1lwYzRDTThmOW5NQWhOQ0RRNzlmUkZfUTNLbi1XbnlmY2F6anlZSnlIY285bXFjR0lsOTMweDFtQ0Vfd0FZZVgyQ1V6QmVUTXdGWjJGUWJMYUNGOVlBYzFFalpRcVpWOEVzTVBWQ0VuMWtSbTdGaGdlQVVVLXY0N2VxQ2xLY1pNM0lmcTh2X0l0bnptWk9BY2lpSVY5QTF0Q0ljQzQxOG5WWjNPc3UzbTBjWXBJ?oc=5",
-          "date": "Wed, 23 Dec 2026 12:47:55 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "5:15 م",
+      "updated": "5:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -187,13 +187,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5590.0,
-          "bid": 5570.0
+          "ask": 5595.0,
+          "bid": 5575.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4804.0,
-          "bid": 4787.0
+          "ask": 4791.0,
+          "bid": 4774.0
         }
       ]
     },
