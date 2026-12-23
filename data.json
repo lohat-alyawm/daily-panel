@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:06:08+02:00",
+  "generatedAt": "2026-12-23T03:55:39+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -46,10 +46,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-22",
-      "updated": "03:06",
+      "asOf": "2026-12-23",
+      "updated": "03:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
+          "date": "Tue, 22 Dec 2026 22:39:10 GMT"
+        },
         {
           "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -61,12 +67,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQTnBKcXA2TnNodlFCQWVaa2ExQ1EyOXV1TlZma0Zlb0hQX2w3SFhLcWYwWl9YVjNreDFMVjFzTWZRTzBYZ3p6ME0xREFLY1VaWk9BRkFCc1V5Vjl5bFhHU3hlMlE1ZUt6MnRDRzN3QU9vbFJQb3RvcTJ2cWs3bVczcms5SW5NWlBkNExrQUdiWThramF4REo3VXZiRFZaVldBcS1PNTc4enZHLUs2M3g4b2NMVEZLYjZ0NkJ3elFQOFcwOWRQdWpUeEgyZ1pRbGxfS3dLWkI4b19NajVxZEIwTzd6N1FoYUhVUjNKRVh5MWlwNlJ4Sm5vLW1EZjlabkJCMFNFWkZtQURWbDB2bkJtenV2YTJlMS00SDNxdkFxQ01jNFhhblVpamg0SUJ3R2NuR25vbERyXzdYazVOV3daNDJoYlRaRXQ1dFUtZEdyUXlOTVJLNzNUWkF6WWdyTWR6cUloNHNsRHE2ajV1aHVYRjhpX05Cd0JSQXltbDRDNUQ3SWtVZ2NUd2FBSGJWbEgzd3RvLWoxWGhtbERfdW1oNnQxU3dWSmdDVEFiVDQ1VlZTOHBwQWVxZU1tdG10Y05QNzItVUFwUkRFWFZES1QyVk1WU3RHVmM4dmVFeWJjaW00bXVwZDB3ZU9FcXBrLS1RSnp2SUtJeUR6M1pjdFM2cFJpSW1ZeEx2NUlrcy1YdERqVjFuSFFMdWd5R1NWeU3SAZoEQVVfeXFMT1hEUUpVZ0dXdEt1QXhtOUIzNmVqSkVGY3RlSmxUY2c1ODJYN2R2TlhBM1JuRHdiUGl2NlpncDlIem1Od3pUaWpPT3o1RmlhYUFkX3Z6RHdOTmNoNk43ejhqWXhEZXBHSFRHM3RyZGEyODhHX3BYa2RPUC14SjJfemM2WkVuSFpZbGVMT3hBM3Y2Q1RKSXFfUjRDajNCcFM2WldxOW9UYlhscm1odzNOWlh5SHNWUFpsLUtDelpKZ3A5QTM4VXdvRUtXQ2NLbXpYaEdnR0drSGNPaE5HSmN5cjZQOEVhSGVzODA1dlNvUlZnNTRjOGRFZWNhcEc1Y3NRS2JkVnp5em9PdGh1RlpHeUpYczl1RXlqeGpENUZpaURVb0tFcWwtdFl6S19oczVwWnRYaDQyZTRVemlodTNzWUppWHM1X1Y5c2Jxb3J6cUUtYzE5VHljdzZzQUQyRW5lQTdwdUliTzJScVVqWU05eXV4WWFpdUxxUzNqWFdKN2pQYkFiT1MxWkxTME5jal9wOGZMbTU2RkNOaTdiUEUxZGEtLTFsRkVybFpBRkJfbDRMQVM5SnNCMm14UFdyTk9DRkdieVVRVHVwWF9kQUhVQ1lIRjVJV0RjandlWGJBQjl0ajd5YlZIbmFpX3NpQUplSzYyazFkakZDd1JSNmgzMWNJRk1mSFVzcjhrdXo4TGE4NDJJSjlzV1FLUQ?oc=5",
           "date": "Tue, 22 Dec 2026 17:43:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك تستبدل مركبة معيبة بأخرى جديدة لمستهلك بشمال الباطنة",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
-          "date": "Tue, 22 Dec 2026 16:39:10 GMT"
         },
         {
           "title": "«تجارية الجيزة» تستضيف وزير التموين ورئيس حماية المستهلك",
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "03:06",
+      "updated": "03:55",
       "source": "Google News",
       "items": [
         {
@@ -104,6 +104,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNejZQMDVXSzUxMjV2cElKSmxBaEFIU3hIdEpBb2FBdjR2WDVmd0RxNzVkcVJncVdpQi05VnNiRHRMeWpBaF9GYXVkQjZ5ekFWV3hLYkV1MnRMZ3paRUFxU2dMaWdOem5JaUJxV3JTOUtyTHdBUXRzdUhvS3IyNGdZb0ZqN1YyMEZYa2dhTE5kWXZQOC12OV83TVg1Z1QzNExPMWgwc250eEljcDRiay1yb1d2N25OOXlHdEtmTjJub1RTM2daczFxbmZfSVNvWVFTcEFPRVl4b240T054cF9oTldnZ0NZQ0JaZl91aFQwR0R5c1k5cGpuNkxEVHdQRGlEWFNnVVp2bUtCN1FRam1YeGp2dGJOcVJXMERjWW1weFcycnMtRUJ5dFM2SjJ1dG5xNHliR2RjTFMxYTB0M3Zhd3VoV1pJLU5RYTgyblNiTnl5d0FoeTN3OWtRcGRpXy1HaGRtNWJ6NjZjbDhhcVB1Y21XeDlROVlKRWhQMFJxZXlDQktydGhObU45c0dCVGZ1OUJlR3JkZDUxRHpvZlVrRmdBaGIta3lyczJJdFJwLWgzTWdudUs2eU93ZXVsR0paYkhPRTlob3hrc2dmWWM1SF9aY1pGSzU1X1ZTYUFZS2h0MFktNmRmb2tKa3J4WTd2dGfSAewDQVVfeXFMUEFibklZcDA2bGdDQUUzbTZsbmZrNGl3Ry1CcE1ISlZ6NXliVlk0VS1mYzJibTNVcnZ0TFFJX2JHcjFkbVd6b2l2MU5URHpWcjBIVWdCakNfU1A0RU9aQkhrSF9CSVhZQ0oxR3FnQzZvVllqMlFwLTQ1T2hhcUp6MEpPWFdJS1BzWjAxVlBtS0pWSjJDaC1lWEhoME8wS3dnaU9pdG5qM05meWoyWjk1bnhzaUUzMUdLdjF2VG1iR2JPV0dhN1RlUXl0V3JtODBVR0FaTk5HXzRCMVJSVHA1UmJaWWxtWmg1VFl5b0ZhX0t4M0NtNE5nSUh2aDdzNzR4Wk8wRHBJSVpPQ0dzTjBiS0gtNElJTjdaWkZETTNrbnd1YXNreFRTU3dsT2tZeWhwN1NRcDU3R1FIVzB1dmpQSzBra0diMTNpYlpONGNlYWRHd1huTVRIVlpUaklUMFFSQUk4cGVPS255WWNKN1RVdDFsbTBhTk1ManNtRWdXWWw4UmFjQ2drQTU2THk2LUJhdFBJUnZLdktXRDl0bE15T2kyMUYwQzVfcG9fNVJoUHhpZ21uVVZXYkl4UEFGT0dmSXNGTVV2SklobElWaDdhcGp5cEpVclFDUkQteDd5b3lwREdnWHRYQ3lodkh6?oc=5",
           "date": "Tue, 22 Dec 2026 20:57:00 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Tue, 22 Dec 2026 19:25:09 GMT"
         },
         {
           "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
@@ -123,18 +129,12 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yM0FmSVBiaVAwVFNYM09LekZEeXhhbkstUXljN25naUVkUGFoY3lxb1g1d192VmxwZlZfNDFTc3pHREYwa3c?oc=5",
           "date": "Tue, 22 Dec 2026 17:06:30 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "وزير التعليم العالي يفتتح منتدى هواوي مصر للتعليم العالي الذكي 2026.. ويؤكد تنفيذ مبادرة لتحويل 8 جامعات حكومية إلى ج…",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMiuApBVV95cUxPR2MxbWdXVlQ3TGNDNHNZTzNfUGdDT3ptNVJPb0tJQkJ2R0tkMXhtb3ZxXzlVV2EtbXRQUU1EdFZOSHdxVllsYklfbTJ5WjQxUEFZS3laellkcVNKTWRtVFR4a0p4b3hYNkI2STZSTi1BemFrSVpVb2xHVVVEOWE1a2dyZEZKMUdoTlZua21mdkR5WXREbi1rWDhxX1JNcGRkbnZUelRRaDMwZHdJMFM5WHN1bHA4U2tGUkJ4NFlUcWtvMUlQaGVjenlwSDhfaDNTRERKSEdsaU5lVDdIOF83T01RcTlCRE1VVzBfZFc2M1dXR0dlaWw1VDVQTEc5eDlLYmRvVWJXbTJfQlNEam9CdmMxWTVWNkI3SmtJd194cjF0TDNCSnNpenVfdk5ObXYxeFpHbHNWSFZDWEFDY2xyYUlKeG5aU1paRU9xaTlnSDFLdUg4NDIySGQtWDIxM2FGTjhMNnZudVJxajVBMC1IcTVZaElWZEY2NTQwTWJYbzAtak5nV21FallYN2dGWlNQaGFnOUU4TEhUdjBfbS16WkxTWUVuTGxMaXp5LUE2cVRGV0Q4d1FpZV9HVzE3YUdjUGRFdWtJX1dobHdvWEh5MENCQ21ETjVzaF9zdXl0R0sxUFRSYW5Kc3E5RmMwcFRrQzBJYmE5M2xmaEJlLXB4eHlURTVRcllEcjZzYndVT3lqNmVoZm1JRS1WZW10SmF3MjBlT05qM1JyZUw0ZkRhOVBSbnRKZGtfT1hVT3pOMzNBaG1UZWtwczJ6eTZtOTZQN2lYZ1RyQlM0Q0Y0QWNiQW9FbWZ4Y3h6UEVqRk9Kb05pNkZsalUtdkhFc0pjMWFRanJ2Z2pkbXc5V0QwNVlWNmVCSV9HaktUQkhvZjgzVEg3QVJ6NlppNVF2SnZXTU10T3NyR1k0cUNiVDJVdDg3c2d6WWhQQmtmd1R2OTl0NjYtdnNBUy04QVBXcDhIUkZnbXg2elYyakhLX1VSdXRrc3U4b1g5WnNpcXQ3QTNTUk9QaC13ekFGRHkxN19TUFg5aFAwWFNuQ192S0s0aklyMGRlMEJWZDludzdCWWQ5T2lvbmYxeFZHdjJ4blN6UjV4VmViNkxuMlJJZ0VISXYza0o4LWpBQ1NDb3hOVnBTdjZxdUhJRDhsUnVPbEJIVC15Z1ZXLXFYNndpTFVvUUxkeWgyNWZqcF9NUV9McW1rYlJRQkFoc1BCa3A0UUtESjFpN3QzYWJzZzFqZFFUODNxLVJSZEVHZENtZjBBYy1EcENCNnRremJILVVibXRtUGxZdEFLd0doZXhMcFhFRkctYlBOQmkyUXkzVDlzUEk5ZlIxR2JJVU5NcHFHcDI3ZFRjWDlMdmRPLTJSQzZFNFpTU2hYaFlJbXBDR25rRVBZQXVGRzRjOUpzX0NsVUlWSHdyOXdMU0o1MUVrY3dDdzcxdnJTT193X3VKX0VmZVo2ZUdMNUlHUm5lbnlBRkljRlNPQi1UeGtpNGdnWTIzdmUySGRBalVGX29SaHdHZUFHaG9rdUhOTGI2ejVJSDhJM2VFRGZ2cFl2cFp1T0RwdzNqNjdiWlpWZkg2eVpKRkQyTEJWUnJ3RVdWNUFaZVNURmVPcEFtVTU2Y1Y1YThVRG9GdmNuQXZ0OWhmMVkyMmlSUWJSQ2QxTmNwNTdvQlJQeDFTRzM4am9WLUxKRUl5UGRQTldtMjVaSnlhRUtfT0hpcTJrZy0zYjlZVmE5MVYtckRKalJzcXJNangzak9RVlBRUjdETHJNUFl6?oc=5",
-          "date": "Tue, 22 Dec 2026 16:41:35 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "03:06",
+      "updated": "03:55",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "2:45 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
