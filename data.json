@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:51:05+02:00",
+  "generatedAt": "2026-12-23T15:06:15+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -134,9 +134,15 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يوجه بإعداد قاعدة بيانات محدثة لمعدات الوحدات المحلية وتخصيص كود تعريفي لكل معدة",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zb2M1SVZ0emJhX3hoZEJST1QycGZOSkgwRjN6NzNadXN2TXRPTnNRUTlSaTVMWFJlM1hacWVKYXFkUVRwclBXSVJwdzFzb1RDNmc?oc=5",
+          "date": "Wed, 23 Dec 2026 12:52:08 GMT"
+        },
         {
           "title": "محافظ المنوفية يتابع ملف الاستثمار ويوجه بتعظيم الاستفادة من الأراضي والأصول غير المستغلة",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -166,34 +172,28 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNVkxOVElxWGpyVmJwTlNsX1J3NEVKUGczRUxsR0tPTXhQVDhEMlFIdXJmOUE4Q0Q4Wk94VXN4bzFqZjNveU5EY25PdTZ3ZW1HS3lJOUEtR1hhSm9ITnZWQjJBajRIQXpRM2JfZE9BX3FzLTVEbkY3elRfZGZGdmFCeDRFYzBKUkxuYVZaVENZbGx5R3FpUXd3TzRsSkJrSFppc29NeEdoMUxkYXgxdWMtdXo3bmx0Vm5YWXlMb3lMWllYajJEQmpDYThPRVdIYl9aMXUtRlhHdTlKQWdOdU1BM0ZHYWNkTjJrWXhXVTk4SU1RMWZtMmxQd2ZsMTRHREZVcWY5RkYtcEhyZGdxSnNyc3ZkdVZRUkdYSnJGc0dKc09QUEprQm1LWmg4aFVqS3IyOVRGNVBBUXI3YzFoRjNjSTNZRHd5NVpJOVl3Smt1SlJCeDFmbmE2a0laRF9GdnU1WmNOQTRaemRrT0toNzlNekY5ZzlLQy1nTnVacWJIQW5WTTREdlhvZXBVc3RHeDIwTUljeTdtTi14Q21LSl9pM3g4ODBBWWN5akpTSVdKZjhNSWNVRWluSWhJRGJVS2dFNGxIT3NsUFcxYW40MElXa3F5U2JWT3NQS0NnTzRBaE1UQktQMjVncmI1NHRKQdIB8wNBVV95cUxPLXM1VVFtYjJGdGNhcWw4Y0dtQXpaTmx4aS14aVJrQmhNd2twVmhyZWdCdWwzTVhCOHNZLUVOazMyNnVYVDNGcEkzLUJwSnJtczdIUkpBeUlPT0JHeUxwU3MwZUtsVjhaVDlRMldMcXkzNWN2UDI4Zm1zbjNiUThxZTlETzAzV3NGWlZMSFRoazNKZHo3N2IycUNVLXV3dGZNQUVOZHhUR0pIcTVFYk04S3hIc0dxamcydTZfYUE3RVdSOWNWLXpDaHpnVEtsaHpyUzRBZGpJcXBsbF9BTXdqV0w2T01vSnlWUmFBTENSY0RERktIZjE3aWpRcE5qYkZTTkhXZU1pZVZNM3h3Z0lJSmVPRDVDeFlmczZ4YkM3MFpJdE5yUFNrcHZXUDB4ZGlhZDcwN1dMdTZIYWVYOFBGaEhKWFNwaVZiWlZOT01HTlVHT25PWEVRQkZOSTkwMDVmSTdJWEdEdHhQXzJuSi0teHNpb3RPeVNuWDVPUFFobG1lNUNRQ1dadGl0cVlQUEFEYnFBRG1mR3BCSGczYzVXOUtnXzlucGJTTVZfS1AxdG9hQndQNExBVDBlU1BLQVhRQllpaEtheVNxY0hMeGFwb2Z1RlQxZWVVX2VjNTRJQnZqeUFlWUR4RWg5XzcwNkxpTWlR?oc=5",
           "date": "Wed, 23 Dec 2026 11:15:26 GMT"
-        },
-        {
-          "title": "إزالة 36 إشغالاً ومصادرة خضراوات وفاكهة وتسليمها لدار أيتام في حملات مكبرة بحي غرب شبين الكوم بالمنوفية| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUFpKWVRqbjJlUjNlOGkwRkdiRWkwc3FVOEVKQ1BJMElramNEak9ncDAxNXNnNm1xRDVVOEhrLXdtSVl0Y09XdEpTd2VMYjA5anBjWlV3?oc=5",
-          "date": "Wed, 23 Dec 2026 11:15:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "2:15 م",
+      "updated": "2:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6429.0,
-          "bid": 6406.0
+          "ask": 6417.0,
+          "bid": 6394.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5620.0,
-          "bid": 5600.0
+          "ask": 5615.0,
+          "bid": 5595.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4826.0,
-          "bid": 4809.0
+          "ask": 4813.0,
+          "bid": 4796.0
         }
       ]
     },
