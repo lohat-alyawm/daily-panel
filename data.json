@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:02:07+02:00",
+  "generatedAt": "2026-12-23T22:35:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غايم"
+          "value": "13° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "22:02",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "22:02",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
         {
@@ -124,18 +124,24 @@
           "date": "Wed, 23 Dec 2026 13:26:12 GMT"
         },
         {
-          "title": "التعليم العالي المصرية تتيح منصة الحوسبة مجاناً وتطلق بوابة الأمن السيبراني",
-          "src": "مباشر",
-          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTkp6ekc5aUV5bUJxYTUtbXUwUG5HcENuUEg4Z2RaeVAyOVhTZXBSZV9BZjdHeFlyNVdFSkJXZU9YOHdQQjR2T2tMOG1Xa19JeS1lQmt3Q2xKdXdqYUFUdVN1WmRrYy1YVWc0aE1mYm5uLXhjWFAzY2hyblhWNzNLMnVWUXlrVFg0SG55N3V1QS1CS0JkV2Vzc1pFQXZvUWdDazM1QnptMDNNdHRpWHlOUThmTW8xU2huZUhaOGRsdmVRU0puYnR4Wndac2pCZmN5a2hvcTk2SFpGMW8tQk12dHE4VnBIOGJOWjAzb2RrZjBpUEVBajA3ZFptY21CeTRZbTBtZkVNOWNWTjhvUWpRTDdjTzRtMlZCTzJCdDhuMnBFQ3h4NDBURkozVFp5X2xfaDN3ZW1DOGQ2eVFudXJnTGJnRkRVMEJUbks5dTBxaEdROHpVYzRLTTFjaWVLbmRTOTIySWZIaF82WHR1WUlySkJDRTRqOEQycFI4dVg4aF9MOHMyaUFkTWFLQU5CUHpZaTZkR2NlaWFhYWRmT3hBeWpxY0N3ZnZMQmd3d1pBckVRcENrWkQ5TDZ0RmJhM2pDX3ZrUDh5UkQxdkhHZ0hiWnRkMXVZU1NjZkxrNTdjeTFGcDJIMXBGUzJBdV9QdTNCbEZYN1NaLTVzZjRPMHJGQkYyS3RnQ1B0bXZVcnBkZkVzODItSkxFTUt6aGFublpKbDZlbXFHbTlPZkxXdmFTczg3RHluZEtHeFRqLTBVRUxJNmdncWticHluQzd4bU1Eb0h6aGltay1UWTZZV2Rv?oc=5",
-          "date": "Wed, 23 Dec 2026 11:29:23 GMT"
+          "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSUtkVnBUemNJbTVkcllUd1JSX0V0WjNPZTJGSW9rbVJzN1psdlQ1WElvelp5S2Q5eWVuUTc5X1RoN29rYVE?oc=5",
+          "date": "Wed, 23 Dec 2026 05:11:38 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "22:02",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPejJCTXN0cDJBRGxTVDh5ZVc0ZklzallaSnlyNnRxbFItYWhNV2dGVU1udDJLaFN0MXQwdXVhd241bUU2YTF2RjYwZC01RFdUYlRnclJlRHluRkdmcnZtWWhhMktSNnFLNlRVcU9QNXAwWUQzcENMdWVxeWFoSnBwZXJxUG13clNiWjIzZlVGcTVHZ3ZQWU45LU5DbWVzb3pieXlGcmJMbWlheDhkcURuN0dOME9Cbkl6ei1jZmphU0hUQU9RVWpvTENlaFRiamcwTEhhUGhMNGlUaEdsbGNlbmh3SmRWbG9UclpMdmo0a0xkMU5wQ0h1aDJVS2d5Z2h3TG9DOWdjUlFmcGRwY0dCaVpud0VyeGlESjZ6cG1GcUdlTXpSSl9SampuN3ZJczhFcUR4NHI2YkExUWxuM3Bld1ptSUFnc2JBeEdLNTgzNXZDZHllUVF6MzlhdW5EUFpFZUJBcFhoSlZQYmU5d3FrN0lUYWh2LVVhQ1ZTMjNoSnBNT2FWbVRUQlBucnJ6d29JNVF6OEMwYXEycFpsTEVtUC1fMl9ZaUIzM3N5cFV0UVBGdF9lWWVBT1BHX3NBa3ZkZDVsaENmRlhBdGRxTUhfSWVRUF9idjlORjc3TzJlLTlibDZPbkFBWUtwQkdWMzJveUFBQnY0eUl5Wk5Xb2JfMmplTGxhNGt1MDJENWRPUHdtbkVBNHRMbjA0WjdfZWpxTXpmUWoxSUdPSVloY1Y3UWpoU0w1STFHWFdHd2F5TlVpSE9pSnRnbVpsSWllUzlwM1VVa3loM19FRDZQeXRPLUdlZ0pTcVRDZGVmTVp3SFFnMDlhTFdNRGo0eC00S2FMQlNrM1pFZmFmZ2tGWmY5MUh3RWphV0Y5RkJZRmd3bTlGd2g1N1gtWmRvYw?oc=5",
+          "date": "Wed, 23 Dec 2026 20:10:17 GMT"
+        },
         {
           "title": "ضعف المياه بالأدوار العليا في الشهداء بالمنوفية لمدة 24 ساعة",
           "src": "Masrawy",
@@ -165,24 +171,18 @@
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUGQxWndRSHljajJhbF9xV2g0eUFveUhLM3o1RHgwS3VlRktaZDd0a0JyV29tWGRHX1huZHVYTUdRZ2RkWG9XRmZRSGhEWHhiYmZOYlJHU2pGZnFmS3lnbFJoMW83M0NGUGtTaHNCSldwQThaY3dtLWJpYlBoSmpUdkRIVnlJYnpoZXNnTEtUMzF1b0JYczZJNFNPQTRwWUREaVVvTC1NTTFBYTZOTGtaWXRjUkJMd1JtbG5BN3dCVUV4VW02UzZnajI2MHEzdTJHY3ZDRVhOVmJxdmZqVmgzZEFvNjUtNUZzdHBTeW5qb1RnVVU2cV9WRnd0UW5vOTFESklLZlhtRTRKT0lvaXNHZWcxTkRqa3BxbDdyR2FtM1BndFVKUGVkZmR2SGRGOU1CZkUzSFo4NjE4dXFyR05jZ1l0MnVfVVdFa0hpeXVKUHU1Zw?oc=5",
           "date": "Wed, 23 Dec 2026 18:45:51 GMT"
-        },
-        {
-          "title": "ضعف المياه بمدينة الشهداء في المنوفية لمدة 24 ساعة بسبب تطهير ترعة الباجورية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3Q3hSYUVKMXFvMk5mZEdLdnBrN2gzVzdWdzJpaVhBdGtJU1BNZndrb1RlSC1UMURfOE0zenB4d0lwTmJsWXdhM0U2Zi0xTndtZDNRZHZ6UnRHZjZV?oc=5",
-          "date": "Wed, 23 Dec 2026 18:41:08 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "9:30 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6423.0,
+          "bid": 6400.0
         },
         {
           "k": "عيار ٢١",
