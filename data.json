@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:07:07+02:00",
+  "generatedAt": "2026-12-23T06:48:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,27 +27,27 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "06:00",
+      "updated": "06:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "8° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "22° / 9°"
+          "value": "21° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "28° / 10° · غايم"
+          "value": "28° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "06:07",
+      "updated": "06:48",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "06:07",
+      "updated": "06:48",
       "source": "Google News",
       "items": [
         {
@@ -125,16 +125,16 @@
           "date": "Tue, 22 Dec 2026 19:25:09 GMT"
         },
         {
-          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
-          "date": "Tue, 22 Dec 2026 18:08:52 GMT"
+          "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
+          "date": "Tue, 22 Dec 2026 17:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "06:07",
+      "updated": "06:48",
       "source": "Google News",
       "items": [
         {
