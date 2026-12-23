@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:04:07+02:00",
+  "generatedAt": "2026-12-23T04:46:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "04:00",
+      "updated": "04:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "04:04",
+      "updated": "04:46",
       "source": "Google News",
       "items": [
         {
@@ -90,9 +90,22 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "04:04",
+      "updated": "04:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد وصول المشروعات البحثية إلى 15%.. “محققو المصادر” أبرز تكليفات طلاب البكالوريا المصرية في الجلسة الثانية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQ2xhdjV0bnVZbERNY2h0SVJtNl85YzVBOXppLVk2N3pyeTBKbVc2Xy1sam9hempFTFN5QmZWMHBtdkVSN1E?oc=5",
+          "date": "Wed, 23 Dec 2026 02:04:06 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNaklTbHFNNWVNRXlybUJNUjhBT1V0bDRQTE5ka0djMkl4ODJINmtvTU1lUzJvYzFmVDFEcUFGcVAtcWJvQ1NzMXhBbHNJVWpybEtrNU13QkVBSk5uMEFLRG9teTVEblhkSzVRSmZtNUJZNnVvclRONkJWMDFXYl9pOGdJU190TVlwdmJ2UjFWdWN3U1d1S0NsOEJPVjFvLU1nM1dIUkREQnBXWFEya01SU0ZDVEpvZlFrVUlqOE1kVnFLNklqS1JkOTdFZDB1bVI3YmR2S2F5MFoxZGlMdFhHaEozOFVoNDlIV2JPNVktaUQ2cnNXN3pSSmNaRGxNZHo3a2F5YkNPbllkblF0c2FaSmh5eGcyTHkxMmZVaVZYN0hwdWJlNzJwTHNmLWRkYUhDa0RVVE5OTzJPRlJRLVBVSm5fNHhhb2J4dVc5WERzLTRwSVdxenIzbEZrNzlyZy16ZXdMd0NXOVZvZFA5LUhIdk5VTFY2ZzFfWWVQeDhmVkdnWVVGdDZjU29IVkZYdXRwd19hRWRBVjNrOVA4LVZtUWRSc3lDNzFkVld5VjUyOVk2WThQclEtdGtqMDNzMVluQTNqZ0NHczV3MmpFcmRyOU1ZQTdFUmtZUUJZWjY5dHI4dmZFdnQwSU81MEYyZG9Pa0IyX0xvUDU5ekw1X1NwYVlaaHpBcFM3RlJDaWhfaXpaS1loT29oVnEwTmo2SlZTVnZyZUxHVjMzM0ZCZGROelV2OGJpbV9kenJmZGxpaXRsdlh1TDRJUnNDNzBmQQ?oc=5",
+          "date": "Tue, 22 Dec 2026 23:18:18 GMT"
+        },
         {
           "title": "كيف يغير الذكاء الاصطناعي مستقبل التعليم العالي؟.. مصر تستضيف مؤتمر جامعات الجيل الخامس 2027",
           "src": "مبتدا",
@@ -112,29 +125,16 @@
           "date": "Tue, 22 Dec 2026 19:25:09 GMT"
         },
         {
-          "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNaklTbHFNNWVNRXlybUJNUjhBT1V0bDRQTE5ka0djMkl4ODJINmtvTU1lUzJvYzFmVDFEcUFGcVAtcWJvQ1NzMXhBbHNJVWpybEtrNU13QkVBSk5uMEFLRG9teTVEblhkSzVRSmZtNUJZNnVvclRONkJWMDFXYl9pOGdJU190TVlwdmJ2UjFWdWN3U1d1S0NsOEJPVjFvLU1nM1dIUkREQnBXWFEya01SU0ZDVEpvZlFrVUlqOE1kVnFLNklqS1JkOTdFZDB1bVI3YmR2S2F5MFoxZGlMdFhHaEozOFVoNDlIV2JPNVktaUQ2cnNXN3pSSmNaRGxNZHo3a2F5YkNPbllkblF0c2FaSmh5eGcyTHkxMmZVaVZYN0hwdWJlNzJwTHNmLWRkYUhDa0RVVE5OTzJPRlJRLVBVSm5fNHhhb2J4dVc5WERzLTRwSVdxenIzbEZrNzlyZy16ZXdMd0NXOVZvZFA5LUhIdk5VTFY2ZzFfWWVQeDhmVkdnWVVGdDZjU29IVkZYdXRwd19hRWRBVjNrOVA4LVZtUWRSc3lDNzFkVld5VjUyOVk2WThQclEtdGtqMDNzMVluQTNqZ0NHczV3MmpFcmRyOU1ZQTdFUmtZUUJZWjY5dHI4dmZFdnQwSU81MEYyZG9Pa0IyX0xvUDU5ekw1X1NwYVlaaHpBcFM3RlJDaWhfaXpaS1loT29oVnEwTmo2SlZTVnZyZUxHVjMzM0ZCZGROelV2OGJpbV9kenJmZGxpaXRsdlh1TDRJUnNDNzBmQQ?oc=5",
-          "date": "Tue, 22 Dec 2026 18:55:00 GMT"
-        },
-        {
           "title": "هواوي تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTV3RBYnN0R3hMLW1WejUwTlFIekVqd21xb2JWaUw5eGxjUTBudmc0RWw5LURuSlU0MFNVbXBXdnJ2aC1qYzJZRFRQZHNyX3lzVGxwT25R?oc=5",
           "date": "Tue, 22 Dec 2026 17:27:00 GMT"
-        },
-        {
-          "title": "قبل الاستبيانات والمقابلات والتجارب.. ضوابط جديدة لطلاب البكالوريا المصرية خلال تنفيذ المشروعات البحثية| خاص",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yM0FmSVBiaVAwVFNYM09LekZEeXhhbkstUXljN25naUVkUGFoY3lxb1g1d192VmxwZlZfNDFTc3pHREYwa3c?oc=5",
-          "date": "Tue, 22 Dec 2026 17:06:30 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "04:04",
+      "updated": "04:46",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "3:45 ص",
+      "updated": "4:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
