@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:06:10+02:00",
+  "generatedAt": "2026-12-23T19:41:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -43,13 +43,20 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "28° / 10° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "19:06",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "“حماية المستهلك” تحذر من عروض الشاورما والفروج: تخفيضات وهمية ومخاوف صحية",
+          "src": "صحيفة الوطن السورية",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVnFaMzRHOHQ5aFA4d1BrSlQyNWpZVlV6Mk8tTTdXV29Dcjlmdk05c0dmRWhSdXFXSUhWUy02Q0JWMHdQcWsxaEFUSTJBdUVyVzVlSTA1R1VlRHowR3JDdzR3djhtVVlCMHJ6VkRiUVhjUjY3V1AzTFY4VHpRZE9GVE5JeGMxaVU4WjhvUjZFaGtMUGJ3azQ3TnhCcHllWEg3akIxLWdrQWNBVmVDM1JaMFBPWm5HUWRoRnBXQ1AxRzFEb1lOR2U1TFFSV2Rrem90NHctU0F5Nzc0RWQyVlg5ZFBQeWYxZU1VTGdQSTVrWktNNU9EaTRRREUyZ1JrZHpxTU9HemxINjdRckd3Zjc1TmV5NUJaV1J5ZFJqdlRyTk0xU21iSFNPTHZuVTRsREN3dGNCeUNB?oc=5",
+          "date": "Wed, 23 Dec 2026 16:25:40 GMT"
+        },
         {
           "title": "هيئة حماية المستهلك تضبط حلويات أطفال تحاكي التدخين في ظفار",
           "src": "Howl.link",
@@ -79,18 +86,12 @@
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSGdZVjVaRkZWUWdwTERobUJqNWlCcDhWNkUwbWg3UG5vQnM1OFhUZXgxS3VDSUxFdDZHcGllZ3lXLThOUDNWSnFCbXk3RnlNWnNxR3ZTMW5EQ29PYjVfSGlpMlQ2STVRa1dITjdwb3p6ckhJV2ZSenp5aw?oc=5",
           "date": "Wed, 23 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
-          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "19:06",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
         {
@@ -106,6 +107,12 @@
           "date": "Wed, 23 Dec 2026 16:00:00 GMT"
         },
         {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Wed, 23 Dec 2026 14:31:01 GMT"
+        },
+        {
           "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRU14U21GeS1ENDl6LXo1VkdBa0Ztc1ppcUtJQ0FIM1pCOHczTkhxeWFTNnJjTVZsNTE4QVlCVi00Q0EyTTU2TkkxZjZHNDREbmsxc04xV1NlUl9ZSDhTelJSZEN6c0daZEg5UDQ3elZWVG5ObXoxcDg1ZWhfQnFTV0E3WjlUczZYVjZsM3lfbEZaZUh0YmszZG5JNVpuZWp0TlFFWjBYSDFfc2RBMXpwTzI5X2pNcG56UjdWWFVqOEVFdDZTT0k3Nzh6QmZzV3lmcFhQaXo2d3BDUGxwNWp1QmNnRWp0WkN5ZEdrZ1NYTldjb0xKb1ZxNER0c0R2UEItTkg4cTV3WlhfY2M?oc=5",
@@ -118,25 +125,36 @@
           "date": "Wed, 23 Dec 2026 13:26:12 GMT"
         },
         {
-          "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSUtkVnBUemNJbTVkcllUd1JSX0V0WjNPZTJGSW9rbVJzN1psdlQ1WElvelp5S2Q5eWVuUTc5X1RoN29rYVE?oc=5",
-          "date": "Wed, 23 Dec 2026 05:11:38 GMT"
-        },
-        {
-          "title": "بعد وصول المشروعات البحثية إلى 15%.. “محققو المصادر” أبرز تكليفات طلاب البكالوريا المصرية في الجلسة الثانية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQ2xhdjV0bnVZbERNY2h0SVJtNl85YzVBOXppLVk2N3pyeTBKbVc2Xy1sam9hempFTFN5QmZWMHBtdkVSN1E?oc=5",
-          "date": "Wed, 23 Dec 2026 02:04:06 GMT",
-          "tag": "بكالوريا"
+          "title": "التعليم العالي المصرية تتيح منصة الحوسبة مجاناً وتطلق بوابة الأمن السيبراني",
+          "src": "مباشر",
+          "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTkp6ekc5aUV5bUJxYTUtbXUwUG5HcENuUEg4Z2RaeVAyOVhTZXBSZV9BZjdHeFlyNVdFSkJXZU9YOHdQQjR2T2tMOG1Xa19JeS1lQmt3Q2xKdXdqYUFUdVN1WmRrYy1YVWc0aE1mYm5uLXhjWFAzY2hyblhWNzNLMnVWUXlrVFg0SG55N3V1QS1CS0JkV2Vzc1pFQXZvUWdDazM1QnptMDNNdHRpWHlOUThmTW8xU2huZUhaOGRsdmVRU0puYnR4Wndac2pCZmN5a2hvcTk2SFpGMW8tQk12dHE4VnBIOGJOWjAzb2RrZjBpUEVBajA3ZFptY21CeTRZbTBtZkVNOWNWTjhvUWpRTDdjTzRtMlZCTzJCdDhuMnBFQ3h4NDBURkozVFp5X2xfaDN3ZW1DOGQ2eVFudXJnTGJnRkRVMEJUbks5dTBxaEdROHpVYzRLTTFjaWVLbmRTOTIySWZIaF82WHR1WUlySkJDRTRqOEQycFI4dVg4aF9MOHMyaUFkTWFLQU5CUHpZaTZkR2NlaWFhYWRmT3hBeWpxY0N3ZnZMQmd3d1pBckVRcENrWkQ5TDZ0RmJhM2pDX3ZrUDh5UkQxdkhHZ0hiWnRkMXVZU1NjZkxrNTdjeTFGcDJIMXBGUzJBdV9QdTNCbEZYN1NaLTVzZjRPMHJGQkYyS3RnQ1B0bXZVcnBkZkVzODItSkxFTUt6aGFublpKbDZlbXFHbTlPZkxXdmFTczg3RHluZEtHeFRqLTBVRUxJNmdncWticHluQzd4bU1Eb0h6aGltay1UWTZZV2Rv?oc=5",
+          "date": "Wed, 23 Dec 2026 11:29:23 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "19:06",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "لقاءات توعوية حول بناء الشخصية والتغيرات المناخية بثقافة المنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkMUQ4VzUxMXRoalZWMTU2ajhpZ3hXT1FNREFnSHZjMHFoWGJKRjBYZWlDelpNR2RWZC1xMTFUSlp0QU9pTEZ1WHZKYWhQdDZfZkwyQVRB?oc=5",
+          "date": "Wed, 23 Dec 2026 17:31:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور 5 مصابين في حادث وادي النطرون بمستشفى الجامعة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNdlRzY095blZWd3gySUIwTHpEWWRXSGw1UGdZX2VuS1ZLdXZXS05JU0lvdFFielFwcy1JYmdUaFNCMzhYbW5KRko4WE9YRy1NcEpsaGt1cWZJTDkxZlBXemRkUnNieXlkRUVfX2c5a096dHpjWnB5bTdOZ05SaFpmNEQ1V0RPMDVkZTVibWw3Zkw3WGJKY1JqX1UxbWY1MWQ3ZUZ6dnAwOWk0Z3l2dVhQdFNYdWRTNnQ2RlIwMHhVaFV3Rjd3UUdva1FTUXBjWUEwdXRtT0xVdnBKTlpIRjUzNEJrbE0zc2tmUlJqbVRiY2dWWldkUWJFSm9uVk94cTRNZGtiZzJ0ZXB6SFFQZEpYVnI5MkRrdWFLTGZ0ZnRhUVA4cnZfUncyUG5Ec003ZGVxTGlJb2MxU09oYVJUcVFzUi1NdklsT2Y5TFRieDNDU0xhRHRneDRxOF9LNy1HaWZQclVIcERKNTk3NkRTeE1lc1FuRWkwcDdPemdvblp6SUtEcjFuRTdHZFZhMXRYSTk5Yk5NRWE1TW42M3VnU2tRRUQ4YVk1RE43M2thdkxtRG4wUEVJd1Mtd0RCUGxBWmlRYWljbmhFVURqaGpON0UwcVUwTlZWVzM4RTBtclQtRl_SAdsDQVVfeXFMTW05dUFYR25CVnlVM1ZfXzl4YmpXWGxIVlE5Ulh0NjJqTlJ3ZWN6WlV4N0xqQVdoeWE2R0JzeV9YNGpqWHJBUTJKU3dVelRXNjRvTmp0eVJrV2t5THZCTjlkSndDcXVicW9UZVNmbTZZeU9QdVVkdVNLX0NzM1Q2TlY2LXRMc3JWcEZWc0xNMUV3UVMyaWtZd2I0SHpzWnRlclV6LXZTb3FJMl80UTI2OXpVNjRJMGJ3QVVZZ0puU19lWkVOdFcxY3cyXzg5azN3TlBNeHlzYndkS3FzNXI0LTdzMDdpendkR1RIR21pMXNpTVYwYXpjbkVMUHVKN0MtYW1FbHpMRmNLY0ZNTFFwZ2REX25JT3JJc3lfVDl3dFBlUW9pZlp0UXFUZWNnY1lWWUNWN2tjSlFMTnRhOTBnU2pLTXZQMF81ZzRtNWVUWXd1VDd5X2tZYkQ1ZjYzVlpONXpmV0R1TEpLV0Jvd0pOa3JzTmlWLXE5aDdDYVRQV1J1ZXRJWEJiRmFUbDBhNGtuRFFEdXBrb0MxVVFhZ251WDBOa0ZIOTJYOUtJbGlHRTYwa1ZRenB5WUp6SFNxV242aTE1WlpCNW0wTUxyb2h2VmRjVnF3blJfaVY1WQ?oc=5",
+          "date": "Wed, 23 Dec 2026 17:21:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور 5 مصابين في حادث وادي النطرون بمستشفى الجامعة (صور)",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPSDhEeW8wWTVUR1ZfY2JibVIwal9SeWhJR21vWmJseU9DMm05MjJNZEw0OGxLUFMxaE1Va2lPX0Y0cWNXMlZ1dExrUjF0UFVOc3pLalAwQ01lVng2QWlaQ2hFYlVKd2JEdlhSa1JIeHZsYVBGeGR3bkZtUi1zc3hzaDNrYldaaGFmV2k4V0ZQcE9fbnNFeGVVeHk2MlpQOFVZbFVUNDVzQl8yNGJXdV93ZXlLLVZkM0dRYktDU2p1UU0xek5pN09TbGU2TFVSN1hIYVU3X0FheTJodHhPVFBkSVB0X0M4WEFqanZmdUZ2VVBLX0pRWnI5a0VXVGZBWnJKMlI4ZnJzanZFeThac2dZNFdzZWxfcUdFTmNDczJKM2lWRU5yT1BOU2V1Q3pjc00zNlgtZnAyVUZOdFY0Y3A0NGZUTjg5VnA0T3NBM2RsamRRR0FYWHphelRRSC1SZ3VfYjRxUjE1bGl5OExDZUE2Y1oyZVBmUHlmRmZpYkNCbEJKQUI2dkxaSWNMblQ5X2VKc3VTZlNFQzZlTEhWYnpFZnFaS1RuSkRQNjJpelhscFlDaUV6UkF0clhFTnJhNC16cTgzb2dYbDVQcmRjWXh0YUx0MkZuS0dQTDJHNHBsanFpZGhac2oxSHJxN0Iwb1pDU1liWngycFAtemQ1NjBYdEVRSTF1RENPZDllX0dIOHZhYXJtNzRnZWhsc0lzMjJ6VHIzVEJaRmVOZF8xaS1YejhRdElJSEx4QTd3TUQxek94Tm04eEVfTjc0UkxqcDg5MlHSAdcEQVVfeXFMTXVhbk52cGdjdzh5UUNZMnJkVjBhaF9TTzZncGZsVmIxV0tfSmRIUk81TS0wbi1tRDA5bW1vM210V3ROTXJud0dDTy1Zc3JIRTRiT2tLVGEtUElONDczLWVYSTBXXzFNWFFWenJ4Q1dGOWFOYnptdW1DTmFJZHA0dE4yYldPV1I4WFR5V3paT2pXbGlvOVJYTmM0dllWdHRfa2F4Y3lkUnY0YjQ0X1ZhOVpEYjVtNjBmNjBuWGpOak5xQzFXNGVST2dDc0ttbHJXQU5zSUpqSk1LVGRuVGE3UEQ3ZFpUTzZLbmRqTU4yXzl3dnl4Tk5YelRMbzJJenNwcHI4ckJUZUVmdnNMV1FyejBnZjE1UzdPRGxyR1B1ektpOEFJQldOSmtlUFJsemlnOXZpeU1pRjBySlQ4SVNhY0pZRU1FYnltNzg5SjZUTHJMQUgxR0lyeWJEN0JZSWcxcWUxaXdMaTc3Ujc5dU9vbW9tTk42T2JfZTZFcEZDcmh6bGN2V3FwZGtvVlRmdm9IeWZ1QmlncGM1WXJmd3NORTZVZ21CbnNHT2xFYmZuWE53bHJzWVE3djhwU2MzakEwcFNhOEtnNk1EQWRDcEFPX1V5M2lkdWhwZUo1UUxkNGg3d1BlOENWem41OFZlRWVVc0I2dmZ5cjhTWGROcENyOUNzbExoYmRScUdkVU9FbzZYLUlrazUtaFhBc1YtbElBdkMtblByRHdPdEdIOHJxZDByQWpvU0FKd1RHX2dETnhFcXR5Z3VDS0VNa2tPaUd6QUlGZnNaZEk?oc=5",
+          "date": "Wed, 23 Dec 2026 17:16:22 GMT"
+        },
         {
           "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة",
           "src": "فيتو",
@@ -154,36 +172,18 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oUTE4dkRwQXp3U2RRMjhyTmJHcW1kVFFDUXZBNjFFa2VEaS1BeHZvbzY0OGFELXAyaUlnemVIOW10MzNtZjJxcWNESnRPekNNWDhkNmdtcXFrV3hy?oc=5",
           "date": "Wed, 23 Dec 2026 16:59:24 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة للاطمئنان على حالتهم الصحية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04clF0em91TTRUUXdpcmhSM1BDWlJzRnBhNFZzZzlraVh4R0Vfb2psZ3FWaDZ5WTJDall1M1dmb2ZIbmVLWEE?oc=5",
-          "date": "Wed, 23 Dec 2026 16:48:06 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يهنئ محافظ بورسعيد بمناسبة العيد القومي الـ 70 للمحافظة",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOZjF5SzEyZ1UzZHZndkNFcnpVOW5MT2thRm9DeTFLQTF3QkpZZ3ZUX01vaFJMYTlvSEZfbWNaWWhEWlhEVDV5VmpOVFlSUGZXTlNNd1dFcmxRN0loMFlDZjJqS215TWgyNkdKYjU3ZU01MDBGeFdUazlXYUhSWFJrbW16eWxmdXg0RHBEREpHMFFKQVhYeDRiMHA4N1B3aXpJYjlXM0xpOTFJNjlMbDhfQ0VXWGI2SGQ2a1JVT0VKbzhjczYwbE1YTTh3U1RabWJGZ3dmdENqSElyR3dXWG9GMDdGTmNVMWNqQmV6Qk1ST01LODdxbXFKT3B3b3FULTYzazY2QVZfaGtWR2FtRVY1cGhVUFhLeWRyLWl5VDRsME5ZSWFLQW9UWjhHUmdkdHpTajNJSlVyN043ZmR2TF9EU0trVkdNZFBDaHpMaGlNeElLMGxoYk5Lb1JHRi0zRkI2Z1J0U1ZRdEphUjJtT2t6bUxIbXo2cm9YN0FkT01hb3N5UlRCbHlqMjlvSE5VZXI5bm9YWlIyakY4eUpkUG5PSi1VTEQ4QjE1N004VWU4bUpuaWt5dHdJNHVqU25SdTJaNGx0WS1CeXdnck9xTVRnRVlUMkxON0JRb0IxWHdoaVZ2MUlXWHlXWndJWERjZHBzR3lidmMyb3N6dUh6SXBXZEkyMm9pZlZ1azREX0VFOENRYk9lS1VlSG5GbTRDZFlyaUxvdnRwcnc0allaXzJ0RXpfdUE1T1luV0Y2Q1g1M3NiY1RpMTQ4?oc=5",
-          "date": "Wed, 23 Dec 2026 15:49:00 GMT"
-        },
-        {
-          "title": "رئيس جامعة المنوفية: نقلة نوعية في كلية طب الأسنان والارتقاء بالخدمات العلاجية للمواطنين",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CYmJJZ19iUEVhOV9Qc3lrV3BQSTg5QV8xbUZ5aUxrY3ZkVlQtR1VyME9PQTgtckVUZmduQW1oOGZGa0kxWjRUaElQdHY?oc=5",
-          "date": "Wed, 23 Dec 2026 15:25:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "6:30 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6394.0,
-          "bid": 6371.0
+          "ask": 6400.0,
+          "bid": 6377.0
         },
         {
           "k": "عيار ٢١",
@@ -192,8 +192,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4796.0,
-          "bid": 4779.0
+          "ask": 4800.0,
+          "bid": 4783.0
         }
       ]
     },
