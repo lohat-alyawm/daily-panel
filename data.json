@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:45:07+02:00",
+  "generatedAt": "2026-12-23T21:07:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "20:45",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "20:45",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "20:45",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
         {
@@ -133,9 +133,21 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "20:45",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "لمدة 24 ساعة.. ضعف المياه بمدينة الشهداء بالمنوفية بسبب تطهير ترعة الباجورية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QLWhkNlgtMXpmS0ltMm1NUEctVHZYTEsyRFVIT2xLdV9uNEF3a19qcjdYek5waHl0c2ZZZTYtR3NuSV9ta1E?oc=5",
+          "date": "Wed, 23 Dec 2026 18:42:18 GMT"
+        },
+        {
+          "title": "ضعف المياه بمدينة الشهداء في المنوفية لمدة 24 ساعة بسبب تطهير ترعة الباجورية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3Q3hSYUVKMXFvMk5mZEdLdnBrN2gzVzdWdzJpaVhBdGtJU1BNZndrb1RlSC1UMURfOE0zenB4d0lwTmJsWXdhM0U2Zi0xTndtZDNRZHZ6UnRHZjZV?oc=5",
+          "date": "Wed, 23 Dec 2026 18:41:08 GMT"
+        },
         {
           "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة ويوجه بتوفير كافة أوجه الرعاية الطبية",
           "src": "البوابة نيوز",
@@ -159,24 +171,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkMUQ4VzUxMXRoalZWMTU2ajhpZ3hXT1FNREFnSHZjMHFoWGJKRjBYZWlDelpNR2RWZC1xMTFUSlp0QU9pTEZ1WHZKYWhQdDZfZkwyQVRB?oc=5",
           "date": "Wed, 23 Dec 2026 17:31:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يزور 5 مصابين في حادث وادي النطرون بمستشفى الجامعة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNdlRzY095blZWd3gySUIwTHpEWWRXSGw1UGdZX2VuS1ZLdXZXS05JU0lvdFFielFwcy1JYmdUaFNCMzhYbW5KRko4WE9YRy1NcEpsaGt1cWZJTDkxZlBXemRkUnNieXlkRUVfX2c5a096dHpjWnB5bTdOZ05SaFpmNEQ1V0RPMDVkZTVibWw3Zkw3WGJKY1JqX1UxbWY1MWQ3ZUZ6dnAwOWk0Z3l2dVhQdFNYdWRTNnQ2RlIwMHhVaFV3Rjd3UUdva1FTUXBjWUEwdXRtT0xVdnBKTlpIRjUzNEJrbE0zc2tmUlJqbVRiY2dWWldkUWJFSm9uVk94cTRNZGtiZzJ0ZXB6SFFQZEpYVnI5MkRrdWFLTGZ0ZnRhUVA4cnZfUncyUG5Ec003ZGVxTGlJb2MxU09oYVJUcVFzUi1NdklsT2Y5TFRieDNDU0xhRHRneDRxOF9LNy1HaWZQclVIcERKNTk3NkRTeE1lc1FuRWkwcDdPemdvblp6SUtEcjFuRTdHZFZhMXRYSTk5Yk5NRWE1TW42M3VnU2tRRUQ4YVk1RE43M2thdkxtRG4wUEVJd1Mtd0RCUGxBWmlRYWljbmhFVURqaGpON0UwcVUwTlZWVzM4RTBtclQtRl_SAdsDQVVfeXFMTW05dUFYR25CVnlVM1ZfXzl4YmpXWGxIVlE5Ulh0NjJqTlJ3ZWN6WlV4N0xqQVdoeWE2R0JzeV9YNGpqWHJBUTJKU3dVelRXNjRvTmp0eVJrV2t5THZCTjlkSndDcXVicW9UZVNmbTZZeU9QdVVkdVNLX0NzM1Q2TlY2LXRMc3JWcEZWc0xNMUV3UVMyaWtZd2I0SHpzWnRlclV6LXZTb3FJMl80UTI2OXpVNjRJMGJ3QVVZZ0puU19lWkVOdFcxY3cyXzg5azN3TlBNeHlzYndkS3FzNXI0LTdzMDdpendkR1RIR21pMXNpTVYwYXpjbkVMUHVKN0MtYW1FbHpMRmNLY0ZNTFFwZ2REX25JT3JJc3lfVDl3dFBlUW9pZlp0UXFUZWNnY1lWWUNWN2tjSlFMTnRhOTBnU2pLTXZQMF81ZzRtNWVUWXd1VDd5X2tZYkQ1ZjYzVlpONXpmV0R1TEpLV0Jvd0pOa3JzTmlWLXE5aDdDYVRQV1J1ZXRJWEJiRmFUbDBhNGtuRFFEdXBrb0MxVVFhZ251WDBOa0ZIOTJYOUtJbGlHRTYwa1ZRenB5WUp6SFNxV242aTE1WlpCNW0wTUxyb2h2VmRjVnF3blJfaVY1WQ?oc=5",
-          "date": "Wed, 23 Dec 2026 17:21:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يزور 5 مصابين في حادث وادي النطرون بمستشفى الجامعة (صور)",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPSDhEeW8wWTVUR1ZfY2JibVIwal9SeWhJR21vWmJseU9DMm05MjJNZEw0OGxLUFMxaE1Va2lPX0Y0cWNXMlZ1dExrUjF0UFVOc3pLalAwQ01lVng2QWlaQ2hFYlVKd2JEdlhSa1JIeHZsYVBGeGR3bkZtUi1zc3hzaDNrYldaaGFmV2k4V0ZQcE9fbnNFeGVVeHk2MlpQOFVZbFVUNDVzQl8yNGJXdV93ZXlLLVZkM0dRYktDU2p1UU0xek5pN09TbGU2TFVSN1hIYVU3X0FheTJodHhPVFBkSVB0X0M4WEFqanZmdUZ2VVBLX0pRWnI5a0VXVGZBWnJKMlI4ZnJzanZFeThac2dZNFdzZWxfcUdFTmNDczJKM2lWRU5yT1BOU2V1Q3pjc00zNlgtZnAyVUZOdFY0Y3A0NGZUTjg5VnA0T3NBM2RsamRRR0FYWHphelRRSC1SZ3VfYjRxUjE1bGl5OExDZUE2Y1oyZVBmUHlmRmZpYkNCbEJKQUI2dkxaSWNMblQ5X2VKc3VTZlNFQzZlTEhWYnpFZnFaS1RuSkRQNjJpelhscFlDaUV6UkF0clhFTnJhNC16cTgzb2dYbDVQcmRjWXh0YUx0MkZuS0dQTDJHNHBsanFpZGhac2oxSHJxN0Iwb1pDU1liWngycFAtemQ1NjBYdEVRSTF1RENPZDllX0dIOHZhYXJtNzRnZWhsc0lzMjJ6VHIzVEJaRmVOZF8xaS1YejhRdElJSEx4QTd3TUQxek94Tm04eEVfTjc0UkxqcDg5MlHSAdcEQVVfeXFMTXVhbk52cGdjdzh5UUNZMnJkVjBhaF9TTzZncGZsVmIxV0tfSmRIUk81TS0wbi1tRDA5bW1vM210V3ROTXJud0dDTy1Zc3JIRTRiT2tLVGEtUElONDczLWVYSTBXXzFNWFFWenJ4Q1dGOWFOYnptdW1DTmFJZHA0dE4yYldPV1I4WFR5V3paT2pXbGlvOVJYTmM0dllWdHRfa2F4Y3lkUnY0YjQ0X1ZhOVpEYjVtNjBmNjBuWGpOak5xQzFXNGVST2dDc0ttbHJXQU5zSUpqSk1LVGRuVGE3UEQ3ZFpUTzZLbmRqTU4yXzl3dnl4Tk5YelRMbzJJenNwcHI4ckJUZUVmdnNMV1FyejBnZjE1UzdPRGxyR1B1ektpOEFJQldOSmtlUFJsemlnOXZpeU1pRjBySlQ4SVNhY0pZRU1FYnltNzg5SjZUTHJMQUgxR0lyeWJEN0JZSWcxcWUxaXdMaTc3Ujc5dU9vbW9tTk42T2JfZTZFcEZDcmh6bGN2V3FwZGtvVlRmdm9IeWZ1QmlncGM1WXJmd3NORTZVZ21CbnNHT2xFYmZuWE53bHJzWVE3djhwU2MzakEwcFNhOEtnNk1EQWRDcEFPX1V5M2lkdWhwZUo1UUxkNGg3d1BlOENWem41OFZlRWVVc0I2dmZ5cjhTWGROcENyOUNzbExoYmRScUdkVU9FbzZYLUlrazUtaFhBc1YtbElBdkMtblByRHdPdEdIOHJxZDByQWpvU0FKd1RHX2dETnhFcXR5Z3VDS0VNa2tPaUd6QUlGZnNaZEk?oc=5",
-          "date": "Wed, 23 Dec 2026 17:16:22 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "8:15 م",
+      "updated": "8:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
