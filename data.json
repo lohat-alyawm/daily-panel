@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:07:33+02:00",
+  "generatedAt": "2026-12-23T16:47:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "23° · غيوم متفرقة"
+          "value": "20° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "16:07",
+      "updated": "16:47",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "16:07",
+      "updated": "16:47",
       "source": "Google News",
       "items": [
         {
@@ -134,7 +134,7 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "16:07",
+      "updated": "16:47",
       "source": "Google News",
       "items": [
         {
@@ -177,23 +177,23 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "3:45 م",
+      "updated": "4:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6400.0,
+          "bid": 6377.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5605.0,
+          "bid": 5585.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4804.0,
+          "bid": 4787.0
         }
       ]
     },
