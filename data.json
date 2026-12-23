@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:03:09+02:00",
+  "generatedAt": "2026-12-23T20:45:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "20:00",
+      "updated": "20:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غايم"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "20:03",
+      "updated": "20:45",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "20:03",
+      "updated": "20:45",
       "source": "Google News",
       "items": [
         {
@@ -104,6 +104,12 @@
           "src": "برلمانى",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
           "date": "Wed, 23 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Wed, 23 Dec 2026 14:31:01 GMT"
         },
         {
           "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
@@ -122,20 +128,26 @@
           "src": "مباشر",
           "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTkp6ekc5aUV5bUJxYTUtbXUwUG5HcENuUEg4Z2RaeVAyOVhTZXBSZV9BZjdHeFlyNVdFSkJXZU9YOHdQQjR2T2tMOG1Xa19JeS1lQmt3Q2xKdXdqYUFUdVN1WmRrYy1YVWc0aE1mYm5uLXhjWFAzY2hyblhWNzNLMnVWUXlrVFg0SG55N3V1QS1CS0JkV2Vzc1pFQXZvUWdDazM1QnptMDNNdHRpWHlOUThmTW8xU2huZUhaOGRsdmVRU0puYnR4Wndac2pCZmN5a2hvcTk2SFpGMW8tQk12dHE4VnBIOGJOWjAzb2RrZjBpUEVBajA3ZFptY21CeTRZbTBtZkVNOWNWTjhvUWpRTDdjTzRtMlZCTzJCdDhuMnBFQ3h4NDBURkozVFp5X2xfaDN3ZW1DOGQ2eVFudXJnTGJnRkRVMEJUbks5dTBxaEdROHpVYzRLTTFjaWVLbmRTOTIySWZIaF82WHR1WUlySkJDRTRqOEQycFI4dVg4aF9MOHMyaUFkTWFLQU5CUHpZaTZkR2NlaWFhYWRmT3hBeWpxY0N3ZnZMQmd3d1pBckVRcENrWkQ5TDZ0RmJhM2pDX3ZrUDh5UkQxdkhHZ0hiWnRkMXVZU1NjZkxrNTdjeTFGcDJIMXBGUzJBdV9QdTNCbEZYN1NaLTVzZjRPMHJGQkYyS3RnQ1B0bXZVcnBkZkVzODItSkxFTUt6aGFublpKbDZlbXFHbTlPZkxXdmFTczg3RHluZEtHeFRqLTBVRUxJNmdncWticHluQzd4bU1Eb0h6aGltay1UWTZZV2Rv?oc=5",
           "date": "Wed, 23 Dec 2026 11:29:23 GMT"
-        },
-        {
-          "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSUtkVnBUemNJbTVkcllUd1JSX0V0WjNPZTJGSW9rbVJzN1psdlQ1WElvelp5S2Q5eWVuUTc5X1RoN29rYVE?oc=5",
-          "date": "Wed, 23 Dec 2026 05:11:38 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "20:03",
+      "updated": "20:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة ويوجه بتوفير كافة أوجه الرعاية الطبية",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BTFJSY3gyQmliU1FiRVRERWFLLVdZSDBISmU4ZDFmcktSaXR0MkVfdlVKWWx4TER0bmhaTkU4TFBVWXlFZ1BUX3VDdVQ?oc=5",
+          "date": "Wed, 23 Dec 2026 18:06:00 GMT"
+        },
+        {
+          "title": "عميد طب المنوفية يوجه التهنئة لمنسوبي الجامعة باليوبيل الذهبي للجامعة",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQVGcxQ2hJSkNHck5WYkVvRC1BWkRGaENUVWRoc2ZRQkNpLUhvMDdXRWlNVlpVVkNTSXF1bmhNMVVUSTlDWjdocVZ2czdycjBTSTJmYmE3WVdCVm1NNXBTRVEyV3hNTnczOHFvcVN5OGN4bDZoMEhGMUUzTk5makpBT21TcExDSE5KbldiUXRMQmx1UDF6VDFuZTZsSVNURk93ZmNaS3Q4RUlsT3JveUVLSHRFUVpDNGo2Qmw4TDNOckszaEhCSDFUV05JY0htRU5KMklRcnJxbXhMaUNRYXEzZU84d3JrMEp0ZV9hVE0wSzhvY21JQjdmalowaDdKSDZjaGh3NHFHdVF0WTd0STBINS0tRDY2MEt0NG9KTFZaTVFxdkhRVHRtLWZYOS1HOU51dm9zS2ZnYnJOd2Z3OVJTc1pCMjhCMmszYWpNRWpuN1FkQQ?oc=5",
+          "date": "Wed, 23 Dec 2026 17:56:01 GMT"
+        },
         {
           "title": "إصابة طالبة إثر سقوطها من الطابق الثالث بمنزلها في المنوفية",
           "src": "القاهرة 24",
@@ -159,24 +171,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPSDhEeW8wWTVUR1ZfY2JibVIwal9SeWhJR21vWmJseU9DMm05MjJNZEw0OGxLUFMxaE1Va2lPX0Y0cWNXMlZ1dExrUjF0UFVOc3pLalAwQ01lVng2QWlaQ2hFYlVKd2JEdlhSa1JIeHZsYVBGeGR3bkZtUi1zc3hzaDNrYldaaGFmV2k4V0ZQcE9fbnNFeGVVeHk2MlpQOFVZbFVUNDVzQl8yNGJXdV93ZXlLLVZkM0dRYktDU2p1UU0xek5pN09TbGU2TFVSN1hIYVU3X0FheTJodHhPVFBkSVB0X0M4WEFqanZmdUZ2VVBLX0pRWnI5a0VXVGZBWnJKMlI4ZnJzanZFeThac2dZNFdzZWxfcUdFTmNDczJKM2lWRU5yT1BOU2V1Q3pjc00zNlgtZnAyVUZOdFY0Y3A0NGZUTjg5VnA0T3NBM2RsamRRR0FYWHphelRRSC1SZ3VfYjRxUjE1bGl5OExDZUE2Y1oyZVBmUHlmRmZpYkNCbEJKQUI2dkxaSWNMblQ5X2VKc3VTZlNFQzZlTEhWYnpFZnFaS1RuSkRQNjJpelhscFlDaUV6UkF0clhFTnJhNC16cTgzb2dYbDVQcmRjWXh0YUx0MkZuS0dQTDJHNHBsanFpZGhac2oxSHJxN0Iwb1pDU1liWngycFAtemQ1NjBYdEVRSTF1RENPZDllX0dIOHZhYXJtNzRnZWhsc0lzMjJ6VHIzVEJaRmVOZF8xaS1YejhRdElJSEx4QTd3TUQxek94Tm04eEVfTjc0UkxqcDg5MlHSAdcEQVVfeXFMTXVhbk52cGdjdzh5UUNZMnJkVjBhaF9TTzZncGZsVmIxV0tfSmRIUk81TS0wbi1tRDA5bW1vM210V3ROTXJud0dDTy1Zc3JIRTRiT2tLVGEtUElONDczLWVYSTBXXzFNWFFWenJ4Q1dGOWFOYnptdW1DTmFJZHA0dE4yYldPV1I4WFR5V3paT2pXbGlvOVJYTmM0dllWdHRfa2F4Y3lkUnY0YjQ0X1ZhOVpEYjVtNjBmNjBuWGpOak5xQzFXNGVST2dDc0ttbHJXQU5zSUpqSk1LVGRuVGE3UEQ3ZFpUTzZLbmRqTU4yXzl3dnl4Tk5YelRMbzJJenNwcHI4ckJUZUVmdnNMV1FyejBnZjE1UzdPRGxyR1B1ektpOEFJQldOSmtlUFJsemlnOXZpeU1pRjBySlQ4SVNhY0pZRU1FYnltNzg5SjZUTHJMQUgxR0lyeWJEN0JZSWcxcWUxaXdMaTc3Ujc5dU9vbW9tTk42T2JfZTZFcEZDcmh6bGN2V3FwZGtvVlRmdm9IeWZ1QmlncGM1WXJmd3NORTZVZ21CbnNHT2xFYmZuWE53bHJzWVE3djhwU2MzakEwcFNhOEtnNk1EQWRDcEFPX1V5M2lkdWhwZUo1UUxkNGg3d1BlOENWem41OFZlRWVVc0I2dmZ5cjhTWGROcENyOUNzbExoYmRScUdkVU9FbzZYLUlrazUtaFhBc1YtbElBdkMtblByRHdPdEdIOHJxZDByQWpvU0FKd1RHX2dETnhFcXR5Z3VDS0VNa2tPaUd6QUlGZnNaZEk?oc=5",
           "date": "Wed, 23 Dec 2026 17:16:22 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kSEtRMmxkQXhLWm1EMTZaMjFzYVN2WW5NVWh5akNYUXNGTWMxb1Zab2lxdHZ4UXdNOW0zaml6Sk9IcExmNjY0?oc=5",
-          "date": "Wed, 23 Dec 2026 17:03:00 GMT"
-        },
-        {
-          "title": "أسعار الخضروات والفاكهة اليوم الاربعاء 23-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPeGJtZEdrMWtpaF9PTTlyOHhESXRISVR3WWR4WXkwR1oybDBtSU1jbUowUUJ2cjB6S1ZXakJZZ3lPT29ZNjZRM0doWl9iZ3gzQW9JcFlrbUhuNXBNWVhQeVI3X0hxR3VHVHpYNmFGMV93NjZjT0FEVjFJc2xjb2dTV0lpZnRXSEFFYmlWM3VYOGFDa285dURqdlhMMUhmVDhmQ2lKc1hyRUdJc01hNUFrQ25SMnIySmZhLV9xWk5fNDNHcEJTT2NrZ3BKdEFWNFdZbk9lNEgwVTVYNzE4dnhUN19WeEVISW5pd0lPYTVRdUNXOFUzTkZQZm5PVHhaUmtkMFRsN0IwY3YwbmZMTXE3eU16ZGZJX0pOcDNsaU00Z3VlNlM5bVpGNzBmR09VZW5VTFY1QUFOSFBwZUE4Y242UE1qNlpZZkl0ckFPWlBITVpyWDJrQTFVN1ZEa1p0YzN6ZzZPUE4wX0RhT29tZE5MbmxJeUs3X2tydWtWVzJsazB4N1h5LTJBZzZZa1FpV0ItaVFKaEtqcHg5WkFPUUh3Z1VYT0VhTUNOQnFfNnRCUnBaYlBwWlJnWVd4eW1PQVJoVno3SHNJMGQ5ODF2S2xpUmxn0gHMA0FVX3lxTFBURUhEaDloWUVPUkcwMWcxSWNIdnY5Z252SXVGTHZSY2ZaWXlfRDhFN29YZzU1cUJlb2RfTzJaMEgzQWh1aHc5Ry05TVg4MmNJdXN4STZCYjNCYTdxc0tIZjhqUkphTGptdGpjNlRFejY5QWpjZS1SNnd2Qjl6SEtDUGxmM0pKam43VTIyeHA4Z2lPMHRYUVJ6cFZ6UWxzaDI1aXFpR2xzYXVyWDVKWXk1SUJ1aWJUdU4wSWtCamFCejJnRUEzdS1IMjdaSXlSNHpCclBHVTlNVThtdUJzTGtBVGZxNWFvUzJrRkxseFZqLXVPVzJldFlMWU5IXy1HSzNQMWVVNzdGa0lGVE1TNWh1SHI0N2o1ck80VVdJdGdjQWdOSmdSWGdQeGk5NkE0OVd4TXRlaDF6dVNxYzY3dWkyZDZlcFJ6eGJiRFRBdy1FNDd1UE9IQmtiTjd3aUFaT0k0eXBNTTZLdmpFcWhQdDRlSUhOeUZpWDF5bWtmYVpQUmwwenNXQ3dXcDE0dm96V1UtaGJNT29GbWxSajNCQVcxeWpXbjl3dXJZZ1ZpZkdLclQwTnkzVUFjSWpKeDZYNVI2WDZVamhNZmV4X0M?oc=5",
-          "date": "Wed, 23 Dec 2026 17:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "8:00 م",
+      "updated": "8:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -186,13 +186,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5615.0,
+          "bid": 5595.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4804.0,
-          "bid": 4787.0
+          "ask": 4813.0,
+          "bid": 4796.0
         }
       ]
     },
