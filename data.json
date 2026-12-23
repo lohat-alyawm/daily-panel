@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:46:18+02:00",
+  "generatedAt": "2026-12-23T06:07:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "05:45",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,9 +47,15 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "05:46",
+      "updated": "06:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك لـ\"الثورة السورية\": حملة توعوية قبل تشديد الرقابة على التعامل بغير الليرة",
+          "src": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdTFibHNoaWlUSlVjcGZjaGVNSnBDYkU2ZmZseWJHT2RJaEdLZFhYZnBzWk1ZSGdZbnZSYkNRejZpMzhLS1NwTi1FZWU2VXg3aHFwUDNNX0dHRFBhcEM5UDRkcmhJcEN1RHFjZU5BSU1mbjV4ZGotU3dORjBYMldMdkxrNlZMSl9ISkJ3RENQWnREVEtNVW5GMlRha2xHd3pXeE83Uzl0cWJ6WFAzS2NSNURObld0UzZJM0ZqcDd5RjNRbTJ0XzV2dDk3bFpUcmlhTW5vejVtbU43ajNFYXNha3VGQ1YzNWtsaVFGWVlWWkNTU1pUdFNUYW5ON2F4X3FYUExUSGxEeC01Y0d3eFJnVUlpalFwUmpnNlIwVEhRQUw5bGE1bzFHVkNFbTVQVnVuczZGbg?oc=5",
+          "date": "Wed, 23 Dec 2026 04:00:00 GMT"
+        },
         {
           "title": "«العليا لحماية المستهلك»: 42.4 ألف جولة تفتيشية في الأسواق خلال 9 أشهر",
           "src": "الإمارات اليوم",
@@ -79,18 +85,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOMTVMa09tT0FpazVBTWl3TVhqZ2lDanlQem5BSFc1RmZYRnVyUFRFZXQ1WUxldjZiYmZFMWlUTUVIMDRnOC1PTkxLWl91OEVLUXpfSU5lMFd3aVVlMmdHTWxMT1BkUG5vaGpFUFlLYy1fOE5IalJZM0Vqd1kydGpNZXFTV21KZUVYUUswbDQzVW5rbXVZbkF1bUxIRXVEU09ZRFV0MGl4VVAwdHJiVDFKc0hwOXFDNi13SUF5VzlxWW1vSnhaMmVvMm9pSThRU3R5ZFlBTGNWS2R2ejhRekxxRnlvekl5UFgyb3ZTeDJFZk9HcUo3bzRhYS1QQkdLQ0hjZnliSjVjUncwa1RtZ1FVdFNnVy1TM0czZWVXWnJtclpnRzg3NjA4NUlZT1JFcG5DZER4RG5wZExjaUVuSXhLSU13VkJFOGNNNzNWWjRfUjlPNUhKY3NWMkgzd1o0NnYwWlpKN0RwWWJwbl95VGlxYlV0QjZWd00?oc=5",
           "date": "Tue, 22 Dec 2026 15:52:21 GMT"
-        },
-        {
-          "title": "خطة ثلاثية لمواجهة الغلاء فى سوهاج",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTzlXcEVCZzJrMkFMT1FsU1pXUUZ4ZEp2dlFuZDhwUnZKeHVYa2k4NGhzNXN1UVM5ai1DS3hkb0d2MmJZUTIzRWd1SzN0UkQ2TGFWcUVuUTJnZndMZWNJ?oc=5",
-          "date": "Tue, 22 Dec 2026 15:28:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "05:46",
+      "updated": "06:07",
       "source": "Google News",
       "items": [
         {
@@ -119,22 +119,22 @@
           "date": "Tue, 22 Dec 2026 20:57:00 GMT"
         },
         {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Tue, 22 Dec 2026 19:43:57 GMT"
-        },
-        {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
           "date": "Tue, 22 Dec 2026 19:25:09 GMT"
+        },
+        {
+          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
+          "date": "Tue, 22 Dec 2026 18:08:52 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "05:46",
+      "updated": "06:07",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "5:00 ص",
+      "updated": "6:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
