@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:07:11+02:00",
+  "generatedAt": "2026-12-23T21:43:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "14° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "21:07",
+      "updated": "21:43",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "21:07",
+      "updated": "21:43",
       "source": "Google News",
       "items": [
         {
@@ -133,50 +133,50 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "21:07",
+      "updated": "21:43",
       "source": "Google News",
       "items": [
         {
-          "title": "لمدة 24 ساعة.. ضعف المياه بمدينة الشهداء بالمنوفية بسبب تطهير ترعة الباجورية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QLWhkNlgtMXpmS0ltMm1NUEctVHZYTEsyRFVIT2xLdV9uNEF3a19qcjdYek5waHl0c2ZZZTYtR3NuSV9ta1E?oc=5",
-          "date": "Wed, 23 Dec 2026 18:42:18 GMT"
+          "title": "ضعف المياه بالأدوار العليا في الشهداء بالمنوفية لمدة 24 ساعة",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPTlgzcFhEUmlmbDZFNVJ4S3Z3TG9BZHA1V243NnpkRFpQS0Z0eDdaQzV1a180WlhPR3pCMmZwVU9acmlZb1J1WDNjUl9CbXQ2ZnVBZjZITWtVUlFlWV9YeXlfUVNzYlhXellMb3hmc2hzdXowaFR5bl9KZkhSLWxtZFhrc1JRVlVYNW1ETWxvSU5kZmU0amE2SkpwcnpqYjZmRDdILTlZaTRtVjliRVJ6RklITDQ5UmxqVU9PTFpXS0tpS213YzkyNEVoMUViQmNHUlc1el9rVnlpbFdCZWhVYzhpeG1lU3dtQnotUnpWT09iYkRhSm9BWDlrWlJUVjZDakV2bEtyR0dKVU5aUG9xUUwxZGQyUlZESmJVQXlKbUptM1BKMDh5Sl9rcXpDeGE1SFFGcldSeTdtTzFXY2JyclFXclRRbUFwSXNaWEhQN1YzU0tqa3NBUGd1TXN3ODZjTkx4V3dtdWdsRVl2WVNHX29ZX25najhaQjJPRzMzelF0SDlDM0RfVkZLeU5QN2F5R09ESlFmMWhJTUlvMGx0ZlNEZUNhLUJiWlNYT1ZWM3Bhd0YtN2doV3U0UHpHeS1wUkoyQnh6cXJITmxublpFUEFrNVNjUDBvTXhqV3JySXJrZVFtRkJaQU8zR05hVVNmRndMV01LQkF3MzdFcWJCWk5hRmkyQmFYTHlHVXBQONIBlARBVV95cUxOWXYtS096RXIyRkVqVEZZeEN0WTRmUS05UG5neURpLXFKRW9kQ1JhTm1tNmZBZ0dMMEdaRVVyekhqSGp3dXNQOGIzdEFldUVnMlloQVN1SHpxeThoZFZvaGFFaks5Z0RsU2FmREdKSFh6My1nV0x1S3pacHdia0I0dU9UXzRXYWlBZ1V0YzRsMEMzNHo4SXFPYWliVnF2ZjFTME9RVktPbUhGbFpsYWFGajVxZVEyQ056WHVKZlZOcExnSVJxZ0Y3VEg2WDRvNnlvd20tdmFUMkdYZnZEbE5ScHVFTHpSMlJYTW5scTNHX2hkNk1LbHJtOHBJUFlfX2p4djVmMkFVaXdMbjVTRUVPWXdGeTliNmd6TDdSN2twVmVuMUc1dnRYN0thNFRCOW5sX2Y4cm5Fdm93MTNFVTkxZkxObl9ZMEFZOTFMSGtpTXpKY2dwQXUtbXlPbGFVRFVXTlFRc2R4NGJkMk53bjJPam5BTm9jV21QTG0taG5PSVY4Vl9sZVhfWHNTbUVvRHZRNnlXSk0xT3V2VDBVa2JZaDZrM3B2NlFhVWsxd2FEZGNtREF3WE5wZFY1d3RVZUp6WUhUdkdIOUFyUEZQZzdaMHpYTWxZc3dFZjFId0s1RGVxTllTdDNPd0dRYTZTSTV2TDA0ZmJ1ZEc0YmRXTXVvRDZHZ1pWaDNYN1pWTlFjNTJZUW0t?oc=5",
+          "date": "Wed, 23 Dec 2026 19:21:07 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى شبين الكوم الجامعي| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91cDhiNGRBcmY0dEI5X28td05QV1g3TGFMRVlNUk5nbHRjaXExMnM4SlotUDNqb0JYb20waG1Sa1diMExaOG44OEU4TTVzRkhsMFJyVXVn?oc=5",
+          "date": "Wed, 23 Dec 2026 19:16:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات عاجلة وتسهيل خدمات صحية واجتماعية خلال لقائه بالمواطنين| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZZ2JpbUpOdmp3bGNPcDZ2RlRqWUNSSVRRY3pKQzN2dk8wWEtiNWdJQk5YNlVYSTVSZGJzLWpHdkdjQldoN1U5dHZVUWc1bHNiQ3NzdDF3?oc=5",
+          "date": "Wed, 23 Dec 2026 19:15:00 GMT"
+        },
+        {
+          "title": "تخفيف الكثافات الطلابية بالمدارس.. أولوية حكومية شاهد هذا الفيديو من داخل إحدى مدارس التعليم الأساسي بمحافظة المنوفية…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxOQ1JjMFpGYUJyLUhWcjg3ckJaS2Y4MmhkclRUM1NLaFBvRFI2ZmJPemkzWWZTODZQc21oRkJmZ3pwLUVVT0JoYVFobERqcWwzdDFoaUJPRVZ0MldwY1Z2N1RFZW9aZjRuRFNvOTRGQTZQcVZpS3M3M0pBUEhmOXBpb0oyVlJnS0h4eHZZTXBIUTJFaW8tcUFWSkw2UXdiMTVob2JieG96Mm1wNWNxWXo3b2tSWlpNVXZXdWZOUzRDX1QyekRWcFNYOFJyWlVnZjFRNUpBV3MzZ2JnckVTLWhYNmppMWFvX0Vma3p2UGpZS0dYbWNybVc4T2ttMVlaWHNqVko5ZUFSa09pX01JaTFaZFk4WTYxSml3N2IxR3hyQTZ4MS0yMUlfZEh4TUduR0pTcUFrZExTUHBFcmJDQ1BGMElBQkJmbTcySE9tYVoyVUxrR2d2WE1Eb1JPM29rQVJyZFVvMXd4aEQweFFwNHZPNktVaHk4UHQ4eHRZUDFDNFBiWkktaVpjT2hIZDc4QUl0RkhHWEk4NmxuemJJbjZSaEN0Vmcza1lhMXY2dk02cWNGMXJlei0xUFRNSHBjSVBDNi1SNTBYTkctN2pBTXZkSVFtaWM2VnNmQ204WU5CM3ZhMGVUMU1pdE5pUU83elpDa3cxWThqdGJzUUNpZnpaZEhJMXlxdVJnZjdkX21hMnZzbEpQWGVVeGppWjlTWlZ4MHNaUmxxOGNUZFNuQkRqSElVRUw0NFpzbHhNSHlVUjNVTVRENVFrZUwxN0t4VlVmOXBYaXZuLVdSODBtZFpWbXFSY09naDlyclNMUUx6OXNGM1BXY2dXOXFZYUxMc28yXzRnOUxzYWFOX09zczdkWk9PUm1qOWdxSUt6ZmtOWHVuUzZq?oc=5",
+          "date": "Wed, 23 Dec 2026 19:10:04 GMT"
+        },
+        {
+          "title": "مياه المنوفية: ضعف المياه بمدينة الشهداء لمدة يوم كامل",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUGQxWndRSHljajJhbF9xV2g0eUFveUhLM3o1RHgwS3VlRktaZDd0a0JyV29tWGRHX1huZHVYTUdRZ2RkWG9XRmZRSGhEWHhiYmZOYlJHU2pGZnFmS3lnbFJoMW83M0NGUGtTaHNCSldwQThaY3dtLWJpYlBoSmpUdkRIVnlJYnpoZXNnTEtUMzF1b0JYczZJNFNPQTRwWUREaVVvTC1NTTFBYTZOTGtaWXRjUkJMd1JtbG5BN3dCVUV4VW02UzZnajI2MHEzdTJHY3ZDRVhOVmJxdmZqVmgzZEFvNjUtNUZzdHBTeW5qb1RnVVU2cV9WRnd0UW5vOTFESklLZlhtRTRKT0lvaXNHZWcxTkRqa3BxbDdyR2FtM1BndFVKUGVkZmR2SGRGOU1CZkUzSFo4NjE4dXFyR05jZ1l0MnVfVVdFa0hpeXVKUHU1Zw?oc=5",
+          "date": "Wed, 23 Dec 2026 18:45:51 GMT"
         },
         {
           "title": "ضعف المياه بمدينة الشهداء في المنوفية لمدة 24 ساعة بسبب تطهير ترعة الباجورية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3Q3hSYUVKMXFvMk5mZEdLdnBrN2gzVzdWdzJpaVhBdGtJU1BNZndrb1RlSC1UMURfOE0zenB4d0lwTmJsWXdhM0U2Zi0xTndtZDNRZHZ6UnRHZjZV?oc=5",
           "date": "Wed, 23 Dec 2026 18:41:08 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة ويوجه بتوفير كافة أوجه الرعاية الطبية",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BTFJSY3gyQmliU1FiRVRERWFLLVdZSDBISmU4ZDFmcktSaXR0MkVfdlVKWWx4TER0bmhaTkU4TFBVWXlFZ1BUX3VDdVQ?oc=5",
-          "date": "Wed, 23 Dec 2026 18:06:00 GMT"
-        },
-        {
-          "title": "عميد طب المنوفية يوجه التهنئة لمنسوبي الجامعة باليوبيل الذهبي للجامعة",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQVGcxQ2hJSkNHck5WYkVvRC1BWkRGaENUVWRoc2ZRQkNpLUhvMDdXRWlNVlpVVkNTSXF1bmhNMVVUSTlDWjdocVZ2czdycjBTSTJmYmE3WVdCVm1NNXBTRVEyV3hNTnczOHFvcVN5OGN4bDZoMEhGMUUzTk5makpBT21TcExDSE5KbldiUXRMQmx1UDF6VDFuZTZsSVNURk93ZmNaS3Q4RUlsT3JveUVLSHRFUVpDNGo2Qmw4TDNOckszaEhCSDFUV05JY0htRU5KMklRcnJxbXhMaUNRYXEzZU84d3JrMEp0ZV9hVE0wSzhvY21JQjdmalowaDdKSDZjaGh3NHFHdVF0WTd0STBINS0tRDY2MEt0NG9KTFZaTVFxdkhRVHRtLWZYOS1HOU51dm9zS2ZnYnJOd2Z3OVJTc1pCMjhCMmszYWpNRWpuN1FkQQ?oc=5",
-          "date": "Wed, 23 Dec 2026 17:56:01 GMT"
-        },
-        {
-          "title": "إصابة طالبة إثر سقوطها من الطابق الثالث بمنزلها في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvWFhWdXBaSmFySTBQUngwMEhvbHU2TTIxcUFSZ3ZfVDhQb0dfR21pZmdLd3lhY2oxa3FESE5nN1k4UklpQWc?oc=5",
-          "date": "Wed, 23 Dec 2026 17:52:37 GMT"
-        },
-        {
-          "title": "لقاءات توعوية حول بناء الشخصية والتغيرات المناخية بثقافة المنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkMUQ4VzUxMXRoalZWMTU2ajhpZ3hXT1FNREFnSHZjMHFoWGJKRjBYZWlDelpNR2RWZC1xMTFUSlp0QU9pTEZ1WHZKYWhQdDZfZkwyQVRB?oc=5",
-          "date": "Wed, 23 Dec 2026 17:31:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "8:45 م",
+      "updated": "9:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
