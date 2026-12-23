@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:05:33+02:00",
+  "generatedAt": "2026-12-24T01:33:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "01:05",
+      "updated": "01:33",
       "source": "Google News",
       "items": [
         {
@@ -75,22 +75,22 @@
           "date": "Wed, 23 Dec 2026 12:22:00 GMT"
         },
         {
-          "title": "البحرين.. غرامات تصل إلى 20 ألف دينار لمخالفي قانون حماية المستهلك وضوابط التخفيضات التجارية",
-          "src": "صحيفة اخبارنا",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03eVpPMDRpYmtycVYzelZFdkp1Q096THE2Q2ZUT05yS2pwRlI1U2pTeThMeGxHeGUzUDZjWEhmQmNYOThvRF9JRG1veDJlNzRHVHZxQWg0Mm80SEJBbXRIZktrU0R4eVZaRkdN?oc=5",
-          "date": "Wed, 23 Dec 2026 05:12:29 GMT"
-        },
-        {
           "title": "«العليا لحماية المستهلك»: 42.4 ألف جولة تفتيشية في الأسواق خلال 9 أشهر",
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSGdZVjVaRkZWUWdwTERobUJqNWlCcDhWNkUwbWg3UG5vQnM1OFhUZXgxS3VDSUxFdDZHcGllZ3lXLThOUDNWSnFCbXk3RnlNWnNxR3ZTMW5EQ29PYjVfSGlpMlQ2STVRa1dITjdwb3p6ckhJV2ZSenp5aw?oc=5",
           "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
+          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "01:05",
+      "updated": "01:33",
       "source": "Google News",
       "items": [
         {
@@ -132,10 +132,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-23",
-      "updated": "01:05",
+      "asOf": "2026-12-24",
+      "updated": "01:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "عاجل| غلق الطريق الإقليمي بالمنوفية بسبب الشبورة وانعدام الرؤية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DNnVIXzlxZ21SVXRra0hKYlVVb1VCSloyUjltaElEbnVQZjNuUElycmo1cW5VWDdsbmdKU3VCR1Y5NVg5SlJRNTZRUk9ZWjl2Z3VKQjJpMTlhX1cx?oc=5",
+          "date": "Wed, 23 Dec 2026 23:21:33 GMT"
+        },
         {
           "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
           "src": "Facebook",
@@ -165,18 +171,12 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxOQ1JjMFpGYUJyLUhWcjg3ckJaS2Y4MmhkclRUM1NLaFBvRFI2ZmJPemkzWWZTODZQc21oRkJmZ3pwLUVVT0JoYVFobERqcWwzdDFoaUJPRVZ0MldwY1Z2N1RFZW9aZjRuRFNvOTRGQTZQcVZpS3M3M0pBUEhmOXBpb0oyVlJnS0h4eHZZTXBIUTJFaW8tcUFWSkw2UXdiMTVob2JieG96Mm1wNWNxWXo3b2tSWlpNVXZXdWZOUzRDX1QyekRWcFNYOFJyWlVnZjFRNUpBV3MzZ2JnckVTLWhYNmppMWFvX0Vma3p2UGpZS0dYbWNybVc4T2ttMVlaWHNqVko5ZUFSa09pX01JaTFaZFk4WTYxSml3N2IxR3hyQTZ4MS0yMUlfZEh4TUduR0pTcUFrZExTUHBFcmJDQ1BGMElBQkJmbTcySE9tYVoyVUxrR2d2WE1Eb1JPM29rQVJyZFVvMXd4aEQweFFwNHZPNktVaHk4UHQ4eHRZUDFDNFBiWkktaVpjT2hIZDc4QUl0RkhHWEk4NmxuemJJbjZSaEN0Vmcza1lhMXY2dk02cWNGMXJlei0xUFRNSHBjSVBDNi1SNTBYTkctN2pBTXZkSVFtaWM2VnNmQ204WU5CM3ZhMGVUMU1pdE5pUU83elpDa3cxWThqdGJzUUNpZnpaZEhJMXlxdVJnZjdkX21hMnZzbEpQWGVVeGppWjlTWlZ4MHNaUmxxOGNUZFNuQkRqSElVRUw0NFpzbHhNSHlVUjNVTVRENVFrZUwxN0t4VlVmOXBYaXZuLVdSODBtZFpWbXFSY09naDlyclNMUUx6OXNGM1BXY2dXOXFZYUxMc28yXzRnOUxzYWFOX09zczdkWk9PUm1qOWdxSUt6ZmtOWHVuUzZq?oc=5",
           "date": "Wed, 23 Dec 2026 19:10:04 GMT"
-        },
-        {
-          "title": "مياه المنوفية: ضعف المياه بمدينة الشهداء لمدة يوم كامل",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUGQxWndRSHljajJhbF9xV2g0eUFveUhLM3o1RHgwS3VlRktaZDd0a0JyV29tWGRHX1huZHVYTUdRZ2RkWG9XRmZRSGhEWHhiYmZOYlJHU2pGZnFmS3lnbFJoMW83M0NGUGtTaHNCSldwQThaY3dtLWJpYlBoSmpUdkRIVnlJYnpoZXNnTEtUMzF1b0JYczZJNFNPQTRwWUREaVVvTC1NTTFBYTZOTGtaWXRjUkJMd1JtbG5BN3dCVUV4VW02UzZnajI2MHEzdTJHY3ZDRVhOVmJxdmZqVmgzZEFvNjUtNUZzdHBTeW5qb1RnVVU2cV9WRnd0UW5vOTFESklLZlhtRTRKT0lvaXNHZWcxTkRqa3BxbDdyR2FtM1BndFVKUGVkZmR2SGRGOU1CZkUzSFo4NjE4dXFyR05jZ1l0MnVfVVdFa0hpeXVKUHU1Zw?oc=5",
-          "date": "Wed, 23 Dec 2026 18:45:51 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "12:30 ص",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
