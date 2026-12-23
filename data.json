@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:06:15+02:00",
+  "generatedAt": "2026-12-23T15:55:34+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -43,13 +43,26 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "28° / 9° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "15:06",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "هيئة حماية المستهلك تضبط حلويات أطفال تحاكي التدخين في ظفار",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9odkVCSFAxQzk0eXJkNEJaN3phaWU3M01Md2plNGdfRmI3RWJGX2xseEFVNWVlMXdRU0hF?oc=5",
+          "date": "Wed, 23 Dec 2026 13:50:49 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» بظفار تضبط حلويات للأطفال تحاكي التدخين - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQd25sVUFBSW1HRWpxbk9NaTZOUXU2N0pZZHZDcC00em45OUFlQVlkRGNNS3g4V3czN3YxR3J5cHZSVGNPbzlMWDlhcTdrdEdCUXZwcTlXelIxemNYMi1rY2pTU0p2RnJRNklvTVhWa3R5dVhUZFlPMHgyVWxMckNBY3R5RlVWS0pQNEhyWmVJWlZoWFZ6b0JmN2FVY1J4aGZvSi1kMU44ejZwcGE0LW1SMHo0Wk5yZ3BLdHdpOGpaSlNvekRuSjlBQ054NHZEdXM2RnJxOTZUcUNJd3hCejdSQ1VTckhPTm5MOHhqLWw4ZmVWc1A4TTVKV1F2OFd2Y3NsYl9qWGdOY09jTkROeGJfV29sMlh1MDdSRk00UEM5dFExdVJ3WE1hNjgzckM0NnBfWUlfVlVzTEdWMVJ3eVhZckR3emxzWWF3LVpsdjFpMnc4VWhOdDBqbkR0bDdMY2tSZnZRR2NxUDNEMWpwT1cwbm1KejhjN216azA2Mm9vQzE1eV9GUkhIeE1zUFBBS3IwSEZQNGlsdEJXYUlQRHMyZ2JXc2hCbW5pYVZmMnBIZ1czWkhuVGtpdmY3YUFJc3hHSHFxMU01Qm80eWdK?oc=5",
+          "date": "Wed, 23 Dec 2026 13:25:49 GMT"
+        },
         {
           "title": "حماية المستهلك يتحفظ على 16 طن منتجات غذائية ومخصبات زراعية مجهولة المصدر بالبحيرة",
           "src": "موقع الأهرام التعاوني والزراعي",
@@ -73,31 +86,25 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPYUNqeFlnbnUzdHlOS3VNZ3NqSXo2bHJ0T1J4SEgzdG5DcFNKOE42dFVXUkNvUGNoR3EtdFVhT1kzeDF0d0NDUkJtV0ZsYmdFblJ1U283UkZUbnhiZ1hjRUpVX0tPcXREQTh5TUdNcE5DWGpSWHdrTk1Sa2JyN3hmUFZ6S0FBVHUxcFRIbFpBbE1UUmpFZlZGeGNMSmVXWnZvejlIRTZMcmszY2U3TVc2eDN2Q2h2RXRiWXdLRGk5ZGdzZkJyb0ZKckxZZmpXbG5ycHVCNENNQkV5ckt0WDd2clFjRWFfb0dyamlXLU12RDdDS2xPUzBmTDZJWFAwTm1kQlVYUkh2d0NNLVlSV2VMWURvMkJiUFdlVTBlWG1hemJPUEEtbWdrUzdYT19EMjBCSWlGVHo0OXVJeEhRa18wbzJqN1A1YmVzYXJnV291MEIzYnctYThiOWpYaXJubEFlNEtUYUxSNHpLY3l0dWFGZjJKU1VFYTJGVWQ0ZnhfYzJqQTlJcWRhOUJPc3c2Wlh2ZzlrWERTV0Y4T1hEMzROMUg3NEM4cUktWUhZZmdHdVNkTUVLYnY0NHd3SkxudThtMzlDUlE0cWxzZDNpLURBX0NUdmxhLTF4VUhhWVFxLW1MNjZRQ1FyeERXejhUcnlTMWpZVHdXQi13LWw1VnoxT0RKS1FjZ19ZNm9fZWxJbExHSjM3Q3hoSGR4VjYyZEp3ZlYxSjFUdw?oc=5",
           "date": "Tue, 22 Dec 2026 22:39:10 GMT"
-        },
-        {
-          "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
-          "date": "Tue, 22 Dec 2026 21:36:32 GMT"
-        },
-        {
-          "title": "وزير التموين يبحث مع الغرفة التجارية بالجيزة استقرار الأسعار حتى نهاية رمضان",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQTnBKcXA2TnNodlFCQWVaa2ExQ1EyOXV1TlZma0Zlb0hQX2w3SFhLcWYwWl9YVjNreDFMVjFzTWZRTzBYZ3p6ME0xREFLY1VaWk9BRkFCc1V5Vjl5bFhHU3hlMlE1ZUt6MnRDRzN3QU9vbFJQb3RvcTJ2cWs3bVczcms5SW5NWlBkNExrQUdiWThramF4REo3VXZiRFZaVldBcS1PNTc4enZHLUs2M3g4b2NMVEZLYjZ0NkJ3elFQOFcwOWRQdWpUeEgyZ1pRbGxfS3dLWkI4b19NajVxZEIwTzd6N1FoYUhVUjNKRVh5MWlwNlJ4Sm5vLW1EZjlabkJCMFNFWkZtQURWbDB2bkJtenV2YTJlMS00SDNxdkFxQ01jNFhhblVpamg0SUJ3R2NuR25vbERyXzdYazVOV3daNDJoYlRaRXQ1dFUtZEdyUXlOTVJLNzNUWkF6WWdyTWR6cUloNHNsRHE2ajV1aHVYRjhpX05Cd0JSQXltbDRDNUQ3SWtVZ2NUd2FBSGJWbEgzd3RvLWoxWGhtbERfdW1oNnQxU3dWSmdDVEFiVDQ1VlZTOHBwQWVxZU1tdG10Y05QNzItVUFwUkRFWFZES1QyVk1WU3RHVmM4dmVFeWJjaW00bXVwZDB3ZU9FcXBrLS1RSnp2SUtJeUR6M1pjdFM2cFJpSW1ZeEx2NUlrcy1YdERqVjFuSFFMdWd5R1NWeU3SAZoEQVVfeXFMT1hEUUpVZ0dXdEt1QXhtOUIzNmVqSkVGY3RlSmxUY2c1ODJYN2R2TlhBM1JuRHdiUGl2NlpncDlIem1Od3pUaWpPT3o1RmlhYUFkX3Z6RHdOTmNoNk43ejhqWXhEZXBHSFRHM3RyZGEyODhHX3BYa2RPUC14SjJfemM2WkVuSFpZbGVMT3hBM3Y2Q1RKSXFfUjRDajNCcFM2WldxOW9UYlhscm1odzNOWlh5SHNWUFpsLUtDelpKZ3A5QTM4VXdvRUtXQ2NLbXpYaEdnR0drSGNPaE5HSmN5cjZQOEVhSGVzODA1dlNvUlZnNTRjOGRFZWNhcEc1Y3NRS2JkVnp5em9PdGh1RlpHeUpYczl1RXlqeGpENUZpaURVb0tFcWwtdFl6S19oczVwWnRYaDQyZTRVemlodTNzWUppWHM1X1Y5c2Jxb3J6cUUtYzE5VHljdzZzQUQyRW5lQTdwdUliTzJScVVqWU05eXV4WWFpdUxxUzNqWFdKN2pQYkFiT1MxWkxTME5jal9wOGZMbTU2RkNOaTdiUEUxZGEtLTFsRkVybFpBRkJfbDRMQVM5SnNCMm14UFdyTk9DRkdieVVRVHVwWF9kQUhVQ1lIRjVJV0RjandlWGJBQjl0ajd5YlZIbmFpX3NpQUplSzYyazFkakZDd1JSNmgzMWNJRk1mSFVzcjhrdXo4TGE4NDJJSjlzV1FLUQ?oc=5",
-          "date": "Tue, 22 Dec 2026 17:43:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "15:06",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
         {
-          "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNaklTbHFNNWVNRXlybUJNUjhBT1V0bDRQTE5ka0djMkl4ODJINmtvTU1lUzJvYzFmVDFEcUFGcVAtcWJvQ1NzMXhBbHNJVWpybEtrNU13QkVBSk5uMEFLRG9teTVEblhkSzVRSmZtNUJZNnVvclRONkJWMDFXYl9pOGdJU190TVlwdmJ2UjFWdWN3U1d1S0NsOEJPVjFvLU1nM1dIUkREQnBXWFEya01SU0ZDVEpvZlFrVUlqOE1kVnFLNklqS1JkOTdFZDB1bVI3YmR2S2F5MFoxZGlMdFhHaEozOFVoNDlIV2JPNVktaUQ2cnNXN3pSSmNaRGxNZHo3a2F5YkNPbllkblF0c2FaSmh5eGcyTHkxMmZVaVZYN0hwdWJlNzJwTHNmLWRkYUhDa0RVVE5OTzJPRlJRLVBVSm5fNHhhb2J4dVc5WERzLTRwSVdxenIzbEZrNzlyZy16ZXdMd0NXOVZvZFA5LUhIdk5VTFY2ZzFfWWVQeDhmVkdnWVVGdDZjU29IVkZYdXRwd19hRWRBVjNrOVA4LVZtUWRSc3lDNzFkVld5VjUyOVk2WThQclEtdGtqMDNzMVluQTNqZ0NHczV3MmpFcmRyOU1ZQTdFUmtZUUJZWjY5dHI4dmZFdnQwSU81MEYyZG9Pa0IyX0xvUDU5ekw1X1NwYVlaaHpBcFM3RlJDaWhfaXpaS1loT29oVnEwTmo2SlZTVnZyZUxHVjMzM0ZCZGROelV2OGJpbV9kenJmZGxpaXRsdlh1TDRJUnNDNzBmQQ?oc=5",
-          "date": "Wed, 23 Dec 2026 09:28:52 GMT"
+          "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRU14U21GeS1ENDl6LXo1VkdBa0Ztc1ppcUtJQ0FIM1pCOHczTkhxeWFTNnJjTVZsNTE4QVlCVi00Q0EyTTU2TkkxZjZHNDREbmsxc04xV1NlUl9ZSDhTelJSZEN6c0daZEg5UDQ3elZWVG5ObXoxcDg1ZWhfQnFTV0E3WjlUczZYVjZsM3lfbEZaZUh0YmszZG5JNVpuZWp0TlFFWjBYSDFfc2RBMXpwTzI5X2pNcG56UjdWWFVqOEVFdDZTT0k3Nzh6QmZzV3lmcFhQaXo2d3BDUGxwNWp1QmNnRWp0WkN5ZEdrZ1NYTldjb0xKb1ZxNER0c0R2UEItTkg4cTV3WlhfY2M?oc=5",
+          "date": "Wed, 23 Dec 2026 13:35:12 GMT"
+        },
+        {
+          "title": "الإحصاء: 1% زيادة في أعداد خريجي التعليم العالي بمصر خلال 2025",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQUGktTGlPbGRGNEhMWG9EbU14TURZTERyNGx0R1c3bTJNSTAtUzh4UnZhMzVjYjdsWnZwRFd1YVVvaDQ1V0ZyNmxscTlNalVqRFpFWlFpV1BBXzNRRlRQTnRPY1ZiYnA4WEIxU1dEbVk4UjFXYW1QSUllLUFwVkJ3WUVia3RXRFVIN1BMc3JLcEhtSEdNU2c4OXFFN1B1dldnQXBuSWFXamphckRyQ0RtcTlTS1dqM2N6YU9kdzZmcTNhSTlhYXNSXzZfTmNRajE4V19KUjNpWDZaUm1xcm9Lalo1bzQ3MDRvd0FmTFk4NXM5Sk5RcXpBdXpOemozU1dXRWV5dlVQZTdjRDByLVlDbE5ILUVzVjA1c3dCRy1ZNTR1SmNFTFpRX2U0a2w5RWtmclFmWElGOWtDWkNEdmdCNVlrWXFBMHZVSmd4eUhnMVRsSW95WXdaenhueGlGdWY3aE5JY3djOTZpVmpuZzZjWEt3Mk81TmRlMlZTZktJTnBQSTBjZ3pPX2ZrWlJPN05PdmMzRC1JdXgtblUydnVVNldaS1o2V0JvZUZjT01FZVR2WjRIRUdFUzJDclNOY09SMVhxMV94Y1VQcUlrazFxdktab0E1dG1id3IwQUs4Uk04Vk1TT25GdWJScFY4TzZBaWZOYtIB-gNBVV95cUxPUTJJRDBMWkVSNU1NSFVBalgybTlqLUlkRzBMeUpIMDV5RUEzM1g4M2pzMUJWZVQyX3NraV9wU0pwaWhvOFk1ZVd2UGFmTlV3TU9DZEU1LUN3V1BTQmF2dGJMOGNMNk00Szg3Sk83ZG1Mbkh2bHE1QkduWURUME5Tcjk0ZXk1MEdMNk03b0k1ODhPRTJLdVJnd19rczItaDl6SUlrSktPZVRMbVN4cGdFTnp4TFRYR2g1cjhPVFFFZXE3bHpJTXAtaHBhb3podFJPNVpMWmNNRHVGUGJxZ3dSOTUyZmU5RnBIR0pfaHRwLXhoYTFXYlNsNG00Sk1FazkteWRrR2E2eGw1MnZWb3Vnckx3U3ZQbWZuU0U3WC1zTjdHVmIzd1pldDdEQTJvR294VFlLRmQ2a0JfaGpmSlVJOEw0ZnJDY0psVDN2OUdQMl8tYml3Q3hjZFFDU19HUjdzeEk5d3d2WUlJb1FBWFVaWmFpRGZiaTNmVFlDSEJ6ZlREeGZyczkxaGZ2YW95akJiUmRWMDBYLXZQa0c2ZzZnWnVuNWkzUFBwVWFvY3lhZmJIajBhMTExX1pTN1NGdlVaY3pEeWYybmI3bl8yMERXY1poLUhta00zV1JHRUxUTTJ0MDJuV3lGczY0V0NRVnNoXzBDb3RpejQ5QQ?oc=5",
+          "date": "Wed, 23 Dec 2026 13:26:12 GMT"
         },
         {
           "title": "كيف كان التعليم في مصر القديمة؟.. قطاع المتاحف يكشف أسرار «بيت الحياة» ومكانة الكتبة لدى المصريين القدماء",
@@ -111,12 +118,6 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQ2xhdjV0bnVZbERNY2h0SVJtNl85YzVBOXppLVk2N3pyeTBKbVc2Xy1sam9hempFTFN5QmZWMHBtdkVSN1E?oc=5",
           "date": "Wed, 23 Dec 2026 02:04:06 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "كيف يغير الذكاء الاصطناعي مستقبل التعليم العالي؟.. مصر تستضيف مؤتمر جامعات الجيل الخامس 2027",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQMEtqM0FWVl9YYlpwR2x4TS1MMkQ4ZmlQMGxUa1BlcGY2YWVzMDQ4MUxWTlBFM2V0RmQyd0x6eWJJTDJBWGZMWGNKZ0FKMDF3TlFJbDA5UHMwU2JNUmVnbmx2MzZDMGQwXzJiUWt6QmRDc05IUWhZRHEyVFBfSXF0RkhwX1Zua0FoNXlHYWhyWmxzb091Ykd1T05kRF9qUFZlZER3TlVvTW5zN0loc2JjT1dVSWpoOWEzMXJhWDFtRzRNRFR3S2pELWdEYUtWVFZsQVFwcy1HUmJNcXo3MUw2aVI0VkJPZklvYVNzZlRyZDdUWnJJbmx5T1o4bXZhbWw3VWFpb1B6aXllMWVYSjB3Q3BSLUQxOEcwaHVCRHJnaWxUdHZNaklXOVlNZFExTkdhcnY4YXM5OUY2UGZzaDYyeDctRnFuVTN3MjdXcGtJTm5zMTE0MlUxZjdIWmN6T2w3RnpxWHJCMlJKbjdyRFdQVVFtdjdsbXJTRVB3UEp2a09YTEJEQklHQlk1ZmExWXRqcUNQYlYzOUtsTGJKU29qclpZYVNENUJhM1BlMW5QVFlkMks0Nl9zTV9PSE1HalZpR1RCUjVrdE9qR0RnM1JBNmtlekNzeFIxWUlhX2U1R3AyRjZXSWJ6VndHSzdzOHNhbGppTUlqN29FdGNyVXlNaHRlV09tcDBUMHBtemg2VWVZNmFOS2V0NkpEYng0bi03QndSSzB3M2lVRzVYU183RHVoVU9wU25Jakp5Y09CQjEwRThlcFd6V3VSbWVlcktVLTE1aU4xd0pEMmhwa1pmYUIyLWQyV2toLThWSzdGNFBRLTBKclJtZEl3b0J0d3lhTHRORE5hQ3ZKUC11YUc4UnhmYXVXUTdJZE1uTks2TUpzRTBNX0YzSg?oc=5",
-          "date": "Tue, 22 Dec 2026 22:00:11 GMT"
         },
         {
           "title": "إكسترا نيوز: «مدرسة مصر التعليمية 16» تقدم وجبات ساخنة للطلاب في شمال غزة.. فيديو",
@@ -134,9 +135,15 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "15:06",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "حملات مرورية مكثفة في المنوفية لضبط المخالفين وتحقيق السيولة (صور)",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZTWl6WXhJTGU3U3ByalRMb3U0NTA3bXBZdG5YcW5lWU16bnAyUi1GNG5YM3laclEtRmp2ZnFMU2FuelFpVjhMbldDd253b28tYldRZ0RhWkVBdHph?oc=5",
+          "date": "Wed, 23 Dec 2026 13:17:44 GMT"
+        },
         {
           "title": "محافظ المنوفية يوجه بإعداد قاعدة بيانات محدثة لمعدات الوحدات المحلية وتخصيص كود تعريفي لكل معدة",
           "src": "بوابة دار المعارف",
@@ -166,34 +173,28 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOOFVYZXRmLWl5RTNjeE03TkpnZ1hlWV90dnhvVncybDlRS3I5bHdPVHk0cFM1RVc2dWJWck9rQ0JDMFoxaHRZemxJZFl1WmZIdDlaYjNSeG1TR1R6Yzc2aU1xaGxodXRSVW1yWl9ZcDN2aDA1Z1AxQzVqYW05dWNIQnNkeEhoX3hXOV9NUW9XX1ZiN1FpV01ETnpsQzFwVlJXQ0VjOS1LdmZ6TFZPQnpzWjV6cVdXckFHWFdndnVFTm9zZDZwWEN0c19QU0NyNXFhdmsxWEZzdGRqSENGY0JQcEpsaHN3UURtOEZXVVBsRTdGRmtueXpVbXN3VzVyS0trZEllRlNsYkFkMzMzWks5aHVxYlRFam9sVF8xbkVDS3h1RFZiazVPM092ZF94RzNKd2F0Mnp2NkFmYWQ0WDVGOHl5aGtZTmVUMDA0UjRnRkRFblNtUWplZVB6THlEUHRvYkZjMVdhOS1HZTlmbFdybXNubmZkLTFweV9oV2picFpKVmo1S3RoeS1NZnNHaDhYZjRRemo0bkN2OE93WTFwTmxhZFdFX1dMTU5pdEVUYl91YjEwVDJOaTAzNUlzaVlLcVdJcF9vcGpoNWJRaGcwX0JYc0VfZWoyYW50aWowa245d0llTUo0LUVEaVhqZld5THBBYk5IdnFVRG1KU2t4Z0RwOW9yS1pXbHlYcHlHQjhveXRCTkxnOVp5eFRjQkpsRjB2X1lXMlE1bFd2bS1INVR0ZXFMSHFITGZUeDFRM0tLbDRwdGQ3WEhoY09rUXdxRll3eEJya1dldVN5dGZlOTMxMVB0b1FwMmdBSlBPNklGbXFRZnYyc214TXNHd9IBzAVBVV95cUxNSVVfTlEzVFduazZPY3RIa2RUb3hYdFAyUG5PSmh1OEhCOGxUZkZoeUY2RE5xcmxONkQwalIxQURZWFRVeVk1VnhqN095cHJnQTQwMDh1YXl5TVgzSFNsc0hXRmt0WUc3R2ZhWXdLQ2VWZTRURXFPcG53OFUyWGtPYVZzZHZZVEFqTUJnbngyWVV1SEw0SWxkd2dCY3A5UUtWS2hlYXM2WHk5bG5ub0k3ZlhGWDBUZHZFR2RxZFRPTVh6T1NSSW5rR3lUSG9ZV05JcW45STY1T3BzUndKT3dFZ2RjS2xXMGhadDB6bTFkbXJzRm90VEFBRXo3TFhEbGdUMkJrelM0T2lhSDZ4Z2M3UHBkTzg0S1p0d3pQZFZYUkJGeGdnQWVvZHFrdWN0WWF4c0ptdXlQODR3MzN1dVBCZ1BWUlNDbDFiU3JKaENTMFM3UXZsZjhXSGw1UjNIcDI3NUdLbXFqT29HWk1EY19Vd0d4T3ROQjRUcTJxOG1sOFBYZjdJMzJTbUhoRXo0S1lXejBHSUd6OENuc2wyZ2FzN1JRYURiZHBQU2FkNER4ZWdpbkhkLXJ0TzY3a2Y2Ykd5alU4ZHdLaEtZTU9mSThzeHlQMERVRmxSX2otZFltVktVaGVpXzJMM0VXOGZERmphWXU2bHp1anNfUWlwM2hpTnNQc0xyVURZcFQ1bVh5eFNETFBGWkcxeU54WjNkLWRweTdCZGZZaGhZT0hIck40UW9UOWcxYnducWF3ME53LXBBMFJsRXBoa2lhM1RLS09rTnJLbVBFTnpqc25Pd3dEQ2V5a3dVWkhpTHdvQXN4TDdBSUI2aVFmNGhFUTBZdnphTDNmal9fYmdUR0hxTFFTNEZLUGxaZmh1NmVzTUR6UWVtR0x6QlJuMTkycmdyUER3RFIxYVF4UTNORzg0WUFuYXF1cldULUNaQUc1Tw?oc=5",
           "date": "Wed, 23 Dec 2026 11:51:04 GMT"
-        },
-        {
-          "title": "مشهد بطولي لفرد إطفاء أعلى طابق محترق في شبين الكوم -صور",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNVkxOVElxWGpyVmJwTlNsX1J3NEVKUGczRUxsR0tPTXhQVDhEMlFIdXJmOUE4Q0Q4Wk94VXN4bzFqZjNveU5EY25PdTZ3ZW1HS3lJOUEtR1hhSm9ITnZWQjJBajRIQXpRM2JfZE9BX3FzLTVEbkY3elRfZGZGdmFCeDRFYzBKUkxuYVZaVENZbGx5R3FpUXd3TzRsSkJrSFppc29NeEdoMUxkYXgxdWMtdXo3bmx0Vm5YWXlMb3lMWllYajJEQmpDYThPRVdIYl9aMXUtRlhHdTlKQWdOdU1BM0ZHYWNkTjJrWXhXVTk4SU1RMWZtMmxQd2ZsMTRHREZVcWY5RkYtcEhyZGdxSnNyc3ZkdVZRUkdYSnJGc0dKc09QUEprQm1LWmg4aFVqS3IyOVRGNVBBUXI3YzFoRjNjSTNZRHd5NVpJOVl3Smt1SlJCeDFmbmE2a0laRF9GdnU1WmNOQTRaemRrT0toNzlNekY5ZzlLQy1nTnVacWJIQW5WTTREdlhvZXBVc3RHeDIwTUljeTdtTi14Q21LSl9pM3g4ODBBWWN5akpTSVdKZjhNSWNVRWluSWhJRGJVS2dFNGxIT3NsUFcxYW40MElXa3F5U2JWT3NQS0NnTzRBaE1UQktQMjVncmI1NHRKQdIB8wNBVV95cUxPLXM1VVFtYjJGdGNhcWw4Y0dtQXpaTmx4aS14aVJrQmhNd2twVmhyZWdCdWwzTVhCOHNZLUVOazMyNnVYVDNGcEkzLUJwSnJtczdIUkpBeUlPT0JHeUxwU3MwZUtsVjhaVDlRMldMcXkzNWN2UDI4Zm1zbjNiUThxZTlETzAzV3NGWlZMSFRoazNKZHo3N2IycUNVLXV3dGZNQUVOZHhUR0pIcTVFYk04S3hIc0dxamcydTZfYUE3RVdSOWNWLXpDaHpnVEtsaHpyUzRBZGpJcXBsbF9BTXdqV0w2T01vSnlWUmFBTENSY0RERktIZjE3aWpRcE5qYkZTTkhXZU1pZVZNM3h3Z0lJSmVPRDVDeFlmczZ4YkM3MFpJdE5yUFNrcHZXUDB4ZGlhZDcwN1dMdTZIYWVYOFBGaEhKWFNwaVZiWlZOT01HTlVHT25PWEVRQkZOSTkwMDVmSTdJWEdEdHhQXzJuSi0teHNpb3RPeVNuWDVPUFFobG1lNUNRQ1dadGl0cVlQUEFEYnFBRG1mR3BCSGczYzVXOUtnXzlucGJTTVZfS1AxdG9hQndQNExBVDBlU1BLQVhRQllpaEtheVNxY0hMeGFwb2Z1RlQxZWVVX2VjNTRJQnZqeUFlWUR4RWg5XzcwNkxpTWlR?oc=5",
-          "date": "Wed, 23 Dec 2026 11:15:26 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "2:45 م",
+      "updated": "3:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6423.0,
+          "bid": 6400.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5620.0,
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4817.0,
+          "bid": 4800.0
         }
       ]
     },
