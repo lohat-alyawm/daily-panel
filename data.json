@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:02:07+02:00",
+  "generatedAt": "2026-12-23T23:33:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "23:02",
+      "updated": "23:33",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "23:02",
+      "updated": "23:33",
       "source": "Google News",
       "items": [
         {
@@ -112,6 +112,12 @@
           "date": "Wed, 23 Dec 2026 14:31:01 GMT"
         },
         {
+          "title": "مصر: جدل «البكالوريا» ينتقل إلى التعليم الأزهري بعد «الثانوية العامة»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxONUJDV2phM0pFYndGT2tZWFpab2dfbFR0WU84cU44NFRqb3pIcDlTZDRIenRWVkd6cFZhVlg4ajVnVERRQm5wdHF0b201RUlUekpsNnhsbXgwbUhDT2RvUy1mWmpodkRxS3Z2LVJMMHFZbkhhY09RSFNHSmRaZDAxZ2tGQlBQd3pESGd6cXFvcTR6eE0yLUhRcFhscHdfVmVYd0hOMW1XOUdSM2V6YVZ2Z3VDRVVndWxYOFNtdVU1Rk0tVmRmUXdGV0FIUHVDNGRYWDEwdEpHQVcwWWFiNnBiQVdkdjM0S3htUG12bXFWSDdWeDJLZThPQlhuQ21iU1YzQVhHREo1bW05ZjNzMU9zdzhQRmdSSnk0TVBGWFNEeWJyTjVvNTBzVGk5UXRMR3dWQWl4a2htYW0xY1lLczFkUzlyR2JmTG9iMVhHZnF1R1pEbERkRTRnd3E0NFFQamZpUlNFLTdBQ1Z2S2F6cTJmeklHQWgxbWFSVTlVdVRhU3dIUVNFRFlvZy1nb2wwWlM3anMyTU9ncTdtN3NwUkVaRWo4Szd4T2tDY3JwNkxaUVBRM1VYWVdsR2ZJXy10azdGZFcyUGhfemdqSmowWHF6N3NSQ3dMeDVRcTVmM3hFdmVfMFU2S1dtSjg0RUxZQ3FqWHQ4cHNXQnF0YnU0Zm4yS2xteXR3RVpUc3ZrYTBRRDVOVXZHUlVvVlhaUVR0cGNrejk0SDl1ay1uVkVYY0xjdlFDZktOUnVSNko2Q2ZRZHc0WEdCWGhISlgwTU9fVzFQeUItVXhZVHVYVmR2Q1VGU3R0VUtGRHJfaGoyb19BRUZTRDhWanprMGZac2FsX0xKNDJiOWdodDBsMUp1TTBJVHJEMlkxMmg4RFNCUkVrNHZNTnp2ZGlwcWhERFY3b2xXc18xd2EwcTVMNDNTNlQ0QnR3?oc=5",
+          "date": "Wed, 23 Dec 2026 14:28:37 GMT"
+        },
+        {
           "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRU14U21GeS1ENDl6LXo1VkdBa0Ztc1ppcUtJQ0FIM1pCOHczTkhxeWFTNnJjTVZsNTE4QVlCVi00Q0EyTTU2TkkxZjZHNDREbmsxc04xV1NlUl9ZSDhTelJSZEN6c0daZEg5UDQ3elZWVG5ObXoxcDg1ZWhfQnFTV0E3WjlUczZYVjZsM3lfbEZaZUh0YmszZG5JNVpuZWp0TlFFWjBYSDFfc2RBMXpwTzI5X2pNcG56UjdWWFVqOEVFdDZTT0k3Nzh6QmZzV3lmcFhQaXo2d3BDUGxwNWp1QmNnRWp0WkN5ZEdrZ1NYTldjb0xKb1ZxNER0c0R2UEItTkg4cTV3WlhfY2M?oc=5",
@@ -122,18 +128,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQUGktTGlPbGRGNEhMWG9EbU14TURZTERyNGx0R1c3bTJNSTAtUzh4UnZhMzVjYjdsWnZwRFd1YVVvaDQ1V0ZyNmxscTlNalVqRFpFWlFpV1BBXzNRRlRQTnRPY1ZiYnA4WEIxU1dEbVk4UjFXYW1QSUllLUFwVkJ3WUVia3RXRFVIN1BMc3JLcEhtSEdNU2c4OXFFN1B1dldnQXBuSWFXamphckRyQ0RtcTlTS1dqM2N6YU9kdzZmcTNhSTlhYXNSXzZfTmNRajE4V19KUjNpWDZaUm1xcm9Lalo1bzQ3MDRvd0FmTFk4NXM5Sk5RcXpBdXpOemozU1dXRWV5dlVQZTdjRDByLVlDbE5ILUVzVjA1c3dCRy1ZNTR1SmNFTFpRX2U0a2w5RWtmclFmWElGOWtDWkNEdmdCNVlrWXFBMHZVSmd4eUhnMVRsSW95WXdaenhueGlGdWY3aE5JY3djOTZpVmpuZzZjWEt3Mk81TmRlMlZTZktJTnBQSTBjZ3pPX2ZrWlJPN05PdmMzRC1JdXgtblUydnVVNldaS1o2V0JvZUZjT01FZVR2WjRIRUdFUzJDclNOY09SMVhxMV94Y1VQcUlrazFxdktab0E1dG1id3IwQUs4Uk04Vk1TT25GdWJScFY4TzZBaWZOYtIB-gNBVV95cUxPUTJJRDBMWkVSNU1NSFVBalgybTlqLUlkRzBMeUpIMDV5RUEzM1g4M2pzMUJWZVQyX3NraV9wU0pwaWhvOFk1ZVd2UGFmTlV3TU9DZEU1LUN3V1BTQmF2dGJMOGNMNk00Szg3Sk83ZG1Mbkh2bHE1QkduWURUME5Tcjk0ZXk1MEdMNk03b0k1ODhPRTJLdVJnd19rczItaDl6SUlrSktPZVRMbVN4cGdFTnp4TFRYR2g1cjhPVFFFZXE3bHpJTXAtaHBhb3podFJPNVpMWmNNRHVGUGJxZ3dSOTUyZmU5RnBIR0pfaHRwLXhoYTFXYlNsNG00Sk1FazkteWRrR2E2eGw1MnZWb3Vnckx3U3ZQbWZuU0U3WC1zTjdHVmIzd1pldDdEQTJvR294VFlLRmQ2a0JfaGpmSlVJOEw0ZnJDY0psVDN2OUdQMl8tYml3Q3hjZFFDU19HUjdzeEk5d3d2WUlJb1FBWFVaWmFpRGZiaTNmVFlDSEJ6ZlREeGZyczkxaGZ2YW95akJiUmRWMDBYLXZQa0c2ZzZnWnVuNWkzUFBwVWFvY3lhZmJIajBhMTExX1pTN1NGdlVaY3pEeWYybmI3bl8yMERXY1poLUhta00zV1JHRUxUTTJ0MDJuV3lGczY0V0NRVnNoXzBDb3RpejQ5QQ?oc=5",
           "date": "Wed, 23 Dec 2026 13:26:12 GMT"
-        },
-        {
-          "title": "\"هواوي\" تنظم قمة التعليم العالي الذكي في مصر 2026 لدعم توظيف الذكاء الاصطناعي في التعليم وتطوير الجامعات الذكية",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HRml0ZEZ3dk1od1pTNkhFX1FfcjFrRHRfMjhleWpLSWtRQkVFTHY0QWllR0dMeHNWNzNncWxvb3ZpR1RWQmQ2U0xnVWkwdw?oc=5",
-          "date": "Wed, 23 Dec 2026 09:55:29 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "23:02",
+      "updated": "23:33",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "gold": {
       "asOf": "2026-12-23",
-      "updated": "10:30 م",
+      "updated": "11:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
