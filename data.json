@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:43:58+02:00",
+  "generatedAt": "2026-12-23T19:06:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-23",
@@ -27,27 +27,27 @@
     },
     "weather": {
       "asOf": "2026-12-23",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "16° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "23° / 8°"
+          "value": "22° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "28° / 9° · غايم"
+          "value": "28° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "18:44",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -81,16 +81,16 @@
           "date": "Wed, 23 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "حماية المستهلك والمراكز التجارية يتفقان على طرح السلة الرمضانية - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQU1k2ZDlVMDZBUjRYeGYtRF8xOGQ5Sk9fZGhyNE04OUJyTVpCXzZpZmh5bVVZcGQ3dzljbnJTUjJLMWU3dlMzUlBNbXhfWmJRODBoSXNBeW9VeG5fZFQtSzlhWkt0M2ZSOXZ1by1CVXY5ODFGRDNBem9oRm8tN3hlaWZHNWtOUkJWWjd2dXFpbDZPbFMyLVBNQmF4YXhLYnZtbFFVTi14SFpzWXppamZjdVktZ1pMOUx5RklRWUdfZ25qdnRBUkxaVlhZMnc1VjBMUF9rM2t1VUExRVg0TnA0NVlVR25ZMzVtX3NvY3N5bVNTTzlwMDlZRXd3Vzdxa0ZwakJpRUVvNUtLYzdDa0E5WUJJTTYxVTNJWE4xWFJhZ2lXUHd0c1dYRDQ0aW83YXgwSmFTOHFiR3NjNTdxckhYYTU4ZDVyUWpZQUk1cVRObFFLbmJuNFBnSkhCUFh3VlpBdW85clN1WnZlMlJ4b01DcEhFNWk0NndQaFYtSjBhYUhpd2JsLV93Z1JVRkhFcEt1eklKTXlEQ0l1cmxtemJWZThtVTRNemZIalE1dGVqbDFMbnBaQ0huNXhFbDB6UlpRbVhQMFNYeVZLcnV5VTQzV3dKMmtaYW5BeTlBWTdqZGNPVjZGYmdtNk5jT0MyRGtfLVhuODdIQmFnbHF2amVDQzJBcDJRN3JiUW1FY3Zn?oc=5",
-          "date": "Tue, 22 Dec 2026 21:36:32 GMT"
+          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
+          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-23",
-      "updated": "18:44",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -134,14 +134,32 @@
     },
     "mn": {
       "asOf": "2026-12-23",
-      "updated": "18:44",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة بشبين الكوم",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNYjVENWR4SzN5SXVfem5fVENDeHNBamF1ZUF1czhPZ1ktMC1PSjE0Wkl3bkVFWXhkUnNPbFBTdzctazdtYWtPbl9TbFBUa3JqbVdrNnVOTHhtcUlzd1RHbURvMi1sTzMxS19WLVNpTmlKVm1uQWlJanVNVVF3T1RDRFhsMURPSjlyTENsMUczV21JTzYwejRPMnVMX2owc0tEV3hHWlRvaHlQM3BjWUd0NFhqX1MxY1k4SWhVLUJhRllkenozU2JNMEJkN0R1c09CUjVFS0xHUXBtVDBjSlNOS000OTJGODEzRUN1NF9NZkhvTHNvQlRacDdHVG5UVVVpQ0xzbHhHd3Q3aE92MHNXcFUtRGpsdGgzSmsyLTNIQThqOHg1bzdTcUNfVzBzUEE2b3hjQ0RuUnoxSFV4VTlITE5XMkUwQTJyNGhRUWYxc2NzV2wwc0NOSktraWhqTlktN0dsaVJ6QVJnem5qaHYwZTl3RDVMdDZHS0NBb2xNLXVnbXRsdWd0X0pieGpyMFl6cHpsV19Xcndqa2RCbHZFSGNLbHpPRXpIY1pIT3FHUGZfWWFSdEVWS3BFcUFfbEFPeUgteHRLdVpYZ0xPbzRBZDJlY1NGbWdDSzBQMEpEemhzUDRtUWEtSEF5QlFqUEdacjZQSm1FVmVHaGhHOUpxY2wwOFZTOC1sRkdqYnE3NGxTMklkbFRrbk1BeHg4Yk5wVVVUbGJRQnBHY0pnOUhkMXNLc3dzMXRXN3dYMGNsM3M5VGc2cXhycC1rMA?oc=5",
-          "date": "Wed, 23 Dec 2026 16:42:40 GMT"
+          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kSEtRMmxkQXhLWm1EMTZaMjFzYVN2WW5NVWh5akNYUXNGTWMxb1Zab2lxdHZ4UXdNOW0zaml6Sk9IcExmNjY0?oc=5",
+          "date": "Wed, 23 Dec 2026 17:03:00 GMT"
+        },
+        {
+          "title": "أسعار الخضروات والفاكهة اليوم الاربعاء 23-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPeGJtZEdrMWtpaF9PTTlyOHhESXRISVR3WWR4WXkwR1oybDBtSU1jbUowUUJ2cjB6S1ZXakJZZ3lPT29ZNjZRM0doWl9iZ3gzQW9JcFlrbUhuNXBNWVhQeVI3X0hxR3VHVHpYNmFGMV93NjZjT0FEVjFJc2xjb2dTV0lpZnRXSEFFYmlWM3VYOGFDa285dURqdlhMMUhmVDhmQ2lKc1hyRUdJc01hNUFrQ25SMnIySmZhLV9xWk5fNDNHcEJTT2NrZ3BKdEFWNFdZbk9lNEgwVTVYNzE4dnhUN19WeEVISW5pd0lPYTVRdUNXOFUzTkZQZm5PVHhaUmtkMFRsN0IwY3YwbmZMTXE3eU16ZGZJX0pOcDNsaU00Z3VlNlM5bVpGNzBmR09VZW5VTFY1QUFOSFBwZUE4Y242UE1qNlpZZkl0ckFPWlBITVpyWDJrQTFVN1ZEa1p0YzN6ZzZPUE4wX0RhT29tZE5MbmxJeUs3X2tydWtWVzJsazB4N1h5LTJBZzZZa1FpV0ItaVFKaEtqcHg5WkFPUUh3Z1VYT0VhTUNOQnFfNnRCUnBaYlBwWlJnWVd4eW1PQVJoVno3SHNJMGQ5ODF2S2xpUmxn0gHMA0FVX3lxTFBURUhEaDloWUVPUkcwMWcxSWNIdnY5Z252SXVGTHZSY2ZaWXlfRDhFN29YZzU1cUJlb2RfTzJaMEgzQWh1aHc5Ry05TVg4MmNJdXN4STZCYjNCYTdxc0tIZjhqUkphTGptdGpjNlRFejY5QWpjZS1SNnd2Qjl6SEtDUGxmM0pKam43VTIyeHA4Z2lPMHRYUVJ6cFZ6UWxzaDI1aXFpR2xzYXVyWDVKWXk1SUJ1aWJUdU4wSWtCamFCejJnRUEzdS1IMjdaSXlSNHpCclBHVTlNVThtdUJzTGtBVGZxNWFvUzJrRkxseFZqLXVPVzJldFlMWU5IXy1HSzNQMWVVNzdGa0lGVE1TNWh1SHI0N2o1ck80VVdJdGdjQWdOSmdSWGdQeGk5NkE0OVd4TXRlaDF6dVNxYzY3dWkyZDZlcFJ6eGJiRFRBdy1FNDd1UE9IQmtiTjd3aUFaT0k0eXBNTTZLdmpFcWhQdDRlSUhOeUZpWDF5bWtmYVpQUmwwenNXQ3dXcDE0dm96V1UtaGJNT29GbWxSajNCQVcxeWpXbjl3dXJZZ1ZpZkdLclQwTnkzVUFjSWpKeDZYNVI2WDZVamhNZmV4X0M?oc=5",
+          "date": "Wed, 23 Dec 2026 17:00:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oUTE4dkRwQXp3U2RRMjhyTmJHcW1kVFFDUXZBNjFFa2VEaS1BeHZvbzY0OGFELXAyaUlnemVIOW10MzNtZjJxcWNESnRPekNNWDhkNmdtcXFrV3hy?oc=5",
+          "date": "Wed, 23 Dec 2026 16:59:24 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور مصابي حادث وادي النطرون بمستشفى الجامعة للاطمئنان على حالتهم الصحية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04clF0em91TTRUUXdpcmhSM1BDWlJzRnBhNFZzZzlraVh4R0Vfb2psZ3FWaDZ5WTJDall1M1dmb2ZIbmVLWEE?oc=5",
+          "date": "Wed, 23 Dec 2026 16:48:06 GMT"
         },
         {
           "title": "محافظ المنوفية يهنئ محافظ بورسعيد بمناسبة العيد القومي الـ 70 للمحافظة",
@@ -154,24 +172,6 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CYmJJZ19iUEVhOV9Qc3lrV3BQSTg5QV8xbUZ5aUxrY3ZkVlQtR1VyME9PQTgtckVUZmduQW1oOGZGa0kxWjRUaElQdHY?oc=5",
           "date": "Wed, 23 Dec 2026 15:25:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي المواطنين ويوجه بصرف مساعدات عاجلة وتوفير محل لوالد طفل من ذوي الهمم",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5waUJUeFNQeTRYSHdJTC1mM0hQRmZsMHh2VEJVNXNIMXNNY0plaksxemtyaWR5bjZGV1l4VzdzQmlYOVA5Y0E?oc=5",
-          "date": "Wed, 23 Dec 2026 15:17:15 GMT"
-        },
-        {
-          "title": "بالأسماء.. البحيرة تستقبل 16 مصابًا في حادث الطريق الصحراوي بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBZEVZR0I3WUNMY1lMdjNMLWFCaElLQml5SkxucGVpMWVSRFZYdXNHUjhyTmFOSjB4Vm1Ka0VrUVZNQmRqdVN0WnZRV3dHMTVubTZJS2J0RmRHRFVkQkZj?oc=5",
-          "date": "Wed, 23 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "حملات مرورية مكثفة في المنوفية لضبط المخالفين وتحقيق السيولة (صور)",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZTWl6WXhJTGU3U3ByalRMb3U0NTA3bXBZdG5YcW5lWU16bnAyUi1GNG5YM3laclEtRmp2ZnFMU2FuelFpVjhMbldDd253b28tYldRZ0RhWkVBdHph?oc=5",
-          "date": "Wed, 23 Dec 2026 13:17:44 GMT"
         }
       ]
     },
@@ -192,8 +192,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4800.0,
-          "bid": 4783.0
+          "ask": 4796.0,
+          "bid": 4779.0
         }
       ]
     },
