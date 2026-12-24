@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:07:20+02:00",
+  "generatedAt": "2026-12-24T08:55:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,17 +27,17 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غايم"
+          "value": "14° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "27° / 9°"
+          "value": "26° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -86,7 +86,8 @@
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
           "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "education": {
       "asOf": "2026-12-24",
@@ -132,7 +133,8 @@
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUzctdWxPekxGUzhZM3czNEZJaEI1OFpkY3M0SmZWVTFaRjZJU3F5Tll0U1BXS1Z2UFJDOXRvYVhaOFBtajJvTGtRd3dqQS1idkNSTXhTbnBmRkJ5dHFNRWptYWk4ZURxS3U0MkU2SGtmeXNNQ1pUWE9HbHlyaVVTdkZHVmhsVkFQYzh4OTNpUFhzN1J6TEhPTzNITC1tN0hUc01XV09DbkJvZ3RhRkxFWk91R094bDdXM01Idk1ldWJXUlRzVGRIOWpuVVdkTnNGNkRuMG9QTFNWWGRreW56ajFTOGdlYUNtUFdaeHVLcDBGVV9rWldWZFJtZm8yWjRmVjJiMnJ4Zk1YMzZFUkxldDFkNTcwLVIxdEFGSzhWNmxhcVF0cVIybWdkSjZwN1dmN2h6VGFnTk9qNkRCeEI4WUZYNA?oc=5",
           "date": "Wed, 23 Dec 2026 16:06:48 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "mn": {
       "asOf": "2026-12-24",
@@ -175,11 +177,12 @@
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNenYxaDFCOEIxSFdES09qc0VVRFhOR3g3OWQtRTVzS3lodFFlZUVVLVdQT1MzcVc5Z3pabXFBVmxvQTVsUVhLZWo3MjF4WXRfUjBhalZDaXl5cEd2VEFvOWxNZ3ZUUjF2NGYxenlPUEpWMFVmUzJVU1NSSE1INDFPMjZVUG16QjBMZE1iWEhxTmd6M19scnJqNVBUWmFYemRQZDZwMjlVMkw5dkpKeHo0ajNPN1Bwd2stQU52dEYzX2t4cjNVMjJwOHNsaUFPZnhQaXJIS2ZteEpFT1M5MHZrNGwtem1KaHAtYjJUeE52aHJaaEVqSzVzRUtESENSU1A4eWFwSTVPd21PUXB2aW5wbXV3YXR0aDFNaVRtTEFTblkxZ0k3Vkx6clE2N0ZmcElvOEZTcFZkd3E2TTBfNGpjV3RWUjNlNUVBTkpJeUplSU1tLW9Damx5QjZReFBPY3R1Y2hrRjNyZzRXenZ1ZF9XRlNLcmRxdnltd1pTcjZn?oc=5",
           "date": "Thu, 24 Dec 2026 00:59:02 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "7:45 ص",
+      "updated": "8:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
