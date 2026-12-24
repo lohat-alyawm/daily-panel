@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:05:10+02:00",
+  "generatedAt": "2026-12-24T11:07:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "10:00",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "22° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "10:05",
+      "updated": "11:07",
       "source": "Google News",
       "items": [
         {
@@ -90,15 +90,27 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "10:05",
+      "updated": "11:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PV01YMk5xWnhnX3NaZk1jdFItbUp0UnBuWTJJYW5Zc0tvY1B4YkhqWDd0Tm02YlN0TVBBSVZRMGdjTU5ac2dyQndVcHQ?oc=5",
+          "date": "Thu, 24 Dec 2026 08:52:00 GMT"
+        },
         {
           "title": "خبير تربوي: 9 ممارسات قد تؤدي لفشل تجربة المشروعات البحثية لطلاب البكالوريا",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeWx1VUhvaWxBa2dpZ3hsRUJDR3l3NTYydGt3S3JoMkplbUc2VXFhbHRpYmhwcmRraVJ6NUhFTUlnUlZEblRyS0k1WWVZeTh4bjA5a0dMSmd1cHgwRFVfdzJsSWpFQ2lDSWQxclVFeHhKVllEdDFWeUJiS3FGMk8wbGY2Tm1IQTJOUF9ubVpLVnA4clAzcE5vdjJEa1NZTTdpMkM3Z2Niel9RNUg5SUNZdU5RNUpyQTJXRWtjbV9xdHIzbDk5eENJOFdCTklwLVlFU1NPTkpVY3BVSnlsT2tQWDdoMWNZbTNoQ1RnVVYtcnNjTTQ4RVZyLXJiekZqcmpjSmRabW9BajZ1c0V6Sk5uUXp4ak1OeUxsc3hGdVBBU2swSWZKUHE5NlI4R01GLTM0ZXhvNkgtZHJpdk1JWlBsSUstM25DWlhRVzJpRjEyQnhjRnlDOC00UERiNE15Ui0tZFVDdE1UTkpxa2RDaDZkQ3VaOUtzR3pKeEhRRFRYdXcyRFJBaHV0Z2xhMzVYZGxSSkFEWFZEY29UbW8ydlJKbHZSaWFBcXhZYXlWQUdTSVZBY0tKdXJqVGhaSWJ5MFhfOXFCcUk1X3ZiRExaa0h3WmQ1UTY2LU1yU1hkMWMzY19TeUotODN0YlRsR0p0OUx3VFZBd3AwV3pOcXVwN0pSeURxOTRnSndRME10dTFPRGJTbklXTXVobGdtU2tkeXFZN0EydlFtV0V5Vnh6bmpNWkVmTnhFZGtUT0hjdnBvTzFBV3A3MW5qZHd5TTF0TjdORmtxZTZkOWtjWXVselB0MmZFSzE2bl9PY2p0b0FCd0lLZDdRZFRpYnRfZV9Dc3NxN3E3U2x0eTdlQdIBjwVBVV95cUxQb2d6UFNMV29CdWJYTEdFQW1BYXFLLWlRY3VzQVRHZEhSSFRLVmdjOWVKMUFRMHFmZXdxSjRMcEhhdjJkSFFPbkx6d0hmT0xuNV9yQlFueWV6SzNMLU9PRHB4amM5Tk5aX1VKSVlFMzJJUnhTVFJhME1NYjR4RnY5T0lVaHZLZjZRSnh0NXlScFZscC1tWnE5aXIxZkxfbWRBTnpnZ1o1R3NIY0c2TlhTU2RqRjh0OHpVVGdNYjY0Vkt0UzJkUHZiTTM2eWt3QTA5TDZuVXVLVzR5NVdrRUEyblhyQ2pwVnk3cjVVV19RSVRqRm1QcWxDRy0yemFTYzRMSG52bmt6bFlVVTd1RDktaEpsckRuWEdEMFQwUEM2bkJPbTNMUlZMS3FVMEJCY0MzVl9mVWgtVFdaMTRQV1lSOXNlSU9BSDU3WVppcHdxMzh6Z3N2SmFvT0tvdkY0dFZTb2hHbGRvVFo1UDYtMUVWcWFMczYxeFJ6Y0N6eUY0VlZ3NlV0U2JjOGt6d1EwUkVzOVZ4YzJOWVB6X0Rzc2NxRjRvd3o4c2cxM3hiQmJrYk13RFYwZTZXb29BUnN1Znh2eDc1NTlTMEtrQ2ZpVnd0SHh2ZENIN3JiZnhhUGdYcUIxcHJJdTNISm1DSnVUWk9hbGZMU092NkREWF9fLXdaU0RmMW9ETzdhUk43QVowNFloOFV2TF90SVBSaWF2UWNHQkdxODZBNGpQRWhObFhZbGYyU1RSOE80cWhZR2xQcmZRUWRyVXJEM2ZhdWRVZFRweENSNWtud1ZVdzR1YXo1Y0dTUDBhdlVtU1MxenEwWERfZjFqRktua0xwYmtlbXdwejVtVlNRLUhpSDFmRUVr?oc=5",
           "date": "Thu, 24 Dec 2026 04:00:00 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNaklTbHFNNWVNRXlybUJNUjhBT1V0bDRQTE5ka0djMkl4ODJINmtvTU1lUzJvYzFmVDFEcUFGcVAtcWJvQ1NzMXhBbHNJVWpybEtrNU13QkVBSk5uMEFLRG9teTVEblhkSzVRSmZtNUJZNnVvclRONkJWMDFXYl9pOGdJU190TVlwdmJ2UjFWdWN3U1d1S0NsOEJPVjFvLU1nM1dIUkREQnBXWFEya01SU0ZDVEpvZlFrVUlqOE1kVnFLNklqS1JkOTdFZDB1bVI3YmR2S2F5MFoxZGlMdFhHaEozOFVoNDlIV2JPNVktaUQ2cnNXN3pSSmNaRGxNZHo3a2F5YkNPbllkblF0c2FaSmh5eGcyTHkxMmZVaVZYN0hwdWJlNzJwTHNmLWRkYUhDa0RVVE5OTzJPRlJRLVBVSm5fNHhhb2J4dVc5WERzLTRwSVdxenIzbEZrNzlyZy16ZXdMd0NXOVZvZFA5LUhIdk5VTFY2ZzFfWWVQeDhmVkdnWVVGdDZjU29IVkZYdXRwd19hRWRBVjNrOVA4LVZtUWRSc3lDNzFkVld5VjUyOVk2WThQclEtdGtqMDNzMVluQTNqZ0NHczV3MmpFcmRyOU1ZQTdFUmtZUUJZWjY5dHI4dmZFdnQwSU81MEYyZG9Pa0IyX0xvUDU5ekw1X1NwYVlaaHpBcFM3RlJDaWhfaXpaS1loT29oVnEwTmo2SlZTVnZyZUxHVjMzM0ZCZGROelV2OGJpbV9kenJmZGxpaXRsdlh1TDRJUnNDNzBmQQ?oc=5",
+          "date": "Thu, 24 Dec 2026 01:18:30 GMT"
         },
         {
           "title": "4 مميزات لطلاب الثانوية العامة 2027 قبل تطبيق نظام البكالوريا المصرية",
@@ -115,30 +127,36 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Wed, 23 Dec 2026 20:10:49 GMT"
-        },
-        {
-          "title": "«الإحصاء»: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025",
-          "src": "أموال الغد",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUzctdWxPekxGUzhZM3czNEZJaEI1OFpkY3M0SmZWVTFaRjZJU3F5Tll0U1BXS1Z2UFJDOXRvYVhaOFBtajJvTGtRd3dqQS1idkNSTXhTbnBmRkJ5dHFNRWptYWk4ZURxS3U0MkU2SGtmeXNNQ1pUWE9HbHlyaVVTdkZHVmhsVkFQYzh4OTNpUFhzN1J6TEhPTzNITC1tN0hUc01XV09DbkJvZ3RhRkxFWk91R094bDdXM01Idk1ldWJXUlRzVGRIOWpuVVdkTnNGNkRuMG9QTFNWWGRreW56ajFTOGdlYUNtUFdaeHVLcDBGVV9rWldWZFJtZm8yWjRmVjJiMnJ4Zk1YMzZFUkxldDFkNTcwLVIxdEFGSzhWNmxhcVF0cVIybWdkSjZwN1dmN2h6VGFnTk9qNkRCeEI4WUZYNA?oc=5",
-          "date": "Wed, 23 Dec 2026 16:06:48 GMT"
-        },
-        {
-          "title": "التعليم العالي في مصر.. 750.9 ألف خريج خلال 2025.. الأعمال والإدارة والقانون تتصدر التخصصات بـ238.6 ألف جامعى.. الدرا…",
-          "src": "برلمانى",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
-          "date": "Wed, 23 Dec 2026 16:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Wed, 23 Dec 2026 20:35:49 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "10:05",
+      "updated": "11:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "حملات مكبرة بالمنوفية ترفع 114 إشغالًا وتحرر 14 محضرًا لضبط الشوارع",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZ1lqRFpOR2gzZjZqQmJDUFd4UmdFNll5M2gzZHBxdnF3WDF3OTBmdmg5R0RMZFNHUDhnYm81UWZhOVlxVFU0aWp1akJma1U2aGc?oc=5",
+          "date": "Thu, 24 Dec 2026 08:44:59 GMT"
+        },
+        {
+          "title": "رئيس \"مياه المنوفية\" يوجه برفع كفاءة محطة صرف كفر الخضرة",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UQzlKMG0wY3NITmJPNVJqQmZzbUx3S2RTekpYbk5WdzVTd1RBVFRBVVZ1V1R6dnpaTTB1dXN1YVAzOEN0bFhYSHZZYUk3UQ?oc=5",
+          "date": "Thu, 24 Dec 2026 08:32:20 GMT"
+        },
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الخميس 24-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOdEl5TlRDb1prQjlkclVKU3VseTlNTU1RNTVqai1sclFkTlA4d3dGUEJXaHRjenBkVUY0el81cGtVR0J0bm5NNThnbmxOUXRVamx2QzZjTHNDQXJld1BIb0FZT0JSdFZWTFE4dWppZmFuR3ZrYk9PZUZzWkJrMEFPSkQwSWRwbWVXMnRvNFpWQ3drVjlpTXRyWWlOM25BTHpMeTFNdTlUWGVWLXdabUplYlNLZ0ptVm9HSkFqcTlZeG9TdW9PcmJFd1pZUmUxVEFaSlBRbTRBLTlpcERYN3l1Q3I1Z2FQcGlHRldrOGhieUhHb3drQllsYkVzTTFZZDBFTkMyQWprNmJpbkZvdGhxRGJDdi1ZR0VwSGR4UEdSRFNsMG9BdzU2Z1pYVzIybkk2bk1kT1liYjZIYjliaFZKc0NDTGkzdnhKV3ZDdFpUQUhvM2ZmSVNyck9lSFRObzRsQm9WUTJGTVlOTll4clU0VnVWRzhEQWVQbDd6dVpnX0J3MGtnZG9JbHVaai04LU1tMEtDX0JxWklZbDZCUGdhYnE2bFhSZi14ZXfSAaQDQVVfeXFMTXBzR2M2cGNHZWxmcVA0N3drODJSQUhFa3dHTkZkSzVyT1hvNldERGNRdjFQTXVxR0Q4aHNPOUhuUkhBRXFWNF9JR0NhM1Vwc0V3dDBsY0UwUkRfWC1DR245OVlNUVFMZVk2b3dNcWFWemVTSUVoLTFSMEZBbzdtWWdXRy1YWWtudnRKOEdSUXlCeElUaHJfcGFEQk1uTDd4SkVyRlU1b0xReTVSLTlnLUNCUDU4dThxMVZsSEVtMHoyczJqekhyOVgyUG4wWnZuZ1hoR29DSnFFWjhZTFphQm9TVjR4U05nUkVuaGFXRkNqWEgyaGcwM2lsaEpQMnFQSnUzcDh2RHlrQWEyMWx0dTJaN05QZWlhSDZ5YXR2OVFUdVpqLVIyTTFtZkpSOWZWendYV0pFNnV1dkFuWG9rc2VqUzhIMHhJYzRCWDczRE55UEJYWEVNbnhRU1pTemw1dlZFb0RVczRIZHN4QXJSUmVHak93MXhVX282Wl9UTWRfX21WR2duUHVZSHlQYml1TlhIbGI1VDRiazdSSi0xWDFSc3ZV?oc=5",
+          "date": "Thu, 24 Dec 2026 07:51:00 GMT"
+        },
         {
           "title": "إعادة فتح الطريق الإقليمي بالمنوفية بعد غلقه بسبب الشبورة المائية",
           "src": "فيتو",
@@ -156,30 +174,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pSTlJczFSQ2R3ZUJwamlwVGh5WmM2RndoWGR0R04zSVN0V25ZejR1S0xZVEtrbFVaeDJ6eld2MzBiQVZDR2c?oc=5",
           "date": "Thu, 24 Dec 2026 03:23:45 GMT"
-        },
-        {
-          "title": "الحزن يخيم على القليوبية والمنوفية.. تشييع جثمان النقيب هشام جمال إلى مثواه الأخير",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNenYxaDFCOEIxSFdES09qc0VVRFhOR3g3OWQtRTVzS3lodFFlZUVVLVdQT1MzcVc5Z3pabXFBVmxvQTVsUVhLZWo3MjF4WXRfUjBhalZDaXl5cEd2VEFvOWxNZ3ZUUjF2NGYxenlPUEpWMFVmUzJVU1NSSE1INDFPMjZVUG16QjBMZE1iWEhxTmd6M19scnJqNVBUWmFYemRQZDZwMjlVMkw5dkpKeHo0ajNPN1Bwd2stQU52dEYzX2t4cjNVMjJwOHNsaUFPZnhQaXJIS2ZteEpFT1M5MHZrNGwtem1KaHAtYjJUeE52aHJaaEVqSzVzRUtESENSU1A4eWFwSTVPd21PUXB2aW5wbXV3YXR0aDFNaVRtTEFTblkxZ0k3Vkx6clE2N0ZmcElvOEZTcFZkd3E2TTBfNGpjV3RWUjNlNUVBTkpJeUplSU1tLW9Damx5QjZReFBPY3R1Y2hrRjNyZzRXenZ1ZF9XRlNLcmRxdnltd1pTcjZn?oc=5",
-          "date": "Thu, 24 Dec 2026 00:59:02 GMT"
-        },
-        {
-          "title": "عاجل| غلق الطريق الإقليمي بالمنوفية بسبب الشبورة وانعدام الرؤية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DNnVIXzlxZ21SVXRra0hKYlVVb1VCSloyUjltaElEbnVQZjNuUElycmo1cW5VWDdsbmdKU3VCR1Y5NVg5SlJRNTZRUk9ZWjl2Z3VKQjJpMTlhX1cx?oc=5",
-          "date": "Wed, 23 Dec 2026 23:21:33 GMT"
-        },
-        {
-          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPejJCTXN0cDJBRGxTVDh5ZVc0ZklzallaSnlyNnRxbFItYWhNV2dGVU1udDJLaFN0MXQwdXVhd241bUU2YTF2RjYwZC01RFdUYlRnclJlRHluRkdmcnZtWWhhMktSNnFLNlRVcU9QNXAwWUQzcENMdWVxeWFoSnBwZXJxUG13clNiWjIzZlVGcTVHZ3ZQWU45LU5DbWVzb3pieXlGcmJMbWlheDhkcURuN0dOME9Cbkl6ei1jZmphU0hUQU9RVWpvTENlaFRiamcwTEhhUGhMNGlUaEdsbGNlbmh3SmRWbG9UclpMdmo0a0xkMU5wQ0h1aDJVS2d5Z2h3TG9DOWdjUlFmcGRwY0dCaVpud0VyeGlESjZ6cG1GcUdlTXpSSl9SampuN3ZJczhFcUR4NHI2YkExUWxuM3Bld1ptSUFnc2JBeEdLNTgzNXZDZHllUVF6MzlhdW5EUFpFZUJBcFhoSlZQYmU5d3FrN0lUYWh2LVVhQ1ZTMjNoSnBNT2FWbVRUQlBucnJ6d29JNVF6OEMwYXEycFpsTEVtUC1fMl9ZaUIzM3N5cFV0UVBGdF9lWWVBT1BHX3NBa3ZkZDVsaENmRlhBdGRxTUhfSWVRUF9idjlORjc3TzJlLTlibDZPbkFBWUtwQkdWMzJveUFBQnY0eUl5Wk5Xb2JfMmplTGxhNGt1MDJENWRPUHdtbkVBNHRMbjA0WjdfZWpxTXpmUWoxSUdPSVloY1Y3UWpoU0w1STFHWFdHd2F5TlVpSE9pSnRnbVpsSWllUzlwM1VVa3loM19FRDZQeXRPLUdlZ0pTcVRDZGVmTVp3SFFnMDlhTFdNRGo0eC00S2FMQlNrM1pFZmFmZ2tGWmY5MUh3RWphV0Y5RkJZRmd3bTlGd2g1N1gtWmRvYw?oc=5",
-          "date": "Wed, 23 Dec 2026 20:10:17 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "10:00 ص",
+      "updated": "10:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
