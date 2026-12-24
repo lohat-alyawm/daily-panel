@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:56:33+02:00",
+  "generatedAt": "2026-12-24T04:05:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "03:56",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "03:56",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
         {
@@ -106,6 +106,12 @@
           "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMl9rUnVfOWNZSVllcnBDTURaM0xwZlB6aTVOSVZYS1FGaEFGWXhia2FVU0xUM1FWSHEzY3I4S1J0bmVFZ2pWMkJWQW5mbXluMHdnSGVXOExVSW9aWlZiMExld2UtLUd0VmtUdlN0d3pDbkJVQTRUaU1Ia2dlcThBZ0FDVnBtUjdhd1gxSXpkX3dZR2VKc1VzY1FNcUM4VlV4V01taF8zUl9sU21UXzZZY2hkU1ZyT3FNRmhPeVo4YnVZTWpVdzVNRHJySmM0ajVQbHFCNkJPUmwwS2kzbEd3TGhuZ0tZQklmaHBDNDhraWdwOU44MFR5ZDlEcFExZzROQ3FIcDhSQ2FLdnR3YUJEcU14ajQzcHNsZTdfWHF2Z2V5ZWtVbEI2V25iaWV1VWNpMzdqbFNTaDRDcXFRc0hYV0kwNjBPa1FGaGRqZTJKTlh5a2tSRmF3QTFJUGZBQlJFOUpkb01rcU9wMW9CekdBTFFjTko4YjBJSTNJUWViT1lHWVps?oc=5",
           "date": "Wed, 23 Dec 2026 23:54:43 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Wed, 23 Dec 2026 20:35:49 GMT"
         },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
@@ -124,18 +130,12 @@
           "src": "برلمانى",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
           "date": "Wed, 23 Dec 2026 16:00:00 GMT"
-        },
-        {
-          "title": "مصر: جدل «البكالوريا» ينتقل إلى التعليم الأزهري بعد «الثانوية العامة»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxONUJDV2phM0pFYndGT2tZWFpab2dfbFR0WU84cU44NFRqb3pIcDlTZDRIenRWVkd6cFZhVlg4ajVnVERRQm5wdHF0b201RUlUekpsNnhsbXgwbUhDT2RvUy1mWmpodkRxS3Z2LVJMMHFZbkhhY09RSFNHSmRaZDAxZ2tGQlBQd3pESGd6cXFvcTR6eE0yLUhRcFhscHdfVmVYd0hOMW1XOUdSM2V6YVZ2Z3VDRVVndWxYOFNtdVU1Rk0tVmRmUXdGV0FIUHVDNGRYWDEwdEpHQVcwWWFiNnBiQVdkdjM0S3htUG12bXFWSDdWeDJLZThPQlhuQ21iU1YzQVhHREo1bW05ZjNzMU9zdzhQRmdSSnk0TVBGWFNEeWJyTjVvNTBzVGk5UXRMR3dWQWl4a2htYW0xY1lLczFkUzlyR2JmTG9iMVhHZnF1R1pEbERkRTRnd3E0NFFQamZpUlNFLTdBQ1Z2S2F6cTJmeklHQWgxbWFSVTlVdVRhU3dIUVNFRFlvZy1nb2wwWlM3anMyTU9ncTdtN3NwUkVaRWo4Szd4T2tDY3JwNkxaUVBRM1VYWVdsR2ZJXy10azdGZFcyUGhfemdqSmowWHF6N3NSQ3dMeDVRcTVmM3hFdmVfMFU2S1dtSjg0RUxZQ3FqWHQ4cHNXQnF0YnU0Zm4yS2xteXR3RVpUc3ZrYTBRRDVOVXZHUlVvVlhaUVR0cGNrejk0SDl1ay1uVkVYY0xjdlFDZktOUnVSNko2Q2ZRZHc0WEdCWGhISlgwTU9fVzFQeUItVXhZVHVYVmR2Q1VGU3R0VUtGRHJfaGoyb19BRUZTRDhWanprMGZac2FsX0xKNDJiOWdodDBsMUp1TTBJVHJEMlkxMmg4RFNCUkVrNHZNTnp2ZGlwcWhERFY3b2xXc18xd2EwcTVMNDNTNlQ0QnR3?oc=5",
-          "date": "Wed, 23 Dec 2026 14:28:37 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "03:56",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
         {
