@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:02:23+02:00",
+  "generatedAt": "2026-12-24T16:45:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "15:45",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "24° · غايم"
+          "value": "21° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -43,14 +43,19 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "22° / 13° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "16:02",
+      "updated": "16:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "مرجع قانوني موحّد.. إطلاق «دليل المستهلك في سلطنة عُمان» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQN013VTVjY2l5RDlyT2V6eFBLOUs2dHNvSkFEMzdLemdSNzI3aWtGem1HWHJqaE53VlVCOWlWMGRTanNTaW53bjQ4bnJqeU5wX3BOaWRMNHNJYmkzMDluQktidmcyQlZKQ3FueklYOEY5SzE0TmtqaGNyS0dUN0FoQmdwd1U0N2FCdnNGdkZPVWlGNExGS3RiUzVvdzhhRnMzcXVPS0lZRENoNHFSS01zbTk2TVBoQmg0dWVXMTlrc181VDFhY1RWOXRSRlBEXzg0UzQxMUxRa29YSG1hRUM2THQxTDZ4V2RlbWFnbjM4SF9haHZWRnMwcWZ3SHNzYmNfbzJfVU9ydFNfSWsxVmVVYnNSQmhqamtKQ3RaUHRFVVN5bUlRZi0zRDdlSEpUTVlkdzNBakg4aEQ5MGZsX2pHLXBnVEMyZW9DYTRIQkVHM2loR25MaHBNT3BqRTFyU09iOVRJMVFDMG9GT251Wm5lSjZmNFpHcldDdHF2WnRXbG5tT1lNUE9Rb1hBN1NSSnZmZzVqM1EtSjN1MEc1N0sxTkhLTVNKdw?oc=5",
+          "date": "Thu, 24 Dec 2026 14:17:14 GMT"
+        },
         {
           "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
           "src": "مبتدا",
@@ -80,18 +85,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxORGFEeDM3cENlYW1VYkNnOG84S2otQWtsdGJ4NUNDQlk4NGZvY3hXZ2Jab1JUcXlnSGdpV1pNbUppbW9JTThZb2ZaYjFmekRiX1ZaVjlsa0Z1NTVpdUpJRE5WUWFQNDhmYXdqdFI4d0hVMlR6RGVlMVZOVnRfR2ZUMy1KNlAtTWh6ZGJUSmdvdWk4OTIyV0V5bDF0NFp5UVBCZENMejFCX1lUcGdMR3hpZDlLQlVkOGllX3R5N1R3QXFCczZTSkRKVVIxYzZzN1VkcmQ4cG5LYlZhTTRXemU1X1plVVMwZXh6bXlFMWhrenVDVm5QOE83V1djT0NZZ041Q2ZoVGhRY3FieWNwcmowR2RCM2E4ZnFrWndsdlhtS1ZTUnVjVEFfamhidkxyb2RtVnJldTVHZFU4cmZnTjA4Tkh3anVIY0EweWtkZVdFd193OFJCMHpRMmJ2SU5JdXZqeDQ2Q2VGOUpHSDhURWU3dUN6Ym9PaXBWUUZpNjRGTGxqQzJ6b3NRY1EyVjQydUdiY25FRFJxbzRrMS14TU5mTWtrT2ZpWXpueS1GVExmMFIwS1ltR3JFQ0hYeEdZU2gwMVVxNWRVUXNuRWRMMEVyYnZ6djB0azF1RFFYR09zdUI5eG9v0gHfA0FVX3lxTE8zSWV5c2xGWE9va3lCQ21DWWNUV3RZZ2NOZVRjMi1XdVdlUHZWR3ViOFpFVHdJQXVuZko4VkFpM0dJYVNjMGJaUW4xOFE2SW9hUUpFZU4xOEFFZHBSQy1kUFpTS01IN3dpaF9hMlhSLXJGTnZjUE4taW9Zb3V1YWtDVENRazFpMS1KLTBjZXJ4czZSblJiSVo0QmFjSEYyX3l2NWpxdTFHc2hFbWVUZTB2dVNsSkw4LS1xcGxuY2xsbzZxZjdPdlZ4X1FRUjFJX2hiRWNYMlhGY0NJbkQ1MHNOU3BLN0dSRWRXUFBqVTFNbnpMazBRYmRlanFRZFoyak1uU3BYT0V2Mmg2eXBvcTB0U3dsOU5vV0tZZXNSSGZERjNkbmI5Qng4TmEtNWMzTE42d2ZiWEFPS2JGYkJMLXVTZlhySFVMOGtpTkdkcTR0QzhKdzI2djBMeWtqZXNOcW5KTzUwVzNsbU41SXowckhQMVVpMk1xLVlRaHpHRlRkazVwNzh5WnZaRUtScVNsbDczb0k4WlNiSk1hNGNSM3BtcTdpVWYzektlOHYzZ25XcFY5NkRjM2h1ODhnZ016cWtCZlA5c0o2czNaWHRfUEthdG9keVVqTGR6R2tQaTcw?oc=5",
           "date": "Thu, 24 Dec 2026 10:38:00 GMT"
-        },
-        {
-          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
-          "date": "Thu, 24 Dec 2026 10:32:12 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "16:02",
+      "updated": "16:45",
       "source": "Google News",
       "items": [
         {
@@ -113,12 +112,6 @@
           "date": "Thu, 24 Dec 2026 10:50:00 GMT"
         },
         {
-          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRjRPSHJUNHh2QUEyZXNjRzNzZS1SSkFnX1lSTjJTcFEzdGJWMUV6NXdTWlVaRlZ3RUl2bXdsVUUtYmhmVjNmVzdFTGVuSmtGNHJuWUR3?oc=5",
-          "date": "Thu, 24 Dec 2026 10:11:00 GMT"
-        },
-        {
           "title": "التعليم العالي: مصر تتقدم إلى المركز 83 عالميًا في مؤشر الابتكار خلال 2026",
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwb0JYd3BvRGlMTUhFZTBJRFlGX294ZEthNzY2dHhtVWJwa2RCQ1RZbktrck84VGlIekhPVWJ6SEpnaHFReVZDNkJzdFE?oc=5",
@@ -129,31 +122,37 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlg1Sno0NGtNRVQ0NFp5MDdvOEZhSHl4RXZzYnU3MzJiZHI5a3VkU3JLdzE5bXNHMjFpOEpPMzFlczItRE5sVWxEQzhjYndUVGZLVzZIcnpCdHZEQl91eWFaX2pVNGNGY3BrNHh4Z1VSdnBMeUJkVWNXVVdhWDh4SmFGblpFREZaaTM2bFFuNF8zVnRJUldnUGxiUjRkN3ViVDFpdjNnQQ?oc=5",
           "date": "Thu, 24 Dec 2026 10:00:33 GMT"
+        },
+        {
+          "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PV01YMk5xWnhnX3NaZk1jdFItbUp0UnBuWTJJYW5Zc0tvY1B4YkhqWDd0Tm02YlN0TVBBSVZRMGdjTU5ac2dyQndVcHQ?oc=5",
+          "date": "Thu, 24 Dec 2026 08:52:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "16:02",
+      "updated": "16:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOTE5jRHZ0WjNDc0w2dFU1b0VOMFpTLUY2dmFiM3N6YUVERnk5LXp3Q2F3eGFJUlpXUUFPQklTU0xnUVFmOHp4cDVRSG8tUkxOSVp4cTBqZndOczhKRlllNnJ3V2VFVGpuZjczdFVremItcHF0R0Q4SlphaVJ5ZjZnVHViYktfcFlUSlNNeF9qcjRnRXRjQ2Q1eE5RSnh6b0dvd1JFTUZ4SWlPd1BEQXo5bXR3SHVXVzI2SlJvTUNrSUlhTUZ1REc0Tlo2dVN1Y3JfXzE2cGpCdkxDR0s1M0FZOG1FUlY1b0lFejdPYjFLQ2hwMzNPQWxnWVV6T09TZ3BsSWVCMWk1Mk1xZXhaUWR1LVZyVGtFdFdXQXJXejJreHMyUVBQTWRqbzBJUmlMS1NSdWFrY2NmdUQ5V3dCWUttM1VPeDZvM1ZvOWJXWE9waFBkSkZTa0JvODhJMktNVDJpYWVqY2dRMEMxaU5VbzdmQ0tNXzZaYWk1Vkc5Mk1hZmk2QXRtQTNXNUVWMUNLeU5EeUQwUzBFczJzLUpMY1UtMXVOZmdnVm1nOEoxNWhUZFNaTU5sbWFHLTEyenFZQV92MFVNNUVrSHhZZ2RTMVhtTWEzemlWZElMbmRuaFRBTmt4d2Q4SGxod2o5ZWczbTNrWWxQMjV2NmJ1UE9SLXU3SW5HeEpkZ2FSUGJmMzBpelBjaGM0?oc=5",
+          "date": "Thu, 24 Dec 2026 14:43:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم طلاب «شبين الكوم الحديثة للغات» ويستجيب لمطالبهم بتوفير «كيدز إيريا» وشماسي| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbE9xQWpzd1NRNlFOYzdtTE9tMUhNcWlZU3picnFMSm8yN3BBUGVZRkFWdjhvN1k5SnRBUG5kZkgwNHFkOXlWQ3ZoZUpnclBEcElQY1ln?oc=5",
+          "date": "Thu, 24 Dec 2026 14:34:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يناقش مستجدات مشروعات حياة كريمة ومحطتي معالجة كفر ربيع",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EOU44UzVXYWFnaHZUd0lzczF1Ni1iQTk0M0w2Mjc1NTZYN2kwTUYtMUxZVHU3WTRrdDFOYnZiTmxQcGlZeUE?oc=5",
           "date": "Thu, 24 Dec 2026 13:47:22 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتابع تنفيذ مشروعات «حياة كريمة» لتسريع إنجازها",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzcG5YVFZrX2xmVVB0VHBxbVdPQ1FqZUh4QlFJbE0yMUNRVlZVbEtRM2p1QzZYeXZnS2l4XzhER0JYS1dVRlVka2tfdl9nYU1temc?oc=5",
-          "date": "Thu, 24 Dec 2026 13:31:27 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات ويهديهم ميداليات تذكارية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTGZtV3pVWWM2RGpxNHpCMFdwWXBPcEFOdVFINGlHY2lXRWhSSkwydklISTFmNTJObmoyeEgySXVydTdKeVE3cldrOEpjUVJ3QmU1emo4WUViYUtzNmZ2cE9uYmJTUTdlUkVvb2lkbjJuekFsaFR4VTJUUk04dFFZTnVkQzdabE1XOVI5ZVp4Sms4STdYWXpIeEIwc0hSTmVQYmxSUmNVMFl2YjN2el90OXpaOFRvV21ud0I5ZEF5SW5zQmlwbVFQQm5RWXVjXzUweG95T05vVFF1NFRSY3doTnhIQmI1TWJYblZVS01URFFqbHV5YU9PVGFfa3JSZ0JQMFAzY2c1RWNycDNfanVOM1ZlRHc4T3VDX2pVMWxzWDFaa292NTFkSVFQdWxEUXRCUVNmNEMwVDFxWEZtTHJMbUZuSERqZXVYXzRqNXgwYmVaeFVwZnJHVG1ZU1JuZGNyX2Nzc2Vqbk9tcWUzbTVRaQ?oc=5",
-          "date": "Thu, 24 Dec 2026 13:01:39 GMT"
         },
         {
           "title": "«كيدز إيريا وشمسيات».. ماذا قال طلاب مدرسة في شبين الكوم لمحافظ المنوفية؟",
@@ -177,23 +176,23 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "3:45 م",
+      "updated": "4:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6406.0,
+          "bid": 6383.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5605.0,
+          "bid": 5585.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4804.0,
+          "bid": 4787.0
         }
       ]
     },
