@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:07:11+02:00",
+  "generatedAt": "2026-12-24T17:44:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "17:07",
+      "updated": "17:44",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "17:07",
+      "updated": "17:44",
       "source": "Google News",
       "items": [
         {
@@ -124,16 +124,16 @@
           "date": "Thu, 24 Dec 2026 10:00:33 GMT"
         },
         {
-          "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PV01YMk5xWnhnX3NaZk1jdFItbUp0UnBuWTJJYW5Zc0tvY1B4YkhqWDd0Tm02YlN0TVBBSVZRMGdjTU5ac2dyQndVcHQ?oc=5",
-          "date": "Thu, 24 Dec 2026 08:52:00 GMT"
+          "title": "التعليم العالي: إنجازات دولية للجامعات المصرية.. ميداليات عالمية في الخماسي الحديث والسباحة والكرة الطائرة والسلة وال…",
+          "src": "أخبار الناس اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYUmttY2VLSzRFNHNuek0xal9OUTlJcWVzQ3pqbFlDQ3ozTUhmNDYwV2g0cHVwaHlDQmdHemlfX09WSjZBMjh6YUdiTy1OeWlsRkZEVEx0T2Q0bXI0SVE?oc=5",
+          "date": "Thu, 24 Dec 2026 09:26:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "17:07",
+      "updated": "17:44",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "4:45 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -186,8 +186,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5605.0,
-          "bid": 5585.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
