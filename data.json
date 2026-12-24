@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:05:08+02:00",
+  "generatedAt": "2026-12-24T04:49:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "04:00",
+      "updated": "04:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "04:05",
+      "updated": "04:49",
       "source": "Google News",
       "items": [
         {
@@ -90,9 +90,15 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "04:05",
+      "updated": "04:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "مخالفات «السناتر التعليمية» تتفاقم في مصر... ومطالبات بـ«ضبط الفوضى»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNaklTbHFNNWVNRXlybUJNUjhBT1V0bDRQTE5ka0djMkl4ODJINmtvTU1lUzJvYzFmVDFEcUFGcVAtcWJvQ1NzMXhBbHNJVWpybEtrNU13QkVBSk5uMEFLRG9teTVEblhkSzVRSmZtNUJZNnVvclRONkJWMDFXYl9pOGdJU190TVlwdmJ2UjFWdWN3U1d1S0NsOEJPVjFvLU1nM1dIUkREQnBXWFEya01SU0ZDVEpvZlFrVUlqOE1kVnFLNklqS1JkOTdFZDB1bVI3YmR2S2F5MFoxZGlMdFhHaEozOFVoNDlIV2JPNVktaUQ2cnNXN3pSSmNaRGxNZHo3a2F5YkNPbllkblF0c2FaSmh5eGcyTHkxMmZVaVZYN0hwdWJlNzJwTHNmLWRkYUhDa0RVVE5OTzJPRlJRLVBVSm5fNHhhb2J4dVc5WERzLTRwSVdxenIzbEZrNzlyZy16ZXdMd0NXOVZvZFA5LUhIdk5VTFY2ZzFfWWVQeDhmVkdnWVVGdDZjU29IVkZYdXRwd19hRWRBVjNrOVA4LVZtUWRSc3lDNzFkVld5VjUyOVk2WThQclEtdGtqMDNzMVluQTNqZ0NHczV3MmpFcmRyOU1ZQTdFUmtZUUJZWjY5dHI4dmZFdnQwSU81MEYyZG9Pa0IyX0xvUDU5ekw1X1NwYVlaaHpBcFM3RlJDaWhfaXpaS1loT29oVnEwTmo2SlZTVnZyZUxHVjMzM0ZCZGROelV2OGJpbV9kenJmZGxpaXRsdlh1TDRJUnNDNzBmQQ?oc=5",
+          "date": "Thu, 24 Dec 2026 01:18:30 GMT"
+        },
         {
           "title": "4 مميزات لطلاب الثانوية العامة 2027 قبل تطبيق نظام البكالوريا المصرية",
           "src": "المصري اليوم",
@@ -106,12 +112,6 @@
           "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMl9rUnVfOWNZSVllcnBDTURaM0xwZlB6aTVOSVZYS1FGaEFGWXhia2FVU0xUM1FWSHEzY3I4S1J0bmVFZ2pWMkJWQW5mbXluMHdnSGVXOExVSW9aWlZiMExld2UtLUd0VmtUdlN0d3pDbkJVQTRUaU1Ia2dlcThBZ0FDVnBtUjdhd1gxSXpkX3dZR2VKc1VzY1FNcUM4VlV4V01taF8zUl9sU21UXzZZY2hkU1ZyT3FNRmhPeVo4YnVZTWpVdzVNRHJySmM0ajVQbHFCNkJPUmwwS2kzbEd3TGhuZ0tZQklmaHBDNDhraWdwOU44MFR5ZDlEcFExZzROQ3FIcDhSQ2FLdnR3YUJEcU14ajQzcHNsZTdfWHF2Z2V5ZWtVbEI2V25iaWV1VWNpMzdqbFNTaDRDcXFRc0hYV0kwNjBPa1FGaGRqZTJKTlh5a2tSRmF3QTFJUGZBQlJFOUpkb01rcU9wMW9CekdBTFFjTko4YjBJSTNJUWViT1lHWVps?oc=5",
           "date": "Wed, 23 Dec 2026 23:54:43 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Wed, 23 Dec 2026 20:35:49 GMT"
         },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
@@ -135,9 +135,15 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "04:05",
+      "updated": "04:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxOc3NfdUU1ZWRYby1yZ1RoYXlGejBFa3E0Q0MwTUxVcXh1VlhFeUZLQUNzcjl4SDZodVVRcEVNMVFGNGlEaGRsZy1SMlIwNXBwWEVUYXp1UDVqNWNyckdsTFpMSUtDNUpKeHpkOGdxTU5uM2VZYTdHQmJUM2pvZmU0YU5fNWQ1UzhSYmtWNEJBQXlBWmVXTno2WHJzcWUyMTFxdzJsUmJaOWV4WlFvWjRIVWczTUQ0M2RVVkFCVEl0MDZ3NzM0NjhSQTUtTDRJQnFrMzRKOURKMW5EdXJOUE9QMkVySUJtX0ZHVG5VejVjLWJvTEtHX3FLZV9iczZiQzA4dkxYZ0NybEdyS0VXTTI2NlAzSGJyS0IyLVdmSzRpSkY1MnZEeDJ1YTIySFVYcTNHUEQ4aFBxME9qakI1WWU4R0lFUkFvSkRwc1BBMkVWazRVUXVSNnh5SW5VUDdBc3oyXzlPeWlSWm1pc1dsQ0F5dW11MFdlTXE1RTRfZEVOdl83cDJHWGVNdG1aajFSMzdweGpJb3lSbi16TFMwbzh3NnhZNWI4em9DeVR5dktRMEJacnhmNmprZ2VmY0ktaDk0a2p3RlZIQ044aGp1bXVfT1ZDLVdhM21Rc05BZVB0a3ZTcXZjTEhKSEpma0h0MnBESjBjdnNLUjRxTjJ0c2s2dHYwcDE4U2lRWHJLQlR6QTR2VFhTM0NkYVppR0xhOFBMVEFsWnZYMUN2TkhHTU5abTdOQ3JuYnYyemtCb0FtV2oxOEVzVUcwZ25UZVdoMC1ncWhzNkJ5a3oxS21lanRSU1BOOGEyMTdIYWN2ZDIzN2NGVFdLZ2wxd3REVlIxYXZxalhYUGhuaVQ3RFprWFdRZzQ4WXFfcjVyVzBrd2xoZjNKUjZMQnhCRDBB?oc=5",
+          "date": "Thu, 24 Dec 2026 02:26:04 GMT"
+        },
         {
           "title": "الحزن يخيم على القليوبية والمنوفية.. تشييع جثمان النقيب هشام جمال إلى مثواه الأخير",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -149,12 +155,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DNnVIXzlxZ21SVXRra0hKYlVVb1VCSloyUjltaElEbnVQZjNuUElycmo1cW5VWDdsbmdKU3VCR1Y5NVg5SlJRNTZRUk9ZWjl2Z3VKQjJpMTlhX1cx?oc=5",
           "date": "Wed, 23 Dec 2026 23:21:33 GMT"
-        },
-        {
-          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPejJCTXN0cDJBRGxTVDh5ZVc0ZklzallaSnlyNnRxbFItYWhNV2dGVU1udDJLaFN0MXQwdXVhd241bUU2YTF2RjYwZC01RFdUYlRnclJlRHluRkdmcnZtWWhhMktSNnFLNlRVcU9QNXAwWUQzcENMdWVxeWFoSnBwZXJxUG13clNiWjIzZlVGcTVHZ3ZQWU45LU5DbWVzb3pieXlGcmJMbWlheDhkcURuN0dOME9Cbkl6ei1jZmphU0hUQU9RVWpvTENlaFRiamcwTEhhUGhMNGlUaEdsbGNlbmh3SmRWbG9UclpMdmo0a0xkMU5wQ0h1aDJVS2d5Z2h3TG9DOWdjUlFmcGRwY0dCaVpud0VyeGlESjZ6cG1GcUdlTXpSSl9SampuN3ZJczhFcUR4NHI2YkExUWxuM3Bld1ptSUFnc2JBeEdLNTgzNXZDZHllUVF6MzlhdW5EUFpFZUJBcFhoSlZQYmU5d3FrN0lUYWh2LVVhQ1ZTMjNoSnBNT2FWbVRUQlBucnJ6d29JNVF6OEMwYXEycFpsTEVtUC1fMl9ZaUIzM3N5cFV0UVBGdF9lWWVBT1BHX3NBa3ZkZDVsaENmRlhBdGRxTUhfSWVRUF9idjlORjc3TzJlLTlibDZPbkFBWUtwQkdWMzJveUFBQnY0eUl5Wk5Xb2JfMmplTGxhNGt1MDJENWRPUHdtbkVBNHRMbjA0WjdfZWpxTXpmUWoxSUdPSVloY1Y3UWpoU0w1STFHWFdHd2F5TlVpSE9pSnRnbVpsSWllUzlwM1VVa3loM19FRDZQeXRPLUdlZ0pTcVRDZGVmTVp3SFFnMDlhTFdNRGo0eC00S2FMQlNrM1pFZmFmZ2tGWmY5MUh3RWphV0Y5RkJZRmd3bTlGd2g1N1gtWmRvYw?oc=5",
-          "date": "Wed, 23 Dec 2026 20:10:17 GMT"
         },
         {
           "title": "ضعف المياه بالأدوار العليا في الشهداء بالمنوفية لمدة 24 ساعة",
@@ -178,7 +178,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "3:45 ص",
+      "updated": "4:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
