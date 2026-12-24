@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:07:23+02:00",
+  "generatedAt": "2026-12-24T23:31:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "22:30",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -43,12 +43,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "23° / 11° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "23:07",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
         {
@@ -91,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "23:07",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
         {
@@ -134,9 +133,15 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "23:07",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "القبض على 6 طلاب إثر مشاجرة وتراشق بالحجارة أمام مدرسة في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pd0hWWjB3aUZfbkhNQWpkZHBuVXR2TUdkMWUweE1lOGtaVktXRUVZUjBWZVhuVU0tZUMxV3dUQU9TNUowTGc?oc=5",
+          "date": "Thu, 24 Dec 2026 21:21:32 GMT"
+        },
         {
           "title": "علاج مجاني للمواطنين بعيادات كلية طب الأسنان بجامعة المنوفية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية ل…",
           "src": "Facebook",
@@ -166,18 +171,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOQU9vN2pBQjlxVmVJNlJLSTdBU3luMTZjRmFkc09BbDRUZmMwTzBCQkpkd1VmcWNCN2hkd2w3eXFUVnBXNmxDRDFBaHB5VjVwZHE0ZmUyU25ocHBWVEZMLW9qbTd2X0hWM2RxZlFLbXVZZThZNUpZQTBmNnFNT2traFktZkVoM1Q2bHV3R05LM3FzNTJXRXJpQXhJaWdFOTdLMlU4cTV0bGxUUDRkNUFBdzlvdXI1VDVZQUxlelFkYnBibHpOZXd1bXZvWG1KSi0wV0JTN3BDVWtCaXloUmZDSlJueEZ5UVJYWTluQ1VsYU9UYzFxZDFzMjdDM3ZBRXpRRlpsWmhjQmE2Z2RTR25CNTMzM29xeEhXaWdySzY3VUZiRHZjRlYxWkNTRG5Va3NlZVFEMDJHNWFPM0ZIZmdIc29XWUoybE9KZzNoQzZ0eDY3djVFbUI2MG9haDZES3NLZFBPdEZzREJFekpFcHdRZE1HNVNEU2djQ04wZW4tNmZGOHRGTkpoOEFHdUx1R28yVFRRaEpEQ1FhVjFXZVpCQ01NUGdhTDBwVGxySHh6emgwV2NqYU5kckE3VHZhNl9NQ29odEJrRGNPX1hETUZMRkZ6eU83amItbXBwRmlxQmFKem11LTlOSExucGNPbGxhdHZMS1RTLW5xOU9KOVFIUUdTVWpzcW9nT28zWmNMY2dmREl6T1NhU0tHRDY?oc=5",
           "date": "Thu, 24 Dec 2026 14:43:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم طلاب «شبين الكوم الحديثة للغات» ويستجيب لمطالبهم بتوفير «كيدز إيريا» وشماسي| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbE9xQWpzd1NRNlFOYzdtTE9tMUhNcWlZU3picnFMSm8yN3BBUGVZRkFWdjhvN1k5SnRBUG5kZkgwNHFkOXlWQ3ZoZUpnclBEcElQY1ln?oc=5",
-          "date": "Thu, 24 Dec 2026 14:34:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "10:30 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
