@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:04:24+02:00",
+  "generatedAt": "2026-12-24T14:49:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "13:30",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "27° · غايم"
+          "value": "26° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -43,14 +43,19 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "22° / 13° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "14:04",
+      "updated": "14:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجامعة الوطنية لجمعيات المستهلك بالمغرب تؤكد على ضرورة ضمان سلامة المنتجات وحماية المواطنين",
+          "src": "Attasiaa",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQTkNQd0hfeXdtaTUtaEhIZW1BR2diQ1pSYTVQZGpCbnp3MTZUWW05aHVfZi1wMWU3Z2s4VjN1bWZtYnFOeTBtTWlHVEs0U25hR29hYUx6LTMxb3BWaDAxcDdHQnFIV1RUOXRKYmpOMV9Hb1pXbGZWblZCbU9OeXpZdU05VjgtaU50dnlKbjhldDdZc3pXT2I1dDZDdWlEc2xta1JUUXVwQnJ5UTkwOF9ZRGtFcWU2UHd2V0k2QTkzejI3NWVHU1VlYTYtOWdTRXgyWkFhTXV4TGRnQkE0Z0wtNHJmR05kbTFVZ0ZIQTZ0UUJVYkJaNmg0TnRjZTNTd1BVaEhEcTZyME0zSEJSR3lkY0ZXU2FRZTI0Q0VMM1dIcktkcWxJX0l3WFZGOFAxdmRqX2JvNU9uWjBteTlJbnJmSTUwc0c?oc=5",
+          "date": "Thu, 24 Dec 2026 12:38:38 GMT"
+        },
         {
           "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
           "src": "الوطن",
@@ -80,20 +85,20 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jaUY2UTZhSFZhb0hQaFRuX2x1VjA3c3AtSFp4MGk1OWpSQ3VxRVJCN0RFRzVkcTl5YUIybS1VXzdVd3BHb2c?oc=5",
           "date": "Thu, 24 Dec 2026 10:20:15 GMT"
-        },
-        {
-          "title": "حملة للتموين وحماية المستهلك تضبط ربع طن بويات منتهية الصلاحية وتلاحق مخالفي الأسعار بأرمنت في الأقصر",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ka1JXVVFpbllNWHZsS3R1bUxJZXZmV1B5dklWS2IxY0xXczFzNjhYdlpmdGVPOUwyLWZqNkZjQXJ6WHcyaGc?oc=5",
-          "date": "Thu, 24 Dec 2026 06:43:03 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "14:04",
+      "updated": "14:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxObk5ZQnRXM2xGaDNMYnFvNW9jSlZkcGlrdFVHVHhyTzdoSWRvaGpsX2tSaVJpRzA4MGRCUlNOOVZmQ1pLVFIzSTB3MVBRQ18tQ0FQQmRmSFFNLWJ5b1lRYzhJV3BELUQ1ZVotaEcyMHF6d0VwZG5XT0p0VFE0NW1SbUdkdEhGcDdFM1dMZ2tWMkpBMVhocDBrNGZZZHFyR1pnbURSWU1COUlJd2JlUkdOMWwxNHVfR0xBX3BnOUpyMDIxOFBfVllCMmVtcWx1cFYtOFhNR0p0c0lfZ2NkQVFaQlJVajY1c0pCekd1bVktX0hFZUx5Zl9jRmdXWHZldjdWRmNqcDZrY2tGYXU0LVhnTXlTcDAzcTBpLWFIWllIQndhd1E2dE9VRFg1SW1ZeTJqVi1kaGVNRFZCaGF5amZtcm5IQWo1RDRJalYwRUJ1WkliZXdpTXN5N3lXM3R5VHZ6V1otLTFDN1VwLVZIbm1FQ01lVzA0S19nQjI2ZEtPR3hPZlZvaDVEb0d3ZnkxUHIteFBiQVh4bGR3WGJxM3pqN0NiYlU5dGQtN2lCSHJfZlIyS0tTak5jSkpiVlJEUi1FYmVHeTVaVnB0cUFCaVZzbWVUem5FZTJ5QmFBYlRjMDNNb3QxV0lWZFdGT08xNnA3ZU9WN3htQk5mWE1XUWg2MzBjcHpPRm91cW5TQ1MwUkhUQ0VkTG9WeXdRNmFjdjRxRGQ4dHl6UTkwZ0hDOGU0d0tfd3ZIUjNEaWN5TWdOTHdxMVh0ZHE5VXM3bXh2dEdlWG9mMEVTQ1FhTjdKT1E2bERxcDM1YjJ6OWxkVm5IVHFMakRGWU5RWmNhc0JYTlZYRHZoWQ?oc=5",
+          "date": "Thu, 24 Dec 2026 12:08:07 GMT"
+        },
         {
           "title": "\"التعليم العالي\": مصر تعزز مكانتها على خريطة الابتكار العالمية في 2026",
           "src": "الهيئة الوطنية للإعلام",
@@ -123,25 +128,37 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PV01YMk5xWnhnX3NaZk1jdFItbUp0UnBuWTJJYW5Zc0tvY1B4YkhqWDd0Tm02YlN0TVBBSVZRMGdjTU5ac2dyQndVcHQ?oc=5",
           "date": "Thu, 24 Dec 2026 08:52:00 GMT"
-        },
-        {
-          "title": "\"إحنا مصر حضارة وتاريخ ومستقبل\".. التعليم تختتم لقاءات حملة التوعية السياحية بمدارس الجيزة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByQlA4NlRBTnRBRWp6X1B3Y0tqYWEzVzlMV3ZwdFNnVlBiMGZhX1QwbkVXMnhMWG5vRW9CdDFhVWtzSnNZMlE?oc=5",
-          "date": "Thu, 24 Dec 2026 05:06:45 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "14:04",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد ظهورهم المشرف أمام رئيس الوزراء.. محافظ المنوفية يكرم طلاب مدرسة شبين الكوم الحديثة للغات",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JWk44MjEwNGkta1V6Umg0SnVUN2JHWGYwM0ttTDllSEp5bHNZR1pCWm5Zc0Y0QklsUkNYenpMdmlYM1RreDFJ?oc=5",
+          "date": "Thu, 24 Dec 2026 12:18:00 GMT"
+        },
+        {
+          "title": "«كيدز إيريا وشمسيات».. ماذا قال طلاب مدرسة في شبين الكوم لمحافظ المنوفية؟",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zOC1wQnNzU2QxUVhVN3M3d282T1BkMHFXaFB5MlFnUUp2REdyYzkzOU1MYkNiUzlEaU5SQU96Qi0yV2VZTlpld0FQWVZYdERHYTdpSlIyRm00cW51?oc=5",
+          "date": "Thu, 24 Dec 2026 12:13:31 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم 4 طلاب بمدرسة شبين الكوم الحديثة للغات",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOc1ZMUFI3REZKZFB4OWgtWVVtZ1RDU1lobjBfbVYzYk80UWlyUXBYelNmVGdCWmR2c0ZLX1JSc255Q1dvek1aZjNsTF9qTFE5WjRYekZOWGVnakNwV1NtcWpMVUFVck9xNHNpV1lhVDZTNE5qLUx3R1dGN0EwNUIzU280cmxUSHJtSGt1SmZNSE41a1NTLVQzXzBGcjNrX240dWMybHc1V3dWYlVKTlpGanZmbTFVYUlrWk9mWXJVRjVDR0hmLTlpR2QxRkpGMnJscUUzZ2VKMmIydHo5RkdxbkxnUXRxV2dMYjgyckFCV3kxQkRibnFVNjVGYXFSeklSaXhUeFNzWEtzZkc3VEtWRzA2cXF0WktDSWpXVnJPRVdNOHljYkR0X2ZselRXeEdmYnBESE9RaXY1UW5ZSGU4THRabEkzSTZCQ09UbTRHdFpnZ2doV0g1Tjk2S01GYjVfY3hpRGhMMU9pTXYydlN6eUYyS2NaalJyYkgteEx4OWFHcFdwSVRxRHNKeHBySHRkVm5OWmd2ajVjYTA4VjdFQmZqbkVyVHg5NGd3M0l6WE5kdTVzOVdxUmZOclppc2xHVXBNZTBkUEg0VjlUOUR3MmY4RE9oM3BqUDZHS3N6TXJYU0dzMEhPNdIB4wNBVV95cUxOOWU4OXl5U1hyNmpEZVRCSjl1bEtaa3NwY2tjUkU2c1NfX19jaVlJcUtZV0xDLXU1aGhuMXE2OVRMc1htUzBPMVFQNWJrU2IzOGJTS2FuZU5OQ3RaVXhzNERNaUo3eGhkaVRyYngyLTZTUkxfZFJWNG9qWV96cS1tWjBHTnFUUFVfcW1xUWo1WHg0eXFpTjhQY1BhUEd4ZkVoV2pNeHR1RjRJQzJKQ2piaWo2RWRXRm90cEE3YXdhZm9maWFDRjJIWlZRMDVrcTBWT2RZOHk4VVMwTXVNc0h1SDRMX1RWVHo3OEdGMk4xaWVTNVAwYjJlaFNvYXEwNGV4bUhkRVd0RmV0SERWdkhkbXYyR0tjYjd2MzUwLTR0eUF0MEdmcG1QS0w0OXl0OWZULXJQZ3Q5MzNWSHBHZ01WcW1QcEs4d2lTWXc5bGlMR3lhUkxUclFfZUt1VlllaXJtTGZKd29YWTYzMXIxVWU0QkVjNEdiZmF2eUZFUjB0Njh3ZFhPcUpqcVg0QWFMc0FHcklsdUFTbExvSHlob3djSEZyRXhublFyQ0psTE0tNGZJdHlRdTV3SXJ5TlQ1Y2JGX1U1ak04R2V5MWZEQUlFbktmSEt4UEpKUnRLdU1yMDFGWnM?oc=5",
+          "date": "Thu, 24 Dec 2026 12:10:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ck10cWM5aDRtMG0yM1ltNnhuTG9aUjlJbmxGUFFVaFJQOXYwQU8tQVJtbU1aREZrZldYQ2w0RUtLZXpldGc?oc=5",
-          "date": "Thu, 24 Dec 2026 11:48:45 GMT"
+          "date": "Thu, 24 Dec 2026 11:49:13 GMT"
         },
         {
           "title": "رئيس جامعة المنوفية يصدر قرارين بتكليفات أكاديمية جديدة",
@@ -154,41 +171,23 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQazJNRFE5cUlqSGRQdExZZk1RM0w3TGlKbFl1UVVrZ2YxejlmRmRYLWhNSTdXTVo0cVZUWXc5VkZEM2M1THc4NERWZnZhMGVsTkdYLVQyQ2VvdW8wbmZNUFlqRXRRcEsyTjVCWVlKMjNVWXJncWdJNFJKMF84QmUwQms5dFZJelpoZEQxSDNDSk9lUjYzMHZMSnFNQkJGeDRBOTBualVkbGx6eE12U19LYnY4b05wa1AtVkY2cE4wM0Z3aTNMXzlZUGpYeWl3VU1YOGpPWFA2SFZrS00wMTVzWG1EN0hUdTdJY1hiRWR6empqVDRVb3R6RkI0a3Y5dDdnVmdjcWx0WFdVWVAtUWIxN3NiWmZUbjJuR1JORmYwcU14cUJiQ1Z5eVJZQnp1aVhjajZ6T2V1ekNrVHFuMDdtYVJyQXU4bjludDNqUkZYR1lMcThGQ3JnVGtlV2poUk5EU2JKNS1lVFJxb0loUGxkUmN4bFBnT1ZsSzZGUzBlVWZkaTBYNVF4Z21lUTMxdEo1QVV3Z2I5UWU1bmUteWQtR0lHT050MDNLMWVad2czNlJjYURzWDdlS1BPWE9ud0RUMkHSAbwDQVVfeXFMTzNsOGRvUGQ2QTN0aUlHWFpOUDQ5YWlMb1lBR0VDa211Y0ZBMzhJVzI4THY5N0JjZHVJVjdENjhYRWJLTU84aXVWUmNFNk9tbEFkanc5YkVkMDllb0kzX1pGX3V0ODE0VnVLb2VaNWFDaEpTUjVrQ29DX2EwNjFNY3ViYzFoUXpTZUQ2VWdpLUowR0Z5MThaWS1xLUdFMDk5RlRfX2Z2YjlXbi1sY2xvN3VZM00tUUp4RG1kZGFyWWl6WkhRYUZIZERwV2pQS3RhZUtCWHQyQ2RIS0tQVG55di11STlyYWpTeUZkZHVCTTNtblBWU3ZyaFVXZ0dMWFBCRUw1VGdycVBoTHgwRHhLdjBDeWpsQnIzWEJWZlpHbEhHcE1iYnZnMjMyQldaMFlWMFJKXzFxeGFkVUVfQV9vNndLT0VpZmZTLV9OQzZVRFJZb3c1UXpBU3Z4dzczVk5aVXdGLTZGdVdMRThnTUlMMHFlWUk4d0VQM083dTRBYlVHb2lna0tQS2VLTnlYWGtrTDRrR0tfaXBXeEZ1eW9YTThveE1GTDRqMzgza3I4TU01WWV2dHFuNGF1MXRp?oc=5",
           "date": "Thu, 24 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية التربية ورئيس قسم جراحة المخ بالطب",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rMUFQcjdFVWk5RXVZWWVmTzZnNzNjUkFQWjN3cE5QMW4tUWxQelJUMmVLbEExcHQ5WHF0VnFLcWt2U241MG1B?oc=5",
-          "date": "Thu, 24 Dec 2026 09:55:00 GMT"
-        },
-        {
-          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية ورئيس قسم جراحة المخ والأعصاب",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nUGR6QW93b2FJQjlkekpiNmc5eGxWSTN0dkUxX1ZYUnZEUUZXbGxHTmhTeEgtSWJLTmtHVnN1Qk5LRUp4RHc?oc=5",
-          "date": "Thu, 24 Dec 2026 09:45:00 GMT"
-        },
-        {
-          "title": "مياه المنوفية: متابعة محطة معالجة كفر الخضرة للوقوف على كفاءة التشغيل وانتظام العمل",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9scDVRVXd0YThrWjBrWWV5eGFtd01UU0FudmFmSnFtR3NENUl1czhKNGtXY1U4bEJWUW5wNTBvblc4QmhEY3I0?oc=5",
-          "date": "Thu, 24 Dec 2026 09:05:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "1:45 م",
+      "updated": "2:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6434.0,
-          "bid": 6411.0
+          "ask": 6423.0,
+          "bid": 6400.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5630.0,
-          "bid": 5610.0
+          "ask": 5615.0,
+          "bid": 5595.0
         },
         {
           "k": "عيار ١٨",
