@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:47:56+02:00",
+  "generatedAt": "2026-12-24T12:07:13+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "24° · غيوم متفرقة"
+          "value": "25° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "11:47",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
         {
@@ -90,9 +90,21 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "11:48",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: مصر تحتل المركز 78 عالميا في محور البحث والتطوير والابتكار بمؤشر المعرفة",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlg1Sno0NGtNRVQ0NFp5MDdvOEZhSHl4RXZzYnU3MzJiZHI5a3VkU3JLdzE5bXNHMjFpOEpPMzFlczItRE5sVWxEQzhjYndUVGZLVzZIcnpCdHZEQl91eWFaX2pVNGNGY3BrNHh4Z1VSdnBMeUJkVWNXVVdhWDh4SmFGblpFREZaaTM2bFFuNF8zVnRJUldnUGxiUjRkN3ViVDFpdjNnQQ?oc=5",
+          "date": "Thu, 24 Dec 2026 10:00:33 GMT"
+        },
+        {
+          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات والمرا…",
+          "src": "جريدة الطريق",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10ZzdZRFBxQmhKMWZwcEtGTERzMTMxbVE2a3kyTjhDeDUxU2VQTlA4QzF2VFMtOHEwdC01LUJ5ZWVRaXoy?oc=5",
+          "date": "Thu, 24 Dec 2026 09:43:06 GMT"
+        },
         {
           "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
           "src": "البوابة نيوز",
@@ -118,33 +130,31 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RSWdrZ3RjcGhtLXVJX1ZZTncybHUyVU5PaGNQNk1FZl84QS1XLUphSkNGM09EWXRBRDZleld1emJtRHV0VU4xbkRqR2pRbWN4ZWRZUktfRENWbEwzLU8w?oc=5",
           "date": "Thu, 24 Dec 2026 00:52:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "محافظ شمال سيناء يحاور طلاب الثانوية حول نظام «البكالوريا المصرية»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMl9rUnVfOWNZSVllcnBDTURaM0xwZlB6aTVOSVZYS1FGaEFGWXhia2FVU0xUM1FWSHEzY3I4S1J0bmVFZ2pWMkJWQW5mbXluMHdnSGVXOExVSW9aWlZiMExld2UtLUd0VmtUdlN0d3pDbkJVQTRUaU1Ia2dlcThBZ0FDVnBtUjdhd1gxSXpkX3dZR2VKc1VzY1FNcUM4VlV4V01taF8zUl9sU21UXzZZY2hkU1ZyT3FNRmhPeVo4YnVZTWpVdzVNRHJySmM0ajVQbHFCNkJPUmwwS2kzbEd3TGhuZ0tZQklmaHBDNDhraWdwOU44MFR5ZDlEcFExZzROQ3FIcDhSQ2FLdnR3YUJEcU14ajQzcHNsZTdfWHF2Z2V5ZWtVbEI2V25iaWV1VWNpMzdqbFNTaDRDcXFRc0hYV0kwNjBPa1FGaGRqZTJKTlh5a2tSRmF3QTFJUGZBQlJFOUpkb01rcU9wMW9CekdBTFFjTko4YjBJSTNJUWViT1lHWVps?oc=5",
-          "date": "Wed, 23 Dec 2026 23:54:43 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Wed, 23 Dec 2026 20:27:53 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "11:48",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية التربية ورئيس قسم جراحة المخ بالطب",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rMUFQcjdFVWk5RXVZWWVmTzZnNzNjUkFQWjN3cE5QMW4tUWxQelJUMmVLbEExcHQ5WHF0VnFLcWt2U241MG1B?oc=5",
+          "date": "Thu, 24 Dec 2026 09:55:00 GMT"
+        },
         {
           "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية ورئيس قسم جراحة المخ والأعصاب",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nUGR6QW93b2FJQjlkekpiNmc5eGxWSTN0dkUxX1ZYUnZEUUZXbGxHTmhTeEgtSWJLTmtHVnN1Qk5LRUp4RHc?oc=5",
           "date": "Thu, 24 Dec 2026 09:45:00 GMT"
+        },
+        {
+          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف قيادات أكاديمية بكلية التربية للطفولة المبكرة وكلية الطب",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3TS1oM2VQRVE0YnlTRU8tN0IzUGJOSzV6TmlNaWtFMk5xb2RKd0w2akJYNEpHYVdoVkxNSVRPQllBaDdZS3BrTGdZRGk?oc=5",
+          "date": "Thu, 24 Dec 2026 09:40:00 GMT"
         },
         {
           "title": "مياه المنوفية: متابعة محطة معالجة كفر الخضرة للوقوف على كفاءة التشغيل وانتظام العمل",
@@ -163,40 +173,28 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOdEl5TlRDb1prQjlkclVKU3VseTlNTU1RNTVqai1sclFkTlA4d3dGUEJXaHRjenBkVUY0el81cGtVR0J0bm5NNThnbmxOUXRVamx2QzZjTHNDQXJld1BIb0FZT0JSdFZWTFE4dWppZmFuR3ZrYk9PZUZzWkJrMEFPSkQwSWRwbWVXMnRvNFpWQ3drVjlpTXRyWWlOM25BTHpMeTFNdTlUWGVWLXdabUplYlNLZ0ptVm9HSkFqcTlZeG9TdW9PcmJFd1pZUmUxVEFaSlBRbTRBLTlpcERYN3l1Q3I1Z2FQcGlHRldrOGhieUhHb3drQllsYkVzTTFZZDBFTkMyQWprNmJpbkZvdGhxRGJDdi1ZR0VwSGR4UEdSRFNsMG9BdzU2Z1pYVzIybkk2bk1kT1liYjZIYjliaFZKc0NDTGkzdnhKV3ZDdFpUQUhvM2ZmSVNyck9lSFRObzRsQm9WUTJGTVlOTll4clU0VnVWRzhEQWVQbDd6dVpnX0J3MGtnZG9JbHVaai04LU1tMEtDX0JxWklZbDZCUGdhYnE2bFhSZi14ZXfSAaQDQVVfeXFMTXBzR2M2cGNHZWxmcVA0N3drODJSQUhFa3dHTkZkSzVyT1hvNldERGNRdjFQTXVxR0Q4aHNPOUhuUkhBRXFWNF9JR0NhM1Vwc0V3dDBsY0UwUkRfWC1DR245OVlNUVFMZVk2b3dNcWFWemVTSUVoLTFSMEZBbzdtWWdXRy1YWWtudnRKOEdSUXlCeElUaHJfcGFEQk1uTDd4SkVyRlU1b0xReTVSLTlnLUNCUDU4dThxMVZsSEVtMHoyczJqekhyOVgyUG4wWnZuZ1hoR29DSnFFWjhZTFphQm9TVjR4U05nUkVuaGFXRkNqWEgyaGcwM2lsaEpQMnFQSnUzcDh2RHlrQWEyMWx0dTJaN05QZWlhSDZ5YXR2OVFUdVpqLVIyTTFtZkpSOWZWendYV0pFNnV1dkFuWG9rc2VqUzhIMHhJYzRCWDczRE55UEJYWEVNbnhRU1pTemw1dlZFb0RVczRIZHN4QXJSUmVHak93MXhVX282Wl9UTWRfX21WR2duUHVZSHlQYml1TlhIbGI1VDRiazdSSi0xWDFSc3ZV?oc=5",
           "date": "Thu, 24 Dec 2026 07:51:00 GMT"
-        },
-        {
-          "title": "إعادة فتح الطريق الإقليمي بالمنوفية بعد غلقه بسبب الشبورة المائية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXdmszMDNGZkF2eE12STI3XzVjZFRWNzFYMy1uV2t5bVZFcXNOdGhzWmEzZWxXRVN1TU5UNDFzTjNVR3NROEJn?oc=5",
-          "date": "Thu, 24 Dec 2026 05:56:00 GMT"
-        },
-        {
-          "title": "زراعة المنوفية: توريد 14255 قنطارًا من القطن صنف جيزة 97 حتى اليوم",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pSTlJczFSQ2R3ZUJwamlwVGh5WmM2RndoWGR0R04zSVN0V25ZejR1S0xZVEtrbFVaeDJ6eld2MzBiQVZDR2c?oc=5",
-          "date": "Thu, 24 Dec 2026 03:23:45 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "11:15 ص",
+      "updated": "11:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6457.0,
-          "bid": 6434.0
+          "ask": 6469.0,
+          "bid": 6435.0
         },
         {
           "k": "عيار ٢١",
           "ask": 5650.0,
-          "bid": 5630.0
+          "bid": 5620.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4821.0,
-          "bid": 4804.0
+          "ask": 4851.0,
+          "bid": 4825.0
         }
       ]
     },
