@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:49:11+02:00",
+  "generatedAt": "2026-12-24T05:03:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "04:45",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "04:49",
+      "updated": "05:03",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "04:49",
+      "updated": "05:03",
       "source": "Google News",
       "items": [
         {
@@ -114,6 +114,12 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Wed, 23 Dec 2026 20:35:49 GMT"
+        },
+        {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
@@ -124,18 +130,12 @@
           "src": "أموال الغد",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUzctdWxPekxGUzhZM3czNEZJaEI1OFpkY3M0SmZWVTFaRjZJU3F5Tll0U1BXS1Z2UFJDOXRvYVhaOFBtajJvTGtRd3dqQS1idkNSTXhTbnBmRkJ5dHFNRWptYWk4ZURxS3U0MkU2SGtmeXNNQ1pUWE9HbHlyaVVTdkZHVmhsVkFQYzh4OTNpUFhzN1J6TEhPTzNITC1tN0hUc01XV09DbkJvZ3RhRkxFWk91R094bDdXM01Idk1ldWJXUlRzVGRIOWpuVVdkTnNGNkRuMG9QTFNWWGRreW56ajFTOGdlYUNtUFdaeHVLcDBGVV9rWldWZFJtZm8yWjRmVjJiMnJ4Zk1YMzZFUkxldDFkNTcwLVIxdEFGSzhWNmxhcVF0cVIybWdkSjZwN1dmN2h6VGFnTk9qNkRCeEI4WUZYNA?oc=5",
           "date": "Wed, 23 Dec 2026 16:06:48 GMT"
-        },
-        {
-          "title": "التعليم العالي في مصر.. 750.9 ألف خريج خلال 2025.. الأعمال والإدارة والقانون تتصدر التخصصات بـ238.6 ألف جامعى.. الدرا…",
-          "src": "برلمانى",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
-          "date": "Wed, 23 Dec 2026 16:00:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "04:49",
+      "updated": "05:03",
       "source": "Google News",
       "items": [
         {
@@ -178,7 +178,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "4:00 ص",
+      "updated": "4:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
