@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:04:28+02:00",
+  "generatedAt": "2026-12-25T01:34:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,17 +69,17 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "23° / 11°"
+          "value": "23° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -89,26 +89,26 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "01:04",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
         {
           "title": "غرامة تصل مليونى جنيه.. عقوبة مخالفة 6 مواد بقانون حماية المستهلك",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlk?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlnSAcMDQVVfeXFMTm1OSnlDeXNDSFVSV19xYW92a216MVFUZzZicXZQVkx1QmlkLVFQX2dDdGZ4UGRyTDZQdjFaSFNicXUwdTlhdWRSS0tRRGgyRHVkcFBMOEhxY05YcVpNR1pVSjYxeUQ2YVBvSnZYcVAzbmE3MkRXWXF4b0c1V0JpQTZud0JOMktsSTRmTGtxd2d5WWlBMEJCQjEycGVUa0p5c1lZUVdyTlpKT1lxUHI4a3M0ZDJyRUliQ2xrQ09DRTBiQTdwVHgzcEwycTE1Z0Y1clhiUTZRUmxrVGpMTThPQ28tbVVIaURvbUVLc1F0NUZSbWU4cGdDWUR1bmhfc0FuWF91LXJ3WWtsN1dlc2FmQ0tJS1REM0FDSFVVSnZtdHVoQjdIRlJoc3g2TkpkTnIweEs2dGNRYzFKdk45OFR6Q2tucjF2UHl5eFo5UlliQnlvekVZWk94RU1WYVRkM3ZEOXhFdFp5UnNrRW5MOWpRWk1rNXBmTE03RFdDYnJuSjhybGVUNFdfQWRBYnpWNVFHTkhvQmNUa2hxaGZVdXB3MF9MWGllQWRRb2ZvVnVPLU54R3ZFRTdGNDZvcmRGczltSEhVMA?oc=5",
           "date": "Thu, 24 Dec 2026 23:00:00 GMT"
+        },
+        {
+          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
+          "date": "Thu, 24 Dec 2026 22:32:14 GMT"
         },
         {
           "title": "التموين: تحرير 512.6 ألف محضر رقابي بالأسواق والمخابز والمواد البترولية خلال 2026",
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXBRQV9XSXlmZlVkZkkwSjlYWWRNRFpnNmUxejVwSDdockJUQkxWakxHRnNlWUoyTUZXUEVQOTVudnJHcWdqTUxaVTdiUkx5NDJRczFIcUxoOTFlTzJQczRmUDlEREtKTnk3UVNJQ3Byem5SSEtVRGZVaVY4bkxNRnNKaUt3Z1ZxZ2RlZUNnUFdCYXNGSy1TUlZXY2NZUE5vZndRa1RZMlRLcFoyVG9Oa0h1VkNlYTIwOEJCempmS3lhTkpHTFp1MkhTMWxuMnlzYXktc2lKdkpIdTl1UktKNDctZTVNRERrb0FaMl9IM09rYmt2a2k2dm4zY1J5SUlKQU9ldVdjeTRacG9aNUN5aVhIOA?oc=5",
           "date": "Thu, 24 Dec 2026 20:44:53 GMT"
-        },
-        {
-          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
-          "date": "Thu, 24 Dec 2026 16:30:19 GMT"
         },
         {
           "title": "إطلاق برنامج «صديق المستهلك» لتشجيع الممارسات التجارية المنضبطة بالشرقية",
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "01:04",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "«التعليم العالي» تستهدف جذب 500 مليون جنيه لتمويل الابتكار في مصر خلال 3 سنوات",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOM1lJUjhYRkwtSjdJZU9aeUNMU0VUZHpTUGNLVU5pRUExdzR6dmZjbjQxX01tUEZiZmhuWmpDY1VhYWNLdXd4RWJIeW1xdW43dWx3WDRyWDRRWWd6cE5DYmxSYmxTWGVaSHVobmpTZUprakNvM3lobUExZHZ0bDNGOWJfTFJsVm1JOFdVaWpvYjlCdldfRnJacjg5b0NtMGY0MVdKczFSWXdBR0NFMElnQTBtMFBMc2wzd2x2NW96SldVdXo4eVNLT0dCZThjbEpXMnVSQUs1ZjNCa0FRV0N1NnhSUDd3anZaYnZ3dDFWS1FBeFd3b1hMUzJsNHozNnRiY2E5Yk5ZcnB4LTdwd1hWVTRuTmZoOUdFMUV3TlNXMXU2aGo2TkhyaU85RkNTWkRVeHlMaHIwRkhvS3RmaDcycGlTSGhHYkJFenpMaVljb3FvXzVWOE0zd213?oc=5",
+          "date": "Thu, 24 Dec 2026 17:28:55 GMT"
+        },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
@@ -164,20 +170,20 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNcGF4U09ZZ2duWWhkZkdrXzZfeHFpdXlvUUtfZm4wMkVEV0RXMzVTZlM4ZFlEeU54NHdLREplT3BXdVhBd3BTT1RYWXBXb09rTlRVS0w5ZmFpSEhFRllIRzhaajdOSm8xdk4xM1VDRXk2dFZLSl9YOERfdnIzd0RnUzFNOUhHdzVyRVJQM2NwaWViRXNBcXVxUG5FOUh5eUFUTGR2Sk0walZUZGFtWVEwTGwxTURJSFNfbElUVUNYMDhISVRvYVNTOVFLdU9jbEFRU2VZUmdvZGJPbUVuTW5GaWl4M19zblowRHFHLVNkNFlrbkZFQ19zMFRxcVRza2R2YTY3WGJMSTduY09kX29mVjE2aHVDMkN5V3ZFS3FXc0pwVjNJRjJSejRrYWlzeDVDaGN3TnRkbkRUVjdFdkY1cWNGQ3FGbkxaNjMwMUNmLU1VTVlyb2lmSHIzLXlvYkRYdDNuRGhENEJCaHNwakhFRXlJY3FpcFdpbDNjM051VHNzNVdNT0hlU2lTcUhHNk5vdUtReUpWblA1SUlxb09jdkJleWp5OEVMSXJVNk00eld5cld4S1QwVzhCbm1oVmthc3hScHF1S3R0Vjk1eVF0eUVMZ1RMQ0prb1dNOWFCRGRTTnYwR1VQc0M5S3dGbXJoN1N0Wk9HZnVTOU5uLVhYVHhreW4tUHhBZUc1bmppNFJWRHUzRzUzbVduUEFqY0hFVm9yZGFxRFhmUnRGNlhPT25R?oc=5",
           "date": "Thu, 24 Dec 2026 10:50:00 GMT"
-        },
-        {
-          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRjRPSHJUNHh2QUEyZXNjRzNzZS1SSkFnX1lSTjJTcFEzdGJWMUV6NXdTWlVaRlZ3RUl2bXdsVUUtYmhmVjNmVzdFTGVuSmtGNHJuWUR3?oc=5",
-          "date": "Thu, 24 Dec 2026 10:11:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "01:04",
+      "updated": "01:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط عاطل بالمنوفية أوهم المواطنين بقدرته على استخراج رخص القيادة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5faXJ4M0hXWDlXdUxvbnU4elpaSHp6Z3VGRlhlcGdfNFk2TjdJYWNYMFBlc2M0WVNuUVhHRUtNT0hIMjdqT09QR0MyWjlBSW9oakJUZFRn?oc=5",
+          "date": "Thu, 24 Dec 2026 23:07:00 GMT"
+        },
         {
           "title": "بسبب شات GPT.. رسوب 13 طالبًا في امتحانات علوم الرياضة بجامعة المنوفية",
           "src": "أهل مصر",
@@ -207,18 +213,12 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPaWlLeWR4c1lBNF9tenJkRHBvX21OV3JLbEpuSFB4c1AtOGNVV00xZi1JQ2t6Um1JWjhsQ2R4NTF6R2hVeFVSNHZVYmdmNEdyLTUxYzF2ZVRESGFBazV2WE11S2F5V1h2MmtjcjJVNWVkTXlvZy1YeFZEck1VZWFtUml5dEctMFo5ekdpRmE5QlRRUnBRMk9UQXVaUUtyZndyZFRidklBN2M5MmF4aGR0ZExOVEVXbHBIc3BHWDJLdDE4UVBqdnBFTk9aTWZwaDQyZ0YwdjYtVUNtcFp1U0pKMHZIYWN5LURMM3c0Tkl3YWI5aVB3VGkxWEFZaXVSdmFwcFcyWTlmZmJpcUMwaEVFM1hNZC1sb09LSDFybjB5QVBaWlZYenUxSFFmRkN4dFl5THN0SUctTTlYWnRTRzNvTHdjRFZzMWk0aW1GRmFqVlJXUnZNQURkNklxSFh0dzdDVUdFYjY1TmY2Q2tlV253Rzk4UEVOZWVHdmVlMWhWWXNTVU5SbE9oOTQwQ1hQNEVyQllDamh5SmpFYjNoSGQ0R2lPS1J0cHZNenBLUXJTQUpNZU5ORUpGZi1mMWlVeTV1Q2g2V0J0eTREaDhxQVhpZlRVS0NJR1JuX0dQdEQxdGdtR2hmQ0xhV1lvbHRiNm9YM0R1cEIzM0lnaGpDQTE0Qk5KOGNaZnBhc2JldWhCYjhhZ0tjSUhtRnBLOHhZdGRaVkhyWkltZjVDSi1TY3ktVWRNUnFIRktVdVpadXdTTGduYnptYlZGUE1reG9EYUduWU1RMXFOY3BOYURCTTN1aW9FZVd6U2F1bElWNjczYWpMRkJVaWpYRm1oejJNUnF1WWV3QUs4UUJ0ZG1JU3BIU3ZxVXk2dDZGazFDbTdhNkE2YVNn?oc=5",
           "date": "Thu, 24 Dec 2026 19:50:13 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء | فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IdEp2bjBSc3FGdFF1MW9lSUpsRDdxbjIwYUZaZlk3QzJpajdtSkQ3dV9qSUFvek1HeTJKZjYxWE83ZHdDaFBoZHlrYw?oc=5",
-          "date": "Thu, 24 Dec 2026 17:56:45 GMT"
         }
       ]
     },
     "gold": {
-      "asOf": "2026-12-24",
-      "updated": "1:00 ص",
+      "asOf": "2026-12-25",
+      "updated": "1:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
