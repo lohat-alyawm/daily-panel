@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:07:11+02:00",
+  "generatedAt": "2026-12-24T22:35:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "22:07",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "22:07",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
         {
@@ -133,9 +133,15 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "22:07",
+      "updated": "22:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "علاج مجاني للمواطنين بعيادات كلية طب الأسنان بجامعة المنوفية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية ل…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPaWlLeWR4c1lBNF9tenJkRHBvX21OV3JLbEpuSFB4c1AtOGNVV00xZi1JQ2t6Um1JWjhsQ2R4NTF6R2hVeFVSNHZVYmdmNEdyLTUxYzF2ZVRESGFBazV2WE11S2F5V1h2MmtjcjJVNWVkTXlvZy1YeFZEck1VZWFtUml5dEctMFo5ekdpRmE5QlRRUnBRMk9UQXVaUUtyZndyZFRidklBN2M5MmF4aGR0ZExOVEVXbHBIc3BHWDJLdDE4UVBqdnBFTk9aTWZwaDQyZ0YwdjYtVUNtcFp1U0pKMHZIYWN5LURMM3c0Tkl3YWI5aVB3VGkxWEFZaXVSdmFwcFcyWTlmZmJpcUMwaEVFM1hNZC1sb09LSDFybjB5QVBaWlZYenUxSFFmRkN4dFl5THN0SUctTTlYWnRTRzNvTHdjRFZzMWk0aW1GRmFqVlJXUnZNQURkNklxSFh0dzdDVUdFYjY1TmY2Q2tlV253Rzk4UEVOZWVHdmVlMWhWWXNTVU5SbE9oOTQwQ1hQNEVyQllDamh5SmpFYjNoSGQ0R2lPS1J0cHZNenBLUXJTQUpNZU5ORUpGZi1mMWlVeTV1Q2g2V0J0eTREaDhxQVhpZlRVS0NJR1JuX0dQdEQxdGdtR2hmQ0xhV1lvbHRiNm9YM0R1cEIzM0lnaGpDQTE0Qk5KOGNaZnBhc2JldWhCYjhhZ0tjSUhtRnBLOHhZdGRaVkhyWkltZjVDSi1TY3ktVWRNUnFIRktVdVpadXdTTGduYnptYlZGUE1reG9EYUduWU1RMXFOY3BOYURCTTN1aW9FZVd6U2F1bElWNjczYWpMRkJVaWpYRm1oejJNUnF1WWV3QUs4UUJ0ZG1JU3BIU3ZxVXk2dDZGazFDbTdhNkE2YVNn?oc=5",
+          "date": "Thu, 24 Dec 2026 19:50:13 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء | فيديو",
           "src": "كايرو لايف",
@@ -155,28 +161,22 @@
           "date": "Thu, 24 Dec 2026 16:37:37 GMT"
         },
         {
+          "title": "محافظ المنوفية يكرم عددا من طلاب مدرسة شبين الكوم الحديثة للغات",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOQU9vN2pBQjlxVmVJNlJLSTdBU3luMTZjRmFkc09BbDRUZmMwTzBCQkpkd1VmcWNCN2hkd2w3eXFUVnBXNmxDRDFBaHB5VjVwZHE0ZmUyU25ocHBWVEZMLW9qbTd2X0hWM2RxZlFLbXVZZThZNUpZQTBmNnFNT2traFktZkVoM1Q2bHV3R05LM3FzNTJXRXJpQXhJaWdFOTdLMlU4cTV0bGxUUDRkNUFBdzlvdXI1VDVZQUxlelFkYnBibHpOZXd1bXZvWG1KSi0wV0JTN3BDVWtCaXloUmZDSlJueEZ5UVJYWTluQ1VsYU9UYzFxZDFzMjdDM3ZBRXpRRlpsWmhjQmE2Z2RTR25CNTMzM29xeEhXaWdySzY3VUZiRHZjRlYxWkNTRG5Va3NlZVFEMDJHNWFPM0ZIZmdIc29XWUoybE9KZzNoQzZ0eDY3djVFbUI2MG9haDZES3NLZFBPdEZzREJFekpFcHdRZE1HNVNEU2djQ04wZW4tNmZGOHRGTkpoOEFHdUx1R28yVFRRaEpEQ1FhVjFXZVpCQ01NUGdhTDBwVGxySHh6emgwV2NqYU5kckE3VHZhNl9NQ29odEJrRGNPX1hETUZMRkZ6eU83amItbXBwRmlxQmFKem11LTlOSExucGNPbGxhdHZMS1RTLW5xOU9KOVFIUUdTVWpzcW9nT28zWmNMY2dmREl6T1NhU0tHRDY?oc=5",
+          "date": "Thu, 24 Dec 2026 14:43:00 GMT"
+        },
+        {
           "title": "محافظ المنوفية يكرم طلاب «شبين الكوم الحديثة للغات» ويستجيب لمطالبهم بتوفير «كيدز إيريا» وشماسي| صور",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbE9xQWpzd1NRNlFOYzdtTE9tMUhNcWlZU3picnFMSm8yN3BBUGVZRkFWdjhvN1k5SnRBUG5kZkgwNHFkOXlWQ3ZoZUpnclBEcElQY1ln?oc=5",
           "date": "Thu, 24 Dec 2026 14:34:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يناقش مستجدات مشروعات حياة كريمة ومحطتي معالجة كفر ربيع",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EOU44UzVXYWFnaHZUd0lzczF1Ni1iQTk0M0w2Mjc1NTZYN2kwTUYtMUxZVHU3WTRrdDFOYnZiTmxQcGlZeUE?oc=5",
-          "date": "Thu, 24 Dec 2026 13:47:22 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات ويهديهم ميداليات تذكارية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTGZtV3pVWWM2RGpxNHpCMFdwWXBPcEFOdVFINGlHY2lXRWhSSkwydklISTFmNTJObmoyeEgySXVydTdKeVE3cldrOEpjUVJ3QmU1emo4WUViYUtzNmZ2cE9uYmJTUTdlUkVvb2lkbjJuekFsaFR4VTJUUk04dFFZTnVkQzdabE1XOVI5ZVp4Sms4STdYWXpIeEIwc0hSTmVQYmxSUmNVMFl2YjN2el90OXpaOFRvV21ud0I5ZEF5SW5zQmlwbVFQQm5RWXVjXzUweG95T05vVFF1NFRSY3doTnhIQmI1TWJYblZVS01URFFqbHV5YU9PVGFfa3JSZ0JQMFAzY2c1RWNycDNfanVOM1ZlRHc4T3VDX2pVMWxzWDFaa292NTFkSVFQdWxEUXRCUVNmNEMwVDFxWEZtTHJMbUZuSERqZXVYXzRqNXgwYmVaeFVwZnJHVG1ZU1JuZGNyX2Nzc2Vqbk9tcWUzbTVRaQ?oc=5",
-          "date": "Thu, 24 Dec 2026 13:01:39 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "9:45 م",
+      "updated": "10:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -191,8 +191,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4817.0,
+          "bid": 4800.0
         }
       ]
     },
