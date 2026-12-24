@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:02:08+02:00",
+  "generatedAt": "2026-12-24T13:42:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,14 +47,26 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "13:02",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WUXg1V2pQTlNKb0ZvTGdBYUItcXhpMmtJUUZaNjY2T3JNaXFkbXZWOWJfbHI1RHc5a2lDY3VsNk1EYUdQMWRMV1NVenRwdlZtU3libVY3Tjk2V2lxdUln?oc=5",
+          "date": "Thu, 24 Dec 2026 11:26:00 GMT"
+        },
         {
           "title": "حصاد التموين 2026.. دمغ المصوغات تبدأ دمغ الذهب المصدر بالليزر وتجدد اعتماد معاملها حتى 2030",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxORGFEeDM3cENlYW1VYkNnOG84S2otQWtsdGJ4NUNDQlk4NGZvY3hXZ2Jab1JUcXlnSGdpV1pNbUppbW9JTThZb2ZaYjFmekRiX1ZaVjlsa0Z1NTVpdUpJRE5WUWFQNDhmYXdqdFI4d0hVMlR6RGVlMVZOVnRfR2ZUMy1KNlAtTWh6ZGJUSmdvdWk4OTIyV0V5bDF0NFp5UVBCZENMejFCX1lUcGdMR3hpZDlLQlVkOGllX3R5N1R3QXFCczZTSkRKVVIxYzZzN1VkcmQ4cG5LYlZhTTRXemU1X1plVVMwZXh6bXlFMWhrenVDVm5QOE83V1djT0NZZ041Q2ZoVGhRY3FieWNwcmowR2RCM2E4ZnFrWndsdlhtS1ZTUnVjVEFfamhidkxyb2RtVnJldTVHZFU4cmZnTjA4Tkh3anVIY0EweWtkZVdFd193OFJCMHpRMmJ2SU5JdXZqeDQ2Q2VGOUpHSDhURWU3dUN6Ym9PaXBWUUZpNjRGTGxqQzJ6b3NRY1EyVjQydUdiY25FRFJxbzRrMS14TU5mTWtrT2ZpWXpueS1GVExmMFIwS1ltR3JFQ0hYeEdZU2gwMVVxNWRVUXNuRWRMMEVyYnZ6djB0azF1RFFYR09zdUI5eG9v0gHfA0FVX3lxTE8zSWV5c2xGWE9va3lCQ21DWWNUV3RZZ2NOZVRjMi1XdVdlUHZWR3ViOFpFVHdJQXVuZko4VkFpM0dJYVNjMGJaUW4xOFE2SW9hUUpFZU4xOEFFZHBSQy1kUFpTS01IN3dpaF9hMlhSLXJGTnZjUE4taW9Zb3V1YWtDVENRazFpMS1KLTBjZXJ4czZSblJiSVo0QmFjSEYyX3l2NWpxdTFHc2hFbWVUZTB2dVNsSkw4LS1xcGxuY2xsbzZxZjdPdlZ4X1FRUjFJX2hiRWNYMlhGY0NJbkQ1MHNOU3BLN0dSRWRXUFBqVTFNbnpMazBRYmRlanFRZFoyak1uU3BYT0V2Mmg2eXBvcTB0U3dsOU5vV0tZZXNSSGZERjNkbmI5Qng4TmEtNWMzTE42d2ZiWEFPS2JGYkJMLXVTZlhySFVMOGtpTkdkcTR0QzhKdzI2djBMeWtqZXNOcW5KTzUwVzNsbU41SXowckhQMVVpMk1xLVlRaHpHRlRkazVwNzh5WnZaRUtScVNsbDczb0k4WlNiSk1hNGNSM3BtcTdpVWYzektlOHYzZ25XcFY5NkRjM2h1ODhnZ016cWtCZlA5c0o2czNaWHRfUEthdG9keVVqTGR6R2tQaTcw?oc=5",
           "date": "Thu, 24 Dec 2026 10:38:00 GMT"
+        },
+        {
+          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
+          "date": "Thu, 24 Dec 2026 10:32:12 GMT"
         },
         {
           "title": "التجارة الداخلية بريف دمشق توضح ضوابط بيع وتداول اللحوم الحمراء",
@@ -73,24 +85,12 @@
           "src": "صحيفة الوطن السورية",
           "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVnFaMzRHOHQ5aFA4d1BrSlQyNWpZVlV6Mk8tTTdXV29Dcjlmdk05c0dmRWhSdXFXSUhWUy02Q0JWMHdQcWsxaEFUSTJBdUVyVzVlSTA1R1VlRHowR3JDdzR3djhtVVlCMHJ6VkRiUVhjUjY3V1AzTFY4VHpRZE9GVE5JeGMxaVU4WjhvUjZFaGtMUGJ3azQ3TnhCcHllWEg3akIxLWdrQWNBVmVDM1JaMFBPWm5HUWRoRnBXQ1AxRzFEb1lOR2U1TFFSV2Rrem90NHctU0F5Nzc0RWQyVlg5ZFBQeWYxZU1VTGdQSTVrWktNNU9EaTRRREUyZ1JrZHpxTU9HemxINjdRckd3Zjc1TmV5NUJaV1J5ZFJqdlRyTk0xU21iSFNPTHZuVTRsREN3dGNCeUNB?oc=5",
           "date": "Wed, 23 Dec 2026 16:25:40 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» بظفار تضبط حلويات للأطفال تحاكي التدخين - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQd25sVUFBSW1HRWpxbk9NaTZOUXU2N0pZZHZDcC00em45OUFlQVlkRGNNS3g4V3czN3YxR3J5cHZSVGNPbzlMWDlhcTdrdEdCUXZwcTlXelIxemNYMi1rY2pTU0p2RnJRNklvTVhWa3R5dVhUZFlPMHgyVWxMckNBY3R5RlVWS0pQNEhyWmVJWlZoWFZ6b0JmN2FVY1J4aGZvSi1kMU44ejZwcGE0LW1SMHo0Wk5yZ3BLdHdpOGpaSlNvekRuSjlBQ054NHZEdXM2RnJxOTZUcUNJd3hCejdSQ1VTckhPTm5MOHhqLWw4ZmVWc1A4TTVKV1F2OFd2Y3NsYl9qWGdOY09jTkROeGJfV29sMlh1MDdSRk00UEM5dFExdVJ3WE1hNjgzckM0NnBfWUlfVlVzTEdWMVJ3eVhZckR3emxzWWF3LVpsdjFpMnc4VWhOdDBqbkR0bDdMY2tSZnZRR2NxUDNEMWpwT1cwbm1KejhjN216azA2Mm9vQzE1eV9GUkhIeE1zUFBBS3IwSEZQNGlsdEJXYUlQRHMyZ2JXc2hCbW5pYVZmMnBIZ1czWkhuVGtpdmY3YUFJc3hHSHFxMU01Qm80eWdK?oc=5",
-          "date": "Wed, 23 Dec 2026 13:25:49 GMT"
-        },
-        {
-          "title": "حماية المستهلك يتحفظ على 16 طن منتجات غذائية ومخصبات زراعية مجهولة المصدر بالبحيرة",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Tb2ZLT1VaUjZzSDI5MzFXUlJxa1lNbGI5TDRybmdyZThoQ3lRVTRScFl4N1gzak5ucFAtZTB1a2hteklJclNMOVRNUnBXSUtsanRUNQ?oc=5",
-          "date": "Wed, 23 Dec 2026 12:22:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "13:02",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
         {
@@ -124,17 +124,16 @@
           "date": "Thu, 24 Dec 2026 08:52:00 GMT"
         },
         {
-          "title": "خبير تربوي: 9 ممارسات قد تؤدي لفشل تجربة المشروعات البحثية لطلاب البكالوريا",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeWx1VUhvaWxBa2dpZ3hsRUJDR3l3NTYydGt3S3JoMkplbUc2VXFhbHRpYmhwcmRraVJ6NUhFTUlnUlZEblRyS0k1WWVZeTh4bjA5a0dMSmd1cHgwRFVfdzJsSWpFQ2lDSWQxclVFeHhKVllEdDFWeUJiS3FGMk8wbGY2Tm1IQTJOUF9ubVpLVnA4clAzcE5vdjJEa1NZTTdpMkM3Z2Niel9RNUg5SUNZdU5RNUpyQTJXRWtjbV9xdHIzbDk5eENJOFdCTklwLVlFU1NPTkpVY3BVSnlsT2tQWDdoMWNZbTNoQ1RnVVYtcnNjTTQ4RVZyLXJiekZqcmpjSmRabW9BajZ1c0V6Sk5uUXp4ak1OeUxsc3hGdVBBU2swSWZKUHE5NlI4R01GLTM0ZXhvNkgtZHJpdk1JWlBsSUstM25DWlhRVzJpRjEyQnhjRnlDOC00UERiNE15Ui0tZFVDdE1UTkpxa2RDaDZkQ3VaOUtzR3pKeEhRRFRYdXcyRFJBaHV0Z2xhMzVYZGxSSkFEWFZEY29UbW8ydlJKbHZSaWFBcXhZYXlWQUdTSVZBY0tKdXJqVGhaSWJ5MFhfOXFCcUk1X3ZiRExaa0h3WmQ1UTY2LU1yU1hkMWMzY19TeUotODN0YlRsR0p0OUx3VFZBd3AwV3pOcXVwN0pSeURxOTRnSndRME10dTFPRGJTbklXTXVobGdtU2tkeXFZN0EydlFtV0V5Vnh6bmpNWkVmTnhFZGtUT0hjdnBvTzFBV3A3MW5qZHd5TTF0TjdORmtxZTZkOWtjWXVselB0MmZFSzE2bl9PY2p0b0FCd0lLZDdRZFRpYnRfZV9Dc3NxN3E3U2x0eTdlQdIBjwVBVV95cUxQb2d6UFNMV29CdWJYTEdFQW1BYXFLLWlRY3VzQVRHZEhSSFRLVmdjOWVKMUFRMHFmZXdxSjRMcEhhdjJkSFFPbkx6d0hmT0xuNV9yQlFueWV6SzNMLU9PRHB4amM5Tk5aX1VKSVlFMzJJUnhTVFJhME1NYjR4RnY5T0lVaHZLZjZRSnh0NXlScFZscC1tWnE5aXIxZkxfbWRBTnpnZ1o1R3NIY0c2TlhTU2RqRjh0OHpVVGdNYjY0Vkt0UzJkUHZiTTM2eWt3QTA5TDZuVXVLVzR5NVdrRUEyblhyQ2pwVnk3cjVVV19RSVRqRm1QcWxDRy0yemFTYzRMSG52bmt6bFlVVTd1RDktaEpsckRuWEdEMFQwUEM2bkJPbTNMUlZMS3FVMEJCY0MzVl9mVWgtVFdaMTRQV1lSOXNlSU9BSDU3WVppcHdxMzh6Z3N2SmFvT0tvdkY0dFZTb2hHbGRvVFo1UDYtMUVWcWFMczYxeFJ6Y0N6eUY0VlZ3NlV0U2JjOGt6d1EwUkVzOVZ4YzJOWVB6X0Rzc2NxRjRvd3o4c2cxM3hiQmJrYk13RFYwZTZXb29BUnN1Znh2eDc1NTlTMEtrQ2ZpVnd0SHh2ZENIN3JiZnhhUGdYcUIxcHJJdTNISm1DSnVUWk9hbGZMU092NkREWF9fLXdaU0RmMW9ETzdhUk43QVowNFloOFV2TF90SVBSaWF2UWNHQkdxODZBNGpQRWhObFhZbGYyU1RSOE80cWhZR2xQcmZRUWRyVXJEM2ZhdWRVZFRweENSNWtud1ZVdzR1YXo1Y0dTUDBhdlVtU1MxenEwWERfZjFqRktua0xwYmtlbXdwejVtVlNRLUhpSDFmRUVr?oc=5",
-          "date": "Thu, 24 Dec 2026 04:00:00 GMT",
-          "tag": "بكالوريا"
+          "title": "\"إحنا مصر حضارة وتاريخ ومستقبل\".. التعليم تختتم لقاءات حملة التوعية السياحية بمدارس الجيزة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByQlA4NlRBTnRBRWp6X1B3Y0tqYWEzVzlMV3ZwdFNnVlBiMGZhX1QwbkVXMnhMWG5vRW9CdDFhVWtzSnNZMlE?oc=5",
+          "date": "Thu, 24 Dec 2026 05:06:45 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "13:02",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
         {
@@ -177,13 +176,13 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "1:00 م",
+      "updated": "1:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6451.0,
-          "bid": 6428.0
+          "ask": 6446.0,
+          "bid": 6423.0
         },
         {
           "k": "عيار ٢١",
