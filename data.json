@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:45:49+02:00",
+  "generatedAt": "2026-12-24T17:07:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "21° · صافي تقريبًا"
+          "value": "20° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,9 +47,21 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "16:45",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "إطلاق برنامج «صديق المستهلك» لتشجيع الممارسات التجارية المنضبطة بالشرقية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUUZBTjF3X3FvNVpiZEVzNGlvaGpndzlHdi1EQUllaHptRVZZMGZiaFJWX21JT3lBWVdET0FZNUJ5SzZIcXpoVkVIQUlyUEQycktXcG85aHR0c2pITGFDd2xfc3lSRUU0bjZjNkNNN2ZnU012czFmb1dFZVdLbmtpQUhuaWV5LW1sWTliSlhJREVQcG8ycFd5OVVzTG5GZGhNSDE4aC1Fb2ZNOGdYOHNqZG1VcWJiRHlkMHMza3NiWXh4OHM0S0N6M05IZmpEcGlUanRtUTF0NkJWNE1HTEpmUlMwNzFnR3lJdTZNeW82YUxBaEdKOWdHeUxwaU9QM2laR0RmS09MVDN0ODVrNjBCNGVaWjRDQkhKMjJ0TDNSM3lVZkZZSUh4UWhvWXppcHBVX3NNM213SFN0VGRURG1ianJMa3BGa1pGdDRJRkRvczNvTWthWXBNM2ctc05UYmw1d1p3eGY4REtiTHFRZlNtZkJha3c5a2ZYMjhmY1NB?oc=5",
+          "date": "Thu, 24 Dec 2026 15:05:37 GMT"
+        },
+        {
+          "title": "حماية المستهلك يطلق برنامج «صديق المستهلك» لمنح شهادة تميز وعلامة ثقة للشركات",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQQ2xCbUlWaGFxRFdObkg5UVF1MnhwWHVuRzdyUzNuMFBBQlgzRGtkR1pHMFBxXzVHOENlUjJqeGtlbEo3Y21vZWQxeG15T0RSYl9JUnpfc1hCY29iR05ycDgwaEpEOGpSQUtKSlJsUWt2ZnhRb1ltMkZQR0xFNzIweWdGdW5ROGlnSFA3M1dDOGloc1JHaVpRc2FUXzUwNFYxNHRkeDBkc1pMcXZWRHExN0o1azYxdDlQYXNIaXRKNTdhTXJDZjN1YkdzU091S3g5SkZZMFAyUU55ZXk0UUxqcFduUjl4UVF1eGlzYXFHMnlueUxGblVLNnpMWTNJdWliVDIzY3J1S2ltcjQtcjJ6bm43eXhlb1J3VW5FM2YwNXJHRXBLYTV1QkxMT2xpdDJFRGRTY3JuUkctckxwS1AtLVdWOWd0SWt2UmxtbFZvNXVVeFpGMlh5ejdGMUxqckF3bHZjWUo2RndsNnFWOTlnTVJXcXF5QmRzenc2dG1DWU1ET01CQmNTMQ?oc=5",
+          "date": "Thu, 24 Dec 2026 14:44:46 GMT"
+        },
         {
           "title": "مرجع قانوني موحّد.. إطلاق «دليل المستهلك في سلطنة عُمان» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -73,24 +85,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
           "date": "Thu, 24 Dec 2026 11:59:17 GMT"
-        },
-        {
-          "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WUXg1V2pQTlNKb0ZvTGdBYUItcXhpMmtJUUZaNjY2T3JNaXFkbXZWOWJfbHI1RHc5a2lDY3VsNk1EYUdQMWRMV1NVenRwdlZtU3libVY3Tjk2V2lxdUln?oc=5",
-          "date": "Thu, 24 Dec 2026 11:26:00 GMT"
-        },
-        {
-          "title": "حصاد التموين 2026.. دمغ المصوغات تبدأ دمغ الذهب المصدر بالليزر وتجدد اعتماد معاملها حتى 2030",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxORGFEeDM3cENlYW1VYkNnOG84S2otQWtsdGJ4NUNDQlk4NGZvY3hXZ2Jab1JUcXlnSGdpV1pNbUppbW9JTThZb2ZaYjFmekRiX1ZaVjlsa0Z1NTVpdUpJRE5WUWFQNDhmYXdqdFI4d0hVMlR6RGVlMVZOVnRfR2ZUMy1KNlAtTWh6ZGJUSmdvdWk4OTIyV0V5bDF0NFp5UVBCZENMejFCX1lUcGdMR3hpZDlLQlVkOGllX3R5N1R3QXFCczZTSkRKVVIxYzZzN1VkcmQ4cG5LYlZhTTRXemU1X1plVVMwZXh6bXlFMWhrenVDVm5QOE83V1djT0NZZ041Q2ZoVGhRY3FieWNwcmowR2RCM2E4ZnFrWndsdlhtS1ZTUnVjVEFfamhidkxyb2RtVnJldTVHZFU4cmZnTjA4Tkh3anVIY0EweWtkZVdFd193OFJCMHpRMmJ2SU5JdXZqeDQ2Q2VGOUpHSDhURWU3dUN6Ym9PaXBWUUZpNjRGTGxqQzJ6b3NRY1EyVjQydUdiY25FRFJxbzRrMS14TU5mTWtrT2ZpWXpueS1GVExmMFIwS1ltR3JFQ0hYeEdZU2gwMVVxNWRVUXNuRWRMMEVyYnZ6djB0azF1RFFYR09zdUI5eG9v0gHfA0FVX3lxTE8zSWV5c2xGWE9va3lCQ21DWWNUV3RZZ2NOZVRjMi1XdVdlUHZWR3ViOFpFVHdJQXVuZko4VkFpM0dJYVNjMGJaUW4xOFE2SW9hUUpFZU4xOEFFZHBSQy1kUFpTS01IN3dpaF9hMlhSLXJGTnZjUE4taW9Zb3V1YWtDVENRazFpMS1KLTBjZXJ4czZSblJiSVo0QmFjSEYyX3l2NWpxdTFHc2hFbWVUZTB2dVNsSkw4LS1xcGxuY2xsbzZxZjdPdlZ4X1FRUjFJX2hiRWNYMlhGY0NJbkQ1MHNOU3BLN0dSRWRXUFBqVTFNbnpMazBRYmRlanFRZFoyak1uU3BYT0V2Mmg2eXBvcTB0U3dsOU5vV0tZZXNSSGZERjNkbmI5Qng4TmEtNWMzTE42d2ZiWEFPS2JGYkJMLXVTZlhySFVMOGtpTkdkcTR0QzhKdzI2djBMeWtqZXNOcW5KTzUwVzNsbU41SXowckhQMVVpMk1xLVlRaHpHRlRkazVwNzh5WnZaRUtScVNsbDczb0k4WlNiSk1hNGNSM3BtcTdpVWYzektlOHYzZ25XcFY5NkRjM2h1ODhnZ016cWtCZlA5c0o2czNaWHRfUEthdG9keVVqTGR6R2tQaTcw?oc=5",
-          "date": "Thu, 24 Dec 2026 10:38:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "16:45",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
         {
@@ -133,7 +133,7 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "16:45",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
         {
