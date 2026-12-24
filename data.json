@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:42:40+02:00",
+  "generatedAt": "2026-12-24T14:04:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -43,13 +43,20 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "22° / 13° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "13:42",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
+          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
+        },
         {
           "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
           "src": "المصري اليوم",
@@ -79,18 +86,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ka1JXVVFpbllNWHZsS3R1bUxJZXZmV1B5dklWS2IxY0xXczFzNjhYdlpmdGVPOUwyLWZqNkZjQXJ6WHcyaGc?oc=5",
           "date": "Thu, 24 Dec 2026 06:43:03 GMT"
-        },
-        {
-          "title": "“حماية المستهلك” تحذر من عروض الشاورما والفروج: تخفيضات وهمية ومخاوف صحية",
-          "src": "صحيفة الوطن السورية",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVnFaMzRHOHQ5aFA4d1BrSlQyNWpZVlV6Mk8tTTdXV29Dcjlmdk05c0dmRWhSdXFXSUhWUy02Q0JWMHdQcWsxaEFUSTJBdUVyVzVlSTA1R1VlRHowR3JDdzR3djhtVVlCMHJ6VkRiUVhjUjY3V1AzTFY4VHpRZE9GVE5JeGMxaVU4WjhvUjZFaGtMUGJ3azQ3TnhCcHllWEg3akIxLWdrQWNBVmVDM1JaMFBPWm5HUWRoRnBXQ1AxRzFEb1lOR2U1TFFSV2Rrem90NHctU0F5Nzc0RWQyVlg5ZFBQeWYxZU1VTGdQSTVrWktNNU9EaTRRREUyZ1JrZHpxTU9HemxINjdRckd3Zjc1TmV5NUJaV1J5ZFJqdlRyTk0xU21iSFNPTHZuVTRsREN3dGNCeUNB?oc=5",
-          "date": "Wed, 23 Dec 2026 16:25:40 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "13:42",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
         {
@@ -133,9 +134,15 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "13:42",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ck10cWM5aDRtMG0yM1ltNnhuTG9aUjlJbmxGUFFVaFJQOXYwQU8tQVJtbU1aREZrZldYQ2w0RUtLZXpldGc?oc=5",
+          "date": "Thu, 24 Dec 2026 11:48:45 GMT"
+        },
         {
           "title": "رئيس جامعة المنوفية يصدر قرارين بتكليفات أكاديمية جديدة",
           "src": "بوابة الأهرام",
@@ -165,34 +172,28 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9scDVRVXd0YThrWjBrWWV5eGFtd01UU0FudmFmSnFtR3NENUl1czhKNGtXY1U4bEJWUW5wNTBvblc4QmhEY3I0?oc=5",
           "date": "Thu, 24 Dec 2026 09:05:00 GMT"
-        },
-        {
-          "title": "حملات مكبرة بالمنوفية ترفع 114 إشغالًا وتحرر 14 محضرًا لضبط الشوارع",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZ1lqRFpOR2gzZjZqQmJDUFd4UmdFNll5M2gzZHBxdnF3WDF3OTBmdmg5R0RMZFNHUDhnYm81UWZhOVlxVFU0aWp1akJma1U2aGc?oc=5",
-          "date": "Thu, 24 Dec 2026 08:44:59 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "1:15 م",
+      "updated": "1:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6446.0,
-          "bid": 6423.0
+          "ask": 6434.0,
+          "bid": 6411.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5645.0,
-          "bid": 5625.0
+          "ask": 5630.0,
+          "bid": 5610.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4839.0,
-          "bid": 4822.0
+          "ask": 4826.0,
+          "bid": 4809.0
         }
       ]
     },
