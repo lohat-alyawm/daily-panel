@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:02:23+02:00",
+  "generatedAt": "2026-12-24T03:56:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "02:50",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
         {
@@ -86,20 +86,32 @@
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
           "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "02:50",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "4 مميزات لطلاب الثانوية العامة 2027 قبل تطبيق نظام البكالوريا المصرية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RSWdrZ3RjcGhtLXVJX1ZZTncybHUyVU5PaGNQNk1FZl84QS1XLUphSkNGM09EWXRBRDZleld1emJtRHV0VU4xbkRqR2pRbWN4ZWRZUktfRENWbEwzLU8w?oc=5",
+          "date": "Thu, 24 Dec 2026 00:52:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "محافظ شمال سيناء يحاور طلاب الثانوية حول نظام «البكالوريا المصرية»",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMl9rUnVfOWNZSVllcnBDTURaM0xwZlB6aTVOSVZYS1FGaEFGWXhia2FVU0xUM1FWSHEzY3I4S1J0bmVFZ2pWMkJWQW5mbXluMHdnSGVXOExVSW9aWlZiMExld2UtLUd0VmtUdlN0d3pDbkJVQTRUaU1Ia2dlcThBZ0FDVnBtUjdhd1gxSXpkX3dZR2VKc1VzY1FNcUM4VlV4V01taF8zUl9sU21UXzZZY2hkU1ZyT3FNRmhPeVo4YnVZTWpVdzVNRHJySmM0ajVQbHFCNkJPUmwwS2kzbEd3TGhuZ0tZQklmaHBDNDhraWdwOU44MFR5ZDlEcFExZzROQ3FIcDhSQ2FLdnR3YUJEcU14ajQzcHNsZTdfWHF2Z2V5ZWtVbEI2V25iaWV1VWNpMzdqbFNTaDRDcXFRc0hYV0kwNjBPa1FGaGRqZTJKTlh5a2tSRmF3QTFJUGZBQlJFOUpkb01rcU9wMW9CekdBTFFjTko4YjBJSTNJUWViT1lHWVps?oc=5",
           "date": "Wed, 23 Dec 2026 23:54:43 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Wed, 23 Dec 2026 20:10:49 GMT"
         },
         {
           "title": "«الإحصاء»: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025",
@@ -114,31 +126,24 @@
           "date": "Wed, 23 Dec 2026 16:00:00 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Wed, 23 Dec 2026 14:31:01 GMT"
-        },
-        {
           "title": "مصر: جدل «البكالوريا» ينتقل إلى التعليم الأزهري بعد «الثانوية العامة»",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxONUJDV2phM0pFYndGT2tZWFpab2dfbFR0WU84cU44NFRqb3pIcDlTZDRIenRWVkd6cFZhVlg4ajVnVERRQm5wdHF0b201RUlUekpsNnhsbXgwbUhDT2RvUy1mWmpodkRxS3Z2LVJMMHFZbkhhY09RSFNHSmRaZDAxZ2tGQlBQd3pESGd6cXFvcTR6eE0yLUhRcFhscHdfVmVYd0hOMW1XOUdSM2V6YVZ2Z3VDRVVndWxYOFNtdVU1Rk0tVmRmUXdGV0FIUHVDNGRYWDEwdEpHQVcwWWFiNnBiQVdkdjM0S3htUG12bXFWSDdWeDJLZThPQlhuQ21iU1YzQVhHREo1bW05ZjNzMU9zdzhQRmdSSnk0TVBGWFNEeWJyTjVvNTBzVGk5UXRMR3dWQWl4a2htYW0xY1lLczFkUzlyR2JmTG9iMVhHZnF1R1pEbERkRTRnd3E0NFFQamZpUlNFLTdBQ1Z2S2F6cTJmeklHQWgxbWFSVTlVdVRhU3dIUVNFRFlvZy1nb2wwWlM3anMyTU9ncTdtN3NwUkVaRWo4Szd4T2tDY3JwNkxaUVBRM1VYWVdsR2ZJXy10azdGZFcyUGhfemdqSmowWHF6N3NSQ3dMeDVRcTVmM3hFdmVfMFU2S1dtSjg0RUxZQ3FqWHQ4cHNXQnF0YnU0Zm4yS2xteXR3RVpUc3ZrYTBRRDVOVXZHUlVvVlhaUVR0cGNrejk0SDl1ay1uVkVYY0xjdlFDZktOUnVSNko2Q2ZRZHc0WEdCWGhISlgwTU9fVzFQeUItVXhZVHVYVmR2Q1VGU3R0VUtGRHJfaGoyb19BRUZTRDhWanprMGZac2FsX0xKNDJiOWdodDBsMUp1TTBJVHJEMlkxMmg4RFNCUkVrNHZNTnp2ZGlwcWhERFY3b2xXc18xd2EwcTVMNDNTNlQ0QnR3?oc=5",
           "date": "Wed, 23 Dec 2026 14:28:37 GMT"
-        },
-        {
-          "title": "الإحصاء: 750.9 ألف خريج من التعليم العالي في مصر خلال 2025 بزيادة 1%",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRU14U21GeS1ENDl6LXo1VkdBa0Ztc1ppcUtJQ0FIM1pCOHczTkhxeWFTNnJjTVZsNTE4QVlCVi00Q0EyTTU2TkkxZjZHNDREbmsxc04xV1NlUl9ZSDhTelJSZEN6c0daZEg5UDQ3elZWVG5ObXoxcDg1ZWhfQnFTV0E3WjlUczZYVjZsM3lfbEZaZUh0YmszZG5JNVpuZWp0TlFFWjBYSDFfc2RBMXpwTzI5X2pNcG56UjdWWFVqOEVFdDZTT0k3Nzh6QmZzV3lmcFhQaXo2d3BDUGxwNWp1QmNnRWp0WkN5ZEdrZ1NYTldjb0xKb1ZxNER0c0R2UEItTkg4cTV3WlhfY2M?oc=5",
-          "date": "Wed, 23 Dec 2026 13:35:12 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "02:50",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "الحزن يخيم على القليوبية والمنوفية.. تشييع جثمان النقيب هشام جمال إلى مثواه الأخير",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNenYxaDFCOEIxSFdES09qc0VVRFhOR3g3OWQtRTVzS3lodFFlZUVVLVdQT1MzcVc5Z3pabXFBVmxvQTVsUVhLZWo3MjF4WXRfUjBhalZDaXl5cEd2VEFvOWxNZ3ZUUjF2NGYxenlPUEpWMFVmUzJVU1NSSE1INDFPMjZVUG16QjBMZE1iWEhxTmd6M19scnJqNVBUWmFYemRQZDZwMjlVMkw5dkpKeHo0ajNPN1Bwd2stQU52dEYzX2t4cjNVMjJwOHNsaUFPZnhQaXJIS2ZteEpFT1M5MHZrNGwtem1KaHAtYjJUeE52aHJaaEVqSzVzRUtESENSU1A4eWFwSTVPd21PUXB2aW5wbXV3YXR0aDFNaVRtTEFTblkxZ0k3Vkx6clE2N0ZmcElvOEZTcFZkd3E2TTBfNGpjV3RWUjNlNUVBTkpJeUplSU1tLW9Damx5QjZReFBPY3R1Y2hrRjNyZzRXenZ1ZF9XRlNLcmRxdnltd1pTcjZn?oc=5",
+          "date": "Thu, 24 Dec 2026 00:59:02 GMT"
+        },
         {
           "title": "عاجل| غلق الطريق الإقليمي بالمنوفية بسبب الشبورة وانعدام الرؤية",
           "src": "الوطن",
@@ -168,19 +173,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZZ2JpbUpOdmp3bGNPcDZ2RlRqWUNSSVRRY3pKQzN2dk8wWEtiNWdJQk5YNlVYSTVSZGJzLWpHdkdjQldoN1U5dHZVUWc1bHNiQ3NzdDF3?oc=5",
           "date": "Wed, 23 Dec 2026 19:15:00 GMT"
-        },
-        {
-          "title": "تخفيف الكثافات الطلابية بالمدارس.. أولوية حكومية شاهد هذا الفيديو من داخل إحدى مدارس التعليم الأساسي بمحافظة المنوفية…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxOQ1JjMFpGYUJyLUhWcjg3ckJaS2Y4MmhkclRUM1NLaFBvRFI2ZmJPemkzWWZTODZQc21oRkJmZ3pwLUVVT0JoYVFobERqcWwzdDFoaUJPRVZ0MldwY1Z2N1RFZW9aZjRuRFNvOTRGQTZQcVZpS3M3M0pBUEhmOXBpb0oyVlJnS0h4eHZZTXBIUTJFaW8tcUFWSkw2UXdiMTVob2JieG96Mm1wNWNxWXo3b2tSWlpNVXZXdWZOUzRDX1QyekRWcFNYOFJyWlVnZjFRNUpBV3MzZ2JnckVTLWhYNmppMWFvX0Vma3p2UGpZS0dYbWNybVc4T2ttMVlaWHNqVko5ZUFSa09pX01JaTFaZFk4WTYxSml3N2IxR3hyQTZ4MS0yMUlfZEh4TUduR0pTcUFrZExTUHBFcmJDQ1BGMElBQkJmbTcySE9tYVoyVUxrR2d2WE1Eb1JPM29rQVJyZFVvMXd4aEQweFFwNHZPNktVaHk4UHQ4eHRZUDFDNFBiWkktaVpjT2hIZDc4QUl0RkhHWEk4NmxuemJJbjZSaEN0Vmcza1lhMXY2dk02cWNGMXJlei0xUFRNSHBjSVBDNi1SNTBYTkctN2pBTXZkSVFtaWM2VnNmQ204WU5CM3ZhMGVUMU1pdE5pUU83elpDa3cxWThqdGJzUUNpZnpaZEhJMXlxdVJnZjdkX21hMnZzbEpQWGVVeGppWjlTWlZ4MHNaUmxxOGNUZFNuQkRqSElVRUw0NFpzbHhNSHlVUjNVTVRENVFrZUwxN0t4VlVmOXBYaXZuLVdSODBtZFpWbXFSY09naDlyclNMUUx6OXNGM1BXY2dXOXFZYUxMc28yXzRnOUxzYWFOX09zczdkWk9PUm1qOWdxSUt6ZmtOWHVuUzZq?oc=5",
-          "date": "Wed, 23 Dec 2026 19:10:04 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "2:45 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
