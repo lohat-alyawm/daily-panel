@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:42:53+02:00",
+  "generatedAt": "2026-12-24T19:05:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "17° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,9 +47,15 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "18:03",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "متاجر مزيفة وروابط مشبوهة.. ما تغرّكش تخفيضات راس العام !",
+          "src": "كيفاش",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPR2lWbXhKeEVVN0hZdkRWdTNzV1FOeHRvdFZnaUd2ZUZtVU9XSWdObGVEN2t4UHBJNW1iQm1oY25SMUI3SXJKMVltYmFTak9aWFlrakVidlJNYWJERkxqRGNVR25feFBJWEtKS2gxV2hkSng3YWxxTzNxdFRLeTFYMzFFUW93Mi0yUjFpUlN6WVd2X1FTcHJlX19rN1MweF9ITEt2R3Rvdzg1YXVDY3l1SDgyVHkwWnlFSFpsaV80bGpLS1RBYWpGemt1Q0VXTHNfc1A0ajJkSnFmMnVaYVZFNzFjMzRKdGhCZWVaWXJveXFHVzhvaGdkUERfa0QtUXBWSkZSQi1Yc0pvSUxHZ1ZNY3c3MlYxcGFjUVY3b1djalpyOXZ0alpEU0pIcW95alpDT1VBUVpSZm9rUmFhOThpRUJKanRDTl9IRkE?oc=5",
+          "date": "Thu, 24 Dec 2026 16:30:00 GMT"
+        },
         {
           "title": "إطلاق برنامج «صديق المستهلك» لتشجيع الممارسات التجارية المنضبطة بالشرقية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -79,19 +85,12 @@
           "src": "Attasiaa",
           "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQTkNQd0hfeXdtaTUtaEhIZW1BR2diQ1pSYTVQZGpCbnp3MTZUWW05aHVfZi1wMWU3Z2s4VjN1bWZtYnFOeTBtTWlHVEs0U25hR29hYUx6LTMxb3BWaDAxcDdHQnFIV1RUOXRKYmpOMV9Hb1pXbGZWblZCbU9OeXpZdU05VjgtaU50dnlKbjhldDdZc3pXT2I1dDZDdWlEc2xta1JUUXVwQnJ5UTkwOF9ZRGtFcWU2UHd2V0k2QTkzejI3NWVHU1VlYTYtOWdTRXgyWkFhTXV4TGRnQkE0Z0wtNHJmR05kbTFVZ0ZIQTZ0UUJVYkJaNmg0TnRjZTNTd1BVaEhEcTZyME0zSEJSR3lkY0ZXU2FRZTI0Q0VMM1dIcktkcWxJX0l3WFZGOFAxdmRqX2JvNU9uWjBteTlJbnJmSTUwc0c?oc=5",
           "date": "Thu, 24 Dec 2026 12:38:38 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
-          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "18:03",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
         {
@@ -125,23 +124,28 @@
           "date": "Thu, 24 Dec 2026 10:00:33 GMT"
         },
         {
-          "title": "التعليم العالي: إنجازات دولية للجامعات المصرية.. ميداليات عالمية في الخماسي الحديث والسباحة والكرة الطائرة والسلة وال…",
-          "src": "أخبار الناس اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYUmttY2VLSzRFNHNuek0xal9OUTlJcWVzQ3pqbFlDQ3ozTUhmNDYwV2g0cHVwaHlDQmdHemlfX09WSjZBMjh6YUdiTy1OeWlsRkZEVEx0T2Q0bXI0SVE?oc=5",
-          "date": "Thu, 24 Dec 2026 09:26:58 GMT"
+          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة بالجامعات والمراكز البحثية خلال 2026",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40SHVHa3JQQ1NxMWRRYlRKbGk1YzBDejI1aC1oaFBVVlhfdHpiUjhqSzZHb1VuRzJwVVBlZEtoeElsaTF3T2ZGVWE4R28?oc=5",
+          "date": "Thu, 24 Dec 2026 09:59:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "18:03",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات",
+          "title": "محافظ المنوفية يناقش الموقف التنفيذي للمشروعات الجاري تنفيذها بقرى حياة كريمة",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPZ09MNWMwMFlCYjlTQ1NQeC1pNWhIc3V3dUpZcU5xMURGRndBTW9IV3NndDFTVi1fRDQ0MS1TVnFGTnA3WHhfcUxSWktmdi1wcXZqd2J1NEZFTi1kZm9BdjN4ZzlwbHo4eEh1NDJoYm9ObGtkSmhqNFNiOFFQeFRxbl9MVWd3WDkzRU1IcHlzaFlCLUJzSzQwbkJWc3p2c2pPdERaQUdUcjlNLUFuM2d1RE9LT2RDSVh5SHRJM0JjdXJ1aENDYlR3ZFBBRXR1Y3NaaF82SXNCUEdsYVBaVXVoaFNnVU9QN2ExMkNvbkFkc1BXUmZwWlFyU1ZFdDJZTGxENmYwMC1NWU5FUmhuNHBva1l4X1UzS0s2M2t6SlcwSmxlUU9uTVJiS2xnVl93ZDAzbXZiRWNEdHZfS3hySnNzdjVYNURkME1uYWYwV2ZoMEQwazhYSV9pd3NlOXdUWmp1aHdHd3VROVlKZV9XZC13VldZZDA1VmZhX1BJVVpB?oc=5",
+          "date": "Thu, 24 Dec 2026 16:37:37 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم عددا من طلاب مدرسة شبين الكوم الحديثة للغات",
           "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOTE5jRHZ0WjNDc0w2dFU1b0VOMFpTLUY2dmFiM3N6YUVERnk5LXp3Q2F3eGFJUlpXUUFPQklTU0xnUVFmOHp4cDVRSG8tUkxOSVp4cTBqZndOczhKRlllNnJ3V2VFVGpuZjczdFVremItcHF0R0Q4SlphaVJ5ZjZnVHViYktfcFlUSlNNeF9qcjRnRXRjQ2Q1eE5RSnh6b0dvd1JFTUZ4SWlPd1BEQXo5bXR3SHVXVzI2SlJvTUNrSUlhTUZ1REc0Tlo2dVN1Y3JfXzE2cGpCdkxDR0s1M0FZOG1FUlY1b0lFejdPYjFLQ2hwMzNPQWxnWVV6T09TZ3BsSWVCMWk1Mk1xZXhaUWR1LVZyVGtFdFdXQXJXejJreHMyUVBQTWRqbzBJUmlMS1NSdWFrY2NmdUQ5V3dCWUttM1VPeDZvM1ZvOWJXWE9waFBkSkZTa0JvODhJMktNVDJpYWVqY2dRMEMxaU5VbzdmQ0tNXzZaYWk1Vkc5Mk1hZmk2QXRtQTNXNUVWMUNLeU5EeUQwUzBFczJzLUpMY1UtMXVOZmdnVm1nOEoxNWhUZFNaTU5sbWFHLTEyenFZQV92MFVNNUVrSHhZZ2RTMVhtTWEzemlWZElMbmRuaFRBTmt4d2Q4SGxod2o5ZWczbTNrWWxQMjV2NmJ1UE9SLXU3SW5HeEpkZ2FSUGJmMzBpelBjaGM0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOQU9vN2pBQjlxVmVJNlJLSTdBU3luMTZjRmFkc09BbDRUZmMwTzBCQkpkd1VmcWNCN2hkd2w3eXFUVnBXNmxDRDFBaHB5VjVwZHE0ZmUyU25ocHBWVEZMLW9qbTd2X0hWM2RxZlFLbXVZZThZNUpZQTBmNnFNT2traFktZkVoM1Q2bHV3R05LM3FzNTJXRXJpQXhJaWdFOTdLMlU4cTV0bGxUUDRkNUFBdzlvdXI1VDVZQUxlelFkYnBibHpOZXd1bXZvWG1KSi0wV0JTN3BDVWtCaXloUmZDSlJueEZ5UVJYWTluQ1VsYU9UYzFxZDFzMjdDM3ZBRXpRRlpsWmhjQmE2Z2RTR25CNTMzM29xeEhXaWdySzY3VUZiRHZjRlYxWkNTRG5Va3NlZVFEMDJHNWFPM0ZIZmdIc29XWUoybE9KZzNoQzZ0eDY3djVFbUI2MG9haDZES3NLZFBPdEZzREJFekpFcHdRZE1HNVNEU2djQ04wZW4tNmZGOHRGTkpoOEFHdUx1R28yVFRRaEpEQ1FhVjFXZVpCQ01NUGdhTDBwVGxySHh6emgwV2NqYU5kckE3VHZhNl9NQ29odEJrRGNPX1hETUZMRkZ6eU83amItbXBwRmlxQmFKem11LTlOSExucGNPbGxhdHZMS1RTLW5xOU9KOVFIUUdTVWpzcW9nT28zWmNMY2dmREl6T1NhU0tHRDY?oc=5",
           "date": "Thu, 24 Dec 2026 14:43:00 GMT"
         },
         {
@@ -167,25 +171,18 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOc1ZMUFI3REZKZFB4OWgtWVVtZ1RDU1lobjBfbVYzYk80UWlyUXBYelNmVGdCWmR2c0ZLX1JSc255Q1dvek1aZjNsTF9qTFE5WjRYekZOWGVnakNwV1NtcWpMVUFVck9xNHNpV1lhVDZTNE5qLUx3R1dGN0EwNUIzU280cmxUSHJtSGt1SmZNSE41a1NTLVQzXzBGcjNrX240dWMybHc1V3dWYlVKTlpGanZmbTFVYUlrWk9mWXJVRjVDR0hmLTlpR2QxRkpGMnJscUUzZ2VKMmIydHo5RkdxbkxnUXRxV2dMYjgyckFCV3kxQkRibnFVNjVGYXFSeklSaXhUeFNzWEtzZkc3VEtWRzA2cXF0WktDSWpXVnJPRVdNOHljYkR0X2ZselRXeEdmYnBESE9RaXY1UW5ZSGU4THRabEkzSTZCQ09UbTRHdFpnZ2doV0g1Tjk2S01GYjVfY3hpRGhMMU9pTXYydlN6eUYyS2NaalJyYkgteEx4OWFHcFdwSVRxRHNKeHBySHRkVm5OWmd2ajVjYTA4VjdFQmZqbkVyVHg5NGd3M0l6WE5kdTVzOVdxUmZOclppc2xHVXBNZTBkUEg0VjlUOUR3MmY4RE9oM3BqUDZHS3N6TXJYU0dzMEhPNdIB4wNBVV95cUxOOWU4OXl5U1hyNmpEZVRCSjl1bEtaa3NwY2tjUkU2c1NfX19jaVlJcUtZV0xDLXU1aGhuMXE2OVRMc1htUzBPMVFQNWJrU2IzOGJTS2FuZU5OQ3RaVXhzNERNaUo3eGhkaVRyYngyLTZTUkxfZFJWNG9qWV96cS1tWjBHTnFUUFVfcW1xUWo1WHg0eXFpTjhQY1BhUEd4ZkVoV2pNeHR1RjRJQzJKQ2piaWo2RWRXRm90cEE3YXdhZm9maWFDRjJIWlZRMDVrcTBWT2RZOHk4VVMwTXVNc0h1SDRMX1RWVHo3OEdGMk4xaWVTNVAwYjJlaFNvYXEwNGV4bUhkRVd0RmV0SERWdkhkbXYyR0tjYjd2MzUwLTR0eUF0MEdmcG1QS0w0OXl0OWZULXJQZ3Q5MzNWSHBHZ01WcW1QcEs4d2lTWXc5bGlMR3lhUkxUclFfZUt1VlllaXJtTGZKd29YWTYzMXIxVWU0QkVjNEdiZmF2eUZFUjB0Njh3ZFhPcUpqcVg0QWFMc0FHcklsdUFTbExvSHlob3djSEZyRXhublFyQ0psTE0tNGZJdHlRdTV3SXJ5TlQ1Y2JGX1U1ak04R2V5MWZEQUlFbktmSEt4UEpKUnRLdU1yMDFGWnM?oc=5",
           "date": "Thu, 24 Dec 2026 12:10:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ck10cWM5aDRtMG0yM1ltNnhuTG9aUjlJbmxGUFFVaFJQOXYwQU8tQVJtbU1aREZrZldYQ2w0RUtLZXpldGc?oc=5",
-          "date": "Thu, 24 Dec 2026 11:49:13 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "6:30 م",
+      "updated": "6:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6406.0,
-          "bid": 6383.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
@@ -194,8 +191,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4804.0,
+          "bid": 4787.0
         }
       ]
     },
