@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:35:37+02:00",
+  "generatedAt": "2026-12-24T23:07:23+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -43,13 +43,20 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "23° / 11° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "22:35",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "التموين: تحرير 512.6 ألف محضر رقابي بالأسواق والمخابز والمواد البترولية خلال 2026",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXBRQV9XSXlmZlVkZkkwSjlYWWRNRFpnNmUxejVwSDdockJUQkxWakxHRnNlWUoyTUZXUEVQOTVudnJHcWdqTUxaVTdiUkx5NDJRczFIcUxoOTFlTzJQczRmUDlEREtKTnk3UVNJQ3Byem5SSEtVRGZVaVY4bkxNRnNKaUt3Z1ZxZ2RlZUNnUFdCYXNGSy1TUlZXY2NZUE5vZndRa1RZMlRLcFoyVG9Oa0h1VkNlYTIwOEJCempmS3lhTkpHTFp1MkhTMWxuMnlzYXktc2lKdkpIdTl1UktKNDctZTVNRERrb0FaMl9IM09rYmt2a2k2dm4zY1J5SUlKQU9ldVdjeTRacG9aNUN5aVhIOA?oc=5",
+          "date": "Thu, 24 Dec 2026 20:44:53 GMT"
+        },
         {
           "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -79,18 +86,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
           "date": "Thu, 24 Dec 2026 13:29:49 GMT"
-        },
-        {
-          "title": "الجامعة الوطنية لجمعيات المستهلك بالمغرب تؤكد على ضرورة ضمان سلامة المنتجات وحماية المواطنين",
-          "src": "Attasiaa",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQTkNQd0hfeXdtaTUtaEhIZW1BR2diQ1pSYTVQZGpCbnp3MTZUWW05aHVfZi1wMWU3Z2s4VjN1bWZtYnFOeTBtTWlHVEs0U25hR29hYUx6LTMxb3BWaDAxcDdHQnFIV1RUOXRKYmpOMV9Hb1pXbGZWblZCbU9OeXpZdU05VjgtaU50dnlKbjhldDdZc3pXT2I1dDZDdWlEc2xta1JUUXVwQnJ5UTkwOF9ZRGtFcWU2UHd2V0k2QTkzejI3NWVHU1VlYTYtOWdTRXgyWkFhTXV4TGRnQkE0Z0wtNHJmR05kbTFVZ0ZIQTZ0UUJVYkJaNmg0TnRjZTNTd1BVaEhEcTZyME0zSEJSR3lkY0ZXU2FRZTI0Q0VMM1dIcktkcWxJX0l3WFZGOFAxdmRqX2JvNU9uWjBteTlJbnJmSTUwc0c?oc=5",
-          "date": "Thu, 24 Dec 2026 12:38:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "22:35",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
         {
@@ -133,7 +134,7 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "22:35",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +177,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "10:00 م",
+      "updated": "10:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
