@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:49:53+02:00",
+  "generatedAt": "2026-12-24T15:07:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "14:49",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "14:49",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
@@ -133,14 +133,14 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "14:50",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
-          "title": "بعد ظهورهم المشرف أمام رئيس الوزراء.. محافظ المنوفية يكرم طلاب مدرسة شبين الكوم الحديثة للغات",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JWk44MjEwNGkta1V6Umg0SnVUN2JHWGYwM0ttTDllSEp5bHNZR1pCWm5Zc0Y0QklsUkNYenpMdmlYM1RreDFJ?oc=5",
-          "date": "Thu, 24 Dec 2026 12:18:00 GMT"
+          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات ويهديهم ميداليات تذكارية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTGZtV3pVWWM2RGpxNHpCMFdwWXBPcEFOdVFINGlHY2lXRWhSSkwydklISTFmNTJObmoyeEgySXVydTdKeVE3cldrOEpjUVJ3QmU1emo4WUViYUtzNmZ2cE9uYmJTUTdlUkVvb2lkbjJuekFsaFR4VTJUUk04dFFZTnVkQzdabE1XOVI5ZVp4Sms4STdYWXpIeEIwc0hSTmVQYmxSUmNVMFl2YjN2el90OXpaOFRvV21ud0I5ZEF5SW5zQmlwbVFQQm5RWXVjXzUweG95T05vVFF1NFRSY3doTnhIQmI1TWJYblZVS01URFFqbHV5YU9PVGFfa3JSZ0JQMFAzY2c1RWNycDNfanVOM1ZlRHc4T3VDX2pVMWxzWDFaa292NTFkSVFQdWxEUXRCUVNmNEMwVDFxWEZtTHJMbUZuSERqZXVYXzRqNXgwYmVaeFVwZnJHVG1ZU1JuZGNyX2Nzc2Vqbk9tcWUzbTVRaQ?oc=5",
+          "date": "Thu, 24 Dec 2026 13:01:39 GMT"
         },
         {
           "title": "«كيدز إيريا وشمسيات».. ماذا قال طلاب مدرسة في شبين الكوم لمحافظ المنوفية؟",
@@ -176,13 +176,13 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "2:30 م",
+      "updated": "2:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6423.0,
-          "bid": 6400.0
+          "ask": 6417.0,
+          "bid": 6394.0
         },
         {
           "k": "عيار ٢١",
@@ -191,8 +191,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4826.0,
-          "bid": 4809.0
+          "ask": 4813.0,
+          "bid": 4796.0
         }
       ]
     },
