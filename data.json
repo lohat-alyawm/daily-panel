@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:07:09+02:00",
+  "generatedAt": "2026-12-24T11:47:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · غيوم متفرقة"
+          "value": "24° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "11:07",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
         {
@@ -61,12 +61,6 @@
           "src": "صحيفة الوطن السورية",
           "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVnFaMzRHOHQ5aFA4d1BrSlQyNWpZVlV6Mk8tTTdXV29Dcjlmdk05c0dmRWhSdXFXSUhWUy02Q0JWMHdQcWsxaEFUSTJBdUVyVzVlSTA1R1VlRHowR3JDdzR3djhtVVlCMHJ6VkRiUVhjUjY3V1AzTFY4VHpRZE9GVE5JeGMxaVU4WjhvUjZFaGtMUGJ3azQ3TnhCcHllWEg3akIxLWdrQWNBVmVDM1JaMFBPWm5HUWRoRnBXQ1AxRzFEb1lOR2U1TFFSV2Rrem90NHctU0F5Nzc0RWQyVlg5ZFBQeWYxZU1VTGdQSTVrWktNNU9EaTRRREUyZ1JrZHpxTU9HemxINjdRckd3Zjc1TmV5NUJaV1J5ZFJqdlRyTk0xU21iSFNPTHZuVTRsREN3dGNCeUNB?oc=5",
           "date": "Wed, 23 Dec 2026 16:25:40 GMT"
-        },
-        {
-          "title": "هيئة حماية المستهلك تضبط حلويات أطفال تحاكي التدخين في ظفار",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9odkVCSFAxQzk0eXJkNEJaN3phaWU3M01Md2plNGdfRmI3RWJGX2xseEFVNWVlMXdRU0hF?oc=5",
-          "date": "Wed, 23 Dec 2026 13:50:49 GMT"
         },
         {
           "title": "«حماية المستهلك» بظفار تضبط حلويات للأطفال تحاكي التدخين - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
@@ -85,12 +79,18 @@
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSGdZVjVaRkZWUWdwTERobUJqNWlCcDhWNkUwbWg3UG5vQnM1OFhUZXgxS3VDSUxFdDZHcGllZ3lXLThOUDNWSnFCbXk3RnlNWnNxR3ZTMW5EQ29PYjVfSGlpMlQ2STVRa1dITjdwb3p6ckhJV2ZSenp5aw?oc=5",
           "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
+          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "11:07",
+      "updated": "11:48",
       "source": "Google News",
       "items": [
         {
@@ -127,29 +127,36 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Wed, 23 Dec 2026 20:35:49 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Wed, 23 Dec 2026 20:27:53 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "11:07",
+      "updated": "11:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية ورئيس قسم جراحة المخ والأعصاب",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nUGR6QW93b2FJQjlkekpiNmc5eGxWSTN0dkUxX1ZYUnZEUUZXbGxHTmhTeEgtSWJLTmtHVnN1Qk5LRUp4RHc?oc=5",
+          "date": "Thu, 24 Dec 2026 09:45:00 GMT"
+        },
+        {
+          "title": "مياه المنوفية: متابعة محطة معالجة كفر الخضرة للوقوف على كفاءة التشغيل وانتظام العمل",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9scDVRVXd0YThrWjBrWWV5eGFtd01UU0FudmFmSnFtR3NENUl1czhKNGtXY1U4bEJWUW5wNTBvblc4QmhEY3I0?oc=5",
+          "date": "Thu, 24 Dec 2026 09:05:00 GMT"
+        },
         {
           "title": "حملات مكبرة بالمنوفية ترفع 114 إشغالًا وتحرر 14 محضرًا لضبط الشوارع",
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZ1lqRFpOR2gzZjZqQmJDUFd4UmdFNll5M2gzZHBxdnF3WDF3OTBmdmg5R0RMZFNHUDhnYm81UWZhOVlxVFU0aWp1akJma1U2aGc?oc=5",
           "date": "Thu, 24 Dec 2026 08:44:59 GMT"
-        },
-        {
-          "title": "رئيس \"مياه المنوفية\" يوجه برفع كفاءة محطة صرف كفر الخضرة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UQzlKMG0wY3NITmJPNVJqQmZzbUx3S2RTekpYbk5WdzVTd1RBVFRBVVZ1V1R6dnpaTTB1dXN1YVAzOEN0bFhYSHZZYUk3UQ?oc=5",
-          "date": "Thu, 24 Dec 2026 08:32:20 GMT"
         },
         {
           "title": "أسعار الفراخ البيضاء اليوم الخميس 24-12-2026 فى المنوفية",
@@ -164,12 +171,6 @@
           "date": "Thu, 24 Dec 2026 05:56:00 GMT"
         },
         {
-          "title": "بعد غلقه لساعات بسبب الشبورة.. فتح الطريق الإقليمي بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CUmxydDdsbzdLWVVuaWhDMVZLRWF4ZEtDMzZYcDloZ3M2eDVkT0gzdGx1a0lvMXo0NUdIb0x6TnMydnFOQUE?oc=5",
-          "date": "Thu, 24 Dec 2026 04:55:45 GMT"
-        },
-        {
           "title": "زراعة المنوفية: توريد 14255 قنطارًا من القطن صنف جيزة 97 حتى اليوم",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pSTlJczFSQ2R3ZUJwamlwVGh5WmM2RndoWGR0R04zSVN0V25ZejR1S0xZVEtrbFVaeDJ6eld2MzBiQVZDR2c?oc=5",
@@ -179,18 +180,18 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "10:45 ص",
+      "updated": "11:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6429.0,
-          "bid": 6406.0
+          "ask": 6457.0,
+          "bid": 6434.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5625.0,
-          "bid": 5605.0
+          "ask": 5650.0,
+          "bid": 5630.0
         },
         {
           "k": "عيار ١٨",
