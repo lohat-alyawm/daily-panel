@@ -1,33 +1,75 @@
 {
-  "generatedAt": "2026-12-24T23:31:45+02:00",
+  "generatedAt": "2026-12-25T00:03:09+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "source": "FilGoal",
       "items": [
         {
-          "t": "17:00",
-          "home": "الاتحاد السكندري",
-          "away": "زد",
-          "comp": "الدوري المصري"
+          "t": "13:00",
+          "home": "الشرطة",
+          "away": "القوة الجوية",
+          "comp": "دوري نجوم العراق"
         },
         {
-          "t": "20:00",
-          "home": "سيراميكا كليوباترا",
-          "away": "الأهلي",
-          "comp": "الدوري المصري"
+          "t": "14:30",
+          "home": "ميجا سبورت",
+          "away": "المنصورة",
+          "comp": "دوري المحترفين المصري"
         },
         {
-          "t": "20:00",
-          "home": "م.السـويس بتروجت",
-          "away": "مودرن سبورت",
-          "comp": "الدوري المصري"
+          "t": "14:30",
+          "home": "بروكسي",
+          "away": "الداخلية",
+          "comp": "دوري المحترفين المصري"
+        },
+        {
+          "t": "14:30",
+          "home": "السكة الحديد",
+          "away": "فاركو",
+          "comp": "دوري المحترفين المصري"
+        },
+        {
+          "t": "14:30",
+          "home": "ديروط",
+          "away": "الترسانة",
+          "comp": "دوري المحترفين المصري"
+        },
+        {
+          "t": "14:30",
+          "home": "غاز الشمال",
+          "away": "النفط",
+          "comp": "دوري نجوم العراق"
+        },
+        {
+          "t": "14:50",
+          "home": "الجزيرة",
+          "away": "الظفرة",
+          "comp": "الدوري الإماراتي"
+        },
+        {
+          "t": "15:00",
+          "home": "الملعب التونسي",
+          "away": "شبيبة عمران",
+          "comp": "الرابطة التونسية المحترفة"
+        },
+        {
+          "t": "15:00",
+          "home": "البنزرتي",
+          "away": "التقدم الرياضي بساقية الدائر",
+          "comp": "الرابطة التونسية المحترفة"
+        },
+        {
+          "t": "15:30",
+          "home": "الزوراء",
+          "away": "الكرمة",
+          "comp": "دوري نجوم العراق"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-24",
-      "updated": "23:30",
+      "asOf": "2026-12-25",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -37,17 +79,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "27° / 9°"
+          "value": "23° / 11°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "23° / 11° · غايم"
+          "value": "20° / 7° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "23:31",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "23:31",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
         {
@@ -133,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "23:31",
+      "updated": "00:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "اعتماد العناية المركزة والعمليات بمستشفى زاوية الناعورة بالمنوفية.. وإحالة 7 متغيبين للتحقيق بمستشفى منوف العام",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSZEVuWklYdTdWRnpyTWNuTkh1eHctTjBjQllRQy1DSHdKMTNFdTRDSmhiQlJ5TTFqaE43UHRVR2g5d1prMHc?oc=5",
+          "date": "Thu, 24 Dec 2026 21:56:07 GMT"
+        },
+        {
+          "title": "عاجل| بسبب الغش بـChatGPT.. إلغاء امتحانات 13 طالبا في «علوم رياضة المنوفية»",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbzBEVWI5SHFHNVNLYkxCLXk5UGVsSFR6RkZkVDZnbl80MWNzSk9kVjd2RTNka1ljcXNTX2dIYnI3RFI2V1I2dzRmZ1ptc0tXQ1ZZN1FLa2QxamYz?oc=5",
+          "date": "Thu, 24 Dec 2026 21:31:02 GMT"
+        },
         {
           "title": "القبض على 6 طلاب إثر مشاجرة وتراشق بالحجارة أمام مدرسة في المنوفية",
           "src": "القاهرة 24",
@@ -159,24 +213,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxOOTBJU2k4MVkzOTdkZ1hvU2czcF90aWVHeHdTOXg1QVk2S083T2R4cDRxVk5qUElDYjdUZzRRNUJSZEtsVHhVenNSX1RRRjBSNURkTksyV3JGb2VyNUxUT0dLRzV3QW85aU1mOXA2UFlXUHZVd0xpaEFoNlNrMW1ELUFGcElDQmVmdmp4YXk2MjFkdzg3WEVabkRmbmx0Z243ZGJMUy12cWN4SWdMM0FHN3BsY0FxSUJDN1BTQWRHTmRtVGpBY3lFN0ptRi0tT3o1cDRlVTBKVm1wRzVRbllZWVlTbGRvWDBJTldSb0lkWDJyZVhSZEZ6Q3pGVy1kQ05xNnJLYU9MZ3NjV3RfOVpDT1Q2T2Q5VkUyUk9HY2lheWJyb2VjaTRrU1hmS3hZRnRkdlpacWQwZmo2UGlBZUMxbEJQMnV1aGFzcnVRSlpXakFaTFhWNTlkbWtKY1RSVDFfdHJJTFpKS3FGanZsOW1TbjduSUloUXBON2RYdlpkX1l1LUhCY09KMnlfaW1FME1FdUE4Q0FOSy05WExpcGZ1djJnSEFzVHd2U0wxRkg0SHhHaGMwV0JFNU1LZ1ZiekpwdzNqQW1HNzZYNEZOTEtUSGQ2VkloTExpNTR5TVVMak5sU3ZiWHR5U1ZkM0ZyZ2tJaHh1UzRuWHRGMFRhcFA3SHdTdDhoNDhEVjJUNUNEbTA4M2tvMjNIRjA2dm1DTVAtNVZONkYwd29EczdDNnlpV1VB?oc=5",
           "date": "Thu, 24 Dec 2026 17:27:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يناقش الموقف التنفيذي للمشروعات الجاري تنفيذها بقرى حياة كريمة",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPZ09MNWMwMFlCYjlTQ1NQeC1pNWhIc3V3dUpZcU5xMURGRndBTW9IV3NndDFTVi1fRDQ0MS1TVnFGTnA3WHhfcUxSWktmdi1wcXZqd2J1NEZFTi1kZm9BdjN4ZzlwbHo4eEh1NDJoYm9ObGtkSmhqNFNiOFFQeFRxbl9MVWd3WDkzRU1IcHlzaFlCLUJzSzQwbkJWc3p2c2pPdERaQUdUcjlNLUFuM2d1RE9LT2RDSVh5SHRJM0JjdXJ1aENDYlR3ZFBBRXR1Y3NaaF82SXNCUEdsYVBaVXVoaFNnVU9QN2ExMkNvbkFkc1BXUmZwWlFyU1ZFdDJZTGxENmYwMC1NWU5FUmhuNHBva1l4X1UzS0s2M2t6SlcwSmxlUU9uTVJiS2xnVl93ZDAzbXZiRWNEdHZfS3hySnNzdjVYNURkME1uYWYwV2ZoMEQwazhYSV9pd3NlOXdUWmp1aHdHd3VROVlKZV9XZC13VldZZDA1VmZhX1BJVVpB?oc=5",
-          "date": "Thu, 24 Dec 2026 16:37:37 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم عددا من طلاب مدرسة شبين الكوم الحديثة للغات",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOQU9vN2pBQjlxVmVJNlJLSTdBU3luMTZjRmFkc09BbDRUZmMwTzBCQkpkd1VmcWNCN2hkd2w3eXFUVnBXNmxDRDFBaHB5VjVwZHE0ZmUyU25ocHBWVEZMLW9qbTd2X0hWM2RxZlFLbXVZZThZNUpZQTBmNnFNT2traFktZkVoM1Q2bHV3R05LM3FzNTJXRXJpQXhJaWdFOTdLMlU4cTV0bGxUUDRkNUFBdzlvdXI1VDVZQUxlelFkYnBibHpOZXd1bXZvWG1KSi0wV0JTN3BDVWtCaXloUmZDSlJueEZ5UVJYWTluQ1VsYU9UYzFxZDFzMjdDM3ZBRXpRRlpsWmhjQmE2Z2RTR25CNTMzM29xeEhXaWdySzY3VUZiRHZjRlYxWkNTRG5Va3NlZVFEMDJHNWFPM0ZIZmdIc29XWUoybE9KZzNoQzZ0eDY3djVFbUI2MG9haDZES3NLZFBPdEZzREJFekpFcHdRZE1HNVNEU2djQ04wZW4tNmZGOHRGTkpoOEFHdUx1R28yVFRRaEpEQ1FhVjFXZVpCQ01NUGdhTDBwVGxySHh6emgwV2NqYU5kckE3VHZhNl9NQ29odEJrRGNPX1hETUZMRkZ6eU83amItbXBwRmlxQmFKem11LTlOSExucGNPbGxhdHZMS1RTLW5xOU9KOVFIUUdTVWpzcW9nT28zWmNMY2dmREl6T1NhU0tHRDY?oc=5",
-          "date": "Thu, 24 Dec 2026 14:43:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "11:00 م",
+      "updated": "11:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
