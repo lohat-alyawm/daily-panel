@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:55:33+02:00",
+  "generatedAt": "2026-12-24T16:02:23+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -43,11 +43,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "22° / 13° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "15:55",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +91,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "15:55",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -133,7 +134,7 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "15:55",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -176,23 +177,23 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "3:30 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6417.0,
+          "bid": 6394.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5615.0,
+          "bid": 5595.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4813.0,
+          "bid": 4796.0
         }
       ]
     },
