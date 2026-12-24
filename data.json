@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:07:10+02:00",
+  "generatedAt": "2026-12-24T15:55:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "26° · غايم"
+          "value": "24° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,9 +47,15 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "15:07",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
+          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
+        },
         {
           "title": "الجامعة الوطنية لجمعيات المستهلك بالمغرب تؤكد على ضرورة ضمان سلامة المنتجات وحماية المواطنين",
           "src": "Attasiaa",
@@ -79,20 +85,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
           "date": "Thu, 24 Dec 2026 10:32:12 GMT"
-        },
-        {
-          "title": "التجارة الداخلية بريف دمشق توضح ضوابط بيع وتداول اللحوم الحمراء",
-          "src": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jaUY2UTZhSFZhb0hQaFRuX2x1VjA3c3AtSFp4MGk1OWpSQ3VxRVJCN0RFRzVkcTl5YUIybS1VXzdVd3BHb2c?oc=5",
-          "date": "Thu, 24 Dec 2026 10:20:15 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "15:07",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "اللجنة المصرية تدعم التعليم فى غزة بخيام جديدة تتسع لمئات الطلاب",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPTVVZTHBpeExod3BveUt6c1ZuOWJrWmxocUw0X0hZVmhVeHItdk4xM05GcHRWeDRCZ2h4RDFoRTVwdXE1TzduVU50OXJDektUeERJdnNESFQ1SWtYX3cwU2I2SjBlVURkMFFzOVJ6Y0hwNmxxMFRkY05oUG44Z2FfQkpuc1htVHg5bXNRWWYybWR0dEIwOWM3WDR4S0ZYRUt3MW5sOWdtYVJLVzZGWlZxN0tPUF9HU0prclJCbzFDa1lhOGV0ZXFudmNycFFzeFltSS1taUs3VlZrX0lxeFIyOWFnbEpOYkNvYUY0NUIySGxmb2VGZjFQdTRvc1NQRjUxVWZaa3JCU004OUdiZHI0c3FMVkZ3WjluVVcwXzJERi1JeWlCbzNFdUdmUlU3WUhybW82c3REVERqLVo3VDQ5d0F5Mm12amhnX0dnQ2xGV0hDZk9pM3NsRXg4UFBzMW5XTUIzb2xIb0ZSZVNGMktKMEJDZWtaQUtaajk1SUZKSVAyMGF3cVdGRW13ek9Ndk5TeXg4dXV1cWpuRFhFYXlMQUdzZXJMT083Qmo4TWFwaG92OXUyUDR5UDBPRHU4bGVnVDM0czcxVkRBQ3BoRk1tZmZZQlpkVElnZ28tUTFxYi04blFVVWVJ0gHiA0FVX3lxTFA4TndvYnZHZ1pGYmJkZ3YwWXpoTkhDSDV6MVJ2Q0J2TmZVTFBfVEJheG1hSHYxeEFZNzFRYWFHNEpyVXRGVWRMWFdMOE9zVmd3XzU1X1FIdTZmellpWm9JU2lTdGxVTHl6QnJmOF8xT0czanZlZFpxVHh4cW00dGYyRkxPZ0pRYm56ZTZ2UjhWMzlBZTl2cl9YMV90dHRBekpLOFZkS2JsSWZQSGhrQ3otSUJZMEtvMVpBeXhpaTQ3NWhvcDZkdXlxMVI1bXBncDZzb09oY2N4UlpNT1BGcVV6Vkpza1UtNUZqTV8xV0tRSy1Da0FLaHdzWTFjc0N3WXAyZVF6UG80WW56VHRUVExkZ3JMSmlUU1RFVXU3LWJLdVZLTUU1aU1UT0RuMHU5dmlMck9sZzVZRENtOWI4Rl84dXM1X0doREhVN1pOQkZZWHp1QzNpa1l1WElGemJMREpEd0J4ZmQzRE1rdDZwVkRtZWNuSWtxemYwb0xDYVVoSGZpWG9yVjVFLWxUaGRyS3NEbVRJclYtdWdCVEpROFVGeF94SW01NUJORzlZbk81VEVqVkZMaFJ0Sk1BSlRjeXo1SmxWZGF4bmN6aW1FWGdEcWptQ0FuRm5nc1haQ1ZVamlR?oc=5",
+          "date": "Thu, 24 Dec 2026 13:02:00 GMT"
+        },
         {
           "title": "فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى",
           "src": "مبتدا",
@@ -106,6 +112,12 @@
           "date": "Thu, 24 Dec 2026 10:50:00 GMT"
         },
         {
+          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRjRPSHJUNHh2QUEyZXNjRzNzZS1SSkFnX1lSTjJTcFEzdGJWMUV6NXdTWlVaRlZ3RUl2bXdsVUUtYmhmVjNmVzdFTGVuSmtGNHJuWUR3?oc=5",
+          "date": "Thu, 24 Dec 2026 10:11:00 GMT"
+        },
+        {
           "title": "التعليم العالي: مصر تتقدم إلى المركز 83 عالميًا في مؤشر الابتكار خلال 2026",
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwb0JYd3BvRGlMTUhFZTBJRFlGX294ZEthNzY2dHhtVWJwa2RCQ1RZbktrck84VGlIekhPVWJ6SEpnaHFReVZDNkJzdFE?oc=5",
@@ -116,26 +128,26 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlg1Sno0NGtNRVQ0NFp5MDdvOEZhSHl4RXZzYnU3MzJiZHI5a3VkU3JLdzE5bXNHMjFpOEpPMzFlczItRE5sVWxEQzhjYndUVGZLVzZIcnpCdHZEQl91eWFaX2pVNGNGY3BrNHh4Z1VSdnBMeUJkVWNXVVdhWDh4SmFGblpFREZaaTM2bFFuNF8zVnRJUldnUGxiUjRkN3ViVDFpdjNnQQ?oc=5",
           "date": "Thu, 24 Dec 2026 10:00:33 GMT"
-        },
-        {
-          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة بالجامعات والمراكز البحثية خلال 2026",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40SHVHa3JQQ1NxMWRRYlRKbGk1YzBDejI1aC1oaFBVVlhfdHpiUjhqSzZHb1VuRzJwVVBlZEtoeElsaTF3T2ZGVWE4R28?oc=5",
-          "date": "Thu, 24 Dec 2026 09:59:00 GMT"
-        },
-        {
-          "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PV01YMk5xWnhnX3NaZk1jdFItbUp0UnBuWTJJYW5Zc0tvY1B4YkhqWDd0Tm02YlN0TVBBSVZRMGdjTU5ac2dyQndVcHQ?oc=5",
-          "date": "Thu, 24 Dec 2026 08:52:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "15:07",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يناقش مستجدات مشروعات حياة كريمة ومحطتي معالجة كفر ربيع",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EOU44UzVXYWFnaHZUd0lzczF1Ni1iQTk0M0w2Mjc1NTZYN2kwTUYtMUxZVHU3WTRrdDFOYnZiTmxQcGlZeUE?oc=5",
+          "date": "Thu, 24 Dec 2026 13:47:22 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتابع تنفيذ مشروعات «حياة كريمة» لتسريع إنجازها",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzcG5YVFZrX2xmVVB0VHBxbVdPQ1FqZUh4QlFJbE0yMUNRVlZVbEtRM2p1QzZYeXZnS2l4XzhER0JYS1dVRlVka2tfdl9nYU1temc?oc=5",
+          "date": "Thu, 24 Dec 2026 13:31:27 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات ويهديهم ميداليات تذكارية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -159,40 +171,28 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ck10cWM5aDRtMG0yM1ltNnhuTG9aUjlJbmxGUFFVaFJQOXYwQU8tQVJtbU1aREZrZldYQ2w0RUtLZXpldGc?oc=5",
           "date": "Thu, 24 Dec 2026 11:49:13 GMT"
-        },
-        {
-          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليفات أكاديمية جديدة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WYTFMTGNEN2RDM0JIMTM0dXJsaHB0bkpjcWhXQ2lwVTdVWFZhZ0w2LTg5cks0bGY3TlFLWlRUclRRR2tDZ3dxQnFpYjFCY2hiLTFtSlNR?oc=5",
-          "date": "Thu, 24 Dec 2026 10:05:00 GMT"
-        },
-        {
-          "title": "أسعار الخضروات والفاكهة اليوم الخميس 24-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQazJNRFE5cUlqSGRQdExZZk1RM0w3TGlKbFl1UVVrZ2YxejlmRmRYLWhNSTdXTVo0cVZUWXc5VkZEM2M1THc4NERWZnZhMGVsTkdYLVQyQ2VvdW8wbmZNUFlqRXRRcEsyTjVCWVlKMjNVWXJncWdJNFJKMF84QmUwQms5dFZJelpoZEQxSDNDSk9lUjYzMHZMSnFNQkJGeDRBOTBualVkbGx6eE12U19LYnY4b05wa1AtVkY2cE4wM0Z3aTNMXzlZUGpYeWl3VU1YOGpPWFA2SFZrS00wMTVzWG1EN0hUdTdJY1hiRWR6empqVDRVb3R6RkI0a3Y5dDdnVmdjcWx0WFdVWVAtUWIxN3NiWmZUbjJuR1JORmYwcU14cUJiQ1Z5eVJZQnp1aVhjajZ6T2V1ekNrVHFuMDdtYVJyQXU4bjludDNqUkZYR1lMcThGQ3JnVGtlV2poUk5EU2JKNS1lVFJxb0loUGxkUmN4bFBnT1ZsSzZGUzBlVWZkaTBYNVF4Z21lUTMxdEo1QVV3Z2I5UWU1bmUteWQtR0lHT050MDNLMWVad2czNlJjYURzWDdlS1BPWE9ud0RUMkHSAbwDQVVfeXFMTzNsOGRvUGQ2QTN0aUlHWFpOUDQ5YWlMb1lBR0VDa211Y0ZBMzhJVzI4THY5N0JjZHVJVjdENjhYRWJLTU84aXVWUmNFNk9tbEFkanc5YkVkMDllb0kzX1pGX3V0ODE0VnVLb2VaNWFDaEpTUjVrQ29DX2EwNjFNY3ViYzFoUXpTZUQ2VWdpLUowR0Z5MThaWS1xLUdFMDk5RlRfX2Z2YjlXbi1sY2xvN3VZM00tUUp4RG1kZGFyWWl6WkhRYUZIZERwV2pQS3RhZUtCWHQyQ2RIS0tQVG55di11STlyYWpTeUZkZHVCTTNtblBWU3ZyaFVXZ0dMWFBCRUw1VGdycVBoTHgwRHhLdjBDeWpsQnIzWEJWZlpHbEhHcE1iYnZnMjMyQldaMFlWMFJKXzFxeGFkVUVfQV9vNndLT0VpZmZTLV9OQzZVRFJZb3c1UXpBU3Z4dzczVk5aVXdGLTZGdVdMRThnTUlMMHFlWUk4d0VQM083dTRBYlVHb2lna0tQS2VLTnlYWGtrTDRrR0tfaXBXeEZ1eW9YTThveE1GTDRqMzgza3I4TU01WWV2dHFuNGF1MXRp?oc=5",
-          "date": "Thu, 24 Dec 2026 10:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "2:45 م",
+      "updated": "3:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4809.0,
+          "bid": 4792.0
         }
       ]
     },
