@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:05:12+02:00",
+  "generatedAt": "2026-12-24T20:40:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "20:05",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -55,12 +55,6 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
           "date": "Thu, 24 Dec 2026 16:30:19 GMT"
-        },
-        {
-          "title": "متاجر مزيفة وروابط مشبوهة.. ما تغرّكش تخفيضات راس العام !",
-          "src": "كيفاش",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPR2lWbXhKeEVVN0hZdkRWdTNzV1FOeHRvdFZnaUd2ZUZtVU9XSWdObGVEN2t4UHBJNW1iQm1oY25SMUI3SXJKMVltYmFTak9aWFlrakVidlJNYWJERkxqRGNVR25feFBJWEtKS2gxV2hkSng3YWxxTzNxdFRLeTFYMzFFUW93Mi0yUjFpUlN6WVd2X1FTcHJlX19rN1MweF9ITEt2R3Rvdzg1YXVDY3l1SDgyVHkwWnlFSFpsaV80bGpLS1RBYWpGemt1Q0VXTHNfc1A0ajJkSnFmMnVaYVZFNzFjMzRKdGhCZWVaWXJveXFHVzhvaGdkUERfa0QtUXBWSkZSQi1Yc0pvSUxHZ1ZNY3c3MlYxcGFjUVY3b1djalpyOXZ0alpEU0pIcW95alpDT1VBUVpSZm9rUmFhOThpRUJKanRDTl9IRkE?oc=5",
-          "date": "Thu, 24 Dec 2026 16:30:00 GMT"
         },
         {
           "title": "إطلاق برنامج «صديق المستهلك» لتشجيع الممارسات التجارية المنضبطة بالشرقية",
@@ -85,12 +79,18 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
           "date": "Thu, 24 Dec 2026 13:29:49 GMT"
+        },
+        {
+          "title": "الجامعة الوطنية لجمعيات المستهلك بالمغرب تؤكد على ضرورة ضمان سلامة المنتجات وحماية المواطنين",
+          "src": "Attasiaa",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQTkNQd0hfeXdtaTUtaEhIZW1BR2diQ1pSYTVQZGpCbnp3MTZUWW05aHVfZi1wMWU3Z2s4VjN1bWZtYnFOeTBtTWlHVEs0U25hR29hYUx6LTMxb3BWaDAxcDdHQnFIV1RUOXRKYmpOMV9Hb1pXbGZWblZCbU9OeXpZdU05VjgtaU50dnlKbjhldDdZc3pXT2I1dDZDdWlEc2xta1JUUXVwQnJ5UTkwOF9ZRGtFcWU2UHd2V0k2QTkzejI3NWVHU1VlYTYtOWdTRXgyWkFhTXV4TGRnQkE0Z0wtNHJmR05kbTFVZ0ZIQTZ0UUJVYkJaNmg0TnRjZTNTd1BVaEhEcTZyME0zSEJSR3lkY0ZXU2FRZTI0Q0VMM1dIcktkcWxJX0l3WFZGOFAxdmRqX2JvNU9uWjBteTlJbnJmSTUwc0c?oc=5",
+          "date": "Thu, 24 Dec 2026 12:38:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "20:05",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -133,14 +133,20 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "20:05",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "صحة المنوفية: 17 منشأة صحية تحصل على شهادة الاعتماد وفقًا لمعايير الجودة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YeWFGUlZoUnpuc3R4Y3BKU1pPaHFtU0oxRkhpbEdZS19hczdRVlNva3U1QVJ2aVhlT1hGWnBoSnZ2OTduOEE?oc=5",
+          "date": "Thu, 24 Dec 2026 18:24:21 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم 4 طلاب لتميزهم خلال زيارة رئيس الوزراء | فيديو",
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IdEp2bjBSc3FGdFF1MW9lSUpsRDdxbjIwYUZaZlk3QzJpajdtSkQ3dV9qSUFvek1HeTJKZjYxWE83ZHdDaFBoZHlrYw?oc=5",
-          "date": "Thu, 24 Dec 2026 17:56:20 GMT"
+          "date": "Thu, 24 Dec 2026 17:56:45 GMT"
         },
         {
           "title": "محافظ المنوفية يناقش مستجدات الموقف التنفيذي لمشروعات \"حياة كريمة\"",
@@ -165,18 +171,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EOU44UzVXYWFnaHZUd0lzczF1Ni1iQTk0M0w2Mjc1NTZYN2kwTUYtMUxZVHU3WTRrdDFOYnZiTmxQcGlZeUE?oc=5",
           "date": "Thu, 24 Dec 2026 13:47:22 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم عدد من طلاب مدرسة شبين الكوم الحديثة للغات ويهديهم ميداليات تذكارية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTGZtV3pVWWM2RGpxNHpCMFdwWXBPcEFOdVFINGlHY2lXRWhSSkwydklISTFmNTJObmoyeEgySXVydTdKeVE3cldrOEpjUVJ3QmU1emo4WUViYUtzNmZ2cE9uYmJTUTdlUkVvb2lkbjJuekFsaFR4VTJUUk04dFFZTnVkQzdabE1XOVI5ZVp4Sms4STdYWXpIeEIwc0hSTmVQYmxSUmNVMFl2YjN2el90OXpaOFRvV21ud0I5ZEF5SW5zQmlwbVFQQm5RWXVjXzUweG95T05vVFF1NFRSY3doTnhIQmI1TWJYblZVS01URFFqbHV5YU9PVGFfa3JSZ0JQMFAzY2c1RWNycDNfanVOM1ZlRHc4T3VDX2pVMWxzWDFaa292NTFkSVFQdWxEUXRCUVNmNEMwVDFxWEZtTHJMbUZuSERqZXVYXzRqNXgwYmVaeFVwZnJHVG1ZU1JuZGNyX2Nzc2Vqbk9tcWUzbTVRaQ?oc=5",
-          "date": "Thu, 24 Dec 2026 13:01:39 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "7:45 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
