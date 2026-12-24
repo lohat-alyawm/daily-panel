@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:03:09+02:00",
+  "generatedAt": "2026-12-25T00:34:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "00:03",
+      "updated": "00:35",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "00:03",
+      "updated": "00:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Thu, 24 Dec 2026 16:36:44 GMT"
+        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -160,22 +166,16 @@
           "date": "Thu, 24 Dec 2026 10:50:00 GMT"
         },
         {
-          "title": "التعليم العالي: مصر تتقدم إلى المركز 83 عالميًا في مؤشر الابتكار خلال 2026",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwb0JYd3BvRGlMTUhFZTBJRFlGX294ZEthNzY2dHhtVWJwa2RCQ1RZbktrck84VGlIekhPVWJ6SEpnaHFReVZDNkJzdFE?oc=5",
-          "date": "Thu, 24 Dec 2026 10:04:00 GMT"
-        },
-        {
-          "title": "التعليم العالي: مصر تحتل المركز 78 عالميا في محور البحث والتطوير والابتكار بمؤشر المعرفة",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlg1Sno0NGtNRVQ0NFp5MDdvOEZhSHl4RXZzYnU3MzJiZHI5a3VkU3JLdzE5bXNHMjFpOEpPMzFlczItRE5sVWxEQzhjYndUVGZLVzZIcnpCdHZEQl91eWFaX2pVNGNGY3BrNHh4Z1VSdnBMeUJkVWNXVVdhWDh4SmFGblpFREZaaTM2bFFuNF8zVnRJUldnUGxiUjRkN3ViVDFpdjNnQQ?oc=5",
-          "date": "Thu, 24 Dec 2026 10:00:33 GMT"
+          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRjRPSHJUNHh2QUEyZXNjRzNzZS1SSkFnX1lSTjJTcFEzdGJWMUV6NXdTWlVaRlZ3RUl2bXdsVUUtYmhmVjNmVzdFTGVuSmtGNHJuWUR3?oc=5",
+          "date": "Thu, 24 Dec 2026 10:11:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "00:03",
+      "updated": "00:35",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "11:45 م",
+      "updated": "12:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
