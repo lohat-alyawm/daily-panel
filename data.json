@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:07:06+02:00",
+  "generatedAt": "2026-12-24T06:49:31+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,7 +27,7 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "06:00",
+      "updated": "06:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-23",
-      "updated": "06:07",
+      "updated": "06:49",
       "source": "Google News",
       "items": [
         {
@@ -90,9 +90,16 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "06:07",
+      "updated": "06:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "خبير تربوي: 9 ممارسات قد تؤدي لفشل تجربة المشروعات البحثية لطلاب البكالوريا",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeWx1VUhvaWxBa2dpZ3hsRUJDR3l3NTYydGt3S3JoMkplbUc2VXFhbHRpYmhwcmRraVJ6NUhFTUlnUlZEblRyS0k1WWVZeTh4bjA5a0dMSmd1cHgwRFVfdzJsSWpFQ2lDSWQxclVFeHhKVllEdDFWeUJiS3FGMk8wbGY2Tm1IQTJOUF9ubVpLVnA4clAzcE5vdjJEa1NZTTdpMkM3Z2Niel9RNUg5SUNZdU5RNUpyQTJXRWtjbV9xdHIzbDk5eENJOFdCTklwLVlFU1NPTkpVY3BVSnlsT2tQWDdoMWNZbTNoQ1RnVVYtcnNjTTQ4RVZyLXJiekZqcmpjSmRabW9BajZ1c0V6Sk5uUXp4ak1OeUxsc3hGdVBBU2swSWZKUHE5NlI4R01GLTM0ZXhvNkgtZHJpdk1JWlBsSUstM25DWlhRVzJpRjEyQnhjRnlDOC00UERiNE15Ui0tZFVDdE1UTkpxa2RDaDZkQ3VaOUtzR3pKeEhRRFRYdXcyRFJBaHV0Z2xhMzVYZGxSSkFEWFZEY29UbW8ydlJKbHZSaWFBcXhZYXlWQUdTSVZBY0tKdXJqVGhaSWJ5MFhfOXFCcUk1X3ZiRExaa0h3WmQ1UTY2LU1yU1hkMWMzY19TeUotODN0YlRsR0p0OUx3VFZBd3AwV3pOcXVwN0pSeURxOTRnSndRME10dTFPRGJTbklXTXVobGdtU2tkeXFZN0EydlFtV0V5Vnh6bmpNWkVmTnhFZGtUT0hjdnBvTzFBV3A3MW5qZHd5TTF0TjdORmtxZTZkOWtjWXVselB0MmZFSzE2bl9PY2p0b0FCd0lLZDdRZFRpYnRfZV9Dc3NxN3E3U2x0eTdlQdIBjwVBVV95cUxQb2d6UFNMV29CdWJYTEdFQW1BYXFLLWlRY3VzQVRHZEhSSFRLVmdjOWVKMUFRMHFmZXdxSjRMcEhhdjJkSFFPbkx6d0hmT0xuNV9yQlFueWV6SzNMLU9PRHB4amM5Tk5aX1VKSVlFMzJJUnhTVFJhME1NYjR4RnY5T0lVaHZLZjZRSnh0NXlScFZscC1tWnE5aXIxZkxfbWRBTnpnZ1o1R3NIY0c2TlhTU2RqRjh0OHpVVGdNYjY0Vkt0UzJkUHZiTTM2eWt3QTA5TDZuVXVLVzR5NVdrRUEyblhyQ2pwVnk3cjVVV19RSVRqRm1QcWxDRy0yemFTYzRMSG52bmt6bFlVVTd1RDktaEpsckRuWEdEMFQwUEM2bkJPbTNMUlZMS3FVMEJCY0MzVl9mVWgtVFdaMTRQV1lSOXNlSU9BSDU3WVppcHdxMzh6Z3N2SmFvT0tvdkY0dFZTb2hHbGRvVFo1UDYtMUVWcWFMczYxeFJ6Y0N6eUY0VlZ3NlV0U2JjOGt6d1EwUkVzOVZ4YzJOWVB6X0Rzc2NxRjRvd3o4c2cxM3hiQmJrYk13RFYwZTZXb29BUnN1Znh2eDc1NTlTMEtrQ2ZpVnd0SHh2ZENIN3JiZnhhUGdYcUIxcHJJdTNISm1DSnVUWk9hbGZMU092NkREWF9fLXdaU0RmMW9ETzdhUk43QVowNFloOFV2TF90SVBSaWF2UWNHQkdxODZBNGpQRWhObFhZbGYyU1RSOE80cWhZR2xQcmZRUWRyVXJEM2ZhdWRVZFRweENSNWtud1ZVdzR1YXo1Y0dTUDBhdlVtU1MxenEwWERfZjFqRktua0xwYmtlbXdwejVtVlNRLUhpSDFmRUVr?oc=5",
+          "date": "Thu, 24 Dec 2026 04:00:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "4 مميزات لطلاب الثانوية العامة 2027 قبل تطبيق نظام البكالوريا المصرية",
           "src": "المصري اليوم",
@@ -124,25 +131,19 @@
           "src": "برلمانى",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHZoUTVTcnBxZWdxZU13bW9XYmYtUVRNQ3BqUmFLTUkxNGphV2xJcHV2M1lFS0NDbmpYS3M1QTdZZHBuX2QxaktHUDl3SmpiS25JZG13bElFZTAxcmFwYnk4MmZYRlhwTEl5bFVjZ0JfM0ZqS3pONkphUmNvMUg0bmxubUJrWnlDUktLbmdOOVZ3QTRqdXdRcF9QejM2SEJUUlJRdVZ3TUpiZkIwYWxjakFndFVaSTNyOXVWNnpaYU9LcWx5Yk5BU21pRGRFc25sbDBaRmRXTG80aTNoOVFZTXNPcGVFYjVNd3RsdnBTVV81MDVBZ1lfWVpNbXJZanhIRXJpOUZoQWNJdlFJek82NGk1MDNPdng4T1Y0dzl4ZC01RTZXblVadXBpQzVMTEJyZ3RFejZiXzgxempMNHV0YnRTcWN1WE5kNXRXMVZSOA?oc=5",
           "date": "Wed, 23 Dec 2026 16:00:00 GMT"
-        },
-        {
-          "title": "مصر: جدل «البكالوريا» ينتقل إلى التعليم الأزهري بعد «الثانوية العامة»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxONUJDV2phM0pFYndGT2tZWFpab2dfbFR0WU84cU44NFRqb3pIcDlTZDRIenRWVkd6cFZhVlg4ajVnVERRQm5wdHF0b201RUlUekpsNnhsbXgwbUhDT2RvUy1mWmpodkRxS3Z2LVJMMHFZbkhhY09RSFNHSmRaZDAxZ2tGQlBQd3pESGd6cXFvcTR6eE0yLUhRcFhscHdfVmVYd0hOMW1XOUdSM2V6YVZ2Z3VDRVVndWxYOFNtdVU1Rk0tVmRmUXdGV0FIUHVDNGRYWDEwdEpHQVcwWWFiNnBiQVdkdjM0S3htUG12bXFWSDdWeDJLZThPQlhuQ21iU1YzQVhHREo1bW05ZjNzMU9zdzhQRmdSSnk0TVBGWFNEeWJyTjVvNTBzVGk5UXRMR3dWQWl4a2htYW0xY1lLczFkUzlyR2JmTG9iMVhHZnF1R1pEbERkRTRnd3E0NFFQamZpUlNFLTdBQ1Z2S2F6cTJmeklHQWgxbWFSVTlVdVRhU3dIUVNFRFlvZy1nb2wwWlM3anMyTU9ncTdtN3NwUkVaRWo4Szd4T2tDY3JwNkxaUVBRM1VYWVdsR2ZJXy10azdGZFcyUGhfemdqSmowWHF6N3NSQ3dMeDVRcTVmM3hFdmVfMFU2S1dtSjg0RUxZQ3FqWHQ4cHNXQnF0YnU0Zm4yS2xteXR3RVpUc3ZrYTBRRDVOVXZHUlVvVlhaUVR0cGNrejk0SDl1ay1uVkVYY0xjdlFDZktOUnVSNko2Q2ZRZHc0WEdCWGhISlgwTU9fVzFQeUItVXhZVHVYVmR2Q1VGU3R0VUtGRHJfaGoyb19BRUZTRDhWanprMGZac2FsX0xKNDJiOWdodDBsMUp1TTBJVHJEMlkxMmg4RFNCUkVrNHZNTnp2ZGlwcWhERFY3b2xXc18xd2EwcTVMNDNTNlQ0QnR3?oc=5",
-          "date": "Wed, 23 Dec 2026 14:28:37 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "06:07",
+      "updated": "06:49",
       "source": "Google News",
       "items": [
         {
           "title": "بسبب الشبورة.. غلق كارتة الطريق الإقليمي بالمنوفية اتجاه الصحراوي",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TcEVVSl92VlZSNWhRVlZiSG5NQmZvRnc3YW1vT1hxLVJ1YjV6QTUyNmEzdHJfYklKRG9BTERIX0YwM0c5UGc?oc=5",
-          "date": "Thu, 24 Dec 2026 04:03:10 GMT"
+          "date": "Thu, 24 Dec 2026 04:04:21 GMT"
         },
         {
           "title": "زراعة المنوفية: توريد 14255 قنطارًا من القطن صنف جيزة 97 حتى اليوم",
@@ -178,7 +179,7 @@
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "5:45 ص",
+      "updated": "6:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
