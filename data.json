@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:07:13+02:00",
+  "generatedAt": "2026-12-24T12:49:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,29 +27,41 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "12:00",
+      "updated": "12:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "25° · غيوم متفرقة"
+          "value": "26° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "26° / 9°"
+          "value": "27° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "23° / 13° · غايم"
+          "value": "22° / 13° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "12:07",
+      "updated": "12:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "حصاد التموين 2026.. دمغ المصوغات تبدأ دمغ الذهب المصدر بالليزر وتجدد اعتماد معاملها حتى 2030",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxORGFEeDM3cENlYW1VYkNnOG84S2otQWtsdGJ4NUNDQlk4NGZvY3hXZ2Jab1JUcXlnSGdpV1pNbUppbW9JTThZb2ZaYjFmekRiX1ZaVjlsa0Z1NTVpdUpJRE5WUWFQNDhmYXdqdFI4d0hVMlR6RGVlMVZOVnRfR2ZUMy1KNlAtTWh6ZGJUSmdvdWk4OTIyV0V5bDF0NFp5UVBCZENMejFCX1lUcGdMR3hpZDlLQlVkOGllX3R5N1R3QXFCczZTSkRKVVIxYzZzN1VkcmQ4cG5LYlZhTTRXemU1X1plVVMwZXh6bXlFMWhrenVDVm5QOE83V1djT0NZZ041Q2ZoVGhRY3FieWNwcmowR2RCM2E4ZnFrWndsdlhtS1ZTUnVjVEFfamhidkxyb2RtVnJldTVHZFU4cmZnTjA4Tkh3anVIY0EweWtkZVdFd193OFJCMHpRMmJ2SU5JdXZqeDQ2Q2VGOUpHSDhURWU3dUN6Ym9PaXBWUUZpNjRGTGxqQzJ6b3NRY1EyVjQydUdiY25FRFJxbzRrMS14TU5mTWtrT2ZpWXpueS1GVExmMFIwS1ltR3JFQ0hYeEdZU2gwMVVxNWRVUXNuRWRMMEVyYnZ6djB0azF1RFFYR09zdUI5eG9v0gHfA0FVX3lxTE8zSWV5c2xGWE9va3lCQ21DWWNUV3RZZ2NOZVRjMi1XdVdlUHZWR3ViOFpFVHdJQXVuZko4VkFpM0dJYVNjMGJaUW4xOFE2SW9hUUpFZU4xOEFFZHBSQy1kUFpTS01IN3dpaF9hMlhSLXJGTnZjUE4taW9Zb3V1YWtDVENRazFpMS1KLTBjZXJ4czZSblJiSVo0QmFjSEYyX3l2NWpxdTFHc2hFbWVUZTB2dVNsSkw4LS1xcGxuY2xsbzZxZjdPdlZ4X1FRUjFJX2hiRWNYMlhGY0NJbkQ1MHNOU3BLN0dSRWRXUFBqVTFNbnpMazBRYmRlanFRZFoyak1uU3BYT0V2Mmg2eXBvcTB0U3dsOU5vV0tZZXNSSGZERjNkbmI5Qng4TmEtNWMzTE42d2ZiWEFPS2JGYkJMLXVTZlhySFVMOGtpTkdkcTR0QzhKdzI2djBMeWtqZXNOcW5KTzUwVzNsbU41SXowckhQMVVpMk1xLVlRaHpHRlRkazVwNzh5WnZaRUtScVNsbDczb0k4WlNiSk1hNGNSM3BtcTdpVWYzektlOHYzZ25XcFY5NkRjM2h1ODhnZ016cWtCZlA5c0o2czNaWHRfUEthdG9keVVqTGR6R2tQaTcw?oc=5",
+          "date": "Thu, 24 Dec 2026 10:38:00 GMT"
+        },
+        {
+          "title": "التجارة الداخلية بريف دمشق توضح ضوابط بيع وتداول اللحوم الحمراء",
+          "src": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jaUY2UTZhSFZhb0hQaFRuX2x1VjA3c3AtSFp4MGk1OWpSQ3VxRVJCN0RFRzVkcTl5YUIybS1VXzdVd3BHb2c?oc=5",
+          "date": "Thu, 24 Dec 2026 10:20:15 GMT"
+        },
         {
           "title": "حملة للتموين وحماية المستهلك تضبط ربع طن بويات منتهية الصلاحية وتلاحق مخالفي الأسعار بأرمنت في الأقصر",
           "src": "القاهرة 24",
@@ -73,37 +85,25 @@
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Tb2ZLT1VaUjZzSDI5MzFXUlJxa1lNbGI5TDRybmdyZThoQ3lRVTRScFl4N1gzak5ucFAtZTB1a2hteklJclNMOVRNUnBXSUtsanRUNQ?oc=5",
           "date": "Wed, 23 Dec 2026 12:22:00 GMT"
-        },
-        {
-          "title": "«العليا لحماية المستهلك»: 42.4 ألف جولة تفتيشية في الأسواق خلال 9 أشهر",
-          "src": "الإمارات اليوم",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSGdZVjVaRkZWUWdwTERobUJqNWlCcDhWNkUwbWg3UG5vQnM1OFhUZXgxS3VDSUxFdDZHcGllZ3lXLThOUDNWSnFCbXk3RnlNWnNxR3ZTMW5EQ29PYjVfSGlpMlQ2STVRa1dITjdwb3p6ckhJV2ZSenp5aw?oc=5",
-          "date": "Wed, 23 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "وزير التموين: بحث استمرار تثبيت أسعار السلع المشاركة في مبادرة خفض الأسعار حتى نهاية رمضان",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNLWFvT3p6Z29GMXlyMDdPaFdmbmt3NmNJV2xsak9zSkNDNXdPT216d0pOUWdSeXZ3Wld5dEhQUFZqdFZTNmtRbGNwM0czX09HTEdzOFBaNXdmdUhOX0RyRXk4bG5hN2NuaWlKRFhMRGY5djJFQ21MOXpubHh5Z0U1VDRzRzZLV2QxeVN1V2Z5Q09TeFczR1FvVjNpVjZhM1FsTnR6NjlEMURkaUNOZ3RucVNnalEzTThQckJJeTRqWGhobzY1VWxxbnktcVJheUZtVHppRDFnX1cxUG1TT1VKQzFldDhIeERBRjNNN1loTGoyS2ZOcjlxaWFrVnBkb05nMnp0Nm1RdFd0MUNEdjItYnM1emNpNmJfaWoyblQ0OXRuS2J6dFdRbk8wTWxjOEFGMDE0TjlWT2I1YWpwVTZtTHRzQzdDbWpFaGJ1TVkwc1lxQXdYd2RhM1Ztd1JxcGM4elI5Z2RnYXdSRG0xc0l2Y0NBb3Y4TDlPNE5LbC05dkFXTjV5c1dIM1NqX0kzYnVEeDVOQUtpdFBWYVZOaUNwbDRTUENsMHRfZnRjS2tuWno1aWtJNDVtWVRaYmROS3hMSnpnZndzSEN1UzdqQVh0eW1yc1JrOGlVWDd6a3RfY2lMek1IczJEVEQzbUIyd1RSR1RzblE4VlpkVFhNNHVsdXpR?oc=5",
-          "date": "Tue, 22 Dec 2026 18:05:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "12:07",
+      "updated": "12:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: مصر تتقدم إلى المركز 83 عالميًا في مؤشر الابتكار خلال 2026",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwb0JYd3BvRGlMTUhFZTBJRFlGX294ZEthNzY2dHhtVWJwa2RCQ1RZbktrck84VGlIekhPVWJ6SEpnaHFReVZDNkJzdFE?oc=5",
+          "date": "Thu, 24 Dec 2026 10:04:00 GMT"
+        },
         {
           "title": "التعليم العالي: مصر تحتل المركز 78 عالميا في محور البحث والتطوير والابتكار بمؤشر المعرفة",
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlg1Sno0NGtNRVQ0NFp5MDdvOEZhSHl4RXZzYnU3MzJiZHI5a3VkU3JLdzE5bXNHMjFpOEpPMzFlczItRE5sVWxEQzhjYndUVGZLVzZIcnpCdHZEQl91eWFaX2pVNGNGY3BrNHh4Z1VSdnBMeUJkVWNXVVdhWDh4SmFGblpFREZaaTM2bFFuNF8zVnRJUldnUGxiUjRkN3ViVDFpdjNnQQ?oc=5",
           "date": "Thu, 24 Dec 2026 10:00:33 GMT"
-        },
-        {
-          "title": "التعليم العالي: مصر تعزز مكانتها على خريطة الابتكار العالمية.. إنجازات متميزة للابتكار والبحث العلمي بالجامعات والمرا…",
-          "src": "جريدة الطريق",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10ZzdZRFBxQmhKMWZwcEtGTERzMTMxbVE2a3kyTjhDeDUxU2VQTlA4QzF2VFMtOHEwdC01LUJ5ZWVRaXoy?oc=5",
-          "date": "Thu, 24 Dec 2026 09:43:06 GMT"
         },
         {
           "title": "حصاد التعليم العالي 2026.. مصر تتصدر الألعاب الإفريقية وتتوج ببطولة العالم للسباحة بالزعانف",
@@ -135,9 +135,21 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "12:07",
+      "updated": "12:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليفات أكاديمية جديدة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WYTFMTGNEN2RDM0JIMTM0dXJsaHB0bkpjcWhXQ2lwVTdVWFZhZ0w2LTg5cks0bGY3TlFLWlRUclRRR2tDZ3dxQnFpYjFCY2hiLTFtSlNR?oc=5",
+          "date": "Thu, 24 Dec 2026 10:05:00 GMT"
+        },
+        {
+          "title": "أسعار الخضروات والفاكهة اليوم الخميس 24-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQazJNRFE5cUlqSGRQdExZZk1RM0w3TGlKbFl1UVVrZ2YxejlmRmRYLWhNSTdXTVo0cVZUWXc5VkZEM2M1THc4NERWZnZhMGVsTkdYLVQyQ2VvdW8wbmZNUFlqRXRRcEsyTjVCWVlKMjNVWXJncWdJNFJKMF84QmUwQms5dFZJelpoZEQxSDNDSk9lUjYzMHZMSnFNQkJGeDRBOTBualVkbGx6eE12U19LYnY4b05wa1AtVkY2cE4wM0Z3aTNMXzlZUGpYeWl3VU1YOGpPWFA2SFZrS00wMTVzWG1EN0hUdTdJY1hiRWR6empqVDRVb3R6RkI0a3Y5dDdnVmdjcWx0WFdVWVAtUWIxN3NiWmZUbjJuR1JORmYwcU14cUJiQ1Z5eVJZQnp1aVhjajZ6T2V1ekNrVHFuMDdtYVJyQXU4bjludDNqUkZYR1lMcThGQ3JnVGtlV2poUk5EU2JKNS1lVFJxb0loUGxkUmN4bFBnT1ZsSzZGUzBlVWZkaTBYNVF4Z21lUTMxdEo1QVV3Z2I5UWU1bmUteWQtR0lHT050MDNLMWVad2czNlJjYURzWDdlS1BPWE9ud0RUMkHSAbwDQVVfeXFMTzNsOGRvUGQ2QTN0aUlHWFpOUDQ5YWlMb1lBR0VDa211Y0ZBMzhJVzI4THY5N0JjZHVJVjdENjhYRWJLTU84aXVWUmNFNk9tbEFkanc5YkVkMDllb0kzX1pGX3V0ODE0VnVLb2VaNWFDaEpTUjVrQ29DX2EwNjFNY3ViYzFoUXpTZUQ2VWdpLUowR0Z5MThaWS1xLUdFMDk5RlRfX2Z2YjlXbi1sY2xvN3VZM00tUUp4RG1kZGFyWWl6WkhRYUZIZERwV2pQS3RhZUtCWHQyQ2RIS0tQVG55di11STlyYWpTeUZkZHVCTTNtblBWU3ZyaFVXZ0dMWFBCRUw1VGdycVBoTHgwRHhLdjBDeWpsQnIzWEJWZlpHbEhHcE1iYnZnMjMyQldaMFlWMFJKXzFxeGFkVUVfQV9vNndLT0VpZmZTLV9OQzZVRFJZb3c1UXpBU3Z4dzczVk5aVXdGLTZGdVdMRThnTUlMMHFlWUk4d0VQM083dTRBYlVHb2lna0tQS2VLTnlYWGtrTDRrR0tfaXBXeEZ1eW9YTThveE1GTDRqMzgza3I4TU01WWV2dHFuNGF1MXRp?oc=5",
+          "date": "Thu, 24 Dec 2026 10:00:00 GMT"
+        },
         {
           "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف وكيل كلية التربية ورئيس قسم جراحة المخ بالطب",
           "src": "صدى البلد",
@@ -151,12 +163,6 @@
           "date": "Thu, 24 Dec 2026 09:45:00 GMT"
         },
         {
-          "title": "رئيس جامعة المنوفية يصدر قرارين بتكليف قيادات أكاديمية بكلية التربية للطفولة المبكرة وكلية الطب",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3TS1oM2VQRVE0YnlTRU8tN0IzUGJOSzV6TmlNaWtFMk5xb2RKd0w2akJYNEpHYVdoVkxNSVRPQllBaDdZS3BrTGdZRGk?oc=5",
-          "date": "Thu, 24 Dec 2026 09:40:00 GMT"
-        },
-        {
           "title": "مياه المنوفية: متابعة محطة معالجة كفر الخضرة للوقوف على كفاءة التشغيل وانتظام العمل",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9scDVRVXd0YThrWjBrWWV5eGFtd01UU0FudmFmSnFtR3NENUl1czhKNGtXY1U4bEJWUW5wNTBvblc4QmhEY3I0?oc=5",
@@ -167,18 +173,12 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZ1lqRFpOR2gzZjZqQmJDUFd4UmdFNll5M2gzZHBxdnF3WDF3OTBmdmg5R0RMZFNHUDhnYm81UWZhOVlxVFU0aWp1akJma1U2aGc?oc=5",
           "date": "Thu, 24 Dec 2026 08:44:59 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الخميس 24-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOdEl5TlRDb1prQjlkclVKU3VseTlNTU1RNTVqai1sclFkTlA4d3dGUEJXaHRjenBkVUY0el81cGtVR0J0bm5NNThnbmxOUXRVamx2QzZjTHNDQXJld1BIb0FZT0JSdFZWTFE4dWppZmFuR3ZrYk9PZUZzWkJrMEFPSkQwSWRwbWVXMnRvNFpWQ3drVjlpTXRyWWlOM25BTHpMeTFNdTlUWGVWLXdabUplYlNLZ0ptVm9HSkFqcTlZeG9TdW9PcmJFd1pZUmUxVEFaSlBRbTRBLTlpcERYN3l1Q3I1Z2FQcGlHRldrOGhieUhHb3drQllsYkVzTTFZZDBFTkMyQWprNmJpbkZvdGhxRGJDdi1ZR0VwSGR4UEdSRFNsMG9BdzU2Z1pYVzIybkk2bk1kT1liYjZIYjliaFZKc0NDTGkzdnhKV3ZDdFpUQUhvM2ZmSVNyck9lSFRObzRsQm9WUTJGTVlOTll4clU0VnVWRzhEQWVQbDd6dVpnX0J3MGtnZG9JbHVaai04LU1tMEtDX0JxWklZbDZCUGdhYnE2bFhSZi14ZXfSAaQDQVVfeXFMTXBzR2M2cGNHZWxmcVA0N3drODJSQUhFa3dHTkZkSzVyT1hvNldERGNRdjFQTXVxR0Q4aHNPOUhuUkhBRXFWNF9JR0NhM1Vwc0V3dDBsY0UwUkRfWC1DR245OVlNUVFMZVk2b3dNcWFWemVTSUVoLTFSMEZBbzdtWWdXRy1YWWtudnRKOEdSUXlCeElUaHJfcGFEQk1uTDd4SkVyRlU1b0xReTVSLTlnLUNCUDU4dThxMVZsSEVtMHoyczJqekhyOVgyUG4wWnZuZ1hoR29DSnFFWjhZTFphQm9TVjR4U05nUkVuaGFXRkNqWEgyaGcwM2lsaEpQMnFQSnUzcDh2RHlrQWEyMWx0dTJaN05QZWlhSDZ5YXR2OVFUdVpqLVIyTTFtZkpSOWZWendYV0pFNnV1dkFuWG9rc2VqUzhIMHhJYzRCWDczRE55UEJYWEVNbnhRU1pTemw1dlZFb0RVczRIZHN4QXJSUmVHak93MXhVX282Wl9UTWRfX21WR2duUHVZSHlQYml1TlhIbGI1VDRiazdSSi0xWDFSc3ZV?oc=5",
-          "date": "Thu, 24 Dec 2026 07:51:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "11:45 ص",
+      "updated": "12:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -188,13 +188,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5650.0,
-          "bid": 5620.0
-        },
-        {
-          "k": "عيار ١٨",
-          "ask": 4851.0,
-          "bid": 4825.0
+          "ask": 5645.0,
+          "bid": 5625.0
         }
       ]
     },
