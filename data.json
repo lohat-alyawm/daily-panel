@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:02:10+02:00",
+  "generatedAt": "2026-12-24T10:03:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-24",
@@ -27,13 +27,13 @@
     },
     "weather": {
       "asOf": "2026-12-24",
-      "updated": "09:00",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غايم"
+          "value": "18° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -47,7 +47,7 @@
     },
     "cpa": {
       "asOf": "2026-12-24",
-      "updated": "09:02",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
         {
@@ -90,7 +90,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "09:02",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
         {
@@ -136,7 +136,7 @@
     },
     "mn": {
       "asOf": "2026-12-24",
-      "updated": "09:02",
+      "updated": "10:03",
       "source": "Google News",
       "items": [
         {
@@ -152,34 +152,34 @@
           "date": "Thu, 24 Dec 2026 04:55:45 GMT"
         },
         {
-          "title": "بسبب الشبورة.. غلق كارتة الطريق الإقليمي بالمنوفية اتجاه الصحراوي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TcEVVSl92VlZSNWhRVlZiSG5NQmZvRnc3YW1vT1hxLVJ1YjV6QTUyNmEzdHJfYklKRG9BTERIX0YwM0c5UGc?oc=5",
-          "date": "Thu, 24 Dec 2026 04:04:21 GMT"
-        },
-        {
           "title": "زراعة المنوفية: توريد 14255 قنطارًا من القطن صنف جيزة 97 حتى اليوم",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pSTlJczFSQ2R3ZUJwamlwVGh5WmM2RndoWGR0R04zSVN0V25ZejR1S0xZVEtrbFVaeDJ6eld2MzBiQVZDR2c?oc=5",
           "date": "Thu, 24 Dec 2026 03:23:45 GMT"
         },
         {
-          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxOc3NfdUU1ZWRYby1yZ1RoYXlGejBFa3E0Q0MwTUxVcXh1VlhFeUZLQUNzcjl4SDZodVVRcEVNMVFGNGlEaGRsZy1SMlIwNXBwWEVUYXp1UDVqNWNyckdsTFpMSUtDNUpKeHpkOGdxTU5uM2VZYTdHQmJUM2pvZmU0YU5fNWQ1UzhSYmtWNEJBQXlBWmVXTno2WHJzcWUyMTFxdzJsUmJaOWV4WlFvWjRIVWczTUQ0M2RVVkFCVEl0MDZ3NzM0NjhSQTUtTDRJQnFrMzRKOURKMW5EdXJOUE9QMkVySUJtX0ZHVG5VejVjLWJvTEtHX3FLZV9iczZiQzA4dkxYZ0NybEdyS0VXTTI2NlAzSGJyS0IyLVdmSzRpSkY1MnZEeDJ1YTIySFVYcTNHUEQ4aFBxME9qakI1WWU4R0lFUkFvSkRwc1BBMkVWazRVUXVSNnh5SW5VUDdBc3oyXzlPeWlSWm1pc1dsQ0F5dW11MFdlTXE1RTRfZEVOdl83cDJHWGVNdG1aajFSMzdweGpJb3lSbi16TFMwbzh3NnhZNWI4em9DeVR5dktRMEJacnhmNmprZ2VmY0ktaDk0a2p3RlZIQ044aGp1bXVfT1ZDLVdhM21Rc05BZVB0a3ZTcXZjTEhKSEpma0h0MnBESjBjdnNLUjRxTjJ0c2s2dHYwcDE4U2lRWHJLQlR6QTR2VFhTM0NkYVppR0xhOFBMVEFsWnZYMUN2TkhHTU5abTdOQ3JuYnYyemtCb0FtV2oxOEVzVUcwZ25UZVdoMC1ncWhzNkJ5a3oxS21lanRSU1BOOGEyMTdIYWN2ZDIzN2NGVFdLZ2wxd3REVlIxYXZxalhYUGhuaVQ3RFprWFdRZzQ4WXFfcjVyVzBrd2xoZjNKUjZMQnhCRDBB?oc=5",
-          "date": "Thu, 24 Dec 2026 02:26:04 GMT"
-        },
-        {
           "title": "الحزن يخيم على القليوبية والمنوفية.. تشييع جثمان النقيب هشام جمال إلى مثواه الأخير",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNenYxaDFCOEIxSFdES09qc0VVRFhOR3g3OWQtRTVzS3lodFFlZUVVLVdQT1MzcVc5Z3pabXFBVmxvQTVsUVhLZWo3MjF4WXRfUjBhalZDaXl5cEd2VEFvOWxNZ3ZUUjF2NGYxenlPUEpWMFVmUzJVU1NSSE1INDFPMjZVUG16QjBMZE1iWEhxTmd6M19scnJqNVBUWmFYemRQZDZwMjlVMkw5dkpKeHo0ajNPN1Bwd2stQU52dEYzX2t4cjNVMjJwOHNsaUFPZnhQaXJIS2ZteEpFT1M5MHZrNGwtem1KaHAtYjJUeE52aHJaaEVqSzVzRUtESENSU1A4eWFwSTVPd21PUXB2aW5wbXV3YXR0aDFNaVRtTEFTblkxZ0k3Vkx6clE2N0ZmcElvOEZTcFZkd3E2TTBfNGpjV3RWUjNlNUVBTkpJeUplSU1tLW9Damx5QjZReFBPY3R1Y2hrRjNyZzRXenZ1ZF9XRlNLcmRxdnltd1pTcjZn?oc=5",
           "date": "Thu, 24 Dec 2026 00:59:02 GMT"
+        },
+        {
+          "title": "عاجل| غلق الطريق الإقليمي بالمنوفية بسبب الشبورة وانعدام الرؤية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DNnVIXzlxZ21SVXRra0hKYlVVb1VCSloyUjltaElEbnVQZjNuUElycmo1cW5VWDdsbmdKU3VCR1Y5NVg5SlJRNTZRUk9ZWjl2Z3VKQjJpMTlhX1cx?oc=5",
+          "date": "Wed, 23 Dec 2026 23:21:33 GMT"
+        },
+        {
+          "title": "علاج مجاني للمواطنين بعيادات جامعة المنوفية الأهلية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية للجامعات ا…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPejJCTXN0cDJBRGxTVDh5ZVc0ZklzallaSnlyNnRxbFItYWhNV2dGVU1udDJLaFN0MXQwdXVhd241bUU2YTF2RjYwZC01RFdUYlRnclJlRHluRkdmcnZtWWhhMktSNnFLNlRVcU9QNXAwWUQzcENMdWVxeWFoSnBwZXJxUG13clNiWjIzZlVGcTVHZ3ZQWU45LU5DbWVzb3pieXlGcmJMbWlheDhkcURuN0dOME9Cbkl6ei1jZmphU0hUQU9RVWpvTENlaFRiamcwTEhhUGhMNGlUaEdsbGNlbmh3SmRWbG9UclpMdmo0a0xkMU5wQ0h1aDJVS2d5Z2h3TG9DOWdjUlFmcGRwY0dCaVpud0VyeGlESjZ6cG1GcUdlTXpSSl9SampuN3ZJczhFcUR4NHI2YkExUWxuM3Bld1ptSUFnc2JBeEdLNTgzNXZDZHllUVF6MzlhdW5EUFpFZUJBcFhoSlZQYmU5d3FrN0lUYWh2LVVhQ1ZTMjNoSnBNT2FWbVRUQlBucnJ6d29JNVF6OEMwYXEycFpsTEVtUC1fMl9ZaUIzM3N5cFV0UVBGdF9lWWVBT1BHX3NBa3ZkZDVsaENmRlhBdGRxTUhfSWVRUF9idjlORjc3TzJlLTlibDZPbkFBWUtwQkdWMzJveUFBQnY0eUl5Wk5Xb2JfMmplTGxhNGt1MDJENWRPUHdtbkVBNHRMbjA0WjdfZWpxTXpmUWoxSUdPSVloY1Y3UWpoU0w1STFHWFdHd2F5TlVpSE9pSnRnbVpsSWllUzlwM1VVa3loM19FRDZQeXRPLUdlZ0pTcVRDZGVmTVp3SFFnMDlhTFdNRGo0eC00S2FMQlNrM1pFZmFmZ2tGWmY5MUh3RWphV0Y5RkJZRmd3bTlGd2g1N1gtWmRvYw?oc=5",
+          "date": "Wed, 23 Dec 2026 20:10:17 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-24",
-      "updated": "8:45 ص",
+      "updated": "9:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
