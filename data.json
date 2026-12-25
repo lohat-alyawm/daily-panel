@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:05:08+02:00",
+  "generatedAt": "2026-12-25T13:36:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "13:05",
+      "updated": "13:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
+          "date": "Fri, 25 Dec 2026 11:18:36 GMT"
+        },
         {
           "title": "غرامة تصل مليونى جنيه.. عقوبة مخالفة 6 مواد بقانون حماية المستهلك",
           "src": "اليوم السابع",
@@ -111,12 +117,6 @@
           "date": "Thu, 24 Dec 2026 20:44:53 GMT"
         },
         {
-          "title": "إطلاق برنامج «صديق المستهلك» لتشجيع الممارسات التجارية المنضبطة بالشرقية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUUZBTjF3X3FvNVpiZEVzNGlvaGpndzlHdi1EQUllaHptRVZZMGZiaFJWX21JT3lBWVdET0FZNUJ5SzZIcXpoVkVIQUlyUEQycktXcG85aHR0c2pITGFDd2xfc3lSRUU0bjZjNkNNN2ZnU012czFmb1dFZVdLbmtpQUhuaWV5LW1sWTliSlhJREVQcG8ycFd5OVVzTG5GZGhNSDE4aC1Fb2ZNOGdYOHNqZG1VcWJiRHlkMHMza3NiWXh4OHM0S0N6M05IZmpEcGlUanRtUTF0NkJWNE1HTEpmUlMwNzFnR3lJdTZNeW82YUxBaEdKOWdHeUxwaU9QM2laR0RmS09MVDN0ODVrNjBCNGVaWjRDQkhKMjJ0TDNSM3lVZkZZSUh4UWhvWXppcHBVX3NNM213SFN0VGRURG1ianJMa3BGa1pGdDRJRkRvczNvTWthWXBNM2ctc05UYmw1d1p3eGY4REtiTHFRZlNtZkJha3c5a2ZYMjhmY1NB?oc=5",
-          "date": "Thu, 24 Dec 2026 15:05:37 GMT"
-        },
-        {
           "title": "حماية المستهلك يطلق برنامج «صديق المستهلك» لمنح شهادة تميز وعلامة ثقة للشركات",
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQQ2xCbUlWaGFxRFdObkg5UVF1MnhwWHVuRzdyUzNuMFBBQlgzRGtkR1pHMFBxXzVHOENlUjJqeGtlbEo3Y21vZWQxeG15T0RSYl9JUnpfc1hCY29iR05ycDgwaEpEOGpSQUtKSlJsUWt2ZnhRb1ltMkZQR0xFNzIweWdGdW5ROGlnSFA3M1dDOGloc1JHaVpRc2FUXzUwNFYxNHRkeDBkc1pMcXZWRHExN0o1azYxdDlQYXNIaXRKNTdhTXJDZjN1YkdzU091S3g5SkZZMFAyUU55ZXk0UUxqcFduUjl4UVF1eGlzYXFHMnlueUxGblVLNnpMWTNJdWliVDIzY3J1S2ltcjQtcjJ6bm43eXhlb1J3VW5FM2YwNXJHRXBLYTV1QkxMT2xpdDJFRGRTY3JuUkctckxwS1AtLVdWOWd0SWt2UmxtbFZvNXVVeFpGMlh5ejdGMUxqckF3bHZjWUo2RndsNnFWOTlnTVJXcXF5QmRzenc2dG1DWU1ET01CQmNTMQ?oc=5",
@@ -132,9 +132,27 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "13:05",
+      "updated": "13:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي تستعرض نموذج الجامعات الرائدة TIER1 في مصر",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQZXUxaFlhSWN3Tk55eWR0WFI1enBTTkdNNXNUeW5ULVFnWXRpSW1JaFhFbUhxc2Eyd2pZdHdNajZ1RU5Hbng2YUVJc3ROdGVYU2h1N210OG9GaGpCcG9yb3ZnT3VjQ3lfaG9JcDJIWlFvdXdzbUNNOUJxQzFHdFV4WDZnaGlxUFhtdTFuWEkzUnF5VVRqU1ZQNGM1LV9GUVBvNXkyRm1qSThVVEM3cnpsRXM3X1RnMjhiaDJlM0dDeUtMYjM1UDNJbHh1ejBtcS1JanJEbzBIT2RfNDM3TjdpcE1wTGM4VDNMaVVLbUVHLUxvRVFkQWo0enhEeWF5U0pCeWlsZ3RqVzg2bUtDaDFISGJVbUFYdW52bEpQNUNHWVJydFNKMVpZeWtnLVljVnNTQ2czZlZneU9IS0xRakt5VGZ1NDJKckFDZTczdnMtZUh4LU5jMTczT2tqb2FNRlk0ZTRJUlhTZmNCYlpHNVZoamVROHEtd2RvdEVCUVZyUGcyMjBiS25sWURVU18?oc=5",
+          "date": "Fri, 25 Dec 2026 11:18:56 GMT"
+        },
+        {
+          "title": "التعليم العالي تستهدف تعزيز دور مصر في قيادة التحالفات البحثية الدولية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQSHRUZXN0Q2MyVnJGeEVyOVVzTlZRRU9sajZfUmNEaERFd1phM0xrbF93WmlSeXdBS1pfYmtpc1g5UG9salVFQWFEbUVzaGRQalhqVktaeVB5ejdJSHpqcldZdTlfSmhkaG1nNGx4bzluWTMzRWpHSW5DMHpIaDVDY3V5Ynh1eWxHZE52T2c5dmZZcV9VdHZLOTBtcFVHd1VIbXl1dEs4X0ZnLVh2aG1nZm9QbnhsN1lwUXpyaDZxT19VSWJMdkR2Qnc5ZTVZR0FyazNhdDVwVmM4dDdsc1ZLLTBlMHRiM25icnNUYUptQkx0Q2txTzNscUJ5VFRpRUpfVGhPd0g4ZFV0WTE0NUNQMVdMTmF4SmtIVW1ycjZzbXlIeHpubkxSQkxRNTM5SHVBblJMdExuUnV5NHhiT3ZNaklLRU5IV0xSRTJPRGtB?oc=5",
+          "date": "Fri, 25 Dec 2026 11:13:37 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي: نستهدف تعزيز مكانة مصر على الخريطة العالمية في البحث العلمي والابتكار",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XaE9neEI2dFdMTkJ3NF9aV3BpZmRlMjF3cW9BVkR1ZzdKXzFPN0RmQ2JGZ1VManVpMTdYclZ4YWtTRjRtOHdZ?oc=5",
+          "date": "Fri, 25 Dec 2026 11:01:00 GMT"
+        },
         {
           "title": "الجامعات المصرية تستهدف التوسع بفروع خارج البلاد لتعزيز حضورها الدولي",
           "src": "جريدة المال",
@@ -152,32 +170,20 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQOF9ueFlBYmlYQ3lCS1pHN1FWaDRLeUVkNFNWN2tmcTRkdUNvSjIwVW9FYnVWYVE4b1ZReHUxSlRJQ3pHUDRfeDJDemFndWtXWHVWRGJ0bmJqZ0h4NXZHU0JLLTJMTnQ2RjJlVFVodFY0ZW02ZGgyT0pLU2hyM2ZuZU83d3YxdGQtZUhDbTVMOU9oUzhmZExlcGgzdVdZRU1JOUh5VmF5N2ZhZ0VNVmZTRmx1UWE0Qll3cTZ5UGRPV1BKQnFRbEYwTHU1bjVCUHh0QWN4RmlVMElCalR4dlZkOEhWeFRIb0hrUUlVX2Rzck1UbUp6bUpqanlTb0x2aTVEUDNJUG1XX1NpdUFTclZMYUFXOHRndW84ZklMZTd0aEZvSXVGVDVrRzlIU1lSNzB6MGlRTHlwQm40RkxSMURfUGRpcWVQVDJnTVVETUNXV29hLUNocjVjSVhTeEc3Mk5yMjJlWFVteWZJYlUxeVdUSEhxMFZwSE9pZkprRlJzenRBLWYxZ29FYzAxTWpYLTFSOURBQ2FScTRweS1PYVV5bW51MnBZTVh1cnBXWVYydGQ0VDBlWndoemdRbktNS09hZEVOOExyRHlfTzlwMHhfZUEwMzNwSjlBVDRPMmJib3JtVnlCb2hvQlkycFlKM29waXl3allJQdIB8gNBVV95cUxOVjVsWXhNV2czcVR2RDktdFctR21vUVc5bHRyTVY0Nnk2VzA2YUFCdGtWa2dQU2lXYjR3RFdPWlhiRlNsTWRyMXQxWWRJdzRDbEpYRjZnTlVVdUxJeV9tdXphdmE3WkhnNTNKb2xRaU9OSVM1bTRXOVFoYy1QLWRJamF6VzRZVENRd0NMN3IwTUpXUW5vMERCTjVsRnlZM1hqVTdkY2ZmSnZTeENkZmROSjRiNzNDZWhQamo0YlN6NHVsRnd0Mm14X2hHV0tTT1RiS3hqODl4YmZZSmh0bi1NUmFPckhicEpGYU8tLXhJVmh0cnR6SHg5UTVOSjVpUWxjcjVoYlVuUFlKOW42alZNNXNueUtLY2VYWUlMUTBjb2I0MmpyeHFNVEJ1SmZjZHJGZkxVY3diTlQxR2REU1EtT0dhS0RHSEVhSXUwaXVmX28yRXJvOXdvLUZxTXpWWkZyTWI2dVNwR3BQMW90dDhkSXhXTlFqOGFpVmxzVkNiYmtST2lNdVNHYXlZaHQ3NFdIemdiWS1fUW9HcVdRMzduT2dUTGpsV0dDZ1VkOXM1eTh6VlpWbGZrWDVqc1Z0bjdQOW1zS1pISjg5MGVuTXBtUmptM0lVZmlTNG8xREMwd0h3MU4yM0d2cWRaUVdESWkyRnc?oc=5",
           "date": "Fri, 25 Dec 2026 01:37:26 GMT"
-        },
-        {
-          "title": "«التعليم العالي» تستهدف جذب 500 مليون جنيه لتمويل الابتكار في مصر خلال 3 سنوات",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOM1lJUjhYRkwtSjdJZU9aeUNMU0VUZHpTUGNLVU5pRUExdzR6dmZjbjQxX01tUEZiZmhuWmpDY1VhYWNLdXd4RWJIeW1xdW43dWx3WDRyWDRRWWd6cE5DYmxSYmxTWGVaSHVobmpTZUprakNvM3lobUExZHZ0bDNGOWJfTFJsVm1JOFdVaWpvYjlCdldfRnJacjg5b0NtMGY0MVdKczFSWXdBR0NFMElnQTBtMFBMc2wzd2x2NW96SldVdXo4eVNLT0dCZThjbEpXMnVSQUs1ZjNCa0FRV0N1NnhSUDd3anZaYnZ3dDFWS1FBeFd3b1hMUzJsNHozNnRiY2E5Yk5ZcnB4LTdwd1hWVTRuTmZoOUdFMUV3TlNXMXU2aGo2TkhyaU85RkNTWkRVeHlMaHIwRkhvS3RmaDcycGlTSGhHYkJFenpMaVljb3FvXzVWOE0zd213?oc=5",
-          "date": "Thu, 24 Dec 2026 17:28:55 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Thu, 24 Dec 2026 16:36:44 GMT"
-        },
-        {
-          "title": "اللجنة المصرية تدعم التعليم فى غزة بخيام جديدة تتسع لمئات الطلاب",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPTVVZTHBpeExod3BveUt6c1ZuOWJrWmxocUw0X0hZVmhVeHItdk4xM05GcHRWeDRCZ2h4RDFoRTVwdXE1TzduVU50OXJDektUeERJdnNESFQ1SWtYX3cwU2I2SjBlVURkMFFzOVJ6Y0hwNmxxMFRkY05oUG44Z2FfQkpuc1htVHg5bXNRWWYybWR0dEIwOWM3WDR4S0ZYRUt3MW5sOWdtYVJLVzZGWlZxN0tPUF9HU0prclJCbzFDa1lhOGV0ZXFudmNycFFzeFltSS1taUs3VlZrX0lxeFIyOWFnbEpOYkNvYUY0NUIySGxmb2VGZjFQdTRvc1NQRjUxVWZaa3JCU004OUdiZHI0c3FMVkZ3WjluVVcwXzJERi1JeWlCbzNFdUdmUlU3WUhybW82c3REVERqLVo3VDQ5d0F5Mm12amhnX0dnQ2xGV0hDZk9pM3NsRXg4UFBzMW5XTUIzb2xIb0ZSZVNGMktKMEJDZWtaQUtaajk1SUZKSVAyMGF3cVdGRW13ek9Ndk5TeXg4dXV1cWpuRFhFYXlMQUdzZXJMT083Qmo4TWFwaG92OXUyUDR5UDBPRHU4bGVnVDM0czcxVkRBQ3BoRk1tZmZZQlpkVElnZ28tUTFxYi04blFVVWVJ0gHiA0FVX3lxTFA4TndvYnZHZ1pGYmJkZ3YwWXpoTkhDSDV6MVJ2Q0J2TmZVTFBfVEJheG1hSHYxeEFZNzFRYWFHNEpyVXRGVWRMWFdMOE9zVmd3XzU1X1FIdTZmellpWm9JU2lTdGxVTHl6QnJmOF8xT0czanZlZFpxVHh4cW00dGYyRkxPZ0pRYm56ZTZ2UjhWMzlBZTl2cl9YMV90dHRBekpLOFZkS2JsSWZQSGhrQ3otSUJZMEtvMVpBeXhpaTQ3NWhvcDZkdXlxMVI1bXBncDZzb09oY2N4UlpNT1BGcVV6Vkpza1UtNUZqTV8xV0tRSy1Da0FLaHdzWTFjc0N3WXAyZVF6UG80WW56VHRUVExkZ3JMSmlUU1RFVXU3LWJLdVZLTUU1aU1UT0RuMHU5dmlMck9sZzVZRENtOWI4Rl84dXM1X0doREhVN1pOQkZZWHp1QzNpa1l1WElGemJMREpEd0J4ZmQzRE1rdDZwVkRtZWNuSWtxemYwb0xDYVVoSGZpWG9yVjVFLWxUaGRyS3NEbVRJclYtdWdCVEpROFVGeF94SW01NUJORzlZbk81VEVqVkZMaFJ0Sk1BSlRjeXo1SmxWZGF4bmN6aW1FWGdEcWptQ0FuRm5nc1haQ1ZVamlR?oc=5",
-          "date": "Thu, 24 Dec 2026 13:02:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "13:05",
+      "updated": "13:37",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين المنوفية يحرر 189 محضر مخالفات مخابز وأسواق",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVURHd0tqQ2Q3TGxBci1pMjBoQ3IxWVpKS2NNU3BjVTNVRGl3blNYVlZBWXBULW9aQXRSZm5YTTZtRGZXMjdfazJ5MmozTmRSOUNZc2JrUE8wNTByUDNDbHJXQThwVHhqWG5CV3o5NDZPWkJ2X1lfcWhubkVHNjI1NGpuMTJmS1lqTlM1R0phNVR4a2VJS3dVSEpQMFgzbVBleDFHQ0w0RktpTE1MZFotYW45N1l3TjBCR1Jsa0lSNXhGMmtHdFl6OWdwSnA5TENpdkVJSlJRTVVhVDkxbmFaT21XYlV2cXpHYWltZHpUV2l6Z1ZwV2J2Y3pia2JFOWxSU01uay15N1ZhYmR6dFVXajVCYkZVZkVBQnZha0RBTmY0MWg5b0hqOEUyTWhRSTJiRnhQaXV3eVJhYnRxN2N1Y1JFRkNrdlFXenNINUE5alpUZXZDWXd0MW96MDhMMmNjdHFKMFRyODJIMTlERkw2VkZSekJDUnJ6bWl3LThIOEJOQURQOGU3SWFFQVo5aTFpcG1YaGpNSW5nQ3JBRzNXStIBmwNBVV95cUxNWUFEZWVjOEZ3MHQ5MDJRTlNGQ2t0SWRBcmlxYXNwcTltMUxBZkRiTVR2YUNrTm1NWkxBR3l1ZlA5cUpkNW15eGRtQU80Z2hwdTUwbFJueVdQa2R1MTAta01mX0VzNDVXNXlQWDVsNW1yRXo0eUExZUtXbHMxUVpyRHJKa1Y3SnZDVl9TR1JxaHZTa3ludk16QTlyMmRLMUgwRzRnRGhjdmdvRUNyakx5VURESGxJS19qM1htbGVkLUxxdUJMQkYwcC1rcmtNS0l6b09HUzBISGVBenJHREhEYVJRa1N0TXUxZUxwWDhFSi14T012OHNIZm9OVDkyVW02Q2tnSFhKYkhUYVpiekE3LWJqM2ptUnpwa2doZWhPazl2SzFFQ2w2dXU0anhMZTVnSlU5WnkwQjJSbVh0cHBIZTdRVmpicllNaDFnWGRvM2pUcldVeGtVZFU4Wkx6Q1JUR3J3NDYwTXZYczdrbGxoMmI5ZUEwUlk0UVY0OXdSMGUtUFFsY1JhcG9scWEzcUtUODNnVGZId1FzY1E?oc=5",
+          "date": "Fri, 25 Dec 2026 11:26:00 GMT"
+        },
         {
           "title": "المنوفية: تحرير 189 محضرا تموينيا متنوعا وضبط 4 أطنان نخالة خلال يومين",
           "src": "بوابة دار الهلال",
@@ -207,34 +213,28 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxakhYTXVhbkFPenhzYW94dkdTS19VZU9PQ0dDWkV6WndwbHIzTlhBQUdNaDJWbjFaQ3NpWDZPUFdXZW1yX2F3Wlc2a28xRC1mWlZrX1JGSWktOHIw?oc=5",
           "date": "Fri, 25 Dec 2026 09:35:22 GMT"
-        },
-        {
-          "title": "ضبط 4 طن نخالة خلال يومين بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxONnlGY0JHNFJHYkhyd3ZCMXlXeUZ6elN6NEQ2MHdqOW9veFM4enE5QjVjZUpJcGZBd2dieWdleG1OR0tsNWowNzZQanhOeEx4dlBzOU0xOXpYdVZncEQzeVZzUGlGT0dMaUhjN2U5S2pBaVEwRm1LLWpGVnNrV2FHNnBUQkdXS0hYTEFDZUE5b2RTb3U0allBdjlTSkJHTm5XUWdyQmFac1hMOTFGY0dDSFJpMmNPcmdDQ3ZlaVlXTkwzM1RFWGMxWnlFei1vcWY2RUo1T2dZck1Mck91eHBENmdvLS1RMnh6ekktR2hHRUNYMjBQVlJRU09ULWtEdXh1VV95OWFQdEhkNzI0RExTS2VwOEthem5WU0F5dW5mc1BjSmRSZ3BnQmM2ZXhjUkxmVzJEUWtDUkRmOWRwWDNHcWxhcmpIcnc?oc=5",
-          "date": "Fri, 25 Dec 2026 09:34:13 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "12:30 م",
+      "updated": "1:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6429.0,
-          "bid": 6406.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5625.0,
-          "bid": 5605.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4821.0,
-          "bid": 4804.0
+          "ask": 4809.0,
+          "bid": 4792.0
         }
       ]
     },
