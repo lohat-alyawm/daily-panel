@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:04:17+02:00",
+  "generatedAt": "2026-12-25T22:33:39+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "22:04",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
         {
@@ -103,12 +103,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlnSAcMDQVVfeXFMTm1OSnlDeXNDSFVSV19xYW92a216MVFUZzZicXZQVkx1QmlkLVFQX2dDdGZ4UGRyTDZQdjFaSFNicXUwdTlhdWRSS0tRRGgyRHVkcFBMOEhxY05YcVpNR1pVSjYxeUQ2YVBvSnZYcVAzbmE3MkRXWXF4b0c1V0JpQTZud0JOMktsSTRmTGtxd2d5WWlBMEJCQjEycGVUa0p5c1lZUVdyTlpKT1lxUHI4a3M0ZDJyRUliQ2xrQ09DRTBiQTdwVHgzcEwycTE1Z0Y1clhiUTZRUmxrVGpMTThPQ28tbVVIaURvbUVLc1F0NUZSbWU4cGdDWUR1bmhfc0FuWF91LXJ3WWtsN1dlc2FmQ0tJS1REM0FDSFVVSnZtdHVoQjdIRlJoc3g2TkpkTnIweEs2dGNRYzFKdk45OFR6Q2tucjF2UHl5eFo5UlliQnlvekVZWk94RU1WYVRkM3ZEOXhFdFp5UnNrRW5MOWpRWk1rNXBmTE03RFdDYnJuSjhybGVUNFdfQWRBYnpWNVFHTkhvQmNUa2hxaGZVdXB3MF9MWGllQWRRb2ZvVnVPLU54R3ZFRTdGNDZvcmRGczltSEhVMA?oc=5",
           "date": "Thu, 24 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
-          "date": "Thu, 24 Dec 2026 22:32:14 GMT"
         },
         {
           "title": "التموين: تحرير 512.6 ألف محضر رقابي بالأسواق والمخابز والمواد البترولية خلال 2026",
@@ -127,12 +121,18 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
           "date": "Thu, 24 Dec 2026 11:59:17 GMT"
+        },
+        {
+          "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WUXg1V2pQTlNKb0ZvTGdBYUItcXhpMmtJUUZaNjY2T3JNaXFkbXZWOWJfbHI1RHc5a2lDY3VsNk1EYUdQMWRMV1NVenRwdlZtU3libVY3Tjk2V2lxdUln?oc=5",
+          "date": "Thu, 24 Dec 2026 11:26:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "22:04",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "22:04",
+      "updated": "22:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "وكيل صحة المنوفية يتفقد مستشفى منوف ويوجه بسرعة تسكين حالات «الطوارئ»",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbGJtSERvUmlRR21WdExldy12dnJFYWc4Y0VzLVpWdDZ0UllrRDBCSUxJcUFrSThwTGFzZkNQMEhsbUk1RWxrdy00N1czMVprb2V4NVd1a1pBVnZRRmpKbE5LMU1HZHJmU0dYU2Z2elhERmVrVldyM2JjSncwSzhzS3BaWVZicXV4WVE5Z3RiSTVCRFVtUGhUYTc2Z3Rfc0ticmIxckpPbEc3bHNyYVVBUTB4NmlqdU1BVHowbVdSU0NUWEVaQk1rcjRFWGdJVXRoSXUxejVvMGx4ZFhvMWdRUm1Ya3Jmd1BsaW9uZDBPbndCXzMyQVJsaHJWVGZGQWpqcks4dWpkVS1FUXFRS2ZhZGJ3TzBNWjlNN2RpSlNoUHVRUm91clpfQXZjSlpkNlFRMGZGSzZmYlhncHpOZzRDRHJEN0pnT2UxWENUVUgzamwxdHVXR0RlaG00TkdMTl9LOVNSQzBaWGdoLUZpeFlTTER0eGFISVE?oc=5",
+          "date": "Fri, 25 Dec 2026 20:26:38 GMT"
+        },
         {
           "title": "رئيس مدينة الباجور يختتم مبادرة «يوم في قريتي» بإزالة الإشغالات والمرور على المخابز",
           "src": "القاهرة 24",
@@ -207,18 +213,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOOGhSWU5mb05GZjQ4bi1mY0JkR2NoV0NraDJVSUNldzg2UlpWSGVpMnB3MGg5Z2hKS2w2blRvVnJ3MFpBLWlBZlB4dkxBODZEX2VpdTVRQzlCYjN0amNjVWtYWS1VRW9MVTI0WDJsS0Q3UjRVVHVpUDZfM1lvM1ljT2FETjhTRzJuM255ajRiMV9PWlNoZTNRaWNVR0JjdFB6dFlHN0FreHk1U2pKVV9uV1RMczU2WHp6Ry1QRFdYeWxtUVR3TGVpMmpMN3ZLd2lUSF80Y0M0UHZzaEtrMVVCZ29hT25kUk8xdUdtRVkxVGpIaVp0LWNwMFRsejFNWjdINkxWbUs5Qi1iMWdlWFkyZGlxZmdJSzZJODZtdF9oQl9JQTJ2Ym05TlIwcFBTSzNiTklKZjZOZXhwMzZSOWVONVE0U2VnS25XQTVFeXM2YnBLc1FmYkZCMll2VEoxNzNMcHYtRE1MbUpvenJZVTMxc2NMM1FjNzlubFp3YmNSbzhJQUtYV0h5QXo1ZFlQRFhVTEZOQ3hwV2FPdFlTN1lqdmd5S3k1ZjRvc0lGclg3dzBteVplOFRQZGNQaWRrTzdzWm1KUlMtVXZidWpGYUxDazRSS3NiQ3YtTDA1dGdPUGlKOWdyVTJXWnlONlZlUW8xRzZ3R3A4QWVDT0pMSW5ac25sZWFldUNE0gGOBEFVX3lxTE9vOE81cExvdUc1aTEzbFJOSmpBZHNIVExqMzV5MjE5WWhBTzZDR09mUUdHQ3dCTlBVVVNUb0dOWjU0MFMtVnJ0cjlieGdLb2RnQUZ6QkZIcExhLWNwd19saXV1dy1NbG5JeTNVTzlXMGRfNmlDTUNhYmJZNEVJdldzaERuQWpZOWd3THQzN1hfM2FJR04zUXgyTk5ZWGVFaTc4engtaEhwa2F5UTUtZ3ZEMU5JSnVSNXBiNzVHSm44dEE3QVRlSVJFV1BjcTdObUV2ODZ6WHczeG0wd1U2TEdpQXQ2dzBuWFVFUGF4QWVIbndfZmdBOG5PZXRLOTJZeTB6VTlhdXhtRUU3NlNSX3dJaFc4X2dlSDFtVHh5eTVBSGZKc0pocHMzcGotSnRrU0YxdWNtS2RfU1Qtd1VHcy16TTBoRDZROXZnUWhTVnlIRUFLdWVWd3dMYTdVZ3lSelZCcVhYU1hoV09McGtfMVZwMG1JRjlmZTZaNWpyc3hTd0M4ckxoYWVEaGZoQmRadVdlT3p6REVRX09nU3hXLUpPWDVZaWZsbzUwbHAxVWR5dy05Zk8wSTgtR2RwTkxQM2lfR0I2NUYzbzU2N2ctay1pMERRc2xScmtyRUdVZk9UejBwbHVORnJ6SFYzd09fRGUzSGozOTdobUxPR3FYT215bG1RSVk1YXJ5ZUdEM0E?oc=5",
           "date": "Fri, 25 Dec 2026 18:13:38 GMT"
-        },
-        {
-          "title": "مصرع شاب غرقًا في بحر أبو سنيطة بالمنوفية بعد اختلال توازنه",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNFROTWctVVQxVlMtZ1lXcmRhbnZmLUtEeXZ1ZjBFX2kybGIzLWJYM2VzTmMwRVBGWmRPbG00c0daLWg3S2xLY2tOX3dkRXhodVFqU2tldS03YXJPMnhfOHpYeTcxRzBXclVpRzFSYkhwMlNmUld2MGVCSVdUd2o2U3RpWi1RRFNjV244MXlJbWxHMTR6cTRNMTdVQlJmcFZTcjZmemRlYjNXUEVsaXRrdVMxRnM4cVpWTkI4YS1XQVZycDZxb0tXaWk3eUNscVBoY1E4eXJuOWxfcUlkWkpQQndtUkhtczhxQjZhbFYwa0NyYlR1UHJ5MTBhY0FxZ1dHODRGVjNvbDcyYzRVRmowZWRZMWZqVEtaakNrdkx1T0tNOERWQy1GRUNsYmEyY2RFb2JKR0ZNd2VPR2YySHl1TXNxcEpUWkU5UzJmZUFsMWJQYVhWb1JEMVJvbmFjSk5VUlp2TzhiNTlOVzJXWGdHeDBrZGpTQkVDSFQ4U3dQYVdCRVg1ZFEyVngwTlpvbUNNdGd2QUx4OUxDRzhweVBCeTBfd09fQTNNU0d3U2h2amRzQkRPVVVfWWtXeG05clhJaFVTUUR0SlBkYlUwZGVBemhRMUx6VWZHUEM0Q0Q3a2JrdXYxZ3hGSFNnNnhHbXZseUlsTjlIWDhTSlJtNlNKOGxzVENMYXPSAYwEQVVfeXFMTm9ENDdtMHRzTi1GWkVLb2lnbjBRdXpuNVRhc0dhWjkydWRFX0RLSGhlZWc0LXRyczdNa2c0SUpkbXJXYXlYQ3RRT3FoaldjM21neDNIcXcxWUpaeWpuaEJNSUQ3bkxjU0tjT0o0T2FneXRvLWRFbnUtYThEOFVYc1IzRUpQRWRtQ0ZGdEFhWk56SkZpZXgzWWtfTkRYYjM3WFJOVDZSck45c3c4b05zMUpjeXk0NGRSaUhHWktRZzYtVmloclpZcnQ0LUdWTG9SWVhlMnNfR2VIQ2trQ2Z1dlQtaUFXMDRtSUMxMXdidmZWczdkZWV4YXVmNVk4WUFDdS05ZExJaXhnQkgySXNvUzFQOXhndlU5T1p0NjQwRG96YjRReUxwWW93bXdDcnRoOXA4a25fTVBCendiTkxOYWlpd0ZIc3N5R0ttQXpoR1RTX2lUUWJLLUtxSlNFSEJfNkRzLTVMM0NXcFdWaXhBM3o0VnNXNExyMFVmSjE0Q0w2UkZyazJUWHVXa2FaMXBaZHBpcTJOcGpPNFRJYUhSQmg5TlBJUG5ySkVaNjFPNWtGQ2ZHVDI1a1p3SjNjTy14R1ExeV9aMzBpYllNajZkZUlha2UyU3YwNndSYmcxQk9pYndGYi1tWGhJb2I3MVo5UjBTQk90YlM1WUE5T2pNeWRObW4yNXdUZ2dFUms?oc=5",
-          "date": "Fri, 25 Dec 2026 17:39:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "9:30 م",
+      "updated": "10:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
