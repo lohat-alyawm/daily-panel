@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:43:20+02:00",
+  "generatedAt": "2026-12-25T17:07:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "16:30",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "21° · غيوم متفرقة"
+          "value": "20° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "16:43",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "16:43",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "المدارس المصرية الألمانية| نظام الدراسة واللغات والشهادة وفرص العمل بعد التخرج",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxNZ2xoYnFBMEgwNDlkbTZKNEMydEV0cUk0c3Exa092LUd2bWljb3p1c2I3UWZnbmRiNFVkc1VPRlFSSW9ud0dlWDE5Q3ZWWDZlc3M0R1ZVd3Fjd1JFOENRRm14THdQeDVyamxJdzNzT1dlOVFsYTVDbngtTXBvXzZRTWxoTUxoVlBWTnhEcFdkM2lHbnlKLWpZTzdsVVZxOEpsM1F0SnYtdUNtTFRLYlo1NWVsdmJjZG10ZEJKaGZJRkdQdWtERVB5aloyWmZBU21yZlBNZzAyaEZFSU0waUw3Z0J2QlUwSGdtbUFnX0R3c0I4bGFORnJFdV83Y09nZ1VQbkd1OGRheHBjZFVtTlVwUWw3TDYyQWJmSW9kLVdxY2hNSEp1S0RpNVRPOFJSUElkUXQ1NVZaVDNyd0VNcGtRVy1fNDFRVUt6UGotRjZCa2lXanE5MjFraDRhc1pXdUFqd3BHQTdzQlNFb19PbnlIcXQwaUtDTk9NVGRrRE5mVnViaEFUMXNLMjVOaU1wWDVUb29Xai0xbXFUcnJSM1l5TVZ6cDRfZnE5VndmR2tqSUhHai02S1JobjJJdU9hNkpwaGNWVWs5cVFGRXRSb0pYZVUtRGlTc1JpY3dXSnJyQVhfeHFxNk5IREZ2R2xZRngyWUhOa3EzZTduZkwyMzNYWGo2LVRHYUk3b3dtT2FsNGRJWmdXUGdEcGpkWnBERTZ6RjlSRVRPelBMN2UwVEZZUkJlVUI5Wmhza1lna3Q1X3dBcXVMUFB2ZVlkWXpWWWhXRC1Kb2Q3TV9JU1JiQTdoNjRSUG9Xc1BibDBXLUw3RFQ1ZlRfYlFtenNkc3U0Z9IBtAVBVV95cUxQNkNRMEFWamlSSzBlOGt3WlQ2VlotSkpTQ0h1RWtTWmRuTG1kZlZzcFlnT0Vfa1RTZTJRWEI1emNSVTk5ZWhiMF9ud25qZ1ZFX2lJWTd5ZEs4UzdEaE50TWRhSU9OcVVUODVmVlMzTHg0WHlKdDNLZG1Yd0VlWTN4U01fdzlhZUNfQVBKRkpxd0tBQ1EtNklzeWF5amxpSjRpQk9mOURqdkgyVmNOS1hBUFMzT1E4anlUWmxQcFhwamhhTXMtVjJ3WXdRdXV4VlBzV1FrNC11ZjFyNWFpd3JuS2NBNFBhTmxrckpQd0RmUHZQZS1jN19maERlbEtqZ2NBYk1tYmh4bjltb2VBTnRYbnJCYndIV01yM0JIUUlFeWhaZjZzUDVfd2Fqb3BkNUtQbzk5NE9Ba3psenFvMW0zbUx4SUMwdV9MR3VMTk5WWTdXckQ3TlJHS2FJV19qazEyN3dEWjhLY0lLRnctWTVFeXlyTE1hQkltZFprM2F5d1ZzNzdJay16NHl2ckZESVFBT0laaWhlRnJQbENEUkltYnNULW5pMTQ2NmExVFcyZG9BWkJlVE9zOFBMXzZYdnZlS1JsLWZXUTJNZWw0TG9ZUFB6M3JYbmQxc0c4UmV1QllPaHFXRzJzZE16VzNQajg5OVM2YldJWGdLbkNNOEFTV0hTNGI1ZEhfaDNmNkprbjBub3FlajhkMW5wUUhfNjRJQ2dfb0hETkZkYS1fbzR5VnRhT1FYU0oxX2dYX3hFQ1JfdlQ2Z3pxWms5US1zSmRQYklvOEJyei1nQ09oVjFOQURHMVdoMU1aM3B2TzVYX1oxWGF3N2JaTFVsbWF5LTJiV1JEQ2pLc2g3UWkyWk93R2FqLXBSb2NwTkhQXzZkbXNUVm9aaVJkMEFhMU41WF9jWERMZQ?oc=5",
+          "date": "Fri, 25 Dec 2026 14:39:26 GMT"
+        },
         {
           "title": "رشاد عبدالغني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
           "src": "بوابة الأهرام",
@@ -164,25 +170,25 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XaE9neEI2dFdMTkJ3NF9aV3BpZmRlMjF3cW9BVkR1ZzdKXzFPN0RmQ2JGZ1VManVpMTdYclZ4YWtTRjRtOHdZ?oc=5",
           "date": "Fri, 25 Dec 2026 11:01:00 GMT"
-        },
-        {
-          "title": "الجامعات المصرية تستهدف التوسع بفروع خارج البلاد لتعزيز حضورها الدولي",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNazZQQmZKVXVqcU9nZHZwbklqM2pUbGJ5NnlmQnVzZmRtckhMZVQwYW5tOFJkR0RUXzB6Wm54V2lzUllVR2tLV2x0R1RudmZRcEN6cGQ2R0c3aVA0M29ZT096cjFNcm40dzVxY1pXY0M5RnliOE1aWC1URGhXUUd3ZGIzT0J4elVRTmFZdnV2QTR2dnNEWnNDWmhKLUtXWHJfUjN1aFk2aEpvUlpFOXN5NXJMNVFISFVZclAxOHRjTVJTbWdOQTlneVVnc0RrcXo1RHZERC01aTB2VXk4OWVlTEFQNnRWSGhYZ2xxb2F2NXRHcGhCYU1Bc0RjY3BMOWlFbVZyeGk0dER6d1I1b0xXUE83UngyMkJOc0Y4TDdpR09pSktsWlgyYjhnRVY3RU1PQUc4VUYwYkxRWHlMMU5hTGFOeXBBV25PcTR4VXdQOUJSOHowcUtDd1Q1d0w1Y2pqcmxQa1UzdXBzeWQzQjZGUXdtNmZVdm1vQkRlenZ6VUo3aTdWNS1OeVhtd1VXclBHcExRWkFGdVZfang4akE?oc=5",
-          "date": "Fri, 25 Dec 2026 10:59:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "16:43",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط شقيقين سرقا حقيبة سيدة أثناء سيرها بالشارع في المنوفية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOOHUtX0RjNjR3bDY0Wms3MUNZYVlVTFAyakpmQ2lsdmJCeUZzODZnMU1wcHkyVlFTdXhralZFekFSc2FHeW01WThISU02V1ZLbTVtY1VrOVFjZ2pPYVFMVVRBbW1tSWo2a2Y3SndkemFFcEM3Y21BUnhoRjNRRUc5SVBBUVUyZHdsUnRlSnZ1dEpCZmJFeE9mR052em8yVXd4UUI5SUo4QTVzTkNIUmVpZTl1Si1ocnZUQVVhM3E5SElVWUt5dXRBZGF3VF9CQm1relYzVTlfUU5ZMTF1UVdhSk9CbDlhOUJheEY4LWFSQm9USHlKc1N1UFFzWnhDeGwtamlWZWttdXpJOEtQbFFJMW8ySjVLRGJUZV9Ya2l1a19rZ0ZvbjZXcTN0V2lUU3MtNjJhRXNnOFJabGpPOWdoVERkY1pKd1NLN1dzQ0w3dnpmVEdKYUM3OUlVMWE0S2Zkb3JlUWk4eGpiUnVVTklGcmtlOVdNMlp4V0xMWEVmeEMxTXBQVWMzY20wbDlXa2xkOFA2OXg3TDBCeThnaFhEQ05reUVaaXJkNzdIOWRkVVFOYUhHSFFjU0JMYTFiaUdta2J2b3Nsd1VzSllsSmUtNEo3M0lUM0hWTGdRbXdnbEpKTkk?oc=5",
+          "date": "Fri, 25 Dec 2026 14:42:58 GMT"
+        },
         {
           "title": "حملات مكثفة على مواقف السيارات بالمنوفية لمنع استغلال المواطنين",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhUW5vdG5qa3NJaXhKLUJIQUVTbWpySkNOODY4ZXY5aS1KZ2ZTNWpPM3FQUUZMSjItejI3X2NUY1R4TUozbXc?oc=5",
-          "date": "Fri, 25 Dec 2026 14:28:36 GMT"
+          "date": "Fri, 25 Dec 2026 14:29:45 GMT"
         },
         {
           "title": "«شقيقان ودراجة بلا لوحات».. الأمن يكشف لغز سرقة حقيبة سيدة في المنوفية",
@@ -207,24 +213,18 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQa1liZzBJTFNIalFHc0RuN2xkSm1pOHJ5Q2JIQ01OSUVyVUJQU015VEswamRxaE1GTFloUlBoMVVubHhfbGZrM1Fyc0p0b1NWak10SklNdjB6c2k2TmdJVkplT2xJbTRUVzA1bThlWkQxM3B0cTZOeFVWYlpkQ1dmQkpubl9kTzNHZjdOZ25TU3B6ZXdVenU3QTNzbEktZHJuNWUyR2xNNGhfWnBMMnJuN3NncWJIWTZENms3c2JUeXo1UUJZbE1OZnN3czhoNy1yNmNRRXM5bDYzbHVkYTl1RjV5VEYwdUE4U1VleDdTX2QzUVBZRWxoZEFPSTRQUXJ5ZERlbHo1MGpGNjVSUUxTZ1p1ZTdlNWJfUjF4bzM5cVR5azc0MkNNN2EzbkN4ZlRxNHp1dnZHVUNlaUZfeFNoQm1pVUFuVF9JVXJKRHhaeV9FeFI3NnZxazIyaVhpT2tva1lGUlNjQXpuekhPZW9hVzVpMERUc1JpNG9GNE1R?oc=5",
           "date": "Fri, 25 Dec 2026 12:20:41 GMT"
-        },
-        {
-          "title": "ضبط عاطل يروج لاستخراج رخص القيادة عبر مواقع التواصل مقابل أموال في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeExXVEZnQjdESE1vS2VDVnNOS3RzYV9QLUN0ZE9zdHBzVldkY2dta29DVzdqdXZQdmZUNHhwU1hjUFFQVXdTemxTQWFVOTZZLWVDcXI5X2VkTXdDRzZv?oc=5",
-          "date": "Fri, 25 Dec 2026 12:10:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "4:00 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6423.0,
+          "bid": 6400.0
         },
         {
           "k": "عيار ٢١",
