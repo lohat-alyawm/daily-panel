@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:48:02+02:00",
+  "generatedAt": "2026-12-25T05:06:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "04:45",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "04:48",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "04:48",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "04:48",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -183,12 +183,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xOWRxVUYxZE1aR1hPRndHX2h5aGdYQ0lIWWN5VEIta0hIZEU0QzF5NUMyWFZ4alZrU1hBYkd0dHJFMno4OUVhd1lJTUFUWm5MX1lGSEdB?oc=5",
           "date": "Fri, 25 Dec 2026 01:55:00 GMT"
-        },
-        {
-          "title": "ضبط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0b3JDbkd3RGtlNnZqZndXNThHSy05X0ZzclV3RHB3UC1rM0J2ZE03RnUxSlpIaV96bnA1ODNDeE1HVV9TcHFvVEJHSWstc2NtTlV1NUZJU2Rvay05?oc=5",
-          "date": "Fri, 25 Dec 2026 01:51:37 GMT"
         },
         {
           "title": "سقوط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي في المنوفية",
@@ -213,12 +207,18 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOdHJwdGdZSGFaVFpySmtVZGVvMkJQX0RRN0xNXzB5Y1hiS0RfakViTHVrN205S1VhUGZyM2pTeWVrOGJfQjUwVlczbDV1S3BNRTBIVFBwQ0liNURERjlNZmFmSVlTLVJUNjlGS3N6amdQSVU4bEVOalg1MVNlSmY5U3RyWEFTTkFyMFlyRG1fQmtmUnp3Q0NjNXY3THlCb0N0eGRBUXVlNTAwYUE1X2FPc3NhOF9SdU5DS0lSejdmeC1XdVNuWmk2eU5maXJObG9SYWZZUUNHQnl4OWNSMnZaSGlrZ0JwcmY2bFQwUjNBaV9BcEF1WE14VzhlRG9zcFhLSjRoVXQ2ZFlLeEpLWXo4d25rVnZTc2JFa2JZT29xdHR2andCRDV2dGhObFJCMlZTMDdtdGNjMDVJU0p6dTZSQ3VBa0ttX0Vkbm9MU2FLaEJrODlFeWdTb2VKZEE0OF9nS1U5RGEtbG5oTURxYS0tWUxDd0xkOURpTFE5TThKeXBQZ2c2UmxWOVVUNVFCZWtPanRDNm42dWk1R3J4azJLVnpkOTZmV0ZwNjJVUXZwdFdRU2lsQ2hZWlgya29BRmUwUDJQRWZvd2dHbHVUTWZjdTZESHoyVnU5S0wyVHVaT1NuQ3RoWFhHSUNla3NvNjlMMVQtZzVydG0ybGNUa2tndjc5VFVTSktFUDJR?oc=5",
           "date": "Thu, 24 Dec 2026 22:40:23 GMT"
+        },
+        {
+          "title": "عاجل| بسبب الغش بـChatGPT.. إلغاء امتحانات 13 طالبا في «علوم رياضة المنوفية»",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbzBEVWI5SHFHNVNLYkxCLXk5UGVsSFR6RkZkVDZnbl80MWNzSk9kVjd2RTNka1ljcXNTX2dIYnI3RFI2V1I2dzRmZ1ptc0tXQ1ZZN1FLa2QxamYz?oc=5",
+          "date": "Thu, 24 Dec 2026 21:31:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "4:00 ص",
+      "updated": "4:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
