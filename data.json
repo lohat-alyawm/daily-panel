@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:05:07+02:00",
+  "generatedAt": "2026-12-25T12:41:31+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غيوم متفرقة"
+          "value": "21° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "12:05",
+      "updated": "12:41",
       "source": "Google News",
       "items": [
         {
@@ -132,14 +132,14 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "12:05",
+      "updated": "12:41",
       "source": "Google News",
       "items": [
         {
           "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه",
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FanF4Ym84bVlQd3pqQ3RmcUxKS1hqb1BTanU1QURNdURMNGFQdkNUYTMxVEE2Z1dJQ3FRSEtJYlVhODBNM3pJdkN0R1k2RWExcnc?oc=5",
-          "date": "Fri, 25 Dec 2026 09:27:33 GMT"
+          "date": "Fri, 25 Dec 2026 09:30:49 GMT"
         },
         {
           "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "12:05",
+      "updated": "12:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "رابطة العلماء المصريين بأمريكا وكندا تُكرّم رئيس جامعة المنوفية.. ووزير التعليم العالي يُسلمه درع التكريم",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sLWlGT2hrb1cyMkpnd3dkV01oa1lJVjc1WTE4TjJFbjdDOWRsZEx4YkQzT1RvUWN1MGwtVXVpaS1rQ3hYeXp4ZWx6eE4?oc=5",
+          "date": "Fri, 25 Dec 2026 10:30:00 GMT"
+        },
         {
           "title": "المنوفية تحرر 189 محضرًا تموينيًا وتضبط 4 أطنان نخالة و100 كرتونة أغذية مجهولة المصدر",
           "src": "بوابة دار المعارف",
@@ -207,18 +213,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQeG5UNzZxVHR0U0wyTGp4Yk53T1hxbmNEWXlRYS1MVjFFb1UyUmROUk5FUG1PYUw4QS1sLXc1TXQ1OFlxMWtPTVV4Zmk2bzZLVm42TVNWUmRFZmNyRURjYVJONTRaNnFWQzBhOWlDRHhydTBTQ0UwNlppZU9ZTGRWZVI2WkRkOHBsZktELXVuTi1lbTRIT0I0UjVJNkN2dnM5bDExTVdmT1RzUVJ3VkJDRG1JTTdOUnlpQTh4bGk1OUtJTlRJdEUzcWpZYWgtajJsTnY3TDBVV0Z5NGZ0OU5GbVNJbndPa2JBZ3dBMUVfMnpwMUpwRWtOY2YtbjQzcWJobi1DU3lCNHMxcGdudVVQVUFtV1FHVjRUX0s2eFdBSEMyVmR0VHJVUmo0a3dXUDN1YUNYaW9VaXY1UmxCSmhrQk56b0RYSnJxakFjc2lESWRRWnQ5bFBCb0dHLTdlWmhVUEJlNVZjdl9SbGNVQ3dmV3dYMmdVcENUTmpIN1ViSVg4VHd2QTc4VXlOU3owc3U5VWpyZ0psZzZUNUMtVWp5U2s2Tzg1S3U1Njl5NE5OVTFHR2E4YkxJT21oU3ZZb010NEtrM2hLNA?oc=5",
           "date": "Fri, 25 Dec 2026 08:07:19 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة اليوم الجمعة 25-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOUHk5YVB3UW01VkppNHRsVnJGLXBocl9oQ1VXZjNiaDJ3YVp6dWYzM3FqNU1vR1N4MzB5aEhMNGRobTFIV2JkaklWTE9lZWZoSHktQzZ3THBPYTR6bXBrZlNqYTFzTjN5RFJVeVdvdmVMSVNJY3loZWxuUmRPQkcyLXNCSVVkVTYtTUtIaHp0eXh4VEt0bDFLWXlHd3F1elFkLVBBUDd4aXU5VUVoX3d6SEN2SklOYzl3OURlU19Kd2NCdmJzUUV2cDNhYTFoaS1fRW9JT1JuVVZpVGFnNTV1WEVfQnFaMHBPTkZfeFR4ZUdQY0h1eHMxV1E2TUFLNjgxMWhoUHR5MTFJS2ZZeHJDRTNFWjJjQUV0TEhyRW02bzNXV0szMGgyTWdoOHloc0pab3JKV0NLNy1kNk5xeTh2QVFXalVTazV4YVFQeTFneEg1YmUwbElncGh2Y0lYNWdKVnA4UDlTMGlKWHdVLTljUnEwQ0xpMWhVR1FxRXZaRjNnOXU2R25FSjEtOC0zMi1PMERiV0VHNW85Sk5zT3c3cE5UQXY5Mnh5WVN5dkY5LWtMekhNNS1YbFpqeG9GWTJvSkRKYkRyVE5LQdIBxANBVV95cUxQUFltSFBTRlJYZnFOWVk0ZmlmQ3V4T0dIam5uM0hGUGVVajljSFVYM3FYYzF2NGNrWjhieUZMY0k4NnJXTXplRXQ5SDE4VThRRVVranJjRURDYlZYWTVsY291SVJTU2I0dm1uUFBEbXJYM1Z1UzVvMEM0cWdsWXlBMFZqeTZ0Q2EwcWxVZGxRMTRVdE5EMGM4aXdxSWZOWEZEY3ZLWTE5eWUwc3FhOExRY2gxMF9EZGdzcTJmZ1VubGpST1M3QWx1Q01mWlYwd1dBeTBBby1PR1pZUUJlMDdvamVvRnkzSHpJUzJxUlBDN3lhbE10aDBOSHpYU1lFQXZGdjlvZEhJR1FET29EbWdadkZGeFprOEFDc0d5WVFtZWp6UkswYTdhbXBkV3NqNVpUT3V1Tk0tOGduUDduOVByTk1LUGVsbFM2dmtPVC05RGlOSEpZVXl2Zms5Y3pIYTk5UzJMUjhTNDVMU2JYdndqc1pqRERQclZqQ081a2NGcWhrZ2RubE52X1hidzl1WUxfOGNyWGNMU3FOdjY4WWdtcGRxTVN5REtlYUF2RjkzTzJBRUozMjFYVGhTbEFiQ2tfdGIyeQ?oc=5",
-          "date": "Fri, 25 Dec 2026 07:38:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "11:30 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
