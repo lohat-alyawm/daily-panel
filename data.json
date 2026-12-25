@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:01:20+02:00",
+  "generatedAt": "2026-12-25T18:39:18+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -79,17 +79,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "22° / 13°"
+          "value": "23° / 13°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · شبورة"
+          "value": "20° / 9° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "18:01",
+      "updated": "18:39",
       "source": "Google News",
       "items": [
         {
@@ -123,16 +123,16 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
-          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
-          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
+          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
+          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "18:01",
+      "updated": "18:39",
       "source": "Google News",
       "items": [
         {
@@ -140,12 +140,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxNZ2xoYnFBMEgwNDlkbTZKNEMydEV0cUk0c3Exa092LUd2bWljb3p1c2I3UWZnbmRiNFVkc1VPRlFSSW9ud0dlWDE5Q3ZWWDZlc3M0R1ZVd3Fjd1JFOENRRm14THdQeDVyamxJdzNzT1dlOVFsYTVDbngtTXBvXzZRTWxoTUxoVlBWTnhEcFdkM2lHbnlKLWpZTzdsVVZxOEpsM1F0SnYtdUNtTFRLYlo1NWVsdmJjZG10ZEJKaGZJRkdQdWtERVB5aloyWmZBU21yZlBNZzAyaEZFSU0waUw3Z0J2QlUwSGdtbUFnX0R3c0I4bGFORnJFdV83Y09nZ1VQbkd1OGRheHBjZFVtTlVwUWw3TDYyQWJmSW9kLVdxY2hNSEp1S0RpNVRPOFJSUElkUXQ1NVZaVDNyd0VNcGtRVy1fNDFRVUt6UGotRjZCa2lXanE5MjFraDRhc1pXdUFqd3BHQTdzQlNFb19PbnlIcXQwaUtDTk9NVGRrRE5mVnViaEFUMXNLMjVOaU1wWDVUb29Xai0xbXFUcnJSM1l5TVZ6cDRfZnE5VndmR2tqSUhHai02S1JobjJJdU9hNkpwaGNWVWs5cVFGRXRSb0pYZVUtRGlTc1JpY3dXSnJyQVhfeHFxNk5IREZ2R2xZRngyWUhOa3EzZTduZkwyMzNYWGo2LVRHYUk3b3dtT2FsNGRJWmdXUGdEcGpkWnBERTZ6RjlSRVRPelBMN2UwVEZZUkJlVUI5Wmhza1lna3Q1X3dBcXVMUFB2ZVlkWXpWWWhXRC1Kb2Q3TV9JU1JiQTdoNjRSUG9Xc1BibDBXLUw3RFQ1ZlRfYlFtenNkc3U0Z9IBtAVBVV95cUxQNkNRMEFWamlSSzBlOGt3WlQ2VlotSkpTQ0h1RWtTWmRuTG1kZlZzcFlnT0Vfa1RTZTJRWEI1emNSVTk5ZWhiMF9ud25qZ1ZFX2lJWTd5ZEs4UzdEaE50TWRhSU9OcVVUODVmVlMzTHg0WHlKdDNLZG1Yd0VlWTN4U01fdzlhZUNfQVBKRkpxd0tBQ1EtNklzeWF5amxpSjRpQk9mOURqdkgyVmNOS1hBUFMzT1E4anlUWmxQcFhwamhhTXMtVjJ3WXdRdXV4VlBzV1FrNC11ZjFyNWFpd3JuS2NBNFBhTmxrckpQd0RmUHZQZS1jN19maERlbEtqZ2NBYk1tYmh4bjltb2VBTnRYbnJCYndIV01yM0JIUUlFeWhaZjZzUDVfd2Fqb3BkNUtQbzk5NE9Ba3psenFvMW0zbUx4SUMwdV9MR3VMTk5WWTdXckQ3TlJHS2FJV19qazEyN3dEWjhLY0lLRnctWTVFeXlyTE1hQkltZFprM2F5d1ZzNzdJay16NHl2ckZESVFBT0laaWhlRnJQbENEUkltYnNULW5pMTQ2NmExVFcyZG9BWkJlVE9zOFBMXzZYdnZlS1JsLWZXUTJNZWw0TG9ZUFB6M3JYbmQxc0c4UmV1QllPaHFXRzJzZE16VzNQajg5OVM2YldJWGdLbkNNOEFTV0hTNGI1ZEhfaDNmNkprbjBub3FlajhkMW5wUUhfNjRJQ2dfb0hETkZkYS1fbzR5VnRhT1FYU0oxX2dYX3hFQ1JfdlQ2Z3pxWms5US1zSmRQYklvOEJyei1nQ09oVjFOQURHMVdoMU1aM3B2TzVYX1oxWGF3N2JaTFVsbWF5LTJiV1JEQ2pLc2g3UWkyWk93R2FqLXBSb2NwTkhQXzZkbXNUVm9aaVJkMEFhMU41WF9jWERMZQ?oc=5",
           "date": "Fri, 25 Dec 2026 14:39:26 GMT"
-        },
-        {
-          "title": "رشاد عبدالغني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNXF4VDhabm8xZmhnMVRmbGJ0MUhjOC1tc1RDc0s0Um1QM0hyUFNNTGhTdkgwZEV1YnBDZG9INHZiNHRFUERJZEp5Y2xVZnRJRlRJSnhn?oc=5",
-          "date": "Fri, 25 Dec 2026 14:39:00 GMT"
         },
         {
           "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
@@ -170,14 +164,32 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XaE9neEI2dFdMTkJ3NF9aV3BpZmRlMjF3cW9BVkR1ZzdKXzFPN0RmQ2JGZ1VManVpMTdYclZ4YWtTRjRtOHdZ?oc=5",
           "date": "Fri, 25 Dec 2026 11:01:00 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه وربط البحث العلمي بالصناعة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YOTBSZVVqRFB1UzZfTEtPbGJVQW9wT0Z2N01ocVVzWV9lS0pqdnFnX0s0Q1hiVDhiN1c2NkZld0w3cXhUTzNV?oc=5",
+          "date": "Fri, 25 Dec 2026 10:17:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "18:01",
+      "updated": "18:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب محافظ المنوفية يتفقد مستشفى صدر منوف لمتابعة الخدمات الطبية وتوافر الأدوية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KTnBRaXVEZE1fMDZNMDNPaE42WXNFRjY5T1dtT0VLOUlCSnJ6LUM5NTBhN2ppSmJvQkVkc01vRnZiNjY1Y3c?oc=5",
+          "date": "Fri, 25 Dec 2026 16:18:19 GMT"
+        },
+        {
+          "title": "ضبط شقيقين بتهمة سرقة حقيبة سيدة بدراجة نارية فى شبين الكوم بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPMjV4elgyaGRwZFQwMXJyWUk3Ui05VXRDcEZxdDMtaE1Dd0xFcDhrczBoN3k1VHV5WlVVYl9McnJ2Y1BtWklCVDdiZ0hZajBNbXQxLWk4NC1oa3gzUUZ5dWhJdW5Bd2NVZkJRVENFdHJRVWxtRWhlWEZNWE5GN2dPTnJ0Y2wzbWl4UlhtWENZSlZGNWIzdkZaUzEyZTJuZk1WUzY3VDhPM1N3V2lBRDlTaXMwcVVjanY0M25EUmFhM1Z5SkpLYmp6eFZoNGFyUkVYZmRUUHp1WHFGU3RwRzF3VWJXdEhCMzRHRjVMb0ktenpkTDBjS0JTaEtVWmI5cGZTZGZESjZoQ052UUFCTzh3OFpIeWU3OU1LZmY5dkFOWjBmUVk4TkN4U2dvZWdfdHktbGI0OXlnM0NlTnJBRmlTOXQ0ZTktRE9WNnU0WndIV1NSa0xUb3Npa2VhcUFfazVJRDNNajJUdERCWnc4ajV0cWZqQnhFOFl6M3EtVWl5OVRCbWZKR2VRRFE3U2JydDBreGlQS09maC1PRzZXTDdaTjFiR2M3amFvX0R5Ykw1b0tvRGRiRGJKRk8wRlR1Q1Bjbm1Ud2lRMNIBwgNBVV95cUxNbmdaTkxqMU1abG93ZmZOWkNMZG9ySVJuNnJCRUpPemxLYTJRUEZJN1Zxal96a2QyUzIwcUFXY1d2UHFCalQ3WGotWFNqdFJxeWQycnFSOGJrOHdwbktSWS13dzhDQjhNdlRPRmNXNXdJaEJET2diOERBYnZ2MkxNUVVhZkE4UHpsQlRNbGpDNEVjWHdDQWpzT21FTk5CalEwTE9sYl9UZVA5d2FtMWRyc0xpSDM4aEpYWThJZlNTdVQxNjE3ZWN1ZXNzTzFLZXVVSDROLVRKNkdjN29YU0RISzdnclh6RFl1aHFfTEJUSXhtWE1hUS16QzlMbXlid0dsbmE2TVRRd0hYQnlqQXNJU00tN2MyNUJQaVBjMldBczVGZzZhR1dlQzk0VmdYU2VuNTMwTDYyeWV5QVlBTy1XdGdPdVhXUWdTOVZzYmFDWHFuSzdDQ0lHUElsdk8ycWdNMlROTTlIRDhlVEFqU3RxeGVxWmV6elEwMTJXZVE5V2tRY2xIM0lvVVVXcVh4Q01UZjJZSHZoYkFQVnE4RjVZcWowTExxZmZMaklScVBZQl9jR1JKTWxpTFhZRmJ3OUxWRVE?oc=5",
+          "date": "Fri, 25 Dec 2026 16:02:00 GMT"
+        },
         {
           "title": "فيديو يوثق سرقة حقيبة سيدة في الشارع بالمنوفية.. والأمن يكشف المفاجأة",
           "src": "بوابة الأهرام",
@@ -201,40 +213,28 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBadDdJODRGWnFuS1h0eVJVb2dON3AyRzJfeUJpdlNZY1Z6UGhPelc5ZEtIV25KZUp5LXlwbjZBYndtTFFRYlNV?oc=5",
           "date": "Fri, 25 Dec 2026 13:50:00 GMT"
-        },
-        {
-          "title": "كي لا تفوتهم الجمعة على السفر.. رجل بالمنوفية يقف على الطريق ليرشد المسافرين",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxOdHhJS3ZxeXRxa0JxdnJ6ODJmUFBNSm90TUhIRVJzMzJzbkozWE1OMnNKN2JpcTdTRGhwMWpPN2ZiY2RDTmZxOHhXdXVrVDhWaldmNFdBUGJhS25JZ1R4c0J5NG5iWl9vUUh5bEVaR256RW1yb01ZWlM4a3BjbVktN0hxY1dZRjJUcFNXSDlRWFVVMGVWdXJFdDlVcFZTN2VhUDVKMXZNOWc3QXlSeWh3dWhrS0t6UGRIUHdEVVBJRlZYeTBRNElSX19xRE53TDFxS2JjM2hrbWQyejlwYXZFMEJORWxHTHBvRTFOQzBlUmhicWxCZGtMd2tJaHpjV01kbTEwYk9pSUJFVjNhSmpBdm11X05xZDVmUWF2c1dJRjgzSzN0aFE4SXRqbVY4bEx3YjBFODlveDBLZW1xVUh0Nlg2N2R5REZjR21xeUlIYWJ0bmdwZWlFc1AydUtXNmV4dTFSZ1gxM1dZc3hxV2hrbmV2T3FtVmg3cjhRbEhHcEE3eFJVSUdpNGphS2dIZ1I1bFUzV0hGUTR0Y25SOF9ncWpCa0xUUUZHNFV4dnpmOGxZaExPUDlMVkNwNTc4aWR2THhwemI3VUIxX0FPZFRTcjA3UlhrcExzUkFJQkZiVzN3OGs4N1QwNUVESFNRQ1BYcUt5NnpGaXktSTZ5WURZMURtRXRsSGZ2RTRZYjR0ZnZaOURVazdPOHNsYjJEcDgzSE0wZko0OEhoMjU3ei1CNDVJZXFFbnVfVUZET2Zxb05yaW1DRVhKQUMtXy1zMUM1aUdBNEdadzlkUEZSSVZ5VE9YQjZUSU81ZzVTR3BKb2tqVGZz0gH6BEFVX3lxTFBXR0tXb1hUOUlkVm81bEZ3QTRvQ0JyVGZiNjR5Z0pfcWVVRUFpTXlRUVM1U044OTBpUGFoNHR6QlZtYkJpVWVUNzdvOGFreURzWHZLWE1YRG8wakVnVmlCQlp3RkJOU3J2N2tybkNWS0JUNURaYWZGV0h6SHBpME1WLUM1ZUdYcWJyaUlHbXBuSGd4bHVEUUJYOV9HUDl2LUo3bUdGell1YUV0WGkwdG84S1MyMUpxcmZPVDk1UkJ1RkRRckR4Tm9PZWpwQmszb0Y0Y0xpc1ZyaVFpRG5aMk9IeGlGbFlvRVVFUUlpdWNhNVFpSlVHWjE5SVdXNlNRVTgySTMwdzBzRHMtTE1HM2Mwc0pfdHN2TVBLMFViTzU1QmFDUjZIejF6RloyX09SR1hWUjJ3b2M2b1NKTS1IcmZ4VERwb0dnWkNOaG84a3hDbjdYSzl3aGhUWktSbm5mYmlUUnQwbkxlYjVFSEJmbEdzdEN0azh3Ri1nQkFSVTJRZnFSMUsyd3JVSGxsSEZraEhTQmpUMW5kX1VpNWcxWmdQaklBOUh6dmJyYzBybEhVYUVsN050alVYWVhaUklqd3cwMjJjdmdxalVPc3pEcWRTNkUwdHlYRlhGVHBSVVJaV20xMmlTeHctWVpEMF9UU1MxU3NJWTdYbjdYUVRJZ0NNVTQ4cE1pMGJuTktDbW1QbXNNQ21XNlp6THRDVkdwNDN1SEotZWp5dlVlQjRJeWxVNTZKdElSMTgwQXp6NUtXU3dVTExsSEo3Ni00X3VEb292a2FzdXVZUXpGeGxsLWpZSHA3czFoX3BOdkpsQzJBbGtzOVhfMXFCS2c?oc=5",
-          "date": "Fri, 25 Dec 2026 12:52:23 GMT"
-        },
-        {
-          "title": "المنوفية تستجيب لشكاوى المواطنين.. صيانة أعمدة إنارة ورفع مخلفات وإصلاح مشكلات صرف",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNOFN3QU5Lc3FJTm16WEZrYlloakpvTTg5dG5PckR2RkRGdURKdWY4U3B2YXZEMHRPYkVaZWJvTk5FOUJKNWtkQ05SVk5VekRpZ1pROXZMN0VoTG9ja1Fpa1RzMjk5UUotaVJoLXVoeTdlbDZPUW1OSHZmZzNLakhUY0R0aERhVEY1N3dMdkVkeEdNdXJMMHF4TDFzcDlndGxpT1ZJblg0MENyTkFXekhMUUMxbTVxWXRpN2ROSEdVZkNSTnZaeXMxR2pJdDRuMjdLaS1HZFZHWHZqeVpCWHBJNVJZMnRJN0hXcmtXYXp4X1dGLVBUcTlVLTY5ZXU1NlZ1b19KSzRLSXpQUURmWDBYSXY3RmRBTUhPQ185NzdscFMtOUdKcHBsSXJOams5dHpkRjZWRE5zSGFxdUpPaEJvV0s1aWw3bXY1c0hjaFBLbFltWk9ZNjlqRktxVXhKTHlEaG9aaTZna25BT0JEbi00bWE5Y3hCemRhRkYtcGlwWkc0Y3pTdGYxWldhNG9KdTJZWlF5NGpfdUJKUU4xcmlvcTgxem1kWkpyYmVucU83SldvRndLMGFjcUE2amI0U21ZYnMxRHhNaXE3SVRZa2hiUmIyMkt0TWRTXzlpNkRsVDhyOGItVVVaZm85N0F5aHNETVhSTWtELUxyeDA0eXB0QTJvR3N6YmtDbTJELXYyT002T3Y2VVBZQy1TVzZmXzBMT1VyZnVKdFZheGRXNFg1dEJiSlMwWFJXMEdsdTFEZXJvcjBzZ1lTZjBvN0s3XzNHOU5iZVIwMVdkMnJpQnE2RF9wcUt2Vnhqb1NrVTV3RVZYUFlwVXpQNVlUSmxFYnR4RzJGSFNn?oc=5",
-          "date": "Fri, 25 Dec 2026 12:45:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "5:30 م",
+      "updated": "6:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6394.0
+          "ask": 6429.0,
+          "bid": 6406.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5625.0,
+          "bid": 5605.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4796.0
+          "ask": 4817.0,
+          "bid": 4800.0
         }
       ]
     },
