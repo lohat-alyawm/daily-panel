@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:36:56+02:00",
+  "generatedAt": "2026-12-25T14:05:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "21° · غيوم متفرقة"
+          "value": "22° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · غيوم متفرقة"
+          "value": "20° / 9° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "13:36",
+      "updated": "14:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "13:37",
+      "updated": "14:05",
       "source": "Google News",
       "items": [
         {
@@ -160,10 +160,10 @@
           "date": "Fri, 25 Dec 2026 10:59:20 GMT"
         },
         {
-          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FanF4Ym84bVlQd3pqQ3RmcUxKS1hqb1BTanU1QURNdURMNGFQdkNUYTMxVEE2Z1dJQ3FRSEtJYlVhODBNM3pJdkN0R1k2RWExcnc?oc=5",
-          "date": "Fri, 25 Dec 2026 09:30:49 GMT"
+          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه وربط البحث العلمي بالصناعة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YOTBSZVVqRFB1UzZfTEtPbGJVQW9wT0Z2N01ocVVzWV9lS0pqdnFnX0s0Q1hiVDhiN1c2NkZld0w3cXhUTzNV?oc=5",
+          "date": "Fri, 25 Dec 2026 10:17:00 GMT"
         },
         {
           "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
@@ -175,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "13:37",
+      "updated": "14:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "«أوقاف المنوفية» توعّي السائقين والركاب بمخاطر الطرق في مجمع مواقف شبين الكوم",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04MDNRaXMwaS1zX0QzOGszRDNYcU9tSnRTSUhibWFpcERPU1hDYllTazh1R240NVo2RklxN2R6eGwxdXZvT3BVQ3dQYklDTzBjSHd5c3VfdFhSYkdi?oc=5",
+          "date": "Fri, 25 Dec 2026 11:55:25 GMT"
+        },
+        {
+          "title": "بسبب أولوية المرور.. كشف ملابسات فيديو لمشاجرة بين 6 طلاب أمام مدرسة في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WDBBVkxsVzBTY3lFZkE4NmZDOGk2U1Vnc19Hb3lHaWE1ZTRBcGVkaUpwdExLNHEzY0NOeU5BM0MxV2xMRWxoM2poTnFlUTBNNnRhc0NrRGZlcWYwTHE4?oc=5",
+          "date": "Fri, 25 Dec 2026 11:36:00 GMT"
+        },
         {
           "title": "تموين المنوفية يحرر 189 محضر مخالفات مخابز وأسواق",
           "src": "اليوم السابع",
@@ -201,35 +213,23 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sLWlGT2hrb1cyMkpnd3dkV01oa1lJVjc1WTE4TjJFbjdDOWRsZEx4YkQzT1RvUWN1MGwtVXVpaS1rQ3hYeXp4ZWx6eE4?oc=5",
           "date": "Fri, 25 Dec 2026 10:30:00 GMT"
-        },
-        {
-          "title": "المنوفية تحرر 189 محضرًا تموينيًا وتضبط 4 أطنان نخالة و100 كرتونة أغذية مجهولة المصدر",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pS1NUMXlZbExBRGZJSVpzeWtrNndyWEVkMEZacHNrQzRxZXhNT1h6a2ZiM2hIRURLY1RDTDdJZVU5T0JtSXJ3UFlBMS16QUlBS1E?oc=5",
-          "date": "Fri, 25 Dec 2026 09:53:02 GMT"
-        },
-        {
-          "title": "ضبط 4 أطنان نخالة و100 كرتونة أغذية مجهولة المصدر.. وتحرير 189 محضرًا تموينيًا في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxakhYTXVhbkFPenhzYW94dkdTS19VZU9PQ0dDWkV6WndwbHIzTlhBQUdNaDJWbjFaQ3NpWDZPUFdXZW1yX2F3Wlc2a28xRC1mWlZrX1JGSWktOHIw?oc=5",
-          "date": "Fri, 25 Dec 2026 09:35:22 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "1:15 م",
+      "updated": "1:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6406.0,
+          "bid": 6383.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5605.0,
+          "bid": 5585.0
         },
         {
           "k": "عيار ١٨",
