@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:41:31+02:00",
+  "generatedAt": "2026-12-25T13:05:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "12:30",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "12:41",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "12:41",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجامعات المصرية تستهدف التوسع بفروع خارج البلاد لتعزيز حضورها الدولي",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNazZQQmZKVXVqcU9nZHZwbklqM2pUbGJ5NnlmQnVzZmRtckhMZVQwYW5tOFJkR0RUXzB6Wm54V2lzUllVR2tLV2x0R1RudmZRcEN6cGQ2R0c3aVA0M29ZT096cjFNcm40dzVxY1pXY0M5RnliOE1aWC1URGhXUUd3ZGIzT0J4elVRTmFZdnV2QTR2dnNEWnNDWmhKLUtXWHJfUjN1aFk2aEpvUlpFOXN5NXJMNVFISFVZclAxOHRjTVJTbWdOQTlneVVnc0RrcXo1RHZERC01aTB2VXk4OWVlTEFQNnRWSGhYZ2xxb2F2NXRHcGhCYU1Bc0RjY3BMOWlFbVZyeGk0dER6d1I1b0xXUE83UngyMkJOc0Y4TDdpR09pSktsWlgyYjhnRVY3RU1PQUc4VUYwYkxRWHlMMU5hTGFOeXBBV25PcTR4VXdQOUJSOHowcUtDd1Q1d0w1Y2pqcmxQa1UzdXBzeWQzQjZGUXdtNmZVdm1vQkRlenZ6VUo3aTdWNS1OeVhtd1VXclBHcExRWkFGdVZfang4akE?oc=5",
+          "date": "Fri, 25 Dec 2026 10:59:20 GMT"
+        },
         {
           "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه",
           "src": "بوابة دار الهلال",
@@ -164,20 +170,26 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPTVVZTHBpeExod3BveUt6c1ZuOWJrWmxocUw0X0hZVmhVeHItdk4xM05GcHRWeDRCZ2h4RDFoRTVwdXE1TzduVU50OXJDektUeERJdnNESFQ1SWtYX3cwU2I2SjBlVURkMFFzOVJ6Y0hwNmxxMFRkY05oUG44Z2FfQkpuc1htVHg5bXNRWWYybWR0dEIwOWM3WDR4S0ZYRUt3MW5sOWdtYVJLVzZGWlZxN0tPUF9HU0prclJCbzFDa1lhOGV0ZXFudmNycFFzeFltSS1taUs3VlZrX0lxeFIyOWFnbEpOYkNvYUY0NUIySGxmb2VGZjFQdTRvc1NQRjUxVWZaa3JCU004OUdiZHI0c3FMVkZ3WjluVVcwXzJERi1JeWlCbzNFdUdmUlU3WUhybW82c3REVERqLVo3VDQ5d0F5Mm12amhnX0dnQ2xGV0hDZk9pM3NsRXg4UFBzMW5XTUIzb2xIb0ZSZVNGMktKMEJDZWtaQUtaajk1SUZKSVAyMGF3cVdGRW13ek9Ndk5TeXg4dXV1cWpuRFhFYXlMQUdzZXJMT083Qmo4TWFwaG92OXUyUDR5UDBPRHU4bGVnVDM0czcxVkRBQ3BoRk1tZmZZQlpkVElnZ28tUTFxYi04blFVVWVJ0gHiA0FVX3lxTFA4TndvYnZHZ1pGYmJkZ3YwWXpoTkhDSDV6MVJ2Q0J2TmZVTFBfVEJheG1hSHYxeEFZNzFRYWFHNEpyVXRGVWRMWFdMOE9zVmd3XzU1X1FIdTZmellpWm9JU2lTdGxVTHl6QnJmOF8xT0czanZlZFpxVHh4cW00dGYyRkxPZ0pRYm56ZTZ2UjhWMzlBZTl2cl9YMV90dHRBekpLOFZkS2JsSWZQSGhrQ3otSUJZMEtvMVpBeXhpaTQ3NWhvcDZkdXlxMVI1bXBncDZzb09oY2N4UlpNT1BGcVV6Vkpza1UtNUZqTV8xV0tRSy1Da0FLaHdzWTFjc0N3WXAyZVF6UG80WW56VHRUVExkZ3JMSmlUU1RFVXU3LWJLdVZLTUU1aU1UT0RuMHU5dmlMck9sZzVZRENtOWI4Rl84dXM1X0doREhVN1pOQkZZWHp1QzNpa1l1WElGemJMREpEd0J4ZmQzRE1rdDZwVkRtZWNuSWtxemYwb0xDYVVoSGZpWG9yVjVFLWxUaGRyS3NEbVRJclYtdWdCVEpROFVGeF94SW01NUJORzlZbk81VEVqVkZMaFJ0Sk1BSlRjeXo1SmxWZGF4bmN6aW1FWGdEcWptQ0FuRm5nc1haQ1ZVamlR?oc=5",
           "date": "Thu, 24 Dec 2026 13:02:00 GMT"
-        },
-        {
-          "title": "فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxObk5ZQnRXM2xGaDNMYnFvNW9jSlZkcGlrdFVHVHhyTzdoSWRvaGpsX2tSaVJpRzA4MGRCUlNOOVZmQ1pLVFIzSTB3MVBRQ18tQ0FQQmRmSFFNLWJ5b1lRYzhJV3BELUQ1ZVotaEcyMHF6d0VwZG5XT0p0VFE0NW1SbUdkdEhGcDdFM1dMZ2tWMkpBMVhocDBrNGZZZHFyR1pnbURSWU1COUlJd2JlUkdOMWwxNHVfR0xBX3BnOUpyMDIxOFBfVllCMmVtcWx1cFYtOFhNR0p0c0lfZ2NkQVFaQlJVajY1c0pCekd1bVktX0hFZUx5Zl9jRmdXWHZldjdWRmNqcDZrY2tGYXU0LVhnTXlTcDAzcTBpLWFIWllIQndhd1E2dE9VRFg1SW1ZeTJqVi1kaGVNRFZCaGF5amZtcm5IQWo1RDRJalYwRUJ1WkliZXdpTXN5N3lXM3R5VHZ6V1otLTFDN1VwLVZIbm1FQ01lVzA0S19nQjI2ZEtPR3hPZlZvaDVEb0d3ZnkxUHIteFBiQVh4bGR3WGJxM3pqN0NiYlU5dGQtN2lCSHJfZlIyS0tTak5jSkpiVlJEUi1FYmVHeTVaVnB0cUFCaVZzbWVUem5FZTJ5QmFBYlRjMDNNb3QxV0lWZFdGT08xNnA3ZU9WN3htQk5mWE1XUWg2MzBjcHpPRm91cW5TQ1MwUkhUQ0VkTG9WeXdRNmFjdjRxRGQ4dHl6UTkwZ0hDOGU0d0tfd3ZIUjNEaWN5TWdOTHdxMVh0ZHE5VXM3bXh2dEdlWG9mMEVTQ1FhTjdKT1E2bERxcDM1YjJ6OWxkVm5IVHFMakRGWU5RWmNhc0JYTlZYRHZoWQ?oc=5",
-          "date": "Thu, 24 Dec 2026 12:08:07 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "12:41",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية: تحرير 189 محضرا تموينيا متنوعا وضبط 4 أطنان نخالة خلال يومين",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92M3hiOFN4bUpWN1RtckR4LWYyVm5yZUE2YUZyT1hlbVhYR21qRFpPUlZDejlLMXFyZlVnNlVzOWpHSWV2dkhmbkFad0lFNzhDU0E?oc=5",
+          "date": "Fri, 25 Dec 2026 10:57:17 GMT"
+        },
+        {
+          "title": "إصابة 4 طالبات جامعيات بالاختناق إثر تسرب غاز بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xMmRINE1qMGxvSGFIWElTaVdQMkQ5T2VqYWpMZHFCNUNXb1VnVE9mX25lTG9WNS1ZM0xObDFCNFp4T1R5RnE0?oc=5",
+          "date": "Fri, 25 Dec 2026 10:36:00 GMT"
+        },
         {
           "title": "رابطة العلماء المصريين بأمريكا وكندا تُكرّم رئيس جامعة المنوفية.. ووزير التعليم العالي يُسلمه درع التكريم",
           "src": "البوابة نيوز",
@@ -201,24 +213,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxONnlGY0JHNFJHYkhyd3ZCMXlXeUZ6elN6NEQ2MHdqOW9veFM4enE5QjVjZUpJcGZBd2dieWdleG1OR0tsNWowNzZQanhOeEx4dlBzOU0xOXpYdVZncEQzeVZzUGlGT0dMaUhjN2U5S2pBaVEwRm1LLWpGVnNrV2FHNnBUQkdXS0hYTEFDZUE5b2RTb3U0allBdjlTSkJHTm5XUWdyQmFac1hMOTFGY0dDSFJpMmNPcmdDQ3ZlaVlXTkwzM1RFWGMxWnlFei1vcWY2RUo1T2dZck1Mck91eHBENmdvLS1RMnh6ekktR2hHRUNYMjBQVlJRU09ULWtEdXh1VV95OWFQdEhkNzI0RExTS2VwOEthem5WU0F5dW5mc1BjSmRSZ3BnQmM2ZXhjUkxmVzJEUWtDUkRmOWRwWDNHcWxhcmpIcnc?oc=5",
           "date": "Fri, 25 Dec 2026 09:34:13 GMT"
-        },
-        {
-          "title": "حكاية محفظ قرآن يعمل دليفري وصندوقه منبر للوصايا النبوية بالمنوفية -صور",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOdnZaemMyLU9IX2o3LUt2QTB1eEtTZERnbi10RzZpckVBdE04TVhyclpkelNNeGhMVEcxLWdLSnlkRW9VeElmX2p2a0R5b1cyU2FXaHRsSDBnSU5KOTNJeDJRUzAxaFV2d0RycVhyUkpQZlVPVVhZZWI4MDhpNl9Dd3ZYNmtZRHZNTi1Cb0FuOHFpcVV2R0V0TVVKcXdnZTVMN1hzTTRYOGZJRlRlOWNfa2tjZ0NsdXZJalo5dlN5YkJVd0R5bHZnTnlsSkVBS2NtbFo2UjVFLXdHVzMybjR6NzJLVFk5dVNvOUxuX2hPV210V1BYX3hRMnNhUGNOUEc2M3lMYWpDUDdxNWFqSndGNTVDNjVPWkQta3ZhZDBnMVNqOUcxVDllSGhkcjNGckh6eUJmbFQ4R0t4YzNaYTUtS0NqSkZWcVp1T0RQMmRwWW9SeFpuT2h5TGxaZW9lSlYwWkhqZUJhNFJsUUgyRVZrMHRjSW9ZRTlqMDdrYmRWcEU2Wlc1N1cyWU1ZN1lKVVBkbVItVmhqMnFMUmNnWGdDYU9FNFFkdWZnMC0waUpzRVZ2T0szLWpYbDNJMWQ5Q0F0cnBneFdRVURiUGlja21wdFgwN2UwcWZCNkl4Sm1iZ2w3TDY0OHYyOU5CSEFlMERjb2dpejZad29DUjdIbFEtYnM0Q05PUUVvYjNzeGs1bFB3dkJBbGRiMXJicDMyS2FiMHZweTk1MkI5Q0ktSlMtU3c2NnpieE5ZS1ZVM213Zjc5WVphRUF6SXdoNUt6MWg2Ny1CREpyV1BmQkxQTU9QRkhBMGNHek3SAewEQVVfeXFMTk1kRlhmUWVvaHFzTjR4RE9id0hjVWhXazZiXzRJZmE4eWJLXzlGdWFBVG9NdDVQcE5zOWRnU0hTWUV2cHZYYXI0NHNXVnowRkFfemstT1otOWVfUFhFenBtRHRXeGwwZzF4X1BVdi01dlJ2Tmg0ZmZwTkRuTVJHU1d0Qi13b0tfUjlTTDF0RkFKa0YydURoZVFnRl9JdVUycUctUnJZQnRLb3poWXB4M2xPS0RzenFEdHVtcnJtUklNLWE1Qkd5bjI4LUJ4endtMjJoLUxTeUdqWkJTdGVtc2FzOXA3V3N5SHBFd1ViRHZaQVB2ZnBjMDVlQVlMNG9xSzl6ZzcxWUZyUkZxVnhUd1hxN3RYMmdqbi0tRmtTdFJzcm16MlJBM1hXb01Xd1hWZjJQZ1JzVExlN2hVNWxWOUFjeEpxektORkl0dUVuNWJReTRCSy0yejZvTE5MSlBndkhZTUYxd25XN1Z1UWRMaEZ0c0xQSzJNTktpanJTRE1JVWZkSldLOTFkYXRrTkU1SHpCV0l4UndsS3UxdThqWnBLVlgyY0RwSHVsWU5DbGg0ZEp6dmZETFJPb2I3VlFkalV1eEg2ZHNDSEVBd0M2bE13UzQwSWw1OVhLUVE1WGNnVTZYNWtkMDJKZmdBS1JlQkY4d1F5RWVOUFVSeGpPbmdncm5EcHRiMzA2eWFLQ2V0Nkk5YjhrYW1RMnkyaUY2aC01Ujd1VjhYT0o2WVMzRjVUQ2dldHJSd2tzMFFKMVYxbWRyNjN5RFJiUER6QmFlU3NTZmxjNnlueTRvNmpPN01jMHpUWS03SmxITEg?oc=5",
-          "date": "Fri, 25 Dec 2026 09:16:31 GMT"
-        },
-        {
-          "title": "ضبط شخص بتهمة النصب عبر صفحة تزعم استخراج رخص القيادة بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQeG5UNzZxVHR0U0wyTGp4Yk53T1hxbmNEWXlRYS1MVjFFb1UyUmROUk5FUG1PYUw4QS1sLXc1TXQ1OFlxMWtPTVV4Zmk2bzZLVm42TVNWUmRFZmNyRURjYVJONTRaNnFWQzBhOWlDRHhydTBTQ0UwNlppZU9ZTGRWZVI2WkRkOHBsZktELXVuTi1lbTRIT0I0UjVJNkN2dnM5bDExTVdmT1RzUVJ3VkJDRG1JTTdOUnlpQTh4bGk1OUtJTlRJdEUzcWpZYWgtajJsTnY3TDBVV0Z5NGZ0OU5GbVNJbndPa2JBZ3dBMUVfMnpwMUpwRWtOY2YtbjQzcWJobi1DU3lCNHMxcGdudVVQVUFtV1FHVjRUX0s2eFdBSEMyVmR0VHJVUmo0a3dXUDN1YUNYaW9VaXY1UmxCSmhrQk56b0RYSnJxakFjc2lESWRRWnQ5bFBCb0dHLTdlWmhVUEJlNVZjdl9SbGNVQ3dmV3dYMmdVcENUTmpIN1ViSVg4VHd2QTc4VXlOU3owc3U5VWpyZ0psZzZUNUMtVWp5U2s2Tzg1S3U1Njl5NE5OVTFHR2E4YkxJT21oU3ZZb010NEtrM2hLNA?oc=5",
-          "date": "Fri, 25 Dec 2026 08:07:19 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "12:00 م",
+      "updated": "12:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
