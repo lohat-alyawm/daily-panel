@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:07:08+02:00",
+  "generatedAt": "2026-12-25T17:38:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غيوم متفرقة"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "17:07",
+      "updated": "17:38",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "17:07",
+      "updated": "17:38",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "17:07",
+      "updated": "17:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "فيديو يوثق سرقة حقيبة سيدة في الشارع بالمنوفية.. والأمن يكشف المفاجأة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0VUE0SUE0Rmt5V1dyNW1fQmlVanRyUlBhMVVsOHFtaFozc3BwUW5MR2F2d25KUDhzLUY1bHNvS1ZXa0txeUt2cFBiLXF0MlF4Wm9pMm13?oc=5",
+          "date": "Fri, 25 Dec 2026 15:17:00 GMT"
+        },
         {
           "title": "ضبط شقيقين سرقا حقيبة سيدة أثناء سيرها بالشارع في المنوفية",
           "src": "مبتدا",
@@ -207,12 +213,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNOFN3QU5Lc3FJTm16WEZrYlloakpvTTg5dG5PckR2RkRGdURKdWY4U3B2YXZEMHRPYkVaZWJvTk5FOUJKNWtkQ05SVk5VekRpZ1pROXZMN0VoTG9ja1Fpa1RzMjk5UUotaVJoLXVoeTdlbDZPUW1OSHZmZzNLakhUY0R0aERhVEY1N3dMdkVkeEdNdXJMMHF4TDFzcDlndGxpT1ZJblg0MENyTkFXekhMUUMxbTVxWXRpN2ROSEdVZkNSTnZaeXMxR2pJdDRuMjdLaS1HZFZHWHZqeVpCWHBJNVJZMnRJN0hXcmtXYXp4X1dGLVBUcTlVLTY5ZXU1NlZ1b19KSzRLSXpQUURmWDBYSXY3RmRBTUhPQ185NzdscFMtOUdKcHBsSXJOams5dHpkRjZWRE5zSGFxdUpPaEJvV0s1aWw3bXY1c0hjaFBLbFltWk9ZNjlqRktxVXhKTHlEaG9aaTZna25BT0JEbi00bWE5Y3hCemRhRkYtcGlwWkc0Y3pTdGYxWldhNG9KdTJZWlF5NGpfdUJKUU4xcmlvcTgxem1kWkpyYmVucU83SldvRndLMGFjcUE2amI0U21ZYnMxRHhNaXE3SVRZa2hiUmIyMkt0TWRTXzlpNkRsVDhyOGItVVVaZm85N0F5aHNETVhSTWtELUxyeDA0eXB0QTJvR3N6YmtDbTJELXYyT002T3Y2VVBZQy1TVzZmXzBMT1VyZnVKdFZheGRXNFg1dEJiSlMwWFJXMEdsdTFEZXJvcjBzZ1lTZjBvN0s3XzNHOU5iZVIwMVdkMnJpQnE2RF9wcUt2Vnhqb1NrVTV3RVZYUFlwVXpQNVlUSmxFYnR4RzJGSFNn?oc=5",
           "date": "Fri, 25 Dec 2026 12:45:32 GMT"
-        },
-        {
-          "title": "أوقاف المنوفية تعزز الوعي بالسلامة المرورية في مجمع مواقف شبين الكوم",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQa1liZzBJTFNIalFHc0RuN2xkSm1pOHJ5Q2JIQ01OSUVyVUJQU015VEswamRxaE1GTFloUlBoMVVubHhfbGZrM1Fyc0p0b1NWak10SklNdjB6c2k2TmdJVkplT2xJbTRUVzA1bThlWkQxM3B0cTZOeFVWYlpkQ1dmQkpubl9kTzNHZjdOZ25TU3B6ZXdVenU3QTNzbEktZHJuNWUyR2xNNGhfWnBMMnJuN3NncWJIWTZENms3c2JUeXo1UUJZbE1OZnN3czhoNy1yNmNRRXM5bDYzbHVkYTl1RjV5VEYwdUE4U1VleDdTX2QzUVBZRWxoZEFPSTRQUXJ5ZERlbHo1MGpGNjVSUUxTZ1p1ZTdlNWJfUjF4bzM5cVR5azc0MkNNN2EzbkN4ZlRxNHp1dnZHVUNlaUZfeFNoQm1pVUFuVF9JVXJKRHhaeV9FeFI3NnZxazIyaVhpT2tva1lGUlNjQXpuekhPZW9hVzVpMERUc1JpNG9GNE1R?oc=5",
-          "date": "Fri, 25 Dec 2026 12:20:41 GMT"
         }
       ]
     },
@@ -228,8 +228,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5595.0
+          "ask": 5620.0,
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
