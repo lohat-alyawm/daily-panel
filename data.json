@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-12-25T23:32:51+02:00",
+  "generatedAt": "2026-12-26T00:06:00+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "source": "FilGoal",
       "items": [
         {
-          "t": "13:00",
-          "home": "الشرطة",
-          "away": "القوة الجوية",
-          "comp": "دوري نجوم العراق"
+          "t": "14:30",
+          "home": "أستون فيلا",
+          "away": "ليدز يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "14:30",
-          "home": "ميجا سبورت",
-          "away": "المنصورة",
-          "comp": "دوري المحترفين المصري"
+          "home": "شيفيلد يونايتد",
+          "away": "ميدلسبره",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
           "t": "14:30",
-          "home": "بروكسي",
-          "away": "الداخلية",
-          "comp": "دوري المحترفين المصري"
+          "home": "بولتون واندررز",
+          "away": "بيرنلي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "14:30",
-          "home": "السكة الحديد",
-          "away": "فاركو",
-          "comp": "دوري المحترفين المصري"
+          "t": "17:00",
+          "home": "ولفرهامبتون",
+          "away": "سوانزي سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "14:30",
-          "home": "ديروط",
-          "away": "الترسانة",
-          "comp": "دوري المحترفين المصري"
+          "t": "17:00",
+          "home": "وست هام يونايتد",
+          "away": "نورويتش سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "14:30",
-          "home": "غاز الشمال",
-          "away": "النفط",
-          "comp": "دوري نجوم العراق"
+          "t": "17:00",
+          "home": "ستوك سيتي",
+          "away": "ريكسهام",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "14:50",
-          "home": "الجزيرة",
-          "away": "الظفرة",
-          "comp": "الدوري الإماراتي"
+          "t": "17:00",
+          "home": "كوينز بارك رينجرز",
+          "away": "بريستول سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "15:00",
-          "home": "الملعب التونسي",
-          "away": "شبيبة عمران",
-          "comp": "الرابطة التونسية المحترفة"
+          "t": "17:00",
+          "home": "بريستون",
+          "away": "ديربي كاونتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "15:00",
-          "home": "البنزرتي",
-          "away": "التقدم الرياضي بساقية الدائر",
-          "comp": "الرابطة التونسية المحترفة"
+          "t": "17:00",
+          "home": "بورتسموث",
+          "away": "واتفورد",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
-          "t": "15:30",
-          "home": "الزوراء",
-          "away": "الكرمة",
-          "comp": "دوري نجوم العراق"
+          "t": "17:00",
+          "home": "لينكولن سيتي",
+          "away": "وست بروميتش ألبيون",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-25",
-      "updated": "23:30",
+      "asOf": "2026-12-26",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "13° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "23° / 13°"
+          "value": "20° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · شبورة"
+          "value": "19° / 7° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "23:32",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "23:32",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
         {
@@ -140,6 +140,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxOLTFoOHo4ZFpHWnJuMDJLV1QzWEotaXl0UnB3eW91QlZyLXg4aUxSakNuLXFncFZia3RER1QtT3pkVVNZRXpPYW03bk9oSWV4NVJSUzFNU2J1NUt2YkZaNkhBYlpjQkdaOEliaC05eFNvZnlzRm1LU2RqVTZRblZXN3pJb0thaGI5aXNCdnhZWGZ6eUdMczBaNUlaVkEzOXU3ZkhLdC0xdW0xNk95dnA1Tnc3b3U3NEVZOTBwYjh0ZkxDQ0RXVnBwMVUydnl6RFNJRXRlUVh3TUFQNVMxRG11azVOMVk2Nk9ISmxCRExTSTF5WmhTc0NXbEpOS3h0Z0FTUEstdTZCUk9aVllFRWtuUzg1M1FyNXlhMWJfZkQxcEhBN1czU1pKb1BzWE5Eek1EUVJla1pTQ3RnNjBpdjliclpqa0dLWnBqblBWZDhvNExzUmFLZFVrb0ZBMHExbExEZVZ0X182bjZfc09WZTkxQkJBamdFY25UUTVnT0VBRlBEVnBZakZ6RUszTUZSV25mdHNSdXZMU2c4N1pCQzNNWUw0MDN1MXd4YUhMUjI0NUxpbkJkYzFoYkVsZ3hNRnZzcHBPc3AxNmI1bkx1NmY4UUlubnpOVTNxYXpZZDI1eTVFc0UtSWk1TnIzbW5OMmNCMEdrSTA5QXFINWFid1pzeW5sQXhMcjMxR1ZUMmV3SWRlLUxsZHJoN3M0aTJKU2dCaUo1QkZWRnNzakxfSm5VR21jNTlZandnWWUwa2tGbnZjS0c5ODFoSkpBOVRhaXplQk5GSGxYSnVITkdT0gHiBEFVX3lxTE91UnhaZ21Fc2xWOXloZVd6Z0dubGZhWFNZZ2xrYTNvcHFlQWdiSlEtQmNiTjVKWnJJMDJpZnd2MThETGh3ZjFxMzV2UUVDeGRzSmhyQ2VOLVBHcVNneWk4SlU1QUF3SmRUUHJsSmxFRzI0WnpWZDBuNDZHV1VYNy1pY0JDUXBaVmwtS0ZQUVQ3eXdhSVR0cDRpX1Y0SnlEdEZQT241QzhpN2x6ek16MHNqLXJUSWNGaFBQb0FrX2lCUDJncXlPQ1UzWnJIVmRmQVZqcEczTWo0cW4wclA0S1VJSHl6MVR0X1RCNWZkcGl3dERJV29yV2JKelhZbEZRVERsaHh3bjB5bTVPWlVlSElWOHdDRjlrWlhxXzVXWUxnV1hLS3JvcUgtS3FzTE1aV091b0V3b3hSaHlUTXd5dWZjSUdkNFVfTFdlMTI2dHN2RnBmMi00RUZWRnR3N2tHZDR2S2lEMUwzd3pZZmhsSGR1SFFLcENKN3RvN3hJQ25ER1JhbDg4alpHVlZIeWN3ODFoMGc3X2c5bmV2cDNrVThibjFnR0pUSFBWYmlrbEFZOWIya05mT3B5ODZDUEdsQ0xzeVFMbEFHV1hQb0VtTTNheTNsbXJiUktILUh4bEVMVkhtREd3cUpkNEFaR24yTzRyTDh5SjFWQW5fSVRUd1dVYThfc3VfX0NFSnlQdUQ1NTZPTmpTQWY2NFdfSjlBV0lSRjNtN25EYVJQZWVNdDVUcW14LXVFdVY1Z3Vla0IxNU10X3ozNE1lNWZMRkw2aDZJR2hRMDhYYXdmSld5SjJEVkE?oc=5",
           "date": "Fri, 25 Dec 2026 17:11:22 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Fri, 25 Dec 2026 15:52:50 GMT"
         },
         {
           "title": "المدارس المصرية الألمانية| نظام الدراسة واللغات والشهادة وفرص العمل بعد التخرج",
@@ -164,18 +170,12 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQZXUxaFlhSWN3Tk55eWR0WFI1enBTTkdNNXNUeW5ULVFnWXRpSW1JaFhFbUhxc2Eyd2pZdHdNajZ1RU5Hbng2YUVJc3ROdGVYU2h1N210OG9GaGpCcG9yb3ZnT3VjQ3lfaG9JcDJIWlFvdXdzbUNNOUJxQzFHdFV4WDZnaGlxUFhtdTFuWEkzUnF5VVRqU1ZQNGM1LV9GUVBvNXkyRm1qSThVVEM3cnpsRXM3X1RnMjhiaDJlM0dDeUtMYjM1UDNJbHh1ejBtcS1JanJEbzBIT2RfNDM3TjdpcE1wTGM4VDNMaVVLbUVHLUxvRVFkQWo0enhEeWF5U0pCeWlsZ3RqVzg2bUtDaDFISGJVbUFYdW52bEpQNUNHWVJydFNKMVpZeWtnLVljVnNTQ2czZlZneU9IS0xRakt5VGZ1NDJKckFDZTczdnMtZUh4LU5jMTczT2tqb2FNRlk0ZTRJUlhTZmNCYlpHNVZoamVROHEtd2RvdEVCUVZyUGcyMjBiS25sWURVU18?oc=5",
           "date": "Fri, 25 Dec 2026 11:18:56 GMT"
-        },
-        {
-          "title": "التعليم العالي تستهدف تعزيز دور مصر في قيادة التحالفات البحثية الدولية",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQSHRUZXN0Q2MyVnJGeEVyOVVzTlZRRU9sajZfUmNEaERFd1phM0xrbF93WmlSeXdBS1pfYmtpc1g5UG9salVFQWFEbUVzaGRQalhqVktaeVB5ejdJSHpqcldZdTlfSmhkaG1nNGx4bzluWTMzRWpHSW5DMHpIaDVDY3V5Ynh1eWxHZE52T2c5dmZZcV9VdHZLOTBtcFVHd1VIbXl1dEs4X0ZnLVh2aG1nZm9QbnhsN1lwUXpyaDZxT19VSWJMdkR2Qnc5ZTVZR0FyazNhdDVwVmM4dDdsc1ZLLTBlMHRiM25icnNUYUptQkx0Q2txTzNscUJ5VFRpRUpfVGhPd0g4ZFV0WTE0NUNQMVdMTmF4SmtIVW1ycjZzbXlIeHpubkxSQkxRNTM5SHVBblJMdExuUnV5NHhiT3ZNaklLRU5IV0xSRTJPRGtB?oc=5",
-          "date": "Fri, 25 Dec 2026 11:13:37 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "23:32",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "11:15 م",
+      "updated": "11:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -228,13 +228,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5625.0,
-          "bid": 5605.0
+          "ask": 5630.0,
+          "bid": 5610.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4821.0,
-          "bid": 4804.0
+          "ask": 4826.0,
+          "bid": 4809.0
         }
       ]
     },
