@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:39:18+02:00",
+  "generatedAt": "2026-12-25T19:05:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "18:39",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "18:39",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
         {
@@ -166,18 +166,42 @@
           "date": "Fri, 25 Dec 2026 11:01:00 GMT"
         },
         {
-          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه وربط البحث العلمي بالصناعة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YOTBSZVVqRFB1UzZfTEtPbGJVQW9wT0Z2N01ocVVzWV9lS0pqdnFnX0s0Q1hiVDhiN1c2NkZld0w3cXhUTzNV?oc=5",
-          "date": "Fri, 25 Dec 2026 10:17:00 GMT"
+          "title": "الجامعات المصرية تستهدف التوسع بفروع خارج البلاد لتعزيز حضورها الدولي",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNazZQQmZKVXVqcU9nZHZwbklqM2pUbGJ5NnlmQnVzZmRtckhMZVQwYW5tOFJkR0RUXzB6Wm54V2lzUllVR2tLV2x0R1RudmZRcEN6cGQ2R0c3aVA0M29ZT096cjFNcm40dzVxY1pXY0M5RnliOE1aWC1URGhXUUd3ZGIzT0J4elVRTmFZdnV2QTR2dnNEWnNDWmhKLUtXWHJfUjN1aFk2aEpvUlpFOXN5NXJMNVFISFVZclAxOHRjTVJTbWdOQTlneVVnc0RrcXo1RHZERC01aTB2VXk4OWVlTEFQNnRWSGhYZ2xxb2F2NXRHcGhCYU1Bc0RjY3BMOWlFbVZyeGk0dER6d1I1b0xXUE83UngyMkJOc0Y4TDdpR09pSktsWlgyYjhnRVY3RU1PQUc4VUYwYkxRWHlMMU5hTGFOeXBBV25PcTR4VXdQOUJSOHowcUtDd1Q1d0w1Y2pqcmxQa1UzdXBzeWQzQjZGUXdtNmZVdm1vQkRlenZ6VUo3aTdWNS1OeVhtd1VXclBHcExRWkFGdVZfang4akE?oc=5",
+          "date": "Fri, 25 Dec 2026 10:59:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "18:39",
+      "updated": "19:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "باستخدام موتوسيكل.. ضبط شقيقين متهمين بنشل حقيبة سيدة في شبين الكوم بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GMl8zbmJkSjdZYnFnUlRRQUFkajlMUWRzVGJjczJFaVRDUzZNS242Zmplczh4a1RQM19fdFB5N01KbjVGcjlKSmFLNllOZk5SRl9iNDVxbHQ0S1FpV1M0?oc=5",
+          "date": "Fri, 25 Dec 2026 17:01:00 GMT"
+        },
+        {
+          "title": "نائب محافظ المنوفية يتفقد مستشفى صدر منوف",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNRUtoTFZUb20ybC10bkpwaUtMTUxuWHZJVzVQZzlIUk9zR3ZoX0N1SVpHWVdOUlFsQlc4Q095MDZNQ05Ld3ZqTFJWbGxCVE5yaDNZanV4aVZXM3BwS2ktZ3V5QnBSY01UUldVdU5jSU5aM1lpVGI4eUFBc2JrZWFfaGVVR0o5YXVqWE9hRVplMTBKV19QM0VpNmJWN0dyZjlnNkdiQWZnd1hINTZCM0RKR1VoUWpSTVRuSGRTNVVMRWlNWkE1MUxucnNDcDJnN25jWmloekEtOVFDRkxYblg4cGxVQ250aDByeE41eEZGZlJfY251dFh2a1c1TnF6QmJYQjBZUTlaMDE5ai1rT1J3Vmx1TklpSFJSamhtTF9sV3NVel80SHA1NzUtckxodTJiZjZuYXhsRU13QnBQSGI3dHFrSWRqWGd6VjByQ3F4VG9waFp5U05DbUdhX1dxZHVuS3hDNlpLbWRaX1E5QTlKYlM0S2hncE12UDNJT2xqVjYyMXpPejMtUg?oc=5",
+          "date": "Fri, 25 Dec 2026 17:00:43 GMT"
+        },
+        {
+          "title": "مصرع شخص غرقًا في ترعة الباجورية أثناء الصيد بالمنوفية",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBdDBFWlV1cVhhMHNTemhRSF9TVndYOHpqWVR2QkJjWG5UTXN2YlkyT1NyUjdrcFBITmhvbzVhQTB2b0ZYR09J?oc=5",
+          "date": "Fri, 25 Dec 2026 16:56:00 GMT"
+        },
+        {
+          "title": "اختل توازنه فسقط في المياه.. مصرع مواطن غرقًا في بحر أبو سنيطة بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02anBDZWRTdE4xSzlxVE94cF9HcmFzQzVfd2owU2R2WURXYXdSaTZjaDVsY2V1NlY3V3NDUERTb1FiVTZkeWUyTlJEYXNpemJibmhSd084Q3RLNG1PRWtj?oc=5",
+          "date": "Fri, 25 Dec 2026 16:51:00 GMT"
+        },
         {
           "title": "نائب محافظ المنوفية يتفقد مستشفى صدر منوف لمتابعة الخدمات الطبية وتوافر الأدوية",
           "src": "القاهرة 24",
@@ -189,36 +213,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPMjV4elgyaGRwZFQwMXJyWUk3Ui05VXRDcEZxdDMtaE1Dd0xFcDhrczBoN3k1VHV5WlVVYl9McnJ2Y1BtWklCVDdiZ0hZajBNbXQxLWk4NC1oa3gzUUZ5dWhJdW5Bd2NVZkJRVENFdHJRVWxtRWhlWEZNWE5GN2dPTnJ0Y2wzbWl4UlhtWENZSlZGNWIzdkZaUzEyZTJuZk1WUzY3VDhPM1N3V2lBRDlTaXMwcVVjanY0M25EUmFhM1Z5SkpLYmp6eFZoNGFyUkVYZmRUUHp1WHFGU3RwRzF3VWJXdEhCMzRHRjVMb0ktenpkTDBjS0JTaEtVWmI5cGZTZGZESjZoQ052UUFCTzh3OFpIeWU3OU1LZmY5dkFOWjBmUVk4TkN4U2dvZWdfdHktbGI0OXlnM0NlTnJBRmlTOXQ0ZTktRE9WNnU0WndIV1NSa0xUb3Npa2VhcUFfazVJRDNNajJUdERCWnc4ajV0cWZqQnhFOFl6M3EtVWl5OVRCbWZKR2VRRFE3U2JydDBreGlQS09maC1PRzZXTDdaTjFiR2M3amFvX0R5Ykw1b0tvRGRiRGJKRk8wRlR1Q1Bjbm1Ud2lRMNIBwgNBVV95cUxNbmdaTkxqMU1abG93ZmZOWkNMZG9ySVJuNnJCRUpPemxLYTJRUEZJN1Zxal96a2QyUzIwcUFXY1d2UHFCalQ3WGotWFNqdFJxeWQycnFSOGJrOHdwbktSWS13dzhDQjhNdlRPRmNXNXdJaEJET2diOERBYnZ2MkxNUVVhZkE4UHpsQlRNbGpDNEVjWHdDQWpzT21FTk5CalEwTE9sYl9UZVA5d2FtMWRyc0xpSDM4aEpYWThJZlNTdVQxNjE3ZWN1ZXNzTzFLZXVVSDROLVRKNkdjN29YU0RISzdnclh6RFl1aHFfTEJUSXhtWE1hUS16QzlMbXlid0dsbmE2TVRRd0hYQnlqQXNJU00tN2MyNUJQaVBjMldBczVGZzZhR1dlQzk0VmdYU2VuNTMwTDYyeWV5QVlBTy1XdGdPdVhXUWdTOVZzYmFDWHFuSzdDQ0lHUElsdk8ycWdNMlROTTlIRDhlVEFqU3RxeGVxWmV6elEwMTJXZVE5V2tRY2xIM0lvVVVXcVh4Q01UZjJZSHZoYkFQVnE4RjVZcWowTExxZmZMaklScVBZQl9jR1JKTWxpTFhZRmJ3OUxWRVE?oc=5",
           "date": "Fri, 25 Dec 2026 16:02:00 GMT"
-        },
-        {
-          "title": "فيديو يوثق سرقة حقيبة سيدة في الشارع بالمنوفية.. والأمن يكشف المفاجأة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0VUE0SUE0Rmt5V1dyNW1fQmlVanRyUlBhMVVsOHFtaFozc3BwUW5MR2F2d25KUDhzLUY1bHNvS1ZXa0txeUt2cFBiLXF0MlF4Wm9pMm13?oc=5",
-          "date": "Fri, 25 Dec 2026 15:17:00 GMT"
-        },
-        {
-          "title": "ضبط شقيقين سرقا حقيبة سيدة أثناء سيرها بالشارع في المنوفية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOOHUtX0RjNjR3bDY0Wms3MUNZYVlVTFAyakpmQ2lsdmJCeUZzODZnMU1wcHkyVlFTdXhralZFekFSc2FHeW01WThISU02V1ZLbTVtY1VrOVFjZ2pPYVFMVVRBbW1tSWo2a2Y3SndkemFFcEM3Y21BUnhoRjNRRUc5SVBBUVUyZHdsUnRlSnZ1dEpCZmJFeE9mR052em8yVXd4UUI5SUo4QTVzTkNIUmVpZTl1Si1ocnZUQVVhM3E5SElVWUt5dXRBZGF3VF9CQm1relYzVTlfUU5ZMTF1UVdhSk9CbDlhOUJheEY4LWFSQm9USHlKc1N1UFFzWnhDeGwtamlWZWttdXpJOEtQbFFJMW8ySjVLRGJUZV9Ya2l1a19rZ0ZvbjZXcTN0V2lUU3MtNjJhRXNnOFJabGpPOWdoVERkY1pKd1NLN1dzQ0w3dnpmVEdKYUM3OUlVMWE0S2Zkb3JlUWk4eGpiUnVVTklGcmtlOVdNMlp4V0xMWEVmeEMxTXBQVWMzY20wbDlXa2xkOFA2OXg3TDBCeThnaFhEQ05reUVaaXJkNzdIOWRkVVFOYUhHSFFjU0JMYTFiaUdta2J2b3Nsd1VzSllsSmUtNEo3M0lUM0hWTGdRbXdnbEpKTkk?oc=5",
-          "date": "Fri, 25 Dec 2026 14:42:58 GMT"
-        },
-        {
-          "title": "حملات مكثفة على مواقف السيارات بالمنوفية لمنع استغلال المواطنين",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhUW5vdG5qa3NJaXhKLUJIQUVTbWpySkNOODY4ZXY5aS1KZ2ZTNWpPM3FQUUZMSjItejI3X2NUY1R4TUozbXc?oc=5",
-          "date": "Fri, 25 Dec 2026 14:29:45 GMT"
-        },
-        {
-          "title": "«شقيقان ودراجة بلا لوحات».. الأمن يكشف لغز سرقة حقيبة سيدة في المنوفية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBadDdJODRGWnFuS1h0eVJVb2dON3AyRzJfeUJpdlNZY1Z6UGhPelc5ZEtIV25KZUp5LXlwbjZBYndtTFFRYlNV?oc=5",
-          "date": "Fri, 25 Dec 2026 13:50:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "6:15 م",
+      "updated": "6:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -233,8 +233,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4817.0,
-          "bid": 4800.0
+          "ask": 4821.0,
+          "bid": 4804.0
         }
       ]
     },
