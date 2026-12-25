@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:43:52+02:00",
+  "generatedAt": "2026-12-25T12:05:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "11:30",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · شبورة"
+          "value": "20° / 9° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "11:43",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "11:43",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FanF4Ym84bVlQd3pqQ3RmcUxKS1hqb1BTanU1QURNdURMNGFQdkNUYTMxVEE2Z1dJQ3FRSEtJYlVhODBNM3pJdkN0R1k2RWExcnc?oc=5",
+          "date": "Fri, 25 Dec 2026 09:27:33 GMT"
+        },
         {
           "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
           "src": "اليوم السابع",
@@ -164,25 +170,19 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxObk5ZQnRXM2xGaDNMYnFvNW9jSlZkcGlrdFVHVHhyTzdoSWRvaGpsX2tSaVJpRzA4MGRCUlNOOVZmQ1pLVFIzSTB3MVBRQ18tQ0FQQmRmSFFNLWJ5b1lRYzhJV3BELUQ1ZVotaEcyMHF6d0VwZG5XT0p0VFE0NW1SbUdkdEhGcDdFM1dMZ2tWMkpBMVhocDBrNGZZZHFyR1pnbURSWU1COUlJd2JlUkdOMWwxNHVfR0xBX3BnOUpyMDIxOFBfVllCMmVtcWx1cFYtOFhNR0p0c0lfZ2NkQVFaQlJVajY1c0pCekd1bVktX0hFZUx5Zl9jRmdXWHZldjdWRmNqcDZrY2tGYXU0LVhnTXlTcDAzcTBpLWFIWllIQndhd1E2dE9VRFg1SW1ZeTJqVi1kaGVNRFZCaGF5amZtcm5IQWo1RDRJalYwRUJ1WkliZXdpTXN5N3lXM3R5VHZ6V1otLTFDN1VwLVZIbm1FQ01lVzA0S19nQjI2ZEtPR3hPZlZvaDVEb0d3ZnkxUHIteFBiQVh4bGR3WGJxM3pqN0NiYlU5dGQtN2lCSHJfZlIyS0tTak5jSkpiVlJEUi1FYmVHeTVaVnB0cUFCaVZzbWVUem5FZTJ5QmFBYlRjMDNNb3QxV0lWZFdGT08xNnA3ZU9WN3htQk5mWE1XUWg2MzBjcHpPRm91cW5TQ1MwUkhUQ0VkTG9WeXdRNmFjdjRxRGQ4dHl6UTkwZ0hDOGU0d0tfd3ZIUjNEaWN5TWdOTHdxMVh0ZHE5VXM3bXh2dEdlWG9mMEVTQ1FhTjdKT1E2bERxcDM1YjJ6OWxkVm5IVHFMakRGWU5RWmNhc0JYTlZYRHZoWQ?oc=5",
           "date": "Thu, 24 Dec 2026 12:08:07 GMT"
-        },
-        {
-          "title": "فرصة لأولياء الأمور.. التعليم تفتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بأكتوبر والكيان سيتي حتى 15 يناي…",
-          "src": "أخبار الناس اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZXVrcU1qRElrOFFoYXU1dE9FRUl1Y0h0S2N2eUg2MVYtdHFhS01KdmVQZDBRcHBibkZTd2lsdE9QalBPOVQ1YVR0VG9rMERSQkFfcVFHZEFYRnR5c0E?oc=5",
-          "date": "Thu, 24 Dec 2026 11:53:06 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "11:43",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
-          "title": "تحرير 189 محضرا خلال حملات مكبرة على المخابز والأسواق بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GWkhTMFFsZG81WkxHekNabUFzVWpnYnR3VGxRZjN4bG9ZSFFSemdTVmV2ZGVzN2VZQXJXRE45aUV2Yjh6ekE?oc=5",
-          "date": "Fri, 25 Dec 2026 09:37:15 GMT"
+          "title": "المنوفية تحرر 189 محضرًا تموينيًا وتضبط 4 أطنان نخالة و100 كرتونة أغذية مجهولة المصدر",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pS1NUMXlZbExBRGZJSVpzeWtrNndyWEVkMEZacHNrQzRxZXhNT1h6a2ZiM2hIRURLY1RDTDdJZVU5T0JtSXJ3UFlBMS16QUlBS1E?oc=5",
+          "date": "Fri, 25 Dec 2026 09:53:02 GMT"
         },
         {
           "title": "ضبط 4 أطنان نخالة و100 كرتونة أغذية مجهولة المصدر.. وتحرير 189 محضرًا تموينيًا في المنوفية",
@@ -228,13 +228,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5620.0,
-          "bid": 5600.0
+          "ask": 5625.0,
+          "bid": 5605.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4817.0,
-          "bid": 4800.0
+          "ask": 4821.0,
+          "bid": 4804.0
         }
       ]
     },
