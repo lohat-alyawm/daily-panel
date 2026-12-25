@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:06:00+02:00",
+  "generatedAt": "2026-12-26T00:37:13+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -128,7 +128,8 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
           "date": "Thu, 24 Dec 2026 11:59:17 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "education": {
       "asOf": "2026-12-25",
@@ -171,7 +172,8 @@
           "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQZXUxaFlhSWN3Tk55eWR0WFI1enBTTkdNNXNUeW5ULVFnWXRpSW1JaFhFbUhxc2Eyd2pZdHdNajZ1RU5Hbng2YUVJc3ROdGVYU2h1N210OG9GaGpCcG9yb3ZnT3VjQ3lfaG9JcDJIWlFvdXdzbUNNOUJxQzFHdFV4WDZnaGlxUFhtdTFuWEkzUnF5VVRqU1ZQNGM1LV9GUVBvNXkyRm1qSThVVEM3cnpsRXM3X1RnMjhiaDJlM0dDeUtMYjM1UDNJbHh1ejBtcS1JanJEbzBIT2RfNDM3TjdpcE1wTGM4VDNMaVVLbUVHLUxvRVFkQWo0enhEeWF5U0pCeWlsZ3RqVzg2bUtDaDFISGJVbUFYdW52bEpQNUNHWVJydFNKMVpZeWtnLVljVnNTQ2czZlZneU9IS0xRakt5VGZ1NDJKckFDZTczdnMtZUh4LU5jMTczT2tqb2FNRlk0ZTRJUlhTZmNCYlpHNVZoamVROHEtd2RvdEVCUVZyUGcyMjBiS25sWURVU18?oc=5",
           "date": "Fri, 25 Dec 2026 11:18:56 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "mn": {
       "asOf": "2026-12-25",
@@ -214,11 +216,12 @@
           "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOOGhSWU5mb05GZjQ4bi1mY0JkR2NoV0NraDJVSUNldzg2UlpWSGVpMnB3MGg5Z2hKS2w2blRvVnJ3MFpBLWlBZlB4dkxBODZEX2VpdTVRQzlCYjN0amNjVWtYWS1VRW9MVTI0WDJsS0Q3UjRVVHVpUDZfM1lvM1ljT2FETjhTRzJuM255ajRiMV9PWlNoZTNRaWNVR0JjdFB6dFlHN0FreHk1U2pKVV9uV1RMczU2WHp6Ry1QRFdYeWxtUVR3TGVpMmpMN3ZLd2lUSF80Y0M0UHZzaEtrMVVCZ29hT25kUk8xdUdtRVkxVGpIaVp0LWNwMFRsejFNWjdINkxWbUs5Qi1iMWdlWFkyZGlxZmdJSzZJODZtdF9oQl9JQTJ2Ym05TlIwcFBTSzNiTklKZjZOZXhwMzZSOWVONVE0U2VnS25XQTVFeXM2YnBLc1FmYkZCMll2VEoxNzNMcHYtRE1MbUpvenJZVTMxc2NMM1FjNzlubFp3YmNSbzhJQUtYV0h5QXo1ZFlQRFhVTEZOQ3hwV2FPdFlTN1lqdmd5S3k1ZjRvc0lGclg3dzBteVplOFRQZGNQaWRrTzdzWm1KUlMtVXZidWpGYUxDazRSS3NiQ3YtTDA1dGdPUGlKOWdyVTJXWnlONlZlUW8xRzZ3R3A4QWVDT0pMSW5ac25sZWFldUNE0gGOBEFVX3lxTE9vOE81cExvdUc1aTEzbFJOSmpBZHNIVExqMzV5MjE5WWhBTzZDR09mUUdHQ3dCTlBVVVNUb0dOWjU0MFMtVnJ0cjlieGdLb2RnQUZ6QkZIcExhLWNwd19saXV1dy1NbG5JeTNVTzlXMGRfNmlDTUNhYmJZNEVJdldzaERuQWpZOWd3THQzN1hfM2FJR04zUXgyTk5ZWGVFaTc4engtaEhwa2F5UTUtZ3ZEMU5JSnVSNXBiNzVHSm44dEE3QVRlSVJFV1BjcTdObUV2ODZ6WHczeG0wd1U2TEdpQXQ2dzBuWFVFUGF4QWVIbndfZmdBOG5PZXRLOTJZeTB6VTlhdXhtRUU3NlNSX3dJaFc4X2dlSDFtVHh5eTVBSGZKc0pocHMzcGotSnRrU0YxdWNtS2RfU1Qtd1VHcy16TTBoRDZROXZnUWhTVnlIRUFLdWVWd3dMYTdVZ3lSelZCcVhYU1hoV09McGtfMVZwMG1JRjlmZTZaNWpyc3hTd0M4ckxoYWVEaGZoQmRadVdlT3p6REVRX09nU3hXLUpPWDVZaWZsbzUwbHAxVWR5dy05Zk8wSTgtR2RwTkxQM2lfR0I2NUYzbzU2N2ctay1pMERRc2xScmtyRUdVZk9UejBwbHVORnJ6SFYzd09fRGUzSGozOTdobUxPR3FYT215bG1RSVk1YXJ5ZUdEM0E?oc=5",
           "date": "Fri, 25 Dec 2026 18:13:38 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "11:30 م",
+      "updated": "12:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
