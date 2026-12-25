@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:04:15+02:00",
+  "generatedAt": "2026-12-25T10:07:32+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "10:04",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "10:04",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "10:04",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط شخص بتهمة النصب عبر صفحة تزعم استخراج رخص القيادة بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQeG5UNzZxVHR0U0wyTGp4Yk53T1hxbmNEWXlRYS1MVjFFb1UyUmROUk5FUG1PYUw4QS1sLXc1TXQ1OFlxMWtPTVV4Zmk2bzZLVm42TVNWUmRFZmNyRURjYVJONTRaNnFWQzBhOWlDRHhydTBTQ0UwNlppZU9ZTGRWZVI2WkRkOHBsZktELXVuTi1lbTRIT0I0UjVJNkN2dnM5bDExTVdmT1RzUVJ3VkJDRG1JTTdOUnlpQTh4bGk1OUtJTlRJdEUzcWpZYWgtajJsTnY3TDBVV0Z5NGZ0OU5GbVNJbndPa2JBZ3dBMUVfMnpwMUpwRWtOY2YtbjQzcWJobi1DU3lCNHMxcGdudVVQVUFtV1FHVjRUX0s2eFdBSEMyVmR0VHJVUmo0a3dXUDN1YUNYaW9VaXY1UmxCSmhrQk56b0RYSnJxakFjc2lESWRRWnQ5bFBCb0dHLTdlWmhVUEJlNVZjdl9SbGNVQ3dmV3dYMmdVcENUTmpIN1ViSVg4VHd2QTc4VXlOU3owc3U5VWpyZ0psZzZUNUMtVWp5U2s2Tzg1S3U1Njl5NE5OVTFHR2E4YkxJT21oU3ZZb010NEtrM2hLNA?oc=5",
+          "date": "Fri, 25 Dec 2026 08:07:19 GMT"
+        },
         {
           "title": "أسعار الخضراوات والفاكهة اليوم الجمعة 25-12-2026 في المنوفية",
           "src": "اليوم السابع",
@@ -207,18 +213,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNdGRSUDl3Mk16dERfbExWV3Q0QzNUS1VYX0ZVR3RlUWVWSnZfRkFrdDRXSi03cUUwTUt4eFpwaTVXQkNZeWM1ekdCdHpmc3lqeTVqTGFFSkw1ai1naGRqdmF2UFdfaEFGTTNFQ2RoRmpHcUU4M2VZaExHTHQ5V0NXYm1ERTJjN2NLWE5CMXlLUVZpM3lVcWUxYk5kT1RSNWNCSHhwZURKOVN6ajJ4bkMwVjB1WkhFVDBHZ29KdlhpTXNfblI1RzhNSXdUZG5nZXN1b1Y3S2RrR21tbEZoVHZRM0dqcjM3RDk4djh6d3R2cDdSNi03V2w5dkEtSnliNHl5Q2s1NG5tVUgxeGNBejNaQlBSSU0wZ20tNWY4VmNvb1FmdVNEWlUtNWEwa0lvYVVKVk1oUUl3c0VmUFRONXNiV1h6VndValRWTDZkaEQ2elBkTURUekd0dkFEaFdUeEFFdlEtSEN5aTFPVHZ1Y0ZYd0VrVUsyUlR6RjlHbjhB?oc=5",
           "date": "Thu, 24 Dec 2026 23:55:11 GMT"
-        },
-        {
-          "title": "ضبط عاطل بالمنوفية أوهم المواطنين بقدرته على استخراج رخص القيادة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5faXJ4M0hXWDlXdUxvbnU4elpaSHp6Z3VGRlhlcGdfNFk2TjdJYWNYMFBlc2M0WVNuUVhHRUtNT0hIMjdqT09QR0MyWjlBSW9oakJUZFRn?oc=5",
-          "date": "Thu, 24 Dec 2026 23:07:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "9:30 ص",
+      "updated": "10:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
