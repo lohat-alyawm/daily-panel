@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:01:18+02:00",
+  "generatedAt": "2026-12-25T07:49:43+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,27 +69,27 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · غيوم متفرقة"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "22° / 12°"
+          "value": "22° / 13°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 7° · شبورة"
+          "value": "20° / 9° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "07:01",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
         {
@@ -123,18 +123,24 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
-          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
-          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
+          "title": "مرجع قانوني موحّد.. إطلاق «دليل المستهلك في سلطنة عُمان» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQN013VTVjY2l5RDlyT2V6eFBLOUs2dHNvSkFEMzdLemdSNzI3aWtGem1HWHJqaE53VlVCOWlWMGRTanNTaW53bjQ4bnJqeU5wX3BOaWRMNHNJYmkzMDluQktidmcyQlZKQ3FueklYOEY5SzE0TmtqaGNyS0dUN0FoQmdwd1U0N2FCdnNGdkZPVWlGNExGS3RiUzVvdzhhRnMzcXVPS0lZRENoNHFSS01zbTk2TVBoQmg0dWVXMTlrc181VDFhY1RWOXRSRlBEXzg0UzQxMUxRa29YSG1hRUM2THQxTDZ4V2RlbWFnbjM4SF9haHZWRnMwcWZ3SHNzYmNfbzJfVU9ydFNfSWsxVmVVYnNSQmhqamtKQ3RaUHRFVVN5bUlRZi0zRDdlSEpUTVlkdzNBakg4aEQ5MGZsX2pHLXBnVEMyZW9DYTRIQkVHM2loR25MaHBNT3BqRTFyU09iOVRJMVFDMG9GT251Wm5lSjZmNFpHcldDdHF2WnRXbG5tT1lNUE9Rb1hBN1NSSnZmZzVqM1EtSjN1MEc1N0sxTkhLTVNKdw?oc=5",
+          "date": "Thu, 24 Dec 2026 14:18:40 GMT"
         }
       ]
     },
     "education": {
-      "asOf": "2026-12-24",
-      "updated": "07:01",
+      "asOf": "2026-12-25",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQOF9ueFlBYmlYQ3lCS1pHN1FWaDRLeUVkNFNWN2tmcTRkdUNvSjIwVW9FYnVWYVE4b1ZReHUxSlRJQ3pHUDRfeDJDemFndWtXWHVWRGJ0bmJqZ0h4NXZHU0JLLTJMTnQ2RjJlVFVodFY0ZW02ZGgyT0pLU2hyM2ZuZU83d3YxdGQtZUhDbTVMOU9oUzhmZExlcGgzdVdZRU1JOUh5VmF5N2ZhZ0VNVmZTRmx1UWE0Qll3cTZ5UGRPV1BKQnFRbEYwTHU1bjVCUHh0QWN4RmlVMElCalR4dlZkOEhWeFRIb0hrUUlVX2Rzck1UbUp6bUpqanlTb0x2aTVEUDNJUG1XX1NpdUFTclZMYUFXOHRndW84ZklMZTd0aEZvSXVGVDVrRzlIU1lSNzB6MGlRTHlwQm40RkxSMURfUGRpcWVQVDJnTVVETUNXV29hLUNocjVjSVhTeEc3Mk5yMjJlWFVteWZJYlUxeVdUSEhxMFZwSE9pZkprRlJzenRBLWYxZ29FYzAxTWpYLTFSOURBQ2FScTRweS1PYVV5bW51MnBZTVh1cnBXWVYydGQ0VDBlWndoemdRbktNS09hZEVOOExyRHlfTzlwMHhfZUEwMzNwSjlBVDRPMmJib3JtVnlCb2hvQlkycFlKM29waXl3allJQdIB8gNBVV95cUxOVjVsWXhNV2czcVR2RDktdFctR21vUVc5bHRyTVY0Nnk2VzA2YUFCdGtWa2dQU2lXYjR3RFdPWlhiRlNsTWRyMXQxWWRJdzRDbEpYRjZnTlVVdUxJeV9tdXphdmE3WkhnNTNKb2xRaU9OSVM1bTRXOVFoYy1QLWRJamF6VzRZVENRd0NMN3IwTUpXUW5vMERCTjVsRnlZM1hqVTdkY2ZmSnZTeENkZmROSjRiNzNDZWhQamo0YlN6NHVsRnd0Mm14X2hHV0tTT1RiS3hqODl4YmZZSmh0bi1NUmFPckhicEpGYU8tLXhJVmh0cnR6SHg5UTVOSjVpUWxjcjVoYlVuUFlKOW42alZNNXNueUtLY2VYWUlMUTBjb2I0MmpyeHFNVEJ1SmZjZHJGZkxVY3diTlQxR2REU1EtT0dhS0RHSEVhSXUwaXVmX28yRXJvOXdvLUZxTXpWWkZyTWI2dVNwR3BQMW90dDhkSXhXTlFqOGFpVmxzVkNiYmtST2lNdVNHYXlZaHQ3NFdIemdiWS1fUW9HcVdRMzduT2dUTGpsV0dDZ1VkOXM1eTh6VlpWbGZrWDVqc1Z0bjdQOW1zS1pISjg5MGVuTXBtUmptM0lVZmlTNG8xREMwd0h3MU4yM0d2cWRaUVdESWkyRnc?oc=5",
+          "date": "Fri, 25 Dec 2026 01:37:26 GMT"
+        },
         {
           "title": "«التعليم العالي» تستهدف جذب 500 مليون جنيه لتمويل الابتكار في مصر خلال 3 سنوات",
           "src": "جريدة المال",
@@ -164,18 +170,12 @@
           "src": "أخبار الناس اليوم",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZXVrcU1qRElrOFFoYXU1dE9FRUl1Y0h0S2N2eUg2MVYtdHFhS01KdmVQZDBRcHBibkZTd2lsdE9QalBPOVQ1YVR0VG9rMERSQkFfcVFHZEFYRnR5c0E?oc=5",
           "date": "Thu, 24 Dec 2026 11:53:06 GMT"
-        },
-        {
-          "title": "\"التعليم العالي\": مصر تعزز مكانتها على خريطة الابتكار العالمية في 2026",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNcGF4U09ZZ2duWWhkZkdrXzZfeHFpdXlvUUtfZm4wMkVEV0RXMzVTZlM4ZFlEeU54NHdLREplT3BXdVhBd3BTT1RYWXBXb09rTlRVS0w5ZmFpSEhFRllIRzhaajdOSm8xdk4xM1VDRXk2dFZLSl9YOERfdnIzd0RnUzFNOUhHdzVyRVJQM2NwaWViRXNBcXVxUG5FOUh5eUFUTGR2Sk0walZUZGFtWVEwTGwxTURJSFNfbElUVUNYMDhISVRvYVNTOVFLdU9jbEFRU2VZUmdvZGJPbUVuTW5GaWl4M19zblowRHFHLVNkNFlrbkZFQ19zMFRxcVRza2R2YTY3WGJMSTduY09kX29mVjE2aHVDMkN5V3ZFS3FXc0pwVjNJRjJSejRrYWlzeDVDaGN3TnRkbkRUVjdFdkY1cWNGQ3FGbkxaNjMwMUNmLU1VTVlyb2lmSHIzLXlvYkRYdDNuRGhENEJCaHNwakhFRXlJY3FpcFdpbDNjM051VHNzNVdNT0hlU2lTcUhHNk5vdUtReUpWblA1SUlxb09jdkJleWp5OEVMSXJVNk00eld5cld4S1QwVzhCbm1oVmthc3hScHF1S3R0Vjk1eVF0eUVMZ1RMQ0prb1dNOWFCRGRTTnYwR1VQc0M5S3dGbXJoN1N0Wk9HZnVTOU5uLVhYVHhreW4tUHhBZUc1bmppNFJWRHUzRzUzbVduUEFqY0hFVm9yZGFxRFhmUnRGNlhPT25R?oc=5",
-          "date": "Thu, 24 Dec 2026 10:50:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "07:01",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
         {
@@ -183,6 +183,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xOWRxVUYxZE1aR1hPRndHX2h5aGdYQ0lIWWN5VEIta0hIZEU0QzF5NUMyWFZ4alZrU1hBYkd0dHJFMno4OUVhd1lJTUFUWm5MX1lGSEdB?oc=5",
           "date": "Fri, 25 Dec 2026 01:55:00 GMT"
+        },
+        {
+          "title": "ضبط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0b3JDbkd3RGtlNnZqZndXNThHSy05X0ZzclV3RHB3UC1rM0J2ZE03RnUxSlpIaV96bnA1ODNDeE1HVV9TcHFvVEJHSWstc2NtTlV1NUZJU2Rvay05?oc=5",
+          "date": "Fri, 25 Dec 2026 01:51:37 GMT"
         },
         {
           "title": "سقوط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي في المنوفية",
@@ -207,18 +213,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOdHJwdGdZSGFaVFpySmtVZGVvMkJQX0RRN0xNXzB5Y1hiS0RfakViTHVrN205S1VhUGZyM2pTeWVrOGJfQjUwVlczbDV1S3BNRTBIVFBwQ0liNURERjlNZmFmSVlTLVJUNjlGS3N6amdQSVU4bEVOalg1MVNlSmY5U3RyWEFTTkFyMFlyRG1fQmtmUnp3Q0NjNXY3THlCb0N0eGRBUXVlNTAwYUE1X2FPc3NhOF9SdU5DS0lSejdmeC1XdVNuWmk2eU5maXJObG9SYWZZUUNHQnl4OWNSMnZaSGlrZ0JwcmY2bFQwUjNBaV9BcEF1WE14VzhlRG9zcFhLSjRoVXQ2ZFlLeEpLWXo4d25rVnZTc2JFa2JZT29xdHR2andCRDV2dGhObFJCMlZTMDdtdGNjMDVJU0p6dTZSQ3VBa0ttX0Vkbm9MU2FLaEJrODlFeWdTb2VKZEE0OF9nS1U5RGEtbG5oTURxYS0tWUxDd0xkOURpTFE5TThKeXBQZ2c2UmxWOVVUNVFCZWtPanRDNm42dWk1R3J4azJLVnpkOTZmV0ZwNjJVUXZwdFdRU2lsQ2hZWlgya29BRmUwUDJQRWZvd2dHbHVUTWZjdTZESHoyVnU5S0wyVHVaT1NuQ3RoWFhHSUNla3NvNjlMMVQtZzVydG0ybGNUa2tndjc5VFVTSktFUDJR?oc=5",
           "date": "Thu, 24 Dec 2026 22:40:23 GMT"
-        },
-        {
-          "title": "عاجل| بسبب الغش بـChatGPT.. إلغاء امتحانات 13 طالبا في «علوم رياضة المنوفية»",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbzBEVWI5SHFHNVNLYkxCLXk5UGVsSFR6RkZkVDZnbl80MWNzSk9kVjd2RTNka1ljcXNTX2dIYnI3RFI2V1I2dzRmZ1ptc0tXQ1ZZN1FLa2QxamYz?oc=5",
-          "date": "Thu, 24 Dec 2026 21:31:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "6:45 ص",
+      "updated": "7:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
