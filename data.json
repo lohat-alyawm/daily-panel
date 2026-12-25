@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:05:57+02:00",
+  "generatedAt": "2026-12-25T23:32:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "23:06",
+      "updated": "23:32",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
+          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
+          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
+        },
+        {
           "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
           "date": "Thu, 24 Dec 2026 11:59:17 GMT"
-        },
-        {
-          "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WUXg1V2pQTlNKb0ZvTGdBYUItcXhpMmtJUUZaNjY2T3JNaXFkbXZWOWJfbHI1RHc5a2lDY3VsNk1EYUdQMWRMV1NVenRwdlZtU3libVY3Tjk2V2lxdUln?oc=5",
-          "date": "Thu, 24 Dec 2026 11:26:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "23:06",
+      "updated": "23:32",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "23:06",
+      "updated": "23:32",
       "source": "Google News",
       "items": [
         {
@@ -218,13 +218,13 @@
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "10:30 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6429.0,
-          "bid": 6406.0
+          "ask": 6434.0,
+          "bid": 6411.0
         },
         {
           "k": "عيار ٢١",
