@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:34:55+02:00",
+  "generatedAt": "2026-12-25T02:04:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "01:35",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-24",
-      "updated": "01:35",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -166,18 +166,24 @@
           "date": "Thu, 24 Dec 2026 12:08:07 GMT"
         },
         {
-          "title": "\"التعليم العالي\": مصر تعزز مكانتها على خريطة الابتكار العالمية في 2026",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNcGF4U09ZZ2duWWhkZkdrXzZfeHFpdXlvUUtfZm4wMkVEV0RXMzVTZlM4ZFlEeU54NHdLREplT3BXdVhBd3BTT1RYWXBXb09rTlRVS0w5ZmFpSEhFRllIRzhaajdOSm8xdk4xM1VDRXk2dFZLSl9YOERfdnIzd0RnUzFNOUhHdzVyRVJQM2NwaWViRXNBcXVxUG5FOUh5eUFUTGR2Sk0walZUZGFtWVEwTGwxTURJSFNfbElUVUNYMDhISVRvYVNTOVFLdU9jbEFRU2VZUmdvZGJPbUVuTW5GaWl4M19zblowRHFHLVNkNFlrbkZFQ19zMFRxcVRza2R2YTY3WGJMSTduY09kX29mVjE2aHVDMkN5V3ZFS3FXc0pwVjNJRjJSejRrYWlzeDVDaGN3TnRkbkRUVjdFdkY1cWNGQ3FGbkxaNjMwMUNmLU1VTVlyb2lmSHIzLXlvYkRYdDNuRGhENEJCaHNwakhFRXlJY3FpcFdpbDNjM051VHNzNVdNT0hlU2lTcUhHNk5vdUtReUpWblA1SUlxb09jdkJleWp5OEVMSXJVNk00eld5cld4S1QwVzhCbm1oVmthc3hScHF1S3R0Vjk1eVF0eUVMZ1RMQ0prb1dNOWFCRGRTTnYwR1VQc0M5S3dGbXJoN1N0Wk9HZnVTOU5uLVhYVHhreW4tUHhBZUc1bmppNFJWRHUzRzUzbVduUEFqY0hFVm9yZGFxRFhmUnRGNlhPT25R?oc=5",
-          "date": "Thu, 24 Dec 2026 10:50:00 GMT"
+          "title": "فرصة لأولياء الأمور.. التعليم تفتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بأكتوبر والكيان سيتي حتى 15 يناي…",
+          "src": "أخبار الناس اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZXVrcU1qRElrOFFoYXU1dE9FRUl1Y0h0S2N2eUg2MVYtdHFhS01KdmVQZDBRcHBibkZTd2lsdE9QalBPOVQ1YVR0VG9rMERSQkFfcVFHZEFYRnR5c0E?oc=5",
+          "date": "Thu, 24 Dec 2026 11:53:06 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "01:35",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "صحة المنوفية: إقرار مطابقة العناية والعمليات بـ«زاوية الناعورة» وإحالة متغيبين للتحقيق",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNdGRSUDl3Mk16dERfbExWV3Q0QzNUS1VYX0ZVR3RlUWVWSnZfRkFrdDRXSi03cUUwTUt4eFpwaTVXQkNZeWM1ekdCdHpmc3lqeTVqTGFFSkw1ai1naGRqdmF2UFdfaEFGTTNFQ2RoRmpHcUU4M2VZaExHTHQ5V0NXYm1ERTJjN2NLWE5CMXlLUVZpM3lVcWUxYk5kT1RSNWNCSHhwZURKOVN6ajJ4bkMwVjB1WkhFVDBHZ29KdlhpTXNfblI1RzhNSXdUZG5nZXN1b1Y3S2RrR21tbEZoVHZRM0dqcjM3RDk4djh6d3R2cDdSNi03V2w5dkEtSnliNHl5Q2s1NG5tVUgxeGNBejNaQlBSSU0wZ20tNWY4VmNvb1FmdVNEWlUtNWEwa0lvYVVKVk1oUUl3c0VmUFRONXNiV1h6VndValRWTDZkaEQ2elBkTURUekd0dkFEaFdUeEFFdlEtSEN5aTFPVHZ1Y0ZYd0VrVUsyUlR6RjlHbjhB?oc=5",
+          "date": "Thu, 24 Dec 2026 23:55:11 GMT"
+        },
         {
           "title": "ضبط عاطل بالمنوفية أوهم المواطنين بقدرته على استخراج رخص القيادة",
           "src": "بوابة الأهرام",
@@ -207,18 +213,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pd0hWWjB3aUZfbkhNQWpkZHBuVXR2TUdkMWUweE1lOGtaVktXRUVZUjBWZVhuVU0tZUMxV3dUQU9TNUowTGc?oc=5",
           "date": "Thu, 24 Dec 2026 21:21:32 GMT"
-        },
-        {
-          "title": "علاج مجاني للمواطنين بعيادات كلية طب الأسنان بجامعة المنوفية شاهد هذا الفيديو.. واستعراض لأحد أهم الأدوار المجتمعية ل…",
-          "src": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPaWlLeWR4c1lBNF9tenJkRHBvX21OV3JLbEpuSFB4c1AtOGNVV00xZi1JQ2t6Um1JWjhsQ2R4NTF6R2hVeFVSNHZVYmdmNEdyLTUxYzF2ZVRESGFBazV2WE11S2F5V1h2MmtjcjJVNWVkTXlvZy1YeFZEck1VZWFtUml5dEctMFo5ekdpRmE5QlRRUnBRMk9UQXVaUUtyZndyZFRidklBN2M5MmF4aGR0ZExOVEVXbHBIc3BHWDJLdDE4UVBqdnBFTk9aTWZwaDQyZ0YwdjYtVUNtcFp1U0pKMHZIYWN5LURMM3c0Tkl3YWI5aVB3VGkxWEFZaXVSdmFwcFcyWTlmZmJpcUMwaEVFM1hNZC1sb09LSDFybjB5QVBaWlZYenUxSFFmRkN4dFl5THN0SUctTTlYWnRTRzNvTHdjRFZzMWk0aW1GRmFqVlJXUnZNQURkNklxSFh0dzdDVUdFYjY1TmY2Q2tlV253Rzk4UEVOZWVHdmVlMWhWWXNTVU5SbE9oOTQwQ1hQNEVyQllDamh5SmpFYjNoSGQ0R2lPS1J0cHZNenBLUXJTQUpNZU5ORUpGZi1mMWlVeTV1Q2g2V0J0eTREaDhxQVhpZlRVS0NJR1JuX0dQdEQxdGdtR2hmQ0xhV1lvbHRiNm9YM0R1cEIzM0lnaGpDQTE0Qk5KOGNaZnBhc2JldWhCYjhhZ0tjSUhtRnBLOHhZdGRaVkhyWkltZjVDSi1TY3ktVWRNUnFIRktVdVpadXdTTGduYnptYlZGUE1reG9EYUduWU1RMXFOY3BOYURCTTN1aW9FZVd6U2F1bElWNjczYWpMRkJVaWpYRm1oejJNUnF1WWV3QUs4UUJ0ZG1JU3BIU3ZxVXk2dDZGazFDbTdhNkE2YVNn?oc=5",
-          "date": "Thu, 24 Dec 2026 19:50:13 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "1:15 ص",
+      "updated": "1:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
