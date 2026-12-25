@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:03:08+02:00",
+  "generatedAt": "2026-12-25T15:49:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · غيوم متفرقة"
+          "value": "22° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "15:03",
+      "updated": "15:49",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "15:03",
+      "updated": "15:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XenVEc2l3bVdsQXRNRGdyTzZmZnBLQ3dEQ3FVMVRwU2tnZGlwY2JVbm1uRlVqdDNXSWxlNkVPcTZ0aHU1TWhZbEJKaHdBNk1zSFB6dW5TYnRJcm5f?oc=5",
+          "date": "Fri, 25 Dec 2026 13:38:03 GMT"
+        },
         {
           "title": "التعليم العالي تستعرض نموذج الجامعات الرائدة TIER1 في مصر",
           "src": "جريدة المال",
@@ -164,20 +170,26 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YOTBSZVVqRFB1UzZfTEtPbGJVQW9wT0Z2N01ocVVzWV9lS0pqdnFnX0s0Q1hiVDhiN1c2NkZld0w3cXhUTzNV?oc=5",
           "date": "Fri, 25 Dec 2026 10:17:00 GMT"
-        },
-        {
-          "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQOF9ueFlBYmlYQ3lCS1pHN1FWaDRLeUVkNFNWN2tmcTRkdUNvSjIwVW9FYnVWYVE4b1ZReHUxSlRJQ3pHUDRfeDJDemFndWtXWHVWRGJ0bmJqZ0h4NXZHU0JLLTJMTnQ2RjJlVFVodFY0ZW02ZGgyT0pLU2hyM2ZuZU83d3YxdGQtZUhDbTVMOU9oUzhmZExlcGgzdVdZRU1JOUh5VmF5N2ZhZ0VNVmZTRmx1UWE0Qll3cTZ5UGRPV1BKQnFRbEYwTHU1bjVCUHh0QWN4RmlVMElCalR4dlZkOEhWeFRIb0hrUUlVX2Rzck1UbUp6bUpqanlTb0x2aTVEUDNJUG1XX1NpdUFTclZMYUFXOHRndW84ZklMZTd0aEZvSXVGVDVrRzlIU1lSNzB6MGlRTHlwQm40RkxSMURfUGRpcWVQVDJnTVVETUNXV29hLUNocjVjSVhTeEc3Mk5yMjJlWFVteWZJYlUxeVdUSEhxMFZwSE9pZkprRlJzenRBLWYxZ29FYzAxTWpYLTFSOURBQ2FScTRweS1PYVV5bW51MnBZTVh1cnBXWVYydGQ0VDBlWndoemdRbktNS09hZEVOOExyRHlfTzlwMHhfZUEwMzNwSjlBVDRPMmJib3JtVnlCb2hvQlkycFlKM29waXl3allJQdIB8gNBVV95cUxOVjVsWXhNV2czcVR2RDktdFctR21vUVc5bHRyTVY0Nnk2VzA2YUFCdGtWa2dQU2lXYjR3RFdPWlhiRlNsTWRyMXQxWWRJdzRDbEpYRjZnTlVVdUxJeV9tdXphdmE3WkhnNTNKb2xRaU9OSVM1bTRXOVFoYy1QLWRJamF6VzRZVENRd0NMN3IwTUpXUW5vMERCTjVsRnlZM1hqVTdkY2ZmSnZTeENkZmROSjRiNzNDZWhQamo0YlN6NHVsRnd0Mm14X2hHV0tTT1RiS3hqODl4YmZZSmh0bi1NUmFPckhicEpGYU8tLXhJVmh0cnR6SHg5UTVOSjVpUWxjcjVoYlVuUFlKOW42alZNNXNueUtLY2VYWUlMUTBjb2I0MmpyeHFNVEJ1SmZjZHJGZkxVY3diTlQxR2REU1EtT0dhS0RHSEVhSXUwaXVmX28yRXJvOXdvLUZxTXpWWkZyTWI2dVNwR3BQMW90dDhkSXhXTlFqOGFpVmxzVkNiYmtST2lNdVNHYXlZaHQ3NFdIemdiWS1fUW9HcVdRMzduT2dUTGpsV0dDZ1VkOXM1eTh6VlpWbGZrWDVqc1Z0bjdQOW1zS1pISjg5MGVuTXBtUmptM0lVZmlTNG8xREMwd0h3MU4yM0d2cWRaUVdESWkyRnc?oc=5",
-          "date": "Fri, 25 Dec 2026 01:37:26 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "15:03",
+      "updated": "15:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "«أوقاف المنوفية» تفتتح مسجد أبو فراج بسنتريس بعد تجديده",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pSWpUZjdnS1kwODJXZHo4TWVSVkJkUXV1Y2ZOcDZJdzhWTEEwNnJGaW1xaHZ4cER6NTBRc0FObWMwdFZKaUFCQTRQVkx3Zw?oc=5",
+          "date": "Fri, 25 Dec 2026 13:31:52 GMT"
+        },
+        {
+          "title": "كي لا تفوتهم الجمعة على السفر.. رجل بالمنوفية يقف على الطريق ليرشد المسافرين",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxOdHhJS3ZxeXRxa0JxdnJ6ODJmUFBNSm90TUhIRVJzMzJzbkozWE1OMnNKN2JpcTdTRGhwMWpPN2ZiY2RDTmZxOHhXdXVrVDhWaldmNFdBUGJhS25JZ1R4c0J5NG5iWl9vUUh5bEVaR256RW1yb01ZWlM4a3BjbVktN0hxY1dZRjJUcFNXSDlRWFVVMGVWdXJFdDlVcFZTN2VhUDVKMXZNOWc3QXlSeWh3dWhrS0t6UGRIUHdEVVBJRlZYeTBRNElSX19xRE53TDFxS2JjM2hrbWQyejlwYXZFMEJORWxHTHBvRTFOQzBlUmhicWxCZGtMd2tJaHpjV01kbTEwYk9pSUJFVjNhSmpBdm11X05xZDVmUWF2c1dJRjgzSzN0aFE4SXRqbVY4bEx3YjBFODlveDBLZW1xVUh0Nlg2N2R5REZjR21xeUlIYWJ0bmdwZWlFc1AydUtXNmV4dTFSZ1gxM1dZc3hxV2hrbmV2T3FtVmg3cjhRbEhHcEE3eFJVSUdpNGphS2dIZ1I1bFUzV0hGUTR0Y25SOF9ncWpCa0xUUUZHNFV4dnpmOGxZaExPUDlMVkNwNTc4aWR2THhwemI3VUIxX0FPZFRTcjA3UlhrcExzUkFJQkZiVzN3OGs4N1QwNUVESFNRQ1BYcUt5NnpGaXktSTZ5WURZMURtRXRsSGZ2RTRZYjR0ZnZaOURVazdPOHNsYjJEcDgzSE0wZko0OEhoMjU3ei1CNDVJZXFFbnVfVUZET2Zxb05yaW1DRVhKQUMtXy1zMUM1aUdBNEdadzlkUEZSSVZ5VE9YQjZUSU81ZzVTR3BKb2tqVGZz0gH6BEFVX3lxTFBXR0tXb1hUOUlkVm81bEZ3QTRvQ0JyVGZiNjR5Z0pfcWVVRUFpTXlRUVM1U044OTBpUGFoNHR6QlZtYkJpVWVUNzdvOGFreURzWHZLWE1YRG8wakVnVmlCQlp3RkJOU3J2N2tybkNWS0JUNURaYWZGV0h6SHBpME1WLUM1ZUdYcWJyaUlHbXBuSGd4bHVEUUJYOV9HUDl2LUo3bUdGell1YUV0WGkwdG84S1MyMUpxcmZPVDk1UkJ1RkRRckR4Tm9PZWpwQmszb0Y0Y0xpc1ZyaVFpRG5aMk9IeGlGbFlvRVVFUUlpdWNhNVFpSlVHWjE5SVdXNlNRVTgySTMwdzBzRHMtTE1HM2Mwc0pfdHN2TVBLMFViTzU1QmFDUjZIejF6RloyX09SR1hWUjJ3b2M2b1NKTS1IcmZ4VERwb0dnWkNOaG84a3hDbjdYSzl3aGhUWktSbm5mYmlUUnQwbkxlYjVFSEJmbEdzdEN0azh3Ri1nQkFSVTJRZnFSMUsyd3JVSGxsSEZraEhTQmpUMW5kX1VpNWcxWmdQaklBOUh6dmJyYzBybEhVYUVsN050alVYWVhaUklqd3cwMjJjdmdxalVPc3pEcWRTNkUwdHlYRlhGVHBSVVJaV20xMmlTeHctWVpEMF9UU1MxU3NJWTdYbjdYUVRJZ0NNVTQ4cE1pMGJuTktDbW1QbXNNQ21XNlp6THRDVkdwNDN1SEotZWp5dlVlQjRJeWxVNTZKdElSMTgwQXp6NUtXU3dVTExsSEo3Ni00X3VEb292a2FzdXVZUXpGeGxsLWpZSHA3czFoX3BOdkpsQzJBbGtzOVhfMXFCS2c?oc=5",
+          "date": "Fri, 25 Dec 2026 12:52:23 GMT"
+        },
         {
           "title": "المنوفية تستجيب لشكاوى المواطنين.. صيانة أعمدة إنارة ورفع مخلفات وإصلاح مشكلات صرف",
           "src": "مبتدا",
@@ -201,18 +213,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04MDNRaXMwaS1zX0QzOGszRDNYcU9tSnRTSUhibWFpcERPU1hDYllTazh1R240NVo2RklxN2R6eGwxdXZvT3BVQ3dQYklDTzBjSHd5c3VfdFhSYkdi?oc=5",
           "date": "Fri, 25 Dec 2026 11:55:25 GMT"
-        },
-        {
-          "title": "بسبب أولوية المرور.. كشف ملابسات فيديو لمشاجرة بين 6 طلاب أمام مدرسة في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WDBBVkxsVzBTY3lFZkE4NmZDOGk2U1Vnc19Hb3lHaWE1ZTRBcGVkaUpwdExLNHEzY0NOeU5BM0MxV2xMRWxoM2poTnFlUTBNNnRhc0NrRGZlcWYwTHE4?oc=5",
-          "date": "Fri, 25 Dec 2026 11:36:00 GMT"
-        },
-        {
-          "title": "تموين المنوفية يحرر 189 محضر مخالفات مخابز وأسواق",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVURHd0tqQ2Q3TGxBci1pMjBoQ3IxWVpKS2NNU3BjVTNVRGl3blNYVlZBWXBULW9aQXRSZm5YTTZtRGZXMjdfazJ5MmozTmRSOUNZc2JrUE8wNTByUDNDbHJXQThwVHhqWG5CV3o5NDZPWkJ2X1lfcWhubkVHNjI1NGpuMTJmS1lqTlM1R0phNVR4a2VJS3dVSEpQMFgzbVBleDFHQ0w0RktpTE1MZFotYW45N1l3TjBCR1Jsa0lSNXhGMmtHdFl6OWdwSnA5TENpdkVJSlJRTVVhVDkxbmFaT21XYlV2cXpHYWltZHpUV2l6Z1ZwV2J2Y3pia2JFOWxSU01uay15N1ZhYmR6dFVXajVCYkZVZkVBQnZha0RBTmY0MWg5b0hqOEUyTWhRSTJiRnhQaXV3eVJhYnRxN2N1Y1JFRkNrdlFXenNINUE5alpUZXZDWXd0MW96MDhMMmNjdHFKMFRyODJIMTlERkw2VkZSekJDUnJ6bWl3LThIOEJOQURQOGU3SWFFQVo5aTFpcG1YaGpNSW5nQ3JBRzNXStIBmwNBVV95cUxNWUFEZWVjOEZ3MHQ5MDJRTlNGQ2t0SWRBcmlxYXNwcTltMUxBZkRiTVR2YUNrTm1NWkxBR3l1ZlA5cUpkNW15eGRtQU80Z2hwdTUwbFJueVdQa2R1MTAta01mX0VzNDVXNXlQWDVsNW1yRXo0eUExZUtXbHMxUVpyRHJKa1Y3SnZDVl9TR1JxaHZTa3ludk16QTlyMmRLMUgwRzRnRGhjdmdvRUNyakx5VURESGxJS19qM1htbGVkLUxxdUJMQkYwcC1rcmtNS0l6b09HUzBISGVBenJHREhEYVJRa1N0TXUxZUxwWDhFSi14T012OHNIZm9OVDkyVW02Q2tnSFhKYkhUYVpiekE3LWJqM2ptUnpwa2doZWhPazl2SzFFQ2w2dXU0anhMZTVnSlU5WnkwQjJSbVh0cHBIZTdRVmpicllNaDFnWGRvM2pUcldVeGtVZFU4Wkx6Q1JUR3J3NDYwTXZYczdrbGxoMmI5ZUEwUlk0UVY0OXdSMGUtUFFsY1JhcG9scWEzcUtUODNnVGZId1FzY1E?oc=5",
-          "date": "Fri, 25 Dec 2026 11:26:00 GMT"
         }
       ]
     },
