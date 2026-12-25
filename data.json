@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:06:12+02:00",
+  "generatedAt": "2026-12-25T16:43:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "16:00",
+      "updated": "16:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "22° · غايم"
+          "value": "21° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "16:06",
+      "updated": "16:43",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "16:06",
+      "updated": "16:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "رشاد عبدالغني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNXF4VDhabm8xZmhnMVRmbGJ0MUhjOC1tc1RDc0s0Um1QM0hyUFNNTGhTdkgwZEV1YnBDZG9INHZiNHRFUERJZEp5Y2xVZnRJRlRJSnhn?oc=5",
+          "date": "Fri, 25 Dec 2026 14:39:00 GMT"
+        },
         {
           "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
           "src": "الوطن",
@@ -164,31 +170,25 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNazZQQmZKVXVqcU9nZHZwbklqM2pUbGJ5NnlmQnVzZmRtckhMZVQwYW5tOFJkR0RUXzB6Wm54V2lzUllVR2tLV2x0R1RudmZRcEN6cGQ2R0c3aVA0M29ZT096cjFNcm40dzVxY1pXY0M5RnliOE1aWC1URGhXUUd3ZGIzT0J4elVRTmFZdnV2QTR2dnNEWnNDWmhKLUtXWHJfUjN1aFk2aEpvUlpFOXN5NXJMNVFISFVZclAxOHRjTVJTbWdOQTlneVVnc0RrcXo1RHZERC01aTB2VXk4OWVlTEFQNnRWSGhYZ2xxb2F2NXRHcGhCYU1Bc0RjY3BMOWlFbVZyeGk0dER6d1I1b0xXUE83UngyMkJOc0Y4TDdpR09pSktsWlgyYjhnRVY3RU1PQUc4VUYwYkxRWHlMMU5hTGFOeXBBV25PcTR4VXdQOUJSOHowcUtDd1Q1d0w1Y2pqcmxQa1UzdXBzeWQzQjZGUXdtNmZVdm1vQkRlenZ6VUo3aTdWNS1OeVhtd1VXclBHcExRWkFGdVZfang4akE?oc=5",
           "date": "Fri, 25 Dec 2026 10:59:20 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي يلتقي علماء مصر بالخارج ويستعرض خطة تمويل الابتكار بـ500 مليون جنيه وربط البحث العلمي بالصناعة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YOTBSZVVqRFB1UzZfTEtPbGJVQW9wT0Z2N01ocVVzWV9lS0pqdnFnX0s0Q1hiVDhiN1c2NkZld0w3cXhUTzNV?oc=5",
-          "date": "Fri, 25 Dec 2026 10:17:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "16:06",
+      "updated": "16:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "حملات مكثفة على مواقف السيارات بالمنوفية لمنع استغلال المواطنين",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhUW5vdG5qa3NJaXhKLUJIQUVTbWpySkNOODY4ZXY5aS1KZ2ZTNWpPM3FQUUZMSjItejI3X2NUY1R4TUozbXc?oc=5",
+          "date": "Fri, 25 Dec 2026 14:28:36 GMT"
+        },
         {
           "title": "«شقيقان ودراجة بلا لوحات».. الأمن يكشف لغز سرقة حقيبة سيدة في المنوفية",
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBadDdJODRGWnFuS1h0eVJVb2dON3AyRzJfeUJpdlNZY1Z6UGhPelc5ZEtIV25KZUp5LXlwbjZBYndtTFFRYlNV?oc=5",
           "date": "Fri, 25 Dec 2026 13:50:00 GMT"
-        },
-        {
-          "title": "«أوقاف المنوفية» تفتتح مسجد أبو فراج بسنتريس بعد تجديده",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pSWpUZjdnS1kwODJXZHo4TWVSVkJkUXV1Y2ZOcDZJdzhWTEEwNnJGaW1xaHZ4cER6NTBRc0FObWMwdFZKaUFCQTRQVkx3Zw?oc=5",
-          "date": "Fri, 25 Dec 2026 13:31:52 GMT"
         },
         {
           "title": "كي لا تفوتهم الجمعة على السفر.. رجل بالمنوفية يقف على الطريق ليرشد المسافرين",
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "3:45 م",
+      "updated": "4:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
