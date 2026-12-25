@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:06:06+02:00",
+  "generatedAt": "2026-12-25T03:55:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "03:06",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
         {
@@ -131,10 +131,16 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-24",
-      "updated": "03:06",
+      "asOf": "2026-12-25",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "كل ما تريد معرفته عن المدارس المصرية الألمانية.. نظام الدراسة والشهادة المستهدفة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQOF9ueFlBYmlYQ3lCS1pHN1FWaDRLeUVkNFNWN2tmcTRkdUNvSjIwVW9FYnVWYVE4b1ZReHUxSlRJQ3pHUDRfeDJDemFndWtXWHVWRGJ0bmJqZ0h4NXZHU0JLLTJMTnQ2RjJlVFVodFY0ZW02ZGgyT0pLU2hyM2ZuZU83d3YxdGQtZUhDbTVMOU9oUzhmZExlcGgzdVdZRU1JOUh5VmF5N2ZhZ0VNVmZTRmx1UWE0Qll3cTZ5UGRPV1BKQnFRbEYwTHU1bjVCUHh0QWN4RmlVMElCalR4dlZkOEhWeFRIb0hrUUlVX2Rzck1UbUp6bUpqanlTb0x2aTVEUDNJUG1XX1NpdUFTclZMYUFXOHRndW84ZklMZTd0aEZvSXVGVDVrRzlIU1lSNzB6MGlRTHlwQm40RkxSMURfUGRpcWVQVDJnTVVETUNXV29hLUNocjVjSVhTeEc3Mk5yMjJlWFVteWZJYlUxeVdUSEhxMFZwSE9pZkprRlJzenRBLWYxZ29FYzAxTWpYLTFSOURBQ2FScTRweS1PYVV5bW51MnBZTVh1cnBXWVYydGQ0VDBlWndoemdRbktNS09hZEVOOExyRHlfTzlwMHhfZUEwMzNwSjlBVDRPMmJib3JtVnlCb2hvQlkycFlKM29waXl3allJQdIB8gNBVV95cUxOVjVsWXhNV2czcVR2RDktdFctR21vUVc5bHRyTVY0Nnk2VzA2YUFCdGtWa2dQU2lXYjR3RFdPWlhiRlNsTWRyMXQxWWRJdzRDbEpYRjZnTlVVdUxJeV9tdXphdmE3WkhnNTNKb2xRaU9OSVM1bTRXOVFoYy1QLWRJamF6VzRZVENRd0NMN3IwTUpXUW5vMERCTjVsRnlZM1hqVTdkY2ZmSnZTeENkZmROSjRiNzNDZWhQamo0YlN6NHVsRnd0Mm14X2hHV0tTT1RiS3hqODl4YmZZSmh0bi1NUmFPckhicEpGYU8tLXhJVmh0cnR6SHg5UTVOSjVpUWxjcjVoYlVuUFlKOW42alZNNXNueUtLY2VYWUlMUTBjb2I0MmpyeHFNVEJ1SmZjZHJGZkxVY3diTlQxR2REU1EtT0dhS0RHSEVhSXUwaXVmX28yRXJvOXdvLUZxTXpWWkZyTWI2dVNwR3BQMW90dDhkSXhXTlFqOGFpVmxzVkNiYmtST2lNdVNHYXlZaHQ3NFdIemdiWS1fUW9HcVdRMzduT2dUTGpsV0dDZ1VkOXM1eTh6VlpWbGZrWDVqc1Z0bjdQOW1zS1pISjg5MGVuTXBtUmptM0lVZmlTNG8xREMwd0h3MU4yM0d2cWRaUVdESWkyRnc?oc=5",
+          "date": "Fri, 25 Dec 2026 01:37:26 GMT"
+        },
         {
           "title": "«التعليم العالي» تستهدف جذب 500 مليون جنيه لتمويل الابتكار في مصر خلال 3 سنوات",
           "src": "جريدة المال",
@@ -164,20 +170,20 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxObk5ZQnRXM2xGaDNMYnFvNW9jSlZkcGlrdFVHVHhyTzdoSWRvaGpsX2tSaVJpRzA4MGRCUlNOOVZmQ1pLVFIzSTB3MVBRQ18tQ0FQQmRmSFFNLWJ5b1lRYzhJV3BELUQ1ZVotaEcyMHF6d0VwZG5XT0p0VFE0NW1SbUdkdEhGcDdFM1dMZ2tWMkpBMVhocDBrNGZZZHFyR1pnbURSWU1COUlJd2JlUkdOMWwxNHVfR0xBX3BnOUpyMDIxOFBfVllCMmVtcWx1cFYtOFhNR0p0c0lfZ2NkQVFaQlJVajY1c0pCekd1bVktX0hFZUx5Zl9jRmdXWHZldjdWRmNqcDZrY2tGYXU0LVhnTXlTcDAzcTBpLWFIWllIQndhd1E2dE9VRFg1SW1ZeTJqVi1kaGVNRFZCaGF5amZtcm5IQWo1RDRJalYwRUJ1WkliZXdpTXN5N3lXM3R5VHZ6V1otLTFDN1VwLVZIbm1FQ01lVzA0S19nQjI2ZEtPR3hPZlZvaDVEb0d3ZnkxUHIteFBiQVh4bGR3WGJxM3pqN0NiYlU5dGQtN2lCSHJfZlIyS0tTak5jSkpiVlJEUi1FYmVHeTVaVnB0cUFCaVZzbWVUem5FZTJ5QmFBYlRjMDNNb3QxV0lWZFdGT08xNnA3ZU9WN3htQk5mWE1XUWg2MzBjcHpPRm91cW5TQ1MwUkhUQ0VkTG9WeXdRNmFjdjRxRGQ4dHl6UTkwZ0hDOGU0d0tfd3ZIUjNEaWN5TWdOTHdxMVh0ZHE5VXM3bXh2dEdlWG9mMEVTQ1FhTjdKT1E2bERxcDM1YjJ6OWxkVm5IVHFMakRGWU5RWmNhc0JYTlZYRHZoWQ?oc=5",
           "date": "Thu, 24 Dec 2026 12:08:07 GMT"
-        },
-        {
-          "title": "فرصة لأولياء الأمور.. التعليم تفتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بأكتوبر والكيان سيتي حتى 15 يناي…",
-          "src": "أخبار الناس اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZXVrcU1qRElrOFFoYXU1dE9FRUl1Y0h0S2N2eUg2MVYtdHFhS01KdmVQZDBRcHBibkZTd2lsdE9QalBPOVQ1YVR0VG9rMERSQkFfcVFHZEFYRnR5c0E?oc=5",
-          "date": "Thu, 24 Dec 2026 11:53:06 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "03:06",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "سقوط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي في المنوفية",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9CRlJodFNCUmZ1clNyLTZFeFBha2RyTXZZSDhFVFUwaXRQT3N3RThqdFY2Q2NDNW1mYllESnF6U1pxZnd5NVBj?oc=5",
+          "date": "Fri, 25 Dec 2026 01:14:00 GMT"
+        },
         {
           "title": "صحة المنوفية: إقرار مطابقة العناية والعمليات بـ«زاوية الناعورة» وإحالة متغيبين للتحقيق",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -207,18 +213,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbzBEVWI5SHFHNVNLYkxCLXk5UGVsSFR6RkZkVDZnbl80MWNzSk9kVjd2RTNka1ljcXNTX2dIYnI3RFI2V1I2dzRmZ1ptc0tXQ1ZZN1FLa2QxamYz?oc=5",
           "date": "Thu, 24 Dec 2026 21:31:02 GMT"
-        },
-        {
-          "title": "القبض على 6 طلاب إثر مشاجرة وتراشق بالحجارة أمام مدرسة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pd0hWWjB3aUZfbkhNQWpkZHBuVXR2TUdkMWUweE1lOGtaVktXRUVZUjBWZVhuVU0tZUMxV3dUQU9TNUowTGc?oc=5",
-          "date": "Thu, 24 Dec 2026 21:21:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "3:00 ص",
+      "updated": "3:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
