@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:45:10+02:00",
+  "generatedAt": "2026-12-25T15:03:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "14:45",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "14:45",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "14:45",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تستجيب لشكاوى المواطنين.. صيانة أعمدة إنارة ورفع مخلفات وإصلاح مشكلات صرف",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNOFN3QU5Lc3FJTm16WEZrYlloakpvTTg5dG5PckR2RkRGdURKdWY4U3B2YXZEMHRPYkVaZWJvTk5FOUJKNWtkQ05SVk5VekRpZ1pROXZMN0VoTG9ja1Fpa1RzMjk5UUotaVJoLXVoeTdlbDZPUW1OSHZmZzNLakhUY0R0aERhVEY1N3dMdkVkeEdNdXJMMHF4TDFzcDlndGxpT1ZJblg0MENyTkFXekhMUUMxbTVxWXRpN2ROSEdVZkNSTnZaeXMxR2pJdDRuMjdLaS1HZFZHWHZqeVpCWHBJNVJZMnRJN0hXcmtXYXp4X1dGLVBUcTlVLTY5ZXU1NlZ1b19KSzRLSXpQUURmWDBYSXY3RmRBTUhPQ185NzdscFMtOUdKcHBsSXJOams5dHpkRjZWRE5zSGFxdUpPaEJvV0s1aWw3bXY1c0hjaFBLbFltWk9ZNjlqRktxVXhKTHlEaG9aaTZna25BT0JEbi00bWE5Y3hCemRhRkYtcGlwWkc0Y3pTdGYxWldhNG9KdTJZWlF5NGpfdUJKUU4xcmlvcTgxem1kWkpyYmVucU83SldvRndLMGFjcUE2amI0U21ZYnMxRHhNaXE3SVRZa2hiUmIyMkt0TWRTXzlpNkRsVDhyOGItVVVaZm85N0F5aHNETVhSTWtELUxyeDA0eXB0QTJvR3N6YmtDbTJELXYyT002T3Y2VVBZQy1TVzZmXzBMT1VyZnVKdFZheGRXNFg1dEJiSlMwWFJXMEdsdTFEZXJvcjBzZ1lTZjBvN0s3XzNHOU5iZVIwMVdkMnJpQnE2RF9wcUt2Vnhqb1NrVTV3RVZYUFlwVXpQNVlUSmxFYnR4RzJGSFNn?oc=5",
+          "date": "Fri, 25 Dec 2026 12:45:32 GMT"
+        },
         {
           "title": "أوقاف المنوفية تعزز الوعي بالسلامة المرورية في مجمع مواقف شبين الكوم",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -207,34 +213,28 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVURHd0tqQ2Q3TGxBci1pMjBoQ3IxWVpKS2NNU3BjVTNVRGl3blNYVlZBWXBULW9aQXRSZm5YTTZtRGZXMjdfazJ5MmozTmRSOUNZc2JrUE8wNTByUDNDbHJXQThwVHhqWG5CV3o5NDZPWkJ2X1lfcWhubkVHNjI1NGpuMTJmS1lqTlM1R0phNVR4a2VJS3dVSEpQMFgzbVBleDFHQ0w0RktpTE1MZFotYW45N1l3TjBCR1Jsa0lSNXhGMmtHdFl6OWdwSnA5TENpdkVJSlJRTVVhVDkxbmFaT21XYlV2cXpHYWltZHpUV2l6Z1ZwV2J2Y3pia2JFOWxSU01uay15N1ZhYmR6dFVXajVCYkZVZkVBQnZha0RBTmY0MWg5b0hqOEUyTWhRSTJiRnhQaXV3eVJhYnRxN2N1Y1JFRkNrdlFXenNINUE5alpUZXZDWXd0MW96MDhMMmNjdHFKMFRyODJIMTlERkw2VkZSekJDUnJ6bWl3LThIOEJOQURQOGU3SWFFQVo5aTFpcG1YaGpNSW5nQ3JBRzNXStIBmwNBVV95cUxNWUFEZWVjOEZ3MHQ5MDJRTlNGQ2t0SWRBcmlxYXNwcTltMUxBZkRiTVR2YUNrTm1NWkxBR3l1ZlA5cUpkNW15eGRtQU80Z2hwdTUwbFJueVdQa2R1MTAta01mX0VzNDVXNXlQWDVsNW1yRXo0eUExZUtXbHMxUVpyRHJKa1Y3SnZDVl9TR1JxaHZTa3ludk16QTlyMmRLMUgwRzRnRGhjdmdvRUNyakx5VURESGxJS19qM1htbGVkLUxxdUJMQkYwcC1rcmtNS0l6b09HUzBISGVBenJHREhEYVJRa1N0TXUxZUxwWDhFSi14T012OHNIZm9OVDkyVW02Q2tnSFhKYkhUYVpiekE3LWJqM2ptUnpwa2doZWhPazl2SzFFQ2w2dXU0anhMZTVnSlU5WnkwQjJSbVh0cHBIZTdRVmpicllNaDFnWGRvM2pUcldVeGtVZFU4Wkx6Q1JUR3J3NDYwTXZYczdrbGxoMmI5ZUEwUlk0UVY0OXdSMGUtUFFsY1JhcG9scWEzcUtUODNnVGZId1FzY1E?oc=5",
           "date": "Fri, 25 Dec 2026 11:26:00 GMT"
-        },
-        {
-          "title": "المنوفية: تحرير 189 محضرا تموينيا متنوعا وضبط 4 أطنان نخالة خلال يومين",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92M3hiOFN4bUpWN1RtckR4LWYyVm5yZUE2YUZyT1hlbVhYR21qRFpPUlZDejlLMXFyZlVnNlVzOWpHSWV2dkhmbkFad0lFNzhDU0E?oc=5",
-          "date": "Fri, 25 Dec 2026 10:57:17 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "2:00 م",
+      "updated": "3:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6406.0,
-          "bid": 6383.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5605.0,
-          "bid": 5585.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4804.0,
-          "bid": 4787.0
+          "ask": 4809.0,
+          "bid": 4792.0
         }
       ]
     },
