@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:34:37+02:00",
+  "generatedAt": "2026-12-25T20:07:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 9° · غيوم متفرقة"
+          "value": "20° / 9° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "19:34",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "19:34",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
         {
@@ -146,6 +146,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxNZ2xoYnFBMEgwNDlkbTZKNEMydEV0cUk0c3Exa092LUd2bWljb3p1c2I3UWZnbmRiNFVkc1VPRlFSSW9ud0dlWDE5Q3ZWWDZlc3M0R1ZVd3Fjd1JFOENRRm14THdQeDVyamxJdzNzT1dlOVFsYTVDbngtTXBvXzZRTWxoTUxoVlBWTnhEcFdkM2lHbnlKLWpZTzdsVVZxOEpsM1F0SnYtdUNtTFRLYlo1NWVsdmJjZG10ZEJKaGZJRkdQdWtERVB5aloyWmZBU21yZlBNZzAyaEZFSU0waUw3Z0J2QlUwSGdtbUFnX0R3c0I4bGFORnJFdV83Y09nZ1VQbkd1OGRheHBjZFVtTlVwUWw3TDYyQWJmSW9kLVdxY2hNSEp1S0RpNVRPOFJSUElkUXQ1NVZaVDNyd0VNcGtRVy1fNDFRVUt6UGotRjZCa2lXanE5MjFraDRhc1pXdUFqd3BHQTdzQlNFb19PbnlIcXQwaUtDTk9NVGRrRE5mVnViaEFUMXNLMjVOaU1wWDVUb29Xai0xbXFUcnJSM1l5TVZ6cDRfZnE5VndmR2tqSUhHai02S1JobjJJdU9hNkpwaGNWVWs5cVFGRXRSb0pYZVUtRGlTc1JpY3dXSnJyQVhfeHFxNk5IREZ2R2xZRngyWUhOa3EzZTduZkwyMzNYWGo2LVRHYUk3b3dtT2FsNGRJWmdXUGdEcGpkWnBERTZ6RjlSRVRPelBMN2UwVEZZUkJlVUI5Wmhza1lna3Q1X3dBcXVMUFB2ZVlkWXpWWWhXRC1Kb2Q3TV9JU1JiQTdoNjRSUG9Xc1BibDBXLUw3RFQ1ZlRfYlFtenNkc3U0Z9IBtAVBVV95cUxQNkNRMEFWamlSSzBlOGt3WlQ2VlotSkpTQ0h1RWtTWmRuTG1kZlZzcFlnT0Vfa1RTZTJRWEI1emNSVTk5ZWhiMF9ud25qZ1ZFX2lJWTd5ZEs4UzdEaE50TWRhSU9OcVVUODVmVlMzTHg0WHlKdDNLZG1Yd0VlWTN4U01fdzlhZUNfQVBKRkpxd0tBQ1EtNklzeWF5amxpSjRpQk9mOURqdkgyVmNOS1hBUFMzT1E4anlUWmxQcFhwamhhTXMtVjJ3WXdRdXV4VlBzV1FrNC11ZjFyNWFpd3JuS2NBNFBhTmxrckpQd0RmUHZQZS1jN19maERlbEtqZ2NBYk1tYmh4bjltb2VBTnRYbnJCYndIV01yM0JIUUlFeWhaZjZzUDVfd2Fqb3BkNUtQbzk5NE9Ba3psenFvMW0zbUx4SUMwdV9MR3VMTk5WWTdXckQ3TlJHS2FJV19qazEyN3dEWjhLY0lLRnctWTVFeXlyTE1hQkltZFprM2F5d1ZzNzdJay16NHl2ckZESVFBT0laaWhlRnJQbENEUkltYnNULW5pMTQ2NmExVFcyZG9BWkJlVE9zOFBMXzZYdnZlS1JsLWZXUTJNZWw0TG9ZUFB6M3JYbmQxc0c4UmV1QllPaHFXRzJzZE16VzNQajg5OVM2YldJWGdLbkNNOEFTV0hTNGI1ZEhfaDNmNkprbjBub3FlajhkMW5wUUhfNjRJQ2dfb0hETkZkYS1fbzR5VnRhT1FYU0oxX2dYX3hFQ1JfdlQ2Z3pxWms5US1zSmRQYklvOEJyei1nQ09oVjFOQURHMVdoMU1aM3B2TzVYX1oxWGF3N2JaTFVsbWF5LTJiV1JEQ2pLc2g3UWkyWk93R2FqLXBSb2NwTkhQXzZkbXNUVm9aaVJkMEFhMU41WF9jWERMZQ?oc=5",
           "date": "Fri, 25 Dec 2026 14:39:26 GMT"
+        },
+        {
+          "title": "رشاد عبدالغني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNXF4VDhabm8xZmhnMVRmbGJ0MUhjOC1tc1RDc0s0Um1QM0hyUFNNTGhTdkgwZEV1YnBDZG9INHZiNHRFUERJZEp5Y2xVZnRJRlRJSnhn?oc=5",
+          "date": "Fri, 25 Dec 2026 14:39:00 GMT"
         },
         {
           "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
@@ -164,20 +170,20 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQSHRUZXN0Q2MyVnJGeEVyOVVzTlZRRU9sajZfUmNEaERFd1phM0xrbF93WmlSeXdBS1pfYmtpc1g5UG9salVFQWFEbUVzaGRQalhqVktaeVB5ejdJSHpqcldZdTlfSmhkaG1nNGx4bzluWTMzRWpHSW5DMHpIaDVDY3V5Ynh1eWxHZE52T2c5dmZZcV9VdHZLOTBtcFVHd1VIbXl1dEs4X0ZnLVh2aG1nZm9QbnhsN1lwUXpyaDZxT19VSWJMdkR2Qnc5ZTVZR0FyazNhdDVwVmM4dDdsc1ZLLTBlMHRiM25icnNUYUptQkx0Q2txTzNscUJ5VFRpRUpfVGhPd0g4ZFV0WTE0NUNQMVdMTmF4SmtIVW1ycjZzbXlIeHpubkxSQkxRNTM5SHVBblJMdExuUnV5NHhiT3ZNaklLRU5IV0xSRTJPRGtB?oc=5",
           "date": "Fri, 25 Dec 2026 11:13:37 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي: نستهدف تعزيز مكانة مصر على الخريطة العالمية في البحث العلمي والابتكار",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XaE9neEI2dFdMTkJ3NF9aV3BpZmRlMjF3cW9BVkR1ZzdKXzFPN0RmQ2JGZ1VManVpMTdYclZ4YWtTRjRtOHdZ?oc=5",
-          "date": "Fri, 25 Dec 2026 11:01:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "19:34",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شاب غرقًا في بحر أبو سنيطة بالمنوفية بعد اختلال توازنه",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNFROTWctVVQxVlMtZ1lXcmRhbnZmLUtEeXZ1ZjBFX2kybGIzLWJYM2VzTmMwRVBGWmRPbG00c0daLWg3S2xLY2tOX3dkRXhodVFqU2tldS03YXJPMnhfOHpYeTcxRzBXclVpRzFSYkhwMlNmUld2MGVCSVdUd2o2U3RpWi1RRFNjV244MXlJbWxHMTR6cTRNMTdVQlJmcFZTcjZmemRlYjNXUEVsaXRrdVMxRnM4cVpWTkI4YS1XQVZycDZxb0tXaWk3eUNscVBoY1E4eXJuOWxfcUlkWkpQQndtUkhtczhxQjZhbFYwa0NyYlR1UHJ5MTBhY0FxZ1dHODRGVjNvbDcyYzRVRmowZWRZMWZqVEtaakNrdkx1T0tNOERWQy1GRUNsYmEyY2RFb2JKR0ZNd2VPR2YySHl1TXNxcEpUWkU5UzJmZUFsMWJQYVhWb1JEMVJvbmFjSk5VUlp2TzhiNTlOVzJXWGdHeDBrZGpTQkVDSFQ4U3dQYVdCRVg1ZFEyVngwTlpvbUNNdGd2QUx4OUxDRzhweVBCeTBfd09fQTNNU0d3U2h2amRzQkRPVVVfWWtXeG05clhJaFVTUUR0SlBkYlUwZGVBemhRMUx6VWZHUEM0Q0Q3a2JrdXYxZ3hGSFNnNnhHbXZseUlsTjlIWDhTSlJtNlNKOGxzVENMYXPSAYwEQVVfeXFMTm9ENDdtMHRzTi1GWkVLb2lnbjBRdXpuNVRhc0dhWjkydWRFX0RLSGhlZWc0LXRyczdNa2c0SUpkbXJXYXlYQ3RRT3FoaldjM21neDNIcXcxWUpaeWpuaEJNSUQ3bkxjU0tjT0o0T2FneXRvLWRFbnUtYThEOFVYc1IzRUpQRWRtQ0ZGdEFhWk56SkZpZXgzWWtfTkRYYjM3WFJOVDZSck45c3c4b05zMUpjeXk0NGRSaUhHWktRZzYtVmloclpZcnQ0LUdWTG9SWVhlMnNfR2VIQ2trQ2Z1dlQtaUFXMDRtSUMxMXdidmZWczdkZWV4YXVmNVk4WUFDdS05ZExJaXhnQkgySXNvUzFQOXhndlU5T1p0NjQwRG96YjRReUxwWW93bXdDcnRoOXA4a25fTVBCendiTkxOYWlpd0ZIc3N5R0ttQXpoR1RTX2lUUWJLLUtxSlNFSEJfNkRzLTVMM0NXcFdWaXhBM3o0VnNXNExyMFVmSjE0Q0w2UkZyazJUWHVXa2FaMXBaZHBpcTJOcGpPNFRJYUhSQmg5TlBJUG5ySkVaNjFPNWtGQ2ZHVDI1a1p3SjNjTy14R1ExeV9aMzBpYllNajZkZUlha2UyU3YwNndSYmcxQk9pYndGYi1tWGhJb2I3MVo5UjBTQk90YlM1WUE5T2pNeWRObW4yNXdUZ2dFUms?oc=5",
+          "date": "Fri, 25 Dec 2026 17:39:00 GMT"
+        },
         {
           "title": "نائب محافظ المنوفية يتفقد مستشفيي «منوف العام» و«صدر منوف» لمتابعة مستوى الخدمات الطبية وتوافر الأدوية| صور",
           "src": "بوابة الأهرام",
@@ -207,18 +213,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GMl8zbmJkSjdZYnFnUlRRQUFkajlMUWRzVGJjczJFaVRDUzZNS242Zmplczh4a1RQM19fdFB5N01KbjVGcjlKSmFLNllOZk5SRl9iNDVxbHQ0S1FpV1M0?oc=5",
           "date": "Fri, 25 Dec 2026 17:01:00 GMT"
-        },
-        {
-          "title": "مصرع شخص غرقًا في ترعة الباجورية أثناء الصيد بالمنوفية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBdDBFWlV1cVhhMHNTemhRSF9TVndYOHpqWVR2QkJjWG5UTXN2YlkyT1NyUjdrcFBITmhvbzVhQTB2b0ZYR09J?oc=5",
-          "date": "Fri, 25 Dec 2026 16:56:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "7:15 م",
+      "updated": "8:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
