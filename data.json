@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:49:55+02:00",
+  "generatedAt": "2026-12-25T16:06:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "15:49",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "15:50",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "15:50",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "«شقيقان ودراجة بلا لوحات».. الأمن يكشف لغز سرقة حقيبة سيدة في المنوفية",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBadDdJODRGWnFuS1h0eVJVb2dON3AyRzJfeUJpdlNZY1Z6UGhPelc5ZEtIV25KZUp5LXlwbjZBYndtTFFRYlNV?oc=5",
+          "date": "Fri, 25 Dec 2026 13:50:00 GMT"
+        },
         {
           "title": "«أوقاف المنوفية» تفتتح مسجد أبو فراج بسنتريس بعد تجديده",
           "src": "بوابة روز اليوسف",
@@ -207,34 +213,28 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeExXVEZnQjdESE1vS2VDVnNOS3RzYV9QLUN0ZE9zdHBzVldkY2dta29DVzdqdXZQdmZUNHhwU1hjUFFQVXdTemxTQWFVOTZZLWVDcXI5X2VkTXdDRzZv?oc=5",
           "date": "Fri, 25 Dec 2026 12:10:00 GMT"
-        },
-        {
-          "title": "«أوقاف المنوفية» توعّي السائقين والركاب بمخاطر الطرق في مجمع مواقف شبين الكوم",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04MDNRaXMwaS1zX0QzOGszRDNYcU9tSnRTSUhibWFpcERPU1hDYllTazh1R240NVo2RklxN2R6eGwxdXZvT3BVQ3dQYklDTzBjSHd5c3VfdFhSYkdi?oc=5",
-          "date": "Fri, 25 Dec 2026 11:55:25 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "3:00 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6417.0,
+          "bid": 6394.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5615.0,
+          "bid": 5595.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4813.0,
+          "bid": 4796.0
         }
       ]
     },
