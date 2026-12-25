@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:55:58+02:00",
+  "generatedAt": "2026-12-25T04:06:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-25",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-25",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "03:56",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "03:56",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -154,12 +154,6 @@
           "date": "Thu, 24 Dec 2026 16:36:44 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Thu, 24 Dec 2026 15:41:53 GMT"
-        },
-        {
           "title": "اللجنة المصرية تدعم التعليم فى غزة بخيام جديدة تتسع لمئات الطلاب",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPTVVZTHBpeExod3BveUt6c1ZuOWJrWmxocUw0X0hZVmhVeHItdk4xM05GcHRWeDRCZ2h4RDFoRTVwdXE1TzduVU50OXJDektUeERJdnNESFQ1SWtYX3cwU2I2SjBlVURkMFFzOVJ6Y0hwNmxxMFRkY05oUG44Z2FfQkpuc1htVHg5bXNRWWYybWR0dEIwOWM3WDR4S0ZYRUt3MW5sOWdtYVJLVzZGWlZxN0tPUF9HU0prclJCbzFDa1lhOGV0ZXFudmNycFFzeFltSS1taUs3VlZrX0lxeFIyOWFnbEpOYkNvYUY0NUIySGxmb2VGZjFQdTRvc1NQRjUxVWZaa3JCU004OUdiZHI0c3FMVkZ3WjluVVcwXzJERi1JeWlCbzNFdUdmUlU3WUhybW82c3REVERqLVo3VDQ5d0F5Mm12amhnX0dnQ2xGV0hDZk9pM3NsRXg4UFBzMW5XTUIzb2xIb0ZSZVNGMktKMEJDZWtaQUtaajk1SUZKSVAyMGF3cVdGRW13ek9Ndk5TeXg4dXV1cWpuRFhFYXlMQUdzZXJMT083Qmo4TWFwaG92OXUyUDR5UDBPRHU4bGVnVDM0czcxVkRBQ3BoRk1tZmZZQlpkVElnZ28tUTFxYi04blFVVWVJ0gHiA0FVX3lxTFA4TndvYnZHZ1pGYmJkZ3YwWXpoTkhDSDV6MVJ2Q0J2TmZVTFBfVEJheG1hSHYxeEFZNzFRYWFHNEpyVXRGVWRMWFdMOE9zVmd3XzU1X1FIdTZmellpWm9JU2lTdGxVTHl6QnJmOF8xT0czanZlZFpxVHh4cW00dGYyRkxPZ0pRYm56ZTZ2UjhWMzlBZTl2cl9YMV90dHRBekpLOFZkS2JsSWZQSGhrQ3otSUJZMEtvMVpBeXhpaTQ3NWhvcDZkdXlxMVI1bXBncDZzb09oY2N4UlpNT1BGcVV6Vkpza1UtNUZqTV8xV0tRSy1Da0FLaHdzWTFjc0N3WXAyZVF6UG80WW56VHRUVExkZ3JMSmlUU1RFVXU3LWJLdVZLTUU1aU1UT0RuMHU5dmlMck9sZzVZRENtOWI4Rl84dXM1X0doREhVN1pOQkZZWHp1QzNpa1l1WElGemJMREpEd0J4ZmQzRE1rdDZwVkRtZWNuSWtxemYwb0xDYVVoSGZpWG9yVjVFLWxUaGRyS3NEbVRJclYtdWdCVEpROFVGeF94SW01NUJORzlZbk81VEVqVkZMaFJ0Sk1BSlRjeXo1SmxWZGF4bmN6aW1FWGdEcWptQ0FuRm5nc1haQ1ZVamlR?oc=5",
@@ -170,14 +164,26 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxObk5ZQnRXM2xGaDNMYnFvNW9jSlZkcGlrdFVHVHhyTzdoSWRvaGpsX2tSaVJpRzA4MGRCUlNOOVZmQ1pLVFIzSTB3MVBRQ18tQ0FQQmRmSFFNLWJ5b1lRYzhJV3BELUQ1ZVotaEcyMHF6d0VwZG5XT0p0VFE0NW1SbUdkdEhGcDdFM1dMZ2tWMkpBMVhocDBrNGZZZHFyR1pnbURSWU1COUlJd2JlUkdOMWwxNHVfR0xBX3BnOUpyMDIxOFBfVllCMmVtcWx1cFYtOFhNR0p0c0lfZ2NkQVFaQlJVajY1c0pCekd1bVktX0hFZUx5Zl9jRmdXWHZldjdWRmNqcDZrY2tGYXU0LVhnTXlTcDAzcTBpLWFIWllIQndhd1E2dE9VRFg1SW1ZeTJqVi1kaGVNRFZCaGF5amZtcm5IQWo1RDRJalYwRUJ1WkliZXdpTXN5N3lXM3R5VHZ6V1otLTFDN1VwLVZIbm1FQ01lVzA0S19nQjI2ZEtPR3hPZlZvaDVEb0d3ZnkxUHIteFBiQVh4bGR3WGJxM3pqN0NiYlU5dGQtN2lCSHJfZlIyS0tTak5jSkpiVlJEUi1FYmVHeTVaVnB0cUFCaVZzbWVUem5FZTJ5QmFBYlRjMDNNb3QxV0lWZFdGT08xNnA3ZU9WN3htQk5mWE1XUWg2MzBjcHpPRm91cW5TQ1MwUkhUQ0VkTG9WeXdRNmFjdjRxRGQ4dHl6UTkwZ0hDOGU0d0tfd3ZIUjNEaWN5TWdOTHdxMVh0ZHE5VXM3bXh2dEdlWG9mMEVTQ1FhTjdKT1E2bERxcDM1YjJ6OWxkVm5IVHFMakRGWU5RWmNhc0JYTlZYRHZoWQ?oc=5",
           "date": "Thu, 24 Dec 2026 12:08:07 GMT"
+        },
+        {
+          "title": "فرصة لأولياء الأمور.. التعليم تفتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بأكتوبر والكيان سيتي حتى 15 يناي…",
+          "src": "أخبار الناس اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZXVrcU1qRElrOFFoYXU1dE9FRUl1Y0h0S2N2eUg2MVYtdHFhS01KdmVQZDBRcHBibkZTd2lsdE9QalBPOVQ1YVR0VG9rMERSQkFfcVFHZEFYRnR5c0E?oc=5",
+          "date": "Thu, 24 Dec 2026 11:53:06 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "03:56",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 6 طلاب تشاجروا وتراشقوا بالحجارة أمام مدرسة في المنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xOWRxVUYxZE1aR1hPRndHX2h5aGdYQ0lIWWN5VEIta0hIZEU0QzF5NUMyWFZ4alZrU1hBYkd0dHJFMno4OUVhd1lJTUFUWm5MX1lGSEdB?oc=5",
+          "date": "Fri, 25 Dec 2026 01:55:00 GMT"
+        },
         {
           "title": "سقوط عاطل أوهم المواطنين بقدرته على استخراج تراخيص القيادة بمقابل مادي في المنوفية",
           "src": "فيتو",
@@ -207,18 +213,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSZEVuWklYdTdWRnpyTWNuTkh1eHctTjBjQllRQy1DSHdKMTNFdTRDSmhiQlJ5TTFqaE43UHRVR2g5d1prMHc?oc=5",
           "date": "Thu, 24 Dec 2026 21:56:07 GMT"
-        },
-        {
-          "title": "عاجل| بسبب الغش بـChatGPT.. إلغاء امتحانات 13 طالبا في «علوم رياضة المنوفية»",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbzBEVWI5SHFHNVNLYkxCLXk5UGVsSFR6RkZkVDZnbl80MWNzSk9kVjd2RTNka1ljcXNTX2dIYnI3RFI2V1I2dzRmZ1ptc0tXQ1ZZN1FLa2QxamYz?oc=5",
-          "date": "Thu, 24 Dec 2026 21:31:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-25",
-      "updated": "3:30 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
