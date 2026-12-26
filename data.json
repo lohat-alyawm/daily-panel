@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-12-26T11:32:04+02:00",
+  "generatedAt": "2026-12-26T12:06:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
       "source": "FilGoal",
       "items": [
-        {
-          "t": "14:30",
-          "home": "أستون فيلا",
-          "away": "ليدز يونايتد",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
         {
           "t": "14:30",
           "home": "شيفيلد يونايتد",
@@ -22,6 +16,12 @@
           "home": "بولتون واندررز",
           "away": "بيرنلي",
           "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "14:30",
+          "home": "أستون فيلا",
+          "away": "ليدز يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "17:00",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "11:30",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "19° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,14 +89,14 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "11:32",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
         {
           "title": "حماية المستهلك تسترجع 39,500 ريال لصالح مستهلكة بمسقط - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdjY4cGtmN3lzWVJkeF9MeDJxRjZUbTZPYVlTRzBNZnh6MkJHVm5sdWhVQTQwVm5MOUp4MFhrZDQteE5mS3ZfN1lEbDdQMGdfTGRhS3hzOHE5eVBteW1xNE93ekdVMTdrTlk3WTJDUzZkQzduemV2SExBSkpsVzZrelMyS2UzdHVPNlZBN25iX1QyOEJqRER0S1I2MXNEU2cxODh3ajNKWmdTbkdsTGw5RXpDUURUZnhkd0RGX1gtMUU0WG1LYnJpVGw0NzcwTG1UbjFmWjR5bno3Q0pSRXBjTWFTdElNRXNUVkZsa29JV0ZWTlVORzJlRFJWQ1Y4YTZvOXkyTnFPLUhBc3czY1ZHWmlZdHo3OGVDeUpuYU1sTGdoN1ZROU5fbVFVM0RMTWhkamxCY2hJUnlGN1RWRjZnSlYzeTd0UjNJbUh4dW5LdWhoSjYxREZEaElBQzFtZjM5U0szLWtDNU5pT3F6dlI2LU1RWEVEQWcxaXIybXdUZHJ1Zk9jMWhfRDY1WVpta1VCLWY3SlExWjdGaVU?oc=5",
-          "date": "Sat, 26 Dec 2026 09:14:50 GMT"
+          "date": "Sat, 26 Dec 2026 09:18:35 GMT"
         },
         {
           "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
@@ -132,20 +132,20 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "11:32",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
-        {
-          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
-          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
-        },
         {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
+        },
+        {
+          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
+          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
         },
         {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
@@ -175,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "11:32",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "في جولة مفاجئة.. محافظ المنوفية يحيل مدير إدارة الباجور البيطرية والعاملين بمجزر بي العرب للتحقيق",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ibDQ5OWRKaGtFOWU4Q2N0TUktMFZnN1RpUlZLNm4yaDhyTW5zMjg1X3ZpNlNYVUNqSW0yby0xZlhSQlpuZ0E?oc=5",
+          "date": "Sat, 26 Dec 2026 09:58:48 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يُهنئ أقباط قويسنا بعيد الميلاد المجيد| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bFdSRk5WN1VZR1hBc1NrRGdfRndhRWxBb1J6RE1kSjkwNmxKMFR0eC04cDdEVmdNT2pjUksxSWl0ZVZLSnRrYnh3bEJlRjNlR2o4SDdB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:32:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يزور الكنيسة الكاثوليكية بقويسنا لتقديم التهنئة للأخوة الأقباط",
           "src": "الوطن",
@@ -201,30 +213,18 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPaGNDLUJTdGxhdUpicWNVS1c0b1RtdHNPMy1pT0VraUVZRk1Vcml3eVJBLXVyMDVVeGNiM0RuTzBXdlBCR2ZiUFNOWlI0MEZjb1dKTXhLNl9pbXNqbTZuNUoyejU4ZFZaOTVpYXJ6TDM2bmR5Y3RRNUdVUzJuQ05TdVhjNTN2RmtSTWo1VDB0aXdnRi15TjhFQU42RGxQaFZlMFgwQkRhYVNnampkNUw4T0FNdzB0V3BibnZDS3A5amtuUXdNY2Foa2diRjNnelN1bDI2NmdCbWY3cndmSjdYT2VCSU1nTlgwakNrSG4wNW5McjQ0Q2NscXJ3alZwWWpTZjl1RVN2Y3p4TzFxWXpna0JPQ2p6UllkSWVVeTREMTJZWndQb0FpWmpMME83a1hKQkQ1UnlqTkdxQVVGOWRNSUtHX0hISWZSR3FMSjhtZGRTb1F1azl1Y2hDZlBoeUNzTmFzTGpERDFqcjZkVnNYdVJUbkloUkFHa2hjT3g3czBzWkxYai1Mb1ZPMEZBcGptanVJcTdZQXdwQjFGNmo0NUdwdFFURUpucUJIUjlzaU1SdTNJT0Y4Z0FuUnQxNzMydnVWX21tZHJiR2pFeXNCNkxONVhBbVZjXzdqVVlncUstbVNuWXRISHE5QXNSa2gzdy1yRE1TeGZZbG96SXNjMDRn?oc=5",
           "date": "Sat, 26 Dec 2026 07:52:59 GMT"
-        },
-        {
-          "title": "انقلاب سيارة نقل في أرض زراعية بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE90TndMM3h3d3JXd01NZmExVWg0REZ6OTJISHVoeEMtMHpCWUN4SG1Rbm01WkxUQzQ4X1BFOUt5dC05S1VCOEE?oc=5",
-          "date": "Sat, 26 Dec 2026 07:30:15 GMT"
-        },
-        {
-          "title": "من الصعيد للمنوفية.. طالب بالشهادة الإعدادية يعمل على عربة فول في الشوارع: الجنيه اللي مش بييجي بالعرق مش باخده",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TenFqQi1YQjZLN1pfbl9xLWxCSDB6UnpxZ1pCa3hBUi1jOC0wdm1UMXlSTFZDU1p3M3laOHRfNXI0aW04RUE?oc=5",
-          "date": "Sat, 26 Dec 2026 06:25:15 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "11:00 ص",
+      "updated": "11:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
           "ask": 6434.0,
-          "bid": 6411.0
+          "bid": 6400.0
         },
         {
           "k": "عيار ٢١",
