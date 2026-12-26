@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:05:59+02:00",
+  "generatedAt": "2026-12-26T03:52:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · شبورة"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "03:06",
+      "updated": "03:52",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "03:06",
+      "updated": "03:52",
       "source": "Google News",
       "items": [
         {
@@ -142,10 +142,22 @@
           "date": "Fri, 25 Dec 2026 17:11:22 GMT"
         },
         {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Fri, 25 Dec 2026 17:07:23 GMT"
+        },
+        {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
           "date": "Fri, 25 Dec 2026 15:52:50 GMT"
+        },
+        {
+          "title": "برلماني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxNYnIxQVkzeWR5WGlLUTNraUVjcE1tUVlPejhYWlVFSHBqYXZBeGppaEJNQTlfaXFPVmFhLTJxanlqTmh0cW8tUUIyZUR4azcwQnd4MDVldGM2ZzJWdmJyZE0xOWFIakNjclhHUUVuMjV1cVgzbDBjS1RkaWdJd1hhVXhqOURJMDNsdFNVamlZRUhyckk4akRJWm1zZ1FnenFpN1VDdjEzOEVQSUg2OW5qb3Z6ZFJKTnJGdTZoNDhWY2pYSUNLdHBRVnlBRnRJT1N4aHEyUjhadlB5VXZiU3pDV25Ja2FCLWlzR1ZnTUdPX3d5Q201NUdWckNiaFNWbUVTVDQ5a1REMzdUeVo0V2hKdExvV3pNUWd0YUpSYk1SYU9CUlNUOUZNUnc0V1hsc0t4Si1xSzNNa2M2N0x0ci1oUXhxVDVPVVJkZTdFOVRvNnFMQm8wQWVKMEJ1a1BveEF1YzhXMUJuV0pwelNCNHhKWkJXZU5BcWliRlFFbmJWRklXR01FRDF4VGg4U0hWNHZFelFNSmpmekl0Z2JMaWdiQUljRE5iZEc0aGxlQk96aVdKMGtMckFQM0l1ZGkwelV4a3hKcWZ6VE1hWjNXMGRPOXZJczNKcnFBbmxjb1A3Xzc3aGotMGliV1NQMVR0TTdkS3hUM0lmVVRBMWlXUjliWVFPYmxiaVRmb19aeTA0amx4WEVfWWVsNEZ4ZDVycVl6S1ZQaGlSSTNILTFjSk1ESEZVV01lWGM2enBKZFZqS2NpQndmaG9JVmZYV2RCMlVsYjdudDBXZWgxT0NFdmFnQURyTEJUb0xGazVZS1lzQ3pjNzFoT0tCczJnZXRBSW9EalgtYThXa2lWVXg3YmRKWkRDVU5IUmc1WGh3X2VjZDgtYUtoV0VCeGNEQ1dCRzVOcTZINTNsNXJ2c195aVNHVnItUkVMaldwbVBqLXU1RGQ1UTBRU0NwUHJpNHRQNkZLZ3pRa0pMNld5VFBseVl5WmJBNzBRYjhXLTBreDJiSFAybFBuVm5wZnFxMF9kMEUtTHYyUUtTeE80ajRwX1HSAaMGQVVfeXFMTnFjTVVTR3laLXN0VjV2RHhUMWxEZjZoY1VaYllISFI4NFhJTllBMnBTLWIybGpnTDJTaFRpdHhwVmVLcTlTQmd3UWxneXl3ZXVmUERKLUxVcVVsZUFIUUF5RjdCTWhLOWZCazhhcDVYanJQWGFSdzJmUG95cFlMVl9HNGJFeGJ5cWM3OGdWanBtSXNFLUZKRW5sNHNYWE1VNjM1b0JkbDRTZWo0STZXb1hvOFZ5ZVFuQ1JjMHdBVlFLYXhjVDY0RGgySEtpNmtzN19fOFNmSDkySzh0VVpacXdFLUphbzNtdk5vdGNYR1REc1JObmtGNFduZ1dCYml3dENXb1JTYzk5cEY0ZTE4YTdTMXNsU24yQ3g5ZVgxRl9ZNlhoamRzZDczUlc5dm9UdW9GSVdmZDRucTIwUFlHdkFlNDBCd0pDV3N5SVBvTjRJXzdDdVFSR2FRU3VtOTYwNjNKVnk3WVpCN0hpZEJGTVZ0el80VHdiVjV3Q1pzUFhkWE9CWWJPT2xoRW51SXhsRmxWY2JlRlVRV2VsZms0bUtjVms5ZWhCOHVITkwzVGduOFRTcTBfczJyaUpKakt6OVMwaks5SFVpWlRyb2hnc3ppLVRSblFuRVYzNGJPTzBOMW96U3lpTVJxX0hLSEFaRGM1aEtoTFEzQjVhYWhKNXNuOGg3Y0Itek9uRm1FNWowdWtoR2syTm9qdTQ0MFJYc2NGaWxkd2RZem1tNFpPZllMRjdfNlAzbTd4eDh2OGs5MG1VaDhId0hBbWp2dFl3U3A0NDItTE5TUTE5ajFoSXU1dHQtaW1EX1lyUXZLQ0RGWktMcTRIbG1TZ09pTnBjUUpYU2x1QkFicW9aclU2ZzZEVGhFVjdoVFVSelFaaFBRUlMzd0ZLcURlN2hidkpfOWdDeVR1WFVYT3NuT2lRX1NGYjFLeGRsYm5uNnYyRzNPSWRldUJRTURHaldzTVV1SlNTcUVFQ3otWk9QMDVfdll4VUZJekpYdXV5VEVjckc0SS1jWVd6VmRxSkh6aXVqa0tyQnZGbDFmLWFtYTd6U1JGMEk?oc=5",
+          "date": "Fri, 25 Dec 2026 15:42:36 GMT"
         },
         {
           "title": "المدارس المصرية الألمانية| نظام الدراسة واللغات والشهادة وفرص العمل بعد التخرج",
@@ -154,28 +166,16 @@
           "date": "Fri, 25 Dec 2026 14:39:26 GMT"
         },
         {
-          "title": "رشاد عبدالغني: توجيهات الرئيس لتطوير التعليم تعزز الاستثمار في بناء الإنسان المصري والارتقاء بالمنظومة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNXF4VDhabm8xZmhnMVRmbGJ0MUhjOC1tc1RDc0s0Um1QM0hyUFNNTGhTdkgwZEV1YnBDZG9INHZiNHRFUERJZEp5Y2xVZnRJRlRJSnhn?oc=5",
-          "date": "Fri, 25 Dec 2026 14:39:00 GMT"
-        },
-        {
           "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XenVEc2l3bVdsQXRNRGdyTzZmZnBLQ3dEQ3FVMVRwU2tnZGlwY2JVbm1uRlVqdDNXSWxlNkVPcTZ0aHU1TWhZbEJKaHdBNk1zSFB6dW5TYnRJcm5f?oc=5",
           "date": "Fri, 25 Dec 2026 13:38:03 GMT"
-        },
-        {
-          "title": "التعليم العالي تستعرض نموذج الجامعات الرائدة TIER1 في مصر",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQZXUxaFlhSWN3Tk55eWR0WFI1enBTTkdNNXNUeW5ULVFnWXRpSW1JaFhFbUhxc2Eyd2pZdHdNajZ1RU5Hbng2YUVJc3ROdGVYU2h1N210OG9GaGpCcG9yb3ZnT3VjQ3lfaG9JcDJIWlFvdXdzbUNNOUJxQzFHdFV4WDZnaGlxUFhtdTFuWEkzUnF5VVRqU1ZQNGM1LV9GUVBvNXkyRm1qSThVVEM3cnpsRXM3X1RnMjhiaDJlM0dDeUtMYjM1UDNJbHh1ejBtcS1JanJEbzBIT2RfNDM3TjdpcE1wTGM4VDNMaVVLbUVHLUxvRVFkQWo0enhEeWF5U0pCeWlsZ3RqVzg2bUtDaDFISGJVbUFYdW52bEpQNUNHWVJydFNKMVpZeWtnLVljVnNTQ2czZlZneU9IS0xRakt5VGZ1NDJKckFDZTczdnMtZUh4LU5jMTczT2tqb2FNRlk0ZTRJUlhTZmNCYlpHNVZoamVROHEtd2RvdEVCUVZyUGcyMjBiS25sWURVU18?oc=5",
-          "date": "Fri, 25 Dec 2026 11:18:56 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "03:06",
+      "updated": "03:52",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "2:45 ص",
+      "updated": "3:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
