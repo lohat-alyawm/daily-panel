@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:29:09+02:00",
+  "generatedAt": "2026-12-26T23:05:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "22:00",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -85,14 +85,19 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "19° / 7° · صافي تقريبًا"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "«المستهلك الرقمي».. حماية الحقوق التجارية في الكويت بضغطة زر",
+          "src": "جريدة الأنباء الكويتية",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03ZWo0SHVmN3p0ZUhJV3I4d0s0bzFTNDBQUl81al9nTVJPd3lHaUZESFNraVNmNmhLLWdLYzlTU0taNjFMWnJBcQ?oc=5",
+          "date": "Sat, 26 Dec 2026 20:11:05 GMT"
+        },
         {
           "title": "جلود أبقار ودجاج فاسد .. \"واقعة البيضاء\" تضع سلامة الغذاء تحت المجهر",
           "src": "Hespress",
@@ -122,18 +127,12 @@
           "src": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5URUlVZFpHUmJLMGVnNm42VFJldk53M2RRYlBnS3ZrbEZLWjh5Y0hwQTlJMnBVQU9tc0lr?oc=5",
           "date": "Sat, 26 Dec 2026 08:35:15 GMT"
-        },
-        {
-          "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
-          "date": "Fri, 25 Dec 2026 11:18:36 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "كشف ملابسات حمل شخص يقود دراجة نارية لسلاح أبيض في المنوفية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
+          "date": "Sat, 26 Dec 2026 20:37:02 GMT"
+        },
         {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
           "src": "القاهرة 24",
@@ -208,18 +213,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNMXJ2cjRTYXh1VFN6VG5rd2RJRHVub0l1SURkUkhUZkpzTko0d0wwTU1TS3Q1MkZ1RHpBd2tNcGMzM292WVVVUnhDRXpIdEd3YWgwbXpLTy1TMFZRUmIzN04yZWlORmZpTUtHa0xpWTdZVEZOMGtGN1hlM0czVkh3a0RxYXg3M1FNTGNXVEVEc19lZUNxUjJDT09pcmZKV2dlYnVESTk3U3duUWxDZ1d5V2xCVVp5Z3k3UTRnd2t2NzNaT284cWdKZ2dVNU5MQzJ1S0p5eEwxTE5oZmJnNVhJcVc4N3FEU3d2QVktU05WMFY1bGlVei12RjNpNWM0V2xoTVpKd2l3djA5SW94bWdXRzJpdktLRTJzMmcybV92c3ZuWnhHRGxodTItYmN4dTZFNnRlLV9iZEticFFyMERYa0tJZHVpWjd2SE5rSFRzZXVGS1RTM3JyS09uNUpQa1cxQVoyM01pQTFDWWs3MTNiU2JFOTdwMzh2Szk4R2hrTkR6eHJaNXN1SF9oOHVtRXY1RF9SZk1ybk03UHZuOURqNHdjcFIzRXExRE9ITXZuV0Jpd9IBtwNBVV95cUxNSmh5enV5elpIVEVfRFZkaU5heE5rRHNSanhnd3BJVkJUWFIxbU93cHhzVlRPcGZSTmxHUlg0U2huaUxWMUx3eDlLcG0yYzF5SDA2THVJTjNnQ051N3k2a3h3TF8wMTBOcVZWQmhmWjRPNW5uWjF3d25hWkE2N295Q1YxQVNVSUtHcXdMSDVHN0xEUmZWSjZwY3FTc1hmZ2lvMW42UHF0UWFpLUthQXRrOHJQS1prY0xuYUNfakRvcTNrMlYybUw3TExXNW5HVTQ5bWRBaGRpRzdfdy1meUdhMy0yeFNBaFVNcDBlUzhva3Q5UGNpcEs3bW9QY1R4aVBTRUc1N215TkN0RmdjU1E2ck5yQzJtVjZPZ3o2SG85ZmRPMnVENTl5azBoQXd6VkZuYklBWmpxTHJZODVvbVRlNVRXc2drY2l6aktNdS04MEpZZ0ZQeTBMQTVDMlZWaHZNN3ItUkNWeE5HUUpDUkI3OFRUOXpEa1FGcWdqX0kzaTdZeUUyVGdNSk4zYTlPRk9rN3pycXJhS2JzdHpCWVFUb042XzJRYzV0R20zSVVJaUdnU1QyaHIw?oc=5",
           "date": "Sat, 26 Dec 2026 19:04:57 GMT"
-        },
-        {
-          "title": "خلافات الجيرة تتحول إلى تهديد بالسلاح في المنوفية، ضبط المتهم بإتلاف سيارة طبيب",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nbW9oTXdBc3JyU1ZGb2NuVk5yOVBmZU96SzBxVzI5Z2xhYUJWSkNSVlVDd01vb2tvY1VsV1ZGMVNrczYxZEcw?oc=5",
-          "date": "Sat, 26 Dec 2026 18:30:57 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "10:00 م",
+      "updated": "10:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
