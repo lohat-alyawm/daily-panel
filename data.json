@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:06:01+02:00",
+  "generatedAt": "2026-12-26T17:29:14+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "17:00",
+      "updated": "17:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "17:06",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "17:06",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
         {
@@ -175,14 +175,20 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "17:06",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يستقبل رئيس المنطقة الأزهرية الجديد ويؤكد دعم التعاون المشترك",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wQ1lXVk9RY0RzTGlWaWhORjRTREx3NTNPMlRPZDJ3R25tenplSXdwcnBHc0prdWNYZWtMTm5WcG01RkVtcnVQYjRrSzNnNUtMN0E?oc=5",
+          "date": "Sat, 26 Dec 2026 15:26:05 GMT"
+        },
         {
           "title": "في أول يوم عمل له.. رئيس المنطقة الأزهرية بالمنوفية يتابع انطلاق امتحانات الفصل الدراسي الأول",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RcC11cGxyMDJjX0NVWXRQSUVGUzNaM09UOWFfb1RyX0QyS3hDOXlmUF9ZUy1ha0Fia19PcE9BbHVqQ1ZicUE?oc=5",
-          "date": "Sat, 26 Dec 2026 14:33:39 GMT"
+          "date": "Sat, 26 Dec 2026 14:33:46 GMT"
         },
         {
           "title": "محافظ المنوفية يوجّه بسرعة إنجاز مدرسة ويمنح مهلة أسبوعين لحديقة سرس الليان",
@@ -207,18 +213,12 @@
           "src": "elghad.news",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB4emE3b2I3cG5WNFF5TVl6X2lUZ3BTQ0NLTmhNeGRjMW13Qkd4Ym5YbmNJQ01EN1kwOE5vMFo1NTI?oc=5",
           "date": "Sat, 26 Dec 2026 14:06:02 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يقدم التهنئة للإخوة الأقباط بمناسبة الاحتفال بعيد الميلادالمجيد",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPY1Z3UzQxRmtBTzZwMEFhZUtqamJjU0FkdzhvanVxTGx0Y3NCTjJuLUZmRndYVTVITFRjRzBmSTBESDhuNXZaNkxIaURhR2taVC1ubTEyQ2YyTTZ6eDRvZ3pwUEY5a2lUZThWUDhBd0lobmVGS1ZUUWRPWnNZMW9XN1MwYlZ5cUN3djdNMVluUFZRSHpNZHpzTDJTUDdsaThzRlRNb1JIMHp2U0Voem5WR18tYXVGOF9CdkRZblNUNThLOXlQZXp1WVBSWEE4cmE2ZGNpb1kxODVPM09QcTE2RjdlNXRMWWc1aXVpQzQ5dUpMMHZYUWhUMmc1cHBoU2c2MFdvbDQybE9ncEZUejZzS1pEU0JhN2NydFRkUXY5MkZ0cC10aFo5NUJOeTJjeEduaG4yd1E1dzhRRk1haWJ1RTBJUXBRNlVMQXo5bDk4ckpxVVFMZkZUY2xtZ09sNVBDQkJnX3pDM1JQQ1ZNaFFjbG03TEgyVXRReG1Nai1WZ3UzenNsaGpiRm1KLTRJY2tJbWt3YzBldllsb0xOTzBjalVzQzRrTmgzQzl3R0RQa1BpSkJLZUVfWlZHZWFFcC0yN3NZSEw0MFFiZnltZy02eE5VdGt5VUlESDJRYnY1V3ExZ1V5dU1pby1PeVpkMHlUemRKT1VGb1hKUXJRbzVJbHhFYjlpWjcycUlBRmxsaVNyaWpvNlFXcWtHdXpTSnVTSG0xYnBPeXJSZ1JnVUJVbWV5R2FLYi1YcWZUeWdSQ25rSkFRQjN0QndaaDZjUmNId2NpMVpXRkpwQnJJSE1pQ1ZBWVdOczNVdFpqcU1HNHdqc2JCdUt4ZkljbDl6WDJ0YTlCUHRDSm43dkRFTTRwZWdNTVVzWXZVVG5v?oc=5",
-          "date": "Sat, 26 Dec 2026 14:01:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "4:15 م",
+      "updated": "5:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
