@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:30:17+02:00",
+  "generatedAt": "2026-12-26T02:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غايم"
+          "value": "11° · شبورة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 7° · غيوم متفرقة"
+          "value": "19° / 6° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "01:30",
+      "updated": "02:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "01:30",
+      "updated": "02:06",
       "source": "Google News",
       "items": [
         {
@@ -174,16 +174,10 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-26",
-      "updated": "01:30",
+      "asOf": "2026-12-25",
+      "updated": "02:06",
       "source": "Google News",
       "items": [
-        {
-          "title": "طهواي بالمنوفية.. قلعة صناعة السبح اليدوية التي تنافس في أسواق الخليج",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxPSnFpeWtEb29USF90a3dSUDV6ME9TVEltY1lvWXF6c2hqNEpjVUNiVXkzYi1WNUU2TWRGenZkZHJEY1pyYm04RUxtQ2U3Y2xTa2cxeEgxZHN5T0VhVUJabmFURndYTG5ZVXdSbUVpRy1yNXFrblVwUnl6N2lob1ktUnBSTGtEdm5BSTduLUo3bC1admx0d2FoZGE5SUVZbDdnZ2ZtVjY1dTRVWldqVE1NZEpxOEt0RlJ0Y1JXMDV0MFhucHoyYmpTTUhVbHF6LTF2THR3dTZKNXRBLWdNRnBfaE5FclR0YkxwOFVXVmhwSnJNQ0JZTl9vWGpnMk9QVWlNSzlNclpQWm42azhiMVF5dXVhSnc2amFncDdIRXJ4SFJkeWlLVHoyVW9YQ3RGUGhnVUI2SFZZUTM1VXFKaGV4dTczNzBvOGViYlNEY2hERDJlYUNVb005V3RjY1lKczFhNENwUWNZZFRwLThhNEN6c1dJVnF6SjVXOHdXQ1BnQUh6Q3FpZTFfODBMemVfRWhId2t2aG9HLU0tTEI4RjVUSUdaMTJnRVFuLUt2Uy11YlBpV29URHhiR0ZDX24xbm5VYUNPNWhJWTB6Y2F2bzJveHRrdE1YOTQ5MWt2TW1Nd3FLQWxJdXBIRDEtUkJBRm5VWXY1Q2FGbXIzQV9EWmhma1c1cXhWamZCUFMtci1JSXhLR2tEa1ZuZTVqQXBfR0J0MWxINkp1ZUt2MjR4Z2xEYzVxcw?oc=5",
-          "date": "Fri, 25 Dec 2026 22:59:23 GMT"
-        },
         {
           "title": "وكيل صحة المنوفية يتفقد مستشفى منوف ويوجه بسرعة تسكين حالات «الطوارئ»",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -213,12 +207,18 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPTDFNTkYyWFhlaWdDV0JDVktWNGdMVnEzam1kWWhDM012Y1VOODFiZXFOcjgxOEdXWF9ONmFrbWV0TzdKUzR5alcxalV3ek9ndHozSUc5SFBOcHlJOG5uZ0dhY2NkX1k4VzlaVmlURWtnZm1OWU15RkhNUVU5LVd2SUZTRzBUdjhGbnRHcGhHRHI4cXJYWnhrR3dyaE9qZEJNVmpwMmNaVGJGOEdNUkZ6cndlYjJfN1NYekVmajh3ZzI4TEFzYmdxYy1vSjEwcWJUaWlyaHVwOXAtYm9YZXJWMlh1YS1pdW5SdnNuWEZ3V0hhQWlCYWJPZDJVVm91cDhLMUVnZEhjZ2l6cG9hYzNGWFFJMkdaaGVlODc0Y1VjRUt2UEtoUE1JYmdKVlBYS2tleDJtYnpuamI4T3EwOWRQY0JVRzlnbG9hek1OZXRkNDZBMGt5VDlGVFg3R1ZPbWtvdnJKOWdmQ2ZaY2tjcGFHUnZXMHBJVWZwa0tGYjREY0pRd01KNEVNVVJpd3F6Y3VOZ2lXeEhjd1R4U0NQMWRhRTFFQlBnVUhWa1JBbDlPLTVtYThidF9KYXFTRlpaY3VuWGloQ0NYdHdaMUVGekFJVE4wVndYU3o2aHdiLW9INzdxNTMwN09mZ2hnNnlrbmRfbGtXUjYxcTBLdloyaXJranFGR2NwNjdaMzlmSUcyelp6RWJWTU04RlczaHo1b2RIclhJYXJJdi13OWFBV1hUSmxDaXpwdENWUTl6ODg1Qm1KYWg4YWttLWZDZnjSAdIEQVVfeXFMTWlGNXRyVld2QmdRcHMxamw5emJ3aDhpT3RhdDhfelpyc2FNLXZtWVg3ZHl2VGtmTEVyLTRzQl9laUtUMjM2Ylk5OXF6LUhValdzcU9QTEMzSG5FUk51aW0yR3lkTW4yS2lubmxrbFFMT2R0eGZWR09MaHRvMUhKUGJCZVFDdjA1dmlTZ3Z1VFAwUzJKQ041Rlg3aklURGE5ZEUxOURBd2NBUzQ2cnVrR0VnX1ptUzhESFp2bFRUMkNTWjhjNmZ5NnlyZlNVUnRQVjhROVUySkduUmhESzBtSE9DbktsY2hKczZqaDgzMjlvMGNORkFsUlhmRmF4YUlvbkxTclFGODdKNTRfVFRLWnhHNHYwdWJkSTBzSU51ZFpLNVVkTk5yQl9zQ0RlNnpKX2pwN2tXaGRGcWY2X0ItMElHbVBuSmNsMDBKWEJjMkdqRkpDS21wX2xoc0NGUDZPQURtbmJwY1hWVWUtZkxmOEJuVWl3RlZXXzZreGdIRHZUU1ZIQzctNEhVejBuN1hvN01DZ2hSZ0pLSjk1VUgyOUxEbDFweWJJSnVtWk00SFFnOU1RWWd0dFdCUjZwMnA3OXA2aGhrVWJVUWpsOFUwQmtsU0dLU2FKYnM2ZGQxQkdSNW4xeUFHOWRrX2loMHBNS1RaMXNKS1M0VDVqeTRqMElPajhJWmlEaGdSeVE1YVZkMFJwYWd4WEJuS0J2SHhvZU41NG45Q3ZJcnB4ZEtpOFNVZnJxU2VyLUxKY0xoc1FXRDBpcnRiYklCM1g0N21VWGRB?oc=5",
           "date": "Fri, 25 Dec 2026 18:43:17 GMT"
+        },
+        {
+          "title": "ضعف المياه في تلا وقراها بالمنوفية 9 ساعات يوميًا لمدة أسبوع",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOOGhSWU5mb05GZjQ4bi1mY0JkR2NoV0NraDJVSUNldzg2UlpWSGVpMnB3MGg5Z2hKS2w2blRvVnJ3MFpBLWlBZlB4dkxBODZEX2VpdTVRQzlCYjN0amNjVWtYWS1VRW9MVTI0WDJsS0Q3UjRVVHVpUDZfM1lvM1ljT2FETjhTRzJuM255ajRiMV9PWlNoZTNRaWNVR0JjdFB6dFlHN0FreHk1U2pKVV9uV1RMczU2WHp6Ry1QRFdYeWxtUVR3TGVpMmpMN3ZLd2lUSF80Y0M0UHZzaEtrMVVCZ29hT25kUk8xdUdtRVkxVGpIaVp0LWNwMFRsejFNWjdINkxWbUs5Qi1iMWdlWFkyZGlxZmdJSzZJODZtdF9oQl9JQTJ2Ym05TlIwcFBTSzNiTklKZjZOZXhwMzZSOWVONVE0U2VnS25XQTVFeXM2YnBLc1FmYkZCMll2VEoxNzNMcHYtRE1MbUpvenJZVTMxc2NMM1FjNzlubFp3YmNSbzhJQUtYV0h5QXo1ZFlQRFhVTEZOQ3hwV2FPdFlTN1lqdmd5S3k1ZjRvc0lGclg3dzBteVplOFRQZGNQaWRrTzdzWm1KUlMtVXZidWpGYUxDazRSS3NiQ3YtTDA1dGdPUGlKOWdyVTJXWnlONlZlUW8xRzZ3R3A4QWVDT0pMSW5ac25sZWFldUNE0gGOBEFVX3lxTE9vOE81cExvdUc1aTEzbFJOSmpBZHNIVExqMzV5MjE5WWhBTzZDR09mUUdHQ3dCTlBVVVNUb0dOWjU0MFMtVnJ0cjlieGdLb2RnQUZ6QkZIcExhLWNwd19saXV1dy1NbG5JeTNVTzlXMGRfNmlDTUNhYmJZNEVJdldzaERuQWpZOWd3THQzN1hfM2FJR04zUXgyTk5ZWGVFaTc4engtaEhwa2F5UTUtZ3ZEMU5JSnVSNXBiNzVHSm44dEE3QVRlSVJFV1BjcTdObUV2ODZ6WHczeG0wd1U2TEdpQXQ2dzBuWFVFUGF4QWVIbndfZmdBOG5PZXRLOTJZeTB6VTlhdXhtRUU3NlNSX3dJaFc4X2dlSDFtVHh5eTVBSGZKc0pocHMzcGotSnRrU0YxdWNtS2RfU1Qtd1VHcy16TTBoRDZROXZnUWhTVnlIRUFLdWVWd3dMYTdVZ3lSelZCcVhYU1hoV09McGtfMVZwMG1JRjlmZTZaNWpyc3hTd0M4ckxoYWVEaGZoQmRadVdlT3p6REVRX09nU3hXLUpPWDVZaWZsbzUwbHAxVWR5dy05Zk8wSTgtR2RwTkxQM2lfR0I2NUYzbzU2N2ctay1pMERRc2xScmtyRUdVZk9UejBwbHVORnJ6SFYzd09fRGUzSGozOTdobUxPR3FYT215bG1RSVk1YXJ5ZUdEM0E?oc=5",
+          "date": "Fri, 25 Dec 2026 18:13:38 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "1:15 ص",
+      "updated": "1:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
