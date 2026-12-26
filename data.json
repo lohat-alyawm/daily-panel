@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:41:29+02:00",
+  "generatedAt": "2026-12-26T16:05:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "15:30",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "15:41",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "15:41",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
         {
@@ -154,6 +154,12 @@
           "date": "Sat, 26 Dec 2026 11:10:00 GMT"
         },
         {
+          "title": "التعليم العالي تستعرض حصاد منظومة الطلاب الوافدين خلال عام 2026",
+          "src": "الاقتصادي نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaU5JZ19BTE1CUjcwc3hGX1lFb0VJSEY4cmhMMEppN1Q3ckRfNDVkTWUyR3FQZXV2a0F1enAtNVFST0tIZWREb0RnTXloVDRRck0yQkhVSlhQN1RsNG5JVGU5MGszODhsMTlwQ0VHYTFQbFd4QURsRFlmQmZRXzBmTWN4VTJCZkVwWVBWTkh2TWZBa0dlUVcxeV9nck9PejV5QWNCWHZiWXlxWi1PNUJrdnYyTkpvaGhORzlYdXd6cHF3N0NDcjJvcFBxRnNtcndkRVNuWFJscGRwX3ZMMnlpX2dVUGdXX2RzMmp0UVBzcThCcV95MU5BRkpwOTIza3FRY045RVBGN0k2THNOaXcwc01HYk5qWUdCYVAzSWREV0VDdVFmQkRXbG1sczh2WkRuSzIxQUFGM1JYVTBza2FMa2tCOXpWb1J3?oc=5",
+          "date": "Sat, 26 Dec 2026 09:20:59 GMT"
+        },
+        {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
@@ -164,20 +170,38 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
           "date": "Sat, 26 Dec 2026 08:27:27 GMT"
-        },
-        {
-          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxNb0k0Z2FUQjlFTDlKT1kzMlItU2VtQTZxSTBkOXdnbUJHTzNfRGtrc3dUX0xCbnRCOE00dWNnVXNWUm5ETUUwempaTHJHUmE0S0d1T1hPX3hHS1NSTHFfMUhmNWlPdjM2MVRrY2lLTkZNOWR5QUttUGI3R0xRNmIwUDRPbVliUlRYcEVYZTVYUkIzbW5ib3ZvX0dXai1sV1M5dG9DV1Y2cmhFMk42NE1aMHpHRzVJZWNLckxtbzQ3NmpGdmNURzVHa1BDa0ZOdGYyYkktSE0wVHNnVnhWb1lrRUxZRk1sWWFMbWpISmE4dW9BTjUtMDBtTm1YQXBvcTVjak1RQ3k0RkdKbFNYTnVaLS1VWTJCVEd5Y0twVkNDRklwSlFxUGgwSi1mcFk4dGtOZ3dybnNDdzlDSGxKRlo2Z3g4VWlvM29uaWZoNVZ3eWJ5M0VsZUxpNHE0WlhkNjlXZVh3SU1DNHF1ejZHQXNhdFB2Tm11dXlsQWo4cGZfcFVQd09EZG1xNzV0dUlNLXg5dVpuTVRSUkJ2QWZDTUpJX2VUX0RweVlyWndRczNMWm43cUN2UDBxMDQ4MlhfRWUwQ3hpbkdCTHBOR1RscWpPdldiN0JmM2JFTXV0YmIxUmRDOEt4VHVvbzREcDhvX3BtdGMzN2t6WnNrZW1kV2xFTFJUVk5GeXVRektONFdCYURZeUFfOUxqb3ZOWXpIMnhYYmxkbnNtYnVGTTZCeU1HcFRVdlZLM0lFNmVZMzVacWREYjdYa2dSUWtrN181VkNTVkN1YmJXYmtyZmJVV1o3cVk4Q0hHV0XSAeIEQVVfeXFMUExiSEZZTDZCSGlsOXdEd3hXckNRQlE3V0psaGZfSEgwekxNeFV1OGw1TGU0MXkzTW92U0YxNF9ZMHVaYU5lcEdhZk1URTIwWVZveE5keDNCWTU1eFhST1QzbUVWYzV6NndfX21jNzY1eGZCZzY4ZWVJMnJ2eDNIS2xMOGZmVmFKam5fVV9pdkdFZEszVUV6OWY2T0VlLUVzVHpCMjV5WEZ6N1BOSE1ac0VCRllrYS1NX0FuREp1Z1ZhcjZkSXVjVmwweXhDcUlDQ3o0VU5zZU1USXlBbGN2NFJqUU83WjE0RVg5UHE5aXExVDRER3d3d1RaZk5IT195NDZ6dVVjVVRNZHl4MUVVQ29RdjFzaV8tQ0E4MkFJeFVYOUtiTkZoeFJIelBINVM1ODFIRGdOZk1VemJtOWhCTF9rRjZYS3FkcnhqX3BYT2l6dWhlUzJ2cjJCZ0p1QjUyQjRJZE9nZzZEZWxSYjBMMzF6VW1zTkR6TFBkc1dvblJTQzdvd3piVEhtZ1lUejdTWDFWLUloSW0yUTBCbTFXUnBsaC1zTVVoWE43cUduSDJuSTZqbzc4R0lSMi1WSmpXVjFUcmhhYWhOUUlrRHg4R0lCcnFFaXJqY0NxYVdRek51cEt6d0lUbC1tZk9FQnV1U3VLZExOakMxcTBYbWhsWjhRZl9WVHMwTlUwelZ0SUJpaDlSV2xIeE1wYlMxZV9od01EYlE5ZEMyV0g1WWdjRzFELUkwSVUyZmltYS1zRV9UUC12RnhwU1RBczdSaU5OdlgzQkUwSjZEUXJEWXlxLUVrQQ?oc=5",
-          "date": "Sat, 26 Dec 2026 08:14:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "15:41",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يقدم التهنئة للإخوة الأقباط بمناسبة الاحتفال بعيد الميلادالمجيد",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPY1Z3UzQxRmtBTzZwMEFhZUtqamJjU0FkdzhvanVxTGx0Y3NCTjJuLUZmRndYVTVITFRjRzBmSTBESDhuNXZaNkxIaURhR2taVC1ubTEyQ2YyTTZ6eDRvZ3pwUEY5a2lUZThWUDhBd0lobmVGS1ZUUWRPWnNZMW9XN1MwYlZ5cUN3djdNMVluUFZRSHpNZHpzTDJTUDdsaThzRlRNb1JIMHp2U0Voem5WR18tYXVGOF9CdkRZblNUNThLOXlQZXp1WVBSWEE4cmE2ZGNpb1kxODVPM09QcTE2RjdlNXRMWWc1aXVpQzQ5dUpMMHZYUWhUMmc1cHBoU2c2MFdvbDQybE9ncEZUejZzS1pEU0JhN2NydFRkUXY5MkZ0cC10aFo5NUJOeTJjeEduaG4yd1E1dzhRRk1haWJ1RTBJUXBRNlVMQXo5bDk4ckpxVVFMZkZUY2xtZ09sNVBDQkJnX3pDM1JQQ1ZNaFFjbG03TEgyVXRReG1Nai1WZ3UzenNsaGpiRm1KLTRJY2tJbWt3YzBldllsb0xOTzBjalVzQzRrTmgzQzl3R0RQa1BpSkJLZUVfWlZHZWFFcC0yN3NZSEw0MFFiZnltZy02eE5VdGt5VUlESDJRYnY1V3ExZ1V5dU1pby1PeVpkMHlUemRKT1VGb1hKUXJRbzVJbHhFYjlpWjcycUlBRmxsaVNyaWpvNlFXcWtHdXpTSnVTSG0xYnBPeXJSZ1JnVUJVbWV5R2FLYi1YcWZUeWdSQ25rSkFRQjN0QndaaDZjUmNId2NpMVpXRkpwQnJJSE1pQ1ZBWVdOczNVdFpqcU1HNHdqc2JCdUt4ZkljbDl6WDJ0YTlCUHRDSm43dkRFTTRwZWdNTVVzWXZVVG5v?oc=5",
+          "date": "Sat, 26 Dec 2026 14:01:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب للوقوف على نسب التنفيذ",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vUVYyaXRQRmZGVFl3VWt4eDZiaEFKbHJITEQwN19LS1FaQWphUUZ0MVUxYmR2Z2NZbDlQTm5HelY5TDVpS1gw?oc=5",
+          "date": "Sat, 26 Dec 2026 14:00:15 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد الأعمال الإنشائية لمدرسة كمال الشاذلي الإعدادية بإستثمارات 45 مليون جنيه",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DR0tFdFpxek1uQ0YxUnB4dXd5enJvam1lRm1iRGxnTUI3NmdXcmktSjRPSXlvZ3BKSUpjWVVqVVZEZ0w5RGlB?oc=5",
+          "date": "Sat, 26 Dec 2026 13:49:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQWUJ4Rl9PQ2NMSjMweWk1YXBRQ1g3N0FLLUlrSmxhZm00MUUtc2JUbTJJZ19Kc0sxNTlsaXEwLTRvS3ZhendCdEVBZmVOa2tiRkl0LUlJREU2bWNpcWxtRHQ4akVNVHRjRXphenVReFF4MmdCODFqeDJVYkVxTU1UbWtpcnM0T0VpQjNWT2xDSzc0T1NzanZEV09QRTFkLURiRXVFMktjWWRVeFFaS0pGVmN1SmFXUGVYcTA5VjZXMEtTX3FOOEllMjdlX3YwcHo1bmk0czkxSXE2WEd3SGpHZTh6QUZmaTUzYVpOWVpsVld5MlJib3JsVXV6b3ZrcnNFQ0xzSGZyREp1a3BmMlBfT3NwNjhmQkpRSk9YN1dtTTJSUEhzSXNNbzY1WXoyMDdMcUdnYWEtNUozNGs1SVFkWDJZRHhDRVpnOVJjZDVsUHVTUFc1WnNuMVhNZTdlSFFIQ2syVnk5SkN5cEVHclNVWnQ5U3FPTTdLRjd3Qm53dnk4T1RYMFpERUZQN19nV3pTdkdCRl9QTHJFOW93UDJ6aTNILTVQMndIdVFBNktBOG9sb29UUVVpRVZ6b2ZtdWJReUFFbERXc1Vycmt2YjllTEozX2RZbk1ldndUbUtNTdIB2gNBVV95cUxNWGw4MVNIV3hEb2NicjBObmlySl9PbURkTUhCNFZuWUFMMUFZS2NZVE04ejFPSlJqcEw1QlJqOHYxSEdZc1R0YWR0RjJaLTEwNTBOQWFQUXNjcHREMVZSNy0zYzhfZHR4VnZGYUdkZExqbHV3M0hnQmlpU2pFUHluOHlDV3Z5eE1uV2JUeTU2Zi1yZFVkSklqb3E4TzRfZ3RFY0FkaERTTV8xSW9URlJjM2FHcGFqRVc1RHktbnZfajVlVWlFTHV0ZjBEZ2hHTDFxX2hrQ21kdWJENnFoQUsxazh5ODVzY3Z3bnFodU12bmRUbXdwbDh2V0wzWW5Way03dThXbnJBSzEzcWNkZ3hHeUYzREZMSnR6WHQ2TUFPYUt1SkFzb09FN1RIRk1iOHJ4Zkp6QnBaczFfaHlXY1VoX3FzLWt6THhkQm4tS3BUZ0hIN0QycXM2SC1NeDhocldkSExhbmdHUkNRVXMyN1g0TGNMSmtpU2MxTmxyc1JtVGdCTFNhTlptRUdsSDQ4T3RLeGRSWkNJWExJSDk3YWtOR19oV0UtR1lwS3o1c1NnLVM3bHB4Vk5tVmpLWldfX2dsUndRY0Z3SGYwa1dzeUdCbkNzS0JOM19GLXc?oc=5",
+          "date": "Sat, 26 Dec 2026 13:29:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور | صور",
           "src": "بوابة الأهرام",
@@ -189,52 +213,28 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54WUhBRUEtdG1DUVYwZEQ0cmx1MXZtMTJXdUlSUGlJdnQ4UEkxVjR1VXpzT2ZucC1ITkkzeEpaclNRTGFTZFVz?oc=5",
           "date": "Sat, 26 Dec 2026 12:50:00 GMT"
-        },
-        {
-          "title": "باستثمارات 300 مليون جنيه.. محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4taWNjWGF2VkFDYlBfTzhPblc4UE8yR1dmS2NCcjNjSHZ2RDFvLUt0dy1lTjZrbE0zS0RNSmJTUGVXRTFlcUE?oc=5",
-          "date": "Sat, 26 Dec 2026 12:27:59 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور بتكلفة 295 مليون جنيه",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxQYjhVbXBTSmRRZnZpNnNFYmtadjFQY2FuT3hQYWFGYWdXaEEyYTNJUmxLZUZYVGtuazhHb255UGtOR1dQVno4WXoxdDNKZkZaZDNjZUJtXzloNVAyMHlhM0NaTkM5aDFCZTlxUzdzbFZUMWxmY01HZnJWLWtjUDZKXzlNbXpTb3RrSEROeVlZOTJ0alNrT3pidTlycVVjOENTclFiMTBReTM2aHNhZmRuSWw2OF9NRDhNYTJXR1U3WU1vZVpRMi14dzVlLXJYUXcxeEQ1S2lWSmpVd2tvNFBrQkZYT3RjSXIxOElBY2xZanFBMGdKSklrU1NDeFh6Qi0yQXpURm9yS3BkYk5PUndRUGdrS2swNUhfeEFuSkVQMWFkcFdxcWg4RHlMTm5CcXlGR1lhR0IxVnF3dGN0UXAta2lUZG5sR0hVNW5IQnc4Y3lER3hJMHdMRzRzQTAwR2x4NlBfcnZZZkhkM0s1TVMzQ2hBNkpwZEdxVXMxSDlrOHhVU2x1dS1naFhTS0xSc09lcHNidTJKeEgtNTFNcm9sMllzNENvRGxqNFpIZlRZRVhFUUtQUkVIUi13LXIwWFkwS1Z5RW1ES1JJZnJGUkJadTV5ekRENFNYNlVKUUNUZWJSTHpwMWlmY182am1FemtOY1BOZGQ1RjB0ei1mcVRsYjdSS21IUFJHUDlYdGtnMmE5LXB1aUhMU2NYUHdab2JwT3UzTmdQWTZNQXoyMXk5Wg?oc=5",
-          "date": "Sat, 26 Dec 2026 12:20:29 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يفاجئ مجزر «بي العرب» ويحيل مدير إدارة الباجور البيطرية وجميع العاملين للتحقيق",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pRWNBbnFUWlJVYmEzTzQyQ284RC1SUWRCUjhtVVlZNElPdU11V3VFRTlwZzh1ZmxvZXlOTXNfM3J2Z05MY1dBVWJhcW8?oc=5",
-          "date": "Sat, 26 Dec 2026 12:20:00 GMT"
-        },
-        {
-          "title": "باستثمارات 45 مليون جنيه.. محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية بالباجور",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PX2VmcWgwSFpMYWU3RzN6WVFadUhUbXZ0VXZWeHZOSjVGNko4aE5kUGRuVEYyTzYtaTNPcEY1cnk4Y3lEcmxr?oc=5",
-          "date": "Sat, 26 Dec 2026 12:17:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "3:00 م",
+      "updated": "3:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6440.0,
-          "bid": 6417.0
+          "ask": 6434.0,
+          "bid": 6411.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5635.0,
-          "bid": 5615.0
+          "ask": 5630.0,
+          "bid": 5610.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4830.0,
-          "bid": 4813.0
+          "ask": 4826.0,
+          "bid": 4809.0
         }
       ]
     },
