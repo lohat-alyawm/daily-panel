@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:05:49+02:00",
+  "generatedAt": "2026-12-26T20:34:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,14 +89,14 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "20:05",
+      "updated": "20:34",
       "source": "Google News",
       "items": [
         {
           "title": "جلود أبقار ودجاج فاسد .. \"واقعة البيضاء\" تضع سلامة الغذاء تحت المجهر",
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPUDJXVmhlYnlBYzc1OFBBZ0FYZTVWUEE3YXBzaXI5NHRtMkdXOVRTZUw3YU91S3h2ZnZtMzRoeWFoTGRQbG43OWJ1RkFiVU1haVNMT3BmUzA0Z2txTkw4X1N5dmFzd3lJRWJoNE5XUDZzNkFoQlRBZzY3bWZtNHFfSGZoMGE3eFdLNTB2OGtXaVhKMDZOX0h3ODZlampkVk40X1dWMUxpZ2hWT0F4XzM4ZGh3bUtIaHFFRDMyUWNONzNMSEdIRGhtMXdkQXJGQUQyeWZyLWtNbnhTU1g5SDJSa05EdVhtZ0R4MkhsaUVXakswYW9taUNUU3ZmSzJWa00wN3djTWZPMEtWcm85SWxXbjJSM1lkSl9tWVhjR29yTGNhZ1lTamFLcHptaVluYTFqdGJCOVNBVm1teDVFblY3Vjdja2ZUdTZtcUcyX2JRaw?oc=5",
-          "date": "Sat, 26 Dec 2026 18:03:58 GMT"
+          "date": "Sat, 26 Dec 2026 18:03:26 GMT"
         },
         {
           "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "20:05",
+      "updated": "20:34",
       "source": "Google News",
       "items": [
         {
@@ -166,18 +166,36 @@
           "date": "Sat, 26 Dec 2026 09:20:59 GMT"
         },
         {
-          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
-          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
+          "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
+          "date": "Sat, 26 Dec 2026 08:57:41 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "20:05",
+      "updated": "20:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يلتقى رئيس الإدارةالمركزية لمنطقة المنوفية الأزهرية لتهنئته بمنصبه الجديد",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPb2xmUmstRjR0Y0g1SHlzOFpBOGZDc21HM2hsb3NKOWhiUzFMX3JjNGQ2MFhtaFFmOXlZUTdLX2dHQk93NV8tSllfSjNpVktYV0x3OEgtT3Y4VWNkWFg3Rnhla0JVc3pUTmVlTGVLRGxGOGlYbjQ5dmx2YkN4bWI5bHBPSnlNSm9XRmtldVFLbE1hUmo3VWpzaHV5ZU9Mbk5BZ0pRcHVuNjA3MlN1YkxRZ0RaRWhTTW1EdzlDOGZ4ZFZVREFZeUtCckF6OUNjaURjLU05Szl0LWZOYzdyOS0wTlVpMHVZT2pLRlpmMV9vbmh2NGNJMHczalc4bEJCdDhXeU1mZGdyNTY3Y0lqUG45M2RXYmhqVWtGWDBHSWpSQ2xxZV93MWFzYVlFcU5ncjJpNjFFWnZVVjVOYjZ5R0xrbXNzc0QydXRYTGRvc0tyMFdzTHozZ3daYnB6ODN6MXRXcDZVaWE5ZU0xVHBQTUNCR1pLWXhDNjFFZU5YYmVGOURyTjVCNHNTUDhMZG9uRFl3ZnpkN3g2M1pZQ0w1NDVkSVBXQU5VU1VGM0hNdnFoWi1BWFJMTVBtVVNweWlRS1BPN1lTOUxSbHV4TFdFRHZsTUJxU1RPMnRQQVJLVThYeW9XbmNPVm5oMEVyX3E5aURGeEFRYXFoMkR1QWRrTUdMR1hfeC14NHVOaFRMaFRZTEFyeFlxTENhUE1aangtNUs5Y09QbEcyRlR4NmswdUM0RzJDdzdHZ3pEdWlobEFjYUNIYlh5QXVVc0FGbFdCR2Z0c2x1YTFkaUx0cFNiREltWXYwRDJVTkFEQmllLVBIWDdNcUhlMFR1ZFJqdkpEeDI5WklSUE16T091WWFXZFZzMHBEQm9qZDBZTFFmRUxVcVZKWC1qSFBsYTZTcnI0N0pvUFdWUHNNQW8zYUdlZlk2bk1aRXotbFctNS1VbQ?oc=5",
+          "date": "Sat, 26 Dec 2026 18:29:02 GMT"
+        },
+        {
+          "title": "مشاجرة بسبب المزاح تتحول إلى معركة بالأسلحة البيضاء في المنوفية.. وضبط 6 متهمين",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NUVFlX3ZQbnEwckt0bE8xNnJrWXJOdm93NGNTYkV1dnB5RzZCaTJQdC03bHVydWdtZFpRWnZvelZaeHNpTjNhNHB2ODdFbTFzekxOOGt3?oc=5",
+          "date": "Sat, 26 Dec 2026 18:12:00 GMT"
+        },
+        {
+          "title": "إستجابة لـ أهل مصر.. محافظ المنوفية ينسق مع الصحة للكشف علي الطالبة جني المصابة نتيجة خطأ طبي",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxQR2R5clVkNjRuNm5SVDBUa1JqYVRVR1QzRnEtTzhvWVBwTVlRcVpuZWtVNnEtVnhkQTRlVmFKdFU1TDBoTjU5dVNTMmdJb3ZjNEJPMWJEbzZrS0pIZlVJUzNwLVlxeFRDY2YzU1ZiMUtGS2gzQk81VS1WZGFMQnQxTTJWNzhUT2VzSUEydzNLT1RuT28zVUxmM0RxbGVIRjBtOWxKRGdZN3JpUUdaYVVOb2pNcGVaak0tOXBERXhieEgyRmZheTNyR2tfRjQ4cnJibmxFbVFsT1ZEeWFOUkZiVW5SMXdJZXVHc25ESnpTY0dNWmZhUGhvUERBZ1NnSU1FY1lESEJYckNsNzdLczJjck9wcE5fNmNhQTNmQ0RwMVlPUHR4M091Yno5ak53YUpPck11enJkUWhwU01yVzdaREdsV1k3eHU4ckktdW41LTU1N0NIMjZ4YkxpdWR0clpwTjdCZk5MRl9BUWNITHU5ei11WmFtcThTRFlNUURFM3hMYktReHU0REY1aWI4dzlvUGpQQ0FDcmZndkprRHJYTGJudzB2NzVYYlNqTlY0VklKWlpRWVBlTjVLOXdxMXdFRXZwdnpkcTdaZTZCcEVoMWZWbkV6eVh6eFFGOHZjeDI5czFacWw0RWFYckhRWWxmaHlHYVVNSFBiWTk4TGpSNXRFckpLcnplUVFuczJNQ1JJUUpOcVhucWpMclNvLUk1WUhWTGNGQlBjbnZsSjhtamdleUpSNzg5dTUxZkViMnlUQjJmbHpibTlvdUEzOFh1Z1hIWDFuWTJ3RVdTZV8zZmx2aGt5ajN6TkNBUzZGb0QwQzBOQWJEN2ZJWU9VanhnMkxoRDZUMTFsQ2dLTFFMSkNSQ1NPa3NRZVpWb2JxdTFUWkZjUjJHQ2RGRHh4TWlDUFloTEdaLVlVUU01RV9BRzVXTHMxOG1ubUtn?oc=5",
+          "date": "Sat, 26 Dec 2026 18:09:46 GMT"
+        },
         {
           "title": "مستشفيات جامعة المنوفية تقدم خدمات طبية لنحو 2.8 مليون مواطن خلال 2026",
           "src": "المصري اليوم",
@@ -195,30 +213,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51UEtKX2kwNnUwaTNFRmtxN1BEQ2hybmp0WE05S0EtSjVnNzE4U05WOUtHdHhJRGtMa00zRVc2VUVQMHFReGE3aWFDd2s3OU5sNUR3WHVNY1ZxWjNqN1JV?oc=5",
           "date": "Sat, 26 Dec 2026 17:57:00 GMT"
-        },
-        {
-          "title": "كشف ملابسات فيديو ترويع طبيب وإتلاف سيارته بسلاح في المنوفية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45cEZLSlRBaHhXVGtJZTVHeWNaTE5nNXZ5Qy11dmR5bTlNbjBLRks0ZTRkVVZvLWhRQTdzclFzZ19iNUkwWF9SemFrU1NyR29sY2c?oc=5",
-          "date": "Sat, 26 Dec 2026 17:55:09 GMT"
-        },
-        {
-          "title": "ضبط طرفى مشاجرة «المزاح» بالأسلحة البيضاء فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNU1VuUkJ0Y0RpMDhKWmhfeUY3ZW1lak11OUphdVlCSTZ4QU9YVXI4dmpxNmpUTDc1NkRvRFR4QTVmYXdtcVdTR1R1S3ByNi1uM2k2MEVTUTAxRW5sZV8zdlFuV3oxOV9zTGJhcE5sQ1JCWkthbEV5NFpSVGJIbnFPX2hURk5fRFd6R0xxUklkVEN3XzBzWGR2QnBjTXFvWnpibUFkYlFxSzhTQUFJWUNRNXFmQ3VPSThSaGVMd1BPY2pJSjY3ZHpxckdGclFGZThuVGNkUXQwal9FMVdSelFzU0dBXzMzT2phY1pkbVdtWmExd0R3TmRsVkhFZ19pVzBOX3hzX2VGYkU2RGViTmlRaUxTbW41SUJ2LVFSQWhKbW5MQWRiT2ozQXJnRlFUc2dvSnNyNzZpNnppMExxLXNBQ3lIdGp3VnE2UmRqMjljU3JXR0gyTkh3X2U0UmZjUTIxX180cVRjUk85MEpibTczOTR0TUN5ZGJsYmNHSmJJekpPZFZqWHR5TGhWQ3pvV0o5NVdVNlhzY05BamlJZ29SQjRrV1QzazM0LW1HU19oM2lmWjdVZTVVSHYxdHpydDVsSlVLemZZeEdQbG5UOUtESnh1czHSAc8DQVVfeXFMTWEybVkwU1ZLRDVCeGN5U3pkeTl1MmxuTE55QjZkYUlvZ1kzbEp0YW9yOTU1WDlyYy1HTFBnRXkyQXljd1BtaFNGamMwLUlTUk9oMWJyUG5kdUViOXNLZW9fZE9aNUZOeURDYU5INXk1Q2RjVjRvVzAyWHhOWHdwMjVhUWZmTkUtU2U1WkswblMyWE9rQm5lMUxha0lnVElxdFFuYVYwcGFfLXNMRVlPRUp4aTJCQ3ZPbmhLMUxqZjRmYVI2QlJXWlVEUzBGajcteUdnUzVnd0pTcXB0WW12WGJjc1RjeFYtUjgxS2dieWlITmV4a3lzUFlxbkNaOENOXzFLVkZHRVBDekU4Qk0xeVRadVFWQm9PdXA3bHRpeEc2amdOOEd2ejhwQ1YtVHlmRUVDdlBvbFZTdVVVMndCVnUxX3ZZOGZwSXBTN2UtcjV0Wmd0eXF6eGhnWUdDLWcwSmgwYlBQN1hLeC15Tk9SQjd2RHRSVVhKRE1ZaHM0RnlLazZXVnpkRW5fRTdzbE5DZXpLWF9GZ1VsbWlmdG4wNkNuUlhVcEQzcEgySmVSMkh5WlM4Umpib2RMYnNZT1liNG9QRFRXbGlEZEV1c1ZIVQ?oc=5",
-          "date": "Sat, 26 Dec 2026 17:55:00 GMT"
-        },
-        {
-          "title": "مشاجرة بسبب المزاح في المنوفية.. ضبط 6 أشخاص بعد تداول فيديو لشاب يحمل سلاحًا أبيض على دراجة نارية",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoQ3pkRDRycENUR1NMb1NCd1Zkc3BJTGtGc1VtMFAzMnVuVUNkaFNKdDhxNGJ4YkZ1NlVINkV5LWhKaDBmXzJld1ZGeUtrYmdiNnc?oc=5",
-          "date": "Sat, 26 Dec 2026 17:26:15 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "7:15 م",
+      "updated": "8:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -228,13 +228,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5630.0,
-          "bid": 5610.0
+          "ask": 5635.0,
+          "bid": 5615.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4826.0,
-          "bid": 4809.0
+          "ask": 4830.0,
+          "bid": 4813.0
         }
       ]
     },
