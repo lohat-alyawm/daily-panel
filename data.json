@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:05:54+02:00",
+  "generatedAt": "2026-12-26T04:42:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي تقريبًا"
+          "value": "10° · شبورة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "04:05",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "04:06",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -146,6 +146,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Fri, 25 Dec 2026 17:07:23 GMT"
+        },
+        {
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Fri, 25 Dec 2026 15:53:12 GMT"
         },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
@@ -164,18 +170,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxOaFhvSjViUWo0dmFfN081TmpXYUVIb09IdWk0S3RCYkUxbFpCSUg4WFhFVUZzUXhYdGZyQjY3Tzl2OEc1aTZrc3BYalpmZGtLYUtxOVRaSGRpanRxM2o0LXpKSDFUSlZvQzlWOFhqdWw5anNxenZwa0JhYlEzOVEwLW9LbWRxcnlWYjhHaDdDYkx4Tjc4MVBXUDFEbm5jNFhBTUtHNW1JY1VqeDdyd3FHNWMxVGx6eFhzc1BYX3JNS1M3QjVQQldILUFENndDcTBrdGFoQjd6SFprU0RwaXRmbC1IOVJqQWwwdk9zTTl0Y2RKcHlyU1Y5ZnNha2JuMVZtZWFtcXJfZ2NPNklMa0JINHVlem56VkJaSG9kclVfR3doNjBCSzhBVEhXSkFGZDcwQklkeTBnVDhSakRkWHNJLV9uTDRubUZLQjZ0MjJxNmdyWWlMdmZqY240N3hJTE5tSkNvVjAxRzVMMi01UjEyVVdEdUxvaXgxNGYzbEtFTGN6TEJTbEw4c2lIS2pZSjBUNDBNVUx1eUtBOUt2Z2FTRGowUjZLSGkxaDlOYnpVN1BiRjZoOUU2b1dMYkRxZTFNeE9aQW5PMEhGNGc1LThRSnlVY1lCaDVremRXQVllU29wZ1NEek1RMk1fMzZYU0xrTTk5b3l4R0NEWlVoWkQwNmhMRGk3aU5lX0xic3Ixdlk2S0Y5cXZWZDd6QmN2SUk3T1ljdjlBQ1dPQWc1LW9IVWFBVW9UZWZSTnkzUmNIRGdhdF9qcmwwYUZ4akFJSnVIQ3BXaURhT3Y2QXcwWjVZOWZtNHQ4ZkpxNE1OcE1TM0g2bjBKSEJpcDkzTTctMmxCLXliZkZSbDctcDhmTkNMb3owLTk2VUFNWHdnRktRTDdWV2p5a3FRTWJLMl90T1nSAbQFQVVfeXFMUDZDUTBBVmppUkswZThrd1pUNlZaLUpKU0NIdUVrU1pkbkxtZGZWc3BZZ09FX2tUU2UyUVhCNXpjUlU5OWVoYjBfbnduamdWRV9pSVk3eWRLOFM3RGhOdE1kYUlPTnFVVDg1ZlZTM0x4NFh5SnQzS2RtWHdFZVkzeFNNX3c5YWVDX0FQSkZKcXdLQUNRLTZJc3lheWpsaUo0aUJPZjlEanZIMlZjTktYQVBTM09ROGp5VFpsUHBYcGpoYU1zLVYyd1l3UXV1eFZQc1dRazQtdWYxcjVhaXdybktjQTRQYU5sa3JKUHdEZlB2UGUtYzdfZmhEZWxLamdjQWJNbWJoeG45bW9lQU50WG5yQmJ3SFdNcjNCSFFJRXloWmY2c1A1X3dham9wZDVLUG85OTRPQWt6bHpxbzFtM21MeElDMHVfTEd1TE5OVlk3V3JEN05SR0thSVdfamsxMjd3RFo4S2NJS0Z3LVk1RXl5ckxNYUJJbWRaazNheXdWczc3SWstejR5dnJGRElRQU9JWmloZUZyUGxDRFJJbWJzVC1uaTE0NjZhMVRXMmRvQVpCZVRPczhQTF82WHZ2ZUtSbC1mV1EyTWVsNExvWVBQejNyWG5kMXNHOFJldUJZT2hxV0cyc2RNelczUGo4OTlTNmJXSVhnS25DTThBU1dIUzRiNWRIX2gzZjZKa24wbm9xZWo4ZDFucFFIXzY0SUNnX29IRE5GZGEtX280eVZ0YU9RWFNKMV9nWF94RUNSX3ZUNmd6cVprOVEtc0pkUGJJbzhCcnotZ0NPaFYxTkFERzFXaDFNWjNwdk81WF9aMVhhdzdiWkxVbG1heS0yYldSRENqS3NoN1FpMlpPd0dhai1wUm9jcE5IUF82ZG1zVFZvWmlSZDBBYTFONVhfY1hETGU?oc=5",
           "date": "Fri, 25 Dec 2026 14:39:26 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XenVEc2l3bVdsQXRNRGdyTzZmZnBLQ3dEQ3FVMVRwU2tnZGlwY2JVbm1uRlVqdDNXSWxlNkVPcTZ0aHU1TWhZbEJKaHdBNk1zSFB6dW5TYnRJcm5f?oc=5",
-          "date": "Fri, 25 Dec 2026 13:38:03 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "04:06",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "3:45 ص",
+      "updated": "4:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
