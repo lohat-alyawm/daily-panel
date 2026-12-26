@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:05:52+02:00",
+  "generatedAt": "2026-12-27T00:29:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "00:00",
+      "updated": "00:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "00:05",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
         {
@@ -79,12 +79,6 @@
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPUDJXVmhlYnlBYzc1OFBBZ0FYZTVWUEE3YXBzaXI5NHRtMkdXOVRTZUw3YU91S3h2ZnZtMzRoeWFoTGRQbG43OWJ1RkFiVU1haVNMT3BmUzA0Z2txTkw4X1N5dmFzd3lJRWJoNE5XUDZzNkFoQlRBZzY3bWZtNHFfSGZoMGE3eFdLNTB2OGtXaVhKMDZOX0h3ODZlampkVk40X1dWMUxpZ2hWT0F4XzM4ZGh3bUtIaHFFRDMyUWNONzNMSEdIRGhtMXdkQXJGQUQyeWZyLWtNbnhTU1g5SDJSa05EdVhtZ0R4MkhsaUVXakswYW9taUNUU3ZmSzJWa00wN3djTWZPMEtWcm85SWxXbjJSM1lkSl9tWVhjR29yTGNhZ1lTamFLcHptaVluYTFqdGJCOVNBVm1teDVFblY3Vjdja2ZUdTZtcUcyX2JRaw?oc=5",
           "date": "Sat, 26 Dec 2026 18:03:26 GMT"
-        },
-        {
-          "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
-          "src": "Detafour",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
-          "date": "Sat, 26 Dec 2026 12:12:11 GMT"
         },
         {
           "title": "منع “الديطاي” وغرامة 10 آلاف درهم.. “حماية المستهلكين” تنفي الإشاعة وتكشف شروط بيع المواد الغذائية بالتقسيط",
@@ -103,12 +97,18 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
           "date": "Fri, 25 Dec 2026 11:18:36 GMT"
+        },
+        {
+          "title": "غرامة تصل مليونى جنيه.. عقوبة مخالفة 6 مواد بقانون حماية المستهلك",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlnSAcMDQVVfeXFMTm1OSnlDeXNDSFVSV19xYW92a216MVFUZzZicXZQVkx1QmlkLVFQX2dDdGZ4UGRyTDZQdjFaSFNicXUwdTlhdWRSS0tRRGgyRHVkcFBMOEhxY05YcVpNR1pVSjYxeUQ2YVBvSnZYcVAzbmE3MkRXWXF4b0c1V0JpQTZud0JOMktsSTRmTGtxd2d5WWlBMEJCQjEycGVUa0p5c1lZUVdyTlpKT1lxUHI4a3M0ZDJyRUliQ2xrQ09DRTBiQTdwVHgzcEwycTE1Z0Y1clhiUTZRUmxrVGpMTThPQ28tbVVIaURvbUVLc1F0NUZSbWU4cGdDWUR1bmhfc0FuWF91LXJ3WWtsN1dlc2FmQ0tJS1REM0FDSFVVSnZtdHVoQjdIRlJoc3g2TkpkTnIweEs2dGNRYzFKdk45OFR6Q2tucjF2UHl5eFo5UlliQnlvekVZWk94RU1WYVRkM3ZEOXhFdFp5UnNrRW5MOWpRWk1rNXBmTE03RFdDYnJuSjhybGVUNFdfQWRBYnpWNVFHTkhvQmNUa2hxaGZVdXB3MF9MWGllQWRRb2ZvVnVPLU54R3ZFRTdGNDZvcmRGczltSEhVMA?oc=5",
+          "date": "Thu, 24 Dec 2026 23:00:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "00:05",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
         {
@@ -116,12 +116,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQYklGVkNhU2VzSlNtcGhNMU93b040cDRDOVExcTR2OHZlVXBCMnhpV2ViRmsxWjBxZ3VYbVlmeGZGOXNLMm14bW15LTgzVlhfcEl2clp3T2ozdDROajBWY3RvQkRwcUxOMldvd3NBZHVVVDlYX0hlVmlmbjA3ejAybGl1SGV0UE9IeHpVUGpLOHduNmhoVXVzYndQejBnUWZyVG4xVlA1TGo2TGZwT290Yi1nLXRLS0hqUW11V1BkaDN0X2ozcjZUb1NUWEtxMEVZOVZHd21XTld5QW5ySmFJNUhYdUtpRGVqTGp5Ukp0XzV3Vk1uT1pUdm1CN3gyNVJWdTcyTkVwQzdSNkxTQ2dXTVVFM3ItUDh1azdMcnpFZ0RuUFdFNVJrTlBxaEhVb0Y2d3pqMjloX1dFcmdVRl9sNHBka0FocFRIbU56UUdFWVFNejl1cDltVVNrX0NMUEpkMkMyZExJbmd0X0tVaUVzZHBDTE1aVGFaVUdTSzUtR055ZlR6TnVucDJZTVdhRVBvNXFYU3pZZWZzNmgtTTZWSzQ4QzAwYlc5MUxXR29TN2hSN0VXOWtQdUdhcl84VkdtRnZFVWJUTUNBcldoQWlOV3NBdjdEQTVvODlZVG90MUJkTFk1ZVhRRHNrRnU1TUxTU0NrSEFzTXBDV0JHUjB1Mjl3YmozSFcyamdBXzc4cmllVHJvZDJHVlllTDF4LWNRZVcyaWNNc2JtT1HSAaYEQVVfeXFMTVlqZmZyVHcxX1hmdVlxOE8xWFp2TnhkeTYycW9MYTU2RGFyZ2JqMG5hWW9FY25zb1BVNVo4VzlkRm5RbEl0QWpxNURCTS1YaTBRLWFIUUlZdDdqZU85SHFLVnpxTmFQQlg4Umx1cE43RXBpOWVSTVdRSV9uY0lpYmdwbWh1YXg1YzB6ak45Rjk0X3dzNXJ1VGdGc3ZLQmlhc1N3cjVtcWhJdnJETjR5cnZYOW1MY3hEMHZXMGFUdGVrRVMzWTNLWXRpcVdVUUlLRFBDMlZMMzVjOGJHeDEzeDhZajVVeVVPNnhUN3dUU0xGVW9pOGdETVg5bjFCemJNWmctSEdXUTJKbkdlVDVGNTg5TjRsLU0yVTl4ck1MLVBhX2lMZ210NENyNDc0b2ZlYjQ5TS1UeHgzczBuT1p5TnlzSHg4RmV1LUhtT2ZxTHhzaXZHYnJOT2xmZmRvaXhWdU1CT1lqbjZTOEZPcGhtX1N4cXZ5UjJBMEFmWk9MN0ZMQk0xSDJSMHpwZElscEtmS1FjZzJ5WVQ3bVpjcTJVb3BrTEVLamdGU1BSdzdST2hGdWFKMnVFWHhhZTNkdzBvRFRVbGJJMWQzbm1JTWppelI2S1RLcXM1d2Z3UzlYN3dVOF90aDR5SDhOSkJsUGxDZ2ZrZ0ZMQUd2ZGVZRU44WV9FTFBQc1M4VDFNaFJXOWo1ZUl6SVJPNUk1cEk0VUx6c25Cb2RpZw?oc=5",
           "date": "Sat, 26 Dec 2026 22:00:00 GMT"
-        },
-        {
-          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
-          "date": "Sat, 26 Dec 2026 16:03:00 GMT"
         },
         {
           "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
@@ -146,12 +140,18 @@
           "src": "الاقتصادي نيوز",
           "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaU5JZ19BTE1CUjcwc3hGX1lFb0VJSEY4cmhMMEppN1Q3ckRfNDVkTWUyR3FQZXV2a0F1enAtNVFST0tIZWREb0RnTXloVDRRck0yQkhVSlhQN1RsNG5JVGU5MGszODhsMTlwQ0VHYTFQbFd4QURsRFlmQmZRXzBmTWN4VTJCZkVwWVBWTkh2TWZBa0dlUVcxeV9nck9PejV5QWNCWHZiWXlxWi1PNUJrdnYyTkpvaGhORzlYdXd6cHF3N0NDcjJvcFBxRnNtcndkRVNuWFJscGRwX3ZMMnlpX2dVUGdXX2RzMmp0UVBzcThCcV95MU5BRkpwOTIza3FRY045RVBGN0k2THNOaXcwc01HYk5qWUdCYVAzSWREV0VDdVFmQkRXbG1sczh2WkRuSzIxQUFGM1JYVTBza2FMa2tCOXpWb1J3?oc=5",
           "date": "Sat, 26 Dec 2026 09:20:59 GMT"
+        },
+        {
+          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "00:06",
+      "updated": "00:29",
       "source": "Google News",
       "items": [
         {
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "11:45 م",
+      "updated": "12:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
