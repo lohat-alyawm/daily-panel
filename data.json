@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:29:20+02:00",
+  "generatedAt": "2026-12-26T17:06:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "16:15",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "16:29",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "16:29",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
         {
@@ -166,18 +166,30 @@
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
         },
         {
-          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
-          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
+          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxNb0k0Z2FUQjlFTDlKT1kzMlItU2VtQTZxSTBkOXdnbUJHTzNfRGtrc3dUX0xCbnRCOE00dWNnVXNWUm5ETUUwempaTHJHUmE0S0d1T1hPX3hHS1NSTHFfMUhmNWlPdjM2MVRrY2lLTkZNOWR5QUttUGI3R0xRNmIwUDRPbVliUlRYcEVYZTVYUkIzbW5ib3ZvX0dXai1sV1M5dG9DV1Y2cmhFMk42NE1aMHpHRzVJZWNLckxtbzQ3NmpGdmNURzVHa1BDa0ZOdGYyYkktSE0wVHNnVnhWb1lrRUxZRk1sWWFMbWpISmE4dW9BTjUtMDBtTm1YQXBvcTVjak1RQ3k0RkdKbFNYTnVaLS1VWTJCVEd5Y0twVkNDRklwSlFxUGgwSi1mcFk4dGtOZ3dybnNDdzlDSGxKRlo2Z3g4VWlvM29uaWZoNVZ3eWJ5M0VsZUxpNHE0WlhkNjlXZVh3SU1DNHF1ejZHQXNhdFB2Tm11dXlsQWo4cGZfcFVQd09EZG1xNzV0dUlNLXg5dVpuTVRSUkJ2QWZDTUpJX2VUX0RweVlyWndRczNMWm43cUN2UDBxMDQ4MlhfRWUwQ3hpbkdCTHBOR1RscWpPdldiN0JmM2JFTXV0YmIxUmRDOEt4VHVvbzREcDhvX3BtdGMzN2t6WnNrZW1kV2xFTFJUVk5GeXVRektONFdCYURZeUFfOUxqb3ZOWXpIMnhYYmxkbnNtYnVGTTZCeU1HcFRVdlZLM0lFNmVZMzVacWREYjdYa2dSUWtrN181VkNTVkN1YmJXYmtyZmJVV1o3cVk4Q0hHV0XSAeIEQVVfeXFMUExiSEZZTDZCSGlsOXdEd3hXckNRQlE3V0psaGZfSEgwekxNeFV1OGw1TGU0MXkzTW92U0YxNF9ZMHVaYU5lcEdhZk1URTIwWVZveE5keDNCWTU1eFhST1QzbUVWYzV6NndfX21jNzY1eGZCZzY4ZWVJMnJ2eDNIS2xMOGZmVmFKam5fVV9pdkdFZEszVUV6OWY2T0VlLUVzVHpCMjV5WEZ6N1BOSE1ac0VCRllrYS1NX0FuREp1Z1ZhcjZkSXVjVmwweXhDcUlDQ3o0VU5zZU1USXlBbGN2NFJqUU83WjE0RVg5UHE5aXExVDRER3d3d1RaZk5IT195NDZ6dVVjVVRNZHl4MUVVQ29RdjFzaV8tQ0E4MkFJeFVYOUtiTkZoeFJIelBINVM1ODFIRGdOZk1VemJtOWhCTF9rRjZYS3FkcnhqX3BYT2l6dWhlUzJ2cjJCZ0p1QjUyQjRJZE9nZzZEZWxSYjBMMzF6VW1zTkR6TFBkc1dvblJTQzdvd3piVEhtZ1lUejdTWDFWLUloSW0yUTBCbTFXUnBsaC1zTVVoWE43cUduSDJuSTZqbzc4R0lSMi1WSmpXVjFUcmhhYWhOUUlrRHg4R0lCcnFFaXJqY0NxYVdRek51cEt6d0lUbC1tZk9FQnV1U3VLZExOakMxcTBYbWhsWjhRZl9WVHMwTlUwelZ0SUJpaDlSV2xIeE1wYlMxZV9od01EYlE5ZEMyV0g1WWdjRzFELUkwSVUyZmltYS1zRV9UUC12RnhwU1RBczdSaU5OdlgzQkUwSjZEUXJEWXlxLUVrQQ?oc=5",
+          "date": "Sat, 26 Dec 2026 08:14:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "16:29",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "في أول يوم عمل له.. رئيس المنطقة الأزهرية بالمنوفية يتابع انطلاق امتحانات الفصل الدراسي الأول",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RcC11cGxyMDJjX0NVWXRQSUVGUzNaM09UOWFfb1RyX0QyS3hDOXlmUF9ZUy1ha0Fia19PcE9BbHVqQ1ZicUE?oc=5",
+          "date": "Sat, 26 Dec 2026 14:33:39 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجّه بسرعة إنجاز مدرسة ويمنح مهلة أسبوعين لحديقة سرس الليان",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQdi1vNERiY0Y5MkdyQks2UWt5eklnS2gxVlpMeHpucUxrSEYzYUR2eTdyMXN5UlRzNVNHdEQxMnhMWlVBbXJEMVZGZTRMUmtqVmsySnlreVFaS0N2YTBBTEJNcExPRHpHSW1OeUdBbW9wemZHdjNDcVhZTC1KSVZYWTN4NU1jY2tvV0ZVVUktUTFJRDdWSHByR2ZNeTVEcFVfQUtSWDMtOXRONkNabVdZRzc2ODVEd2JOeTE3UktqUmNac1JaRUdJWjNUZHhudV9udEZCNkVBWkc5T3pMejJoblpSaXpHUnlOR25PVUlpUmR3VWQ2V2tzYVhLRWlISnBrUzkzR3dWaDFPNERLcl9ReWhlVUpBVjc3UFFGT3FDZkhjeExMMzBfMkhVdllUanRSU3dvNHYtdlNEcTJXZ1BmSDlrbjljdWg3NXhWanJTOXhqNldJbXNMTFVfOHlpZkpiRWhveVNHTFFhSlRsbElJVnA3WWd1NDk1LVNuNlN3NFU1OTM0bmxfb09NMUhhdFNZdFVZMV9hc1B6VzVvTTBPTmQtMUR5eUI4WDJNaGNpTnVWcjZ3QkdPamJXYlk1eHJvcmVONkRxSUt2VHZ0dUxPZTFfWHE3bFpIckc5N0J1WENyWkZTZGFmSlZDNTkxazZZWkpxbEZCUUFkcjRmRGpQUEFqZ3JWVFpsRFdkckJLS1lMaFlNRXNVMUY1dFNubzV4enhNTmpkQ0tzRDFnQ0ZTVXRPWHpUUWFjTWtnQXZ6WWZBeDZJdTZ3MV9qbFBtVXJUa0xXQlpjbHNvTjBlTjdveVZSckVRSjRwSHRiZm9DRW1Scnc2TjA1VmZOWXBxU2Nj0gGGBUFVX3lxTE1kZDROUjBDM0R6dkdkV1hkZTBqd0JfOHNUWGhockRtNjEyVERFbDFnNnNCZVlrSnFQUlBHdXVCeTc5TGltUFRONFB1enNNUmRoNW96NVpOX2FxZU5HSDVjQmZfb29UMld0TThfWWhaZ0xEdU5oT0RnOGhZVm1JRVc0NTdRWFRRb1B3elNQZ0pSSE1wblVaZGFXRVpPRTktaUVHM2JEY0pyQ3dSM0lieWVZS3hnUzlpQnhRWlJlQ1VpMlVUNWItM3A2Q01RSU1MdWEwcnRYYTRsTjBQTDBVWmp3U3RnSF9lVS1YNmdLVW1nVWdTUjhHTXgxLWV1dWR5bDRPaDBhWGE2TDhNZUVyQmNxTEZ0X3FWSk9UVUVhY2hTVDNCXzFQN0tEbFIyT3diMHRyRXJadEVHU3N0MnJNd3czSnNqYkZEdjNCOEJsbUM0UTJ6YXJVU1F3cGlPbFpGZ29fVGJ5RGtORzZkWlBlclVfTnFINkgyQjB5RHJOV3RnbE16aFlUN3pmRXRQaG5ZcWJrdWprY0hKc25Mb0tTampMQ1NZME04SHk0UENnOHdPVzZWaUpaQWs1VHZIZ29FUkUycjlBY3dmOE9HeEJnM3pxOGtPWjBBSk5XU0tGc0xuSVNhSkkzdUptTGZtOGJKMVE0NWpiQ2otaEZ5N2N6ZmtpdjJQYzhCNjl1UmVIaXM1dG5DSkMyc1d0QXN2a09tZ1NNRjNGQ0RHR0RTYjFyT0hucU95ZnJPeldXMDU5UUNFSkFFY2dFWThkWmNkWERiZlltMkIyOUpGU3BFNVdLUXZCTV9YbTQ5Y2NHMHpaN3JKaFVwLUY5OExYTWRubkM5VFFRNUNHWmc?oc=5",
+          "date": "Sat, 26 Dec 2026 14:22:53 GMT"
+        },
         {
           "title": "محافظ المنوفية يصرف مساعدات مالية وعينية ويوجه بتوفير فرص عمل لبعض الحالات الإنسانية",
           "src": "القاهرة 24",
@@ -201,24 +213,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPY1Z3UzQxRmtBTzZwMEFhZUtqamJjU0FkdzhvanVxTGx0Y3NCTjJuLUZmRndYVTVITFRjRzBmSTBESDhuNXZaNkxIaURhR2taVC1ubTEyQ2YyTTZ6eDRvZ3pwUEY5a2lUZThWUDhBd0lobmVGS1ZUUWRPWnNZMW9XN1MwYlZ5cUN3djdNMVluUFZRSHpNZHpzTDJTUDdsaThzRlRNb1JIMHp2U0Voem5WR18tYXVGOF9CdkRZblNUNThLOXlQZXp1WVBSWEE4cmE2ZGNpb1kxODVPM09QcTE2RjdlNXRMWWc1aXVpQzQ5dUpMMHZYUWhUMmc1cHBoU2c2MFdvbDQybE9ncEZUejZzS1pEU0JhN2NydFRkUXY5MkZ0cC10aFo5NUJOeTJjeEduaG4yd1E1dzhRRk1haWJ1RTBJUXBRNlVMQXo5bDk4ckpxVVFMZkZUY2xtZ09sNVBDQkJnX3pDM1JQQ1ZNaFFjbG03TEgyVXRReG1Nai1WZ3UzenNsaGpiRm1KLTRJY2tJbWt3YzBldllsb0xOTzBjalVzQzRrTmgzQzl3R0RQa1BpSkJLZUVfWlZHZWFFcC0yN3NZSEw0MFFiZnltZy02eE5VdGt5VUlESDJRYnY1V3ExZ1V5dU1pby1PeVpkMHlUemRKT1VGb1hKUXJRbzVJbHhFYjlpWjcycUlBRmxsaVNyaWpvNlFXcWtHdXpTSnVTSG0xYnBPeXJSZ1JnVUJVbWV5R2FLYi1YcWZUeWdSQ25rSkFRQjN0QndaaDZjUmNId2NpMVpXRkpwQnJJSE1pQ1ZBWVdOczNVdFpqcU1HNHdqc2JCdUt4ZkljbDl6WDJ0YTlCUHRDSm43dkRFTTRwZWdNTVVzWXZVVG5v?oc=5",
           "date": "Sat, 26 Dec 2026 14:01:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب للوقوف على نسب التنفيذ",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vUVYyaXRQRmZGVFl3VWt4eDZiaEFKbHJITEQwN19LS1FaQWphUUZ0MVUxYmR2Z2NZbDlQTm5HelY5TDVpS1gw?oc=5",
-          "date": "Sat, 26 Dec 2026 14:00:15 GMT"
-        },
-        {
-          "title": "أسعار الدواجن في المنوفية اليوم السبت.. الفراخ البلدي بـ 140 جنيها",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOTTAyc0RhbGdMZ1Jpd3lFczZZS09HRWJ2Z1JPSXZ2ZzZHMmVSZ1RlcHc3bGNxcEhwYVdESTB0WlNIZXV1dXBqdkRiYlozM1lRSVEyY0VsMXcxc2V2T09vMmJSZnlDS3BiOTJ2WDJhN2VJUkhjaUQ4SEFtdnlBRV9FYjA0OGFOUmwxSDRjUWc5OEZLRW8zcnpjdG9SdEx3Rkhzb1RBblpFd1EtaE5jZmk1OUZOT1hSSWdXeXdheDdxLWV0a05vakFHZlBiV2RhLU50M1puemg1Zkh1ZlgzZnFJT3VabEppUzdrejB1Z2V2cHp1eE5tWG0wY1h6aFpsSVh5eW9VNWFhX2dJbHFNaERBX21jWWs2amlIbUh4YXhHelhzanNBcmlBTlozcHFfdGwyUlRnSmVVdUdTNDZlSkVCTEZrc3Rmc1dfQVlQeXZjWnBJaFJ2dmpTcWo4Q21qYWUyemw2MjlhenZfem0xSmVoVG5adXFxckhCdmpUZjdVQ09DUzQteDdXTm5JNGdpakdBY0M3NGJTR0dBSEFWZU5lNHY5Ry1iTGxUem04ZWZDSGI5b1ZJUDlfOEZ6am16aGdjNEJQWXlIOUFXVXhjSFBnUzJtSTdJMU90Q05B0gHWA0FVX3lxTE1tV2FST284Q3JSbVBSZ08yMWVMcXVLZGF3enI5X2s3NzdHY2RiU1VHYWw3LW1iMzgyYzllQ2RJazF4VUFSS0NrY0JBLTh6ZFFEY3BaaFh0YTlVaHlZVXhNR2k5b0lMVV9lemVxSDFJNm9iUldydGhBNzRsV2tJUGNMaTEwRGFHUGdZQXZfS29hTGx1dzdCdEg0c2xteDVNcGpoUHNETnBIdENxQjJzaUNmUEJIWXR4QTdJNFg5M2VzRUlUSVdKZlgteDBZWkt3bTBHa1NHREFRaXI2VndFOXR3T281YUdEU0x6b085LU5CaDA2YTFjazBnMFh4MFlfSHdRNVZZWUdtTVZZZlEzWVJ5RHB3ZVQ4UWU4LXBrUGZyaGFKYkxydWxkZ08tSThoT2VnbzJ5REIyQmdwSEMtd1RwTTNMM1h4cG9NYkdPb21rWGYyWXl4cVZUN1pIZEt3bTBNOTFPSHFXM0ZOeGpzMkVONVZrY0E1eXg4VU0zdFdhbTBrc3dJNFpfLXRCbndBTUFWYUU4cGNTRXp4QzduWGhEaHlVSjdSNDNDTDFOZ3ptTUZPM2xDd2c1bDFjNUJpMUVSOXFQdF94QjdhdXN5TzlCTjN0Zi1R?oc=5",
-          "date": "Sat, 26 Dec 2026 14:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "4:00 م",
+      "updated": "4:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
