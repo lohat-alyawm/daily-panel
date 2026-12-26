@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:05:56+02:00",
+  "generatedAt": "2026-12-26T09:50:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "09:00",
+      "updated": "09:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "09:05",
+      "updated": "09:50",
       "source": "Google News",
       "items": [
         {
@@ -123,16 +123,16 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
-          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
-          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
+          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
+          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "09:06",
+      "updated": "09:50",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "09:06",
+      "updated": "09:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "انقلاب سيارة نقل في أرض زراعية بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE90TndMM3h3d3JXd01NZmExVWg0REZ6OTJISHVoeEMtMHpCWUN4SG1Rbm01WkxUQzQ4X1BFOUt5dC05S1VCOEE?oc=5",
+          "date": "Sat, 26 Dec 2026 07:30:15 GMT"
+        },
         {
           "title": "من الصعيد للمنوفية.. طالب بالشهادة الإعدادية يعمل على عربة فول في الشوارع: الجنيه اللي مش بييجي بالعرق مش باخده",
           "src": "القاهرة 24",
@@ -207,18 +213,12 @@
           "src": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxNWUNNNHNIaC1JWE1QSEc0SHotVFdCUFpJcERZU0tncnVUZ2F2dU5BV2R3eUJzNW55VHZ5bzZKVHdGMGRGbC1uLTVDZ0lCVnl4akxjLVZqcFZCRWdWQTc4WTFsTFFuS1V2Z3VfNW96RmRsR3dBRlVCVHNQZTk4bGZDY3d2dW5ZNlR0TEExX0x4Z2x0YXY4c0IwenBubkdFMHlxeG9iZFNtbFVMWnoxOUNOMDc2NTVUemtPSGdXdkFIdnBHT0xKQ21JRVBxaUlrZ3E5OFVxWEpJSmxLbFVmQmFBTnR1N0V6ZkNzcmgweExzR2Z3dmtjRUxpZExYcHFHUDdxaXUtcVNzWUtCUHVpRVFiNjFMTFkzeEIyNEVWY1BpUkVYUlc4T3JqdWZxZ3AxbXphWjF3cGlENDQ5NTdEWVpzUVNvZTBscXNEeVBmR0Jkcm1OQUhaTnhac2dZUkt4aGVkbVhKdXhGWGhENkl3M3ZNbmJDMXFxLTR1ZXV1clNiVV9kR01QbFhQeFVWOXpyTnczYThFamllT1c3MDVCUjdKcDBHWjYxcjZyc2w0SVNiQkNOczZ2ejVDSGVNVElHckx6LTNFSDZOZ1RjWTZXVFF0aVBNSUJybW51UWtqVmpFWXNJampzSzM1OENUT1JJV1A0QnQ5aFVHUlBXeU1paHFNbG51d29nMHhWZEY0Z0NNR2prcVdjclpBdldxTHpnRzhUdlhJZUpCT05INkxTT0VINVBUa0dEa1h4cGRncXNzbEJidzBIUlEwcFBlSzlucEp3NHBvZDBkNEFRSGxkMko4aTBUNi1WZUd5alhacXV3U0tEX3dWSWZkaVJzX2NscXhaQ21aUExwajZRMzE1MkpTaEZ4OW94dGtTeFZxVVMyb1VObVBTRXd6c01tVQ?oc=5",
           "date": "Fri, 25 Dec 2026 18:55:45 GMT"
-        },
-        {
-          "title": "استقرار الحالة الصحية لـ4 طالبات جامعيات أُصبن باختناق بسبب غاز السخان في مدينة السادات بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nam02c2pMWlkxcXBJY202UC1YQk5CTlVETlpmaVgyTjU0QmJ4eVlXdlV0OFg1VTByZk5Za2Y1NWRjZXpBREN4SmVRS1dnODJxVkpmbkpPdUdYZ1E1czVB?oc=5",
-          "date": "Fri, 25 Dec 2026 18:50:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "8:45 ص",
+      "updated": "9:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
