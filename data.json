@@ -1,95 +1,71 @@
 {
-  "generatedAt": "2026-12-26T23:28:37+02:00",
+  "generatedAt": "2026-12-27T00:05:52+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-27",
       "source": "FilGoal",
       "items": [
         {
-          "t": "14:30",
-          "home": "أستون فيلا",
-          "away": "ليدز يونايتد",
+          "t": "16:00",
+          "home": "كوفنتري سيتي",
+          "away": "تشيلسي",
           "comp": "الدوري الإنجليزي الممتاز"
         },
         {
-          "t": "14:30",
-          "home": "شيفيلد يونايتد",
-          "away": "ميدلسبره",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "14:30",
-          "home": "بولتون واندررز",
-          "away": "بيرنلي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
           "t": "17:00",
-          "home": "ولفرهامبتون",
-          "away": "سوانزي سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "home": "الشرقية إنبي",
+          "away": "البنك الأهلي",
+          "comp": "الدوري المصري"
         },
         {
-          "t": "17:00",
-          "home": "وست هام يونايتد",
-          "away": "نورويتش سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "t": "17:30",
+          "home": "سانتا كلارا",
+          "away": "إشتريلا أمادورا",
+          "comp": "الدوري البرتغالي"
         },
         {
-          "t": "17:00",
-          "home": "ستوك سيتي",
-          "away": "ريكسهام",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "t": "18:30",
+          "home": "مانشستر يونايتد",
+          "away": "نوتنجهام فورست",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
-          "t": "17:00",
-          "home": "كوينز بارك رينجرز",
-          "away": "بريستول سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "t": "20:00",
+          "home": "بيراميدز",
+          "away": "الزمالك",
+          "comp": "الدوري المصري"
         },
         {
-          "t": "17:00",
-          "home": "بريستون",
-          "away": "ديربي كاونتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "بورتسموث",
-          "away": "واتفورد",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "لينكولن سيتي",
-          "away": "وست بروميتش ألبيون",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "t": "21:00",
+          "home": "كريستال بالاس",
+          "away": "أرسنال",
+          "comp": "الدوري الإنجليزي الممتاز"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-26",
-      "updated": "23:15",
+      "asOf": "2026-12-27",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 9°"
+          "value": "19° / 7°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 7° · صافي تقريبًا"
+          "value": "18° / 9° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "23:28",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
         {
@@ -123,18 +99,24 @@
           "date": "Sat, 26 Dec 2026 09:18:35 GMT"
         },
         {
-          "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5URUlVZFpHUmJLMGVnNm42VFJldk53M2RRYlBnS3ZrbEZLWjh5Y0hwQTlJMnBVQU9tc0lr?oc=5",
-          "date": "Sat, 26 Dec 2026 08:35:15 GMT"
+          "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
+          "date": "Fri, 25 Dec 2026 11:18:36 GMT"
         }
       ]
     },
     "education": {
-      "asOf": "2026-12-26",
-      "updated": "23:28",
+      "asOf": "2026-12-27",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "طلاب الثانوية العامة يواصلون تسجيل الاستمارة الإلكترونية.. أكثر من 600 ألف طالب انتهوا من ملء البيانات.. التعليم توجه…",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQYklGVkNhU2VzSlNtcGhNMU93b040cDRDOVExcTR2OHZlVXBCMnhpV2ViRmsxWjBxZ3VYbVlmeGZGOXNLMm14bW15LTgzVlhfcEl2clp3T2ozdDROajBWY3RvQkRwcUxOMldvd3NBZHVVVDlYX0hlVmlmbjA3ejAybGl1SGV0UE9IeHpVUGpLOHduNmhoVXVzYndQejBnUWZyVG4xVlA1TGo2TGZwT290Yi1nLXRLS0hqUW11V1BkaDN0X2ozcjZUb1NUWEtxMEVZOVZHd21XTld5QW5ySmFJNUhYdUtpRGVqTGp5Ukp0XzV3Vk1uT1pUdm1CN3gyNVJWdTcyTkVwQzdSNkxTQ2dXTVVFM3ItUDh1azdMcnpFZ0RuUFdFNVJrTlBxaEhVb0Y2d3pqMjloX1dFcmdVRl9sNHBka0FocFRIbU56UUdFWVFNejl1cDltVVNrX0NMUEpkMkMyZExJbmd0X0tVaUVzZHBDTE1aVGFaVUdTSzUtR055ZlR6TnVucDJZTVdhRVBvNXFYU3pZZWZzNmgtTTZWSzQ4QzAwYlc5MUxXR29TN2hSN0VXOWtQdUdhcl84VkdtRnZFVWJUTUNBcldoQWlOV3NBdjdEQTVvODlZVG90MUJkTFk1ZVhRRHNrRnU1TUxTU0NrSEFzTXBDV0JHUjB1Mjl3YmozSFcyamdBXzc4cmllVHJvZDJHVlllTDF4LWNRZVcyaWNNc2JtT1HSAaYEQVVfeXFMTVlqZmZyVHcxX1hmdVlxOE8xWFp2TnhkeTYycW9MYTU2RGFyZ2JqMG5hWW9FY25zb1BVNVo4VzlkRm5RbEl0QWpxNURCTS1YaTBRLWFIUUlZdDdqZU85SHFLVnpxTmFQQlg4Umx1cE43RXBpOWVSTVdRSV9uY0lpYmdwbWh1YXg1YzB6ak45Rjk0X3dzNXJ1VGdGc3ZLQmlhc1N3cjVtcWhJdnJETjR5cnZYOW1MY3hEMHZXMGFUdGVrRVMzWTNLWXRpcVdVUUlLRFBDMlZMMzVjOGJHeDEzeDhZajVVeVVPNnhUN3dUU0xGVW9pOGdETVg5bjFCemJNWmctSEdXUTJKbkdlVDVGNTg5TjRsLU0yVTl4ck1MLVBhX2lMZ210NENyNDc0b2ZlYjQ5TS1UeHgzczBuT1p5TnlzSHg4RmV1LUhtT2ZxTHhzaXZHYnJOT2xmZmRvaXhWdU1CT1lqbjZTOEZPcGhtX1N4cXZ5UjJBMEFmWk9MN0ZMQk0xSDJSMHpwZElscEtmS1FjZzJ5WVQ3bVpjcTJVb3BrTEVLamdGU1BSdzdST2hGdWFKMnVFWHhhZTNkdzBvRFRVbGJJMWQzbm1JTWppelI2S1RLcXM1d2Z3UzlYN3dVOF90aDR5SDhOSkJsUGxDZ2ZrZ0ZMQUd2ZGVZRU44WV9FTFBQc1M4VDFNaFJXOWo1ZUl6SVJPNUk1cEk0VUx6c25Cb2RpZw?oc=5",
+          "date": "Sat, 26 Dec 2026 22:00:00 GMT"
+        },
         {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
           "src": "بوابة الأهرام",
@@ -164,20 +146,20 @@
           "src": "الاقتصادي نيوز",
           "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaU5JZ19BTE1CUjcwc3hGX1lFb0VJSEY4cmhMMEppN1Q3ckRfNDVkTWUyR3FQZXV2a0F1enAtNVFST0tIZWREb0RnTXloVDRRck0yQkhVSlhQN1RsNG5JVGU5MGszODhsMTlwQ0VHYTFQbFd4QURsRFlmQmZRXzBmTWN4VTJCZkVwWVBWTkh2TWZBa0dlUVcxeV9nck9PejV5QWNCWHZiWXlxWi1PNUJrdnYyTkpvaGhORzlYdXd6cHF3N0NDcjJvcFBxRnNtcndkRVNuWFJscGRwX3ZMMnlpX2dVUGdXX2RzMmp0UVBzcThCcV95MU5BRkpwOTIza3FRY045RVBGN0k2THNOaXcwc01HYk5qWUdCYVAzSWREV0VDdVFmQkRXbG1sczh2WkRuSzIxQUFGM1JYVTBza2FMa2tCOXpWb1J3?oc=5",
           "date": "Sat, 26 Dec 2026 09:20:59 GMT"
-        },
-        {
-          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
-          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "23:28",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "من مشادة بين الجيران إلى واقعة موثقة بالفيديو.. كشف تفاصيل تحطيم سيارة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkFxN1laLWFfZ0E4S1loWFFqeXJrajN0NmxCR0JfMWlBWkpKM0ZFZDNzRnhoeF8yeDFVcG1EUU9RMm43RFJfNVZiUVoxV1VsdGJ1ZXZn?oc=5",
+          "date": "Sat, 26 Dec 2026 21:58:00 GMT"
+        },
         {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح محدث صوت بسبب خلافات الجيرة في المنوفية",
           "src": "صدى البلد",
@@ -207,18 +189,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5Ym40YTVuVTRvQjZBSXNxWkQzd3hBeTg1UU1ydkJOMGxMc0Y3SFpmdmV2UjhQZFZwaF91R3p2N2ZONDlrSU9VVm1vTVRGMmdwc0poU1JXbm1CbURmZ0FV?oc=5",
           "date": "Sat, 26 Dec 2026 19:45:00 GMT"
-        },
-        {
-          "title": "ضبط 6 أشخاص في مشاجرة بالأسلحة البيضاء بسبب المزاح في المنوفية",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOY3dZQ0d4NnZlZzlHOGtwZDhyX2lVdmZRY0ZNXzZxOUprd2FoaXp6bUhlWkZjNXFwYXJUeXhQSGZXTzVsN2phWjIyc0lmS0d6WDJjZXhFYXhBeWNkVDlRZGFISFRESUh1S1d5RllIVHlZdXQybmVzTXp2QUktZGtiUU5aZUY5Ml9jQXJJS1d2TV9YVlRDbDRfT0xMbW1hcnRRN2NBUkRfazZDUGZkcllpMjB1UmpadDg4V1VndVd3ZkxkTVJmRDFPLVB2RkNwYmN2MFUyM2lWbHpkRnpKUV8xR25JekZBMC0wVFRTNEtrM3FXalg4TmN6eDBORVpONnVmaFF2cHB2TVF1M0VtYUlVbzNpQ2ZWN2ttbDYzeXhpYlNDenB5QWt4LVl1ejR1SEVOeFpNZGUxV2tNMkZKUUdkU3JXWHhWR0FkYy1WWlM3bTI3T3cwcmtEa2d2OVhHdHFCSHlOWndodWhOMlprVUZqSkNoazQ0eldlalIyLWN6Qi1LMFlXRVpKcnVRMlByMUl6T1dPdmlhTnNVS1p3cWVpS0lBcUhHeWpKcEVVenZqeXc1LWdwMzRNNm9LVVRVcXV2N1MzY2c3REgwUXd6WG0xZmNLWF9fZE1Ec18teWI3YlVMQ2h5ZHE1cUU4TFktUQ?oc=5",
-          "date": "Sat, 26 Dec 2026 19:28:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "11:00 م",
+      "updated": "11:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
