@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:05:57+02:00",
+  "generatedAt": "2026-12-26T11:32:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي"
+          "value": "18° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "11:06",
+      "updated": "11:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تسترجع 39,500 ريال لصالح مستهلكة بمسقط - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdjY4cGtmN3lzWVJkeF9MeDJxRjZUbTZPYVlTRzBNZnh6MkJHVm5sdWhVQTQwVm5MOUp4MFhrZDQteE5mS3ZfN1lEbDdQMGdfTGRhS3hzOHE5eVBteW1xNE93ekdVMTdrTlk3WTJDUzZkQzduemV2SExBSkpsVzZrelMyS2UzdHVPNlZBN25iX1QyOEJqRER0S1I2MXNEU2cxODh3ajNKWmdTbkdsTGw5RXpDUURUZnhkd0RGX1gtMUU0WG1LYnJpVGw0NzcwTG1UbjFmWjR5bno3Q0pSRXBjTWFTdElNRXNUVkZsa29JV0ZWTlVORzJlRFJWQ1Y4YTZvOXkyTnFPLUhBc3czY1ZHWmlZdHo3OGVDeUpuYU1sTGdoN1ZROU5fbVFVM0RMTWhkamxCY2hJUnlGN1RWRjZnSlYzeTd0UjNJbUh4dW5LdWhoSjYxREZEaElBQzFtZjM5U0szLWtDNU5pT3F6dlI2LU1RWEVEQWcxaXIybXdUZHJ1Zk9jMWhfRDY1WVpta1VCLWY3SlExWjdGaVU?oc=5",
+          "date": "Sat, 26 Dec 2026 09:14:50 GMT"
+        },
         {
           "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
           "src": "Howl.link",
@@ -121,31 +127,25 @@
           "src": "جريدة المال",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXBRQV9XSXlmZlVkZkkwSjlYWWRNRFpnNmUxejVwSDdockJUQkxWakxHRnNlWUoyTUZXUEVQOTVudnJHcWdqTUxaVTdiUkx5NDJRczFIcUxoOTFlTzJQczRmUDlEREtKTnk3UVNJQ3Byem5SSEtVRGZVaVY4bkxNRnNKaUt3Z1ZxZ2RlZUNnUFdCYXNGSy1TUlZXY2NZUE5vZndRa1RZMlRLcFoyVG9Oa0h1VkNlYTIwOEJCempmS3lhTkpHTFp1MkhTMWxuMnlzYXktc2lKdkpIdTl1UktKNDctZTVNRERrb0FaMl9IM09rYmt2a2k2dm4zY1J5SUlKQU9ldVdjeTRacG9aNUN5aVhIOA?oc=5",
           "date": "Thu, 24 Dec 2026 20:44:53 GMT"
-        },
-        {
-          "title": "حماية المستهلك يطلق برنامج «صديق المستهلك» لمنح شهادة تميز وعلامة ثقة للشركات",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQQ2xCbUlWaGFxRFdObkg5UVF1MnhwWHVuRzdyUzNuMFBBQlgzRGtkR1pHMFBxXzVHOENlUjJqeGtlbEo3Y21vZWQxeG15T0RSYl9JUnpfc1hCY29iR05ycDgwaEpEOGpSQUtKSlJsUWt2ZnhRb1ltMkZQR0xFNzIweWdGdW5ROGlnSFA3M1dDOGloc1JHaVpRc2FUXzUwNFYxNHRkeDBkc1pMcXZWRHExN0o1azYxdDlQYXNIaXRKNTdhTXJDZjN1YkdzU091S3g5SkZZMFAyUU55ZXk0UUxqcFduUjl4UVF1eGlzYXFHMnlueUxGblVLNnpMWTNJdWliVDIzY3J1S2ltcjQtcjJ6bm43eXhlb1J3VW5FM2YwNXJHRXBLYTV1QkxMT2xpdDJFRGRTY3JuUkctckxwS1AtLVdWOWd0SWt2UmxtbFZvNXVVeFpGMlh5ejdGMUxqckF3bHZjWUo2RndsNnFWOTlnTVJXcXF5QmRzenc2dG1DWU1ET01CQmNTMQ?oc=5",
-          "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "11:06",
+      "updated": "11:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
+        },
         {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
-        },
-        {
-          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
-          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
         },
         {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
@@ -175,9 +175,27 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "11:06",
+      "updated": "11:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يزور الكنيسة الكاثوليكية بقويسنا لتقديم التهنئة للأخوة الأقباط",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkbnlEWXZaN3Y3TzRYV0Q2ZGUxNGtZZXlQTlhISjRVd25GNXRGTlQxQklFa3lpMTBZemNCMU1GTUNRU0pyeUFuTEthb1pPem5nS0ViRnFXa2lKWmdZ?oc=5",
+          "date": "Sat, 26 Dec 2026 09:25:32 GMT"
+        },
+        {
+          "title": "انقلاب سيارة نصف نقل داخل أرض زراعية بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JR3lUN1ltVU5SeTFxVjk2OFlmaG91RHFrLWE3LXRRSHZmSlFudHJWdFF2NjNyVzdxNEhQTFlsZVpjdm9MdFNj?oc=5",
+          "date": "Sat, 26 Dec 2026 09:16:00 GMT"
+        },
+        {
+          "title": "حزن في أشمون بالمنوفية بعد مصرع شاب إثر حادث مروري",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQdDJVc00zcFZLN190d2FNM1hpSmFDMk8tdF94Uks5X2tZcDYyN3k2ZG9GNmtIMHFfY2NVUGJiQ2ZVSnY5UTVUV0tJbWh1UUxwMW9ONmI4UnQwelJlV2lmSWh4OW0xLUkzUnRKVzlXVUpHbTFXb0RsdURUV3NxTzAzMkF2dkdFcWhsZk5SRHRuVzhZWTdiN0tIeDM3QWQ3d09KWVN1SzBkWWZuaEphd25XRkdjNWlnWGlWOWg1c3J2eEV3X2tzbndCRVplRHhrWTN0dHlUenhPTFR0VWg1enZlOG1OSWcydGhYZGl1NVVJS0ptbERqdVJXN3FyWjYtZm1TZy00Z3FYN2xzNC04T2tsQ3JmcVZCN1JYS1EzLVpfNVBIZlpVZll6N2VOaGRuaGlfem9GQWVUU0w4WXRzdjhSamZJMy11c1lMOW0wZTI1dEF2ZF8xTE9GMTJ4bndsMU55WWhLMnh0ODNjUUluV0FLZS03UnhaQ2FIX1pCNGs1TmlJZzBGZGF2bmU5VnJJV2Q5UmpQQndwSnJROE42aUFSTW5sb1djNWRuZkwtYVFVNndsOTZKamtudkd0LTRWQ1pxSm9WSjFmYndUZnRR0gHSA0FVX3lxTE44Wkw5SXVwNWlSNEZuenAycnFQY25VVV9qS012VDMzeGZpLVV3cG5IMVNFc013MHg2dGREV1dFek9RSmR0U0VfbFlQbEpaeTB0VVBXZFNGRjZhR0wxYmtJVmFXLW05Q25MYW5ZVmJzT3RjcWJLN0hnc3hXM293UnlaRk1ub2pDMFZESmtrcFZEOTI1RDRtdXp5dGVsYmtSaUNMTDJETjNpeUtnYnZ2WWRXOFVQUEk5Zk5Vd01VOS14eDZkZ2d1b1FvWEZ4MDNKY2x6VVZNTk4xd3UxM081Qjl3OHdadWtnQ0JMM09uZWViVllxUVFia285czV4M0pRaUFKRDA0c2JtMUdNaFFQODh1bDlHTzdWaklDTlBhTjhVSlRJYXo0WjU5TzVESlIxNVgxYUdiVFRTR3k5QU5SaGx5WDVnYnIwWk1yMEJwQTBHUm9XSlBPNHlocUliQ2lpUnZ6LXdmNGgzWUYyYm5KRDhMQWR0SXNRNlE2aFFPRzJXR1ZoWm53RERqWFBRZmx1VVRBZllZVnVQNWZsUm5hYVJSbHpYU0djdWxXT0VsU3lUSFBQbHZlb0FzSnp6OEIzSlhneG9VTy1tS1FaNVlvNnN4UkE?oc=5",
+          "date": "Sat, 26 Dec 2026 09:02:09 GMT"
+        },
         {
           "title": "أسعار الخضراوات والفاكهة فى المنوفية اليوم السبت.. الطماطم بـ 25 جنيها",
           "src": "اليوم السابع",
@@ -195,24 +213,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TenFqQi1YQjZLN1pfbl9xLWxCSDB6UnpxZ1pCa3hBUi1jOC0wdm1UMXlSTFZDU1p3M3laOHRfNXI0aW04RUE?oc=5",
           "date": "Sat, 26 Dec 2026 06:25:15 GMT"
-        },
-        {
-          "title": "وكيل صحة المنوفية يتفقد مستشفى منوف ويوجه بسرعة تسكين حالات «الطوارئ»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbGJtSERvUmlRR21WdExldy12dnJFYWc4Y0VzLVpWdDZ0UllrRDBCSUxJcUFrSThwTGFzZkNQMEhsbUk1RWxrdy00N1czMVprb2V4NVd1a1pBVnZRRmpKbE5LMU1HZHJmU0dYU2Z2elhERmVrVldyM2JjSncwSzhzS3BaWVZicXV4WVE5Z3RiSTVCRFVtUGhUYTc2Z3Rfc0ticmIxckpPbEc3bHNyYVVBUTB4NmlqdU1BVHowbVdSU0NUWEVaQk1rcjRFWGdJVXRoSXUxejVvMGx4ZFhvMWdRUm1Ya3Jmd1BsaW9uZDBPbndCXzMyQVJsaHJWVGZGQWpqcks4dWpkVS1FUXFRS2ZhZGJ3TzBNWjlNN2RpSlNoUHVRUm91clpfQXZjSlpkNlFRMGZGSzZmYlhncHpOZzRDRHJEN0pnT2UxWENUVUgzamwxdHVXR0RlaG00TkdMTl9LOVNSQzBaWGdoLUZpeFlTTER0eGFISVE?oc=5",
-          "date": "Fri, 25 Dec 2026 20:26:38 GMT"
-        },
-        {
-          "title": "رسائل مؤثرة من القارئ عباس العيسوي ابن المنوفية بعد خروجه من «دولة التلاوة»",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45RTNIajZuX3M2dTV2QUVYWTZVeVRva0sxRWtOc195UkNCbU9XTkEyd251dko0ZkotTW9UblFLQmlhWEpaOHFZdmNNd1o?oc=5",
-          "date": "Fri, 25 Dec 2026 19:43:30 GMT"
-        },
-        {
-          "title": "مياه المنوفية: غدا ضعف المياه بمدينة تلا وقراها 9 ساعات ولمدة أسبوع",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNbkF2bjdvTzVYMVZsM3NQRG1uTGFvZzRTY2Q5NDBjcEVpd3B4aEFvT0ctT01PVWZoMjNDeTRIWDJHUTJjMUwtR001UkRQVkJfWFNZNS1mWjZuWEg3SnNxVmltS0ZNNUphUXNJOUdCbGpfZjVWRXNyUklyeUs1eE1GVktJeTY3cFFfUVRuWHZXSVpyR05VT2xpdkZxTHBQcC1UTU4zQjRWWDN1cTdvMU14ODRFcURTUWNDQlZ6aGN4RDE2bFdYUWtkMkpXNzdYTnViVy01bDRkdUp1c1MyNVNia0xGeWRiRklENVF2NHJPWjVxUGdwR3RabEMtQWxFMXZENTZwMzl0SmVPTTVkSlFRWXBfekhuZm1JNmh5OUNTQlJKODljQjU3MThZN19pdzhISkpHR2Vvb0gtMmstaG9Xa1BxUWhuRmpzbFNzMDRRMGZLM3FBT0hiYWJlcWE2TndfYlBSTXJLVDFFaFIxWkJXc3VnWmZTSjNqVF95OWFwU09uZzFWWmc1U2ZMODJHSDI1Tl9qMUUxcy1hYWlIWHkzUnI2c1VWWC1EejMtMFRRX1NWTThnbzNpbHpYLW1mRnUwR2xPaGhCQkZ1SU5wbDc3ZEQxcXNvQmhRWGtRQlBKWGYteWNtakd5S3JsZ1V5RE5RY0dPXzFDLTVvWTRvSllZanNaS1lEQ3N1S0hjcXZydUFTRXpYZW1mMTktQkRyQQ?oc=5",
-          "date": "Fri, 25 Dec 2026 19:29:34 GMT"
         }
       ]
     },
