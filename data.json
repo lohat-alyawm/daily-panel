@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:05:54+02:00",
+  "generatedAt": "2026-12-26T21:31:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "21:05",
+      "updated": "21:31",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "21:06",
+      "updated": "21:31",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,21 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "21:06",
+      "updated": "21:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط عامل حطم سيارة طبيب بـ\"مسدس صوت\" في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNMXJ2cjRTYXh1VFN6VG5rd2RJRHVub0l1SURkUkhUZkpzTko0d0wwTU1TS3Q1MkZ1RHpBd2tNcGMzM292WVVVUnhDRXpIdEd3YWgwbXpLTy1TMFZRUmIzN04yZWlORmZpTUtHa0xpWTdZVEZOMGtGN1hlM0czVkh3a0RxYXg3M1FNTGNXVEVEc19lZUNxUjJDT09pcmZKV2dlYnVESTk3U3duUWxDZ1d5V2xCVVp5Z3k3UTRnd2t2NzNaT284cWdKZ2dVNU5MQzJ1S0p5eEwxTE5oZmJnNVhJcVc4N3FEU3d2QVktU05WMFY1bGlVei12RjNpNWM0V2xoTVpKd2l3djA5SW94bWdXRzJpdktLRTJzMmcybV92c3ZuWnhHRGxodTItYmN4dTZFNnRlLV9iZEticFFyMERYa0tJZHVpWjd2SE5rSFRzZXVGS1RTM3JyS09uNUpQa1cxQVoyM01pQTFDWWs3MTNiU2JFOTdwMzh2Szk4R2hrTkR6eHJaNXN1SF9oOHVtRXY1RF9SZk1ybk03UHZuOURqNHdjcFIzRXExRE9ITXZuV0Jpd9IBtwNBVV95cUxNSmh5enV5elpIVEVfRFZkaU5heE5rRHNSanhnd3BJVkJUWFIxbU93cHhzVlRPcGZSTmxHUlg0U2huaUxWMUx3eDlLcG0yYzF5SDA2THVJTjNnQ051N3k2a3h3TF8wMTBOcVZWQmhmWjRPNW5uWjF3d25hWkE2N295Q1YxQVNVSUtHcXdMSDVHN0xEUmZWSjZwY3FTc1hmZ2lvMW42UHF0UWFpLUthQXRrOHJQS1prY0xuYUNfakRvcTNrMlYybUw3TExXNW5HVTQ5bWRBaGRpRzdfdy1meUdhMy0yeFNBaFVNcDBlUzhva3Q5UGNpcEs3bW9QY1R4aVBTRUc1N215TkN0RmdjU1E2ck5yQzJtVjZPZ3o2SG85ZmRPMnVENTl5azBoQXd6VkZuYklBWmpxTHJZODVvbVRlNVRXc2drY2l6aktNdS04MEpZZ0ZQeTBMQTVDMlZWaHZNN3ItUkNWeE5HUUpDUkI3OFRUOXpEa1FGcWdqX0kzaTdZeUUyVGdNSk4zYTlPRk9rN3pycXJhS2JzdHpCWVFUb042XzJRYzV0R20zSVVJaUdnU1QyaHIw?oc=5",
+          "date": "Sat, 26 Dec 2026 19:04:57 GMT"
+        },
+        {
+          "title": "خلافات الجيرة تتحول إلى تهديد بالسلاح في المنوفية، ضبط المتهم بإتلاف سيارة طبيب",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nbW9oTXdBc3JyU1ZGb2NuVk5yOVBmZU96SzBxVzI5Z2xhYUJWSkNSVlVDd01vb2tvY1VsV1ZGMVNrczYxZEcw?oc=5",
+          "date": "Sat, 26 Dec 2026 18:30:57 GMT"
+        },
         {
           "title": "محافظ المنوفية يلتقى رئيس الإدارةالمركزية لمنطقة المنوفية الأزهرية لتهنئته بمنصبه الجديد",
           "src": "القرار العربي",
@@ -201,24 +213,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yak9IRzBGSjlIVGUtZFJNeGlNWF9EejBodXg5Xy1hSlM4ZzR3ZVkzZjVHRF9ydEUwV1hCcjBJTldiYmtOa045Rk9nS0RiX0JYVHpEaFRPcEh6RXhpcmtN?oc=5",
           "date": "Sat, 26 Dec 2026 18:03:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يقدم التهنئة للأقباط بعيد الميلاد المجيد",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZWxGY0JvcnR1UWNZdnpja1JJS2RJVE45c3BnVUJwRHdILUl1ZmhZLWlnX3hvalNDOTVRRS1uZDdaTXdDVmxPdXBtMVN2dmdqay1vQXNhVnBSQTRhLTNR?oc=5",
-          "date": "Sat, 26 Dec 2026 17:59:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مدير الإدارة البيطرية والعاملين في مجزر بي العرب بالباجور للتحقيق",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51UEtKX2kwNnUwaTNFRmtxN1BEQ2hybmp0WE05S0EtSjVnNzE4U05WOUtHdHhJRGtMa00zRVc2VUVQMHFReGE3aWFDd2s3OU5sNUR3WHVNY1ZxWjNqN1JV?oc=5",
-          "date": "Sat, 26 Dec 2026 17:57:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "8:45 م",
+      "updated": "9:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
