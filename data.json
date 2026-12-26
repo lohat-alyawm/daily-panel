@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:05:50+02:00",
+  "generatedAt": "2026-12-26T22:29:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -85,11 +85,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "19° / 7° · صافي تقريبًا"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "22:05",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +133,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "22:05",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +176,7 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "22:05",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +219,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "9:30 م",
+      "updated": "10:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
