@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:05:53+02:00",
+  "generatedAt": "2026-12-26T18:31:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "18:05",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "18:05",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
+          "date": "Sat, 26 Dec 2026 16:03:00 GMT"
+        },
         {
           "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
           "src": "صوت الأمة",
@@ -160,24 +166,30 @@
           "date": "Sat, 26 Dec 2026 09:20:59 GMT"
         },
         {
-          "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
-          "date": "Sat, 26 Dec 2026 08:57:41 GMT"
-        },
-        {
-          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxNb0k0Z2FUQjlFTDlKT1kzMlItU2VtQTZxSTBkOXdnbUJHTzNfRGtrc3dUX0xCbnRCOE00dWNnVXNWUm5ETUUwempaTHJHUmE0S0d1T1hPX3hHS1NSTHFfMUhmNWlPdjM2MVRrY2lLTkZNOWR5QUttUGI3R0xRNmIwUDRPbVliUlRYcEVYZTVYUkIzbW5ib3ZvX0dXai1sV1M5dG9DV1Y2cmhFMk42NE1aMHpHRzVJZWNLckxtbzQ3NmpGdmNURzVHa1BDa0ZOdGYyYkktSE0wVHNnVnhWb1lrRUxZRk1sWWFMbWpISmE4dW9BTjUtMDBtTm1YQXBvcTVjak1RQ3k0RkdKbFNYTnVaLS1VWTJCVEd5Y0twVkNDRklwSlFxUGgwSi1mcFk4dGtOZ3dybnNDdzlDSGxKRlo2Z3g4VWlvM29uaWZoNVZ3eWJ5M0VsZUxpNHE0WlhkNjlXZVh3SU1DNHF1ejZHQXNhdFB2Tm11dXlsQWo4cGZfcFVQd09EZG1xNzV0dUlNLXg5dVpuTVRSUkJ2QWZDTUpJX2VUX0RweVlyWndRczNMWm43cUN2UDBxMDQ4MlhfRWUwQ3hpbkdCTHBOR1RscWpPdldiN0JmM2JFTXV0YmIxUmRDOEt4VHVvbzREcDhvX3BtdGMzN2t6WnNrZW1kV2xFTFJUVk5GeXVRektONFdCYURZeUFfOUxqb3ZOWXpIMnhYYmxkbnNtYnVGTTZCeU1HcFRVdlZLM0lFNmVZMzVacWREYjdYa2dSUWtrN181VkNTVkN1YmJXYmtyZmJVV1o3cVk4Q0hHV0XSAeIEQVVfeXFMUExiSEZZTDZCSGlsOXdEd3hXckNRQlE3V0psaGZfSEgwekxNeFV1OGw1TGU0MXkzTW92U0YxNF9ZMHVaYU5lcEdhZk1URTIwWVZveE5keDNCWTU1eFhST1QzbUVWYzV6NndfX21jNzY1eGZCZzY4ZWVJMnJ2eDNIS2xMOGZmVmFKam5fVV9pdkdFZEszVUV6OWY2T0VlLUVzVHpCMjV5WEZ6N1BOSE1ac0VCRllrYS1NX0FuREp1Z1ZhcjZkSXVjVmwweXhDcUlDQ3o0VU5zZU1USXlBbGN2NFJqUU83WjE0RVg5UHE5aXExVDRER3d3d1RaZk5IT195NDZ6dVVjVVRNZHl4MUVVQ29RdjFzaV8tQ0E4MkFJeFVYOUtiTkZoeFJIelBINVM1ODFIRGdOZk1VemJtOWhCTF9rRjZYS3FkcnhqX3BYT2l6dWhlUzJ2cjJCZ0p1QjUyQjRJZE9nZzZEZWxSYjBMMzF6VW1zTkR6TFBkc1dvblJTQzdvd3piVEhtZ1lUejdTWDFWLUloSW0yUTBCbTFXUnBsaC1zTVVoWE43cUduSDJuSTZqbzc4R0lSMi1WSmpXVjFUcmhhYWhOUUlrRHg4R0lCcnFFaXJqY0NxYVdRek51cEt6d0lUbC1tZk9FQnV1U3VLZExOakMxcTBYbWhsWjhRZl9WVHMwTlUwelZ0SUJpaDlSV2xIeE1wYlMxZV9od01EYlE5ZEMyV0g1WWdjRzFELUkwSVUyZmltYS1zRV9UUC12RnhwU1RBczdSaU5OdlgzQkUwSjZEUXJEWXlxLUVrQQ?oc=5",
-          "date": "Sat, 26 Dec 2026 08:14:00 GMT"
+          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "18:06",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"التعليم العالي\": 2.7 مليون مستفيد من خدمات مستشفيات جامعة المنوفية في 2026",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxORERnaG9jdURxTHREb1AyQmZQMGpqbDF1azBlZHVvS0hoTlVYaF9mamtwN012NGF1Y1Jodk5yVGhmZ3hIcEUzYnh3RWkyRHE2ZWNRdWNKN1I3XzY0aWlZb0F2NkRweFhjYXBQXzBMbmxzUXRPcXFKT2hWZXMwN0hBc0h2cDRsLTdwc3ZvMzhBbVdseEdxNzU2Q3RRQzhsei01VFl0ZzFfZDU5cUprN1VUVk1EaktnSkh1NXBQQmoyS1FOMlN6cnZJNUltcTZjek82ZV9FUnFnb01yc3lsZWlZLVRFcUVya0JCQnd6QVJJejZKS3IxVE8yMUhFT3RkYjJuVjA4TmRadWtHV2E3TS1Ra2pCdHpZMEw1alF3Wml0alotZ1FlRkJ6X1pyR2NhZEJmM1FTTGpQTmdWWURhWDVtZUtLbXM5Tm9DOXFZcjBzcHdCVjlYNV93WFFnSjdRZ3BzV1VqMG9HamgyQjhhM2xiX21PRzRvaDcwRTZnT1pzS1NjMGQ2YnZKV2hyRXNNWmNCdTN2ZzdJeUEyOGNmY0JwNUlXd0hHNlVSRi05RXltWEZ3Tmx5ZEZWXzlWREdwbGxVSVVLVlplY3BKZjBhTXBpTy0taUJIYlk0Y1JRUm12MFJiWkktQUdHN1JHUmdMVzNkMWRxem10V2VydUFLT09SUzVYU3JnVjB1YTU4LXlTamlodllsQktvbmVvUUV0azRma3lGTw?oc=5",
+          "date": "Sat, 26 Dec 2026 16:11:00 GMT"
+        },
+        {
+          "title": "التعليم العالي: أكثر من 2.7 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjg5NUdwaUdYRUdaRFE1Z1B0RUxta0xxSzl5WmNsZ0Nxc2tRdUs2akROYjZjZGJxbmQ4TGRiWTBBcWc4ajhseERKbVFkWTdfcEVZbHllNUJXTnNUUmNhNXlraEFtNzExNVYzQmRiNVJyU2lTUG5NU2hjMFJVeHdUV0dmRVloQ1MtU1hjRWtjR3ZKMHVwT0pEcDlCOFFDZFRCUHVhNkZySQ?oc=5",
+          "date": "Sat, 26 Dec 2026 16:08:43 GMT"
+        },
         {
           "title": "جلسة جديدة ضمن مزادات الوجه البحري بالمنوفية غدًا",
           "src": "جريدة المال",
@@ -201,24 +213,12 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wLTFqUXF0SHY4aUFfdlM0Q0JtMHBzZERsSnZZWmtTUENsLURxSEdHRG5sUWNWWi0yVFN5RC1qUHBUdmd6Y0dFOGtsS3Jjdw?oc=5",
           "date": "Sat, 26 Dec 2026 15:50:34 GMT"
-        },
-        {
-          "title": "قبل بيعها بالأسواق.. ضبط سيارة محملة بـ 3.5 طن من الطيور النافقة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KaFc5Ui05OUtacVhjODVxOTlrQU5xVWVFT0ROZktuRXJLUWZDMlpOUW9mYXh0Z1NFdFRxVnRTbDRDN1MtaUE?oc=5",
-          "date": "Sat, 26 Dec 2026 15:43:46 GMT"
-        },
-        {
-          "title": "في أول يوم عمل له.. رئيس المنطقة الأزهرية بالمنوفية يتابع انطلاق امتحانات الفصل الدراسي الأول",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RcC11cGxyMDJjX0NVWXRQSUVGUzNaM09UOWFfb1RyX0QyS3hDOXlmUF9ZUy1ha0Fia19PcE9BbHVqQ1ZicUE?oc=5",
-          "date": "Sat, 26 Dec 2026 14:33:46 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "5:15 م",
+      "updated": "6:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
