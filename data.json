@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:52:36+02:00",
+  "generatedAt": "2026-12-26T04:05:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "10° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "03:52",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "03:52",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "03:52",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "3:15 ص",
+      "updated": "3:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
