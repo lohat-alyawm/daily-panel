@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:31:35+02:00",
+  "generatedAt": "2026-12-26T22:05:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "21:31",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "21:31",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
         {
@@ -166,18 +166,42 @@
           "date": "Sat, 26 Dec 2026 09:20:59 GMT"
         },
         {
-          "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
-          "date": "Sat, 26 Dec 2026 08:57:41 GMT"
+          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "21:31",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
+          "date": "Sat, 26 Dec 2026 19:57:49 GMT"
+        },
+        {
+          "title": "بسبب خلافات الجيرة.. ضبط عامل بتهمة تحطيم سيارة طبيب بسلاح ناري في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0RsWi1VZjBmdlYtRDNYUDB0cEY1TmZ0Q1JGWTIwQkJmRzN2OE9GLVhuVmZxODhlRmJVN19Tb1NPNVAyYnhWZjRyT1VVblpyVnhGS1htMjUybTRpQ1Bv?oc=5",
+          "date": "Sat, 26 Dec 2026 19:51:00 GMT"
+        },
+        {
+          "title": "أسفرت عن إصابة 5 أشخاص.. ضبط 6 متهمين في مشاجرة بالأسلحة البيضاء في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5Ym40YTVuVTRvQjZBSXNxWkQzd3hBeTg1UU1ydkJOMGxMc0Y3SFpmdmV2UjhQZFZwaF91R3p2N2ZONDlrSU9VVm1vTVRGMmdwc0poU1JXbm1CbURmZ0FV?oc=5",
+          "date": "Sat, 26 Dec 2026 19:45:00 GMT"
+        },
+        {
+          "title": "ضبط 6 أشخاص في مشاجرة بالأسلحة البيضاء بسبب المزاح في المنوفية",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOY3dZQ0d4NnZlZzlHOGtwZDhyX2lVdmZRY0ZNXzZxOUprd2FoaXp6bUhlWkZjNXFwYXJUeXhQSGZXTzVsN2phWjIyc0lmS0d6WDJjZXhFYXhBeWNkVDlRZGFISFRESUh1S1d5RllIVHlZdXQybmVzTXp2QUktZGtiUU5aZUY5Ml9jQXJJS1d2TV9YVlRDbDRfT0xMbW1hcnRRN2NBUkRfazZDUGZkcllpMjB1UmpadDg4V1VndVd3ZkxkTVJmRDFPLVB2RkNwYmN2MFUyM2lWbHpkRnpKUV8xR25JekZBMC0wVFRTNEtrM3FXalg4TmN6eDBORVpONnVmaFF2cHB2TVF1M0VtYUlVbzNpQ2ZWN2ttbDYzeXhpYlNDenB5QWt4LVl1ejR1SEVOeFpNZGUxV2tNMkZKUUdkU3JXWHhWR0FkYy1WWlM3bTI3T3cwcmtEa2d2OVhHdHFCSHlOWndodWhOMlprVUZqSkNoazQ0eldlalIyLWN6Qi1LMFlXRVpKcnVRMlByMUl6T1dPdmlhTnNVS1p3cWVpS0lBcUhHeWpKcEVVenZqeXc1LWdwMzRNNm9LVVRVcXV2N1MzY2c3REgwUXd6WG0xZmNLWF9fZE1Ec18teWI3YlVMQ2h5ZHE1cUU4TFktUQ?oc=5",
+          "date": "Sat, 26 Dec 2026 19:28:00 GMT"
+        },
         {
           "title": "ضبط عامل حطم سيارة طبيب بـ\"مسدس صوت\" في المنوفية",
           "src": "Masrawy",
@@ -189,36 +213,12 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nbW9oTXdBc3JyU1ZGb2NuVk5yOVBmZU96SzBxVzI5Z2xhYUJWSkNSVlVDd01vb2tvY1VsV1ZGMVNrczYxZEcw?oc=5",
           "date": "Sat, 26 Dec 2026 18:30:57 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقى رئيس الإدارةالمركزية لمنطقة المنوفية الأزهرية لتهنئته بمنصبه الجديد",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPb2xmUmstRjR0Y0g1SHlzOFpBOGZDc21HM2hsb3NKOWhiUzFMX3JjNGQ2MFhtaFFmOXlZUTdLX2dHQk93NV8tSllfSjNpVktYV0x3OEgtT3Y4VWNkWFg3Rnhla0JVc3pUTmVlTGVLRGxGOGlYbjQ5dmx2YkN4bWI5bHBPSnlNSm9XRmtldVFLbE1hUmo3VWpzaHV5ZU9Mbk5BZ0pRcHVuNjA3MlN1YkxRZ0RaRWhTTW1EdzlDOGZ4ZFZVREFZeUtCckF6OUNjaURjLU05Szl0LWZOYzdyOS0wTlVpMHVZT2pLRlpmMV9vbmh2NGNJMHczalc4bEJCdDhXeU1mZGdyNTY3Y0lqUG45M2RXYmhqVWtGWDBHSWpSQ2xxZV93MWFzYVlFcU5ncjJpNjFFWnZVVjVOYjZ5R0xrbXNzc0QydXRYTGRvc0tyMFdzTHozZ3daYnB6ODN6MXRXcDZVaWE5ZU0xVHBQTUNCR1pLWXhDNjFFZU5YYmVGOURyTjVCNHNTUDhMZG9uRFl3ZnpkN3g2M1pZQ0w1NDVkSVBXQU5VU1VGM0hNdnFoWi1BWFJMTVBtVVNweWlRS1BPN1lTOUxSbHV4TFdFRHZsTUJxU1RPMnRQQVJLVThYeW9XbmNPVm5oMEVyX3E5aURGeEFRYXFoMkR1QWRrTUdMR1hfeC14NHVOaFRMaFRZTEFyeFlxTENhUE1aangtNUs5Y09QbEcyRlR4NmswdUM0RzJDdzdHZ3pEdWlobEFjYUNIYlh5QXVVc0FGbFdCR2Z0c2x1YTFkaUx0cFNiREltWXYwRDJVTkFEQmllLVBIWDdNcUhlMFR1ZFJqdkpEeDI5WklSUE16T091WWFXZFZzMHBEQm9qZDBZTFFmRUxVcVZKWC1qSFBsYTZTcnI0N0pvUFdWUHNNQW8zYUdlZlk2bk1aRXotbFctNS1VbQ?oc=5",
-          "date": "Sat, 26 Dec 2026 18:29:02 GMT"
-        },
-        {
-          "title": "مشاجرة بسبب المزاح تتحول إلى معركة بالأسلحة البيضاء في المنوفية.. وضبط 6 متهمين",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NUVFlX3ZQbnEwckt0bE8xNnJrWXJOdm93NGNTYkV1dnB5RzZCaTJQdC03bHVydWdtZFpRWnZvelZaeHNpTjNhNHB2ODdFbTFzekxOOGt3?oc=5",
-          "date": "Sat, 26 Dec 2026 18:12:00 GMT"
-        },
-        {
-          "title": "إستجابة لـ أهل مصر.. محافظ المنوفية ينسق مع الصحة للكشف علي الطالبة جني المصابة نتيجة خطأ طبي",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxQR2R5clVkNjRuNm5SVDBUa1JqYVRVR1QzRnEtTzhvWVBwTVlRcVpuZWtVNnEtVnhkQTRlVmFKdFU1TDBoTjU5dVNTMmdJb3ZjNEJPMWJEbzZrS0pIZlVJUzNwLVlxeFRDY2YzU1ZiMUtGS2gzQk81VS1WZGFMQnQxTTJWNzhUT2VzSUEydzNLT1RuT28zVUxmM0RxbGVIRjBtOWxKRGdZN3JpUUdaYVVOb2pNcGVaak0tOXBERXhieEgyRmZheTNyR2tfRjQ4cnJibmxFbVFsT1ZEeWFOUkZiVW5SMXdJZXVHc25ESnpTY0dNWmZhUGhvUERBZ1NnSU1FY1lESEJYckNsNzdLczJjck9wcE5fNmNhQTNmQ0RwMVlPUHR4M091Yno5ak53YUpPck11enJkUWhwU01yVzdaREdsV1k3eHU4ckktdW41LTU1N0NIMjZ4YkxpdWR0clpwTjdCZk5MRl9BUWNITHU5ei11WmFtcThTRFlNUURFM3hMYktReHU0REY1aWI4dzlvUGpQQ0FDcmZndkprRHJYTGJudzB2NzVYYlNqTlY0VklKWlpRWVBlTjVLOXdxMXdFRXZwdnpkcTdaZTZCcEVoMWZWbkV6eVh6eFFGOHZjeDI5czFacWw0RWFYckhRWWxmaHlHYVVNSFBiWTk4TGpSNXRFckpLcnplUVFuczJNQ1JJUUpOcVhucWpMclNvLUk1WUhWTGNGQlBjbnZsSjhtamdleUpSNzg5dTUxZkViMnlUQjJmbHpibTlvdUEzOFh1Z1hIWDFuWTJ3RVdTZV8zZmx2aGt5ajN6TkNBUzZGb0QwQzBOQWJEN2ZJWU9VanhnMkxoRDZUMTFsQ2dLTFFMSkNSQ1NPa3NRZVpWb2JxdTFUWkZjUjJHQ2RGRHh4TWlDUFloTEdaLVlVUU01RV9BRzVXTHMxOG1ubUtn?oc=5",
-          "date": "Sat, 26 Dec 2026 18:09:46 GMT"
-        },
-        {
-          "title": "مستشفيات جامعة المنوفية تقدم خدمات طبية لنحو 2.8 مليون مواطن خلال 2026",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yak9IRzBGSjlIVGUtZFJNeGlNWF9EejBodXg5Xy1hSlM4ZzR3ZVkzZjVHRF9ydEUwV1hCcjBJTldiYmtOa045Rk9nS0RiX0JYVHpEaFRPcEh6RXhpcmtN?oc=5",
-          "date": "Sat, 26 Dec 2026 18:03:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "9:00 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
