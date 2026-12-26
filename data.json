@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:05:55+02:00",
+  "generatedAt": "2026-12-26T14:40:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "14:06",
+      "updated": "14:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
+          "src": "Detafour",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
+          "date": "Sat, 26 Dec 2026 12:12:11 GMT"
+        },
         {
           "title": "منع “الديطاي” وغرامة 10 آلاف درهم.. “حماية المستهلكين” تنفي الإشاعة وتكشف شروط بيع المواد الغذائية بالتقسيط",
           "src": "العمق المغربي",
@@ -121,25 +127,37 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlnSAcMDQVVfeXFMTm1OSnlDeXNDSFVSV19xYW92a216MVFUZzZicXZQVkx1QmlkLVFQX2dDdGZ4UGRyTDZQdjFaSFNicXUwdTlhdWRSS0tRRGgyRHVkcFBMOEhxY05YcVpNR1pVSjYxeUQ2YVBvSnZYcVAzbmE3MkRXWXF4b0c1V0JpQTZud0JOMktsSTRmTGtxd2d5WWlBMEJCQjEycGVUa0p5c1lZUVdyTlpKT1lxUHI4a3M0ZDJyRUliQ2xrQ09DRTBiQTdwVHgzcEwycTE1Z0Y1clhiUTZRUmxrVGpMTThPQ28tbVVIaURvbUVLc1F0NUZSbWU4cGdDWUR1bmhfc0FuWF91LXJ3WWtsN1dlc2FmQ0tJS1REM0FDSFVVSnZtdHVoQjdIRlJoc3g2TkpkTnIweEs2dGNRYzFKdk45OFR6Q2tucjF2UHl5eFo5UlliQnlvekVZWk94RU1WYVRkM3ZEOXhFdFp5UnNrRW5MOWpRWk1rNXBmTE03RFdDYnJuSjhybGVUNFdfQWRBYnpWNVFHTkhvQmNUa2hxaGZVdXB3MF9MWGllQWRRb2ZvVnVPLU54R3ZFRTdGNDZvcmRGczltSEhVMA?oc=5",
           "date": "Thu, 24 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "خدمة جديدة.. حماية المستهلك تفعّل الهوية الرقمية عبر بوابة «حِمى» - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
-          "date": "Thu, 24 Dec 2026 22:32:14 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "14:06",
+      "updated": "14:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaTZldmo4Mi1hZW5tS3lWRUlmVWtfVlIxOVNHdHM1MVlBM3QxSFYxX25WbHlESUxpODkwd0dLNWF6TDFGZVQxbzltRjhiQnhZZlc3b3REQkZBNmd0Tk9ZTXRpeXFXaHBfejZDT25xNzN1dkQtTTgxZ1dyelhENE92N3FmVjZRVjgzeXpOc3o5Tmg1X0ZBSUliRVYxQlRPYzdfZU1FLUxUNzZBRU04NTZUdi1wWXdYUElBY2VWWnlCcjVsQ3FoSkY1aUFmaElneV9XcURBVmdUZlRJMW9Oc1NRM0p2aVF0ZkNMQW9Tc0JPVE5BbU1NZnNWb0ZvTjZCS3pnU2dpSWR4ZjcxWWU5aHFpMVlKalJHOE5KREU1cW81d01pVEF5cmNBQTZVcDlIMVFYeVREZy1QcVFXaEZrMUNrMmNvREJmY1F1dGs2MWV2TDhJVHNxWkEzSHRUMGpvdGFXc013QkdteUZRWWpsUzkyYVUwMG5QUmlNOGptTjZwQ2c1MEV5cFhfY1pIR0ZuS3NJNUFRYmx0ZHQwTWRPRTloQXE0MUlFUWJ1NU5MNGhkd2N6UFQtb09nSjBYSVMwbnluLU5jcjh6bFREVEpSNkRPVnRZc0xfYkdLZmhFbFpIMlh2akFzMmlhM0tzZy1ES093ZDZrRVBockY5WVBVai1rVTZwMy03bElDUktVdFZKQWw4aGotUlVfd0wzUEdjeWdWYmJDamxCZjlQY1NvcVRsV3NnTGdCS0UzNTNMRy0tUDNmUQ?oc=5",
+          "date": "Sat, 26 Dec 2026 12:27:00 GMT"
+        },
+        {
+          "title": "حصاد 2026.. جهود استقطاب الطلاب الوافدين وتطوير منصة «ادرس في مصر»",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPQ1g0Vy1NX0l2S3NFS0V1MW5jcWxPd3llby16bk1wR2p0Qk95MHZXTXJrMXJibFNadmFtSUtNZkNkSk82UWpiQ0tlbk1IM3lTemtwaGFDYjQ0b1BPSjMxQ1M2YXZXbWNwbDlkZ3duRVNSNkx3X19nM0cybzh4TE9kcm8tczBiRkR3V3d6ekh5Z1k2bnJGNGZibWV0ak1yZFA1YmM0Z0ZmSHFtSmNHdFNPVlY4OXFYdFQ5enlSdEFFU3hlSzBxa0dUZzFWaEdLNU9yWnplanBSSnJqemZvejlrcXNCZXNiSVc0QzRJOHIxTFIzbjNydkdyTldneUJ0eGdGVl9UU3pYVkpNZkZEMkdZa0dEQ1lyQzZhcDlrU096bmJrUEdlNzFNZFRLY0xJNmlBQkt4RmVJVXNIQjMwN19rRUxDQU1aNmhYWTdQZTEzSmtPRUVETXl5YWlva1FiU21UM3ZoS2dSU3YzM0xhcHZpQWZVMWlvNTRseDk1S0pUZVdkWWhjQUtRWlpzN19zUDA1RGpqTFRjQVpUZnJ6Q19CMEJIMDMtVXA1M0E4OHRvWDdsZ292S29TSUM4MHVMZkVTY0xkVkVfTk1TRE4tUURiOUJNWXdvaXZWTnRKWndRZUQ3WExBR3FWYnotMV9TZXpwWE9BNThRUjBvOVRhY3h2QkdGZlc3RHh5T1dHR1dsRjdacTNDNlJVX0lLQjgyOERoT1I00gGoBEFVX3lxTE5wcnRPMzRtYjlEYnQxbGhaYzBFbWp5SVlBSWlOdXJiSHVWOGk4SjhXNDBFNlVjOVhTZkNKQ1lCYUd0N2RVd2YzVG9mMzJqaFNHYWxDSUJXUlRlU3VNSlhhd29ZZlZQUXlSWUs1ckR0UkZqdWVSTTFoaG1DU0s3cDA1RHZxWUF6VTJUZmcyR2N0eHhJSjVQdFZsV19vWjJ4STVRZUZBS0tRam81Z0p2N3V2cjhFX1pmdTFvYTdCbm5zNjFFcGdyM2tUVkpiRTFfcFVwNnNMOW16djJBQmlucUhyZ2ZLcWdEVV9kbUhMMndFeFB3T01WUmhldE51MDAyOE1yLS1ob0pkMG82UkJiR28tSWJwRUZWZENFRndPQkxWMms4R1pnNXFESkZGSUJqb1VlYUt0b3BKTlp1SmxLVmRiczhrMjRRVUJUX09OQTdNbXdoeFJTZ2lJUG5SQ0M4RWliaEpVMlVveUxEc1JVWTY3ak9sMkpKVVdfUWRPNHo0NVBkcUNjQmpvaG1oY0NQamVMNnkyS3AtdGxYTzM5Y0YwaVpSTHl4R2xZeWVFVGQxWXJNQnNxNld6Ti1uU25XUThGMV91cGxZTzZFeFJvOEd0T0NqUzRES3dXSWtmNWNDaEJuT0NWMXdfNzJmYjViR1BVUHdiM3QyQ3JCVHlOUmFMNlR4R3VVR1BoNTUzOUNaWUJuZkVaU2Y3R1FxeWRwb0gwNTZXRF80OA?oc=5",
+          "date": "Sat, 26 Dec 2026 12:16:58 GMT"
+        },
         {
           "title": "التعليم العالي: تطوير منظومة «الوافدين» وتعزيز تنافسية الجامعات المصرية دوليًا خلال 2026",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUHJ0OWtNQW9ZUmh1Y3VhZzQwWFNkQ1lPUG5YYks4VEZCdDAwS2JWRFRzVXJXT0ZmRVVSdWVBMGlwcXg1SERBY09zWlkyWTlKM0t1a1ZYbENySnVEVXc0?oc=5",
           "date": "Sat, 26 Dec 2026 11:10:00 GMT"
+        },
+        {
+          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
+          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
         },
         {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
@@ -148,88 +166,70 @@
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
         },
         {
-          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
-          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
-        },
-        {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxNb0k0Z2FUQjlFTDlKT1kzMlItU2VtQTZxSTBkOXdnbUJHTzNfRGtrc3dUX0xCbnRCOE00dWNnVXNWUm5ETUUwempaTHJHUmE0S0d1T1hPX3hHS1NSTHFfMUhmNWlPdjM2MVRrY2lLTkZNOWR5QUttUGI3R0xRNmIwUDRPbVliUlRYcEVYZTVYUkIzbW5ib3ZvX0dXai1sV1M5dG9DV1Y2cmhFMk42NE1aMHpHRzVJZWNLckxtbzQ3NmpGdmNURzVHa1BDa0ZOdGYyYkktSE0wVHNnVnhWb1lrRUxZRk1sWWFMbWpISmE4dW9BTjUtMDBtTm1YQXBvcTVjak1RQ3k0RkdKbFNYTnVaLS1VWTJCVEd5Y0twVkNDRklwSlFxUGgwSi1mcFk4dGtOZ3dybnNDdzlDSGxKRlo2Z3g4VWlvM29uaWZoNVZ3eWJ5M0VsZUxpNHE0WlhkNjlXZVh3SU1DNHF1ejZHQXNhdFB2Tm11dXlsQWo4cGZfcFVQd09EZG1xNzV0dUlNLXg5dVpuTVRSUkJ2QWZDTUpJX2VUX0RweVlyWndRczNMWm43cUN2UDBxMDQ4MlhfRWUwQ3hpbkdCTHBOR1RscWpPdldiN0JmM2JFTXV0YmIxUmRDOEt4VHVvbzREcDhvX3BtdGMzN2t6WnNrZW1kV2xFTFJUVk5GeXVRektONFdCYURZeUFfOUxqb3ZOWXpIMnhYYmxkbnNtYnVGTTZCeU1HcFRVdlZLM0lFNmVZMzVacWREYjdYa2dSUWtrN181VkNTVkN1YmJXYmtyZmJVV1o3cVk4Q0hHV0XSAeIEQVVfeXFMUExiSEZZTDZCSGlsOXdEd3hXckNRQlE3V0psaGZfSEgwekxNeFV1OGw1TGU0MXkzTW92U0YxNF9ZMHVaYU5lcEdhZk1URTIwWVZveE5keDNCWTU1eFhST1QzbUVWYzV6NndfX21jNzY1eGZCZzY4ZWVJMnJ2eDNIS2xMOGZmVmFKam5fVV9pdkdFZEszVUV6OWY2T0VlLUVzVHpCMjV5WEZ6N1BOSE1ac0VCRllrYS1NX0FuREp1Z1ZhcjZkSXVjVmwweXhDcUlDQ3o0VU5zZU1USXlBbGN2NFJqUU83WjE0RVg5UHE5aXExVDRER3d3d1RaZk5IT195NDZ6dVVjVVRNZHl4MUVVQ29RdjFzaV8tQ0E4MkFJeFVYOUtiTkZoeFJIelBINVM1ODFIRGdOZk1VemJtOWhCTF9rRjZYS3FkcnhqX3BYT2l6dWhlUzJ2cjJCZ0p1QjUyQjRJZE9nZzZEZWxSYjBMMzF6VW1zTkR6TFBkc1dvblJTQzdvd3piVEhtZ1lUejdTWDFWLUloSW0yUTBCbTFXUnBsaC1zTVVoWE43cUduSDJuSTZqbzc4R0lSMi1WSmpXVjFUcmhhYWhOUUlrRHg4R0lCcnFFaXJqY0NxYVdRek51cEt6d0lUbC1tZk9FQnV1U3VLZExOakMxcTBYbWhsWjhRZl9WVHMwTlUwelZ0SUJpaDlSV2xIeE1wYlMxZV9od01EYlE5ZEMyV0g1WWdjRzFELUkwSVUyZmltYS1zRV9UUC12RnhwU1RBczdSaU5OdlgzQkUwSjZEUXJEWXlxLUVrQQ?oc=5",
           "date": "Sat, 26 Dec 2026 08:14:00 GMT"
-        },
-        {
-          "title": "42 ألفًا و350 جنيهًا مصروفات المدارس المصرية الألمانية.. التعليم تعلن تفاصيل نظام الدراسة واللغات وشهادة التخرج ومميز…",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZWpoUzhDN0pvcnBtcGt1b1FSX0tyS2U0ZENWMEZWN2VBSFR5R2Y1MnVOaFhBYWRoU0dyM2FYTTY4Tkx3WXc?oc=5",
-          "date": "Sat, 26 Dec 2026 06:52:45 GMT"
-        },
-        {
-          "title": "شادي زلطة: توجيهات رئاسية بالتوسع في مدارس \"STEM\" وإنهاء الفترات المسائية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxOLTFoOHo4ZFpHWnJuMDJLV1QzWEotaXl0UnB3eW91QlZyLXg4aUxSakNuLXFncFZia3RER1QtT3pkVVNZRXpPYW03bk9oSWV4NVJSUzFNU2J1NUt2YkZaNkhBYlpjQkdaOEliaC05eFNvZnlzRm1LU2RqVTZRblZXN3pJb0thaGI5aXNCdnhZWGZ6eUdMczBaNUlaVkEzOXU3ZkhLdC0xdW0xNk95dnA1Tnc3b3U3NEVZOTBwYjh0ZkxDQ0RXVnBwMVUydnl6RFNJRXRlUVh3TUFQNVMxRG11azVOMVk2Nk9ISmxCRExTSTF5WmhTc0NXbEpOS3h0Z0FTUEstdTZCUk9aVllFRWtuUzg1M1FyNXlhMWJfZkQxcEhBN1czU1pKb1BzWE5Eek1EUVJla1pTQ3RnNjBpdjliclpqa0dLWnBqblBWZDhvNExzUmFLZFVrb0ZBMHExbExEZVZ0X182bjZfc09WZTkxQkJBamdFY25UUTVnT0VBRlBEVnBZakZ6RUszTUZSV25mdHNSdXZMU2c4N1pCQzNNWUw0MDN1MXd4YUhMUjI0NUxpbkJkYzFoYkVsZ3hNRnZzcHBPc3AxNmI1bkx1NmY4UUlubnpOVTNxYXpZZDI1eTVFc0UtSWk1TnIzbW5OMmNCMEdrSTA5QXFINWFid1pzeW5sQXhMcjMxR1ZUMmV3SWRlLUxsZHJoN3M0aTJKU2dCaUo1QkZWRnNzakxfSm5VR21jNTlZandnWWUwa2tGbnZjS0c5ODFoSkpBOVRhaXplQk5GSGxYSnVITkdT0gHiBEFVX3lxTE91UnhaZ21Fc2xWOXloZVd6Z0dubGZhWFNZZ2xrYTNvcHFlQWdiSlEtQmNiTjVKWnJJMDJpZnd2MThETGh3ZjFxMzV2UUVDeGRzSmhyQ2VOLVBHcVNneWk4SlU1QUF3SmRUUHJsSmxFRzI0WnpWZDBuNDZHV1VYNy1pY0JDUXBaVmwtS0ZQUVQ3eXdhSVR0cDRpX1Y0SnlEdEZQT241QzhpN2x6ek16MHNqLXJUSWNGaFBQb0FrX2lCUDJncXlPQ1UzWnJIVmRmQVZqcEczTWo0cW4wclA0S1VJSHl6MVR0X1RCNWZkcGl3dERJV29yV2JKelhZbEZRVERsaHh3bjB5bTVPWlVlSElWOHdDRjlrWlhxXzVXWUxnV1hLS3JvcUgtS3FzTE1aV091b0V3b3hSaHlUTXd5dWZjSUdkNFVfTFdlMTI2dHN2RnBmMi00RUZWRnR3N2tHZDR2S2lEMUwzd3pZZmhsSGR1SFFLcENKN3RvN3hJQ25ER1JhbDg4alpHVlZIeWN3ODFoMGc3X2c5bmV2cDNrVThibjFnR0pUSFBWYmlrbEFZOWIya05mT3B5ODZDUEdsQ0xzeVFMbEFHV1hQb0VtTTNheTNsbXJiUktILUh4bEVMVkhtREd3cUpkNEFaR24yTzRyTDh5SjFWQW5fSVRUd1dVYThfc3VfX0NFSnlQdUQ1NTZPTmpTQWY2NFdfSjlBV0lSRjNtN25EYVJQZWVNdDVUcW14LXVFdVY1Z3Vla0IxNU10X3ozNE1lNWZMRkw2aDZJR2hRMDhYYXdmSld5SjJEVkE?oc=5",
-          "date": "Fri, 25 Dec 2026 17:11:22 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "14:06",
+      "updated": "14:40",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يفتح ملفات «بي العرب» و«سرس الليان» ويدفع بمدرسة الـ45 مليونًا",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLWFCQktmSmctOWtpS3MzRkF2dGtCQk0taHZtZ1docVNmVGxIOGVZbmNwM1hWMHZPa1VsNHZaOFRmU3NqOTdzeGtWY0hVQQ?oc=5",
-          "date": "Sat, 26 Dec 2026 11:51:32 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتابع الأعمال الإنشائية لمدرسة كمال الشاذلي بتكلفة 45 مليون جنيه",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oY25tenNGSnlpX1g3RlJuVkhQRlV0WVBHN2NDY2t4cllDQnIwR3VOZThmNUZYdlJtNFg1bENyaU5sb0JXM2l3UXJ2X3VVOUpYT3hJc3ZQSW1fVHBZ?oc=5",
-          "date": "Sat, 26 Dec 2026 11:37:10 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي باستثمارات 45 مليون جنيه",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQMTI4QTFtY0RTNFdHN24wLWgxRjM0VDljRC1YN3BjRGdVWnhUYlFTMGk2cmxrUUVVNkoxWExMamJnQ3Z1X3dWdXBoVGJDOE5tNTJyMkxCLVhvbFc3TW4wb2hrS0JnWmFJa2hDbEpJNjlibmV3VDYyMzVVMnJ4UkFSR2wxb0ZTM3Q5V25GQ0Z5TlhhZVdDWXZhbTJ3d1UyeUVfTEN1S2lhdHBtenF5Yk1TNmNKUTBudEUzc2d3bDRFTElsdGh1akFSQmE4Zjl4V3FqX0N1MGFETDVHWGs0SDd5LVhZZGdaNXRNX1V4Y3JmY041U1hjR01kTzR4dFFSX3VGWm50WElIYWxZenhWdnV0UGU3WW5RbXlYeUxUaURycFd1SVhYN3dGOWlYb2xEeklhMExRNnZVWnV0dTI4TGFzSDFHNTR3RzVqaHFlT0RWSERGdE5aaU9EYUpPMlBTRlZCaG1QRHdGSHl2ZF9kVWoydUtBd05CbzBVQ0pnOEpQMllKWGJKbmk4WDV3NjdSX1VQbzZZbnRFU1dCTWFfVWRYYlhFMmFyQTRwQ1dLVGQ3SEpodXg3STNXM3k2NzFfQU5Bd0JvSWZxWWxlRlVwMDRpS2NHaTBSR2JUbTJCam5QMzJ2U2VoRU5yR3hMc08tM0NYZk1DNnFfNFFoTC1admJtR1VYM004bjFVZkxpei15cDQzbkd6d0xfRWJn0gGUBEFVX3lxTE5JTXkxc2FVLWhqLUlzTjlyeHdTNDJkdEwwdkVCallrRXdZRG4zTlVsMlB1MDFnaGtYZml6R1FUMTExYnpQb2Q5dk9RdlFldVIyOVc3VGJyMXBQZE4taEJpN184bG9iR1Q2ZURkd2NMRjVneHVUTWpUUXN3dkIwQlRtR2ltazlhWHhhLUQ1bmozMTVQcDFQUng0a1hsalIyYWxqeGJnVE1ySmxGR1Rxanp6WTFMUHRPMjF6SllPa1pwZ05yemw2SnlOQmdNNFFKYk5FdkdCdDdBdE56VkZ3RlVHbzV5V0ZXX3hSbk9HMU05RzB2RWctcFNrRmRMcGJIZjlSZGJHdU95bVlRVkVBcTU1MFJMc0EzMG4zczI0LUtDRVA3cDVSaU5rS2lpUHJWVERVdmY0aWpUSzNEdlhiSy16U3QzNDE2QWVXamZNZ2g1cXBnTEN5Z21tUG1NUkpUWmRaUDU5N1NabXlBYjh2dUlKNHMyaEN1cU5aaDB1cjlRY2VDNHhONjNta09RcEhTbjFWMGROM1l3aXFSY3dqaXZqa0lLYkczYUFOdWRzZ3VRaG14MTBuQ08yVmdVWXFyS1lRNnVRSkhZWWxfWmpNZ2dSaFZLb0dDT3ljYk1nbnJkZGk2eWd4U2ZQQnZscTZuNkFLMUZVeWlTVnktX0thYWRWVVgyTGMzaXZkMDZzUHFiMXV1NFI?oc=5",
-          "date": "Sat, 26 Dec 2026 11:36:00 GMT"
-        },
-        {
-          "title": "باستثمارات 45 مليون جنيه.. محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية ويوجه بسرعة إنجازها",
+          "title": "باستثمارات 300 مليون جنيه.. محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور",
           "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BLWdrc2RmMXRYQTE5enM2b29YT1FlN3BlUHduanczbWJwWl8yLWZ2YzVCMGZka01VVjlxS2VyQnAzVDhzRXc?oc=5",
-          "date": "Sat, 26 Dec 2026 11:32:59 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4taWNjWGF2VkFDYlBfTzhPblc4UE8yR1dmS2NCcjNjSHZ2RDFvLUt0dy1lTjZrbE0zS0RNSmJTUGVXRTFlcUE?oc=5",
+          "date": "Sat, 26 Dec 2026 12:27:59 GMT"
         },
         {
-          "title": "محافظ المنوفية يحيل مدير بيطرية الباجور والعاملين بمجزر بي العرب للتحقيق | صور",
+          "title": "محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور بتكلفة 295 مليون جنيه",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxQYjhVbXBTSmRRZnZpNnNFYmtadjFQY2FuT3hQYWFGYWdXaEEyYTNJUmxLZUZYVGtuazhHb255UGtOR1dQVno4WXoxdDNKZkZaZDNjZUJtXzloNVAyMHlhM0NaTkM5aDFCZTlxUzdzbFZUMWxmY01HZnJWLWtjUDZKXzlNbXpTb3RrSEROeVlZOTJ0alNrT3pidTlycVVjOENTclFiMTBReTM2aHNhZmRuSWw2OF9NRDhNYTJXR1U3WU1vZVpRMi14dzVlLXJYUXcxeEQ1S2lWSmpVd2tvNFBrQkZYT3RjSXIxOElBY2xZanFBMGdKSklrU1NDeFh6Qi0yQXpURm9yS3BkYk5PUndRUGdrS2swNUhfeEFuSkVQMWFkcFdxcWg4RHlMTm5CcXlGR1lhR0IxVnF3dGN0UXAta2lUZG5sR0hVNW5IQnc4Y3lER3hJMHdMRzRzQTAwR2x4NlBfcnZZZkhkM0s1TVMzQ2hBNkpwZEdxVXMxSDlrOHhVU2x1dS1naFhTS0xSc09lcHNidTJKeEgtNTFNcm9sMllzNENvRGxqNFpIZlRZRVhFUUtQUkVIUi13LXIwWFkwS1Z5RW1ES1JJZnJGUkJadTV5ekRENFNYNlVKUUNUZWJSTHpwMWlmY182am1FemtOY1BOZGQ1RjB0ei1mcVRsYjdSS21IUFJHUDlYdGtnMmE5LXB1aUhMU2NYUHdab2JwT3UzTmdQWTZNQXoyMXk5Wg?oc=5",
+          "date": "Sat, 26 Dec 2026 12:20:29 GMT"
+        },
+        {
+          "title": "بتكلفة 295 مليون جنيه.. تنفيذ 87% من مشروع صرف صحي «بي العرب» ومحطة بهناي",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ub1NvTm55WndpYVROLVdxYjdQOUZzamotNGY3NWpXQ1RFWHVrTzZnSzliYWstTW9fb1ZLRVVDR0hTREZmTUh2N3dGNllEeVhGejIwZWZFZ1p3Z3Fz?oc=5",
+          "date": "Sat, 26 Dec 2026 12:14:39 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية | صور",
           "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wYWJ4VEpEVXdsbmthak9aZHE2WEpGeWVUcWhWUzl6Vjhua3JXTDM3R2xVbk9OMTg1aDQ1Ym9MNUhZYlJmNkFULUVKdklkQ25SV2puZ2lR?oc=5",
-          "date": "Sat, 26 Dec 2026 11:32:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xSXZ6dk1FcV9sUXp1OWFLenpMTnNWQnhiRkwtcGh0YVZPbU9MbExWQ2xoZEI1dWh3RGhYdElYU1pYSkROZnF0Y280YzFxOFZzMzByT0NR?oc=5",
+          "date": "Sat, 26 Dec 2026 12:10:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد الوحدة المحلية ووحدة صحة الأسرة ببي العرب",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOM3NGWHBqR3FVYzRfb25NSWVEUmxnNGl5bjRsTEFDT1hrc244SGw5c1JYcFBqVUZUWTRvWjBGeVY2Mko0YTZFXzdBaDZkZm91dXBzaDJKMjZ5aktBcklyRkI3dy1kV2dNaVZuRHRRRkJDUzZraWFQZDVja3Jta0R4RnFxclY3ZnRzcmhDVlNQS1BLQU9ZT0xhNC0wai0wQ1FhMHBXVkxabU5XTEl2ZjNyMERwekoyejA0cXpRVVBZNS02RldTenpPMGUyWFFBSnZSYkdvUFFoU2ZZTFhrUGRHdHpmcVpmTmRqb1M1VEY5ZjVNaE9QeExrUDFXdUNkS2JDQVhDNUZ1dEc4QmVsVk1GYTZnakN6S3dCOXg5ZG5zMU5BZXJiNS1iaVJ1dlh4VHpCZ1dLWlQ1MWRqZGdFTkhBWm1SUG9BYzNzUWF6Q2drX3JVTG1mcUw1THVUczdEaklYUk9oMmV1c2plVHYzY2g4aDlmdklLV05QUU41SU93?oc=5",
-          "date": "Sat, 26 Dec 2026 11:17:44 GMT"
+          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي «بي العرب»",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CdkxYZ1FxbzRzZ3BwUUFyOXpia25Ndlg5WXdwbzl0UlpEVm94YzNrSUZ5X20xTW1NaU1idFBSTUNPSEJyMUVLaktKMzM?oc=5",
+          "date": "Sat, 26 Dec 2026 12:10:00 GMT"
+        },
+        {
+          "title": "قرارات عاجلة لمحافظ المنوفية خلال جولة مفاجئة بالباجور | مصراوي",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxOcnU4Z3BFemxNQmgwdHlSRmlnclB0OUd3SnB0NnR4LVdHRW9KWHI1WDF2aVNYZWpYTU5NMmFMV0s2cEFEUVJDanZhUExScV8yQUFvQTBPM1Z5NGE0d004UkVVMkp2ZDNmSXFxMGJSMDdNNHBQWUVZczNEUDhlVS12aEJqTGNIYzUyRldmenh3M2xHbVF5akI4MUJWRVZoZ1FrN3hyNld6aHUzSmlaTEhpdnRkOGZqcUZuMkZHOExEd2trTlFrQ0RyUFkzUVh2MXI1SnRadVA0R01OdVVDQjIwelFxODBoZy1BRG9HT0lTVmVRRmZXLWN5WDFIZTlWNmlLa0N5bEtkWDBJMVVVN3ZoZ25IZ3pBU1ZxZVRBTHhnemt4OTc3YnFYeWxYWmxtR3dTQ1dObWpicFFfRDljVU12WS0tWWxvSS00d2JnRE1QTEh3aDlDbHIwSjY0V3ZUYmt2S0NLWGw0YVlScVJnY3dUSkkzaVAzcjRxX0VUdWxlSU9rSUpDSWZpN3VIQXRqa1MxeUYtdlJXMnpaOGw3UUx6NVg2cHF3R0RMT0Z3LUZsMXpfemVtYTJIdVlseEI3bDhVblhhRGtEd0FYU2lqb05mdTRxZjdhM0wyZy1OVEQyc0NmcEo3SDdHWHBrdnhZeV84Wk1IMW1RRUtDNC1qWUN4SGtNWmU4VlFkeHI5aGhIeldZWkZQdEVyRi1GcFYyOU5haGQyQXNPQlRMUkhiWDdwaTlCMGp5OHQzNnpGb3pnZ0NuTml2dmpxSGJmaEV4NWw3QVZ4YUFqSGM2NUx1UDh6eVMwVkRGUnprNVVvdElnV0xxdWhyc1BrWlhJOFliWnJYMVNYWXlndU5UWFZmZFZ0eGJGZ3pZVGNodlhXVzNQYzc1eFVZU2tldVZGbHA0cFMzck5HVVV2NGY?oc=5",
+          "date": "Sat, 26 Dec 2026 12:08:39 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "1:30 م",
+      "updated": "2:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6429.0,
-          "bid": 6406.0
+          "ask": 6440.0,
+          "bid": 6417.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5625.0,
-          "bid": 5605.0
+          "ask": 5635.0,
+          "bid": 5615.0
         },
         {
           "k": "عيار ١٨",
