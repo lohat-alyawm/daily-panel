@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:29:01+02:00",
+  "generatedAt": "2026-12-27T01:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "00:15",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي"
+          "value": "9° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "00:29",
+      "updated": "01:05",
       "source": "Google News",
       "items": [
         {
@@ -81,6 +81,12 @@
           "date": "Sat, 26 Dec 2026 18:03:26 GMT"
         },
         {
+          "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
+          "src": "Detafour",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
+          "date": "Sat, 26 Dec 2026 12:12:11 GMT"
+        },
+        {
           "title": "منع “الديطاي” وغرامة 10 آلاف درهم.. “حماية المستهلكين” تنفي الإشاعة وتكشف شروط بيع المواد الغذائية بالتقسيط",
           "src": "العمق المغربي",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FbUEwbkV6aWU3QW8tWEJEWDNPenpZZ3R1R3V0YlB2RG1CTjE3ejM5dzZTMG04VTlfUVY1emdZbGFaTXhaaHfSAUtBVV95cUxOMnU4UGVaSTNIVl9DWllxN2ZXMmgzN19sMFVGMXNINVdQSmRTX3dwb29xRHl6c2tsZVVvWktwbTl4NkVpSUxqTXdXTHc?oc=5",
@@ -93,22 +99,16 @@
           "date": "Sat, 26 Dec 2026 09:18:35 GMT"
         },
         {
-          "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
-          "date": "Fri, 25 Dec 2026 11:18:36 GMT"
-        },
-        {
-          "title": "غرامة تصل مليونى جنيه.. عقوبة مخالفة 6 مواد بقانون حماية المستهلك",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNRW9RX19HZXoybzRkOGNMU0FzZzNESHI0ZkVkRnFhb1hQbDMza1JrU1JmOU10c1NwSTZfaTIzWlRESkNCOUFJbnlaZkxVR1pYdzFZNFBhT1VROTZYakNxc0x3NnRWbVc4TFFpaWhWaXAxSTdiTm5maEdLWmM2Ul84Tk9pOC1WMXhZVGxLM1RtbDdSaktOVTFyNGtmRnhKa0h1NGU2anZCQ1lxbzZBY0h6M1c4S3hsNThBUG5hVWt0d28wLXNNYXpmRFpMNkhTN0E3QlZYRV9iR0p0blYwWVh6Nl9lNXVtNV8tZHhfcmxaRUVZZkVTcXhWdDNDSEoyUTJ4WW55RUY1YTJiOTV2MkhrSnVpVWVWOWlRc0pjY2tTSjdpbzRzcDJXbzZGdGVLRktaUkQwZE9GamhVYlJiWFNoSU9NUTlJYzQ1S3lKcTNrUG9XSlNhMHpNczg2RXNBR0ZGV2VzaTJScWxvV0JFaWI4SWhFc1JvaUw1X3lKNEFhSV9sai1ZMFRjUDFWem0xUGI2cUJodHdqNkl0MUpDRkU5T3hIREFZdVBYcVJCV2Q2aDh1NXJOUEVJeGRSSFZxZk9rZGJBMFhXYlnSAcMDQVVfeXFMTm1OSnlDeXNDSFVSV19xYW92a216MVFUZzZicXZQVkx1QmlkLVFQX2dDdGZ4UGRyTDZQdjFaSFNicXUwdTlhdWRSS0tRRGgyRHVkcFBMOEhxY05YcVpNR1pVSjYxeUQ2YVBvSnZYcVAzbmE3MkRXWXF4b0c1V0JpQTZud0JOMktsSTRmTGtxd2d5WWlBMEJCQjEycGVUa0p5c1lZUVdyTlpKT1lxUHI4a3M0ZDJyRUliQ2xrQ09DRTBiQTdwVHgzcEwycTE1Z0Y1clhiUTZRUmxrVGpMTThPQ28tbVVIaURvbUVLc1F0NUZSbWU4cGdDWUR1bmhfc0FuWF91LXJ3WWtsN1dlc2FmQ0tJS1REM0FDSFVVSnZtdHVoQjdIRlJoc3g2TkpkTnIweEs2dGNRYzFKdk45OFR6Q2tucjF2UHl5eFo5UlliQnlvekVZWk94RU1WYVRkM3ZEOXhFdFp5UnNrRW5MOWpRWk1rNXBmTE03RFdDYnJuSjhybGVUNFdfQWRBYnpWNVFHTkhvQmNUa2hxaGZVdXB3MF9MWGllQWRRb2ZvVnVPLU54R3ZFRTdGNDZvcmRGczltSEhVMA?oc=5",
-          "date": "Thu, 24 Dec 2026 23:00:00 GMT"
+          "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5URUlVZFpHUmJLMGVnNm42VFJldk53M2RRYlBnS3ZrbEZLWjh5Y0hwQTlJMnBVQU9tc0lr?oc=5",
+          "date": "Sat, 26 Dec 2026 08:35:15 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "00:29",
+      "updated": "01:05",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "00:29",
+      "updated": "01:06",
       "source": "Google News",
       "items": [
         {
@@ -193,8 +193,8 @@
       ]
     },
     "gold": {
-      "asOf": "2026-12-26",
-      "updated": "12:15 ص",
+      "asOf": "2026-12-27",
+      "updated": "1:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
