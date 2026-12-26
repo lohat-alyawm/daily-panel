@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:27:53+02:00",
+  "generatedAt": "2026-12-26T14:05:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "13:15",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "13:27",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "13:27",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -175,50 +175,50 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "13:28",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يفتح ملفات «بي العرب» و«سرس الليان» ويدفع بمدرسة الـ45 مليونًا",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLWFCQktmSmctOWtpS3MzRkF2dGtCQk0taHZtZ1docVNmVGxIOGVZbmNwM1hWMHZPa1VsNHZaOFRmU3NqOTdzeGtWY0hVQQ?oc=5",
+          "date": "Sat, 26 Dec 2026 11:51:32 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتابع الأعمال الإنشائية لمدرسة كمال الشاذلي بتكلفة 45 مليون جنيه",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oY25tenNGSnlpX1g3RlJuVkhQRlV0WVBHN2NDY2t4cllDQnIwR3VOZThmNUZYdlJtNFg1bENyaU5sb0JXM2l3UXJ2X3VVOUpYT3hJc3ZQSW1fVHBZ?oc=5",
+          "date": "Sat, 26 Dec 2026 11:37:10 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي باستثمارات 45 مليون جنيه",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQMTI4QTFtY0RTNFdHN24wLWgxRjM0VDljRC1YN3BjRGdVWnhUYlFTMGk2cmxrUUVVNkoxWExMamJnQ3Z1X3dWdXBoVGJDOE5tNTJyMkxCLVhvbFc3TW4wb2hrS0JnWmFJa2hDbEpJNjlibmV3VDYyMzVVMnJ4UkFSR2wxb0ZTM3Q5V25GQ0Z5TlhhZVdDWXZhbTJ3d1UyeUVfTEN1S2lhdHBtenF5Yk1TNmNKUTBudEUzc2d3bDRFTElsdGh1akFSQmE4Zjl4V3FqX0N1MGFETDVHWGs0SDd5LVhZZGdaNXRNX1V4Y3JmY041U1hjR01kTzR4dFFSX3VGWm50WElIYWxZenhWdnV0UGU3WW5RbXlYeUxUaURycFd1SVhYN3dGOWlYb2xEeklhMExRNnZVWnV0dTI4TGFzSDFHNTR3RzVqaHFlT0RWSERGdE5aaU9EYUpPMlBTRlZCaG1QRHdGSHl2ZF9kVWoydUtBd05CbzBVQ0pnOEpQMllKWGJKbmk4WDV3NjdSX1VQbzZZbnRFU1dCTWFfVWRYYlhFMmFyQTRwQ1dLVGQ3SEpodXg3STNXM3k2NzFfQU5Bd0JvSWZxWWxlRlVwMDRpS2NHaTBSR2JUbTJCam5QMzJ2U2VoRU5yR3hMc08tM0NYZk1DNnFfNFFoTC1admJtR1VYM004bjFVZkxpei15cDQzbkd6d0xfRWJn0gGUBEFVX3lxTE5JTXkxc2FVLWhqLUlzTjlyeHdTNDJkdEwwdkVCallrRXdZRG4zTlVsMlB1MDFnaGtYZml6R1FUMTExYnpQb2Q5dk9RdlFldVIyOVc3VGJyMXBQZE4taEJpN184bG9iR1Q2ZURkd2NMRjVneHVUTWpUUXN3dkIwQlRtR2ltazlhWHhhLUQ1bmozMTVQcDFQUng0a1hsalIyYWxqeGJnVE1ySmxGR1Rxanp6WTFMUHRPMjF6SllPa1pwZ05yemw2SnlOQmdNNFFKYk5FdkdCdDdBdE56VkZ3RlVHbzV5V0ZXX3hSbk9HMU05RzB2RWctcFNrRmRMcGJIZjlSZGJHdU95bVlRVkVBcTU1MFJMc0EzMG4zczI0LUtDRVA3cDVSaU5rS2lpUHJWVERVdmY0aWpUSzNEdlhiSy16U3QzNDE2QWVXamZNZ2g1cXBnTEN5Z21tUG1NUkpUWmRaUDU5N1NabXlBYjh2dUlKNHMyaEN1cU5aaDB1cjlRY2VDNHhONjNta09RcEhTbjFWMGROM1l3aXFSY3dqaXZqa0lLYkczYUFOdWRzZ3VRaG14MTBuQ08yVmdVWXFyS1lRNnVRSkhZWWxfWmpNZ2dSaFZLb0dDT3ljYk1nbnJkZGk2eWd4U2ZQQnZscTZuNkFLMUZVeWlTVnktX0thYWRWVVgyTGMzaXZkMDZzUHFiMXV1NFI?oc=5",
+          "date": "Sat, 26 Dec 2026 11:36:00 GMT"
+        },
+        {
+          "title": "باستثمارات 45 مليون جنيه.. محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية ويوجه بسرعة إنجازها",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BLWdrc2RmMXRYQTE5enM2b29YT1FlN3BlUHduanczbWJwWl8yLWZ2YzVCMGZka01VVjlxS2VyQnAzVDhzRXc?oc=5",
+          "date": "Sat, 26 Dec 2026 11:32:59 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يحيل مدير بيطرية الباجور والعاملين بمجزر بي العرب للتحقيق | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wYWJ4VEpEVXdsbmthak9aZHE2WEpGeWVUcWhWUzl6Vjhua3JXTDM3R2xVbk9OMTg1aDQ1Ym9MNUhZYlJmNkFULUVKdklkQ25SV2puZ2lR?oc=5",
+          "date": "Sat, 26 Dec 2026 11:32:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد الوحدة المحلية ووحدة صحة الأسرة ببي العرب",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOM3NGWHBqR3FVYzRfb25NSWVEUmxnNGl5bjRsTEFDT1hrc244SGw5c1JYcFBqVUZUWTRvWjBGeVY2Mko0YTZFXzdBaDZkZm91dXBzaDJKMjZ5aktBcklyRkI3dy1kV2dNaVZuRHRRRkJDUzZraWFQZDVja3Jta0R4RnFxclY3ZnRzcmhDVlNQS1BLQU9ZT0xhNC0wai0wQ1FhMHBXVkxabU5XTEl2ZjNyMERwekoyejA0cXpRVVBZNS02RldTenpPMGUyWFFBSnZSYkdvUFFoU2ZZTFhrUGRHdHpmcVpmTmRqb1M1VEY5ZjVNaE9QeExrUDFXdUNkS2JDQVhDNUZ1dEc4QmVsVk1GYTZnakN6S3dCOXg5ZG5zMU5BZXJiNS1iaVJ1dlh4VHpCZ1dLWlQ1MWRqZGdFTkhBWm1SUG9BYzNzUWF6Q2drX3JVTG1mcUw1THVUczdEaklYUk9oMmV1c2plVHYzY2g4aDlmdklLV05QUU41SU93?oc=5",
           "date": "Sat, 26 Dec 2026 11:17:44 GMT"
-        },
-        {
-          "title": "محافظ المنوفية للمسؤولين خلال جولات مفاجئة بالباجور: خدمة المواطن أولوية وتلبية احتياجاته المعيار الوحيد للتقييم (صور)",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOWhUUjVESnlXZVd1dWk2OHVCUko3dVZtWGMzRXhhTHhuazdIUE5XRVRDdFpkZGszbk5hR3BORnBWR1lUSm14T2xWeWZmUl9wOUx1S2VzdDZRc3N6anNnbnBYdGQ2MWk2WEU4YzlOWG1DY1pCMnNydlVsa21ySEt1OEVMYVFXRV9IRmVUeXdWV1JLcXVZOFZ6azNpTjRjeDdwR0MwVmtlSDdtM2dJQzhaMG9MZlZVTU1haWRWQlRxOGR5OXlpRklzRjM0SkNSRXpIUERueFYxcHNJZG01ay1DQVlsV0RVX1NrRldBVGF6UWdXOUtab0RqMWczSVJJUTZFTmRyR3BaR3JPb1hkWnduM1lKbi1TNzhFY1BuYXhQd0ExSEo1YmZvS2xB?oc=5",
-          "date": "Sat, 26 Dec 2026 11:06:13 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يفاجئ الوحدة المحلية ووحدة صحة الأسرة ببي العرب في جولة بالباجور",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOdmFrX2FpYnl3MXhSSUgwQkd4VXhXdXV2WWlMeml0clVXMlcxM05ZaWhpanBDNWh6UG4wLV9xVFhaWkgyeGo5VmRpWGlMWHR6cWNSOWx6TW1TVVhfS216dWtyeURCM3c0a2NZbllZd3RmQ3UtNXdJVlhnanJwcU04elVyZURtVlN5Nm85MHNNZFZUeExuZWF1U1BueER1RkxxOHZrc0NCTW1TSk9XTnRDbXAzeVk4MENSbFNCRFZtbHE3YjlVb1VQYTlBQ0k4LVZKM3pjSkZCWUVxWktqQ3VLLUJKOWNJVDZPV0t3c2VBa2NTLVFDVHYzeGtEcVB0eG05SHViRVNKNFp3ZlRrSHU5SEZ1amdUUmR3ZWIzdk1UaXJtNFJkTGJUeFNZTGk0QTFqbDFsQ0lyTFJMbFpPUVJFZ0Y1cm9TWklnakpFV2d5XzNRSDZHRkxIMmhhSThQQkp4di1RY1lqZ1RNRFZYVGxQY1VnV3dGemdNWm01aGkwMXlUeFBzS0NwMG5BbnI0LTB5eFFBYzR0MXFncVVvajFBRlliSEpXcjgzcTdWcWZ0OWQ1aDZZb0N2UE9uQnBETy01UFJsR2tGWXZpX0JIZld5Ql94bG9nT3ktNUVxTlBxSlhUMXpBdThFTGw1a0lnZzFPYzFPT1FlMG1Rbzc5RFp5TGcxTUh4RFJ6WTVrd2IxMNIBigRBVV95cUxON093dllXZkxIMGtZbE9KWGx6S1kweUNLY1N5Qk1FaXdsNHk4U0plSUc4dzZpLUJ3OUpERURLeXBjZHNPMm8tbE9xaXpITEozOXZCeGg1TGFuZm1hM3IzQ2t5V2ZXZjBScFRISWYyU1ByNlg1b1ptM2Q4RTQtMnE0M3Z3bnNyMFRQaWlkcTJhbWlfaEVDY01obFdfTTV4RThuaVMwbjdySlhCcXZCTlh5LWhjMGdsOEhPNE1rM3FQbUFJbnNnQjJVV1VKSWdzTjhhVHgwUkI3UHM2dWFja011bEJnUmNaa3FpbWVmb1FHY2l4MjgyM2dVeHh2d1hnYWJrWmthalprWUNTVERRQUhOU1UxVlZYR3F3WnB5d3lZVURsNVh1TUluQVJWOFZqNVF1TTd5U0c3RFozZXJpYkxFVTJlQ1M5V1FISDZFc2RIbWhnNkMydWI5R2dpQkZjYmtTVE9ITDgtY01jaDVYVzJjaFNaLWNwck1OU2FvbkNKY2lkdEoyTl9GSXJCLVEwaVFWUkdkeVZFSVVER1ZBdlFucm1CTE5nem0tZVRGai1GWTZCSXRwWEJmekJLZDFGZ2lSUkNFRXpYV0VreVRHcVZJMlJwSVRpOXBmNUJtSF9nYlNIcUYzbnBIbFl2YUxzQWdKSjBndlhNaHRrMlRONDZseWtMS25fbXpkdkE?oc=5",
-          "date": "Sat, 26 Dec 2026 10:52:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مديري بيطري الباجور والعاملين بمجزر بي العرب للتحقيق (صور)",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxcXl1S2Q5S3RVeDQ1aG94blh0SWRvNnUtTHlqOVVySjdLX2RQeFR3SDNHdVV0bzR6TDBqXy11cHgydmZEUGNj?oc=5",
-          "date": "Sat, 26 Dec 2026 10:45:00 GMT"
-        },
-        {
-          "title": "مياه المنوفية: اليوم ضعف المياه بمدينة تلا وقراها 9 ساعات ولمدة أسبوع",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Mm1IWktER3JVOHYydGUtM3RMcjZXVXkycmxYNTAtN3dLSHNydThxMDlxTHFhUEQ5cFVYbTR6MmxTTGk5Y0dv?oc=5",
-          "date": "Sat, 26 Dec 2026 10:36:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مدير الإدارة البيطرية وجميع العاملين بمجزر بي العرب للتحقيق بسبب الإهمال",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zNUVLc2NmaDFvdDZXNUM1dGh6blEyeUNJXzlyQkV1TjU4Q2kwcEpjdU5EeHVDUlo1V2lsSVNhZHExYmQ4anRz?oc=5",
-          "date": "Sat, 26 Dec 2026 10:29:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "1:00 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
