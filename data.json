@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:05:57+02:00",
+  "generatedAt": "2026-12-26T19:28:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "19:00",
+      "updated": "19:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "19:06",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "19:06",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
         {
@@ -175,14 +175,20 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "19:06",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "الداخلية تكشف تفاصيل \"خناقة بالسلاح\" في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQTGI3cXI5S2R0LWVPUnlsLXphR0Z1NExrOWVodVQzOEZBajdodXB4NFhQWHhoY0NFLXhGZXFYNWh6UDZ2MWExMEV4WTU3dC1YRGNWY0hUeDBLUWotVmpWaS15TXl2empEeVNBMFptc2xZMFRDMnlza0Q3cmNPQUowcE9JcTdNekRVSzZBZmxBNWtSUUNIQ2F2a0RxZDhpd2tnc0hSNVktSHNvWUpjWkZ4SW1IZnZuR1hBM2ZITzRLT0tCWDg0V2lYdXE3dHc5ZUlxY3FKUmt1SHNId3ZybUIzRzQ5bEtyblg3S1FuQjhzYW9aUExkYURBajF3N2ZUYXRpelREUEtROFlDOUQxVi1mTG9hS2djVWdwcVZTY2ZxNG1meXkxQXU2UFNpYkxCOWhhbEpBSlhrMWV6dGg2NlMtbTQwRzdvZ0lqdDJ6VDFCM3JBOGhlM2xDeUpqX19hek93NHJaQTFDS0xJUmc0Nk5KWG96TlM0QTl4cldRQjVPbjdDQkVfVUNlVUJINEFhQmFwQzlhc0xuQ1ZjbFkxN1Z1SGFNYmVDUE1HYTBMMV9CM3gzeUFhR1l2U1pRT2JKNWfSAcQDQVVfeXFMTlJ3am9vWnFZc3N4Unp1ajU0ZklURy1zQUFjMWdHbE8xcEhwNEQzNi1SZ3JUb1pfUXl5U0xaXzFVNjVCLTBCUHlQYjRlVjNQZGljNUZoYnhVZDQ2RHI1dkYyZ1J2aDR1WFdlSW9aaHRTMzExV2pkaHQtOHhUU0NvSnp1cG94TmNubEtya3JiT1YwbXpJUUdIb0MxVDE4U01fd2dPamp4amh6X0x2cnBtTkhkQVNSTkFiUDVzSUdYQzlNM2c0OEtrUGJrc0xxSENkTUdEUGlzek5WQnNlMFZKU2xDOWVhTTR4T2x2ZkRjY0xfYzE1YW1Db2ZIZ1cwUWVHMTNUcmtwVUx0UTZibEVCelN2NlhILWhjVmJfN2pUb3dyeGxlbjVhRDVlbldKOGlGM3hienRfWjhVRkE1X00wS3hBVXR2VXJQWVIyb2hoR1g3RVU1QnhQckZLUFpYRnlRV0pra0RYdGZaellkYXVZMXpBbktxQUVLZ09GWVNvYi04OFNkU25xeHJsN1dILUt6cHU2QXFweDVoYUJOaWlISGk0bVJ0RVZaTHFzZkloOGsxTC04VTJWWVd2LXhLZElibEJ5aDI?oc=5",
+          "date": "Sat, 26 Dec 2026 17:04:57 GMT"
+        },
         {
           "title": "فيديو السلاح الأبيض في المنوفية.. ضبط 6 أشخاص وكشف تفاصيل المشاجرة",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVdllRWkNFYm9tUmMtdmpqTG5yU0V1YkNZd05OV09id01tT1YzRTJGWlJzNmN1bHEwb3Q3VklPUTJ2bXpEa3ZVNHJaX3VMM2dwbWc?oc=5",
-          "date": "Sat, 26 Dec 2026 16:50:51 GMT"
+          "date": "Sat, 26 Dec 2026 16:50:53 GMT"
         },
         {
           "title": "\"التعليم العالي\": 2.7 مليون مستفيد من خدمات مستشفيات جامعة المنوفية في 2026",
@@ -207,18 +213,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPem95V0F5aF9RZndiM1dqeWlrMTNieVp1UVpmUVlVd09FMnBkOWRQMEpEWVlYdWNnT1ZhQjh6MVZydkhTTkdpN1VVUnE0aDhJZXFNS0NLMWhYQklialhNenFnZUcwTGRUYTl2RnFfS0Y2bnlza1VvaEZ6SHhSNEdDZjJJeGw4V2hBUVZraTBoRGxkZ2lXMzFoNG41eWJidk11amthSUEtVkpRbHVQWVJjX0tnclNVZG15Rnh0SnFFRGJvX2xkckthLTVJLWtPTGFOcDc1SmU1Y0stRHFQcGdzT3c4ZW4yZlJkQjl1N3NSdGdiOUI4SEdadUlreDlmWEVZUGw1NHhYZDJTZ21uVTVkX2QxcVFuNWhZVWZxbGZkZkZGSnlJa0x5eFZRMUhyRU41Q2VyUVlLVnN0Q1pBckJaVVY3eDZWYXN4T3NyUExiZ2Z3QzMxd0pocTN2bUlFY2NRVHZWSWxIV0FvNDY2SnZjSHdfSWVtdw?oc=5",
           "date": "Sat, 26 Dec 2026 16:00:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقى رئيس الإدارة المركزية لمنطقة المنوفية الأزهرية لتهنئته بمنصبه الجديد",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96Z2VYeExyemp5aThtem1QZkJmRElpY0JfaHZRN2FXZXpSWWRPMjhManU2dnpLSmdHV25lVEpkaWMycTdfWW13?oc=5",
-          "date": "Sat, 26 Dec 2026 15:53:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "6:30 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
