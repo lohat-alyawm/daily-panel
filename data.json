@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:05:54+02:00",
+  "generatedAt": "2026-12-26T06:42:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "06:00",
+      "updated": "06:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 6° · غيوم متفرقة"
+          "value": "19° / 7° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "06:05",
+      "updated": "06:42",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
-          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
-          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
-        },
-        {
           "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
           "date": "Thu, 24 Dec 2026 11:59:17 GMT"
+        },
+        {
+          "title": "«صديق المستهلك».. مبادرة لتكريم الشركات والتجار الملتزمين بحقوق المواطنين بالشرقية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WUXg1V2pQTlNKb0ZvTGdBYUItcXhpMmtJUUZaNjY2T3JNaXFkbXZWOWJfbHI1RHc5a2lDY3VsNk1EYUdQMWRMV1NVenRwdlZtU3libVY3Tjk2V2lxdUln?oc=5",
+          "date": "Thu, 24 Dec 2026 11:26:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "06:06",
+      "updated": "06:42",
       "source": "Google News",
       "items": [
         {
@@ -146,6 +146,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Fri, 25 Dec 2026 17:07:23 GMT"
+        },
+        {
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Fri, 25 Dec 2026 15:53:12 GMT"
         },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
@@ -164,18 +170,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxOaFhvSjViUWo0dmFfN081TmpXYUVIb09IdWk0S3RCYkUxbFpCSUg4WFhFVUZzUXhYdGZyQjY3Tzl2OEc1aTZrc3BYalpmZGtLYUtxOVRaSGRpanRxM2o0LXpKSDFUSlZvQzlWOFhqdWw5anNxenZwa0JhYlEzOVEwLW9LbWRxcnlWYjhHaDdDYkx4Tjc4MVBXUDFEbm5jNFhBTUtHNW1JY1VqeDdyd3FHNWMxVGx6eFhzc1BYX3JNS1M3QjVQQldILUFENndDcTBrdGFoQjd6SFprU0RwaXRmbC1IOVJqQWwwdk9zTTl0Y2RKcHlyU1Y5ZnNha2JuMVZtZWFtcXJfZ2NPNklMa0JINHVlem56VkJaSG9kclVfR3doNjBCSzhBVEhXSkFGZDcwQklkeTBnVDhSakRkWHNJLV9uTDRubUZLQjZ0MjJxNmdyWWlMdmZqY240N3hJTE5tSkNvVjAxRzVMMi01UjEyVVdEdUxvaXgxNGYzbEtFTGN6TEJTbEw4c2lIS2pZSjBUNDBNVUx1eUtBOUt2Z2FTRGowUjZLSGkxaDlOYnpVN1BiRjZoOUU2b1dMYkRxZTFNeE9aQW5PMEhGNGc1LThRSnlVY1lCaDVremRXQVllU29wZ1NEek1RMk1fMzZYU0xrTTk5b3l4R0NEWlVoWkQwNmhMRGk3aU5lX0xic3Ixdlk2S0Y5cXZWZDd6QmN2SUk3T1ljdjlBQ1dPQWc1LW9IVWFBVW9UZWZSTnkzUmNIRGdhdF9qcmwwYUZ4akFJSnVIQ3BXaURhT3Y2QXcwWjVZOWZtNHQ4ZkpxNE1OcE1TM0g2bjBKSEJpcDkzTTctMmxCLXliZkZSbDctcDhmTkNMb3owLTk2VUFNWHdnRktRTDdWV2p5a3FRTWJLMl90T1nSAbQFQVVfeXFMUDZDUTBBVmppUkswZThrd1pUNlZaLUpKU0NIdUVrU1pkbkxtZGZWc3BZZ09FX2tUU2UyUVhCNXpjUlU5OWVoYjBfbnduamdWRV9pSVk3eWRLOFM3RGhOdE1kYUlPTnFVVDg1ZlZTM0x4NFh5SnQzS2RtWHdFZVkzeFNNX3c5YWVDX0FQSkZKcXdLQUNRLTZJc3lheWpsaUo0aUJPZjlEanZIMlZjTktYQVBTM09ROGp5VFpsUHBYcGpoYU1zLVYyd1l3UXV1eFZQc1dRazQtdWYxcjVhaXdybktjQTRQYU5sa3JKUHdEZlB2UGUtYzdfZmhEZWxLamdjQWJNbWJoeG45bW9lQU50WG5yQmJ3SFdNcjNCSFFJRXloWmY2c1A1X3dham9wZDVLUG85OTRPQWt6bHpxbzFtM21MeElDMHVfTEd1TE5OVlk3V3JEN05SR0thSVdfamsxMjd3RFo4S2NJS0Z3LVk1RXl5ckxNYUJJbWRaazNheXdWczc3SWstejR5dnJGRElRQU9JWmloZUZyUGxDRFJJbWJzVC1uaTE0NjZhMVRXMmRvQVpCZVRPczhQTF82WHZ2ZUtSbC1mV1EyTWVsNExvWVBQejNyWG5kMXNHOFJldUJZT2hxV0cyc2RNelczUGo4OTlTNmJXSVhnS25DTThBU1dIUzRiNWRIX2gzZjZKa24wbm9xZWo4ZDFucFFIXzY0SUNnX29IRE5GZGEtX280eVZ0YU9RWFNKMV9nWF94RUNSX3ZUNmd6cVprOVEtc0pkUGJJbzhCcnotZ0NPaFYxTkFERzFXaDFNWjNwdk81WF9aMVhhdzdiWkxVbG1heS0yYldSRENqS3NoN1FpMlpPd0dhai1wUm9jcE5IUF82ZG1zVFZvWmlSZDBBYTFONVhfY1hETGU?oc=5",
           "date": "Fri, 25 Dec 2026 14:39:26 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي: مصر تمتلك منظومة بحث علمي هائلة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XenVEc2l3bVdsQXRNRGdyTzZmZnBLQ3dEQ3FVMVRwU2tnZGlwY2JVbm1uRlVqdDNXSWxlNkVPcTZ0aHU1TWhZbEJKaHdBNk1zSFB6dW5TYnRJcm5f?oc=5",
-          "date": "Fri, 25 Dec 2026 13:38:03 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "06:06",
+      "updated": "06:42",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "5:30 ص",
+      "updated": "6:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
