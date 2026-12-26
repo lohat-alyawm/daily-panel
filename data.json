@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:47:08+02:00",
+  "generatedAt": "2026-12-26T09:05:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "08:45",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "08:47",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -131,10 +131,16 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-25",
-      "updated": "08:47",
+      "asOf": "2026-12-26",
+      "updated": "09:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "42 ألفًا و350 جنيهًا مصروفات المدارس المصرية الألمانية.. التعليم تعلن تفاصيل نظام الدراسة واللغات وشهادة التخرج ومميز…",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZWpoUzhDN0pvcnBtcGt1b1FSX0tyS2U0ZENWMEZWN2VBSFR5R2Y1MnVOaFhBYWRoU0dyM2FYTTY4Tkx3WXc?oc=5",
+          "date": "Sat, 26 Dec 2026 06:52:45 GMT"
+        },
         {
           "title": "شادي زلطة: توجيهات رئاسية بالتوسع في مدارس \"STEM\" وإنهاء الفترات المسائية",
           "src": "Masrawy",
@@ -164,18 +170,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxNYnIxQVkzeWR5WGlLUTNraUVjcE1tUVlPejhYWlVFSHBqYXZBeGppaEJNQTlfaXFPVmFhLTJxanlqTmh0cW8tUUIyZUR4azcwQnd4MDVldGM2ZzJWdmJyZE0xOWFIakNjclhHUUVuMjV1cVgzbDBjS1RkaWdJd1hhVXhqOURJMDNsdFNVamlZRUhyckk4akRJWm1zZ1FnenFpN1VDdjEzOEVQSUg2OW5qb3Z6ZFJKTnJGdTZoNDhWY2pYSUNLdHBRVnlBRnRJT1N4aHEyUjhadlB5VXZiU3pDV25Ja2FCLWlzR1ZnTUdPX3d5Q201NUdWckNiaFNWbUVTVDQ5a1REMzdUeVo0V2hKdExvV3pNUWd0YUpSYk1SYU9CUlNUOUZNUnc0V1hsc0t4Si1xSzNNa2M2N0x0ci1oUXhxVDVPVVJkZTdFOVRvNnFMQm8wQWVKMEJ1a1BveEF1YzhXMUJuV0pwelNCNHhKWkJXZU5BcWliRlFFbmJWRklXR01FRDF4VGg4U0hWNHZFelFNSmpmekl0Z2JMaWdiQUljRE5iZEc0aGxlQk96aVdKMGtMckFQM0l1ZGkwelV4a3hKcWZ6VE1hWjNXMGRPOXZJczNKcnFBbmxjb1A3Xzc3aGotMGliV1NQMVR0TTdkS3hUM0lmVVRBMWlXUjliWVFPYmxiaVRmb19aeTA0amx4WEVfWWVsNEZ4ZDVycVl6S1ZQaGlSSTNILTFjSk1ESEZVV01lWGM2enBKZFZqS2NpQndmaG9JVmZYV2RCMlVsYjdudDBXZWgxT0NFdmFnQURyTEJUb0xGazVZS1lzQ3pjNzFoT0tCczJnZXRBSW9EalgtYThXa2lWVXg3YmRKWkRDVU5IUmc1WGh3X2VjZDgtYUtoV0VCeGNEQ1dCRzVOcTZINTNsNXJ2c195aVNHVnItUkVMaldwbVBqLXU1RGQ1UTBRU0NwUHJpNHRQNkZLZ3pRa0pMNld5VFBseVl5WmJBNzBRYjhXLTBreDJiSFAybFBuVm5wZnFxMF9kMEUtTHYyUUtTeE80ajRwX1HSAaMGQVVfeXFMTnFjTVVTR3laLXN0VjV2RHhUMWxEZjZoY1VaYllISFI4NFhJTllBMnBTLWIybGpnTDJTaFRpdHhwVmVLcTlTQmd3UWxneXl3ZXVmUERKLUxVcVVsZUFIUUF5RjdCTWhLOWZCazhhcDVYanJQWGFSdzJmUG95cFlMVl9HNGJFeGJ5cWM3OGdWanBtSXNFLUZKRW5sNHNYWE1VNjM1b0JkbDRTZWo0STZXb1hvOFZ5ZVFuQ1JjMHdBVlFLYXhjVDY0RGgySEtpNmtzN19fOFNmSDkySzh0VVpacXdFLUphbzNtdk5vdGNYR1REc1JObmtGNFduZ1dCYml3dENXb1JTYzk5cEY0ZTE4YTdTMXNsU24yQ3g5ZVgxRl9ZNlhoamRzZDczUlc5dm9UdW9GSVdmZDRucTIwUFlHdkFlNDBCd0pDV3N5SVBvTjRJXzdDdVFSR2FRU3VtOTYwNjNKVnk3WVpCN0hpZEJGTVZ0el80VHdiVjV3Q1pzUFhkWE9CWWJPT2xoRW51SXhsRmxWY2JlRlVRV2VsZms0bUtjVms5ZWhCOHVITkwzVGduOFRTcTBfczJyaUpKakt6OVMwaks5SFVpWlRyb2hnc3ppLVRSblFuRVYzNGJPTzBOMW96U3lpTVJxX0hLSEFaRGM1aEtoTFEzQjVhYWhKNXNuOGg3Y0Itek9uRm1FNWowdWtoR2syTm9qdTQ0MFJYc2NGaWxkd2RZem1tNFpPZllMRjdfNlAzbTd4eDh2OGs5MG1VaDhId0hBbWp2dFl3U3A0NDItTE5TUTE5ajFoSXU1dHQtaW1EX1lyUXZLQ0RGWktMcTRIbG1TZ09pTnBjUUpYU2x1QkFicW9aclU2ZzZEVGhFVjdoVFVSelFaaFBRUlMzd0ZLcURlN2hidkpfOWdDeVR1WFVYT3NuT2lRX1NGYjFLeGRsYm5uNnYyRzNPSWRldUJRTURHaldzTVV1SlNTcUVFQ3otWk9QMDVfdll4VUZJekpYdXV5VEVjckc0SS1jWVd6VmRxSkh6aXVqa0tyQnZGbDFmLWFtYTd6U1JGMEk?oc=5",
           "date": "Fri, 25 Dec 2026 15:42:36 GMT"
-        },
-        {
-          "title": "المدارس المصرية الألمانية| نظام الدراسة واللغات والشهادة وفرص العمل بعد التخرج",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxOaFhvSjViUWo0dmFfN081TmpXYUVIb09IdWk0S3RCYkUxbFpCSUg4WFhFVUZzUXhYdGZyQjY3Tzl2OEc1aTZrc3BYalpmZGtLYUtxOVRaSGRpanRxM2o0LXpKSDFUSlZvQzlWOFhqdWw5anNxenZwa0JhYlEzOVEwLW9LbWRxcnlWYjhHaDdDYkx4Tjc4MVBXUDFEbm5jNFhBTUtHNW1JY1VqeDdyd3FHNWMxVGx6eFhzc1BYX3JNS1M3QjVQQldILUFENndDcTBrdGFoQjd6SFprU0RwaXRmbC1IOVJqQWwwdk9zTTl0Y2RKcHlyU1Y5ZnNha2JuMVZtZWFtcXJfZ2NPNklMa0JINHVlem56VkJaSG9kclVfR3doNjBCSzhBVEhXSkFGZDcwQklkeTBnVDhSakRkWHNJLV9uTDRubUZLQjZ0MjJxNmdyWWlMdmZqY240N3hJTE5tSkNvVjAxRzVMMi01UjEyVVdEdUxvaXgxNGYzbEtFTGN6TEJTbEw4c2lIS2pZSjBUNDBNVUx1eUtBOUt2Z2FTRGowUjZLSGkxaDlOYnpVN1BiRjZoOUU2b1dMYkRxZTFNeE9aQW5PMEhGNGc1LThRSnlVY1lCaDVremRXQVllU29wZ1NEek1RMk1fMzZYU0xrTTk5b3l4R0NEWlVoWkQwNmhMRGk3aU5lX0xic3Ixdlk2S0Y5cXZWZDd6QmN2SUk3T1ljdjlBQ1dPQWc1LW9IVWFBVW9UZWZSTnkzUmNIRGdhdF9qcmwwYUZ4akFJSnVIQ3BXaURhT3Y2QXcwWjVZOWZtNHQ4ZkpxNE1OcE1TM0g2bjBKSEJpcDkzTTctMmxCLXliZkZSbDctcDhmTkNMb3owLTk2VUFNWHdnRktRTDdWV2p5a3FRTWJLMl90T1nSAbQFQVVfeXFMUDZDUTBBVmppUkswZThrd1pUNlZaLUpKU0NIdUVrU1pkbkxtZGZWc3BZZ09FX2tUU2UyUVhCNXpjUlU5OWVoYjBfbnduamdWRV9pSVk3eWRLOFM3RGhOdE1kYUlPTnFVVDg1ZlZTM0x4NFh5SnQzS2RtWHdFZVkzeFNNX3c5YWVDX0FQSkZKcXdLQUNRLTZJc3lheWpsaUo0aUJPZjlEanZIMlZjTktYQVBTM09ROGp5VFpsUHBYcGpoYU1zLVYyd1l3UXV1eFZQc1dRazQtdWYxcjVhaXdybktjQTRQYU5sa3JKUHdEZlB2UGUtYzdfZmhEZWxLamdjQWJNbWJoeG45bW9lQU50WG5yQmJ3SFdNcjNCSFFJRXloWmY2c1A1X3dham9wZDVLUG85OTRPQWt6bHpxbzFtM21MeElDMHVfTEd1TE5OVlk3V3JEN05SR0thSVdfamsxMjd3RFo4S2NJS0Z3LVk1RXl5ckxNYUJJbWRaazNheXdWczc3SWstejR5dnJGRElRQU9JWmloZUZyUGxDRFJJbWJzVC1uaTE0NjZhMVRXMmRvQVpCZVRPczhQTF82WHZ2ZUtSbC1mV1EyTWVsNExvWVBQejNyWG5kMXNHOFJldUJZT2hxV0cyc2RNelczUGo4OTlTNmJXSVhnS25DTThBU1dIUzRiNWRIX2gzZjZKa24wbm9xZWo4ZDFucFFIXzY0SUNnX29IRE5GZGEtX280eVZ0YU9RWFNKMV9nWF94RUNSX3ZUNmd6cVprOVEtc0pkUGJJbzhCcnotZ0NPaFYxTkFERzFXaDFNWjNwdk81WF9aMVhhdzdiWkxVbG1heS0yYldSRENqS3NoN1FpMlpPd0dhai1wUm9jcE5IUF82ZG1zVFZvWmlSZDBBYTFONVhfY1hETGU?oc=5",
-          "date": "Fri, 25 Dec 2026 14:39:26 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "08:47",
+      "updated": "09:06",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "8:30 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
