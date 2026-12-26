@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:06:01+02:00",
+  "generatedAt": "2026-12-26T05:40:25+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "05:00",
+      "updated": "05:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · شبورة"
+          "value": "10° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "05:06",
+      "updated": "05:40",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-25",
-      "updated": "05:06",
+      "updated": "05:40",
       "source": "Google News",
       "items": [
         {
@@ -175,7 +175,7 @@
     },
     "mn": {
       "asOf": "2026-12-25",
-      "updated": "05:06",
+      "updated": "05:40",
       "source": "Google News",
       "items": [
         {
@@ -197,6 +197,12 @@
           "date": "Fri, 25 Dec 2026 19:29:34 GMT"
         },
         {
+          "title": "المدارس اليابانية.. نموذج تعليمي بمعايير حديثة شاهد هذا الفيديو.. وجولة داخل المدرسة المصرية اليابانية الجديدة بحي شر…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxNWUNNNHNIaC1JWE1QSEc0SHotVFdCUFpJcERZU0tncnVUZ2F2dU5BV2R3eUJzNW55VHZ5bzZKVHdGMGRGbC1uLTVDZ0lCVnl4akxjLVZqcFZCRWdWQTc4WTFsTFFuS1V2Z3VfNW96RmRsR3dBRlVCVHNQZTk4bGZDY3d2dW5ZNlR0TEExX0x4Z2x0YXY4c0IwenBubkdFMHlxeG9iZFNtbFVMWnoxOUNOMDc2NTVUemtPSGdXdkFIdnBHT0xKQ21JRVBxaUlrZ3E5OFVxWEpJSmxLbFVmQmFBTnR1N0V6ZkNzcmgweExzR2Z3dmtjRUxpZExYcHFHUDdxaXUtcVNzWUtCUHVpRVFiNjFMTFkzeEIyNEVWY1BpUkVYUlc4T3JqdWZxZ3AxbXphWjF3cGlENDQ5NTdEWVpzUVNvZTBscXNEeVBmR0Jkcm1OQUhaTnhac2dZUkt4aGVkbVhKdXhGWGhENkl3M3ZNbmJDMXFxLTR1ZXV1clNiVV9kR01QbFhQeFVWOXpyTnczYThFamllT1c3MDVCUjdKcDBHWjYxcjZyc2w0SVNiQkNOczZ2ejVDSGVNVElHckx6LTNFSDZOZ1RjWTZXVFF0aVBNSUJybW51UWtqVmpFWXNJampzSzM1OENUT1JJV1A0QnQ5aFVHUlBXeU1paHFNbG51d29nMHhWZEY0Z0NNR2prcVdjclpBdldxTHpnRzhUdlhJZUpCT05INkxTT0VINVBUa0dEa1h4cGRncXNzbEJidzBIUlEwcFBlSzlucEp3NHBvZDBkNEFRSGxkMko4aTBUNi1WZUd5alhacXV3U0tEX3dWSWZkaVJzX2NscXhaQ21aUExwajZRMzE1MkpTaEZ4OW94dGtTeFZxVVMyb1VObVBTRXd6c01tVQ?oc=5",
+          "date": "Fri, 25 Dec 2026 18:55:45 GMT"
+        },
+        {
           "title": "استقرار الحالة الصحية لـ4 طالبات جامعيات أُصبن باختناق بسبب غاز السخان في مدينة السادات بالمنوفية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nam02c2pMWlkxcXBJY202UC1YQk5CTlVETlpmaVgyTjU0QmJ4eVlXdlV0OFg1VTByZk5Za2Y1NWRjZXpBREN4SmVRS1dnODJxVkpmbkpPdUdYZ1E1czVB?oc=5",
@@ -207,18 +213,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPTDFNTkYyWFhlaWdDV0JDVktWNGdMVnEzam1kWWhDM012Y1VOODFiZXFOcjgxOEdXWF9ONmFrbWV0TzdKUzR5alcxalV3ek9ndHozSUc5SFBOcHlJOG5uZ0dhY2NkX1k4VzlaVmlURWtnZm1OWU15RkhNUVU5LVd2SUZTRzBUdjhGbnRHcGhHRHI4cXJYWnhrR3dyaE9qZEJNVmpwMmNaVGJGOEdNUkZ6cndlYjJfN1NYekVmajh3ZzI4TEFzYmdxYy1vSjEwcWJUaWlyaHVwOXAtYm9YZXJWMlh1YS1pdW5SdnNuWEZ3V0hhQWlCYWJPZDJVVm91cDhLMUVnZEhjZ2l6cG9hYzNGWFFJMkdaaGVlODc0Y1VjRUt2UEtoUE1JYmdKVlBYS2tleDJtYnpuamI4T3EwOWRQY0JVRzlnbG9hek1OZXRkNDZBMGt5VDlGVFg3R1ZPbWtvdnJKOWdmQ2ZaY2tjcGFHUnZXMHBJVWZwa0tGYjREY0pRd01KNEVNVVJpd3F6Y3VOZ2lXeEhjd1R4U0NQMWRhRTFFQlBnVUhWa1JBbDlPLTVtYThidF9KYXFTRlpaY3VuWGloQ0NYdHdaMUVGekFJVE4wVndYU3o2aHdiLW9INzdxNTMwN09mZ2hnNnlrbmRfbGtXUjYxcTBLdloyaXJranFGR2NwNjdaMzlmSUcyelp6RWJWTU04RlczaHo1b2RIclhJYXJJdi13OWFBV1hUSmxDaXpwdENWUTl6ODg1Qm1KYWg4YWttLWZDZnjSAdIEQVVfeXFMTWlGNXRyVld2QmdRcHMxamw5emJ3aDhpT3RhdDhfelpyc2FNLXZtWVg3ZHl2VGtmTEVyLTRzQl9laUtUMjM2Ylk5OXF6LUhValdzcU9QTEMzSG5FUk51aW0yR3lkTW4yS2lubmxrbFFMT2R0eGZWR09MaHRvMUhKUGJCZVFDdjA1dmlTZ3Z1VFAwUzJKQ041Rlg3aklURGE5ZEUxOURBd2NBUzQ2cnVrR0VnX1ptUzhESFp2bFRUMkNTWjhjNmZ5NnlyZlNVUnRQVjhROVUySkduUmhESzBtSE9DbktsY2hKczZqaDgzMjlvMGNORkFsUlhmRmF4YUlvbkxTclFGODdKNTRfVFRLWnhHNHYwdWJkSTBzSU51ZFpLNVVkTk5yQl9zQ0RlNnpKX2pwN2tXaGRGcWY2X0ItMElHbVBuSmNsMDBKWEJjMkdqRkpDS21wX2xoc0NGUDZPQURtbmJwY1hWVWUtZkxmOEJuVWl3RlZXXzZreGdIRHZUU1ZIQzctNEhVejBuN1hvN01DZ2hSZ0pLSjk1VUgyOUxEbDFweWJJSnVtWk00SFFnOU1RWWd0dFdCUjZwMnA3OXA2aGhrVWJVUWpsOFUwQmtsU0dLU2FKYnM2ZGQxQkdSNW4xeUFHOWRrX2loMHBNS1RaMXNKS1M0VDVqeTRqMElPajhJWmlEaGdSeVE1YVZkMFJwYWd4WEJuS0J2SHhvZU41NG45Q3ZJcnB4ZEtpOFNVZnJxU2VyLUxKY0xoc1FXRDBpcnRiYklCM1g0N21VWGRB?oc=5",
           "date": "Fri, 25 Dec 2026 18:43:17 GMT"
-        },
-        {
-          "title": "ضعف المياه في تلا وقراها بالمنوفية 9 ساعات يوميًا لمدة أسبوع",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOOGhSWU5mb05GZjQ4bi1mY0JkR2NoV0NraDJVSUNldzg2UlpWSGVpMnB3MGg5Z2hKS2w2blRvVnJ3MFpBLWlBZlB4dkxBODZEX2VpdTVRQzlCYjN0amNjVWtYWS1VRW9MVTI0WDJsS0Q3UjRVVHVpUDZfM1lvM1ljT2FETjhTRzJuM255ajRiMV9PWlNoZTNRaWNVR0JjdFB6dFlHN0FreHk1U2pKVV9uV1RMczU2WHp6Ry1QRFdYeWxtUVR3TGVpMmpMN3ZLd2lUSF80Y0M0UHZzaEtrMVVCZ29hT25kUk8xdUdtRVkxVGpIaVp0LWNwMFRsejFNWjdINkxWbUs5Qi1iMWdlWFkyZGlxZmdJSzZJODZtdF9oQl9JQTJ2Ym05TlIwcFBTSzNiTklKZjZOZXhwMzZSOWVONVE0U2VnS25XQTVFeXM2YnBLc1FmYkZCMll2VEoxNzNMcHYtRE1MbUpvenJZVTMxc2NMM1FjNzlubFp3YmNSbzhJQUtYV0h5QXo1ZFlQRFhVTEZOQ3hwV2FPdFlTN1lqdmd5S3k1ZjRvc0lGclg3dzBteVplOFRQZGNQaWRrTzdzWm1KUlMtVXZidWpGYUxDazRSS3NiQ3YtTDA1dGdPUGlKOWdyVTJXWnlONlZlUW8xRzZ3R3A4QWVDT0pMSW5ac25sZWFldUNE0gGOBEFVX3lxTE9vOE81cExvdUc1aTEzbFJOSmpBZHNIVExqMzV5MjE5WWhBTzZDR09mUUdHQ3dCTlBVVVNUb0dOWjU0MFMtVnJ0cjlieGdLb2RnQUZ6QkZIcExhLWNwd19saXV1dy1NbG5JeTNVTzlXMGRfNmlDTUNhYmJZNEVJdldzaERuQWpZOWd3THQzN1hfM2FJR04zUXgyTk5ZWGVFaTc4engtaEhwa2F5UTUtZ3ZEMU5JSnVSNXBiNzVHSm44dEE3QVRlSVJFV1BjcTdObUV2ODZ6WHczeG0wd1U2TEdpQXQ2dzBuWFVFUGF4QWVIbndfZmdBOG5PZXRLOTJZeTB6VTlhdXhtRUU3NlNSX3dJaFc4X2dlSDFtVHh5eTVBSGZKc0pocHMzcGotSnRrU0YxdWNtS2RfU1Qtd1VHcy16TTBoRDZROXZnUWhTVnlIRUFLdWVWd3dMYTdVZ3lSelZCcVhYU1hoV09McGtfMVZwMG1JRjlmZTZaNWpyc3hTd0M4ckxoYWVEaGZoQmRadVdlT3p6REVRX09nU3hXLUpPWDVZaWZsbzUwbHAxVWR5dy05Zk8wSTgtR2RwTkxQM2lfR0I2NUYzbzU2N2ctay1pMERRc2xScmtyRUdVZk9UejBwbHVORnJ6SFYzd09fRGUzSGozOTdobUxPR3FYT215bG1RSVk1YXJ5ZUdEM0E?oc=5",
-          "date": "Fri, 25 Dec 2026 18:13:38 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "5:00 ص",
+      "updated": "5:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
