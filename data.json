@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:05:58+02:00",
+  "generatedAt": "2026-12-26T15:41:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "15:00",
+      "updated": "15:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي"
+          "value": "20° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "15:06",
+      "updated": "15:41",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "15:06",
+      "updated": "15:41",
       "source": "Google News",
       "items": [
         {
@@ -154,16 +154,16 @@
           "date": "Sat, 26 Dec 2026 11:10:00 GMT"
         },
         {
-          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
-          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
-        },
-        {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
+        },
+        {
+          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
+          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
         },
         {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "15:06",
+      "updated": "15:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PZ1oxLWl4MG9yQm9TYmNKZDlVQThpNllEdHBOZWdmWG9IdjVCNURzTS1vV3k1VXRaOHZBcHhSMm9IRVV1bHJ2QjdNV1hHb2tUWnNqNXhn?oc=5",
+          "date": "Sat, 26 Dec 2026 13:21:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يفاجئ وحدة صحة الأسرة ببي العرب للوقوف على مستوى الخدمات",
           "src": "صدى البلد",
@@ -207,12 +213,6 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PX2VmcWgwSFpMYWU3RzN6WVFadUhUbXZ0VXZWeHZOSjVGNko4aE5kUGRuVEYyTzYtaTNPcEY1cnk4Y3lEcmxr?oc=5",
           "date": "Sat, 26 Dec 2026 12:17:00 GMT"
-        },
-        {
-          "title": "بتكلفة 295 مليون جنيه.. تنفيذ 87% من مشروع صرف صحي «بي العرب» ومحطة بهناي",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ub1NvTm55WndpYVROLVdxYjdQOUZzamotNGY3NWpXQ1RFWHVrTzZnSzliYWstTW9fb1ZLRVVDR0hTREZmTUh2N3dGNllEeVhGejIwZWZFZ1p3Z3Fz?oc=5",
-          "date": "Sat, 26 Dec 2026 12:14:39 GMT"
         }
       ]
     },
