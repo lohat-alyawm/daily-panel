@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:05:57+02:00",
+  "generatedAt": "2026-12-26T13:27:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "13:00",
+      "updated": "13:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي"
+          "value": "20° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "13:06",
+      "updated": "13:27",
       "source": "Google News",
       "items": [
         {
@@ -132,20 +132,26 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "13:06",
+      "updated": "13:27",
       "source": "Google News",
       "items": [
         {
-          "title": "الطلاب الوافدون في مصر.. توسع رقمي وتسويقي لاستقطاب الطلاب من مختلف دول العالم",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c1ZtbDJyMkpvaWpFNzIydmV0VnpHVjNHaDdyMDR6cjY4RmZLSHNXY2lUalpHSHUxTUdYZXd3Q3VKbFJibk5TbUtCSnVKX01DUmhuNjhB?oc=5",
-          "date": "Sat, 26 Dec 2026 09:08:00 GMT"
+          "title": "التعليم العالي: تطوير منظومة «الوافدين» وتعزيز تنافسية الجامعات المصرية دوليًا خلال 2026",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUHJ0OWtNQW9ZUmh1Y3VhZzQwWFNkQ1lPUG5YYks4VEZCdDAwS2JWRFRzVXJXT0ZmRVVSdWVBMGlwcXg1SERBY09zWlkyWTlKM0t1a1ZYbENySnVEVXc0?oc=5",
+          "date": "Sat, 26 Dec 2026 11:10:00 GMT"
         },
         {
           "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
           "date": "Sat, 26 Dec 2026 08:57:41 GMT"
+        },
+        {
+          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
+          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
         },
         {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
@@ -164,20 +170,26 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxOLTFoOHo4ZFpHWnJuMDJLV1QzWEotaXl0UnB3eW91QlZyLXg4aUxSakNuLXFncFZia3RER1QtT3pkVVNZRXpPYW03bk9oSWV4NVJSUzFNU2J1NUt2YkZaNkhBYlpjQkdaOEliaC05eFNvZnlzRm1LU2RqVTZRblZXN3pJb0thaGI5aXNCdnhZWGZ6eUdMczBaNUlaVkEzOXU3ZkhLdC0xdW0xNk95dnA1Tnc3b3U3NEVZOTBwYjh0ZkxDQ0RXVnBwMVUydnl6RFNJRXRlUVh3TUFQNVMxRG11azVOMVk2Nk9ISmxCRExTSTF5WmhTc0NXbEpOS3h0Z0FTUEstdTZCUk9aVllFRWtuUzg1M1FyNXlhMWJfZkQxcEhBN1czU1pKb1BzWE5Eek1EUVJla1pTQ3RnNjBpdjliclpqa0dLWnBqblBWZDhvNExzUmFLZFVrb0ZBMHExbExEZVZ0X182bjZfc09WZTkxQkJBamdFY25UUTVnT0VBRlBEVnBZakZ6RUszTUZSV25mdHNSdXZMU2c4N1pCQzNNWUw0MDN1MXd4YUhMUjI0NUxpbkJkYzFoYkVsZ3hNRnZzcHBPc3AxNmI1bkx1NmY4UUlubnpOVTNxYXpZZDI1eTVFc0UtSWk1TnIzbW5OMmNCMEdrSTA5QXFINWFid1pzeW5sQXhMcjMxR1ZUMmV3SWRlLUxsZHJoN3M0aTJKU2dCaUo1QkZWRnNzakxfSm5VR21jNTlZandnWWUwa2tGbnZjS0c5ODFoSkpBOVRhaXplQk5GSGxYSnVITkdT0gHiBEFVX3lxTE91UnhaZ21Fc2xWOXloZVd6Z0dubGZhWFNZZ2xrYTNvcHFlQWdiSlEtQmNiTjVKWnJJMDJpZnd2MThETGh3ZjFxMzV2UUVDeGRzSmhyQ2VOLVBHcVNneWk4SlU1QUF3SmRUUHJsSmxFRzI0WnpWZDBuNDZHV1VYNy1pY0JDUXBaVmwtS0ZQUVQ3eXdhSVR0cDRpX1Y0SnlEdEZQT241QzhpN2x6ek16MHNqLXJUSWNGaFBQb0FrX2lCUDJncXlPQ1UzWnJIVmRmQVZqcEczTWo0cW4wclA0S1VJSHl6MVR0X1RCNWZkcGl3dERJV29yV2JKelhZbEZRVERsaHh3bjB5bTVPWlVlSElWOHdDRjlrWlhxXzVXWUxnV1hLS3JvcUgtS3FzTE1aV091b0V3b3hSaHlUTXd5dWZjSUdkNFVfTFdlMTI2dHN2RnBmMi00RUZWRnR3N2tHZDR2S2lEMUwzd3pZZmhsSGR1SFFLcENKN3RvN3hJQ25ER1JhbDg4alpHVlZIeWN3ODFoMGc3X2c5bmV2cDNrVThibjFnR0pUSFBWYmlrbEFZOWIya05mT3B5ODZDUEdsQ0xzeVFMbEFHV1hQb0VtTTNheTNsbXJiUktILUh4bEVMVkhtREd3cUpkNEFaR24yTzRyTDh5SjFWQW5fSVRUd1dVYThfc3VfX0NFSnlQdUQ1NTZPTmpTQWY2NFdfSjlBV0lSRjNtN25EYVJQZWVNdDVUcW14LXVFdVY1Z3Vla0IxNU10X3ozNE1lNWZMRkw2aDZJR2hRMDhYYXdmSld5SjJEVkE?oc=5",
           "date": "Fri, 25 Dec 2026 17:11:22 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Fri, 25 Dec 2026 17:07:23 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "13:06",
+      "updated": "13:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتفقد الوحدة المحلية ووحدة صحة الأسرة ببي العرب",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOM3NGWHBqR3FVYzRfb25NSWVEUmxnNGl5bjRsTEFDT1hrc244SGw5c1JYcFBqVUZUWTRvWjBGeVY2Mko0YTZFXzdBaDZkZm91dXBzaDJKMjZ5aktBcklyRkI3dy1kV2dNaVZuRHRRRkJDUzZraWFQZDVja3Jta0R4RnFxclY3ZnRzcmhDVlNQS1BLQU9ZT0xhNC0wai0wQ1FhMHBXVkxabU5XTEl2ZjNyMERwekoyejA0cXpRVVBZNS02RldTenpPMGUyWFFBSnZSYkdvUFFoU2ZZTFhrUGRHdHpmcVpmTmRqb1M1VEY5ZjVNaE9QeExrUDFXdUNkS2JDQVhDNUZ1dEc4QmVsVk1GYTZnakN6S3dCOXg5ZG5zMU5BZXJiNS1iaVJ1dlh4VHpCZ1dLWlQ1MWRqZGdFTkhBWm1SUG9BYzNzUWF6Q2drX3JVTG1mcUw1THVUczdEaklYUk9oMmV1c2plVHYzY2g4aDlmdklLV05QUU41SU93?oc=5",
+          "date": "Sat, 26 Dec 2026 11:17:44 GMT"
+        },
+        {
+          "title": "محافظ المنوفية للمسؤولين خلال جولات مفاجئة بالباجور: خدمة المواطن أولوية وتلبية احتياجاته المعيار الوحيد للتقييم (صور)",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOWhUUjVESnlXZVd1dWk2OHVCUko3dVZtWGMzRXhhTHhuazdIUE5XRVRDdFpkZGszbk5hR3BORnBWR1lUSm14T2xWeWZmUl9wOUx1S2VzdDZRc3N6anNnbnBYdGQ2MWk2WEU4YzlOWG1DY1pCMnNydlVsa21ySEt1OEVMYVFXRV9IRmVUeXdWV1JLcXVZOFZ6azNpTjRjeDdwR0MwVmtlSDdtM2dJQzhaMG9MZlZVTU1haWRWQlRxOGR5OXlpRklzRjM0SkNSRXpIUERueFYxcHNJZG01ay1DQVlsV0RVX1NrRldBVGF6UWdXOUtab0RqMWczSVJJUTZFTmRyR3BaR3JPb1hkWnduM1lKbi1TNzhFY1BuYXhQd0ExSEo1YmZvS2xB?oc=5",
+          "date": "Sat, 26 Dec 2026 11:06:13 GMT"
+        },
         {
           "title": "محافظ المنوفية يفاجئ الوحدة المحلية ووحدة صحة الأسرة ببي العرب في جولة بالباجور",
           "src": "اليوم السابع",
@@ -191,12 +203,6 @@
           "date": "Sat, 26 Dec 2026 10:45:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد الوحدة المحلية ووحدة صحة الأسرة ببي العرب ويتابع مستوى الخدمات",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oOThqY1dDZ0tMampaQmhnQk82bE9SNXFPR3ZSLUUwQ3UyVkVOVU01UFFXSV9CNHdTNjdxVm1iNTdmUUY4c1E?oc=5",
-          "date": "Sat, 26 Dec 2026 10:44:16 GMT"
-        },
-        {
           "title": "مياه المنوفية: اليوم ضعف المياه بمدينة تلا وقراها 9 ساعات ولمدة أسبوع",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00Mm1IWktER3JVOHYydGUtM3RMcjZXVXkycmxYNTAtN3dLSHNydThxMDlxTHFhUEQ5cFVYbTR6MmxTTGk5Y0dv?oc=5",
@@ -207,18 +213,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zNUVLc2NmaDFvdDZXNUM1dGh6blEyeUNJXzlyQkV1TjU4Q2kwcEpjdU5EeHVDUlo1V2lsSVNhZHExYmQ4anRz?oc=5",
           "date": "Sat, 26 Dec 2026 10:29:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يحيل مدير «بيطرية الباجور» والعاملين بمجزر بي العرب للتحقيق",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yY3NQaXh4bl9pWElmWlZXSzJVVjFUd3hOVk1Dc2lkWDFpYWlqTTc3dEZ6N1RFazA1MW9Vd01fTW9ENUoxVjlBRXFXNTg0NnRUQUVGYzFWMEwxLXp2?oc=5",
-          "date": "Sat, 26 Dec 2026 10:17:14 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "12:30 م",
+      "updated": "1:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
