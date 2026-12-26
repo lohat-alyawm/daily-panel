@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:38:56+02:00",
+  "generatedAt": "2026-12-26T11:05:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "10:30",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -88,10 +88,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-25",
-      "updated": "10:38",
+      "asOf": "2026-12-26",
+      "updated": "11:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
+          "src": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5URUlVZFpHUmJLMGVnNm42VFJldk53M2RRYlBnS3ZrbEZLWjh5Y0hwQTlJMnBVQU9tc0lr?oc=5",
+          "date": "Sat, 26 Dec 2026 08:35:15 GMT"
+        },
         {
           "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
           "src": "الأخبار المسائى",
@@ -121,20 +127,20 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQQ2xCbUlWaGFxRFdObkg5UVF1MnhwWHVuRzdyUzNuMFBBQlgzRGtkR1pHMFBxXzVHOENlUjJqeGtlbEo3Y21vZWQxeG15T0RSYl9JUnpfc1hCY29iR05ycDgwaEpEOGpSQUtKSlJsUWt2ZnhRb1ltMkZQR0xFNzIweWdGdW5ROGlnSFA3M1dDOGloc1JHaVpRc2FUXzUwNFYxNHRkeDBkc1pMcXZWRHExN0o1azYxdDlQYXNIaXRKNTdhTXJDZjN1YkdzU091S3g5SkZZMFAyUU55ZXk0UUxqcFduUjl4UVF1eGlzYXFHMnlueUxGblVLNnpMWTNJdWliVDIzY3J1S2ltcjQtcjJ6bm43eXhlb1J3VW5FM2YwNXJHRXBLYTV1QkxMT2xpdDJFRGRTY3JuUkctckxwS1AtLVdWOWd0SWt2UmxtbFZvNXVVeFpGMlh5ejdGMUxqckF3bHZjWUo2RndsNnFWOTlnTVJXcXF5QmRzenc2dG1DWU1ET01CQmNTMQ?oc=5",
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
-          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "10:39",
+      "updated": "11:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"التعليم\" تكشف مصروفات المدارس المصرية الألمانية 2027",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOTBPUUN2WDFNWGhHR1IyUEpVVk9TeWRfY2ZRSl9wWjBVY2U0NGlxWXF2Ym1BeTBELV91eE9YSmZxUFZBQUFIQWZlRkk1bjBIaGc?oc=5",
+          "date": "Sat, 26 Dec 2026 08:57:41 GMT"
+        },
         {
           "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
           "src": "مبتدا",
@@ -164,18 +170,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Fri, 25 Dec 2026 17:07:23 GMT"
-        },
-        {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Fri, 25 Dec 2026 15:53:12 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "10:39",
+      "updated": "11:06",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "10:30 ص",
+      "updated": "11:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
