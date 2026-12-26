@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:05:59+02:00",
+  "generatedAt": "2026-12-26T16:29:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "16:00",
+      "updated": "16:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "19° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "16:06",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "16:06",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,27 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "16:06",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يصرف مساعدات مالية وعينية ويوجه بتوفير فرص عمل لبعض الحالات الإنسانية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Qbk5ORllYazI4T2I3VVpWSDVIVWxady1rcDY2clVDZXBjNHk0ZXVFM0dHeWg5dXVvT0JlQzVuRDlWc1FLbWc?oc=5",
+          "date": "Sat, 26 Dec 2026 14:20:15 GMT"
+        },
+        {
+          "title": "حياة كريمة وعلاج بلا تعقيد.. محافظ المنوفية ينتصر للحالات الإنسانية وذوي الهمم",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GUEJWRmloTGxxUEhzVHBFa0sxZ0FLTDRVWkJmLXpCLXVrRjFBUnN6LXV2Y2xfZmFORjJXSkJSTS1OZmtNSlVyMS1TSkhNdw?oc=5",
+          "date": "Sat, 26 Dec 2026 14:18:15 GMT"
+        },
+        {
+          "title": "المنوفية: مدرسة كمال الشاذلي الإعدادية على مساحة 3082 مترًا و42 فصلًا باستثمارات 45 مليون جنيه",
+          "src": "elghad.news",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB4emE3b2I3cG5WNFF5TVl6X2lUZ3BTQ0NLTmhNeGRjMW13Qkd4Ym5YbmNJQ01EN1kwOE5vMFo1NTI?oc=5",
+          "date": "Sat, 26 Dec 2026 14:06:02 GMT"
+        },
         {
           "title": "محافظ المنوفية يقدم التهنئة للإخوة الأقباط بمناسبة الاحتفال بعيد الميلادالمجيد",
           "src": "الهيئة الوطنية للإعلام",
@@ -191,34 +209,16 @@
           "date": "Sat, 26 Dec 2026 14:00:15 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد الأعمال الإنشائية لمدرسة كمال الشاذلي الإعدادية بإستثمارات 45 مليون جنيه",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DR0tFdFpxek1uQ0YxUnB4dXd5enJvam1lRm1iRGxnTUI3NmdXcmktSjRPSXlvZ3BKSUpjWVVqVVZEZ0w5RGlB?oc=5",
-          "date": "Sat, 26 Dec 2026 13:49:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب",
+          "title": "أسعار الدواجن في المنوفية اليوم السبت.. الفراخ البلدي بـ 140 جنيها",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQWUJ4Rl9PQ2NMSjMweWk1YXBRQ1g3N0FLLUlrSmxhZm00MUUtc2JUbTJJZ19Kc0sxNTlsaXEwLTRvS3ZhendCdEVBZmVOa2tiRkl0LUlJREU2bWNpcWxtRHQ4akVNVHRjRXphenVReFF4MmdCODFqeDJVYkVxTU1UbWtpcnM0T0VpQjNWT2xDSzc0T1NzanZEV09QRTFkLURiRXVFMktjWWRVeFFaS0pGVmN1SmFXUGVYcTA5VjZXMEtTX3FOOEllMjdlX3YwcHo1bmk0czkxSXE2WEd3SGpHZTh6QUZmaTUzYVpOWVpsVld5MlJib3JsVXV6b3ZrcnNFQ0xzSGZyREp1a3BmMlBfT3NwNjhmQkpRSk9YN1dtTTJSUEhzSXNNbzY1WXoyMDdMcUdnYWEtNUozNGs1SVFkWDJZRHhDRVpnOVJjZDVsUHVTUFc1WnNuMVhNZTdlSFFIQ2syVnk5SkN5cEVHclNVWnQ5U3FPTTdLRjd3Qm53dnk4T1RYMFpERUZQN19nV3pTdkdCRl9QTHJFOW93UDJ6aTNILTVQMndIdVFBNktBOG9sb29UUVVpRVZ6b2ZtdWJReUFFbERXc1Vycmt2YjllTEozX2RZbk1ldndUbUtNTdIB2gNBVV95cUxNWGw4MVNIV3hEb2NicjBObmlySl9PbURkTUhCNFZuWUFMMUFZS2NZVE04ejFPSlJqcEw1QlJqOHYxSEdZc1R0YWR0RjJaLTEwNTBOQWFQUXNjcHREMVZSNy0zYzhfZHR4VnZGYUdkZExqbHV3M0hnQmlpU2pFUHluOHlDV3Z5eE1uV2JUeTU2Zi1yZFVkSklqb3E4TzRfZ3RFY0FkaERTTV8xSW9URlJjM2FHcGFqRVc1RHktbnZfajVlVWlFTHV0ZjBEZ2hHTDFxX2hrQ21kdWJENnFoQUsxazh5ODVzY3Z3bnFodU12bmRUbXdwbDh2V0wzWW5Way03dThXbnJBSzEzcWNkZ3hHeUYzREZMSnR6WHQ2TUFPYUt1SkFzb09FN1RIRk1iOHJ4Zkp6QnBaczFfaHlXY1VoX3FzLWt6THhkQm4tS3BUZ0hIN0QycXM2SC1NeDhocldkSExhbmdHUkNRVXMyN1g0TGNMSmtpU2MxTmxyc1JtVGdCTFNhTlptRUdsSDQ4T3RLeGRSWkNJWExJSDk3YWtOR19oV0UtR1lwS3o1c1NnLVM3bHB4Vk5tVmpLWldfX2dsUndRY0Z3SGYwa1dzeUdCbkNzS0JOM19GLXc?oc=5",
-          "date": "Sat, 26 Dec 2026 13:29:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PZ1oxLWl4MG9yQm9TYmNKZDlVQThpNllEdHBOZWdmWG9IdjVCNURzTS1vV3k1VXRaOHZBcHhSMm9IRVV1bHJ2QjdNV1hHb2tUWnNqNXhn?oc=5",
-          "date": "Sat, 26 Dec 2026 13:21:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يفاجئ وحدة صحة الأسرة ببي العرب للوقوف على مستوى الخدمات",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54WUhBRUEtdG1DUVYwZEQ0cmx1MXZtMTJXdUlSUGlJdnQ4UEkxVjR1VXpzT2ZucC1ITkkzeEpaclNRTGFTZFVz?oc=5",
-          "date": "Sat, 26 Dec 2026 12:50:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOTTAyc0RhbGdMZ1Jpd3lFczZZS09HRWJ2Z1JPSXZ2ZzZHMmVSZ1RlcHc3bGNxcEhwYVdESTB0WlNIZXV1dXBqdkRiYlozM1lRSVEyY0VsMXcxc2V2T09vMmJSZnlDS3BiOTJ2WDJhN2VJUkhjaUQ4SEFtdnlBRV9FYjA0OGFOUmwxSDRjUWc5OEZLRW8zcnpjdG9SdEx3Rkhzb1RBblpFd1EtaE5jZmk1OUZOT1hSSWdXeXdheDdxLWV0a05vakFHZlBiV2RhLU50M1puemg1Zkh1ZlgzZnFJT3VabEppUzdrejB1Z2V2cHp1eE5tWG0wY1h6aFpsSVh5eW9VNWFhX2dJbHFNaERBX21jWWs2amlIbUh4YXhHelhzanNBcmlBTlozcHFfdGwyUlRnSmVVdUdTNDZlSkVCTEZrc3Rmc1dfQVlQeXZjWnBJaFJ2dmpTcWo4Q21qYWUyemw2MjlhenZfem0xSmVoVG5adXFxckhCdmpUZjdVQ09DUzQteDdXTm5JNGdpakdBY0M3NGJTR0dBSEFWZU5lNHY5Ry1iTGxUem04ZWZDSGI5b1ZJUDlfOEZ6am16aGdjNEJQWXlIOUFXVXhjSFBnUzJtSTdJMU90Q05B0gHWA0FVX3lxTE1tV2FST284Q3JSbVBSZ08yMWVMcXVLZGF3enI5X2s3NzdHY2RiU1VHYWw3LW1iMzgyYzllQ2RJazF4VUFSS0NrY0JBLTh6ZFFEY3BaaFh0YTlVaHlZVXhNR2k5b0lMVV9lemVxSDFJNm9iUldydGhBNzRsV2tJUGNMaTEwRGFHUGdZQXZfS29hTGx1dzdCdEg0c2xteDVNcGpoUHNETnBIdENxQjJzaUNmUEJIWXR4QTdJNFg5M2VzRUlUSVdKZlgteDBZWkt3bTBHa1NHREFRaXI2VndFOXR3T281YUdEU0x6b085LU5CaDA2YTFjazBnMFh4MFlfSHdRNVZZWUdtTVZZZlEzWVJ5RHB3ZVQ4UWU4LXBrUGZyaGFKYkxydWxkZ08tSThoT2VnbzJ5REIyQmdwSEMtd1RwTTNMM1h4cG9NYkdPb21rWGYyWXl4cVZUN1pIZEt3bTBNOTFPSHFXM0ZOeGpzMkVONVZrY0E1eXg4VU0zdFdhbTBrc3dJNFpfLXRCbndBTUFWYUU4cGNTRXp4QzduWGhEaHlVSjdSNDNDTDFOZ3ptTUZPM2xDd2c1bDFjNUJpMUVSOXFQdF94QjdhdXN5TzlCTjN0Zi1R?oc=5",
+          "date": "Sat, 26 Dec 2026 14:00:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "3:45 م",
+      "updated": "4:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
