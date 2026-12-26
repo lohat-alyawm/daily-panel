@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:05:59+02:00",
+  "generatedAt": "2026-12-26T10:38:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "10:00",
+      "updated": "10:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-25",
-      "updated": "10:06",
+      "updated": "10:38",
       "source": "Google News",
       "items": [
         {
@@ -123,23 +123,29 @@
           "date": "Thu, 24 Dec 2026 14:44:46 GMT"
         },
         {
-          "title": "وزير التموين: حماية الطبقة المتوسطة أولوية.. والدعم النقدي يحدد نصيب كل أسرة وفق احتياجاتها",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNb3Z3MnRaZV8xZzRqTnQxSmZZSkZTalN4YTZUQkQ2d3pKSTJNVDQyUklIdnZtNVRGT2JCZzVldFI4VHhWZFhhUlRXb3hmN3BDTnRlOHp3NFYtOHY4OEkwNXRfWnhZdGdJY0IyNjlXTWV2OGM1bk9DbEZnVk1iZ2RCUWlRaDF3YnlfdHV1U2pDU0xhd0NudGVBdTIwTXlNOS1QY2NEc212RGh6cVltdjV5OTk2WkNSaFhfVDlJMGlPOHhtckdLNENyamlQRFg2YWxGcGVXcHdCVWxFdUhnLVZXekdqeVY0d21TMkM4YkRZOXphRy02b1NfN0pMS1Z1UWxUdl9IeGZnOXRabnplMk16QWF6VWNZN0Y4R1cxY1ZyRzdlYjliaTFZTTdLRFZuMnI2bi1TSWcySjNvMm5jN182NHlNdG5fR2lBUjg0UHN3aXNjWFdrbk1KX1g3WWg5ZFlKYVY5Wm1SRkdYRmhXb01MMzVOLVdUdk1uYVVuSWtVZ3BqZThCaXM1ZU53b3BDVWVueUJkaWhYdlZPNkl6ckwtV1pkcDE5MTlwaUhuOWJPVGdXaTFaa2QwUmZ1eHA0bC1DY3ZnVE9BY1F4cGpFWkJibTIwOGxWdzlGUFVGNnZSNGhna05zRnB3SmhnNmpIYTFlQTVxeHRUa28xSUpqTHc0VDN5UkdWMWM4anlueGRHTVhvUHQ3QjJIbTJnek9mMXVvYjRQUXJWV1FOME9GNkdndHc4S3hGeng2UVdrMWNDNGNWYXhmUy1RTk12UldBMGRnRFBRMnZSdW93VlZLRHNVazFqZElJMkFWOVVWMEFaUHVEVE9VZi1EZ0VDVU16UTlCbndvMnZ5bEZGa2g3WGdqakw2Y1ZOWmF3bW1CQ2VuSDR0aDZqeGRCM0xDVDNNWFBWbUtsODY1QXJVUEE?oc=5",
-          "date": "Thu, 24 Dec 2026 13:29:49 GMT"
+          "title": "«حماية المستهلك» يطلق برنامج «صديق المستهلك» لتكريم الملتزمين بالقانون",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUFIxUFJrb1VHaVZmRlBVaFlpNmlRZ2p3M0o1dlljYkx0dzNyaTYzd213T1ZTVm5BMTAzQjZ1eUwxWU1wVmdiU0ZKSTN4Njlyb3pJVEt1a0J4ZU0z?oc=5",
+          "date": "Thu, 24 Dec 2026 11:59:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "10:06",
+      "updated": "10:39",
       "source": "Google News",
       "items": [
         {
-          "title": "اللجنة المصرية تواصل دعم المسيرة التعليمية في غزة بتوفير الأدوات والمستلزمات الدراسية للطلاب",
+          "title": "التعليم العالي: تطوير منظومة قبول الطلاب الوافدين وإطلاق المنصة التسويقية للجامعات المصرية خلال 2026",
           "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxPbWtVNGtpN3lHUGg4XzRMVXMxVnZzZmU4dXlzODk3VnlDS2J2TmRXUmlUckctd3JtVmhLZFVYZ3ZnT1A0QkRsXzFLcm9LcDdxblBSQXNBbEVvMHFCNUJhTlBBZ2RNSGJ5aTVRNWJ4TWxGZWk3UlZpYS1oaFFUclBvVUpvSWZ3bjc4a1lLejdFMm5ZNmI4dXdQaVU0elVKZXhHRy1iSXp6UlNFcTd5T2ktVTBxRTdfM2diSVZIT1g5dDNRSjlzdXdjRVJNbDNyZTVSYllURTVwWXV3MmtYZE5nY1BOd2NzeGthMU5abDhMdU1ad3RtRWRvVlVZb2pBSXJXanR4OS1XY3F2QjkwSmVoYW0xRC1fRUlRX0xmU201aVE1QlJXSEtIM2tPSlFVNE10SjhNSHJBcjlmZUdNUXR4VGxveERWMVpoekZXYnM3UVVZODNwTmx2T3V0RFQ2REhFMHYxbEhOdDZLRW9sYVc0QXUzQ3lDUTNYUV8ySDVkd3J6RnpiRF9UeTNqaDRDU3FJaG1TMVBmSm5Mdkt4WnRTOEZsLV9QU24xYUk4REl6dHc2TVV4SzNUMFpBb3A0WEJHYmtyN1gyVlFUWV9xeEliZlYxeEZYU1NsRnBCVFFaekpraDBhYXZQYURXVWpPMjF6QXNEM2YxbDlyWlQ1N2xOdDAxUTJCeEoxOTdDbEtabTNpWnI4TW4wMGlRbFZNSXNjX1N0TUV4VkVQM3psN3Bka0tMOUZSSDhPOTlhVHdlTlZDNnlrNkF1YTBHRjl3a25ZTTV5U3NqelpLUXJabWRkdWF3N1hLZUZ4Mm0zRlYyVS1oLWlTbkk5b3dlU0huaVdpVXlybHdQQzhOVTFTQUlaa0l6ZnV6UHNzcHI3dGUzRkZOS1hBOEtKSGVuMzlfbmxiX0hMaFdQWnBLWHNfY04xOEN2anVnc2s1ZU1jaDhOaGdCUk00NWpoZkI5cng0RjA?oc=5",
-          "date": "Sat, 26 Dec 2026 08:02:54 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQN281Qlc2UWxhdjRlbUtPWjJfQlRzMWdVU1JqdE45X0hIMTFHLTk5bl83VmFNT0JVaW9pSVhDZ1JrdG5tMS0zUm1VZURPZFhiT1FKX3RKbnBXSldXZERpYU9VY0Z6YzN0MHFTSExudnVsQV81bWtOX2NrLTZMU19LWjB5MUtNekQtUk9wNmxGNGF6WkdOOXBkNFJDWHh6S1NQdkw3WTVEME8tSUhCcW1CSzNfTThLUEhEcWNraTFwQ05KSE1lTGd6VkdhdUdNaWNsWXR3QVIwS0x2dkRmem1EV2tiRDVlX0pRV0dkX21YTDIzenhpRkdNZ0NUTFVDdDI2WklGcF9lM1VTZVNfdExYM01SV0ZpaUJPU2tqV1VqNzJ0bGpUc29SSVY1VlJ4RWlhWEhQUy1NQ25QS2x3emRQLW5rcGRzeUIycEdSeUVTbFJLSVNua0lUX0FoNXdJSWJXOURZZ2htY1VHQTl6RU54WU1oT0lQUmhGTWEwV2UzU2lBb3lJdkRNSVhaUlRSS011TmdjSUFrb3ZVWXRQTlJIUWVsR3k2ZjdYMTZxTDBLMXNlSTVrZldXOE1TdUREanRSV0hUMzN5d2VBNGpONUI5Ny1uR2dDVm1QMFdOd19YOWc3RWxwTjJuQ050alFJTWpOTDZHMmtmcVh6MjI3Z3A2d1d5dEtQVS0tUk9kdkFjOHh5NlhvRUFkVktJRk9mbTB2T09aSjg2eXhKUVdxdV90VGRSTzRJdFEwa3VaM1NPV0g1YVBYa0RuTzZnZVVWMDVqUDFmdkVvMXd6a2IwUU02T0hBXy1ybC1ELU52QlJuWTFHVGZ6MUwzTUwyYlIxZ01iSHB3UFFVTXF1VzlCbkdBUmRfbzdYUWpnREoyQmlScXI5MGhiekhVY19wYXJ2X1hxWWtBVkVzek8wZEZvN0dxTEhBX3ZUbGlqdnZoMU9mbnFxVkw1WEE3aDM0ODRrSkhydGgweFI2RVBMeEx1ZUt6UEE2c2V6Zw?oc=5",
+          "date": "Sat, 26 Dec 2026 08:27:27 GMT"
+        },
+        {
+          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxNb0k0Z2FUQjlFTDlKT1kzMlItU2VtQTZxSTBkOXdnbUJHTzNfRGtrc3dUX0xCbnRCOE00dWNnVXNWUm5ETUUwempaTHJHUmE0S0d1T1hPX3hHS1NSTHFfMUhmNWlPdjM2MVRrY2lLTkZNOWR5QUttUGI3R0xRNmIwUDRPbVliUlRYcEVYZTVYUkIzbW5ib3ZvX0dXai1sV1M5dG9DV1Y2cmhFMk42NE1aMHpHRzVJZWNLckxtbzQ3NmpGdmNURzVHa1BDa0ZOdGYyYkktSE0wVHNnVnhWb1lrRUxZRk1sWWFMbWpISmE4dW9BTjUtMDBtTm1YQXBvcTVjak1RQ3k0RkdKbFNYTnVaLS1VWTJCVEd5Y0twVkNDRklwSlFxUGgwSi1mcFk4dGtOZ3dybnNDdzlDSGxKRlo2Z3g4VWlvM29uaWZoNVZ3eWJ5M0VsZUxpNHE0WlhkNjlXZVh3SU1DNHF1ejZHQXNhdFB2Tm11dXlsQWo4cGZfcFVQd09EZG1xNzV0dUlNLXg5dVpuTVRSUkJ2QWZDTUpJX2VUX0RweVlyWndRczNMWm43cUN2UDBxMDQ4MlhfRWUwQ3hpbkdCTHBOR1RscWpPdldiN0JmM2JFTXV0YmIxUmRDOEt4VHVvbzREcDhvX3BtdGMzN2t6WnNrZW1kV2xFTFJUVk5GeXVRektONFdCYURZeUFfOUxqb3ZOWXpIMnhYYmxkbnNtYnVGTTZCeU1HcFRVdlZLM0lFNmVZMzVacWREYjdYa2dSUWtrN181VkNTVkN1YmJXYmtyZmJVV1o3cVk4Q0hHV0XSAeIEQVVfeXFMUExiSEZZTDZCSGlsOXdEd3hXckNRQlE3V0psaGZfSEgwekxNeFV1OGw1TGU0MXkzTW92U0YxNF9ZMHVaYU5lcEdhZk1URTIwWVZveE5keDNCWTU1eFhST1QzbUVWYzV6NndfX21jNzY1eGZCZzY4ZWVJMnJ2eDNIS2xMOGZmVmFKam5fVV9pdkdFZEszVUV6OWY2T0VlLUVzVHpCMjV5WEZ6N1BOSE1ac0VCRllrYS1NX0FuREp1Z1ZhcjZkSXVjVmwweXhDcUlDQ3o0VU5zZU1USXlBbGN2NFJqUU83WjE0RVg5UHE5aXExVDRER3d3d1RaZk5IT195NDZ6dVVjVVRNZHl4MUVVQ29RdjFzaV8tQ0E4MkFJeFVYOUtiTkZoeFJIelBINVM1ODFIRGdOZk1VemJtOWhCTF9rRjZYS3FkcnhqX3BYT2l6dWhlUzJ2cjJCZ0p1QjUyQjRJZE9nZzZEZWxSYjBMMzF6VW1zTkR6TFBkc1dvblJTQzdvd3piVEhtZ1lUejdTWDFWLUloSW0yUTBCbTFXUnBsaC1zTVVoWE43cUduSDJuSTZqbzc4R0lSMi1WSmpXVjFUcmhhYWhOUUlrRHg4R0lCcnFFaXJqY0NxYVdRek51cEt6d0lUbC1tZk9FQnV1U3VLZExOakMxcTBYbWhsWjhRZl9WVHMwTlUwelZ0SUJpaDlSV2xIeE1wYlMxZV9od01EYlE5ZEMyV0g1WWdjRzFELUkwSVUyZmltYS1zRV9UUC12RnhwU1RBczdSaU5OdlgzQkUwSjZEUXJEWXlxLUVrQQ?oc=5",
+          "date": "Sat, 26 Dec 2026 08:14:00 GMT"
         },
         {
           "title": "42 ألفًا و350 جنيهًا مصروفات المدارس المصرية الألمانية.. التعليم تعلن تفاصيل نظام الدراسة واللغات وشهادة التخرج ومميز…",
@@ -164,18 +170,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
           "date": "Fri, 25 Dec 2026 15:53:12 GMT"
-        },
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Fri, 25 Dec 2026 15:52:50 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "10:06",
+      "updated": "10:39",
       "source": "Google News",
       "items": [
         {
@@ -218,7 +218,7 @@
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "9:45 ص",
+      "updated": "10:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
