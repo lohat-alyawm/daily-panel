@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:06:06+02:00",
+  "generatedAt": "2026-12-26T12:30:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "12:06",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "منع “الديطاي” وغرامة 10 آلاف درهم.. “حماية المستهلكين” تنفي الإشاعة وتكشف شروط بيع المواد الغذائية بالتقسيط",
+          "src": "العمق المغربي",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FbUEwbkV6aWU3QW8tWEJEWDNPenpZZ3R1R3V0YlB2RG1CTjE3ejM5dzZTMG04VTlfUVY1emdZbGFaTXhaaHfSAUtBVV95cUxOMnU4UGVaSTNIVl9DWllxN2ZXMmgzN19sMFVGMXNINVdQSmRTX3dwb29xRHl6c2tsZVVvWktwbTl4NkVpSUxqTXdXTHc?oc=5",
+          "date": "Sat, 26 Dec 2026 10:00:10 GMT"
+        },
         {
           "title": "حماية المستهلك تسترجع 39,500 ريال لصالح مستهلكة بمسقط - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
@@ -121,18 +127,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOdjJmMXZrZjNwdjBobC1mYlg0UXBBbUxuRFcwNkk3eXlSRE4zcWZYTnp2SURvS2lQNF9OczkyUlV4RWpsSkdmUWNFOVRSZE1fZklBa0lJSGlsM1labjJwX2IzNDJZTFo1N2ZwOXlzV0p6SjJzSFMtVmdEWGE4ZkpZb1hCWkQwYlJ3VWd3dDZHV2gtc2ZWV3Rlc3JtdEZwNEE4bDNIcGN5QjVEQzIwN2FTLUJZUXQxOTJqeHg1cW1KN3FSTHhma1prVjFwYTF1RDRUM213dWRXZW85TFJHekM3ZGZHcUJoaXFVSUxvUWhZMnFpNFV5UURDMll2NzVDbDBfeVp2dEhpb2p3S0pSMUZpTm5uMUY4TWN4T0wycndWQ204RlY0RGpsOGxvTWMtMWV6VXRHcEMyZ1dzRjI2bkpROGlWUzRhZjNjeUh5TkZVM0dKazVEYm5iQW9fWnVlWlFsUllmVzQ5VjQzcll6NDRublRqYWFmYm1VazUzeUg2T2NtLWtBQWR5WXc4bFJUWWFxZzVQT1lIcmVEMVJMWnJoY1Q1NHJlUlgzNXA3aDcySkg4dFRKaDBkUU1tcjFCUC1hem94Z1ZZcWRPaklkcTZhMU1rM0JQcVAzbE12em9kS0R5ck96bG5N?oc=5",
           "date": "Thu, 24 Dec 2026 22:32:14 GMT"
-        },
-        {
-          "title": "التموين: تحرير 512.6 ألف محضر رقابي بالأسواق والمخابز والمواد البترولية خلال 2026",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXBRQV9XSXlmZlVkZkkwSjlYWWRNRFpnNmUxejVwSDdockJUQkxWakxHRnNlWUoyTUZXUEVQOTVudnJHcWdqTUxaVTdiUkx5NDJRczFIcUxoOTFlTzJQczRmUDlEREtKTnk3UVNJQ3Byem5SSEtVRGZVaVY4bkxNRnNKaUt3Z1ZxZ2RlZUNnUFdCYXNGSy1TUlZXY2NZUE5vZndRa1RZMlRLcFoyVG9Oa0h1VkNlYTIwOEJCempmS3lhTkpHTFp1MkhTMWxuMnlzYXktc2lKdkpIdTl1UktKNDctZTVNRERrb0FaMl9IM09rYmt2a2k2dm4zY1J5SUlKQU9ldVdjeTRacG9aNUN5aVhIOA?oc=5",
-          "date": "Thu, 24 Dec 2026 20:44:53 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "12:06",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,27 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "12:06",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يحيل مدير «بيطرية الباجور» والعاملين بمجزر بي العرب للتحقيق",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yY3NQaXh4bl9pWElmWlZXSzJVVjFUd3hOVk1Dc2lkWDFpYWlqTTc3dEZ6N1RFazA1MW9Vd01fTW9ENUoxVjlBRXFXNTg0NnRUQUVGYzFWMEwxLXp2?oc=5",
+          "date": "Sat, 26 Dec 2026 10:17:14 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يزور كاتدرائية السيدة العذراء بقويسنا للتهنئة بعيد الميلاد المجيد",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQamtBclhaeHJ3bnY2bExzMW1TUXBuSmtxVC1faFlSUk9ZdmV6aUJlRExTQV9RWWZ2QVBnTmhuV3FObEtPMFdGN0FHRDZ1eDBReXo5SExNTzNDa3VRVy1hQkM0NThpSjhsVlI2UVJac09VQ0pEMF8wLUJ5QXZocnRmdEd6YUxpSWViN1hXazk2UGtFVjdMWWRpT2hkWTk2c1BRQ1dNV3JPLXBGNGpkV1JSWUZxdmNYMUNqU1NKLVZZZEV4ODBmVUJ5X3VyV0l2S1Jvd1g5aEZnNklKaGhtcm9QSTl5elZpTkN3bXYtWDJmdnVsYmhqLWdPNkZzTnBEYWJfdG91VHdQRVU4VERRRUUxYTdZZlJTNXlBUHJlX1ZJallTTGdhLUtSVGsyRlNXQkFmSU9wekF5XzVLSHQ5b0NrQ3c4M2JOR25TSzZFMzk5TGhOelAtMXFOMnI0cDA4ZXMwLVh3cnFOV3BUQ1hnbWM0MWhXRFo2LVVzV3d0S19kYnVvZGhRb1MyMlAzTVF2T29TMmtJa2cxbGlEZVFENThWOHkzNTQ4ejV2OVR4WUVjUkJaM0VsWmtnbEFjRTZ0cTYwMjJRRDIyb2tnaWRFMDQ0RHVzUEtMWGg2YWtHS3lCS3I3SmZKNkhqaXlka2JEazc2WDVHaWswbzRGV3FkN05mQXBxY1RFZzM4QTdKaDBRYTl4N0pDYW5tR1RmRUVab1pnS0xOYXZ0aFotT09RRWNaV2FqWkdlZ1NWLTRkbWNsbXNqWWJiQ3dYNk9oRG9HRzY2ZXFrUGx2aks5MVZHSmhGZDhzMTBSWTTSAeIEQVVfeXFMT082dXhHRkFGTnlFcmp2Q0pPX0lhR3BEc29hQzUyNXBjblVPdXJPY3NSOEZTZ3hDS0FBYkNONHFlRENmQ0hCUmQ2TjY2WkZsYWgydFA4QTB1NHFSaGVMOHhybkxEQ1g3T3h4amNGTDVKeDNVS1lGYXgtREl1TURVLWN4VmZVUndtcUpHOUExZHBSRmc4OTZONFg4OFd0OV9Fc2puSGZwcEFtOC1YWXRvLURKb0FYVHBhaE8zNXVwMDJpX2lPZDR0V1BlNVR5RzktQmpBbkwzWjNXUndkOE5rMnpFU05ibVR2cTlQa3VPLWVhYzhwcHJhR0hCc1hjVEZnZVZiR3JRRVpIWVBRbVFCV3JnRFZuSUVyOGcwaUx6ME84SFMzSFdnMG9Nb2JnSXFtTHdnZy1nSzQ4TU9ESGdQVHluZUc4Z2o2WDhzWnVfREM3a2pxdi1yeDc0WnBkOXZYQWlsYkVzek80Z1A1T0pYYXBMQmNNbFgtdjhPMjJ6b1NXbmxsckRyV3JzX1RFeW1XZ2Q2R2xWWnp6dzlHTWpDVXozNV9CcnZnZWlyYndxckxqMXZUTkJobXVWT191N0tzSzVwM1YtNDJHMFR3aExoRURqbVZkVzdIU2k3QWNJNVVzbzYwTGtOMlNuRTBsUzhfZ1hzaFhMTGtweXg2SHRUbzM0enVGei04NkpLSTZOdExSU0p6eDdmNXhxNm5Td0ZvQzJ6OVA3b1NrdHlnME90alIzcjBOUXlhc2c5UTRFMVYzMUd0VWFtNWJHS0NLcVM2b2J3QmpTdVNHbm5Kdm1KQkZLZw?oc=5",
+          "date": "Sat, 26 Dec 2026 10:10:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يحيل مدير الإدارة البيطرية بالباجور والعاملين بمجزر بى العرب للتحقيق",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxObVRUWE1KdWtRbm9nSEhWdF9uRXRGYm9qcDdqUVBsUzRVTTJydEJzdjBKMkJhRktlUXVHMU5xWUVHNG9QX0VfdVp6c09FZ3ZaMEhKWHFNM1ByT09sclp0YjNjc0lMcjdMay1ZMEFxMWhGajUzV3BrZHBkWkI5N0JSMnUtM0dCckRkOGw0clZSTHljdDZWLXhfUmI1N3BqOHdNLWpWZ2hJTUJkRVZwbXplUVdRV2JHdXhjdGxETUQ4M2stZjA5Z05sSUxwdXhHQVkwcFZYOHkwUGNzQW0yUE96UnlGZ2M5YTRReTIzSWNrZHZYajZyYWdQc056Q2tHREhEVnJUdzMwMkY3WmVTai1JVnVaWFFYTmdMYnJKeEowVE5SdUFoN2VYSGJ4bld0b2NIUFl3S1BPY3JoYmE1RDFTdTFtdy01U3dDOFRBYVhhZjN4VDdLcU82NXlaX3Nkc1QyekN3SzF0SXgwQm9HSWJkREo1a2hCMk5rVF9JajZJbVU1Q3Q3SWVDOWxwbzhpRHNXaU5GSWdTQ1ZjMmRxS2d2dFBJU1hNMVdkdUF0Z25HTkQyeG41NXlrODlaSklUb2ltVXU2Q0tKYVJqbDBHTmpqUzVXTGN2cW0yck5mWkRlbU1CY29mNEFPN0RBVnJHbDgtSUdJMU1keENKSVJXU2FHRUVwRXVPM3BlMTBDNURvM3JVMWxkZkRpTWFhaTVndDQ1a0o0S1RmLWxBeW0yTWVjelNPaFljeXM4MmVPV3hsMUZnMjJjN2xj0gHCBEFVX3lxTE16LVktVnhUUGF1T1paTUVDQmowZlRqNENBX2VEOE9zNDVrMm5VOWJKSXl6b2EzQTlDQi1wSUlyZW5nZ2pHLU8zUkh0emtPdVVvX2RRdF9mVXZUNktEeEVFd0xDWnc5R0ZKTlZoQmxmbXRKR0JQOVdUR2RKYVQ2MnVaN2Z1Q0Jxb3hPQ3lLUFNUdlVHUDVWa19GMUZPdnNITG9rM2x5M19XSXdYYnh0TjQ0TWRTWFZTWXdIdjhlcW9RYmpPdkktYzRORW5IUWNkYkc5VmhpbzB4Z0FoaE5Gc0toajZFN1lmQXpVb1VqWVg4TTF1U3dZcW9hRWRtcjBvdktZWW4wX2hJSGh4YVF3YXVSSV9TdEF3Z3UzU0VhUVJGdm90VU43MmxGSDFlQUVPazQ1czlxUklPLU9FSTdxZTF1bXR3ZGkxMTJHOUQtdUo5R3VyRnVabFVqUGRkUHl3dGhyajVpdVdOQzhjSDBrbVMwUjdCcmdmaW9XajNpa29UVkhBa3p6aUxiWlY2TUhZcmRFVE0xZTJianJKb1NaYnlKNFVaN1hNSWE0QTZVanFFYU5XM3ZoWUZ0Y0ZzZEUxRThIMC1qazJOM3lVeEI1cG5Ib09WTklWWjB1b1k1ZkVnMnlFM1RoUGdyMl8yUlVQMmtMQkNxeTRRdGNfV1RsT2ptckxtX3puaFNpZUlxYVVRdDdsc3dJaHdsRzBVT2VjMnRoMDZOLVppSDdZeG1Ccll4anBnOHdOeGhXeGVxeEN5QmJR?oc=5",
+          "date": "Sat, 26 Dec 2026 10:04:00 GMT"
+        },
         {
           "title": "في جولة مفاجئة.. محافظ المنوفية يحيل مدير إدارة الباجور البيطرية والعاملين بمجزر بي العرب للتحقيق",
           "src": "القاهرة 24",
@@ -195,30 +213,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkbnlEWXZaN3Y3TzRYV0Q2ZGUxNGtZZXlQTlhISjRVd25GNXRGTlQxQklFa3lpMTBZemNCMU1GTUNRU0pyeUFuTEthb1pPem5nS0ViRnFXa2lKWmdZ?oc=5",
           "date": "Sat, 26 Dec 2026 09:25:32 GMT"
-        },
-        {
-          "title": "انقلاب سيارة نصف نقل داخل أرض زراعية بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JR3lUN1ltVU5SeTFxVjk2OFlmaG91RHFrLWE3LXRRSHZmSlFudHJWdFF2NjNyVzdxNEhQTFlsZVpjdm9MdFNj?oc=5",
-          "date": "Sat, 26 Dec 2026 09:16:00 GMT"
-        },
-        {
-          "title": "حزن في أشمون بالمنوفية بعد مصرع شاب إثر حادث مروري",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQdDJVc00zcFZLN190d2FNM1hpSmFDMk8tdF94Uks5X2tZcDYyN3k2ZG9GNmtIMHFfY2NVUGJiQ2ZVSnY5UTVUV0tJbWh1UUxwMW9ONmI4UnQwelJlV2lmSWh4OW0xLUkzUnRKVzlXVUpHbTFXb0RsdURUV3NxTzAzMkF2dkdFcWhsZk5SRHRuVzhZWTdiN0tIeDM3QWQ3d09KWVN1SzBkWWZuaEphd25XRkdjNWlnWGlWOWg1c3J2eEV3X2tzbndCRVplRHhrWTN0dHlUenhPTFR0VWg1enZlOG1OSWcydGhYZGl1NVVJS0ptbERqdVJXN3FyWjYtZm1TZy00Z3FYN2xzNC04T2tsQ3JmcVZCN1JYS1EzLVpfNVBIZlpVZll6N2VOaGRuaGlfem9GQWVUU0w4WXRzdjhSamZJMy11c1lMOW0wZTI1dEF2ZF8xTE9GMTJ4bndsMU55WWhLMnh0ODNjUUluV0FLZS03UnhaQ2FIX1pCNGs1TmlJZzBGZGF2bmU5VnJJV2Q5UmpQQndwSnJROE42aUFSTW5sb1djNWRuZkwtYVFVNndsOTZKamtudkd0LTRWQ1pxSm9WSjFmYndUZnRR0gHSA0FVX3lxTE44Wkw5SXVwNWlSNEZuenAycnFQY25VVV9qS012VDMzeGZpLVV3cG5IMVNFc013MHg2dGREV1dFek9RSmR0U0VfbFlQbEpaeTB0VVBXZFNGRjZhR0wxYmtJVmFXLW05Q25MYW5ZVmJzT3RjcWJLN0hnc3hXM293UnlaRk1ub2pDMFZESmtrcFZEOTI1RDRtdXp5dGVsYmtSaUNMTDJETjNpeUtnYnZ2WWRXOFVQUEk5Zk5Vd01VOS14eDZkZ2d1b1FvWEZ4MDNKY2x6VVZNTk4xd3UxM081Qjl3OHdadWtnQ0JMM09uZWViVllxUVFia285czV4M0pRaUFKRDA0c2JtMUdNaFFQODh1bDlHTzdWaklDTlBhTjhVSlRJYXo0WjU5TzVESlIxNVgxYUdiVFRTR3k5QU5SaGx5WDVnYnIwWk1yMEJwQTBHUm9XSlBPNHlocUliQ2lpUnZ6LXdmNGgzWUYyYm5KRDhMQWR0SXNRNlE2aFFPRzJXR1ZoWm53RERqWFBRZmx1VVRBZllZVnVQNWZsUm5hYVJSbHpYU0djdWxXT0VsU3lUSFBQbHZlb0FzSnp6OEIzSlhneG9VTy1tS1FaNVlvNnN4UkE?oc=5",
-          "date": "Sat, 26 Dec 2026 09:02:09 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة فى المنوفية اليوم السبت.. الطماطم بـ 25 جنيها",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPaGNDLUJTdGxhdUpicWNVS1c0b1RtdHNPMy1pT0VraUVZRk1Vcml3eVJBLXVyMDVVeGNiM0RuTzBXdlBCR2ZiUFNOWlI0MEZjb1dKTXhLNl9pbXNqbTZuNUoyejU4ZFZaOTVpYXJ6TDM2bmR5Y3RRNUdVUzJuQ05TdVhjNTN2RmtSTWo1VDB0aXdnRi15TjhFQU42RGxQaFZlMFgwQkRhYVNnampkNUw4T0FNdzB0V3BibnZDS3A5amtuUXdNY2Foa2diRjNnelN1bDI2NmdCbWY3cndmSjdYT2VCSU1nTlgwakNrSG4wNW5McjQ0Q2NscXJ3alZwWWpTZjl1RVN2Y3p4TzFxWXpna0JPQ2p6UllkSWVVeTREMTJZWndQb0FpWmpMME83a1hKQkQ1UnlqTkdxQVVGOWRNSUtHX0hISWZSR3FMSjhtZGRTb1F1azl1Y2hDZlBoeUNzTmFzTGpERDFqcjZkVnNYdVJUbkloUkFHa2hjT3g3czBzWkxYai1Mb1ZPMEZBcGptanVJcTdZQXdwQjFGNmo0NUdwdFFURUpucUJIUjlzaU1SdTNJT0Y4Z0FuUnQxNzMydnVWX21tZHJiR2pFeXNCNkxONVhBbVZjXzdqVVlncUstbVNuWXRISHE5QXNSa2gzdy1yRE1TeGZZbG96SXNjMDRn?oc=5",
-          "date": "Sat, 26 Dec 2026 07:52:59 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "11:45 ص",
+      "updated": "12:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -229,12 +229,12 @@
         {
           "k": "عيار ٢١",
           "ask": 5630.0,
-          "bid": 5610.0
+          "bid": 5600.0
         },
         {
           "k": "عيار ١٨",
           "ask": 4826.0,
-          "bid": 4809.0
+          "bid": 4800.0
         }
       ]
     },
