@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-26T14:40:24+02:00",
+  "generatedAt": "2026-12-26T15:05:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-26",
       "source": "FilGoal",
       "items": [
+        {
+          "t": "14:30",
+          "home": "أستون فيلا",
+          "away": "ليدز يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
+        },
         {
           "t": "14:30",
           "home": "شيفيلد يونايتد",
@@ -16,12 +22,6 @@
           "home": "بولتون واندررز",
           "away": "بيرنلي",
           "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "14:30",
-          "home": "أستون فيلا",
-          "away": "ليدز يونايتد",
-          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "17:00",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-26",
-      "updated": "14:30",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "14:40",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-26",
-      "updated": "14:40",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -175,9 +175,15 @@
     },
     "mn": {
       "asOf": "2026-12-26",
-      "updated": "14:40",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يفاجئ وحدة صحة الأسرة ببي العرب للوقوف على مستوى الخدمات",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54WUhBRUEtdG1DUVYwZEQ0cmx1MXZtMTJXdUlSUGlJdnQ4UEkxVjR1VXpzT2ZucC1ITkkzeEpaclNRTGFTZFVz?oc=5",
+          "date": "Sat, 26 Dec 2026 12:50:00 GMT"
+        },
         {
           "title": "باستثمارات 300 مليون جنيه.. محافظ المنوفية يتفقد مشروعات الصرف الصحي بالباجور",
           "src": "القاهرة 24",
@@ -191,34 +197,28 @@
           "date": "Sat, 26 Dec 2026 12:20:29 GMT"
         },
         {
+          "title": "محافظ المنوفية يفاجئ مجزر «بي العرب» ويحيل مدير إدارة الباجور البيطرية وجميع العاملين للتحقيق",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pRWNBbnFUWlJVYmEzTzQyQ284RC1SUWRCUjhtVVlZNElPdU11V3VFRTlwZzh1ZmxvZXlOTXNfM3J2Z05MY1dBVWJhcW8?oc=5",
+          "date": "Sat, 26 Dec 2026 12:20:00 GMT"
+        },
+        {
+          "title": "باستثمارات 45 مليون جنيه.. محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية بالباجور",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PX2VmcWgwSFpMYWU3RzN6WVFadUhUbXZ0VXZWeHZOSjVGNko4aE5kUGRuVEYyTzYtaTNPcEY1cnk4Y3lEcmxr?oc=5",
+          "date": "Sat, 26 Dec 2026 12:17:00 GMT"
+        },
+        {
           "title": "بتكلفة 295 مليون جنيه.. تنفيذ 87% من مشروع صرف صحي «بي العرب» ومحطة بهناي",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ub1NvTm55WndpYVROLVdxYjdQOUZzamotNGY3NWpXQ1RFWHVrTzZnSzliYWstTW9fb1ZLRVVDR0hTREZmTUh2N3dGNllEeVhGejIwZWZFZ1p3Z3Fz?oc=5",
           "date": "Sat, 26 Dec 2026 12:14:39 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد إنشاء مدرسة كمال الشاذلي الإعدادية | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xSXZ6dk1FcV9sUXp1OWFLenpMTnNWQnhiRkwtcGh0YVZPbU9MbExWQ2xoZEI1dWh3RGhYdElYU1pYSkROZnF0Y280YzFxOFZzMzByT0NR?oc=5",
-          "date": "Sat, 26 Dec 2026 12:10:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي «بي العرب»",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CdkxYZ1FxbzRzZ3BwUUFyOXpia25Ndlg5WXdwbzl0UlpEVm94YzNrSUZ5X20xTW1NaU1idFBSTUNPSEJyMUVLaktKMzM?oc=5",
-          "date": "Sat, 26 Dec 2026 12:10:00 GMT"
-        },
-        {
-          "title": "قرارات عاجلة لمحافظ المنوفية خلال جولة مفاجئة بالباجور | مصراوي",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxOcnU4Z3BFemxNQmgwdHlSRmlnclB0OUd3SnB0NnR4LVdHRW9KWHI1WDF2aVNYZWpYTU5NMmFMV0s2cEFEUVJDanZhUExScV8yQUFvQTBPM1Z5NGE0d004UkVVMkp2ZDNmSXFxMGJSMDdNNHBQWUVZczNEUDhlVS12aEJqTGNIYzUyRldmenh3M2xHbVF5akI4MUJWRVZoZ1FrN3hyNld6aHUzSmlaTEhpdnRkOGZqcUZuMkZHOExEd2trTlFrQ0RyUFkzUVh2MXI1SnRadVA0R01OdVVDQjIwelFxODBoZy1BRG9HT0lTVmVRRmZXLWN5WDFIZTlWNmlLa0N5bEtkWDBJMVVVN3ZoZ25IZ3pBU1ZxZVRBTHhnemt4OTc3YnFYeWxYWmxtR3dTQ1dObWpicFFfRDljVU12WS0tWWxvSS00d2JnRE1QTEh3aDlDbHIwSjY0V3ZUYmt2S0NLWGw0YVlScVJnY3dUSkkzaVAzcjRxX0VUdWxlSU9rSUpDSWZpN3VIQXRqa1MxeUYtdlJXMnpaOGw3UUx6NVg2cHF3R0RMT0Z3LUZsMXpfemVtYTJIdVlseEI3bDhVblhhRGtEd0FYU2lqb05mdTRxZjdhM0wyZy1OVEQyc0NmcEo3SDdHWHBrdnhZeV84Wk1IMW1RRUtDNC1qWUN4SGtNWmU4VlFkeHI5aGhIeldZWkZQdEVyRi1GcFYyOU5haGQyQXNPQlRMUkhiWDdwaTlCMGp5OHQzNnpGb3pnZ0NuTml2dmpxSGJmaEV4NWw3QVZ4YUFqSGM2NUx1UDh6eVMwVkRGUnprNVVvdElnV0xxdWhyc1BrWlhJOFliWnJYMVNYWXlndU5UWFZmZFZ0eGJGZ3pZVGNodlhXVzNQYzc1eFVZU2tldVZGbHA0cFMzck5HVVV2NGY?oc=5",
-          "date": "Sat, 26 Dec 2026 12:08:39 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-26",
-      "updated": "2:15 م",
+      "updated": "3:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
@@ -233,8 +233,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4821.0,
-          "bid": 4804.0
+          "ask": 4830.0,
+          "bid": 4813.0
         }
       ]
     },
