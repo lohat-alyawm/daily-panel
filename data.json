@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:39:40+02:00",
+  "generatedAt": "2026-12-27T11:02:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "10:30",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,14 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "10:39",
+      "updated": "11:02",
       "source": "Google News",
       "items": [
         {
           "title": "جمعيات المستهلك تحذر من تخفيضات رأس السنة بمواقع التواصل الاجتماعي",
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaHRaOXU2by1yVkRxOTVmb3pyY2FON1hXQ3h0UzlsVVRSdVVmbVFtZVltUjZuaTFYd2VCZG1NNU9ycUwzZUVJTS1laWJUaVk5MXVrajU2QXpHYjBYbGtHRUhKeXF2cDBic0puZ1pZVE4tRE1nRjRwX0VnWVJaT0o5d0VObFdpTEQ2MFlOaE5BOUhlbjFjNlpiX0xBNHVBTzZLbDRtWnR5ZUlNUC0zT0RGWGJPbHJXcEszZEd0MkEtSktBeU1vcTNsdHppTDFzWW1ZMHNyNFRuaHBJU0pYVGRTb3VleGMwQkpDdnNRbTR4RWZGZ2h6WGlhNmZCY0Zmd0J1WFJ1ZmkyNFVKMWwyTS1zZEpaNnl1RG42aV95SklCbmV3WDVxd0E0SU04d2NBaDAtZ195c1RmQkx2TmFQbnRHZ2p3V1RKMkcza0MycGJySQ?oc=5",
-          "date": "Sun, 27 Dec 2026 08:03:45 GMT"
+          "date": "Sun, 27 Dec 2026 08:04:36 GMT"
         },
         {
           "title": "بيان صادر عن الهيئة القومية لسلامة الغذاء: المركز الإعلامي للهيئة القومية لسلامة الغذاء يصدر تقريره الأسبوعي الـ49 لع…",
@@ -99,16 +99,16 @@
           "date": "Sat, 26 Dec 2026 18:03:26 GMT"
         },
         {
-          "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
-          "src": "Detafour",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
-          "date": "Sat, 26 Dec 2026 12:12:11 GMT"
+          "title": "محافظ الشرقية يدعم مبادرات \"صديق المستهلك\" لتشجيع الممارسات التجارية المنضبطة بالأسواق",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPUmk3VVJJZDRxdzVuOUVMZ1NtWS1zdlZ3R3J6UDc1c3JhSmdwVkgtQUhGUTBDQTVoM28yS0hlREctUzlJcU01WF80Z3NRejhIY1RlNzA5SUtsTkxpVUNoWHd2RUN0RHIzWEk0eGhOTXpib21SWUw1U1pxbGhUOFAwYUZSMncxVW1KV1hEWjRZdlNFZUxkTlZkTW9xdVRUdDA2VG9WODlqdHRqSlB1ZG5Namp1bDRTSllNQ2ZtRUt0TFp4V1J6VHR3RG92YkdZbTRFU2ZJU2xHS0xaaC1oTS1GMmhTUUJPY21naC1YbnRsSlZlVzdnbDZ4UnB5ek9pYlZ4ZTZKckNkMC1iQ0t3VTRqUk11YVQ1cXBsUkhfRlppUUxRUkVQUFBNLVhIam5PV3ZfVUJpQjZjS1BxQjdRRkthazNfQ2FnbkxOdnZjaU9Rb2F4M3VnZ19hcXpuS0l1c2lZR1ZVV0xUUGxUVE9ycXY1Z3l6d3pKVjh1bzdBZGt3SW9QTGZz?oc=5",
+          "date": "Fri, 25 Dec 2026 11:18:36 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "10:39",
+      "updated": "11:02",
       "source": "Google News",
       "items": [
         {
@@ -122,6 +122,12 @@
           "src": "نافذة على العالم",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PeUxRQXRoOXF4d2h0a1FTdmRoZE1kU1VNQ21pWFZCVkdDM01FWG5EajFBN3Z5RU9QVGQwYk9URmpVa0Q2NWFUamhTZUFfdkliRVHSAVdBVV95cUxPOUdtUTlCREtaQ19LeExVSmZEeE9xeDlZVFZFSndJTWF1bVdTOWl4NGw1b21uX1duVHphM1hPZGFuUXJSekZmLWNoQUgtcUItSzRfenFmTHM?oc=5",
           "date": "Sat, 26 Dec 2026 23:44:02 GMT"
+        },
+        {
+          "title": "تنفيذا لتوصيات منتدى مصر 2026 : توأمة بين التعليم الخاص و المدارس الحكومية بالمنيا ورفع كفاءة المنشآت التعليمية وسد ا…",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMiigpBVV95cUxQRXdEZ1hESWhOSTZoMDhsRUY2OTVITGgwNXFENWN5OU9EUTMxd0tNajhnN2hzVHFST2JQejVBb092clRod2owSmtNamNXVVJpVEhuS1E2TU5TN1Vzc200d1RnTS1sT0tPb3l1Ri04T0FoMk5ub1BEZ0owRUdpa1J1aUFOQmRNZklvRU02OVdyQTlfdXFJSzBzOVBvamFMNHNMd2dvTnI4Z2VQTWlXR09CMDYtSWlhRlR4VUd0czRDU01PQTZMUkltX09paTNPc2VmbjM5NFJsUFZaTGRQdFRzYzk0cHhCU21pejBPVWdDTGppMV9acTZKSXBhZEpOUFlQcVdDMmVDeHpDeFNQbXlCRWJZNWtueXcyaVYzOF9yMmlwSjlmclRLLUpINFRMZGIwTFQwOVFHRXZ1MTVUVC1ibnp5VnpWLTNJMjVoUnk1SG5sckwwNFhaU2pNaWRmT2lxeUpsRENBcm5vUHMydUNwNVVQa1pSNUlJeTQ5bWthR0VybzFnT05XQUtkNlZyYTl4V1hLY2F3VVVqSVJpdE1kLUtwb08zUWxmRWFCRlZWSmhZd21wRTF2TzBuZkR0M0tXaU1GTVpyUzhuY21EYkZqa2RfcDk4ZVBpSEY0TVBoQUNVVlV0QTNOU3lfaVRoTzN5SXpMbDVTaHRxLTZpdzZUcG94TFcyemNiS1FyN25fS1Y3U2VlSV85RUJsQW9ZR0FOZ2lyOEd5TlV1ZUhFaEdvbWZqUFFGRXpCbW96MkdfMzUyS3F2LWh1bHEwUTV3cHpDUFM1THFacTlZRlR4T19sOXFXV09TdHhLQ1VMZnhfM1NEYlVFbFVQc0V5amhBYTFMRlVWa3Fja0g0eS01Z0NGTDB0b2xhTU1lWWN1azBtbWRldXZlc003SUs5OWI1U09rMFM4NkhHSHlsYXZHbFF5T3pKNE5hNGwzTG00U0VEYW5jSVlldHVtSXEtSzV0TkRBT0xSNEdSSzRLa3FZTVhJTXM0RmgwX2g5VXVzQ3hLeGl0cnUzTkZmQXk5S0laUjdjYXJYWjhvVnZtNGhxQTFETWlxTVhsZmlhbkxTbndxYmJkZ3lQQUlOZUpxbXlWd0lPRm1aWDBpVUFTQmNSVDU0Z1J5ZUtQdDROWWpCRzZ1M1pRMnBLY1E3WWIzUkQ0NDFybnNfRzg1bllBb19uTmVJZTZ5MmNKYm9JV3BkTlhPZ0xBTnhENGItSElScUtabEhkQ0VIRW8ySExKYzJHNWctOElSdXU2UWl0NkxCZzQwMG9NTTh2Rzh4eXNIcV9CRWFtWTF4ckZYOGhBUHlMaHI3YzFwd0xaQmlBNVFEaHVwUGZ4ZUN0X3lxLU1NVE1zdmhVeGlrVWV4dnRBM2Q0bk5LNkNNR0RJNFU5NmdXdlZpU3VsLXZCdnRVXzdvR2tKOHBHVmFtLURYUERqMEhfYi1Sbkg1aEhtSzFFM1hyZWEtV0hyWlBkNU9nMXJiME5WSGRPM2R5MzVaVk92a0lLaEttQzE5TVFCY2lPRjlkSzBkMWRvMWZZekhPSDVXbjlRdk5SYjV6OGxudG5sM2lITExQSEF4R09jeGU4NjhSSldlLU04UXBoTmJyTnBXM3dndXFEbFY2MnhWb3BUY0RvVlh6ZDlXSlR1Zl9DSWhHZ3FXS1VCdmt6encyNG1MUl8yS0pQdFAzbHRnczJic1oxS0JQYXRPaUhwNmxVemc?oc=5",
+          "date": "Sat, 26 Dec 2026 22:04:23 GMT"
         },
         {
           "title": "طلاب الثانوية العامة يواصلون تسجيل الاستمارة الإلكترونية.. أكثر من 600 ألف طالب انتهوا من ملء البيانات.. التعليم توجه…",
@@ -140,19 +146,12 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
           "date": "Sat, 26 Dec 2026 16:03:00 GMT"
-        },
-        {
-          "title": "مسارات البكالوريا المصرية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQV21NSDhjZWEzRi1mM3F4ZEN1UUN2NzBXRGpkTU1Lbzh0R08zZHNWRDFsMDlQZ1N5aXJieUtUQTY2SlNMMG1QQ281VHZReThVZG9ZQlhlT3ZtLUNseFo5RmI0WldTN2dtRkdpWGNfUElJSTVQOVRzc3VIWDRCQmozbDRkV3pRb3dWT19aeXMtSHNsaWNTSzduVnlXMmhyMTZ5dEVad3BuVUhTNlBpMVBVSGg3QVU3dzJUTjNib3FRZTVGRWdfM2o0RjlvUXB0bG9RdE9ZTWJxSmNNSnVPN05zTHR0RVRDLW5JMUt5eVVCWHFPbEFhYWlQdUVsUmhxVjVZbjBiSlBDaFY1RURNSi1sVFdGZEJXbzFVajhBYTB3?oc=5",
-          "date": "Sat, 26 Dec 2026 14:04:37 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "10:39",
+      "updated": "11:02",
       "source": "Google News",
       "items": [
         {
@@ -164,7 +163,7 @@
         {
           "title": "ضبط عاطل قتل والدته بسلاح أبيض بسبب خلافات بينهما فى السادات بالمنوفية",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNdEFib3kxSUNYUUxzRzZYd0hVa0l6NnJjb1hYYVowWHhOcVVvTG9fODc4SmlYcU5jMVVuLUdaaHFQenR2czlzWk9vbWRocXE3RW5KTlZyLWJJaVN2U0JmcWNfdy1jbG5FekF6NE55RzFUR1VJRXM2MlMyRkVqcWlYX0tFY3hsSG04TldqTkVzaXNoZnlmS3hTck02U0lCdGxnMXMzUG0wYjBGOFNyVW5YUXZ4aHNtZ3JZUWxxa3l0ekNEbWxZbWxoSFNNek9FdS1OaVdmT2FRMmpsMXlqbmk5RFh5R3VEem16SVJfNTZPR2s1QW1wU0Q2cXlhNVRKMjFrTHJidUlBdWxieUpDaE9CVlBOb0ZRZ0J3TnkxQ2VSTGhyYnU1S2NCdVFweXJnaVhSTVNMeS1XU3Nna2hDZkFOdzNid29HTl9zZExfVW9acWFsTXJEM2tHN3UxQW5adXAxb1p6a0hleThNcnl0WjkyV05kUmdtMDlzY2VjZEExNG80MFVUTW9qX2dNQjAydUNFMFVHZ0NHVWlJa0R5Vm5HTkNsNDhLMEZoNzJsc3BmYloxYkVkcW1sNVZUQVl5OG8?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNdEFib3kxSUNYUUxzRzZYd0hVa0l6NnJjb1hYYVowWHhOcVVvTG9fODc4SmlYcU5jMVVuLUdaaHFQenR2czlzWk9vbWRocXE3RW5KTlZyLWJJaVN2U0JmcWNfdy1jbG5FekF6NE55RzFUR1VJRXM2MlMyRkVqcWlYX0tFY3hsSG04TldqTkVzaXNoZnlmS3hTck02U0lCdGxnMXMzUG0wYjBGOFNyVW5YUXZ4aHNtZ3JZUWxxa3l0ekNEbWxZbWxoSFNNek9FdS1OaVdmT2FRMmpsMXlqbmk5RFh5R3VEem16SVJfNTZPR2s1QW1wU0Q2cXlhNVRKMjFrTHJidUlBdWxieUpDaE9CVlBOb0ZRZ0J3TnkxQ2VSTGhyYnU1S2NCdVFweXJnaVhSTVNMeS1XU3Nna2hDZkFOdzNid29HTl9zZExfVW9acWFsTXJEM2tHN3UxQW5adXAxb1p6a0hleThNcnl0WjkyV05kUmdtMDlzY2VjZEExNG80MFVUTW9qX2dNQjAydUNFMFVHZ0NHVWlJa0R5Vm5HTkNsNDhLMEZoNzJsc3BmYloxYkVkcW1sNVZUQVl5OG_SAboDQVVfeXFMUGRSbG52bG1OUlZNdnF2X2R1eG04a1Rwb0sySzZZWkJnVEVocTZKTVBMM1NYcTJyQVRvVUk1SGNoS2ZaSjlZXzZYNG1EVTlvR3JJOGRzelp0UUlpMi1MLVBXS2JKNFR6Zjc0QTVCQW1nYkhOZTZRLWF5SXdaV1cwbThyN2VRUGlEWWFlNmJJVEM0ejQ4N1JOWkhrcE1NT29xTmdNa1dPdmVLX3labC1idGZWdWJoVThWYjdXb2VwVkVUZlR2UE4tZkcyM3l1dkRPZ3RlNjlwZE5oUHcyTzg1eFVhYnhYMW00OFVpamVnZzNJT2plLWtQSmNMSVpnczlUVm1rbHZUWXdNbW1FMWVNTmJMN2VHc0VmTl8wYVV2SEZEMVZxU2V6ZU00Q3dIek9TQ0xVbVczaGlzRFVpa1VxZUtKRWp3eE9uckR2R1Y1UVhaWUtXSHAza3hZYUcybVdsTGxMY3Y1ak90RV9iZUtjejhkSTNFeEUzU2RIVmpaS2xXX2k0b29zU1pDdE5odnBickRCX2VycmR6dC16ejV1QmFrZllIVXpVM0lOb2pJRHA4VDduMWFrLVhIdw?oc=5",
           "date": "Sun, 27 Dec 2026 08:04:00 GMT"
         },
         {
@@ -195,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "10:15 ص",
+      "updated": "10:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
