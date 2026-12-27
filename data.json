@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:05:50+02:00",
+  "generatedAt": "2026-12-27T23:28:42+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "23:00",
+      "updated": "23:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · غيوم متفرقة"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "23:05",
+      "updated": "23:28",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "23:05",
+      "updated": "23:28",
       "source": "Google News",
       "items": [
         {
@@ -154,9 +154,15 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "23:05",
+      "updated": "23:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط سائقين تشاجرا بسبب أولوية تحميل الركاب بموقف في المنوفية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQdVFzazRtSER0RGdGYzF6SHgtRUtacE5RMWlvcDFOVDdVcVA0ZWxYYzhXM3NnRklTYU9fellYSElURG84QVFEWnNTRktJcm9YM2pYWjdrN2hwVTdwQ0wtSzZoVmFTaFYxSFlTRURycS1BZGhpYmRqVkhHZVh1Z0o2Mlpfbm5TUnRXNDR0R2ZjWHNhWXY2M3g0aEFrN09NdFEyQUZJSUxFQ3I3eXJpQmZERy1kZkN3cHI5U3FVemxXV0EyZDFSU3JnSHJ4OEdCTEJsdVlXT3c1eVVjUjZNZ3lFN0c4WWdhcThmZUxFenR0N1M5MFpvMmxGWjl0U2hRcFlDRjBCdjNYMHhRWm5FUk1qVUJyeFF0cjNVbXNWczVpUGVjdGxvUDZ3elNfTHNNRHlXVXZqUXN5a3J2YjUyOURPTWRibU93QUJxMXVhZmxpeFN6N2RzN1p3UGlqZkotbXFTc1BrUFQ4TG9zclNlSkh1czR2b0tGcDA?oc=5",
+          "date": "Sun, 27 Dec 2026 21:13:27 GMT"
+        },
         {
           "title": "وفاة مسنة من المنوفية أثناء توجهها إلى المدينة المنورة عقب إتمام مناسك العمرة",
           "src": "صدى البلد",
@@ -170,6 +176,12 @@
           "date": "Sun, 27 Dec 2026 20:54:12 GMT"
         },
         {
+          "title": "بسبب أولوية تحميل الركاب.. ضبط سائقين تشاجرا داخل موقف سيارات بالمنوفية",
+          "src": "قناة صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTEViUVk5cHVYSktiVmJrejRtTmVOMFZDODF0WVBTNURieUZjVDRVajZkajlYNHZKMV9EaTFndE52cTFpTmIwUVY5ZUw2SHJTeXhPTU54SU14bER4dURqS3NmWjlfQjk5UzcwdnpfQVNJM0JMVTlldjVwMFduUFhRbEVUM2daemthMVhKdkJfVlZXeXo5Q25EbVhxSVR0WWpBQnlxV0dSVHFFakFOb1h6U3VkaXdJeHBpWGZFdDJISS1Bc085a200bEhYYzhMNS13aEFyZW9ORDJ6ZFB1aW81OWUxV1k2LTRjMTBySnAwV0VwVTZ2dER1ODcyRF9PYWVrR19hT0g4N1FHZU1VejBvRFZVYktMektjcFJwRVktdkpFXzF5aDY5YXpnZENndldadTlaNHdwTEYtc3dqODhNMWRn?oc=5",
+          "date": "Sun, 27 Dec 2026 20:45:19 GMT"
+        },
+        {
           "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJvVU90UHhINmMyRi1TbHRVTVhtYnhwZWFQWnpPNXBlY3dJUEZ5SGVxbWtjV3MwREo2Y0Zwbnp0c2FSZXIyT2RJdWVxbFZmOGxuMmR1MjJKZHhUcUZ1eWhXZHZuc0tQektBU0N3QWtMdjRGNWlBV19JS25QRzg1SDlRbnRZbzljMkZKWXBtbWdGWk9OSlJwbnFLekpwNlJ0cFJKVGMtalVENVlPNFhKdDJOV2NyaUgxYS1sZnRVdm1lUndqNENBQmJBTjJWTmVwV3pCMjhOTUpwejQzMGRLUklaNFNTSVNrV1Vxb3czMkpJbE44Vl9BVVRPWXhEYmVpeW9zTC1Lc3BhNjN2RS11eGRPVW5xX01yTGJia1MyQWJpQkx5dWhRYXBsMEdnMDF5RzU3bldkVkNkcVJRVmhOenctUG9wakNqOHNsX2tad3hTdw?oc=5",
@@ -180,24 +192,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsWTlNRXlRYUd3LWpnMWNVMU4wLVYwSWdMNEhuRVV6eFF0NnRVMjk1bUFtd040eUJrVFhUdDZlRlFNVTR5bko0b2JPV3lSeTdtcWRiVDZ2Z19WNHpMU1lR?oc=5",
           "date": "Sun, 27 Dec 2026 20:07:00 GMT"
-        },
-        {
-          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlZFA5Yi1JeWJRTmw5X29MdElNT2k4YjRXNVpZRGJoMGtRb2FyOFhpY09ORUxUcWNQY3c0UnpBUHptZHVDSGJJ?oc=5",
-          "date": "Sun, 27 Dec 2026 19:30:19 GMT"
-        },
-        {
-          "title": "دُفنت في المدينة المنورة.. تفاصيل وفاة معتمرة من بركة السبع بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPQ2lycE1mM3B6XzFqOXpVejF4RWNzamloMW40a1Q1c3F0ZmMwQktxNEhPNTMwVkxwVV9za0hmUHZhZHkyMG12cjNTcXpkMjBobVBna0Y5bFdTaTZhR2VNdEVwRnozSnRMOXlyaHhvMUNrUEc2a0pBNVZiWHdZRlY5djE3SElJOVluX09YeU1wUE4yRllSQXdEcVVZR2pJWEctWDFtSnJjN01fRUEyUkctSjJTX0dtMFJNNnBEd2x4ZnpESkpYZFBzd2pSYlBtbUlIaW5RejhvclZvZmVQOG81THZsN2RYVDI0T21XWEV0RnA0aEVqemhBSHFzMmw4SGh0VXBkRXo1dDVKZXdBQXlsTEdpZ0lpc1NzbDVzdTdWbkJ6cktTMGpteS1jT0NmUWVNNFJZcGFCWGRiRVpTWTliWWI3NUJBWDlqVWxJMmZPT0J4Qm12TW1TY3RnRGkyN0luSTJhOVoxbDBfWTk4Zkc0cmF1X0NTa2hKQlhPUkFJc1p0OWY1V1didnd4LU15U1QyQmh1ZHZjMXp6RENNYjNWOXZxSjViOTVBTGp0MWpkRzdLRVV3V1dtemhLb3A3azgwVDFJd2hoS3RwOU1BcXNCRlBNSEhmWnRiUENzUG5obUc1cUZfdi1kNU5FX1RFVllWUWhFX01qVnZpZ0lBTlNhSk4zLWJILVJaUi1SNUJEUXIyUWhEZjRnNDA5T0RCX3ZjTWZ6RkxUNFVIdmRHbTRSM3BxZE8yaFhmM1hNQ1N2Szkta3NDSlRJ0gHMBEFVX3lxTE5wZzhWc3FQaDJpNTlZU0JiaklzY2hCd3dtclg0cW1udC1FUlNaUFdWNFJ5Zzk1MjJVcS1rYmE4cmQxMURfZjBlcWVhRzYzU0V3RWdYRWJwNGstRmRjclNfcVQtR1BaMlFQUTREZzN5WWl3NFJWNk5XTl9zSk9ZdEJMOW84cHBzbW1BTVFmSEZTbjMxOGFIQUZELU9laXl3aWR0SWN3am9vNkF3Z1hjcXFIUWV2UkJHY3VNZENNTHVrUTkxYnhGYl9IRVRoSUExalo3M2tFdmpDb05UQ0JiNThxdjhqeEI0QXlweTdVT3FoN3d6TElKeWMwR1E2cElMaFRsWFJ4bUFuQ3g4a1BDeEVDZmZkV2tWY3VsUUxIU3Q2V0l5bFNjVFNSaHhfMW1id0g0RnJfLXBQRTBoODluakVqUHNZRjB2dUlMTlhvWG55RnRnSkk1djQyR243Tjh3a3M3MC1uanp5RF9VUFIwZmdPOVlWZFFvMkQ2cHVnVTRadjFCdHpNSmMwZGxMTzUwandBOEZfUVZhSjZmZ0FTMjdQN19ZWFJZNEl5cmtRc3F0OWlka0kyblM4aEMwcVNNeDF4aFQtT3JuMDhlaFZZVlUwaUdPek45dEpHckdGR09lRUZ1eEwwVFdKR1doc2pMY2g5NE9VVFVKS2J6SUxWREdyNXVnSlg3aU1wSGpxSnR4RUM2X0hQYUJITXp2OUsyNC1kaWtRZjZVeG1SbUViRTBQVjNjVjV2RVZ2ZjFKaXd3MndVUklIZGhDUUpLaQ?oc=5",
-          "date": "Sun, 27 Dec 2026 19:21:21 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "11:00 م",
+      "updated": "11:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
