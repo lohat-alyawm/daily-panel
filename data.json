@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:04:50+02:00",
+  "generatedAt": "2026-12-27T21:33:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "13° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "21:04",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "21:04",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,15 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "21:04",
+      "updated": "21:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "دُفنت في المدينة المنورة.. تفاصيل وفاة معتمرة من بركة السبع بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPQ2lycE1mM3B6XzFqOXpVejF4RWNzamloMW40a1Q1c3F0ZmMwQktxNEhPNTMwVkxwVV9za0hmUHZhZHkyMG12cjNTcXpkMjBobVBna0Y5bFdTaTZhR2VNdEVwRnozSnRMOXlyaHhvMUNrUEc2a0pBNVZiWHdZRlY5djE3SElJOVluX09YeU1wUE4yRllSQXdEcVVZR2pJWEctWDFtSnJjN01fRUEyUkctSjJTX0dtMFJNNnBEd2x4ZnpESkpYZFBzd2pSYlBtbUlIaW5RejhvclZvZmVQOG81THZsN2RYVDI0T21XWEV0RnA0aEVqemhBSHFzMmw4SGh0VXBkRXo1dDVKZXdBQXlsTEdpZ0lpc1NzbDVzdTdWbkJ6cktTMGpteS1jT0NmUWVNNFJZcGFCWGRiRVpTWTliWWI3NUJBWDlqVWxJMmZPT0J4Qm12TW1TY3RnRGkyN0luSTJhOVoxbDBfWTk4Zkc0cmF1X0NTa2hKQlhPUkFJc1p0OWY1V1didnd4LU15U1QyQmh1ZHZjMXp6RENNYjNWOXZxSjViOTVBTGp0MWpkRzdLRVV3V1dtemhLb3A3azgwVDFJd2hoS3RwOU1BcXNCRlBNSEhmWnRiUENzUG5obUc1cUZfdi1kNU5FX1RFVllWUWhFX01qVnZpZ0lBTlNhSk4zLWJILVJaUi1SNUJEUXIyUWhEZjRnNDA5T0RCX3ZjTWZ6RkxUNFVIdmRHbTRSM3BxZE8yaFhmM1hNQ1N2Szkta3NDSlRJ0gHMBEFVX3lxTE5wZzhWc3FQaDJpNTlZU0JiaklzY2hCd3dtclg0cW1udC1FUlNaUFdWNFJ5Zzk1MjJVcS1rYmE4cmQxMURfZjBlcWVhRzYzU0V3RWdYRWJwNGstRmRjclNfcVQtR1BaMlFQUTREZzN5WWl3NFJWNk5XTl9zSk9ZdEJMOW84cHBzbW1BTVFmSEZTbjMxOGFIQUZELU9laXl3aWR0SWN3am9vNkF3Z1hjcXFIUWV2UkJHY3VNZENNTHVrUTkxYnhGYl9IRVRoSUExalo3M2tFdmpDb05UQ0JiNThxdjhqeEI0QXlweTdVT3FoN3d6TElKeWMwR1E2cElMaFRsWFJ4bUFuQ3g4a1BDeEVDZmZkV2tWY3VsUUxIU3Q2V0l5bFNjVFNSaHhfMW1id0g0RnJfLXBQRTBoODluakVqUHNZRjB2dUlMTlhvWG55RnRnSkk1djQyR243Tjh3a3M3MC1uanp5RF9VUFIwZmdPOVlWZFFvMkQ2cHVnVTRadjFCdHpNSmMwZGxMTzUwandBOEZfUVZhSjZmZ0FTMjdQN19ZWFJZNEl5cmtRc3F0OWlka0kyblM4aEMwcVNNeDF4aFQtT3JuMDhlaFZZVlUwaUdPek45dEpHckdGR09lRUZ1eEwwVFdKR1doc2pMY2g5NE9VVFVKS2J6SUxWREdyNXVnSlg3aU1wSGpxSnR4RUM2X0hQYUJITXp2OUsyNC1kaWtRZjZVeG1SbUViRTBQVjNjVjV2RVZ2ZjFKaXd3MndVUklIZGhDUUpLaQ?oc=5",
+          "date": "Sun, 27 Dec 2026 19:21:21 GMT"
+        },
         {
           "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
           "src": "الأخبار المسائى",
@@ -181,22 +187,16 @@
           "date": "Sun, 27 Dec 2026 18:06:26 GMT"
         },
         {
-          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث الاستعانة بالخبرات في تنفيذ خطط التنمية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPSmhuazZQLU9pY21rWS1nc0s5VDJMRkU1dE9iSHlzMVBuTGJRaFQ4QWNvcGU5VFU2dHFtYWl0c19BYzBfVlZlZF83OFktSTVnb045LVcxdUpVZnRrbVFEQWxacjZEeEJ1RzduTkRSbVItQ1oyeThjMDhERm9QYjROdkJvWDkxa20weWsxSVNBWHZIaFN6TUFuU3RHVkgwREU1MFUwVFNfMHN3bTJ0aTc0UWJuWlpueGZoUnBCa0lBYkJqQldIU3h3NzVDSl9JTWhnenBudlNTaUpDdnVXdU5iSEwxcmxNaTZaeXU4elNWOUJqc240dGp5Q2RhOUNrN05ZWEZld1B5aGMzX3FKdy1wR09ZLWV6aVZGcEFkTld4aHhBNnRoQ0FwUTN3bGZMWW1CUUFpVTJVS1RIQUJKdjFPbks4b2RETF80UXEwQU1uQzdkVElCOGh3cUNpeE5YU2N4SWdKTmJGUHV0T2g4TWQwZVdWVmhBUkQtZ1YzOTRkakh4cVhoR2Rjc1lWdVAxZjFWVXBQZXdCQlVUSDBWT2ZEeGgzMUJEbmhQWG0tU0pRLVg4LUFMTEx0bnoxdzhQS283eWxCQWJuSV83SnJrNXhEOWM2a3hWbi1ITk5xUHk2cW50VWZjM2FYWEtGMlVyemY3NmtiNS00b1B1bWRoWVRFeVVmdVE1ejJtRkRNVWxFdHU3OXlQUmhmbk9vZkRPZnVFR2hrbkVrd0hQU095VWd4ZV9sR0hYSDVoNm5xb3AxSQ?oc=5",
-          "date": "Sun, 27 Dec 2026 16:53:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية ونقيب المهندسين يبحثان تسخير الخبرات الهندسية لدعم المشروعات القومية",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMjlJS0xEc3lDTHRTWkVQVl9uTVRwVVh1czBMQ1VtVmd5ZWZBMjR2OEdtUUJiVzBlU0RBRl9Wc2hkNGRLWWh6ZElQZTNlUQ?oc=5",
-          "date": "Sun, 27 Dec 2026 16:22:54 GMT"
+          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث سبل تعزيز التعاون المشترك والاستفادة من الخبرات الهندسية في دعم خطط التنمية…",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxNTW42N0YyNVVNTFpjdENxdUFmZTBlYkRWeEhDMWpXTklyNHRWQi02ZWhnbHQyelNjMmlRRGVpMzhJSmFYYnpzaE9xMWpSZkduRWZabTJucVBSU0U0V0hIem9jd2ZtT2FLX0cxdnozTUtTeDBYcDl1YTNmMkQyaF9QWUFHU1ppZUJ2am45MW1HMWEwaXlaOS1TS0k1MEIzYzdKaWF5dWh0NklIenFxVXNKd1R3ODhuRWZfWXFnTnNLcnAyT2lfY3J6bC1SWUd5c01nYm1mZEZaQzlESFVIUzhrLXBTZWNEYWNzbkJVa2JRUXRsb1dHRVdISXhnTUVZclZLbllObUJLYURGc0x5WG1pdXBJaEk5ZktFaGZ0cUVHMXMtY2NhRUMxN2FpdzBWLWljNHdXZTVRd1pSNTlOdk11c3oxcVlhWnRGdW1RdHo0Z2pyNmhBSkt2RDFIOG84YnQxQmx3amdhVXNYYkUwTEJIU2NHbzlkTk5SVkdlUmVpd0hCYUJvV0g5MjlQQXp1U2lCNDRtTEF3RGs0bFRZUER3UDhLclExNnZmNEQ3YklTVXRtR1V3ZGN6OEdtZWVPSUtsWEJ3WFN6aGpPdjlQVFY5Nkp0SThUTFh6RVRsOTEyNm1GVEZQTW9rY2xvTVNwMWxnekpKWl9rbGFydHduM0NVVGZSQXZpbGMxS1FTcXpGODNoYU5ZUEVVMnd0YnBqdmY3TlVnRXN1eDg3Vnl2d3VOQzlNRVpaNks1TXUxQXRtd1YyTlZtQ2N4d3ljS3pKWmhOQmpKdDdYT3Jvbm1iMmh6MTI5VFkzQ1I4NzF0Um4yODJaRzRmQnpKUTdKTVpSSEt3LUs3am5BODJCdFJ3RVZrbGdVbkg1Tnp1MmJ0V1N0QnNvWWdOQ0dLelhVYkM0TUZkcERSZHExWlNXRjhiR0VyeVpZUXMwMWlzdmFvMktRZ1RXTDF1SVNnNHN5bzlQb0dVb3JTNGdQM1NpQlBuUFFRTFlTcUtublJ5dXcxNWV6WmNqTDVsZExUS3VDN3JOd01JUF9nYWRUaFpzQ2ZWZ3ZZbUVKb1VnZzMyMG9ZSzJZMTJCVEFPb1B0Nlp2RVNmLUZRMExsOG44My1aRy1zRmptZ2dVRk1IX3RhZzVXTzRQRW1xdjFpczdJTXFxZld3dGF3cF9RbWtCNmI3NkgyWUU3SWswMmZCdmxseFF0VWxyVE5uWnRDdFVfX01iQ2NTbXFGZVpZY0YtdXlJcVA0SXV4VVZpY1RZWmhNbGhVdy14QkFNRDFMVURB?oc=5",
+          "date": "Sun, 27 Dec 2026 17:50:53 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "8:30 م",
+      "updated": "9:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
