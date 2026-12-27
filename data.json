@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:47:34+02:00",
+  "generatedAt": "2026-12-27T09:05:02+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "08:45",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "08:47",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,15 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "08:47",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "أبرز علماء الفيزياء في مصر.. وزير التعليم العالي ينعي الدكتور أحمد أمين حمزة",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPUXVEUXNQakxCSEg4UlhQaWpUNmlIYWZGbm1GWFFCN2lQSFdqb0pXaTIxRnZrTlpnanMtdVFGMjBEZ2NFREFTUk9mVVNUVDRQYjJaUWdHZ1BHSDVMLW05OVY2elhqOHhBV1pZd0xzZjBqWm1SMnNPSlc2a21ORTlZeGxsb2RJZC1WSm5vOWpiY3VsdGJqaVdTbDF3SFk3cnRmcU1yWXFmeHdjUFhtUUhlMmdRY0V3bzJ1YXNQREcwdHpKdnRmQk9BT0x0cllDN2s4YTBaUWdEem94TnIzS2t1SGdydEtmRS1QdVRZWGFfOG9LTkdWbVVpQ2pUdTlqdXpoTVhHeWFvbmttQ21hbkMyZENqWEhEajBLVG9Lb2NjdVRFUVowMlVlOFczWEhtTFNRTGlicHoya252c2Fna0xVak1CVU5UdHZZUHJQVVZGa0lYajVSN0pOQ2V4eGtpajByY0xqYTd6NDN4RDhYNkoyc19DQ3FoTWVKbzI0UmUzUFdxN2dHcnByYlg5TU95S3dEbEl6REUzNTlyR2paaTV2MUVZa3VwSGdOb2FVS09LeTFzXzVmVHUzSEQwcTRYMXhHRXZ0M1gyWG9rUnpQb21aa2lQRzNFcko5RFhiMGNjZklPZjFabnZGNm1iYUpOakhiQXA3U0l0aW9WYk5Zam5UMWVjZHZPQ3QzdUlPZFNEOU5iUldOMEh6Ty16RURaSUE2QzVVV0pJQWRBZEN5bmkzbk1IdkJXb0JNNUVNNS1VZUFuX210SkktMmpzWkdLdWc?oc=5",
+          "date": "Sun, 27 Dec 2026 06:58:13 GMT"
+        },
         {
           "title": "أخبار مصر : برلماني: ربط التعليم بسوق العمل «ضرورة» لإعداد كوادر مؤهلة ودعم تنافسية الاقتصاد المصري",
           "src": "نافذة على العالم",
@@ -140,20 +146,20 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
           "date": "Sat, 26 Dec 2026 16:03:00 GMT"
-        },
-        {
-          "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaTZldmo4Mi1hZW5tS3lWRUlmVWtfVlIxOVNHdHM1MVlBM3QxSFYxX25WbHlESUxpODkwd0dLNWF6TDFGZVQxbzltRjhiQnhZZlc3b3REQkZBNmd0Tk9ZTXRpeXFXaHBfejZDT25xNzN1dkQtTTgxZ1dyelhENE92N3FmVjZRVjgzeXpOc3o5Tmg1X0ZBSUliRVYxQlRPYzdfZU1FLUxUNzZBRU04NTZUdi1wWXdYUElBY2VWWnlCcjVsQ3FoSkY1aUFmaElneV9XcURBVmdUZlRJMW9Oc1NRM0p2aVF0ZkNMQW9Tc0JPVE5BbU1NZnNWb0ZvTjZCS3pnU2dpSWR4ZjcxWWU5aHFpMVlKalJHOE5KREU1cW81d01pVEF5cmNBQTZVcDlIMVFYeVREZy1QcVFXaEZrMUNrMmNvREJmY1F1dGs2MWV2TDhJVHNxWkEzSHRUMGpvdGFXc013QkdteUZRWWpsUzkyYVUwMG5QUmlNOGptTjZwQ2c1MEV5cFhfY1pIR0ZuS3NJNUFRYmx0ZHQwTWRPRTloQXE0MUlFUWJ1NU5MNGhkd2N6UFQtb09nSjBYSVMwbnluLU5jcjh6bFREVEpSNkRPVnRZc0xfYkdLZmhFbFpIMlh2akFzMmlhM0tzZy1ES093ZDZrRVBockY5WVBVai1rVTZwMy03bElDUktVdFZKQWw4aGotUlVfd0wzUEdjeWdWYmJDamxCZjlQY1NvcVRsV3NnTGdCS0UzNTNMRy0tUDNmUQ?oc=5",
-          "date": "Sat, 26 Dec 2026 12:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "08:47",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط المتهم بترويع طبيب بسلاح ناري في المنوفية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOTGpuaHFEQURjS3dza183X1FtWjVocllKSjR5dlYyOXVkZ1dFOHBEaXVYcWlyM3hVT0ZvSHB6bkwxSUZsNWdMUmwtcXFMXzRLOWhCUElhbmVCRG8zcFVnUm52eXpMTlY2ZEZQcDVQd09Id2tqR2d5NFMyd3NjN2kydzduaVJfN3hhMDFYRDRYTV9PM3Fwem9DMzVCUXMwV3ZCdXZtSlpwdEJfbFFIOG5TclluZU1BNXo0T1lDOGJvQ0F6dUhmbHA0aWVHYTJyeThzcHZnZTBCUUhOOU92YmNLODFfa2k0U1JtOTZ1SjR5VGhPdGR3cW44S3NlbVJRbXBtTzY0N0RjRGZiUUpXbl9lVUIwTF9pamt3UnhneHRFWEtPd1NLbXZ6bkZaWmNGWnp5dGZ4SGlsdFJkbVJwZllOby1UUWVTSE9hT1ZER2NGR0pfY3FLN0V3STVsU0RxVzRaUjd1aWF0MzR5NTRGRUc2Sw?oc=5",
+          "date": "Sun, 27 Dec 2026 03:22:33 GMT"
+        },
         {
           "title": "بعد استغاثة أسرتها.. محافظ المنوفية يستجيب لحالة الصغيرة جنى ويوجه بتقديم الدعم الطبي اللازم لها",
           "src": "القاهرة 24",
@@ -183,18 +189,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
           "date": "Sat, 26 Dec 2026 20:37:02 GMT"
-        },
-        {
-          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
-          "date": "Sat, 26 Dec 2026 19:58:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "8:15 ص",
+      "updated": "8:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
