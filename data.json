@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:29:27+02:00",
+  "generatedAt": "2026-12-27T17:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "16:15",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "17° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "16:29",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
         {
@@ -87,6 +87,12 @@
           "date": "Sun, 27 Dec 2026 13:00:04 GMT"
         },
         {
+          "title": "مرصد يطالب بتشديد مراقبة التمور المستوردة",
+          "src": "LeSiteinfo.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbG5id0IzNlNHZ3hTV3BpUkswYkVlQW1aN1g5T0dESWZUbGd6WFYzM3dXb0loVGwyNHVSTy1kVUxCSVpEX2pTMDBHRU9DZFlOQTVlNTZhTnptSTlLc2ZTMzZmX1U3U3JWN2ZWSHpEdWl5YzJEZk5WUldTWkh5STFHMThWRmd5X1hNOWRnQzRUWElSM212a2pQRFdZMVNLMWlJckpqN3M5aTlZYmd1UWxoZGZKeWxCVy1FTU8tbVZhdDhFWDRLOURzS1BMX3plUEhwb0VhZGhOVHJ3NzJiQnF1d01mUkxUekF6U1k1bmpEaVllRDBYWFo5aDBaQldmQ0MwWUoyYl91NjZENTNPYkhJSDY4eUU4cm5zQXVocVJtVk9lMlM3VndIMmwwZ181M3R2clpZVGpXLVp1X3BocmlxT0pYVm5jTjlSQkx3LU5PRDlfaVhYdmFNdGhBRDQwNVU?oc=5",
+          "date": "Sun, 27 Dec 2026 12:46:17 GMT"
+        },
+        {
           "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
           "src": "inews.ma",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBna3JzMUtyMHV1SnhmWHF6WHNkc1EtdDRDR2tXUXVFaW9Ma3NJOFhLbEt5dWR5N3J0eWRoTlNyUVNNa3M?oc=5",
@@ -97,18 +103,12 @@
           "src": "Achtari 24",
           "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUXNKN2JfektCZ0p2eGlQUWV0aE91bWZxQXJZc0F1NTU2SEtvckdWR0ZsUGI1cDEwR3ZMbERFa2pvU3N3NDhjU0lmQVJkSGRYWWRDaC1pUVd2TjJLMkxMYXp3bGVMdG1kd2Qybk1pUnR6VjMtbTBYdzJ0VTVxY3FxQmxlb1RmVFBia1RHZEh3bkxuZ3IzOEgyVjExbTBCUC1SSWxuV3A3R2Z0MDVSY01VdkctLTlPSGZ0eDFJYjFQbklnNEozZWdXQm44bDlVclZVcHZ5cUlRZGp6VmNNekpEcmF2OXl4amUyZ1FEM2hwSENZMU1scmFNMUtKNzQ5S2NHOUV0Z2xydXJFc0Jrc2pxQ1ZrRktXa1BhSmdpeTlqcFR1Mlo3bENOR1puX2drY2NJR0hTUVJTZF9PZGdZcVludlZwaVZVRTEz?oc=5",
           "date": "Sun, 27 Dec 2026 12:07:00 GMT"
-        },
-        {
-          "title": "جمعيات حماية المستهلك تحذر المغاربة من فخ تخفيضات السنة على مواقع التواصل الاجتماعي",
-          "src": "العالم 24",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tTUd3eDhOeFQ1d1NhU3lVd0Flbm1VMDJCQXYyRzluOVI3bmpyVnZxSFZDbG9jNmZONHpkUFB5ejZjenVtZ2NqcQ?oc=5",
-          "date": "Sun, 27 Dec 2026 11:25:46 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "16:29",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
         {
@@ -116,13 +116,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "التعليم تنفي حذف أجزاء من مقررات طلبة ثانية ثانوي بشهادة البكالوريا - صوت الأمة",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxOU1Y1Qm0yY3A4azZaSkxkZGhIVkJ5dHE4XzNqOWNwUy1nM293X2RXZlFxNXUxbTYwMDZxSVptSmFLbVdCMEFrVnNoSGJjVFZIaGN4SVpUdEtxVGNNS3pqRkt1am51Q0NHeV9uRktkaTlEVjRMMzZuVTlGY0ZoVXhJRVhlclJJcWRXMDFEZVlJeXdJdUFCU2V1blFRcHBoZjhsNGNGY013eWtEc3V5cjQ3eFFSZW5xbUdRRXVrRm9nVmRHV3czNGNGb0ZRdjVxQWF6R25lQU9MWURKeGlvYXR1ZGh4RlZjOVNIemRuU1Q0Y293ZnNZbzRDMTFfVkRVckJISnNKQTRRZmgzQ20teF8zdHh2LV9tN1lEaDJiUnFjVVJFR01NOU8wZ1dna3lZcE1zakxxc2Z1dndSbHdEMWItTkJuemxqVnhKTWl2dFdvQ1U0dlRud2dZXzB3TE5FRWdZQjZhS0Ryb1dEdUVBdEx6a2pySzA2QnBNMU96MnpHSllRSERMVi12cGRnLVl0WmxxT1BveVUtclp3d2xPRmNpdjBQVFpqc0NyMS1HR3FEeUo4dFlfOGZreVJGLTctUHoxTktYNGQ2QlZ3amNkT3FGdHRhZ3pZZ181d1BoZmFWT0c5TXdzTnpwRVZpZ1lWTjRiQ20wQkJQa2VrLXpzd24xRWhEZW93TUNQMWo2N3pIQ0lKVWpzVWhRa2VqcEdDcUxrQzlDdm80YmlTdXAtbXA2dUptSXc1RnRtMnpZSS11QXRWMWFnVUxORDNfZ25NekppRk16ajNrRk9abjhxejktTVlHd0RNZ3ZwV1ZtWjVSSlY?oc=5",
-          "date": "Sun, 27 Dec 2026 13:41:38 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -149,14 +142,33 @@
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNUhFOUw5bmZLWGF2YzNFM2ZobG91aE1fdV9PMmVwSHNPakpSRHlVZ0VmcXk5eEpEaWFXWENUQWhsM1ZpeDRfeGdIM2lxZHllQkR5MHBlLXU0c3lmZlllcjVmR182ak1Rd3U5Ym5yb3J3cUlnUm9EMVJHZGRHTmRQc3lwU3lOYVZRNEEtelRoY2VuYnhsZ1gtXzhRNHd5TmVuc0pzVG5tRWh1LTlMb3R5V29JYUFTSHJIamVONE1xRHFxX0NlakMwR0ZvQjBFVGNha25HZzhrZFFmUEhFSDdqaGtXRU10VkZNMHo0bWktWllpYXRaVGFvYnZQb1FGbl9fYW9sME9PRE01NUU5WjFHcENpcjVCazF0QlBpRTB3ZlF4RXRrQ21YeGFhOFBUaFZrOGNfTEx4WFQzOE9SOHEydk16V09sLTFyQV9HSVZodDc5WnRzMUxtX2QwUDBwM091c2R6R0k1WVNldEZGTFlNdG4wTmFpUUVrX25lTklEZTZmcTZqMkFlR0h0M3g2d1hpWHlvT3pzQQ?oc=5",
           "date": "Sun, 27 Dec 2026 12:48:00 GMT"
+        },
+        {
+          "title": "التعليم تحسم الجدل بشأن حذف مقررات للصف الثاني الثانوي بنظام البكالوريا",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
+          "date": "Sun, 27 Dec 2026 12:41:13 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "16:29",
+      "updated": "17:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط أكثر من 11 طن أغذية فاسدة والمرور على 1839 منشأة بالمنوفية خلال نوفمبر| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iS2RMMGVjUGE0bHdwLXBwQzlVTkJDUG1SM203cmR6SnRNRkptWGRJenRWTUlpODZHYW1ibVpQYlF0RGVUMm9CMVVPMFZ0U19uWDl2U2ZR?oc=5",
+          "date": "Sun, 27 Dec 2026 14:46:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بجدول زمني لإنهاء إجراءات تقنين أراضي الإصلاح",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNRXNQQVh6NGIwaWZYZjdOazZPSHhqZ2VXV0pDQmR5Q08wNUNnUGUwRGdvc3Q5eXZBZWxMVHB4aF8tREhNdERCSGJVSzBpS004akxoczRUcDFCN2VVUE11QlBQWDBIOU9Cb01wOW5LbWt5WUJmYTR3Qm5oRUdya3cyZ2dtM2RmcUNPSFh4ZUtMMXltbXd5RWpkNGZfWm5OSzVGLXhCTzQyTk9udmcwbzBwd3ctWURoWllIRFFOdThXM3BFb2Ntcl9NSGs4TDRDcFRNY08xMy0tU1BuVUtEQ2s5MUw4TTAwVVhSbFpBX2tzdnMta2JMb2N2SmZOb2FrbjY0WnllM0JjRWFnck81MnNkSWRtWTZfX2o4bktUM01XOHhnVVRoZmE2VmplaEZfS2VsaVhqRTFSdUNPaE53TUhtV0Zac29SSzdETkJQZG10OG0wYWlIZ0t2dkZISkY5NGQydDFDdTBRYlVUVGUtM1hiLXNDQmE1LUJiaFpXTlY5MjdSM21uNS1HdHdMVGY0MU9jVnpMczRjRG80RkxDdVd1ejA1YTd1TnZQRmtONVVzejZoQ0NFNlFWam5QWkxNRktLaXpOdVg1aHYzZVhxdVBtNHk1TEMzV1QyVkstY2Y5bFRFdE00SzNDWV9oeE5hdmk5MHVZRUJNYl9jWWhTZGI4WDdEdkkwNklRcUxzdTA1NHY1MThjcWU2dEJIWDhLSjZVQ0NJblVfTdIBogRBVV95cUxPeHZFYktKUDNmU05QMzlIZFlRcFVxZEVBSXU4emNJeGxRTTQ1N09MZUhIdkNkZ0xMcUc3NVlfbkkyRGFqaElxQ2hqbTl2OVVDNk5LY0hhYXVXbi0zd0hCdzYwclZRdm5PQldQLWVVSVQ4dUdIZGljUWc4d2ZHcUt3WXkxenRuTFJMaVEtcDNTRHExZTlnX0NpLVhJUjdBR0NFV2JDMXdxV3NMcFJrTU96N25DMVVuazNwQ3ZYbDVpTjRFTVRhMGRIaXJQcWwtOElxTEhHbzU4QUNBTDRpbkc3azZWMlZtSFcxRmJTMG9DaTg1RmZ2MENJckE5ZW95UzNKRVJCWjRsNk9wVDZuRU1YMXRQR2dqb19WUW9CZ2lES3AwS2JYUzNDQXJjdXRxSG85N0tISzBoT3kyYVR1eGI4UkIzU1h5OWdRUEJDb0VPajZXRXp2T1pxYldiR1luWjYzM0hNcGlIUnZ4ekxSaUFKZERmUFlxWXA3cVBEWDU3TjdjZ3BqNmFCS09nb3htUk0wSGg4YkI1bkZCUGhwanM4cmFCXzNtNHdEc2RvMXFZbFM0TTJQR3NLanZuQmRxdlMzem5FVTRDRlMzR284NXp6bHpsVVQwZHBZbHpfRlExbFNFNnc5bkJwN1pVZUVPanJLaTE0X1RKUVNnSFZzQUZWbGU5OU9mTjZGREkwN2JRYVVfN3dHNmt0X0xuZUlMSWJBNlE?oc=5",
+          "date": "Sun, 27 Dec 2026 14:30:00 GMT"
+        },
         {
           "title": "ضبط 11 طن لحوم ومواد غذائية غير صالحة للاستهلاك الآدمي بالمنوفية خلال شهر",
           "src": "اليوم السابع",
@@ -180,18 +192,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzV3J2RlpXUmJzUVpnaXpKdkROTG1WSnN5ZDQxQ3lfZnVkV3QxeWZaWUY5ajJCRXl2bUFXQVJpNl9zc1BaMVZMdUtlMFFGYVVaMkp2dGh4VE1WU3Fu?oc=5",
           "date": "Sun, 27 Dec 2026 13:47:32 GMT"
-        },
-        {
-          "title": "«سلامة الغذاء بالمنوفية»: تنفيذ 535 لجنة ومأمورية رقابية وضبط 11 طن لحوم ومواد غذائية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1anBxeXNfcGJVYnJ1LWZxT2pCNlA4VDZTUUVJcVNuTXpSM1ZqMnNhOG1RdUNBSlZ3Q3cyaUNGa0ZUbTBMb1B6NldXQmZRTTYtYk9sajBpaktkOXl5TUZn?oc=5",
-          "date": "Sun, 27 Dec 2026 13:40:00 GMT"
-        },
-        {
-          "title": "«بتقولي انت مابتدورش على شغل ورفضت تديني فلوس».. اعترافات المتهم بقتل والدته بـ 10 طعنات في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vN0NTcGFVY1BqZnRISVJadnJSQWN2M3R6S0UySlNEYWZwX19ydGVhWlBfMmRqU2gzdnNtZ3p3TFJ6Y3ZkUGU0Tk8zZXBQczZ5Z3l2dmQtLTM2YVotQVR3?oc=5",
-          "date": "Sun, 27 Dec 2026 13:03:00 GMT"
         }
       ]
     },
