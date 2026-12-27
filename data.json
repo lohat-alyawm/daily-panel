@@ -1,71 +1,77 @@
 {
-  "generatedAt": "2026-12-27T23:28:42+02:00",
+  "generatedAt": "2026-12-28T00:01:51+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-27",
+      "asOf": "2026-12-28",
       "source": "FilGoal",
       "items": [
         {
-          "t": "16:00",
-          "home": "كوفنتري سيتي",
-          "away": "تشيلسي",
-          "comp": "الدوري الإنجليزي الممتاز"
+          "t": "17:00",
+          "home": "الجونة",
+          "away": "غزل المحلة",
+          "comp": "الدوري المصري"
         },
         {
           "t": "17:00",
-          "home": "الشرقية إنبي",
-          "away": "البنك الأهلي",
+          "home": "المقاولون العرب",
+          "away": "أبو قير للأسمدة",
           "comp": "الدوري المصري"
-        },
-        {
-          "t": "17:30",
-          "home": "سانتا كلارا",
-          "away": "إشتريلا أمادورا",
-          "comp": "الدوري البرتغالي"
-        },
-        {
-          "t": "18:30",
-          "home": "مانشستر يونايتد",
-          "away": "نوتنجهام فورست",
-          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "20:00",
-          "home": "بيراميدز",
-          "away": "الزمالك",
+          "home": "الأهلي",
+          "away": "الاتحاد السكندري",
           "comp": "الدوري المصري"
         },
         {
-          "t": "21:00",
-          "home": "كريستال بالاس",
-          "away": "أرسنال",
-          "comp": "الدوري الإنجليزي الممتاز"
+          "t": "20:00",
+          "home": "القناة",
+          "away": "م.السـويس بتروجت",
+          "comp": "الدوري المصري"
+        },
+        {
+          "t": "20:00",
+          "home": "ماريتيمو",
+          "away": "سبورتنج براجا",
+          "comp": "الدوري البرتغالي"
+        },
+        {
+          "t": "20:45",
+          "home": "جل فيسنتي",
+          "away": "أروكا",
+          "comp": "الدوري البرتغالي"
+        },
+        {
+          "t": "22:45",
+          "home": "بورتو",
+          "away": "ناسيونال ماديرا",
+          "comp": "الدوري البرتغالي"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-27",
-      "updated": "23:15",
+      "asOf": "2026-12-28",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 7°"
+          "value": "18° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 10° · غيوم متفرقة"
+          "value": "19° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "23:28",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "23:28",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
         {
@@ -116,6 +122,18 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
           "date": "Sun, 27 Dec 2026 18:42:00 GMT"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Sun, 27 Dec 2026 18:33:22 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Sun, 27 Dec 2026 18:00:43 GMT"
         },
         {
           "title": "التعليم تعلن موعد طرح النماذج الاسترشادية للثانوية العامة والبكالوريا 2027",
@@ -137,26 +155,32 @@
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
-          "src": "ايكونومي بلس",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XMkpfeGpsOGFZeEEtNzJDRzlMSTJSUVVabGlSRE9uVUZJZUg4MGRuWW50V1J6NzZCUVZpdjE2Uzd1cVRHZC1HN185a1pmd3Ex?oc=5",
-          "date": "Sun, 27 Dec 2026 13:04:46 GMT"
-        },
-        {
-          "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
-          "src": "بوابة بلوم",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
-          "date": "Sun, 27 Dec 2026 13:03:03 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "23:28",
+      "updated": "00:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "«التموين»: واقعة فيديو مخبز المنوفية قديمة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPQm14elluTGNhYXZNLVFuOHlFOGluMUI4TXFyaVRuMGRCOHkxbllKUFU5Tjc3UThHMDR3dExqOXNjcnZJSlg1VzF1T3Qzajd5MHBVV1Y5cmtjTU5zTVQxZ0Rza1VPTXl4VTNTbEZPVVZqMVlDYm94LTNfUEtIeXR5Q2xLclZDVkJqbUNaVzVCQnI4blJCLTB2RU9kMi1vXzZLdXA1Skhza3N4cURjTUFpZjlyc0pMeWlMWUxHODVUbjFFRlR4cnRCUVlFdi1CWER1YTVyQ05yMDA1NEFlZE5uUkNYM25td1lrd3BjZ0FlbkJyRXNJRXhoX25uOWp0REtFTFJ6el9yTXJhdUY1SHRHQWpkMmxiZkZyaUk3T1NFQTlOa1pNdi14eTBBeXdXSjZ0SEhsSHRqR1g5ZkdYOUNHelc2RzRKaXVFa2pRQ0pOUW05S2xaU2RZQXM2UjZ3NTlDYXFvdDk4dVRhNFlINjNvWjlabXpkQ2NZcEprcEhnYm5YeEk3MjBPOHpWLVdMVnNLSDIzNjAxZURTamVGemN0NmY3NWwyZzAyWi1GcA?oc=5",
+          "date": "Sun, 27 Dec 2026 21:50:12 GMT"
+        },
+        {
+          "title": "350 بطاقة في واقعة مخبز بالمنوفية.. كيف تعمل الرقابة على منظومة الدعم؟",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBncFB4Ri1jbklGNlVaT19pUlNjem9NQXZFakVHcnNmdmRZNWcyMU9PTk5ISkVVdUF1X0tYaHFOZ2tfQWpySnln?oc=5",
+          "date": "Sun, 27 Dec 2026 21:44:00 GMT"
+        },
+        {
+          "title": "ضبط سائقين تشاجرا داخل موقف سيارات بالمنوفية بسبب أولوية تحميل الركاب",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZEhpRXFzQ0VqTmplNC1zX0txYVl2MkUyZEd5eUVnNW1vOExka1NCTGRqVjFfcURwYVEzRFhWcmRWYktvZzFoM3E5X3BfcmtpZzdDN3Fn?oc=5",
+          "date": "Sun, 27 Dec 2026 21:43:00 GMT"
+        },
         {
           "title": "ضبط سائقين تشاجرا بسبب أولوية تحميل الركاب بموقف في المنوفية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -164,40 +188,22 @@
           "date": "Sun, 27 Dec 2026 21:13:27 GMT"
         },
         {
+          "title": "القبض على سائقين تشاجرا بسبب أولوية تحميل الركاب بأحد المواقف في المنوفية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cVJfUXl5MWR1NGxhYkF1Wlk3aV9xZkZlVmVOYm90WEhrTS00cC0td3czektaeGZIYWxxV05XdG5fWk9fVkFCajdrdG5vQWE4SVE?oc=5",
+          "date": "Sun, 27 Dec 2026 20:58:22 GMT"
+        },
+        {
           "title": "وفاة مسنة من المنوفية أثناء توجهها إلى المدينة المنورة عقب إتمام مناسك العمرة",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HOUh1cm9GYkVPYXBqaTVzbE5Za09QdUpVend5Y2cxbDFRZGc1MUxDN2NrRV9FM19nVFpodWhHUUg2NGl2WWlj?oc=5",
           "date": "Sun, 27 Dec 2026 20:58:00 GMT"
-        },
-        {
-          "title": "القبض على سائقين تشاجرا بسبب أولوية تحميل الركاب بأحد المواقف في المنوفية",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cVJfUXl5MWR1NGxhYkF1Wlk3aV9xZkZlVmVOYm90WEhrTS00cC0td3czektaeGZIYWxxV05XdG5fWk9fVkFCajdrdG5vQWE4SVE?oc=5",
-          "date": "Sun, 27 Dec 2026 20:54:12 GMT"
-        },
-        {
-          "title": "بسبب أولوية تحميل الركاب.. ضبط سائقين تشاجرا داخل موقف سيارات بالمنوفية",
-          "src": "قناة صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTEViUVk5cHVYSktiVmJrejRtTmVOMFZDODF0WVBTNURieUZjVDRVajZkajlYNHZKMV9EaTFndE52cTFpTmIwUVY5ZUw2SHJTeXhPTU54SU14bER4dURqS3NmWjlfQjk5UzcwdnpfQVNJM0JMVTlldjVwMFduUFhRbEVUM2daemthMVhKdkJfVlZXeXo5Q25EbVhxSVR0WWpBQnlxV0dSVHFFakFOb1h6U3VkaXdJeHBpWGZFdDJISS1Bc085a200bEhYYzhMNS13aEFyZW9ORDJ6ZFB1aW81OWUxV1k2LTRjMTBySnAwV0VwVTZ2dER1ODcyRF9PYWVrR19hT0g4N1FHZU1VejBvRFZVYktMektjcFJwRVktdkpFXzF5aDY5YXpnZENndldadTlaNHdwTEYtc3dqODhNMWRn?oc=5",
-          "date": "Sun, 27 Dec 2026 20:45:19 GMT"
-        },
-        {
-          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJvVU90UHhINmMyRi1TbHRVTVhtYnhwZWFQWnpPNXBlY3dJUEZ5SGVxbWtjV3MwREo2Y0Zwbnp0c2FSZXIyT2RJdWVxbFZmOGxuMmR1MjJKZHhUcUZ1eWhXZHZuc0tQektBU0N3QWtMdjRGNWlBV19JS25QRzg1SDlRbnRZbzljMkZKWXBtbWdGWk9OSlJwbnFLekpwNlJ0cFJKVGMtalVENVlPNFhKdDJOV2NyaUgxYS1sZnRVdm1lUndqNENBQmJBTjJWTmVwV3pCMjhOTUpwejQzMGRLUklaNFNTSVNrV1Vxb3czMkpJbE44Vl9BVVRPWXhEYmVpeW9zTC1Lc3BhNjN2RS11eGRPVW5xX01yTGJia1MyQWJpQkx5dWhRYXBsMEdnMDF5RzU3bldkVkNkcVJRVmhOenctUG9wakNqOHNsX2tad3hTdw?oc=5",
-          "date": "Sun, 27 Dec 2026 20:26:23 GMT"
-        },
-        {
-          "title": "520 ألف خدمة طبية.. حصاد معهد الكبد القومي بجامعة المنوفية في 2026",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsWTlNRXlRYUd3LWpnMWNVMU4wLVYwSWdMNEhuRVV6eFF0NnRVMjk1bUFtd040eUJrVFhUdDZlRlFNVTR5bko0b2JPV3lSeTdtcWRiVDZ2Z19WNHpMU1lR?oc=5",
-          "date": "Sun, 27 Dec 2026 20:07:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "11:15 م",
+      "updated": null,
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
