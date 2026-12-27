@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:06:57+02:00",
+  "generatedAt": "2026-12-28T01:28:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "01:00",
+      "updated": "01:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -70,16 +70,10 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-28",
-      "updated": "01:07",
+      "asOf": "2026-12-27",
+      "updated": "01:28",
       "source": "Google News",
       "items": [
-        {
-          "title": "مكافحة المضاربة والاحتكار.. الحكومة تخصص ميزانية إضافية لمراقبي الأسواق",
-          "src": "مدار21",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55aDE2Q1VmeG53TlFIcEhqYWREQVpYaW5fTC1ZdV9HM0ozOThoWkFzQ002WHVpbTE2STVRaWt3SFRtUENlaWc?oc=5",
-          "date": "Sun, 27 Dec 2026 23:05:42 GMT"
-        },
         {
           "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
           "src": "برلمان.كوم",
@@ -109,12 +103,18 @@
           "src": "Aabbir",
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
           "date": "Sun, 27 Dec 2026 13:00:04 GMT"
+        },
+        {
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "inews.ma",
+          "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
+          "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "01:07",
+      "updated": "01:28",
       "source": "Google News",
       "items": [
         {
@@ -160,9 +160,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "01:07",
+      "updated": "01:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "حريق بكورنيش شبين الكوم في المنوفية.. والحماية المدنية تتدخل",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UM3ZYOVVHbEI5dDdFSmdWM2l5RjdVeTZOVGs1R2N5aENYbUU2WFd0VmdiWXBkTVBZb05Hb2FTSlFGd2FOTGFv?oc=5",
+          "date": "Sun, 27 Dec 2026 23:19:00 GMT"
+        },
         {
           "title": "الحماية المدنية تسيطر على حريق في نخلة على كورنيش شبين الكوم بالمنوفية",
           "src": "القاهرة 24",
@@ -192,12 +198,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQdVFzazRtSER0RGdGYzF6SHgtRUtacE5RMWlvcDFOVDdVcVA0ZWxYYzhXM3NnRklTYU9fellYSElURG84QVFEWnNTRktJcm9YM2pYWjdrN2hwVTdwQ0wtSzZoVmFTaFYxSFlTRURycS1BZGhpYmRqVkhHZVh1Z0o2Mlpfbm5TUnRXNDR0R2ZjWHNhWXY2M3g0aEFrN09NdFEyQUZJSUxFQ3I3eXJpQmZERy1kZkN3cHI5U3FVemxXV0EyZDFSU3JnSHJ4OEdCTEJsdVlXT3c1eVVjUjZNZ3lFN0c4WWdhcThmZUxFenR0N1M5MFpvMmxGWjl0U2hRcFlDRjBCdjNYMHhRWm5FUk1qVUJyeFF0cjNVbXNWczVpUGVjdGxvUDZ3elNfTHNNRHlXVXZqUXN5a3J2YjUyOURPTWRibU93QUJxMXVhZmxpeFN6N2RzN1p3UGlqZkotbXFTc1BrUFQ4TG9zclNlSkh1czR2b0tGcDA?oc=5",
           "date": "Sun, 27 Dec 2026 21:13:27 GMT"
-        },
-        {
-          "title": "القبض على سائقين تشاجرا بسبب أولوية تحميل الركاب بأحد المواقف في المنوفية",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cVJfUXl5MWR1NGxhYkF1Wlk3aV9xZkZlVmVOYm90WEhrTS00cC0td3czektaeGZIYWxxV05XdG5fWk9fVkFCajdrdG5vQWE4SVE?oc=5",
-          "date": "Sun, 27 Dec 2026 20:58:22 GMT"
         }
       ]
     },
