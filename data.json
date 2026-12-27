@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:31:58+02:00",
+  "generatedAt": "2026-12-27T19:03:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -104,7 +104,8 @@
           "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbG5id0IzNlNHZ3hTV3BpUkswYkVlQW1aN1g5T0dESWZUbGd6WFYzM3dXb0loVGwyNHVSTy1kVUxCSVpEX2pTMDBHRU9DZFlOQTVlNTZhTnptSTlLc2ZTMzZmX1U3U3JWN2ZWSHpEdWl5YzJEZk5WUldTWkh5STFHMThWRmd5X1hNOWRnQzRUWElSM212a2pQRFdZMVNLMWlJckpqN3M5aTlZYmd1UWxoZGZKeWxCVy1FTU8tbVZhdDhFWDRLOURzS1BMX3plUEhwb0VhZGhOVHJ3NzJiQnF1d01mUkxUekF6U1k1bmpEaVllRDBYWFo5aDBaQldmQ0MwWUoyYl91NjZENTNPYkhJSDY4eUU4cm5zQXVocVJtVk9lMlM3VndIMmwwZ181M3R2clpZVGpXLVp1X3BocmlxT0pYVm5jTjlSQkx3LU5PRDlfaVhYdmFNdGhBRDQwNVU?oc=5",
           "date": "Sun, 27 Dec 2026 12:46:17 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "education": {
       "asOf": "2026-12-27",
@@ -150,7 +151,8 @@
           "date": "Sun, 27 Dec 2026 12:41:13 GMT",
           "tag": "بكالوريا"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "mn": {
       "asOf": "2026-12-27",
@@ -193,11 +195,12 @@
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNM2pCQmVQVGJkR2xYV3hOYmFGTzRnd0J0dVR3WmtnQXliRE9zcFoxMWZCbFFCQVUzdHRuOXhhQlZHZHhUT2JsQ0ZURTFJYzUwUnJlcjNYdmVzRUJMT1pjSjBISmpFbGpRMURfUlFpUGRDcDJNZUsxT1ZWVzByaDB5SkRWWHhnVXYyNmIwT1VWdVRicWcyZmIxZnBLMEM4dkMwLTVfdjNkSXNONHg5M2Ywb3lCQXlScEVJZmFwaHBMdHNEelljQll5eEFDMkV1NVZOa1pZRmdKQTJIdDRHR29teVk4cGN0V0IxREZ2Rzc5d25aZUxLX2E2NnN3bzJvVFpfYVdYZTRTaU1ucXczX1ppdVpCRGRLYXk0b1luSEVNZVdNUmpBNlhjeHV6RWZYTEYxbXdKSlZXeTRoRXJGNHl4dTJZcW1Ha1Vta2FmMExVNVAwU1hpU3dyZ01Nb0drNW5LQm9zMGwzSVQxdjN4N0dtcF9oa2Nha2d6dXNxZlNqZFYyRTE5akxGR0Y5aWdpd3huLW16N0EwZ2xxelFwWlRJUUtjdFIwVm5XTnktUXM3dVZtcEZDbHNwRUJpZlpzT19oN0HSAbwDQVVfeXFMTThKZGFzRjNfcndCV3ZMSXdVV0JrNGl6Qi0wQjgzYldwZE9fd2N0X1V4V2dtOUhSQ3k3ZXZIREo5a29FRkhaRFBPLXpfem96UDFGOFljcDA5Y0M4ajlTTmV1QVJqN2l0Nm5LOTRmSzFBMTBWaEpzWUh2NjFWT1YwOEw5RHhZY2VkOVlwb2tQV1RzaTFrcTZhYTJqYndtUTFVeDBzcTRPNGczcE9lWVV2RTh4WF9yNlZsU29OMkJqUzNzdmFZaVIwTzJzY3BxdkkxRER0dEJJdmJCOTdVYk03SXFpeEZKODlIRjVTR2RRVDVFN2RIdHJTRFZnOTJjN3RQb3FtT19fWG9WOWRJQmJXTFBWMlNmNG9Xc0wwVkM2eDFjSWV6MF9SWFZKcUZtVU0zVks1Y3VzMHg2N19oa0ZMSDlocWxidFdhRlg2eV9vVUZDZFc5YzVnUU9FTklwX0lhOXFwajRnNVFtaVpoLWNIbGZVWEFHOVd2RXBhcmxEaXVvWlduTWNody1vZjBLa2JRQlZJTEw2VW5NTHhMcHV5Vlp5eklfaXFYbktmSXMwVG9ubTdyUThGV3FTM3oz?oc=5",
           "date": "Sun, 27 Dec 2026 14:26:43 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "6:15 م",
+      "updated": "7:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
