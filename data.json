@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:01:51+02:00",
+  "generatedAt": "2026-12-28T00:32:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "12° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,20 +65,20 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 9° · غايم"
+          "value": "18° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "00:01",
+      "updated": "00:32",
       "source": "Google News",
       "items": [
         {
           "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
           "src": "برلمان.كوم",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPaFhlaGFYcURwUXA2bzFyQWs5dlFieFo2QUNkRGtIV2JyVld5dDFjRm1TTWVKY1VYV1MxaFR4NzlTNkRqZEpuQ1RwTUMtSlF2YVpzY3l4WnhpVVdMc3hVN1JudXJRbVQtU1kzRlMyN3RGTWcxNGRWeFA1VEJkVlF6ZFJ1X0pQeHpfaTBmcWxUS2UyVmNGc0ZHeVdxeXZKbVI2Y1c1TGJIamMycG0zc2VLLS1laUIwenpVVkZ5azlWdkZ0cGRfT29TaWRnSWhUYVM5RDJjbjZFOUd2cHF6Z0pTN1N1cml6c05oTVVPNnJ5VHhHMDFJSGtmcEhFSjFSX3JjcHhDUGNBS1B1OTJyYldqUnE2SDhyZVh3TFgxUThlR3dsOHRweTBYQjVnTWRNZ1QzZTlXMkZyVEJEcXFIaWtvZg?oc=5",
-          "date": "Sun, 27 Dec 2026 16:09:51 GMT"
+          "date": "Sun, 27 Dec 2026 16:11:46 GMT"
         },
         {
           "title": "مواد فاسدة وبدائل رخيصة.. \"حماة المستهلك\" يحذرون من الغش في مواد غذائية",
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "00:01",
+      "updated": "00:32",
       "source": "Google News",
       "items": [
         {
@@ -160,7 +160,7 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "00:01",
+      "updated": "00:32",
       "source": "Google News",
       "items": [
         {
