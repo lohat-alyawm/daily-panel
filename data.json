@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:33:36+02:00",
+  "generatedAt": "2026-12-27T22:04:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "21:33",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "21:33",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
         {
@@ -153,7 +153,7 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "21:33",
+      "updated": "22:04",
       "source": "Google News",
       "items": [
         {
@@ -196,7 +196,7 @@
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "9:30 م",
+      "updated": "9:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
