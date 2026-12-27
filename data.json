@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:29:27+02:00",
+  "generatedAt": "2026-12-27T23:05:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "22:15",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
         {
@@ -122,6 +122,13 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOdkF3QVV0amFCLTdsRXJUZnFnNXdwdzZ0MkZmWGJpWnZBc19oTmw3MjR3NndmUjh3RUxld1Z2NkZ5cHVXdEpkZUFITWpFM2tfcjJJbURwRGhzclA5X01veXg3ZUJMaVRyV3BGQjczU1oyN2t0NWhZa1NNWDdPX0R4d2tzczZJNndNYUdRVm9feDNhMlZnUGEwWEZrbE1iQ014bjI0X0oxQVE4a3ZJVWRIam04ampkN0MzMFEzN0xTdXAwTXdJTW1QcmRhTTlJSHdBZ2VQQUJ3Mm9JWnZGRUZqTE9TdW4xM1hyc1p1aDZZOVpDTnZDRHFJUTc4QW93alBiLVQ5b24xeHBlb0h1S1RENEpZZm55a0dhNzdINzQxODU5V1pEdDNHYlh4Uk9BUHIwLWhhcndTLW5MM1ZHQ0RBMjhyLTFWR3RNT2N3SkRHZVBtcDhwQVo2LXhwWDg5OFBQc2EwcmxDbHl6WGM0NEo2MWU0LXBjbXJsNUI1OV9FNXRIQ1RkMTRzZTBILURoYUl4YWJPcnY1VldBYUJuS3BmVzNtYlV6ZWRjR2I1emZjT2pEczFSOG8wYjktSHhjY1pPMkdlMnoxRlNDUFNhRmRTcnlMQkZhbmsxU1pmanpfdFlUNUE3bjR2cmhHczJaakRXb0xRX0tZdXVNQTQ5RjU0MU92NXVPN2N0enlQNk41SXBIaVZCZ0xuRUF6dWtQVUVtN1dTa1JyVjd6Q1ozT3NCeXdJTTFieW5Tal9HVTRobUtoTVJHdW5oS0VDSXVDRm1PUUE?oc=5",
           "date": "Sun, 27 Dec 2026 16:41:51 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تستعد لطرح نماذج امتحانات البكالوريا والثانوية العامة بالإجابات",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SW5ocHc2MTIxa2NEVEFIMVQ4QkktU1VRbkZ2bWhkYWJwM0JOUGVXV3VZMFE4T2hIX2NackROWmhpUGd1U05YbUxaMnE?oc=5",
+          "date": "Sun, 27 Dec 2026 14:48:00 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -142,20 +149,32 @@
           "src": "بوابة بلوم",
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
           "date": "Sun, 27 Dec 2026 13:03:03 GMT"
-        },
-        {
-          "title": "«أمهات مصر»: 2026 عام الطفرة والإنجاز في التعليم المصري",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNUhFOUw5bmZLWGF2YzNFM2ZobG91aE1fdV9PMmVwSHNPakpSRHlVZ0VmcXk5eEpEaWFXWENUQWhsM1ZpeDRfeGdIM2lxZHllQkR5MHBlLXU0c3lmZlllcjVmR182ak1Rd3U5Ym5yb3J3cUlnUm9EMVJHZGRHTmRQc3lwU3lOYVZRNEEtelRoY2VuYnhsZ1gtXzhRNHd5TmVuc0pzVG5tRWh1LTlMb3R5V29JYUFTSHJIamVONE1xRHFxX0NlakMwR0ZvQjBFVGNha25HZzhrZFFmUEhFSDdqaGtXRU10VkZNMHo0bWktWllpYXRaVGFvYnZQb1FGbl9fYW9sME9PRE01NUU5WjFHcENpcjVCazF0QlBpRTB3ZlF4RXRrQ21YeGFhOFBUaFZrOGNfTEx4WFQzOE9SOHEydk16V09sLTFyQV9HSVZodDc5WnRzMUxtX2QwUDBwM091c2R6R0k1WVNldEZGTFlNdG4wTmFpUUVrX25lTklEZTZmcTZqMkFlR0h0M3g2d1hpWHlvT3pzQQ?oc=5",
-          "date": "Sun, 27 Dec 2026 12:48:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "22:29",
+      "updated": "23:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "وفاة مسنة من المنوفية أثناء توجهها إلى المدينة المنورة عقب إتمام مناسك العمرة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HOUh1cm9GYkVPYXBqaTVzbE5Za09QdUpVend5Y2cxbDFRZGc1MUxDN2NrRV9FM19nVFpodWhHUUg2NGl2WWlj?oc=5",
+          "date": "Sun, 27 Dec 2026 20:58:00 GMT"
+        },
+        {
+          "title": "القبض على سائقين تشاجرا بسبب أولوية تحميل الركاب بأحد المواقف في المنوفية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cVJfUXl5MWR1NGxhYkF1Wlk3aV9xZkZlVmVOYm90WEhrTS00cC0td3czektaeGZIYWxxV05XdG5fWk9fVkFCajdrdG5vQWE4SVE?oc=5",
+          "date": "Sun, 27 Dec 2026 20:54:12 GMT"
+        },
+        {
+          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJvVU90UHhINmMyRi1TbHRVTVhtYnhwZWFQWnpPNXBlY3dJUEZ5SGVxbWtjV3MwREo2Y0Zwbnp0c2FSZXIyT2RJdWVxbFZmOGxuMmR1MjJKZHhUcUZ1eWhXZHZuc0tQektBU0N3QWtMdjRGNWlBV19JS25QRzg1SDlRbnRZbzljMkZKWXBtbWdGWk9OSlJwbnFLekpwNlJ0cFJKVGMtalVENVlPNFhKdDJOV2NyaUgxYS1sZnRVdm1lUndqNENBQmJBTjJWTmVwV3pCMjhOTUpwejQzMGRLUklaNFNTSVNrV1Vxb3czMkpJbE44Vl9BVVRPWXhEYmVpeW9zTC1Lc3BhNjN2RS11eGRPVW5xX01yTGJia1MyQWJpQkx5dWhRYXBsMEdnMDF5RzU3bldkVkNkcVJRVmhOenctUG9wakNqOHNsX2tad3hTdw?oc=5",
+          "date": "Sun, 27 Dec 2026 20:26:23 GMT"
+        },
         {
           "title": "520 ألف خدمة طبية.. حصاد معهد الكبد القومي بجامعة المنوفية في 2026",
           "src": "المصري اليوم",
@@ -173,30 +192,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPQ2lycE1mM3B6XzFqOXpVejF4RWNzamloMW40a1Q1c3F0ZmMwQktxNEhPNTMwVkxwVV9za0hmUHZhZHkyMG12cjNTcXpkMjBobVBna0Y5bFdTaTZhR2VNdEVwRnozSnRMOXlyaHhvMUNrUEc2a0pBNVZiWHdZRlY5djE3SElJOVluX09YeU1wUE4yRllSQXdEcVVZR2pJWEctWDFtSnJjN01fRUEyUkctSjJTX0dtMFJNNnBEd2x4ZnpESkpYZFBzd2pSYlBtbUlIaW5RejhvclZvZmVQOG81THZsN2RYVDI0T21XWEV0RnA0aEVqemhBSHFzMmw4SGh0VXBkRXo1dDVKZXdBQXlsTEdpZ0lpc1NzbDVzdTdWbkJ6cktTMGpteS1jT0NmUWVNNFJZcGFCWGRiRVpTWTliWWI3NUJBWDlqVWxJMmZPT0J4Qm12TW1TY3RnRGkyN0luSTJhOVoxbDBfWTk4Zkc0cmF1X0NTa2hKQlhPUkFJc1p0OWY1V1didnd4LU15U1QyQmh1ZHZjMXp6RENNYjNWOXZxSjViOTVBTGp0MWpkRzdLRVV3V1dtemhLb3A3azgwVDFJd2hoS3RwOU1BcXNCRlBNSEhmWnRiUENzUG5obUc1cUZfdi1kNU5FX1RFVllWUWhFX01qVnZpZ0lBTlNhSk4zLWJILVJaUi1SNUJEUXIyUWhEZjRnNDA5T0RCX3ZjTWZ6RkxUNFVIdmRHbTRSM3BxZE8yaFhmM1hNQ1N2Szkta3NDSlRJ0gHMBEFVX3lxTE5wZzhWc3FQaDJpNTlZU0JiaklzY2hCd3dtclg0cW1udC1FUlNaUFdWNFJ5Zzk1MjJVcS1rYmE4cmQxMURfZjBlcWVhRzYzU0V3RWdYRWJwNGstRmRjclNfcVQtR1BaMlFQUTREZzN5WWl3NFJWNk5XTl9zSk9ZdEJMOW84cHBzbW1BTVFmSEZTbjMxOGFIQUZELU9laXl3aWR0SWN3am9vNkF3Z1hjcXFIUWV2UkJHY3VNZENNTHVrUTkxYnhGYl9IRVRoSUExalo3M2tFdmpDb05UQ0JiNThxdjhqeEI0QXlweTdVT3FoN3d6TElKeWMwR1E2cElMaFRsWFJ4bUFuQ3g4a1BDeEVDZmZkV2tWY3VsUUxIU3Q2V0l5bFNjVFNSaHhfMW1id0g0RnJfLXBQRTBoODluakVqUHNZRjB2dUlMTlhvWG55RnRnSkk1djQyR243Tjh3a3M3MC1uanp5RF9VUFIwZmdPOVlWZFFvMkQ2cHVnVTRadjFCdHpNSmMwZGxMTzUwandBOEZfUVZhSjZmZ0FTMjdQN19ZWFJZNEl5cmtRc3F0OWlka0kyblM4aEMwcVNNeDF4aFQtT3JuMDhlaFZZVlUwaUdPek45dEpHckdGR09lRUZ1eEwwVFdKR1doc2pMY2g5NE9VVFVKS2J6SUxWREdyNXVnSlg3aU1wSGpxSnR4RUM2X0hQYUJITXp2OUsyNC1kaWtRZjZVeG1SbUViRTBQVjNjVjV2RVZ2ZjFKaXd3MndVUklIZGhDUUpLaQ?oc=5",
           "date": "Sun, 27 Dec 2026 19:21:21 GMT"
-        },
-        {
-          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPX0UyakdGSEl3NE1pOXNYN2pyMjJ0T0U5clFWVFlkeFktbVlTRGVLQzRGcExZTVdmam03emtxTnU4c2NENXRlV1JLY2RkcHJaZk9VdUlseHlYNHZSQnh6elNUZDczdG1haGVvcEo3TUppb0NZUnNTLUJiSGs1UkFrRkVzM1dSUTlwNFBKZ3FMOVNtRFZPaTRPeEpCdDc0Vzl4TkxxcXk2LWNoNHpJS2N0dVQtQXdlaV9BeGJSNlZhZDVtdV9SS3Jrdjh6TUt4NEJJVmJCbWdDRVN3dnhTbDFLYkxNbEdxQXVjV2Vfd01aLThKUmo4dzdoTlZ3VldBMGtERUFSYkZhS2RCOXlwWmRkOUdHaGp5MFVxOTRVM3lUQktyT2J4UlQ4VWI0dVhKZjZlZ3FDOHFpUEV1VGo0TlNaM0p4Mjl5LVBST3F6WDUweXlzRDFJeTA4SS1wdk1WaG5ObVpCTS1ldzdDaUZPY2hjMUZfN1VNVlNQNUp2ZUE0UUJmdw?oc=5",
-          "date": "Sun, 27 Dec 2026 19:00:18 GMT"
-        },
-        {
-          "title": "التعليم العالي: 2.8 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51TzBKT0ZyUXduV001MjJ4UUNaSzZhM3g0bm9WN1RzYXpGU2tPU2NucE1tam1ZNmZLUVBRY3FnRzU0V3pEWFQ4TmRYcWI?oc=5",
-          "date": "Sun, 27 Dec 2026 18:51:00 GMT"
-        },
-        {
-          "title": "جريمة أسرية تهز مدينة السادات.. عاطل ينهي حياة والدته طعنًا بسبب خلافات عائلية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPYkhrcC0xWnREeXVUVlF2R3FSZTVsT0hLUmN6RzlwcGxINUJDMXljMmdCUUJ3dzFHMEp2ZUMwN2FVVTE1eS00LVRLWF9TRkR2Q095S1NNX0FXaHZtTmlmSWhvdTJBbHNGSzRGSjhJT3RGTFd3aFFnSlRydzd3ZmJ4a2hYUG1uTG5WeTVsVnNscGxDOWV5d2g3dER1Y3kwRzExbXF6eXdlTFNlYUViYldlZ0lOQWxveWt0ejlzSWRkTVozSm9ndm1LWjdOTjdrRHRXYzB5YlFrRjRTc1BiN2x2LVE1M3FTUVk5eUlwZ0tLVjF3T3kzLXVtcm5zbmRLY1dsYTZuMHhIelh6QnJRaTRRSmxoemNVOGxkcUczdlZubFFBMHJDSldUSHBlbnFfUlpEWElpbi1rQTN1TWdSaklweHNJOUlvODdzc2MyVHp1dTFDd3Qzb2ZGM0JxaTFVdHlvTThNRjF0eE9OMGJEUm1nV001X1RtOWZQd3k4WElmMmlJWWw2NmF5Wk1zZzByeGsyNHZPTTVVa3A0X0NFaFRXV01VakRpbFliWW1teWs5ekxSc3BJMTJNbnZGS2J2X3AyUVVZZU9Lc2hSQ1FTSUVyZVVXMzhLa1RYaEh0Q1BMT1ZlZnhLTzhB0gHiA0FVX3lxTE5XNTNnYlZBQXFDU2JwdDl0bGt0TDdRZ1l3SURxVHFwMXNuN0Z3VUdLaHdjZnRwbnJxcUVmR25ueldUejdaMzB5clZfTzJDVEtJMGNrbHBrenBOSTdFeFU2MUd5UW03NE1aSDFPMDBTeVU2TzNCMWN4a2VwZFhpb2JOZjRzMzkySl9lUTFfQmlRTm1IMDV4clJPZEctbzFzTDMyV3o0clhBdVk5UFN3YkxHSlcwazljMVpBanpZaHhZNkYtT2pQUW5aSE5WUXhRaDVVZDRLQUZjVFpXaTdTaEdYcTdJZFg5WXQ5MTFuN0hxUnVMN2t3d0RERjVHeHJVUkdzaVZJR0tGR3I5ZTQ1YWV4emc0M2EycTZtTFdqUXpydTZkbHhiWTZUMkxuME1oR1Z3Y2c2OTQ0UmItVlZEOVdRQUlzRjh1SE9IdHZmczFTRThzaElyVkhtcjJaMXhLRWtxeHlWekczQzZOV25qbS1haTk3ZnptQkZ3ekNuZlI4dE9oSHRXT05IVVIwODhTeHA1a3owSF9qQ2RNS1g3MnFQNHc0eGhXb09CTTBmbWpCYnBXRkhKQi0tT3M1dGs5Mmo0TGdVSEdVWFpELS1oekpDVE9lX1U5WXJXMG9mVWVOd1Fn?oc=5",
-          "date": "Sun, 27 Dec 2026 18:18:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "10:15 م",
+      "updated": "11:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
