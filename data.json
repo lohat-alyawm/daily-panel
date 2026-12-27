@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:28:31+02:00",
+  "generatedAt": "2026-12-27T20:04:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "19:00",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,14 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 10° · غايم"
+          "value": "18° / 10° · غيوم متفرقة"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "19:28",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
         {
@@ -109,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "19:28",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
         {
@@ -125,6 +124,12 @@
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
+          "src": "بوابة بلوم",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
+          "date": "Sun, 27 Dec 2026 13:03:03 GMT"
         },
         {
           "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
@@ -144,19 +149,12 @@
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
           "date": "Sun, 27 Dec 2026 12:41:13 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "التعليم تنفي إلغاء الوحدة الأخيرة بجميع مواد البكالوريا: لا قرارات بهذا الشأن",
-          "src": "بوابة الغد",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OMG50SGVkeFZXNXpBN2p5akF2dXB6S2VUR1pIX2E5dHU1QUJUUzFlN1kteDF2UEdCd1R6Uk9ERU4?oc=5",
-          "date": "Sun, 27 Dec 2026 12:25:39 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "19:28",
+      "updated": "20:04",
       "source": "Google News",
       "items": [
         {
@@ -170,6 +168,12 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMjlJS0xEc3lDTHRTWkVQVl9uTVRwVVh1czBMQ1VtVmd5ZWZBMjR2OEdtUUJiVzBlU0RBRl9Wc2hkNGRLWWh6ZElQZTNlUQ?oc=5",
           "date": "Sun, 27 Dec 2026 16:22:54 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث تعزيز التعاون المشترك ودعم خطط التنمية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RMXY2QzVyTzR1UnhfTW9VeDc2ekUxdG9RX2pacHgxV1ExT2tYeUJUck5pMjRQY1VZMVRoTTN5a2Vzd2xwM2c?oc=5",
+          "date": "Sun, 27 Dec 2026 16:16:13 GMT"
         },
         {
           "title": "ضبط 11 طن لحوم ومواد غذائية غير صـالحة للاستهـلاك الآدمي بالمنوفية",
@@ -188,18 +192,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNRXNQQVh6NGIwaWZYZjdOazZPSHhqZ2VXV0pDQmR5Q08wNUNnUGUwRGdvc3Q5eXZBZWxMVHB4aF8tREhNdERCSGJVSzBpS004akxoczRUcDFCN2VVUE11QlBQWDBIOU9Cb01wOW5LbWt5WUJmYTR3Qm5oRUdya3cyZ2dtM2RmcUNPSFh4ZUtMMXltbXd5RWpkNGZfWm5OSzVGLXhCTzQyTk9udmcwbzBwd3ctWURoWllIRFFOdThXM3BFb2Ntcl9NSGs4TDRDcFRNY08xMy0tU1BuVUtEQ2s5MUw4TTAwVVhSbFpBX2tzdnMta2JMb2N2SmZOb2FrbjY0WnllM0JjRWFnck81MnNkSWRtWTZfX2o4bktUM01XOHhnVVRoZmE2VmplaEZfS2VsaVhqRTFSdUNPaE53TUhtV0Zac29SSzdETkJQZG10OG0wYWlIZ0t2dkZISkY5NGQydDFDdTBRYlVUVGUtM1hiLXNDQmE1LUJiaFpXTlY5MjdSM21uNS1HdHdMVGY0MU9jVnpMczRjRG80RkxDdVd1ejA1YTd1TnZQRmtONVVzejZoQ0NFNlFWam5QWkxNRktLaXpOdVg1aHYzZVhxdVBtNHk1TEMzV1QyVkstY2Y5bFRFdE00SzNDWV9oeE5hdmk5MHVZRUJNYl9jWWhTZGI4WDdEdkkwNklRcUxzdTA1NHY1MThjcWU2dEJIWDhLSjZVQ0NJblVfTdIBogRBVV95cUxPeHZFYktKUDNmU05QMzlIZFlRcFVxZEVBSXU4emNJeGxRTTQ1N09MZUhIdkNkZ0xMcUc3NVlfbkkyRGFqaElxQ2hqbTl2OVVDNk5LY0hhYXVXbi0zd0hCdzYwclZRdm5PQldQLWVVSVQ4dUdIZGljUWc4d2ZHcUt3WXkxenRuTFJMaVEtcDNTRHExZTlnX0NpLVhJUjdBR0NFV2JDMXdxV3NMcFJrTU96N25DMVVuazNwQ3ZYbDVpTjRFTVRhMGRIaXJQcWwtOElxTEhHbzU4QUNBTDRpbkc3azZWMlZtSFcxRmJTMG9DaTg1RmZ2MENJckE5ZW95UzNKRVJCWjRsNk9wVDZuRU1YMXRQR2dqb19WUW9CZ2lES3AwS2JYUzNDQXJjdXRxSG85N0tISzBoT3kyYVR1eGI4UkIzU1h5OWdRUEJDb0VPajZXRXp2T1pxYldiR1luWjYzM0hNcGlIUnZ4ekxSaUFKZERmUFlxWXA3cVBEWDU3TjdjZ3BqNmFCS09nb3htUk0wSGg4YkI1bkZCUGhwanM4cmFCXzNtNHdEc2RvMXFZbFM0TTJQR3NLanZuQmRxdlMzem5FVTRDRlMzR284NXp6bHpsVVQwZHBZbHpfRlExbFNFNnc5bkJwN1pVZUVPanJLaTE0X1RKUVNnSFZzQUZWbGU5OU9mTjZGREkwN2JRYVVfN3dHNmt0X0xuZUlMSWJBNlE?oc=5",
           "date": "Sun, 27 Dec 2026 14:30:00 GMT"
-        },
-        {
-          "title": "ضبط 11 طن لحوم ومواد غذائية غير صالحة للاستهلاك الآدمي بالمنوفية خلال شهر",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNM2pCQmVQVGJkR2xYV3hOYmFGTzRnd0J0dVR3WmtnQXliRE9zcFoxMWZCbFFCQVUzdHRuOXhhQlZHZHhUT2JsQ0ZURTFJYzUwUnJlcjNYdmVzRUJMT1pjSjBISmpFbGpRMURfUlFpUGRDcDJNZUsxT1ZWVzByaDB5SkRWWHhnVXYyNmIwT1VWdVRicWcyZmIxZnBLMEM4dkMwLTVfdjNkSXNONHg5M2Ywb3lCQXlScEVJZmFwaHBMdHNEelljQll5eEFDMkV1NVZOa1pZRmdKQTJIdDRHR29teVk4cGN0V0IxREZ2Rzc5d25aZUxLX2E2NnN3bzJvVFpfYVdYZTRTaU1ucXczX1ppdVpCRGRLYXk0b1luSEVNZVdNUmpBNlhjeHV6RWZYTEYxbXdKSlZXeTRoRXJGNHl4dTJZcW1Ha1Vta2FmMExVNVAwU1hpU3dyZ01Nb0drNW5LQm9zMGwzSVQxdjN4N0dtcF9oa2Nha2d6dXNxZlNqZFYyRTE5akxGR0Y5aWdpd3huLW16N0EwZ2xxelFwWlRJUUtjdFIwVm5XTnktUXM3dVZtcEZDbHNwRUJpZlpzT19oN0HSAbwDQVVfeXFMTThKZGFzRjNfcndCV3ZMSXdVV0JrNGl6Qi0wQjgzYldwZE9fd2N0X1V4V2dtOUhSQ3k3ZXZIREo5a29FRkhaRFBPLXpfem96UDFGOFljcDA5Y0M4ajlTTmV1QVJqN2l0Nm5LOTRmSzFBMTBWaEpzWUh2NjFWT1YwOEw5RHhZY2VkOVlwb2tQV1RzaTFrcTZhYTJqYndtUTFVeDBzcTRPNGczcE9lWVV2RTh4WF9yNlZsU29OMkJqUzNzdmFZaVIwTzJzY3BxdkkxRER0dEJJdmJCOTdVYk03SXFpeEZKODlIRjVTR2RRVDVFN2RIdHJTRFZnOTJjN3RQb3FtT19fWG9WOWRJQmJXTFBWMlNmNG9Xc0wwVkM2eDFjSWV6MF9SWFZKcUZtVU0zVks1Y3VzMHg2N19oa0ZMSDlocWxidFdhRlg2eV9vVUZDZFc5YzVnUU9FTklwX0lhOXFwajRnNVFtaVpoLWNIbGZVWEFHOVd2RXBhcmxEaXVvWlduTWNody1vZjBLa2JRQlZJTEw2VW5NTHhMcHV5Vlp5eklfaXFYbktmSXMwVG9ubTdyUThGV3FTM3oz?oc=5",
-          "date": "Sun, 27 Dec 2026 14:26:43 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "7:15 م",
+      "updated": "7:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
