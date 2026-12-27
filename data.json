@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:04:50+02:00",
+  "generatedAt": "2026-12-27T22:29:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "22:00",
+      "updated": "22:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "22:04",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "22:04",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
         {
@@ -153,9 +153,21 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "22:04",
+      "updated": "22:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "520 ألف خدمة طبية.. حصاد معهد الكبد القومي بجامعة المنوفية في 2026",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsWTlNRXlRYUd3LWpnMWNVMU4wLVYwSWdMNEhuRVV6eFF0NnRVMjk1bUFtd040eUJrVFhUdDZlRlFNVTR5bko0b2JPV3lSeTdtcWRiVDZ2Z19WNHpMU1lR?oc=5",
+          "date": "Sun, 27 Dec 2026 20:07:00 GMT"
+        },
+        {
+          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlZFA5Yi1JeWJRTmw5X29MdElNT2k4YjRXNVpZRGJoMGtRb2FyOFhpY09ORUxUcWNQY3c0UnpBUHptZHVDSGJJ?oc=5",
+          "date": "Sun, 27 Dec 2026 19:30:19 GMT"
+        },
         {
           "title": "دُفنت في المدينة المنورة.. تفاصيل وفاة معتمرة من بركة السبع بالمنوفية",
           "src": "Masrawy",
@@ -179,24 +191,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPYkhrcC0xWnREeXVUVlF2R3FSZTVsT0hLUmN6RzlwcGxINUJDMXljMmdCUUJ3dzFHMEp2ZUMwN2FVVTE1eS00LVRLWF9TRkR2Q095S1NNX0FXaHZtTmlmSWhvdTJBbHNGSzRGSjhJT3RGTFd3aFFnSlRydzd3ZmJ4a2hYUG1uTG5WeTVsVnNscGxDOWV5d2g3dER1Y3kwRzExbXF6eXdlTFNlYUViYldlZ0lOQWxveWt0ejlzSWRkTVozSm9ndm1LWjdOTjdrRHRXYzB5YlFrRjRTc1BiN2x2LVE1M3FTUVk5eUlwZ0tLVjF3T3kzLXVtcm5zbmRLY1dsYTZuMHhIelh6QnJRaTRRSmxoemNVOGxkcUczdlZubFFBMHJDSldUSHBlbnFfUlpEWElpbi1rQTN1TWdSaklweHNJOUlvODdzc2MyVHp1dTFDd3Qzb2ZGM0JxaTFVdHlvTThNRjF0eE9OMGJEUm1nV001X1RtOWZQd3k4WElmMmlJWWw2NmF5Wk1zZzByeGsyNHZPTTVVa3A0X0NFaFRXV01VakRpbFliWW1teWs5ekxSc3BJMTJNbnZGS2J2X3AyUVVZZU9Lc2hSQ1FTSUVyZVVXMzhLa1RYaEh0Q1BMT1ZlZnhLTzhB0gHiA0FVX3lxTE5XNTNnYlZBQXFDU2JwdDl0bGt0TDdRZ1l3SURxVHFwMXNuN0Z3VUdLaHdjZnRwbnJxcUVmR25ueldUejdaMzB5clZfTzJDVEtJMGNrbHBrenBOSTdFeFU2MUd5UW03NE1aSDFPMDBTeVU2TzNCMWN4a2VwZFhpb2JOZjRzMzkySl9lUTFfQmlRTm1IMDV4clJPZEctbzFzTDMyV3o0clhBdVk5UFN3YkxHSlcwazljMVpBanpZaHhZNkYtT2pQUW5aSE5WUXhRaDVVZDRLQUZjVFpXaTdTaEdYcTdJZFg5WXQ5MTFuN0hxUnVMN2t3d0RERjVHeHJVUkdzaVZJR0tGR3I5ZTQ1YWV4emc0M2EycTZtTFdqUXpydTZkbHhiWTZUMkxuME1oR1Z3Y2c2OTQ0UmItVlZEOVdRQUlzRjh1SE9IdHZmczFTRThzaElyVkhtcjJaMXhLRWtxeHlWekczQzZOV25qbS1haTk3ZnptQkZ3ekNuZlI4dE9oSHRXT05IVVIwODhTeHA1a3owSF9qQ2RNS1g3MnFQNHc0eGhXb09CTTBmbWpCYnBXRkhKQi0tT3M1dGs5Mmo0TGdVSEdVWFpELS1oekpDVE9lX1U5WXJXMG9mVWVOd1Fn?oc=5",
           "date": "Sun, 27 Dec 2026 18:18:00 GMT"
-        },
-        {
-          "title": "حسن الخاتمة.. وفاة مسنة من المنوفية خلال العمرة بالأراضي المقدسة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tTjdFd2RBejZHYVdBZ2ZpNUZLWGlKVjFac2FESmtVczNpV0h5WVN6Yk1WZjZSY1VOSW9rQ3cxMlM4V3pQT2c?oc=5",
-          "date": "Sun, 27 Dec 2026 18:06:26 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث سبل تعزيز التعاون المشترك والاستفادة من الخبرات الهندسية في دعم خطط التنمية…",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxNTW42N0YyNVVNTFpjdENxdUFmZTBlYkRWeEhDMWpXTklyNHRWQi02ZWhnbHQyelNjMmlRRGVpMzhJSmFYYnpzaE9xMWpSZkduRWZabTJucVBSU0U0V0hIem9jd2ZtT2FLX0cxdnozTUtTeDBYcDl1YTNmMkQyaF9QWUFHU1ppZUJ2am45MW1HMWEwaXlaOS1TS0k1MEIzYzdKaWF5dWh0NklIenFxVXNKd1R3ODhuRWZfWXFnTnNLcnAyT2lfY3J6bC1SWUd5c01nYm1mZEZaQzlESFVIUzhrLXBTZWNEYWNzbkJVa2JRUXRsb1dHRVdISXhnTUVZclZLbllObUJLYURGc0x5WG1pdXBJaEk5ZktFaGZ0cUVHMXMtY2NhRUMxN2FpdzBWLWljNHdXZTVRd1pSNTlOdk11c3oxcVlhWnRGdW1RdHo0Z2pyNmhBSkt2RDFIOG84YnQxQmx3amdhVXNYYkUwTEJIU2NHbzlkTk5SVkdlUmVpd0hCYUJvV0g5MjlQQXp1U2lCNDRtTEF3RGs0bFRZUER3UDhLclExNnZmNEQ3YklTVXRtR1V3ZGN6OEdtZWVPSUtsWEJ3WFN6aGpPdjlQVFY5Nkp0SThUTFh6RVRsOTEyNm1GVEZQTW9rY2xvTVNwMWxnekpKWl9rbGFydHduM0NVVGZSQXZpbGMxS1FTcXpGODNoYU5ZUEVVMnd0YnBqdmY3TlVnRXN1eDg3Vnl2d3VOQzlNRVpaNks1TXUxQXRtd1YyTlZtQ2N4d3ljS3pKWmhOQmpKdDdYT3Jvbm1iMmh6MTI5VFkzQ1I4NzF0Um4yODJaRzRmQnpKUTdKTVpSSEt3LUs3am5BODJCdFJ3RVZrbGdVbkg1Tnp1MmJ0V1N0QnNvWWdOQ0dLelhVYkM0TUZkcERSZHExWlNXRjhiR0VyeVpZUXMwMWlzdmFvMktRZ1RXTDF1SVNnNHN5bzlQb0dVb3JTNGdQM1NpQlBuUFFRTFlTcUtublJ5dXcxNWV6WmNqTDVsZExUS3VDN3JOd01JUF9nYWRUaFpzQ2ZWZ3ZZbUVKb1VnZzMyMG9ZSzJZMTJCVEFPb1B0Nlp2RVNmLUZRMExsOG44My1aRy1zRmptZ2dVRk1IX3RhZzVXTzRQRW1xdjFpczdJTXFxZld3dGF3cF9RbWtCNmI3NkgyWUU3SWswMmZCdmxseFF0VWxyVE5uWnRDdFVfX01iQ2NTbXFGZVpZY0YtdXlJcVA0SXV4VVZpY1RZWmhNbGhVdy14QkFNRDFMVURB?oc=5",
-          "date": "Sun, 27 Dec 2026 17:50:53 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "9:45 م",
+      "updated": "10:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
