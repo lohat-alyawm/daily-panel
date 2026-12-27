@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:03:11+02:00",
+  "generatedAt": "2026-12-27T19:28:31+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -61,11 +61,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "18° / 10° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "18:32",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
         {
@@ -104,32 +105,25 @@
           "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbG5id0IzNlNHZ3hTV3BpUkswYkVlQW1aN1g5T0dESWZUbGd6WFYzM3dXb0loVGwyNHVSTy1kVUxCSVpEX2pTMDBHRU9DZFlOQTVlNTZhTnptSTlLc2ZTMzZmX1U3U3JWN2ZWSHpEdWl5YzJEZk5WUldTWkh5STFHMThWRmd5X1hNOWRnQzRUWElSM212a2pQRFdZMVNLMWlJckpqN3M5aTlZYmd1UWxoZGZKeWxCVy1FTU8tbVZhdDhFWDRLOURzS1BMX3plUEhwb0VhZGhOVHJ3NzJiQnF1d01mUkxUekF6U1k1bmpEaVllRDBYWFo5aDBaQldmQ0MwWUoyYl91NjZENTNPYkhJSDY4eUU4cm5zQXVocVJtVk9lMlM3VndIMmwwZ181M3R2clpZVGpXLVp1X3BocmlxT0pYVm5jTjlSQkx3LU5PRDlfaVhYdmFNdGhBRDQwNVU?oc=5",
           "date": "Sun, 27 Dec 2026 12:46:17 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "18:32",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تعلن موعد طرح النماذج الاسترشادية للثانوية العامة والبكالوريا 2027",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOdkF3QVV0amFCLTdsRXJUZnFnNXdwdzZ0MkZmWGJpWnZBc19oTmw3MjR3NndmUjh3RUxld1Z2NkZ5cHVXdEpkZUFITWpFM2tfcjJJbURwRGhzclA5X01veXg3ZUJMaVRyV3BGQjczU1oyN2t0NWhZa1NNWDdPX0R4d2tzczZJNndNYUdRVm9feDNhMlZnUGEwWEZrbE1iQ014bjI0X0oxQVE4a3ZJVWRIam04ampkN0MzMFEzN0xTdXAwTXdJTW1QcmRhTTlJSHdBZ2VQQUJ3Mm9JWnZGRUZqTE9TdW4xM1hyc1p1aDZZOVpDTnZDRHFJUTc4QW93alBiLVQ5b24xeHBlb0h1S1RENEpZZm55a0dhNzdINzQxODU5V1pEdDNHYlh4Uk9BUHIwLWhhcndTLW5MM1ZHQ0RBMjhyLTFWR3RNT2N3SkRHZVBtcDhwQVo2LXhwWDg5OFBQc2EwcmxDbHl6WGM0NEo2MWU0LXBjbXJsNUI1OV9FNXRIQ1RkMTRzZTBILURoYUl4YWJPcnY1VldBYUJuS3BmVzNtYlV6ZWRjR2I1emZjT2pEczFSOG8wYjktSHhjY1pPMkdlMnoxRlNDUFNhRmRTcnlMQkZhbmsxU1pmanpfdFlUNUE3bjR2cmhHczJaakRXb0xRX0tZdXVNQTQ5RjU0MU92NXVPN2N0enlQNk41SXBIaVZCZ0xuRUF6dWtQVUVtN1dTa1JyVjd6Q1ozT3NCeXdJTTFieW5Tal9HVTRobUtoTVJHdW5oS0VDSXVDRm1PUUE?oc=5",
+          "date": "Sun, 27 Dec 2026 16:41:51 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم تستعد لطرح نماذج الاسترشادية وإجاباتها لطلاب البكالوريا والثانوية",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
-          "src": "بوابة بلوم",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
-          "date": "Sun, 27 Dec 2026 13:03:03 GMT"
-        },
-        {
-          "title": "التعليم تتيح تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027 إلكترونيًا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ZWFUZXJMNXZ5RlJDWlFpQ2EzUnV4UE1qcDdLSHB3Y3BscGVUU3FHUmN1RHRlZXdWcHRmVkh3UjF5ZGJpelVkbW44a0g3TElQZ2kxQndMVHZ2Vi1hSkJZ?oc=5",
-          "date": "Sun, 27 Dec 2026 12:56:00 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -150,26 +144,32 @@
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
           "date": "Sun, 27 Dec 2026 12:41:13 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تنفي إلغاء الوحدة الأخيرة بجميع مواد البكالوريا: لا قرارات بهذا الشأن",
+          "src": "بوابة الغد",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OMG50SGVkeFZXNXpBN2p5akF2dXB6S2VUR1pIX2E5dHU1QUJUUzFlN1kteDF2UEdCd1R6Uk9ERU4?oc=5",
+          "date": "Sun, 27 Dec 2026 12:25:39 GMT",
+          "tag": "بكالوريا"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "18:32",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث الاستعانة بالخبرات في تنفيذ خطط التنمية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPSmhuazZQLU9pY21rWS1nc0s5VDJMRkU1dE9iSHlzMVBuTGJRaFQ4QWNvcGU5VFU2dHFtYWl0c19BYzBfVlZlZF83OFktSTVnb045LVcxdUpVZnRrbVFEQWxacjZEeEJ1RzduTkRSbVItQ1oyeThjMDhERm9QYjROdkJvWDkxa20weWsxSVNBWHZIaFN6TUFuU3RHVkgwREU1MFUwVFNfMHN3bTJ0aTc0UWJuWlpueGZoUnBCa0lBYkJqQldIU3h3NzVDSl9JTWhnenBudlNTaUpDdnVXdU5iSEwxcmxNaTZaeXU4elNWOUJqc240dGp5Q2RhOUNrN05ZWEZld1B5aGMzX3FKdy1wR09ZLWV6aVZGcEFkTld4aHhBNnRoQ0FwUTN3bGZMWW1CUUFpVTJVS1RIQUJKdjFPbks4b2RETF80UXEwQU1uQzdkVElCOGh3cUNpeE5YU2N4SWdKTmJGUHV0T2g4TWQwZVdWVmhBUkQtZ1YzOTRkakh4cVhoR2Rjc1lWdVAxZjFWVXBQZXdCQlVUSDBWT2ZEeGgzMUJEbmhQWG0tU0pRLVg4LUFMTEx0bnoxdzhQS283eWxCQWJuSV83SnJrNXhEOWM2a3hWbi1ITk5xUHk2cW50VWZjM2FYWEtGMlVyemY3NmtiNS00b1B1bWRoWVRFeVVmdVE1ejJtRkRNVWxFdHU3OXlQUmhmbk9vZkRPZnVFR2hrbkVrd0hQU095VWd4ZV9sR0hYSDVoNm5xb3AxSQ?oc=5",
+          "date": "Sun, 27 Dec 2026 16:53:00 GMT"
+        },
         {
           "title": "محافظ المنوفية ونقيب المهندسين يبحثان تسخير الخبرات الهندسية لدعم المشروعات القومية",
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMjlJS0xEc3lDTHRTWkVQVl9uTVRwVVh1czBMQ1VtVmd5ZWZBMjR2OEdtUUJiVzBlU0RBRl9Wc2hkNGRLWWh6ZElQZTNlUQ?oc=5",
           "date": "Sun, 27 Dec 2026 16:22:54 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث تعزيز التعاون المشترك ودعم خطط التنمية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RMXY2QzVyTzR1UnhfTW9VeDc2ekUxdG9RX2pacHgxV1ExT2tYeUJUck5pMjRQY1VZMVRoTTN5a2Vzd2xwM2c?oc=5",
-          "date": "Sun, 27 Dec 2026 16:16:13 GMT"
         },
         {
           "title": "ضبط 11 طن لحوم ومواد غذائية غير صـالحة للاستهـلاك الآدمي بالمنوفية",
@@ -195,12 +195,11 @@
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNM2pCQmVQVGJkR2xYV3hOYmFGTzRnd0J0dVR3WmtnQXliRE9zcFoxMWZCbFFCQVUzdHRuOXhhQlZHZHhUT2JsQ0ZURTFJYzUwUnJlcjNYdmVzRUJMT1pjSjBISmpFbGpRMURfUlFpUGRDcDJNZUsxT1ZWVzByaDB5SkRWWHhnVXYyNmIwT1VWdVRicWcyZmIxZnBLMEM4dkMwLTVfdjNkSXNONHg5M2Ywb3lCQXlScEVJZmFwaHBMdHNEelljQll5eEFDMkV1NVZOa1pZRmdKQTJIdDRHR29teVk4cGN0V0IxREZ2Rzc5d25aZUxLX2E2NnN3bzJvVFpfYVdYZTRTaU1ucXczX1ppdVpCRGRLYXk0b1luSEVNZVdNUmpBNlhjeHV6RWZYTEYxbXdKSlZXeTRoRXJGNHl4dTJZcW1Ha1Vta2FmMExVNVAwU1hpU3dyZ01Nb0drNW5LQm9zMGwzSVQxdjN4N0dtcF9oa2Nha2d6dXNxZlNqZFYyRTE5akxGR0Y5aWdpd3huLW16N0EwZ2xxelFwWlRJUUtjdFIwVm5XTnktUXM3dVZtcEZDbHNwRUJpZlpzT19oN0HSAbwDQVVfeXFMTThKZGFzRjNfcndCV3ZMSXdVV0JrNGl6Qi0wQjgzYldwZE9fd2N0X1V4V2dtOUhSQ3k3ZXZIREo5a29FRkhaRFBPLXpfem96UDFGOFljcDA5Y0M4ajlTTmV1QVJqN2l0Nm5LOTRmSzFBMTBWaEpzWUh2NjFWT1YwOEw5RHhZY2VkOVlwb2tQV1RzaTFrcTZhYTJqYndtUTFVeDBzcTRPNGczcE9lWVV2RTh4WF9yNlZsU29OMkJqUzNzdmFZaVIwTzJzY3BxdkkxRER0dEJJdmJCOTdVYk03SXFpeEZKODlIRjVTR2RRVDVFN2RIdHJTRFZnOTJjN3RQb3FtT19fWG9WOWRJQmJXTFBWMlNmNG9Xc0wwVkM2eDFjSWV6MF9SWFZKcUZtVU0zVks1Y3VzMHg2N19oa0ZMSDlocWxidFdhRlg2eV9vVUZDZFc5YzVnUU9FTklwX0lhOXFwajRnNVFtaVpoLWNIbGZVWEFHOVd2RXBhcmxEaXVvWlduTWNody1vZjBLa2JRQlZJTEw2VW5NTHhMcHV5Vlp5eklfaXFYbktmSXMwVG9ubTdyUThGV3FTM3oz?oc=5",
           "date": "Sun, 27 Dec 2026 14:26:43 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "7:00 م",
+      "updated": "7:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
