@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:05:51+02:00",
+  "generatedAt": "2026-12-27T06:45:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "06:00",
+      "updated": "06:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 9° · غيوم متفرقة"
+          "value": "18° / 10° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "06:05",
+      "updated": "06:45",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "06:05",
+      "updated": "06:45",
       "source": "Google News",
       "items": [
         {
@@ -136,22 +136,23 @@
           "date": "Sat, 26 Dec 2026 16:03:00 GMT"
         },
         {
+          "title": "مسارات البكالوريا المصرية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQV21NSDhjZWEzRi1mM3F4ZEN1UUN2NzBXRGpkTU1Lbzh0R08zZHNWRDFsMDlQZ1N5aXJieUtUQTY2SlNMMG1QQ281VHZReThVZG9ZQlhlT3ZtLUNseFo5RmI0WldTN2dtRkdpWGNfUElJSTVQOVRzc3VIWDRCQmozbDRkV3pRb3dWT19aeXMtSHNsaWNTSzduVnlXMmhyMTZ5dEVad3BuVUhTNlBpMVBVSGg3QVU3dzJUTjNib3FRZTVGRWdfM2o0RjlvUXB0bG9RdE9ZTWJxSmNNSnVPN05zTHR0RVRDLW5JMUt5eVVCWHFPbEFhYWlQdUVsUmhxVjVZbjBiSlBDaFY1RURNSi1sVFdGZEJXbzFVajhBYTB3?oc=5",
+          "date": "Sat, 26 Dec 2026 14:04:37 GMT",
+          "tag": "بكالوريا"
+        },
+        {
           "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
           "src": "صوت الأمة",
           "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaTZldmo4Mi1hZW5tS3lWRUlmVWtfVlIxOVNHdHM1MVlBM3QxSFYxX25WbHlESUxpODkwd0dLNWF6TDFGZVQxbzltRjhiQnhZZlc3b3REQkZBNmd0Tk9ZTXRpeXFXaHBfejZDT25xNzN1dkQtTTgxZ1dyelhENE92N3FmVjZRVjgzeXpOc3o5Tmg1X0ZBSUliRVYxQlRPYzdfZU1FLUxUNzZBRU04NTZUdi1wWXdYUElBY2VWWnlCcjVsQ3FoSkY1aUFmaElneV9XcURBVmdUZlRJMW9Oc1NRM0p2aVF0ZkNMQW9Tc0JPVE5BbU1NZnNWb0ZvTjZCS3pnU2dpSWR4ZjcxWWU5aHFpMVlKalJHOE5KREU1cW81d01pVEF5cmNBQTZVcDlIMVFYeVREZy1QcVFXaEZrMUNrMmNvREJmY1F1dGs2MWV2TDhJVHNxWkEzSHRUMGpvdGFXc013QkdteUZRWWpsUzkyYVUwMG5QUmlNOGptTjZwQ2c1MEV5cFhfY1pIR0ZuS3NJNUFRYmx0ZHQwTWRPRTloQXE0MUlFUWJ1NU5MNGhkd2N6UFQtb09nSjBYSVMwbnluLU5jcjh6bFREVEpSNkRPVnRZc0xfYkdLZmhFbFpIMlh2akFzMmlhM0tzZy1ES093ZDZrRVBockY5WVBVai1rVTZwMy03bElDUktVdFZKQWw4aGotUlVfd0wzUEdjeWdWYmJDamxCZjlQY1NvcVRsV3NnTGdCS0UzNTNMRy0tUDNmUQ?oc=5",
           "date": "Sat, 26 Dec 2026 12:27:00 GMT"
-        },
-        {
-          "title": "حصاد 2026.. جهود استقطاب الطلاب الوافدين وتطوير منصة «ادرس في مصر»",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPQ1g0Vy1NX0l2S3NFS0V1MW5jcWxPd3llby16bk1wR2p0Qk95MHZXTXJrMXJibFNadmFtSUtNZkNkSk82UWpiQ0tlbk1IM3lTemtwaGFDYjQ0b1BPSjMxQ1M2YXZXbWNwbDlkZ3duRVNSNkx3X19nM0cybzh4TE9kcm8tczBiRkR3V3d6ekh5Z1k2bnJGNGZibWV0ak1yZFA1YmM0Z0ZmSHFtSmNHdFNPVlY4OXFYdFQ5enlSdEFFU3hlSzBxa0dUZzFWaEdLNU9yWnplanBSSnJqemZvejlrcXNCZXNiSVc0QzRJOHIxTFIzbjNydkdyTldneUJ0eGdGVl9UU3pYVkpNZkZEMkdZa0dEQ1lyQzZhcDlrU096bmJrUEdlNzFNZFRLY0xJNmlBQkt4RmVJVXNIQjMwN19rRUxDQU1aNmhYWTdQZTEzSmtPRUVETXl5YWlva1FiU21UM3ZoS2dSU3YzM0xhcHZpQWZVMWlvNTRseDk1S0pUZVdkWWhjQUtRWlpzN19zUDA1RGpqTFRjQVpUZnJ6Q19CMEJIMDMtVXA1M0E4OHRvWDdsZ292S29TSUM4MHVMZkVTY0xkVkVfTk1TRE4tUURiOUJNWXdvaXZWTnRKWndRZUQ3WExBR3FWYnotMV9TZXpwWE9BNThRUjBvOVRhY3h2QkdGZlc3RHh5T1dHR1dsRjdacTNDNlJVX0lLQjgyOERoT1I00gGoBEFVX3lxTE5wcnRPMzRtYjlEYnQxbGhaYzBFbWp5SVlBSWlOdXJiSHVWOGk4SjhXNDBFNlVjOVhTZkNKQ1lCYUd0N2RVd2YzVG9mMzJqaFNHYWxDSUJXUlRlU3VNSlhhd29ZZlZQUXlSWUs1ckR0UkZqdWVSTTFoaG1DU0s3cDA1RHZxWUF6VTJUZmcyR2N0eHhJSjVQdFZsV19vWjJ4STVRZUZBS0tRam81Z0p2N3V2cjhFX1pmdTFvYTdCbm5zNjFFcGdyM2tUVkpiRTFfcFVwNnNMOW16djJBQmlucUhyZ2ZLcWdEVV9kbUhMMndFeFB3T01WUmhldE51MDAyOE1yLS1ob0pkMG82UkJiR28tSWJwRUZWZENFRndPQkxWMms4R1pnNXFESkZGSUJqb1VlYUt0b3BKTlp1SmxLVmRiczhrMjRRVUJUX09OQTdNbXdoeFJTZ2lJUG5SQ0M4RWliaEpVMlVveUxEc1JVWTY3ak9sMkpKVVdfUWRPNHo0NVBkcUNjQmpvaG1oY0NQamVMNnkyS3AtdGxYTzM5Y0YwaVpSTHl4R2xZeWVFVGQxWXJNQnNxNld6Ti1uU25XUThGMV91cGxZTzZFeFJvOEd0T0NqUzRES3dXSWtmNWNDaEJuT0NWMXdfNzJmYjViR1BVUHdiM3QyQ3JCVHlOUmFMNlR4R3VVR1BoNTUzOUNaWUJuZkVaU2Y3R1FxeWRwb0gwNTZXRF80OA?oc=5",
-          "date": "Sat, 26 Dec 2026 12:16:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "06:05",
+      "updated": "06:45",
       "source": "Google News",
       "items": [
         {
@@ -194,7 +195,7 @@
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "5:45 ص",
+      "updated": "6:30 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
