@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:05:50+02:00",
+  "generatedAt": "2026-12-27T13:35:37+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "13:05",
+      "updated": "13:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعيات حماية المستهلك تحذر المغاربة من فخ تخفيضات السنة على مواقع التواصل الاجتماعي",
+          "src": "العالم 24",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tTUd3eDhOeFQ1d1NhU3lVd0Flbm1VMDJCQXYyRzluOVI3bmpyVnZxSFZDbG9jNmZONHpkUFB5ejZjenVtZ2NqcQ?oc=5",
+          "date": "Sun, 27 Dec 2026 11:25:46 GMT"
+        },
         {
           "title": "جمعيات المستهلك تحذر من تخفيضات رأس السنة بمواقع التواصل الاجتماعي",
           "src": "Hespress",
@@ -97,20 +103,42 @@
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPUDJXVmhlYnlBYzc1OFBBZ0FYZTVWUEE3YXBzaXI5NHRtMkdXOVRTZUw3YU91S3h2ZnZtMzRoeWFoTGRQbG43OWJ1RkFiVU1haVNMT3BmUzA0Z2txTkw4X1N5dmFzd3lJRWJoNE5XUDZzNkFoQlRBZzY3bWZtNHFfSGZoMGE3eFdLNTB2OGtXaVhKMDZOX0h3ODZlampkVk40X1dWMUxpZ2hWT0F4XzM4ZGh3bUtIaHFFRDMyUWNONzNMSEdIRGhtMXdkQXJGQUQyeWZyLWtNbnhTU1g5SDJSa05EdVhtZ0R4MkhsaUVXakswYW9taUNUU3ZmSzJWa00wN3djTWZPMEtWcm85SWxXbjJSM1lkSl9tWVhjR29yTGNhZ1lTamFLcHptaVluYTFqdGJCOVNBVm1teDVFblY3Vjdja2ZUdTZtcUcyX2JRaw?oc=5",
           "date": "Sat, 26 Dec 2026 18:03:26 GMT"
-        },
-        {
-          "title": "منع الديطاي وغرامة 10 آلاف درهم: حماية المستهلكين تنفي الإشاعة",
-          "src": "Detafour",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
-          "date": "Sat, 26 Dec 2026 12:12:11 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "13:05",
+      "updated": "13:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "حقيقة حذف أجزاء من مناهج تانية ثانوي بالبكالوريا المصرية .. مصدر بالتعليم يحسم الجدل",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtR2FNc1VBQ1FNMC1YNm1sbTZPc1p0ZEVZY3ZDT2lldFZySE5fMXlzZlNRM3lxREw4ei14eW1ZZjZ6Y1RhYzRXU0IyQnRrV1B4TTVIQ2lqREpYZmc0TFVr?oc=5",
+          "date": "Sun, 27 Dec 2026 11:30:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "«التعليم» تحسم الجدل بشأن حذف الوحدة الأخيرة من مقررات الصف الثاني «البكالوريا»",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YdUxIV0RQM2MtWTZ2dC1UUHpCY09zenFHbldScGtIZ2VxQUFTX0hmV01DNVpEVHJHVXB4X01TR0FmbUNyRGdFZGlpNlBLSjNta0QxRHRuY29ILUhC?oc=5",
+          "date": "Sun, 27 Dec 2026 11:22:55 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تنفي إلغاء الوحدة الأخيرة بجميع مواد البكالوريا: لا قرارات بهذا الشأن",
+          "src": "بوابة الغد",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OMG50SGVkeFZXNXpBN2p5akF2dXB6S2VUR1pIX2E5dHU1QUJUUzFlN1kteDF2UEdCd1R6Uk9ERU4?oc=5",
+          "date": "Sun, 27 Dec 2026 11:15:38 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تنفى حذف أجزاء من مقررات طلبة ثانية ثانوى بشهادة البكالوريا",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNelBNYVkxbGN1TWx2YXpwOUY0VjAzMXdkOTlYangwcjZwYTV4OWdNUkNMeEhMcVZZcV80cjNlQXktamd6Tmptd08xRDJIejE0ZmFXaWJLYTRGbjl1M1N6eDVvT0NtNkNDZU1BVENWWDM3RUpBc0VoZExPOGJGVmR0LUg4YTIzM09GM2F3Z2VmWERCMnQ1NzE1NHNLZld6bzJqRVluLXN3UWo4cUZUUnNWVHlSaEp6Vk9LOTZvSTNtSjJURW9zNmNNWVo2c2E5S1ozd3M4THh1UDRiSmNQQWtDX0d6UVZZQjF6YW80N2FIZEN3R2ZfLWlxZERtN1Q3ZmlpcU04ZG1pY05jTnNqanJXalZac1FaN2tmRnZUcG54S3hUWVk1LU4yVkd0WTZCa0tGREdvMFR2VEhLenUxZXZ5NExSZDBsRW5IM0tJMkVwbTczOHM0MHZhQmxPMXFHczRuendUcjZSTml6RWdkS3pNUFhsSXlEVjBlTXlWMHdqMnFqQTVDYjFZZ2lWZzFJNWhhVDlNeWhZbjhXME1MYlI2dzdJRk5OdDZXUmp2T1BXMWFVT3hraWhuX2JwT0NSaUxXS0hDcDE2Wlpvc2MtUUlzVGxwOUhiQ2hVMlZCTHhjZ9IB2gNBVV95cUxQcmlPXzRNTHJVRjk5aVhTdV9ySzlTdWxYd25VR1JCUHloak51ZW5kTDE3VEthTnp5NW5SX3liVVRYU2p5bGRpMFZ0TVpVanJsUjZfdXZoaTliQ1k4TFJ4OHpZeFJiT1A5SmlhbHJObWVPckhRRV90aXJ1Um9Ra3U1ekpobXNiTE4tQ2FiczZpMnprdklBWXlQdnNLamR0NTJpQnR4c0FTNngwNlZrYjdKUzV5NlFPNWZBQjByMkt2UV9TbGxQZ0FzQk5JZEMzaWdGc184SzltYVpwQVljV3lFU043c2NIdGdKYzBCOWNKUmtqZ3liS2pjdjdqamdVY21wVV9XaWdjQjYxR3JyRGVKejhHdUZQZzdyTnBuOEZvWnFsaG9lLUw0RzlUY2J3ZXhlV2N3My1MUUYyQ2EyOW85Q2VrTzA5UjJTTkNyWDhNRnJTZS00Y2xITGFsXzR1N0ZkQVQ3NHJ6WjBhTDNzcGF5bjJxWUs0M1RKblVEcVZhWkUtYndzTTltNGlGR2RkeGNYSmJBUV9SQ0hSRFRwcFNpd09GX2ZEUzFQV0sxZ2F2U1VWUFRYZk5oUXdtNDZtWjA0QnZ0Y0FNZTRDVzhmSDh0QkRxcl8xV0VkYlE?oc=5",
+          "date": "Sun, 27 Dec 2026 11:07:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "حقيقة إلغاء الوحدة الأخيرة بجميع مواد البكالوريا بعد شكاوى صعوبة المناهج|توضيح عاجل",
           "src": "صدى البلد",
@@ -123,40 +151,38 @@
           "src": "قناة صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSGViQnVQN3dFUWJKVzNuc1FwUWt0cS01b3FZNXlJeUNScjlhdHBsU1BDZGR6dGlmWkpwb3FZUDMtWURtdXNtVXhXZldmLUxlMklnREUzRU1GN3RzMi03d21LRDFCMHpXdFhIbHNfbDFkVUlGT1dwVF9ndEFEWVh2YWEwZC1Rb1dfaXdoNzhhS2ZLQUFMcFFLWWlwOGZmUzUtUXcyd1huNDB5MnFBNXNwZXczOGZHY24yZjBRSTZwb2I2cGNnbElUZHF3RjBXM1hCQWlKQkM4eDVKMENRNldBUDJ3b21Qcll1NzJUOWtKd2lBNFUwdzY4WW1FRkpOZXhMS1dqb1BzdXJibFNxTi1qYWZaVDBDaFpoMmItcXF3VExDZ09uMUlhMmJ2MXVBU05LR1Y3a1VkQVM1QWVSb2VRTQ?oc=5",
           "date": "Sun, 27 Dec 2026 10:54:14 GMT"
-        },
-        {
-          "title": "التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا خلال الفصل الدراسي الثاني",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3eE50WjR6RjFyOHZ2N2t4MXU1ZkZyVmN4YTZSMjNyRWlNWFh0ZkhGeU5JTlNwWWZHV1hVR2ZMNWxkYXlGZVE?oc=5",
-          "date": "Sun, 27 Dec 2026 10:52:42 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "اتحاد أمهات مصر: 2026 عام الطفرة والإنجاز في التعليم المصري",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJeTV2X1p6XzFVSnl6Q3J6VzhBb3NJWE5lWnEzVkN4RzNFQ0pYalpDbktyY2gzSUJmR2JlSzZCZlZMd2NzRUhR?oc=5",
-          "date": "Sun, 27 Dec 2026 09:07:00 GMT"
-        },
-        {
-          "title": "اتحاد أمهات مصر: 2026 عام الإنجازات في التعليم.. تطبيق البكالوريا المصرية والتوسع في المدارس التكنولوجية والجامعات",
-          "src": "www.elzmannews.com",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZRmlRSzBnbkVObUdPVmdfWDh2X3daR1RuNy02YTlOODZOQ2NxSDhuRUhhZWU5ZEQ1VGNrN1I2c3hUM244MHJHSg?oc=5",
-          "date": "Sun, 27 Dec 2026 07:21:07 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "أبرز علماء الفيزياء في مصر.. وزير التعليم العالي ينعي الدكتور أحمد أمين حمزة",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPUXVEUXNQakxCSEg4UlhQaWpUNmlIYWZGbm1GWFFCN2lQSFdqb0pXaTIxRnZrTlpnanMtdVFGMjBEZ2NFREFTUk9mVVNUVDRQYjJaUWdHZ1BHSDVMLW05OVY2elhqOHhBV1pZd0xzZjBqWm1SMnNPSlc2a21ORTlZeGxsb2RJZC1WSm5vOWpiY3VsdGJqaVdTbDF3SFk3cnRmcU1yWXFmeHdjUFhtUUhlMmdRY0V3bzJ1YXNQREcwdHpKdnRmQk9BT0x0cllDN2s4YTBaUWdEem94TnIzS2t1SGdydEtmRS1QdVRZWGFfOG9LTkdWbVVpQ2pUdTlqdXpoTVhHeWFvbmttQ21hbkMyZENqWEhEajBLVG9Lb2NjdVRFUVowMlVlOFczWEhtTFNRTGlicHoya252c2Fna0xVak1CVU5UdHZZUHJQVVZGa0lYajVSN0pOQ2V4eGtpajByY0xqYTd6NDN4RDhYNkoyc19DQ3FoTWVKbzI0UmUzUFdxN2dHcnByYlg5TU95S3dEbEl6REUzNTlyR2paaTV2MUVZa3VwSGdOb2FVS09LeTFzXzVmVHUzSEQwcTRYMXhHRXZ0M1gyWG9rUnpQb21aa2lQRzNFcko5RFhiMGNjZklPZjFabnZGNm1iYUpOakhiQXA3U0l0aW9WYk5Zam5UMWVjZHZPQ3QzdUlPZFNEOU5iUldOMEh6Ty16RURaSUE2QzVVV0pJQWRBZEN5bmkzbk1IdkJXb0JNNUVNNS1VZUFuX210SkktMmpzWkdLdWc?oc=5",
-          "date": "Sun, 27 Dec 2026 06:58:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "13:05",
+      "updated": "13:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة 3 سيدات من أسرة واحدة باشتباه تسمم غذائي بعد تناول الرنجة في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iRDBrb3BrRFh6REJWUlFkX2p6ck1ZLXMtMDlSMnBsSkNpWlJGeWpfRi0wNml6ZTZ3RlZYTzYzOUFoQjhEaTdSZVVLclV1T2ZrRGtwbkVDRkkzdkg5?oc=5",
+          "date": "Sun, 27 Dec 2026 11:28:31 GMT"
+        },
+        {
+          "title": "التموين: غلق مخبز بالمنوفية شهرًا بعد ضبط 350 بطاقة و5 أجولة دقيق مدعم",
+          "src": "جريدة حابي",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMmVvSkVyeVZnZlVUcDFfMzRmclh6S0dpNU9zWHJxN3lOajV1emdhZ1Ixb0l1SWJaTnNiTFBGbU1TZUY1NlMwMFZfZ25HdEtwSFQ4dFRwdDQtNDhxTjVSemNkeXZEczJ5ZHR0SDFQV3FQLVUwNzctSmZ3cEZmZXBGMTlPdkUzQjJ5VEE0MGp5dUc5bmlOM3hueURyVnlkbDBTMllKMWJDdWZ4MEt0MXdpZTJzeEtoWGNxdlVZR1pGTGZfclhuYWE1S2QzaHpLTUU1dWI2THJsT2pVNlJQa0NRczNZZGFzeDdSemEtcERWZlY0TDZsdDI4OWxGVXhNWHRPWHJCMTg4T1dlT29Jblh3S1JwZWZpSnNib2JMSzlFMFJ1S3VadkVNVllsZzc4VDdlb0xhOHpMb0I1VGM0dkhZbUV2bW1yNHFWVXNZVmZldU5TbHg3?oc=5",
+          "date": "Sun, 27 Dec 2026 11:16:37 GMT"
+        },
+        {
+          "title": "إصابة 3 سيدات من أسرة واحدة باشتباه تسمم غذائي عقب تناول «رنجة» في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82SHFwWjB4X3F5RVJSQXptTzU3RXhxdEZfT0dXWk43OTZmSFptTTgwZHNEVDFtRXhNajcwNFFiaXdieVdtZlJuMU5ucm1uR3g3bmhWemFFU1JNalFyN0Uw?oc=5",
+          "date": "Sun, 27 Dec 2026 11:11:00 GMT"
+        },
+        {
+          "title": "ضبط سيارة محملة بنحو 2 طن طيور نافقة بطريق الخطاطبة الصحراوي بالمنوفية قبل ترويجها| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Xd1F0ZnJFdjBJcDZXcnkxcFM3MGprX0xiWWhVd0xEU2pKYXJ0NXR6YmIyTjRGaXcxRkUtWEN0VEg4LUxHWEdtRlhDb2tzSlp1aVp0blB3?oc=5",
+          "date": "Sun, 27 Dec 2026 11:04:00 GMT"
+        },
         {
           "title": "التموين تكشف تفاصيل ضبط 350 بطاقة تموينية و5 شكائر دقيق بمخبز في المنوفية",
           "src": "أهل مصر",
@@ -168,36 +194,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPUTZsdHFFM2M5aDI5bFhmWDlOR3J2V0dhLVNmTXBJZGtrQVphbWdraTB6dEx1X3psR2t5cWVMV0wzdVRpS21rT00ydXhoM3N1dEM4eWptMGN2SVNtRGV3QnlUMzhoU0FWbnhWYnpqLUFmVjBacGhSZzU1d1RjY0dscFVqSF85YkF4V2JNdUxOQmFWdllZMTFCeUFIdTJKTDdtaG5QbWhtOW4yeS1NUFBVX3Y0eUdqWDRMU25GVm9lRm82SnJtbUZrZHZ6MDBaQVJIaUtLeF90RlJ3UXQ4TXVXUjIzX3hxUjFWeUk3VHZKeDBVTDlVb0gxY1VKUVdiNjUxOFBpR0JmUWlmU01vY1BFR1duY3dTbXpPQ1dUaHcwaEJsbWh2blhNWWJBVDlrYkFKMl9jSXdFYTREbEtqTWNkcFY0dGxsSzFKajFiaEwtM19NVWVPbDNJZUNoVUxiYWV2UlVTYkZHbFZCSVdWX3E1QnE5cTU2VEphaTI4dlR4V2dHSldqX0Z2Yks4ekZrdk5oNU1fSndfeEdNMWNVUms5R0UzRWVKOGZKNUdUZVp4cm9laEZ4VUhwQVFkTTQ4NkdXY0lWNnBWTmNxUHJ5dFM2RzNaM2ZIOHhGWDBfUHM0WjBNaEpCMkVKWkdxMFhJMTV6eHljYzA3aTZhcFNCWTgxQzg2SVBqQm9qSGcxQ3o0cGpHYW5iR0FsTmJ5YkJrWGFQSEZuZmZvU3FzNE1ablIzOG5La2ZpOWM?oc=5",
           "date": "Sun, 27 Dec 2026 10:46:46 GMT"
-        },
-        {
-          "title": "ضبط عاطل بتهمة إنهاء حياة والدته طعناً بسكين في مدينة السادات بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZUpsd08zZV9LSXFsc0Z5S3dacWVScXhQS1RGLTVlMXpDbTlUanN4OVl3bUlOV2MzQzVLamtrc1A3YzNZNVNNVlkzWVJiYzJiODlQc21n?oc=5",
-          "date": "Sun, 27 Dec 2026 10:44:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يهنئ الأقباط بعيد الميلاد.. ويوجه برفع درجة الجاهزية بمحيط الكنائس",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOc1ZWTmlweXpob0prSjNCV3locTJBbHJ2OUVfTnNRam1jelZyRkZ0SnkwUFVZQ25jbTN6WXh6MU5rZ0FLSDNEOU1GSWZZWUNnMk83YTJLVjg0RjVmNERSb0E2NWpkYnBvbGJVcmpZSGJ4OGhtTndpa0x5dDBOOUFmZ2s3MGRoU0o2ZlJRWXZ1RUhELVhVa3Q0eEVudGlCT2dLemFmYkZPVEF0OGJNREFtTjBhNFBjdW4yWHRiSExBSkV0UTJNTmx4emtub3VrWjRHaVJ5Wnh0clo2QnZXRHdiUENHNzJWc1RkWkJ4cFQ1NTNNMXY3OVhaMlBxQ0pOcUxGV0xBU1AtbG5TZTY4QnVROEs3d0FfT3NjdVpWNWVVUWdXQW8yWWwwZGV5MWFIc3kwNWpzTk4wSDFST2RUSFlyTjd4M1NIckZmWVpyVUg4Y1BaVVhORTJYSzVDOE0wSUREREFZaDFqbXppQUh2djA2MFdkZ2N3d1VXU253NDNHS0tJQTBGdzg3YkZZLVdvZGRXYzRsUG5qbXJfSDd6MUlGRXBLbFU4ZGZFVWlTQjlFS1o4ZnBBR3dsOTJHOXFtMGV3N3ZRazZXcEZIX3AwQjRNbU5Sbi1WTHNPNTNMTUtMLWxha3hJXy1lcUw0UlVCVGRYRVF0ZklsNFJCUml5M2JhWE9vVDdfZDJ1TW5aNDBSR2hZOTlwVGU3WjZCb2JGT0l4aUpmN0x5WHk5U3RRUXBMc0dDOVV3SENJTnFxOW1uMjR5VXluSFN5dTlZZVFyYkt4Q2JNcDdUbWFnakt2aUdldXpPWEQ5R2dGbGhmR0JpS2VYcmgwYVRaNm1NZkRuRklkMXAyak5jOA?oc=5",
-          "date": "Sun, 27 Dec 2026 10:41:20 GMT"
-        },
-        {
-          "title": "بسبب وجبه رنجة.. إصابة 3 سيدات بإشتباه تسمم في المنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNUlQ4bFpSa2JLTnNmcnI1bFZTZmxKU0VCV25HWUpPd2RXRWsySlRWa0doRU1mOURsdFV3VmxkemxWYUt2LVpESWhsUURyb0xldl9iVmd3QjNDa0VVVFJxSmFKZEZaSHcxMWRsN2FINUk0S3kwSWQ5ZlNVbzRfZ1VJeGNvY0JUWEo5dG5vRFZNdEI5YVlqczhtcnoxdEQwX1hyZlhQeTBNQnZIcFU3WWwyMlJNRUZsUVpEeFVsaXNKazVIUVlCWlZ3VUZ2MmJ6b3JlS0xQUlFIeU5FdHRSLVNwcXhkM1ZMeS1WcUN2WFZnOXBPUDN5MnlJenlZdUw2a2dTdGNXRTNqR2F4RlNBcHNxSk91RnBwQmt3MGxralo4aGNwOGRwcW9hRmNUQzVWaEY3MFRoOXRsbml6d3pCSnM3bjVjaVZFaDB0ZlFsbG1oMWczWF81QTdreWpGVi1ONHRVbUlLSnZJTFR1OGYxTjB0bUt5V2twTmZUYkRLZ2ZHNEtRNUM5TnMySjhWOFllRWVISWZ0c1BmM2dZS3J6Z19Td05qZnFGODJndjlhTkJCTl9CVjVTOE1fdkZ6ckZVc28xNVBz?oc=5",
-          "date": "Sun, 27 Dec 2026 10:38:03 GMT"
-        },
-        {
-          "title": "إصابة شاب إثر سقوطه من قطار قويسنا بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KN1ZsaUNwTmx0UE1zUDctS3U5ek41RGc3T2JTM0JRQnFjTERfOUR1bzFKT0tOSmk4aE5HNTYzUk9aWVFCX3Nj?oc=5",
-          "date": "Sun, 27 Dec 2026 10:35:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "1:00 م",
+      "updated": "1:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
