@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:03:48+02:00",
+  "generatedAt": "2026-12-27T12:29:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "12:00",
+      "updated": "12:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "12:03",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "12:03",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
         {
@@ -152,9 +152,15 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "12:03",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة 3 أفراد من أسرة واحدة باشتباه تسمم غذائي بعد تناول الرنجة في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQY1BfSThELWlkYmxueG8wcFdZb2lJX0RWRG1aTTVNcUtTYTJ0b2F0Xy1ES1pyRG5jd3hoY3UxZExXVzlHdG1FT2JuclpPa0R0OHhfMzZ3dnVvd1hVQktLSjdyVlczcnBuc2ZOUW5TUnNXUFZMY3B1ODg1Z2lBYW42NUM4dW1Fa3FBYW5oOHU4WWZselRpOWhSU0NoZGdrajRoUlhCNGwwbnJ1djRJTDAwcU1leWdoOWNtRy01VG9raUVlUjdOZUNhYUFYelF4Vm94eEVTVjZUVXYwNjZSVnBtcmVweEVvTnJhT1lQU2Z3d2xnbEpaNmRDV2UySlNBYVJmYzdfT1M2ZnNMVWhQYV9XRDlCTnM4MXhoTnhhaE8xc3JsRHFDX2xod2JNNTM2UmpNcG5XYkgzTGZuMktiSGIxN2YtdkFXY1R3cmFNUGlpS2dJaVBzSFhsRnRyUDJHM1ozTEhYaW1aRi1TRUdLcTRwS0FSdFczVDRHMDVBcHBWMDFid2Fkb0RYbkNKNHRXMmZVMzBKSWdTZmprV3hKVnNfd3VxbjZMaTZj0gGjA0FVX3lxTE9mQVYwYUtzWUdCbm1XLTNEbDh2YkxDTFg5UEFCN0Z0THk3QUVCbUtobUVGM0pqMExmOTF0QVhqX05xd19ZSzc0TVBpaXdwMVlCWGF4bXdJYXl0bFgtaW5KOHNvajJHRlhjenF5NjY0VWtTemhUS1FrNHlCdDFhZXJQOTlGYWI5RkdqNlA5b0RhYWV1U1pzblk4R2I1QmhyTTJUUTBpUG9kZzZfeEt5SmE4UE9UUGFPYXVJa1dveUE5YTlMVkVTYm0yel85TUdHOTRNZlN1YUo1VmgwbmJkYVV5TV9vdGM0MDFJU05taWhFcEtOcVlTYnFiemNKTlFkMzNQbGsxOHd0MEhHTFI0bW1tUzlKLXpQX0dxUlI0bWQ2UU9NajJtNzlKNWwwNlhKam81YWc0VDRkRVNIbGUwX3RuamhJZGJIWDJNSmFRcEk1cnVqSjI2TjlEX3I2Vjd0RGtaX0lsXzJXa2xNQ1hPbF9WdV9xX2p5Nnl4TE5MMUlxaWFfNTlvczhjWmZ4MlB3bHZiUXoyNjQ1U3BlM2pkZWp4RnFZ?oc=5",
+          "date": "Sun, 27 Dec 2026 10:05:00 GMT"
+        },
         {
           "title": "سقط من قطار المنوفية.. إصابة شاب بتهتك في القدم اليسرى",
           "src": "أهل مصر",
@@ -184,18 +190,12 @@
           "src": "بوابة الشروق",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXdTN19JLWU5WkdIbDR2YU5lcmhCS0dMTERieWVMUTI0LWN0R2N2SThtY0lhbnJkRzNhVVFuZE9vdDNjMjQ0ajg0WloxU3ByTUtrazExWFk5Y1dOV2hmNHJTNEQ0bE9SMVdMRFRRU1pLTXR5RWpZNU5zd3NEODlPdi1WYWROcHlobFhuUkdndjl0c2lkWmVXNm5GS1RXNDFzNDB0a29ocw?oc=5",
           "date": "Sun, 27 Dec 2026 09:18:28 GMT"
-        },
-        {
-          "title": "القبض على المتهم بقتل والدته بـ10 طعنات في مدينة السادات بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVmxPeHI2LXB2OXpWY3BURVVmT1RadXhiQUtXdjhDT1BmcmRfQTZOTDlQZTBiRFJ4QWkybHU1RHVNemY1X2Z6WnJFSFhqSjJyUXJZOFQwOFNjVWFw?oc=5",
-          "date": "Sun, 27 Dec 2026 09:17:43 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "11:45 ص",
+      "updated": "12:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
