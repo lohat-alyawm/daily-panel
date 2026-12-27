@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:36:13+02:00",
+  "generatedAt": "2026-12-27T21:04:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي تقريبًا"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "20:36",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
         {
@@ -99,18 +99,24 @@
           "date": "Sun, 27 Dec 2026 13:00:04 GMT"
         },
         {
-          "title": "مرصد يطالب بتشديد مراقبة التمور المستوردة",
-          "src": "LeSiteinfo.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbG5id0IzNlNHZ3hTV3BpUkswYkVlQW1aN1g5T0dESWZUbGd6WFYzM3dXb0loVGwyNHVSTy1kVUxCSVpEX2pTMDBHRU9DZFlOQTVlNTZhTnptSTlLc2ZTMzZmX1U3U3JWN2ZWSHpEdWl5YzJEZk5WUldTWkh5STFHMThWRmd5X1hNOWRnQzRUWElSM212a2pQRFdZMVNLMWlJckpqN3M5aTlZYmd1UWxoZGZKeWxCVy1FTU8tbVZhdDhFWDRLOURzS1BMX3plUEhwb0VhZGhOVHJ3NzJiQnF1d01mUkxUekF6U1k1bmpEaVllRDBYWFo5aDBaQldmQ0MwWUoyYl91NjZENTNPYkhJSDY4eUU4cm5zQXVocVJtVk9lMlM3VndIMmwwZ181M3R2clpZVGpXLVp1X3BocmlxT0pYVm5jTjlSQkx3LU5PRDlfaVhYdmFNdGhBRDQwNVU?oc=5",
-          "date": "Sun, 27 Dec 2026 12:46:17 GMT"
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "inews.ma",
+          "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
+          "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "20:36",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
+          "date": "Sun, 27 Dec 2026 18:42:00 GMT"
+        },
         {
           "title": "التعليم تعلن موعد طرح النماذج الاسترشادية للثانوية العامة والبكالوريا 2027",
           "src": "اخبارك نت",
@@ -126,37 +132,42 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
+          "src": "ايكونومي بلس",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XMkpfeGpsOGFZeEEtNzJDRzlMSTJSUVVabGlSRE9uVUZJZUg4MGRuWW50V1J6NzZCUVZpdjE2Uzd1cVRHZC1HN185a1pmd3Ex?oc=5",
+          "date": "Sun, 27 Dec 2026 13:04:46 GMT"
+        },
+        {
           "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
           "src": "بوابة بلوم",
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
           "date": "Sun, 27 Dec 2026 13:03:03 GMT"
         },
         {
-          "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
-          "src": "ايكونومي بلس",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XMkpfeGpsOGFZeEEtNzJDRzlMSTJSUVVabGlSRE9uVUZJZUg4MGRuWW50V1J6NzZCUVZpdjE2Uzd1cVRHZC1HN185a1pmd3Ex?oc=5",
-          "date": "Sun, 27 Dec 2026 12:50:14 GMT"
-        },
-        {
           "title": "«أمهات مصر»: 2026 عام الطفرة والإنجاز في التعليم المصري",
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNUhFOUw5bmZLWGF2YzNFM2ZobG91aE1fdV9PMmVwSHNPakpSRHlVZ0VmcXk5eEpEaWFXWENUQWhsM1ZpeDRfeGdIM2lxZHllQkR5MHBlLXU0c3lmZlllcjVmR182ak1Rd3U5Ym5yb3J3cUlnUm9EMVJHZGRHTmRQc3lwU3lOYVZRNEEtelRoY2VuYnhsZ1gtXzhRNHd5TmVuc0pzVG5tRWh1LTlMb3R5V29JYUFTSHJIamVONE1xRHFxX0NlakMwR0ZvQjBFVGNha25HZzhrZFFmUEhFSDdqaGtXRU10VkZNMHo0bWktWllpYXRaVGFvYnZQb1FGbl9fYW9sME9PRE01NUU5WjFHcENpcjVCazF0QlBpRTB3ZlF4RXRrQ21YeGFhOFBUaFZrOGNfTEx4WFQzOE9SOHEydk16V09sLTFyQV9HSVZodDc5WnRzMUxtX2QwUDBwM091c2R6R0k1WVNldEZGTFlNdG4wTmFpUUVrX25lTklEZTZmcTZqMkFlR0h0M3g2d1hpWHlvT3pzQQ?oc=5",
           "date": "Sun, 27 Dec 2026 12:48:00 GMT"
-        },
-        {
-          "title": "التعليم تحسم الجدل بشأن حذف مقررات للصف الثاني الثانوي بنظام البكالوريا",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
-          "date": "Sun, 27 Dec 2026 12:41:13 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "20:36",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "معهد الكبد القومي بجامعة المنوفية يقدم أكثر من 520 ألف خدمة طبية خلال عام 2026",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPX0UyakdGSEl3NE1pOXNYN2pyMjJ0T0U5clFWVFlkeFktbVlTRGVLQzRGcExZTVdmam03emtxTnU4c2NENXRlV1JLY2RkcHJaZk9VdUlseHlYNHZSQnh6elNUZDczdG1haGVvcEo3TUppb0NZUnNTLUJiSGs1UkFrRkVzM1dSUTlwNFBKZ3FMOVNtRFZPaTRPeEpCdDc0Vzl4TkxxcXk2LWNoNHpJS2N0dVQtQXdlaV9BeGJSNlZhZDVtdV9SS3Jrdjh6TUt4NEJJVmJCbWdDRVN3dnhTbDFLYkxNbEdxQXVjV2Vfd01aLThKUmo4dzdoTlZ3VldBMGtERUFSYkZhS2RCOXlwWmRkOUdHaGp5MFVxOTRVM3lUQktyT2J4UlQ4VWI0dVhKZjZlZ3FDOHFpUEV1VGo0TlNaM0p4Mjl5LVBST3F6WDUweXlzRDFJeTA4SS1wdk1WaG5ObVpCTS1ldzdDaUZPY2hjMUZfN1VNVlNQNUp2ZUE0UUJmdw?oc=5",
+          "date": "Sun, 27 Dec 2026 19:00:18 GMT"
+        },
+        {
+          "title": "التعليم العالي: 2.8 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51TzBKT0ZyUXduV001MjJ4UUNaSzZhM3g0bm9WN1RzYXpGU2tPU2NucE1tam1ZNmZLUVBRY3FnRzU0V3pEWFQ4TmRYcWI?oc=5",
+          "date": "Sun, 27 Dec 2026 18:51:00 GMT"
+        },
         {
           "title": "جريمة أسرية تهز مدينة السادات.. عاطل ينهي حياة والدته طعنًا بسبب خلافات عائلية",
           "src": "اليوم السابع",
@@ -180,24 +191,12 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMjlJS0xEc3lDTHRTWkVQVl9uTVRwVVh1czBMQ1VtVmd5ZWZBMjR2OEdtUUJiVzBlU0RBRl9Wc2hkNGRLWWh6ZElQZTNlUQ?oc=5",
           "date": "Sun, 27 Dec 2026 16:22:54 GMT"
-        },
-        {
-          "title": "مجلس جامعة المنوفية يقدم الشكر والتقدير لرئيس الوزراء ووزير التعليم العالي والوزراء ومحافظ المنوفية وجميع ضيوف احتفال…",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9scGNudjlCLTFTS1JlSUloN2JVS1UxbmphdmszMExkQ005NkQ0Y0FpaVZMb0YyQm80a2hzdVZnWllZeXFGbE9adEdtWkw?oc=5",
-          "date": "Sun, 27 Dec 2026 16:16:40 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث تعزيز التعاون المشترك ودعم خطط التنمية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RMXY2QzVyTzR1UnhfTW9VeDc2ekUxdG9RX2pacHgxV1ExT2tYeUJUck5pMjRQY1VZMVRoTTN5a2Vzd2xwM2c?oc=5",
-          "date": "Sun, 27 Dec 2026 16:16:13 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "8:15 م",
+      "updated": "8:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
