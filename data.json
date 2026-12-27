@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:42:46+02:00",
+  "generatedAt": "2026-12-27T15:04:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "14:30",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "14:42",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
         {
@@ -108,11 +108,37 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "14:42",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
         {
-          "title": "حقيقة حذف أجزاء من مناهج تانية ثانوي بالبكالوريا المصرية .. مصدر بالتعليم يحسم الجدل",
+          "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
+          "src": "بوابة بلوم",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPR0wySGVocjI0TjEwdjVoRjQ4c3dJYTdnSXY1UUxXdklnYmdFSFNmZ3V1b2prU2J3aEpHWm9fMEhJdklBNnRaN3B4d2hkLVRBQTNBcHRaMUk1Szg2V1p0YllUZ0pHTjVhenFyb3hhSEllRWc5UFctdkJVMTBUcmRvOW56dVdhRUhpb09MbVhDM1hfSm9zZTdyeHU5WFlPUUtVV2RmbFpBSWp3QWZhdzJPNEJLV3B6dUE3U2JDb1l2ZjBnOWtmOVY0cWRCVFN3U0trTUVGRVNOVk1QYU5SUFVLZTR5aTZsZmpJRWh1eVBDcWxwTlNqYzRnVzc1bWZ4V09SdFlYRE9mQjNYd1VMclNJVE94OVhiM0VzeTVYUjlIMW9NVml3UENRbk8wMGx5a0l0NXJRdEpVSnVmaERRY19UQlVPblpsVFpialBtUWJIZEZIaWNxUzFla0k1Z3NWbDY2NGVqWXZJR1pFLTVD?oc=5",
+          "date": "Sun, 27 Dec 2026 13:03:03 GMT"
+        },
+        {
+          "title": "التعليم تتيح تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027 إلكترونيًا",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ZWFUZXJMNXZ5RlJDWlFpQ2EzUnV4UE1qcDdLSHB3Y3BscGVUU3FHUmN1RHRlZXdWcHRmVkh3UjF5ZGJpelVkbW44a0g3TElQZ2kxQndMVHZ2Vi1hSkJZ?oc=5",
+          "date": "Sun, 27 Dec 2026 12:56:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "«أمهات مصر»: 2026 عام الطفرة والإنجاز في التعليم المصري",
+          "src": "elnabaa elwatany newspaper",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNUhFOUw5bmZLWGF2YzNFM2ZobG91aE1fdV9PMmVwSHNPakpSRHlVZ0VmcXk5eEpEaWFXWENUQWhsM1ZpeDRfeGdIM2lxZHllQkR5MHBlLXU0c3lmZlllcjVmR182ak1Rd3U5Ym5yb3J3cUlnUm9EMVJHZGRHTmRQc3lwU3lOYVZRNEEtelRoY2VuYnhsZ1gtXzhRNHd5TmVuc0pzVG5tRWh1LTlMb3R5V29JYUFTSHJIamVONE1xRHFxX0NlakMwR0ZvQjBFVGNha25HZzhrZFFmUEhFSDdqaGtXRU10VkZNMHo0bWktWllpYXRaVGFvYnZQb1FGbl9fYW9sME9PRE01NUU5WjFHcENpcjVCazF0QlBpRTB3ZlF4RXRrQ21YeGFhOFBUaFZrOGNfTEx4WFQzOE9SOHEydk16V09sLTFyQV9HSVZodDc5WnRzMUxtX2QwUDBwM091c2R6R0k1WVNldEZGTFlNdG4wTmFpUUVrX25lTklEZTZmcTZqMkFlR0h0M3g2d1hpWHlvT3pzQQ?oc=5",
+          "date": "Sun, 27 Dec 2026 12:48:00 GMT"
+        },
+        {
+          "title": "التعليم تحسم الجدل بشأن حذف مقررات للصف الثاني الثانوي بنظام البكالوريا",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
+          "date": "Sun, 27 Dec 2026 12:41:13 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "حقيقة حذف أجزاء من مناهج الصف الثاني الثانوي بنظام البكالوريا المصرية.. مصدر بالتعليم يحسم الجدل",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtR2FNc1VBQ1FNMC1YNm1sbTZPc1p0ZEVZY3ZDT2lldFZySE5fMXlzZlNRM3lxREw4ei14eW1ZZjZ6Y1RhYzRXU0IyQnRrV1B4TTVIQ2lqREpYZmc0TFVr?oc=5",
           "date": "Sun, 27 Dec 2026 11:30:00 GMT",
@@ -124,41 +150,26 @@
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OMG50SGVkeFZXNXpBN2p5akF2dXB6S2VUR1pIX2E5dHU1QUJUUzFlN1kteDF2UEdCd1R6Uk9ERU4?oc=5",
           "date": "Sun, 27 Dec 2026 11:15:38 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "التعليم تنفى حذف أجزاء من مقررات طلبة ثانية ثانوى بشهادة البكالوريا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNelBNYVkxbGN1TWx2YXpwOUY0VjAzMXdkOTlYangwcjZwYTV4OWdNUkNMeEhMcVZZcV80cjNlQXktamd6Tmptd08xRDJIejE0ZmFXaWJLYTRGbjl1M1N6eDVvT0NtNkNDZU1BVENWWDM3RUpBc0VoZExPOGJGVmR0LUg4YTIzM09GM2F3Z2VmWERCMnQ1NzE1NHNLZld6bzJqRVluLXN3UWo4cUZUUnNWVHlSaEp6Vk9LOTZvSTNtSjJURW9zNmNNWVo2c2E5S1ozd3M4THh1UDRiSmNQQWtDX0d6UVZZQjF6YW80N2FIZEN3R2ZfLWlxZERtN1Q3ZmlpcU04ZG1pY05jTnNqanJXalZac1FaN2tmRnZUcG54S3hUWVk1LU4yVkd0WTZCa0tGREdvMFR2VEhLenUxZXZ5NExSZDBsRW5IM0tJMkVwbTczOHM0MHZhQmxPMXFHczRuendUcjZSTml6RWdkS3pNUFhsSXlEVjBlTXlWMHdqMnFqQTVDYjFZZ2lWZzFJNWhhVDlNeWhZbjhXME1MYlI2dzdJRk5OdDZXUmp2T1BXMWFVT3hraWhuX2JwT0NSaUxXS0hDcDE2Wlpvc2MtUUlzVGxwOUhiQ2hVMlZCTHhjZ9IB2gNBVV95cUxQcmlPXzRNTHJVRjk5aVhTdV9ySzlTdWxYd25VR1JCUHloak51ZW5kTDE3VEthTnp5NW5SX3liVVRYU2p5bGRpMFZ0TVpVanJsUjZfdXZoaTliQ1k4TFJ4OHpZeFJiT1A5SmlhbHJObWVPckhRRV90aXJ1Um9Ra3U1ekpobXNiTE4tQ2FiczZpMnprdklBWXlQdnNLamR0NTJpQnR4c0FTNngwNlZrYjdKUzV5NlFPNWZBQjByMkt2UV9TbGxQZ0FzQk5JZEMzaWdGc184SzltYVpwQVljV3lFU043c2NIdGdKYzBCOWNKUmtqZ3liS2pjdjdqamdVY21wVV9XaWdjQjYxR3JyRGVKejhHdUZQZzdyTnBuOEZvWnFsaG9lLUw0RzlUY2J3ZXhlV2N3My1MUUYyQ2EyOW85Q2VrTzA5UjJTTkNyWDhNRnJTZS00Y2xITGFsXzR1N0ZkQVQ3NHJ6WjBhTDNzcGF5bjJxWUs0M1RKblVEcVZhWkUtYndzTTltNGlGR2RkeGNYSmJBUV9SQ0hSRFRwcFNpd09GX2ZEUzFQV0sxZ2F2U1VWUFRYZk5oUXdtNDZtWjA0QnZ0Y0FNZTRDVzhmSDh0QkRxcl8xV0VkYlE?oc=5",
-          "date": "Sun, 27 Dec 2026 11:07:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "حقيقة إلغاء الوحدة الأخيرة بجميع مواد البكالوريا بعد شكاوى صعوبة المناهج|توضيح عاجل",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SSW1nNGdnRGg2S0E0LW9kZk1hRHFPQXNMY3dIaHVjeERwRFp2NVdwYnBhaEI0U2VKTVNkdGJicDBCelVZNzA0?oc=5",
-          "date": "Sun, 27 Dec 2026 11:01:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "حصاد 2026.. التعليم العالي: مصر تعزز حضورها في البرامج والشراكات الأوروبية والمتوسطية",
-          "src": "قناة صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSGViQnVQN3dFUWJKVzNuc1FwUWt0cS01b3FZNXlJeUNScjlhdHBsU1BDZGR6dGlmWkpwb3FZUDMtWURtdXNtVXhXZldmLUxlMklnREUzRU1GN3RzMi03d21LRDFCMHpXdFhIbHNfbDFkVUlGT1dwVF9ndEFEWVh2YWEwZC1Rb1dfaXdoNzhhS2ZLQUFMcFFLWWlwOGZmUzUtUXcyd1huNDB5MnFBNXNwZXczOGZHY24yZjBRSTZwb2I2cGNnbElUZHF3RjBXM1hCQWlKQkM4eDVKMENRNldBUDJ3b21Qcll1NzJUOWtKd2lBNFUwdzY4WW1FRkpOZXhMS1dqb1BzdXJibFNxTi1qYWZaVDBDaFpoMmItcXF3VExDZ09uMUlhMmJ2MXVBU05LR1Y3a1VkQVM1QWVSb2VRTQ?oc=5",
-          "date": "Sun, 27 Dec 2026 10:54:14 GMT"
-        },
-        {
-          "title": "التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا خلال الفصل الدراسي الثاني",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3eE50WjR6RjFyOHZ2N2t4MXU1ZkZyVmN4YTZSMjNyRWlNWFh0ZkhGeU5JTlNwWWZHV1hVR2ZMNWxkYXlGZVE?oc=5",
-          "date": "Sun, 27 Dec 2026 10:52:42 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "14:42",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شخص وإصابة 7 آخرين في انقلاب ميكروباص بطريق «شبين الكوم – طملاي» بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiZm9veWdxX0FEdmtlajB2d0NMRlhSSGNvaF9oUER2VzhMWHRZWm9BME5BakdYVHgybW1XOVd4Z0h3QkgtZDBVZXdwRXgwcWpDR2dxVlA3cEhaRG9FbXN3?oc=5",
+          "date": "Sun, 27 Dec 2026 13:01:00 GMT"
+        },
+        {
+          "title": "مصرع شخص وإصابة 7 آخرين في حادث انقلاب ميكروباص بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EaTdfR3ltOTNoMEVONWJVenBqMjFGMUt3YlBMYXpxOEw2ZHUzbEFwRDhRREFpUmtzTUtDRVNQMkUyNUw0UkNn?oc=5",
+          "date": "Sun, 27 Dec 2026 12:51:00 GMT"
+        },
         {
           "title": "مصرع شخص وإصابة 6 فى تصادم سيارتين على طريق شبين الكوم – طملاى بالمنوفية",
           "src": "اليوم السابع",
@@ -182,18 +193,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPOXJFVGY1OHVEOHo3OXJVWUxmeWZaR0tncWFDSGlWOHlEanF4R01odXBLaHVGUUxGc1kyNF9PRGI2NVMtd0ZxMEU5MjkxSXhoNWZXWU5YdkVFTGVoMnV0S3ZpYVlpZ056MF9ncVpGM3NtN0k0WkFWTGVZX3N6Ty0zZERBRXFNbGdmWm90MExkSjhXUXUwNlczMkNfYVpDWEhjOTA0Nlh5eG1Mal9nMWZWZmhrZFNrUFhPcVR2cWVqREdrMktmbE1UQWVPTGptcWFHeWxCeFpqWkVhM0t4SUJpeGo5YWpkY2hVV1NadHV2bXpKc1lOUWl2aUFJZlVWQU85TmxTZkY3T2NwS2pCTkxaWUdWTURLd2E2akxPOGN1Q190d3VSR1RQZi01TU0zMTNzOGZJMmFIZEo3QVFJbHZiTlQya2g4ZTM3ZTI0N1VwVHhwZ2VjUHFHMkdxdTNwaGdWbXpTNGpjOFNSdFRSaktVNEhKWE9TLVo4eG9Wdk9SOFE1djBmX2JrVWxiUXdpODVRcUtVMmFWeXJ6Q2tQRklHOWgxbnRSQXlkeUxuaWhEZ3EtbXliVmJpMlpUS1VpMGdFMGxGSWxweUJWVzJ6bTRF0gHUA0FVX3lxTFBYbGNRNFNRRi1jSnROZkc1Rzk0Z2d1d0w2alhoaG4wbzk5bzk3R2w5VWpTaTRnMi14QXZiMnV1YUMzTU1uMjZmUkxtRWtMTkswaGJlcUVqVjZoNG5tMjdKUFphNVlhSjZ4QnBtLXhsWmlJUi1sOW1wYzdaWDJuNWJVVXRGalVoZ0pYVGp2SjFwbHlGeUJZdzlmWk9odWRMWC1CMThUaXJRd3VMeXd2cWhMVmJIS2N4TjhpQ3ZpU1J5b045b3ZuRS1hb3lyTFdEOHl4cVRJeEttdnZHV0k3TFE5RWdRbEpxbktrTGpHVlhsbWJZS1NkcTZ6WXc0XzI4Z0U1Vk5LNEVaSjlRblVDTTc2c19QTDdjNjNvaFZPME52WDhpeDRTWDNnSndjN2pyM0FZN29BdXlibXNRTmtaN2dqdXpjT0hLeUlEdnRHeHFVbUJ2ZEFXaEJ0cEg2MVRjbXRYNVN6M2JlY1BzV0hPQXZQZHVRRDhvWk1DQk9ZQXlScnA2ZXlGSFZDVjhVbVRyVU0xOVgycnU2bFEyS0tJdmlaOENiSHdOdnFQY2hyd0ROaG9fWVFxUUZSZWs5T1A3ajg3X0tMYUd4bXkwNnA3ajRLcTJGRA?oc=5",
           "date": "Sun, 27 Dec 2026 12:00:59 GMT"
-        },
-        {
-          "title": "السجن المشدد 3 سنوات لأعضاء تنظيم زاوية الناعورة بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOZV9zekV6UWxKS2R6MHdUZk5rbDhnLXMzSXVZc2dvUUVMMVVWWmJZcTRoVExOQU0wUnBnUW9pSW53elJOZWtjQ25tbERJOHpKN3Z2dndtcm95ZUFsd2tFOEVMbFUwZEpTckE0b0JYbHBXS3dKZEt5bjZDRmdNZTZBSEtyOHNyQ1VFYy0zN3pGNFVrSVVMb1BlLW9TWFBwWUoxSkJIMC0yM0dtUlJGSHJkbE9UT3N3TEhDTUJiOVl6dlF3eEl1c1lYSEdDcGthRkx3VVRWWnM5bmhsZ3paZ3poSF9vWUpqZzEyWFVOUFRUTFFmRkYxYkc2ZzZ1ZHFib0pvdHVScnhBS2RkRHVWQU1WZXJBWHhXNHh2anUtT21ZODd2blNuZ190bEp3M085VHRlTTFpMHdWTy11aGt0OWl5WDAxT0ZKTnR5dHppam5uLVJhMXlRSFA2cl9Dc0lwYUg0Zndwd0txX0JXVWZnWEg3VktYMzNyS05jZFBGdkNocVg4TVMxZ01VRE9qd1QzUkdTV1RNc1A5MjYwUjcxcnk3cU9kOEYzS2c3S1dXQW9fWGtJa1cyb3NQLUZ3WHFkQ1haOXNrQloxT3l1QUMzN2hxamJBSlB4OXBWTzM1Y2R0ZGEyVjhzc3k1WFJ3eWZqRG_SAeoDQVVfeXFMT1JjaGdSLVZaRjlKaDd5UmY5QXlMdXNDMFhaT1plVWtURGhLTUpON3RYSFdTU0dwMUpncTBYRk9FcVpvczBSRHp1RWJheVRUMHZ5NU9KMXlIMVRxREtieFFTb1ppbEE2QXIwLUdobXhCQ0dUcG1LZkhLYlRBd2ROT09IOUZLLV9BRmdESXVvTHUtUFFKOTFpcWhjeVlGYXVLWEttNEhGNDdqWHFLYzVVTW5hUkZHSUktUVlEdzhNdHoyaHJ0UmtYSVFhSmdQblY4MlFHNHFmb3IwQWFOTlVtSVdET3ZGSl9PR0lIUUxQVUladFI1Ri05TEZsSlluY2RITlppdWRSWDNjdkpBY2JhTW9PVkpWLUllVVE2eEZ6M0EtRkhldjlBQjJpYkxmV3Z2QmNUQlNLSVYwblFHd2hRc1RmTXJ4eFN0TUFsTmplSlpuY2g5NzJhSnp4ZlBaZFNTcDRvbzhSSzFGdzBpMlFfNzk5NWRfaEVjWGRHQzFvdUVxTTU3TE9WTVpHQ21HQk1XdlNZSEswa29rYlM2ZU5xYnFBeVBlLXBQUnVvWld4WGdjVTgzU09FNVJXaWREZFNJQW5TNnVIR0VRTXBOU3c0VjRqb0o2aUxoUzh5MWVKQlo3dXZPRnBqS1hzZw?oc=5",
-          "date": "Sun, 27 Dec 2026 11:48:00 GMT"
-        },
-        {
-          "title": "إصابة 3 سيدات من أسرة واحدة باشتباه تسمم غذائي بعد تناول الرنجة في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iRDBrb3BrRFh6REJWUlFkX2p6ck1ZLXMtMDlSMnBsSkNpWlJGeWpfRi0wNml6ZTZ3RlZYTzYzOUFoQjhEaTdSZVVLclV1T2ZrRGtwbkVDRkkzdkg5?oc=5",
-          "date": "Sun, 27 Dec 2026 11:28:31 GMT"
         }
       ]
     },
