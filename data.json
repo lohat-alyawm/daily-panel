@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:06:52+02:00",
+  "generatedAt": "2026-12-27T17:29:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "17:00",
+      "updated": "17:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "17:06",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "17:06",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
         {
@@ -154,9 +154,15 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "17:07",
+      "updated": "17:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 11 طن لحوم ومواد غذائية غير صـالحة للاستهـلاك الآدمي بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQRjBsY2hacFZIbmFFNUhQUjF0LU1iRlk2S3MzRDl4SWo0VG9ZRDVDOEI3SHVhWkM4WU9kYWd4Zjl2RkdnOC1reGFFOUxkd0JUUWlNRkJ5UlYyR1RheU13ek1rRVZPS3FQaG9CeC1vNmVwVld4U21TTktRZWJTTllibktkQ2k5NDZDR0NlRjh1blF6QnBMNXlEQ1RYYzdPcEZZUkhHOHZFNWpwMWpLOGZfdGJFM2thaDBZZ0xoc2RXMVRibjhDOXUyejlPTmtzN1BZOE1meHY2ZU5QRVI0X2xmNjdSY1c4aGEzSUFfb05xV0gyMEJzbmNUbGp4Rk40Y0xxcE1Bc3otWENVYmV4Z3FQVWVEb2dVaGxRMXpTSEJ2VVJyRVlpRFNGcXYzUnRuX2s0VzhyZXdMQkE0UU5ROXdOaUUtZVZqRWxYTnhVRzFnSUczejhDSHN1c1NFMDdGaHRWVEdSQVU3TGhnRk01N1VueVpROHFXakx2eVpCMUVnZWRhQnVtSnNPVHE1em9vTlhDcl9VSThhNndNU010YVZLZU1mWmRPVktvMHJQeVJDY1B6VlVkcW1nakZGNkNYaG9NZU9Fc3R5cTREREtmOUJaZ2pwSFI1MTVOVjVKY0hzQWRaVWMyeFU4LW5FajJ4MzI5RldHT3c5Qk5kT0w0NGt2bmk1SVpSQU5kT0FrZ2QzR1JoY0JPTXc?oc=5",
+          "date": "Sun, 27 Dec 2026 15:25:22 GMT"
+        },
         {
           "title": "ضبط أكثر من 11 طن أغذية فاسدة والمرور على 1839 منشأة بالمنوفية خلال نوفمبر| صور",
           "src": "بوابة الأهرام",
@@ -186,18 +192,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wOTgzQzJSQ1RRR2RNcUJNWERzUHNOSTlSaGluaDZMTDlXTlJPeC1ZQ2hyM0pESDB0Y0Q1OGtzWlJzY2UxUmc?oc=5",
           "date": "Sun, 27 Dec 2026 13:48:52 GMT"
-        },
-        {
-          "title": "423 مأمورية وضبط 11 طن لحوم وأغذية فاسدة في حملات «سلامة الغذاء» بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzV3J2RlpXUmJzUVpnaXpKdkROTG1WSnN5ZDQxQ3lfZnVkV3QxeWZaWUY5ajJCRXl2bUFXQVJpNl9zc1BaMVZMdUtlMFFGYVVaMkp2dGh4VE1WU3Fu?oc=5",
-          "date": "Sun, 27 Dec 2026 13:47:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "4:15 م",
+      "updated": "5:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
