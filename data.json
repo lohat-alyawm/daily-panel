@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:05:53+02:00",
+  "generatedAt": "2026-12-27T16:29:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "16:00",
+      "updated": "16:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,14 +65,26 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "16:05",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "سلامة الغذاء تبحث مع الخدمات البيطرية تعزيز التعاون والتكامل لحماية المستهلك",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNdlNBSU9pQWR0bTdwY2g1N1BBM3gzeDNfTUtVWnRCU0RJaVh1dFBuUFNWV2YtZGxSVjNrb2V3QmtjYkhHSHRhQWRzVGpwVXdxY3d6Q1pFSVl1UE1IYzVTUUJYeWJ2dGVxM3B4ZXR4Q2dHbzNDZ0N4VnUyRFhzOEFyQ2N1anNvTl8zRkNUaW1nTll2NzQ3amstSWIyYUNYeUF5aUM0eGdMR1hmOGxVdUxpUWp6eVRuMWoxd3lfT2xvX19kbWwzb1RCNkJjODhmdHBwcWx1eVJZQ2hsT1BTc1ZJeG1kSkYwSkZlV3VQa1hNN0hkMXlMeVk0WHp0STNDTWdhbkdDUHJSaURTNE5tcXUxdHpKUVpuOFF6a2tuam5sV2xpOHgyUVI2d0FMTVhuaXlFdWtJZExna3ZmZzVjMEdESkpoREJnWXNDaDZoNm5PLTBNT2ZYakdoSW5qMVZZTzNpTXMzZVdPUm10ZlNCRy1MMUg5eHRsVVIzaVpubEpjcER0ZXNTQnJYaElaMlZ4ZzhPUDIxNkxBUHd4ZjRIVjVBNWdDS2pjYmcxOFBzN2I4UGJnZ1duYjUzTzFoWnBUSUFjdWFCZjlDOXd5UE5mVUhpX211MVhWV29fcHdRUXA3a0pIem1IN05md1M1eWs5YXdWajZCZHVoTlZXVHY2cUNLTHhlWUpnRFUwLTJhQ2RKNTdlbzV6eDJrV2Z3aVVFcVlkbk9udnlseEFSaklNd0ptSWFPVUx4WDRYUWQ3bWNrNEtaTE11Q1VJWW5BTTAxMXJ6QzJISURLRWlmb1VBMTJwbTBnNFFtdkFQXzlUNC0tQXlTQkdJLVo1NDNvekE?oc=5",
+          "date": "Sun, 27 Dec 2026 14:21:00 GMT"
+        },
         {
           "title": "تخفيضات رأس السنة بالمغرب.. حين يصبح المستهلك سلعة",
           "src": "Attasiaa",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ppZEJZNlB5X0dRczJyY3BSbVZXR3FYM3FablpQYVphdFdRZV9zckZDREF0bjJuNWZFMmlYSXAtU1pIOFBURmg1emc4TkFzZ1ZwT1gyVHV5NW5XTU1xdXR5SEJwcUJ4b0V3c2tvcVBHVDE3R3hRYTJ4bkZZT1N4LVQ2NlBiX194RW1LUEg0SThVaHMzc0NCcVZrN1BQX1ExQ2xCUWx5c2FieGRoVXZVNUdBR2R6dWpQa3c?oc=5",
           "date": "Sun, 27 Dec 2026 13:48:17 GMT"
+        },
+        {
+          "title": "عروض نهاية السنة.. مرصد حماية المستهلك يحذر من الاحتيال الإلكتروني ويدعو إلى تتبع الأموال",
+          "src": "Aabbir",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
+          "date": "Sun, 27 Dec 2026 13:00:04 GMT"
         },
         {
           "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
@@ -91,26 +103,28 @@
           "src": "العالم 24",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tTUd3eDhOeFQ1d1NhU3lVd0Flbm1VMDJCQXYyRzluOVI3bmpyVnZxSFZDbG9jNmZONHpkUFB5ejZjenVtZ2NqcQ?oc=5",
           "date": "Sun, 27 Dec 2026 11:25:46 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة بالمغرب.. تحذيرات من الاحتيال الإلكتروني والتخفيضات الوهمية",
-          "src": "صوت المغرب",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZG5kbWRGSnZsMlktdHlUbjU0WGk0WlVQUVFwUVRsZUY4UkJyMFpTYjhITHZNTUh5eXlCNkhnOE5sS2xZTzhIaUdRalJjcEhuVU9HSm5JaVZNMXRsZjdkQTVsdlFLaVYzQzJodW1DX0lFNGJfbWFXcHJNcW5hSnZWck9oak93RFAyblBOSVRZcW8xVzh6WERDdlYwd25IWmJaWk5OenVwRXFHc2hrUUFNWnJFTU1Xc21QWkItel92dnNHbEJKUjBUbVYxaFVlYXlTZmdLc2tpd1F5Uk1fWWxUc0d3azNMSXlxM1hPb1E4cVhGUkMxR1ZqMmRIX2dNR2FzT3ZjY2dBZDEzUWJYNWlDb1ROUG1EQUZWVE11Z0JVQ09fX1dRaEhnMy0xRHZvSVMzd1ZfcjM1WTRGSG1YSGNtUg?oc=5",
-          "date": "Sun, 27 Dec 2026 11:04:00 GMT"
-        },
-        {
-          "title": "جمعيات المستهلك تحذر من تخفيضات رأس السنة بمواقع التواصل الاجتماعي",
-          "src": "Hespress",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaHRaOXU2by1yVkRxOTVmb3pyY2FON1hXQ3h0UzlsVVRSdVVmbVFtZVltUjZuaTFYd2VCZG1NNU9ycUwzZUVJTS1laWJUaVk5MXVrajU2QXpHYjBYbGtHRUhKeXF2cDBic0puZ1pZVE4tRE1nRjRwX0VnWVJaT0o5d0VObFdpTEQ2MFlOaE5BOUhlbjFjNlpiX0xBNHVBTzZLbDRtWnR5ZUlNUC0zT0RGWGJPbHJXcEszZEd0MkEtSktBeU1vcTNsdHppTDFzWW1ZMHNyNFRuaHBJU0pYVGRTb3VleGMwQkpDdnNRbTR4RWZGZ2h6WGlhNmZCY0Zmd0J1WFJ1ZmkyNFVKMWwyTS1zZEpaNnl1RG42aV95SklCbmV3WDVxd0E0SU04d2NBaDAtZ195c1RmQkx2TmFQbnRHZ2p3V1RKMkcza0MycGJySQ?oc=5",
-          "date": "Sun, 27 Dec 2026 08:04:36 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "16:05",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تستعد لطرح نماذج الاسترشادية وإجاباتها لطلاب البكالوريا والثانوية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
+          "date": "Sun, 27 Dec 2026 14:13:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تنفي حذف أجزاء من مقررات طلبة ثانية ثانوي بشهادة البكالوريا - صوت الأمة",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxOU1Y1Qm0yY3A4azZaSkxkZGhIVkJ5dHE4XzNqOWNwUy1nM293X2RXZlFxNXUxbTYwMDZxSVptSmFLbVdCMEFrVnNoSGJjVFZIaGN4SVpUdEtxVGNNS3pqRkt1am51Q0NHeV9uRktkaTlEVjRMMzZuVTlGY0ZoVXhJRVhlclJJcWRXMDFEZVlJeXdJdUFCU2V1blFRcHBoZjhsNGNGY013eWtEc3V5cjQ3eFFSZW5xbUdRRXVrRm9nVmRHV3czNGNGb0ZRdjVxQWF6R25lQU9MWURKeGlvYXR1ZGh4RlZjOVNIemRuU1Q0Y293ZnNZbzRDMTFfVkRVckJISnNKQTRRZmgzQ20teF8zdHh2LV9tN1lEaDJiUnFjVVJFR01NOU8wZ1dna3lZcE1zakxxc2Z1dndSbHdEMWItTkJuemxqVnhKTWl2dFdvQ1U0dlRud2dZXzB3TE5FRWdZQjZhS0Ryb1dEdUVBdEx6a2pySzA2QnBNMU96MnpHSllRSERMVi12cGRnLVl0WmxxT1BveVUtclp3d2xPRmNpdjBQVFpqc0NyMS1HR3FEeUo4dFlfOGZreVJGLTctUHoxTktYNGQ2QlZ3amNkT3FGdHRhZ3pZZ181d1BoZmFWT0c5TXdzTnpwRVZpZ1lWTjRiQ20wQkJQa2VrLXpzd24xRWhEZW93TUNQMWo2N3pIQ0lKVWpzVWhRa2VqcEdDcUxrQzlDdm80YmlTdXAtbXA2dUptSXc1RnRtMnpZSS11QXRWMWFnVUxORDNfZ25NekppRk16ajNrRk9abjhxejktTVlHd0RNZ3ZwV1ZtWjVSSlY?oc=5",
+          "date": "Sun, 27 Dec 2026 13:41:38 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "مصر تطلق منظومة إلكترونية لربط مخرجات التعليم بمهارات سوق العمل",
           "src": "بوابة بلوم",
@@ -135,28 +149,26 @@
           "src": "elnabaa elwatany newspaper",
           "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNUhFOUw5bmZLWGF2YzNFM2ZobG91aE1fdV9PMmVwSHNPakpSRHlVZ0VmcXk5eEpEaWFXWENUQWhsM1ZpeDRfeGdIM2lxZHllQkR5MHBlLXU0c3lmZlllcjVmR182ak1Rd3U5Ym5yb3J3cUlnUm9EMVJHZGRHTmRQc3lwU3lOYVZRNEEtelRoY2VuYnhsZ1gtXzhRNHd5TmVuc0pzVG5tRWh1LTlMb3R5V29JYUFTSHJIamVONE1xRHFxX0NlakMwR0ZvQjBFVGNha25HZzhrZFFmUEhFSDdqaGtXRU10VkZNMHo0bWktWllpYXRaVGFvYnZQb1FGbl9fYW9sME9PRE01NUU5WjFHcENpcjVCazF0QlBpRTB3ZlF4RXRrQ21YeGFhOFBUaFZrOGNfTEx4WFQzOE9SOHEydk16V09sLTFyQV9HSVZodDc5WnRzMUxtX2QwUDBwM091c2R6R0k1WVNldEZGTFlNdG4wTmFpUUVrX25lTklEZTZmcTZqMkFlR0h0M3g2d1hpWHlvT3pzQQ?oc=5",
           "date": "Sun, 27 Dec 2026 12:48:00 GMT"
-        },
-        {
-          "title": "التعليم تحسم الجدل بشأن حذف مقررات للصف الثاني الثانوي بنظام البكالوريا",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPeEJwRHRnU3FwekM0X05PSHM0b0VSTDhnVmEwLUFGaTRtOEVzamFNVG5XR20wTkVPVDBfQUdPNWVvUmJ1X0NoeGlwdFNoTWpfU0pJQnNaUFVzZlUxNkpYSWhTUmlTWE5Yb3hwU1FmU0N2ZnNfV21TU1pNRjZEaWNwWUxYekFVVU50dVVnQUpPOVVFQUxwT2Z3ZE1pREJrQzdLZUZpc2VKS0hldG5QV0ZXNGtVSGxveGoxWTVCYkxsWkg5Sm1PTmtyX1RNZFJlZ3RzMVdKbmE1R0FueExNcDUwaDRqb09PV3Q2VzNpSzBoNXBhbFFjU25JYWJRRm1xakMtTjRtSnBOX2hhQ1ltWDI4WWc2TWF0S2h0RmNHN1lTdE9vTGVZbWwwSHhMcUpScFVtTFJmak9YZmY0eUQwdUZ0dlBMellFeDViRDNVVTRSeGdnQTU3N1Q4c01oOFF3MjdwcVdQaDEtUkg0WEh5cG9ZTVJpemFOazhCLW5fV2VUd1pRckc0bTEwU2VFd1liZXZjS25mVWZsdjllZGNERzI0bHhWT2tCVmxkcHExcEZCeHVYZWVCOEVLYTBoMUlWbUg0bGpXQ1pPWl9pSW9oYXpReVVCYkhRbmhWemNWa1hvZ3BmcnBlWXljSFA0N0x0YjdPclZidVNYYTg5VFI2eWZLQXlfbTdjbF9JT0JCeDg3bDR0UkRZY0xvNFJyeWpmcFRfMHlNYk5hTnlaR1VVMjV5OFFOU2VEYkE2T2l0TzJRcC1tSFdBb0JZWktzNHktM2hqZGZGQnlReU5OY044WnE3SU4yMlNwcTNxY3czYjJNd2NRV0h1dWNoUDc2NXo2V1nSAYQFQVVfeXFMTWZha3hqTGZBMzhFdXFhYmtJYkhQVXpMTDQxQTNIUDFtNkJUZVJYRlQ5Q3Y3bFJCSms3ZE0yekVHaER4cm1tYVhPT3BSSXhMT05lQ1NIS3RtcmhaN0VfY0xMMldMeDFNWXVvSmE1RmVmTEpvMVB5LXNENzB1ZS1vQzk5VTg5LUdRQld2UXhQbE5ycjVHRWpVLTVtQzhlYTQtT0sxSWxwVVFpM1RRLVpwMXJBeXhCWW5RMXVBM0tibk1JME9WTlliekp4Q05jcllHUlRxVmc3MlNWQmlMZ18xSi14NW9VUVZUcWFtb3RIYXVPbl9pMVRoQWd5bFlCbXJwdV9BN2RpeXA0Q3BkLW1qUUdMZU5FYmVGcDJHcXVMcXViRHpBRHhoenkzNEN6bF9PR2gxVlJUZnZEN1U4RDFjckZDOWhYMmJBeXJxcHZBdF9iazM2THh2Y1F3LVRvYWtwODNnWE5DWm9HdGNyVlJhQjVoYVB5ZjBpWk1OMU9xbnBnc09EbXB6NzUwSVJZQUsxMU1TWlRwYnBya0g4TTducWJXa3BCOEc4S2dGV2d0bmFIMjIzaVhLci0zb3Q1ejZqa2ExajN4VjVycExvMXJZZnV5VDh6NHplU21xY0NacVhBTENGUWhIcDQxRjVvS3dGV3JkWDhhZGhkWGQ1YW5TMVFXTFJoWUo5NXpVN2JUMFhoVVJ4MktPLUI4NUkzV3I1YURFdWtFOTEzNi1SSDh0ZUlSNksyZjFCQnRoQWFhUy1JaEZHZE5rTHphQXhRbnlEaXV2T1RORmtvNkhYNGJuZ0xzdl9xckpoT2pkUi1weXVYWjZTZlNlUmpHRXdtcTNjR1I2UmE?oc=5",
-          "date": "Sun, 27 Dec 2026 12:41:13 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "حقيقة حذف أجزاء من مناهج الصف الثاني الثانوي بنظام البكالوريا المصرية.. مصدر بالتعليم يحسم الجدل",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtR2FNc1VBQ1FNMC1YNm1sbTZPc1p0ZEVZY3ZDT2lldFZySE5fMXlzZlNRM3lxREw4ei14eW1ZZjZ6Y1RhYzRXU0IyQnRrV1B4TTVIQ2lqREpYZmc0TFVr?oc=5",
-          "date": "Sun, 27 Dec 2026 11:30:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "16:06",
+      "updated": "16:29",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 11 طن لحوم ومواد غذائية غير صالحة للاستهلاك الآدمي بالمنوفية خلال شهر",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNM2pCQmVQVGJkR2xYV3hOYmFGTzRnd0J0dVR3WmtnQXliRE9zcFoxMWZCbFFCQVUzdHRuOXhhQlZHZHhUT2JsQ0ZURTFJYzUwUnJlcjNYdmVzRUJMT1pjSjBISmpFbGpRMURfUlFpUGRDcDJNZUsxT1ZWVzByaDB5SkRWWHhnVXYyNmIwT1VWdVRicWcyZmIxZnBLMEM4dkMwLTVfdjNkSXNONHg5M2Ywb3lCQXlScEVJZmFwaHBMdHNEelljQll5eEFDMkV1NVZOa1pZRmdKQTJIdDRHR29teVk4cGN0V0IxREZ2Rzc5d25aZUxLX2E2NnN3bzJvVFpfYVdYZTRTaU1ucXczX1ppdVpCRGRLYXk0b1luSEVNZVdNUmpBNlhjeHV6RWZYTEYxbXdKSlZXeTRoRXJGNHl4dTJZcW1Ha1Vta2FmMExVNVAwU1hpU3dyZ01Nb0drNW5LQm9zMGwzSVQxdjN4N0dtcF9oa2Nha2d6dXNxZlNqZFYyRTE5akxGR0Y5aWdpd3huLW16N0EwZ2xxelFwWlRJUUtjdFIwVm5XTnktUXM3dVZtcEZDbHNwRUJpZlpzT19oN0HSAbwDQVVfeXFMTThKZGFzRjNfcndCV3ZMSXdVV0JrNGl6Qi0wQjgzYldwZE9fd2N0X1V4V2dtOUhSQ3k3ZXZIREo5a29FRkhaRFBPLXpfem96UDFGOFljcDA5Y0M4ajlTTmV1QVJqN2l0Nm5LOTRmSzFBMTBWaEpzWUh2NjFWT1YwOEw5RHhZY2VkOVlwb2tQV1RzaTFrcTZhYTJqYndtUTFVeDBzcTRPNGczcE9lWVV2RTh4WF9yNlZsU29OMkJqUzNzdmFZaVIwTzJzY3BxdkkxRER0dEJJdmJCOTdVYk03SXFpeEZKODlIRjVTR2RRVDVFN2RIdHJTRFZnOTJjN3RQb3FtT19fWG9WOWRJQmJXTFBWMlNmNG9Xc0wwVkM2eDFjSWV6MF9SWFZKcUZtVU0zVks1Y3VzMHg2N19oa0ZMSDlocWxidFdhRlg2eV9vVUZDZFc5YzVnUU9FTklwX0lhOXFwajRnNVFtaVpoLWNIbGZVWEFHOVd2RXBhcmxEaXVvWlduTWNody1vZjBLa2JRQlZJTEw2VW5NTHhMcHV5Vlp5eklfaXFYbktmSXMwVG9ubTdyUThGV3FTM3oz?oc=5",
+          "date": "Sun, 27 Dec 2026 14:26:43 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بوضع جدول زمني لإنهاء إجراءات تقنين أراضي الإصلاح الزراعي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iTnEwR05TQzd4dHZyT0VqSnhOWThHNzVaTTRnMGxFTFBlQkZTTzQ0SXU4MHpINHY5bUd6SWRoVHRjelJLMkE?oc=5",
+          "date": "Sun, 27 Dec 2026 14:13:30 GMT"
+        },
         {
           "title": "ضبط 11 طن لحوم ومواد غذائية غير صالحة للاستهلاك الآدمي خلال حملات رقابية بالمنوفية",
           "src": "القاهرة 24",
@@ -180,24 +192,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vN0NTcGFVY1BqZnRISVJadnJSQWN2M3R6S0UySlNEYWZwX19ydGVhWlBfMmRqU2gzdnNtZ3p3TFJ6Y3ZkUGU0Tk8zZXBQczZ5Z3l2dmQtLTM2YVotQVR3?oc=5",
           "date": "Sun, 27 Dec 2026 13:03:00 GMT"
-        },
-        {
-          "title": "مصرع شخص وإصابة 7 آخرين في انقلاب ميكروباص بطريق «شبين الكوم – طملاي» بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiZm9veWdxX0FEdmtlajB2d0NMRlhSSGNvaF9oUER2VzhMWHRZWm9BME5BakdYVHgybW1XOVd4Z0h3QkgtZDBVZXdwRXgwcWpDR2dxVlA3cEhaRG9FbXN3?oc=5",
-          "date": "Sun, 27 Dec 2026 13:01:00 GMT"
-        },
-        {
-          "title": "مصرع شخص وإصابة 7 آخرين في حادث انقلاب ميكروباص بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EaTdfR3ltOTNoMEVONWJVenBqMjFGMUt3YlBMYXpxOEw2ZHUzbEFwRDhRREFpUmtzTUtDRVNQMkUyNUw0UkNn?oc=5",
-          "date": "Sun, 27 Dec 2026 12:51:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "3:30 م",
+      "updated": "4:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
