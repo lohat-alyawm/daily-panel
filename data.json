@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:49:25+02:00",
+  "generatedAt": "2026-12-27T10:06:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "09:49",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعيات المستهلك تحذر من تخفيضات رأس السنة بمواقع التواصل الاجتماعي",
+          "src": "Hespress",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaHRaOXU2by1yVkRxOTVmb3pyY2FON1hXQ3h0UzlsVVRSdVVmbVFtZVltUjZuaTFYd2VCZG1NNU9ycUwzZUVJTS1laWJUaVk5MXVrajU2QXpHYjBYbGtHRUhKeXF2cDBic0puZ1pZVE4tRE1nRjRwX0VnWVJaT0o5d0VObFdpTEQ2MFlOaE5BOUhlbjFjNlpiX0xBNHVBTzZLbDRtWnR5ZUlNUC0zT0RGWGJPbHJXcEszZEd0MkEtSktBeU1vcTNsdHppTDFzWW1ZMHNyNFRuaHBJU0pYVGRTb3VleGMwQkpDdnNRbTR4RWZGZ2h6WGlhNmZCY0Zmd0J1WFJ1ZmkyNFVKMWwyTS1zZEpaNnl1RG42aV95SklCbmV3WDVxd0E0SU04d2NBaDAtZ195c1RmQkx2TmFQbnRHZ2p3V1RKMkcza0MycGJySQ?oc=5",
+          "date": "Sun, 27 Dec 2026 08:03:45 GMT"
+        },
         {
           "title": "بيان صادر عن الهيئة القومية لسلامة الغذاء: المركز الإعلامي للهيئة القومية لسلامة الغذاء يصدر تقريره الأسبوعي الـ49 لع…",
           "src": "Facebook",
@@ -97,18 +103,12 @@
           "src": "Detafour",
           "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOV3dveTg1d1pJOGVHT2l1MGNUdVlPYzZ1VFNLOEN1dWJIYkpvZ1ozX3FWblRPY0RQdFZWU0Y3ZnlPeWJzMkVMcTJDZ0ZSTnd1a3V0V1dKb1VXZjdlQzc1anZqeHlMUFpHa2xUOTYzTXZ5Qmc2b1lNeTlpX2ZaeFN1Nkd5WDBzNHZENEJ2LXlDNjYzM2pwWDI1alltWnJoLXFjZjJSS2NMSVBRWk5TSjEyeUl3M2gyNEk4dDA3RjVmSXlfaER5WXRrbmpiUWNnX05jenZkbjhMN0NHWEF5eHM5dVM4NXFZTS1rUUEtRDY5aEpJWktvODJOUzhnc0txZVZaZkpCdGF6MkF6QVptbmdXRF9SN0t5VzBBWEM3b0Q2OWViVWZUNHhJanVKZkxEdEk?oc=5",
           "date": "Sat, 26 Dec 2026 12:12:11 GMT"
-        },
-        {
-          "title": "حماية المستهلك تسترجع 39,500 ريال لصالح مستهلكة بمسقط - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdjY4cGtmN3lzWVJkeF9MeDJxRjZUbTZPYVlTRzBNZnh6MkJHVm5sdWhVQTQwVm5MOUp4MFhrZDQteE5mS3ZfN1lEbDdQMGdfTGRhS3hzOHE5eVBteW1xNE93ekdVMTdrTlk3WTJDUzZkQzduemV2SExBSkpsVzZrelMyS2UzdHVPNlZBN25iX1QyOEJqRER0S1I2MXNEU2cxODh3ajNKWmdTbkdsTGw5RXpDUURUZnhkd0RGX1gtMUU0WG1LYnJpVGw0NzcwTG1UbjFmWjR5bno3Q0pSRXBjTWFTdElNRXNUVkZsa29JV0ZWTlVORzJlRFJWQ1Y4YTZvOXkyTnFPLUhBc3czY1ZHWmlZdHo3OGVDeUpuYU1sTGdoN1ZROU5fbVFVM0RMTWhkamxCY2hJUnlGN1RWRjZnSlYzeTd0UjNJbUh4dW5LdWhoSjYxREZEaElBQzFtZjM5U0szLWtDNU5pT3F6dlI2LU1RWEVEQWcxaXIybXdUZHJ1Zk9jMWhfRDY1WVpta1VCLWY3SlExWjdGaVU?oc=5",
-          "date": "Sat, 26 Dec 2026 09:18:35 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "09:49",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "09:49",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -159,6 +159,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOYnFnMUhJQm80dnhGRW1yVngzUjVWZ3RDdFdTUTl2cGxSM1kwQUxtSnJrZS1jMEJBMUcxbFZ4T2ZZc0FrOUk3Tlo0akhoN0k1QTVsSkdXWHVrV3Z1dzAwMW5MbnI3WTRMTzlrcmRPTlI0WkptRmg3M0wwQjFKUDAxLTc0c2FEcFFFSkRLWXJtc2dDYkl4NTF1YmVhNW5DSEtyWlZZYmNSVEpwSnhSaU9JUHVUMERrc2k5TzBOQ1IxY0d2aFF3VkUzVldHOVJqSWd5RnctMFB2MmQ1ZFRQVkFJUWJXa2RibzhhYlViX3FxWlRtZ2NVVFMyeFU5dXVTNVRKMWk5M3hpU3ZvNjdUTmtXam0tMEFJNDVZSDNBTUV6UnBuSXRTZUJIdHp3dS15Q29tbWwwZEJCbkNSRGt3RUtMSUo3dnVmQWVzamtWNW5GWUdCYWlva2VnVC1JOTQzRTI3Vk91S0p1VGhrOUh1Z1N4ODlCblNkd2c1MDNLMl9NSlJkRWxuaDBXX2lxdDFZeDMtS2FIdENiT3ppRF9BaXpsZlNxYmd1bXRiNDd5X0Y1T3p0NEE3LTBrMExSdVdHOXQwdlFhMmZsbklRSzdQekdWNFg1NW8yMTQtaGo5Rjg0RzBkaThSd2dtV29pSDJqYlhNal9iQkdyeDNsd2Y2OUFtVHZpbnd4d3JBd1BUM21aRkhRV1VPWXNEeTJoLVJ4cFhRMXpndnVpMU9VYUJEOFF6Y2F1UnFkT0s3QUYyNnI0RllVdmZsVVh0UFZSRURXQdIB0wRBVV95cUxQWnZNNUlPYURtRzNQWXVJSWJCSk5GMVdybjQ2eGhDLThteVBMZDhVWmpWbU1KNnktSHpvck9WclNfaXoyUXFwdVVFVW4yS1lER0pUaHpfRTctVDlVWWZvNmRGTlNJMkdraVNDZnpjRjFzSkUyTUM2dTZzUF8tWnVsdno5T1p4RmtPU01iMTZBTUN6bnJsRHIwaTl5RmR0VmZwOFdvZExXQ0M0TTJkV0t6TFRMdlNoSnV3a1BLYWNmS2ViZDFDQ1BCamUyU0VtckJ2bFluVW1xQkdxbjQyNHcxMlZzcmFrbjNOaXVRVXlDV3hFUkhINGJwTGM4ZlhIdEY2SWxhLW50aG5zYlpfVElpMHJYNzNJTkNRYmtBWjEycVU2aGcyeEVTc1lwT3plRjVyQUFxdC1QWVg2NWNWbmp3MFpHRW5tSnhVcVN6SmdCU1hIT1NaLVZ4dGl5UXJkQVF0N3ZPLUVsbFhGUG5nS2VWS1FuNEVudm4wd3lzSURzc05pR2I2bmhIME5ZUUppeWU2bU1TR2tJN3d0cTNRZUZPdFQxeE9FRWV1cVl5dEFvTjk3UzRTakItbC1BcnMwclVWT21SeFFaUi1MSkpZQkFpY3U2OHprX0NCWG9WYWpQSW00OENjcUF1cWpEVjJmQ0J2ZWlhQWN6OG5fT3pCZ0hfaFVvMEJwbE9mMGYxQms0Ujd4ZTIwdEpaY282aEpUbHZrc0dGSm1zM2RRM3hjclFaSWJGd2pmbmdtdW9JV25yMlZvVldsTUktT0pWeVNzSGJFUXJn?oc=5",
           "date": "Sun, 27 Dec 2026 07:00:00 GMT"
+        },
+        {
+          "title": "ضبط المتهم بترويع طبيب بسلاح ناري في المنوفية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOTGpuaHFEQURjS3dza183X1FtWjVocllKSjR5dlYyOXVkZ1dFOHBEaXVYcWlyM3hVT0ZvSHB6bkwxSUZsNWdMUmwtcXFMXzRLOWhCUElhbmVCRG8zcFVnUm52eXpMTlY2ZEZQcDVQd09Id2tqR2d5NFMyd3NjN2kydzduaVJfN3hhMDFYRDRYTV9PM3Fwem9DMzVCUXMwV3ZCdXZtSlpwdEJfbFFIOG5TclluZU1BNXo0T1lDOGJvQ0F6dUhmbHA0aWVHYTJyeThzcHZnZTBCUUhOOU92YmNLODFfa2k0U1JtOTZ1SjR5VGhPdGR3cW44S3NlbVJRbXBtTzY0N0RjRGZiUUpXbl9lVUIwTF9pamt3UnhneHRFWEtPd1NLbXZ6bkZaWmNGWnp5dGZ4SGlsdFJkbVJwZllOby1UUWVTSE9hT1ZER2NGR0pfY3FLN0V3STVsU0RxVzRaUjd1aWF0MzR5NTRGRUc2Sw?oc=5",
+          "date": "Sun, 27 Dec 2026 03:22:33 GMT"
         },
         {
           "title": "بعد استغاثة أسرتها.. محافظ المنوفية يستجيب لحالة الصغيرة جنى ويوجه بتقديم الدعم الطبي اللازم لها",
@@ -183,18 +189,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MGZLZnEyYmN4UXNVNVFHbmdrcW92NHQ3LUxEdTN1bHNyaUJETEZMeTh0aFduM2tySUw0QkFOdS1CZGprMEt3?oc=5",
           "date": "Sat, 26 Dec 2026 21:18:00 GMT"
-        },
-        {
-          "title": "كشف ملابسات حمل شخص يقود دراجة نارية لسلاح أبيض في المنوفية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
-          "date": "Sat, 26 Dec 2026 20:37:02 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "9:15 ص",
+      "updated": "10:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
