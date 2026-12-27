@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:44:56+02:00",
+  "generatedAt": "2026-12-27T06:05:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "05:30",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "05:44",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "05:45",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
         {
@@ -151,7 +151,7 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "05:45",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
         {
@@ -173,12 +173,6 @@
           "date": "Sat, 26 Dec 2026 23:30:00 GMT"
         },
         {
-          "title": "من مشادة بين الجيران إلى واقعة موثقة بالفيديو.. كشف تفاصيل تحطيم سيارة بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkFxN1laLWFfZ0E4S1loWFFqeXJrajN0NmxCR0JfMWlBWkpKM0ZFZDNzRnhoeF8yeDFVcG1EUU9RMm43RFJfNVZiUVoxV1VsdGJ1ZXZn?oc=5",
-          "date": "Sat, 26 Dec 2026 21:58:00 GMT"
-        },
-        {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح محدث صوت بسبب خلافات الجيرة في المنوفية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MGZLZnEyYmN4UXNVNVFHbmdrcW92NHQ3LUxEdTN1bHNyaUJETEZMeTh0aFduM2tySUw0QkFOdS1CZGprMEt3?oc=5",
@@ -189,12 +183,18 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
           "date": "Sat, 26 Dec 2026 20:37:02 GMT"
+        },
+        {
+          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
+          "date": "Sat, 26 Dec 2026 19:58:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "5:15 ص",
+      "updated": "5:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
