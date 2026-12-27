@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:35:37+02:00",
+  "generatedAt": "2026-12-27T14:03:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "13:35",
+      "updated": "14:03",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "13:35",
+      "updated": "14:03",
       "source": "Google News",
       "items": [
         {
@@ -116,13 +116,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtR2FNc1VBQ1FNMC1YNm1sbTZPc1p0ZEVZY3ZDT2lldFZySE5fMXlzZlNRM3lxREw4ei14eW1ZZjZ6Y1RhYzRXU0IyQnRrV1B4TTVIQ2lqREpYZmc0TFVr?oc=5",
           "date": "Sun, 27 Dec 2026 11:30:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "«التعليم» تحسم الجدل بشأن حذف الوحدة الأخيرة من مقررات الصف الثاني «البكالوريا»",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YdUxIV0RQM2MtWTZ2dC1UUHpCY09zenFHbldScGtIZ2VxQUFTX0hmV01DNVpEVHJHVXB4X01TR0FmbUNyRGdFZGlpNlBLSjNta0QxRHRuY29ILUhC?oc=5",
-          "date": "Sun, 27 Dec 2026 11:22:55 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -151,19 +144,38 @@
           "src": "قناة صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSGViQnVQN3dFUWJKVzNuc1FwUWt0cS01b3FZNXlJeUNScjlhdHBsU1BDZGR6dGlmWkpwb3FZUDMtWURtdXNtVXhXZldmLUxlMklnREUzRU1GN3RzMi03d21LRDFCMHpXdFhIbHNfbDFkVUlGT1dwVF9ndEFEWVh2YWEwZC1Rb1dfaXdoNzhhS2ZLQUFMcFFLWWlwOGZmUzUtUXcyd1huNDB5MnFBNXNwZXczOGZHY24yZjBRSTZwb2I2cGNnbElUZHF3RjBXM1hCQWlKQkM4eDVKMENRNldBUDJ3b21Qcll1NzJUOWtKd2lBNFUwdzY4WW1FRkpOZXhMS1dqb1BzdXJibFNxTi1qYWZaVDBDaFpoMmItcXF3VExDZ09uMUlhMmJ2MXVBU05LR1Y3a1VkQVM1QWVSb2VRTQ?oc=5",
           "date": "Sun, 27 Dec 2026 10:54:14 GMT"
+        },
+        {
+          "title": "التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا خلال الفصل الدراسي الثاني",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3eE50WjR6RjFyOHZ2N2t4MXU1ZkZyVmN4YTZSMjNyRWlNWFh0ZkhGeU5JTlNwWWZHV1hVR2ZMNWxkYXlGZVE?oc=5",
+          "date": "Sun, 27 Dec 2026 10:52:42 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "13:35",
+      "updated": "14:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "السجن المشدد 3 سنوات لأعضاء تنظيم زاوية الناعورة بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOZV9zekV6UWxKS2R6MHdUZk5rbDhnLXMzSXVZc2dvUUVMMVVWWmJZcTRoVExOQU0wUnBnUW9pSW53elJOZWtjQ25tbERJOHpKN3Z2dndtcm95ZUFsd2tFOEVMbFUwZEpTckE0b0JYbHBXS3dKZEt5bjZDRmdNZTZBSEtyOHNyQ1VFYy0zN3pGNFVrSVVMb1BlLW9TWFBwWUoxSkJIMC0yM0dtUlJGSHJkbE9UT3N3TEhDTUJiOVl6dlF3eEl1c1lYSEdDcGthRkx3VVRWWnM5bmhsZ3paZ3poSF9vWUpqZzEyWFVOUFRUTFFmRkYxYkc2ZzZ1ZHFib0pvdHVScnhBS2RkRHVWQU1WZXJBWHhXNHh2anUtT21ZODd2blNuZ190bEp3M085VHRlTTFpMHdWTy11aGt0OWl5WDAxT0ZKTnR5dHppam5uLVJhMXlRSFA2cl9Dc0lwYUg0Zndwd0txX0JXVWZnWEg3VktYMzNyS05jZFBGdkNocVg4TVMxZ01VRE9qd1QzUkdTV1RNc1A5MjYwUjcxcnk3cU9kOEYzS2c3S1dXQW9fWGtJa1cyb3NQLUZ3WHFkQ1haOXNrQloxT3l1QUMzN2hxamJBSlB4OXBWTzM1Y2R0ZGEyVjhzc3k1WFJ3eWZqRG_SAeoDQVVfeXFMT1JjaGdSLVZaRjlKaDd5UmY5QXlMdXNDMFhaT1plVWtURGhLTUpON3RYSFdTU0dwMUpncTBYRk9FcVpvczBSRHp1RWJheVRUMHZ5NU9KMXlIMVRxREtieFFTb1ppbEE2QXIwLUdobXhCQ0dUcG1LZkhLYlRBd2ROT09IOUZLLV9BRmdESXVvTHUtUFFKOTFpcWhjeVlGYXVLWEttNEhGNDdqWHFLYzVVTW5hUkZHSUktUVlEdzhNdHoyaHJ0UmtYSVFhSmdQblY4MlFHNHFmb3IwQWFOTlVtSVdET3ZGSl9PR0lIUUxQVUladFI1Ri05TEZsSlluY2RITlppdWRSWDNjdkpBY2JhTW9PVkpWLUllVVE2eEZ6M0EtRkhldjlBQjJpYkxmV3Z2QmNUQlNLSVYwblFHd2hRc1RmTXJ4eFN0TUFsTmplSlpuY2g5NzJhSnp4ZlBaZFNTcDRvbzhSSzFGdzBpMlFfNzk5NWRfaEVjWGRHQzFvdUVxTTU3TE9WTVpHQ21HQk1XdlNZSEswa29rYlM2ZU5xYnFBeVBlLXBQUnVvWld4WGdjVTgzU09FNVJXaWREZFNJQW5TNnVIR0VRTXBOU3c0VjRqb0o2aUxoUzh5MWVKQlo3dXZPRnBqS1hzZw?oc=5",
+          "date": "Sun, 27 Dec 2026 11:48:00 GMT"
+        },
         {
           "title": "إصابة 3 سيدات من أسرة واحدة باشتباه تسمم غذائي بعد تناول الرنجة في المنوفية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iRDBrb3BrRFh6REJWUlFkX2p6ck1ZLXMtMDlSMnBsSkNpWlJGeWpfRi0wNml6ZTZ3RlZYTzYzOUFoQjhEaTdSZVVLclV1T2ZrRGtwbkVDRkkzdkg5?oc=5",
           "date": "Sun, 27 Dec 2026 11:28:31 GMT"
+        },
+        {
+          "title": "التموين: غلق مخبز بالمنوفية بعد ضبط 350 بطاقة تموينية و5 شكائر دقيق مدعم",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOQm1vTmJQc1owUzM0UEJuVmkxU1YxVTFFc25id3RxS0gyRnAxam8teEhzSVJIT2tGaktGaDJkUkhTaG4tQllqQWQ2STZnZXFjYXpLRThnSE1MWmJvelBhQnBBX05iSGZ1MF9hRWQyNjU2ZjhaY1VNM1YxQUFWM3NGTzB1NkpsU3dJWmdmM3lUZDZ6dTI0Z1pkQVNQamRZZ1BydEVDS3hFcnNMakgwaEcxZFlMQktzVzFrSXd0NGZjWGF5VkRYZC1ORzFHTmxSV0p0cldDRmthdUNnQ3dVdUpfRjZQR2pSNWwwb2NKbURVZVMyX3Iza0RudlVwLVZjSThJQ3pJSGF6MmZ2aUF0RHU0SWxtaEtJeTdRTDFJbEtsVDJfcmpUcjhwbmJDb2hsUWFBN09RZ05VWDFVVHlxdDVfbmNiRUZQdmY4U3BocE1LNkdIRHpodFM3VlFBYm95NzU3cC1Kdk1pVFdVVGFzUzVjVnVwV2FWeklEUE5LamRWUFVUNlZFVUF0T09FUGQ0V25TRms1b3FRU0xwQWVvcWZnc0JhdGFJd1RHY3ZNSkhRMHpSdExyQmp5eWxOVjFWV0ozbkNpSHprQVViMFZKMzdrSjkxVFpCVTVrSFNiWlhFM2xKYm9vM2lmb0Y0dkxiREZRUkVTZGVwTE42MXJFM0thX21ZNDdyaFk1ZVhPMHdXTktsdmJwZnprMmV2cFVkMGY4ZzNhVkFWX0tQM3ppSi1ndFBIOUQwOVdYZXM2bEplTV9WUVHSAcgEQVVfeXFMUDlPc1hGblBYZjJwNDNjU1B1UG5KUFpXVVBTaGlDQTJ6cnhaeFA1SU9udzgwNWdqYkdVVGZMc3FGWUc5T1ZsSVBoN1dpWnFPcDJQcEtUaERCSFBPUm5HbDNnMlV0NTNNQVVaRnd3a2NWc3lqYVo1YWc1YVpOUFhKdW1RNTBjc1V4bFR2cXBRb1pyMTRyTHpoLVdMWWNLc3NRcTdwTFFEUE1LYzdzTm9FTWNoQjhDeS1jc1BDNzl0SVhIbWdnZjRzSmMwVkh6R0pfeXdLaTRTMk1ua0k2NVJrY2lxelh0RmhMdDRZZ3huUnpGTmdnQXhDUHpCTF8wVkl1RnlpbWQ2czRiMlNKWjZkb0R1MGdIWVRtVTJqM09qX3ZiY1VCbVliQTVhNEhiZVFqbmdZYW5YVmZHWllacXlEME4xVHpHYjRKQ2JjVHBaMDQteXlYc0JPYUdaRjc0YmdjNmVuM2lRcmRmaV9rN1FWbWJLSmo4MkIyTVRmLUJ3bTVZeGRtWWRCbjZTZW11ZkpqQXlWSTNzLXR3RHhEWWNFODhzLWd0RU5kUTZkcmhEOVlDOTZMTXEzN1owMHlNWHc5d1cySmxfQTdjMlp3MlBwUHR1WnZjVm10NEduQTM1dFJQNkU3VUVfalN3MUhDRGY5VGdGbzlQMDk5VF9ZVjdyXzREZFl5RnlxN3BVSVdtM1dmMkI3TnVHaFplbkJkMnE0R1hSS1JvNTl3SUUxMW1TRnBIdm9wd2NSMzgxcEN4VGtBQ2cyaEh5UjQ?oc=5",
+          "date": "Sun, 27 Dec 2026 11:26:04 GMT"
         },
         {
           "title": "التموين: غلق مخبز بالمنوفية شهرًا بعد ضبط 350 بطاقة و5 أجولة دقيق مدعم",
@@ -182,18 +194,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Xd1F0ZnJFdjBJcDZXcnkxcFM3MGprX0xiWWhVd0xEU2pKYXJ0NXR6YmIyTjRGaXcxRkUtWEN0VEg4LUxHWEdtRlhDb2tzSlp1aVp0blB3?oc=5",
           "date": "Sun, 27 Dec 2026 11:04:00 GMT"
-        },
-        {
-          "title": "التموين تكشف تفاصيل ضبط 350 بطاقة تموينية و5 شكائر دقيق بمخبز في المنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZkc5aXlnZXhjQU5NYnhNOVhOZXd0VWNtYi1pdERDTHY0NlZxYWNoQjNPT3NuTkxzeWRnZThVdFdOMDRYQXR6dlVPVmhQTUNNTFFWc29YcXRJYzB4TEcwSVNHek85SHVSeHBaS3lhNlN1NlhwWllwckxCWDF6M1dHaElQeDVQWnlpcWF3RlA4N0M3d1M0M0xPQWt1TDZSbFJGTDhHOHNDcUpRWFlDVERVdjBESUxGWUtUeDVCMnhad2dBandOQ0dPWERGMG1WMHU4LTBmYV83SnlLYUJkNU9mMTI1cTlkM3FBWG53R1NEYnluTzJKLVQzQ2hGZU5kOUlmZ1dEM0o5Wk11czFMalNQWHdwbWowM3k1Rnpzd21TVG5CWXliNFA4NjM5SnF6aU1BVnZGYzUxV2E5VE0wbU55bE1HMlh3bUk0VEFqWDlOZzNBX01hbVV6TE5mLU1wandhdXdIYXplSzNtTDdwS3JtdkpydWlaUVQ4ZnNST2tNbXNlel8yckp2Nmg5MWlPSGd2NVhFRVU5SVlJV3l4X3B2djRsUkF2RnZvSUlqOEVuRGliZzZYZ21jZUN5ck5nR3h4WmRockZGa3NTOFY0eXVUZ0hKQ0x1bTJKeTc2cmxPOGxWck5TRktoOHRlN0lBaWhRcGdJMEdVR2Zucl9DYjJ4bm9uRzhBc09mYXpaVEVHVE1QUzRDMUZYZktLQVRDR2ZROVRuajR1d3hzY1l1OFY1UkVRSWZxbWl6dTM4?oc=5",
-          "date": "Sun, 27 Dec 2026 10:52:00 GMT"
-        },
-        {
-          "title": "التموين تحسم الجدل حول فيديو مخبز المنوفية: الواقعة قديمة والمخبز مغلق",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPUTZsdHFFM2M5aDI5bFhmWDlOR3J2V0dhLVNmTXBJZGtrQVphbWdraTB6dEx1X3psR2t5cWVMV0wzdVRpS21rT00ydXhoM3N1dEM4eWptMGN2SVNtRGV3QnlUMzhoU0FWbnhWYnpqLUFmVjBacGhSZzU1d1RjY0dscFVqSF85YkF4V2JNdUxOQmFWdllZMTFCeUFIdTJKTDdtaG5QbWhtOW4yeS1NUFBVX3Y0eUdqWDRMU25GVm9lRm82SnJtbUZrZHZ6MDBaQVJIaUtLeF90RlJ3UXQ4TXVXUjIzX3hxUjFWeUk3VHZKeDBVTDlVb0gxY1VKUVdiNjUxOFBpR0JmUWlmU01vY1BFR1duY3dTbXpPQ1dUaHcwaEJsbWh2blhNWWJBVDlrYkFKMl9jSXdFYTREbEtqTWNkcFY0dGxsSzFKajFiaEwtM19NVWVPbDNJZUNoVUxiYWV2UlVTYkZHbFZCSVdWX3E1QnE5cTU2VEphaTI4dlR4V2dHSldqX0Z2Yks4ekZrdk5oNU1fSndfeEdNMWNVUms5R0UzRWVKOGZKNUdUZVp4cm9laEZ4VUhwQVFkTTQ4NkdXY0lWNnBWTmNxUHJ5dFM2RzNaM2ZIOHhGWDBfUHM0WjBNaEpCMkVKWkdxMFhJMTV6eHljYzA3aTZhcFNCWTgxQzg2SVBqQm9qSGcxQ3o0cGpHYW5iR0FsTmJ5YkJrWGFQSEZuZmZvU3FzNE1ablIzOG5La2ZpOWM?oc=5",
-          "date": "Sun, 27 Dec 2026 10:46:46 GMT"
         }
       ]
     },
