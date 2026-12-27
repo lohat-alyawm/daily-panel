@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:29:57+02:00",
+  "generatedAt": "2026-12-27T13:05:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "12:15",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "12:30",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
         {
@@ -108,9 +108,29 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "12:30",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "حقيقة إلغاء الوحدة الأخيرة بجميع مواد البكالوريا بعد شكاوى صعوبة المناهج|توضيح عاجل",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SSW1nNGdnRGg2S0E0LW9kZk1hRHFPQXNMY3dIaHVjeERwRFp2NVdwYnBhaEI0U2VKTVNkdGJicDBCelVZNzA0?oc=5",
+          "date": "Sun, 27 Dec 2026 11:01:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "حصاد 2026.. التعليم العالي: مصر تعزز حضورها في البرامج والشراكات الأوروبية والمتوسطية",
+          "src": "قناة صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSGViQnVQN3dFUWJKVzNuc1FwUWt0cS01b3FZNXlJeUNScjlhdHBsU1BDZGR6dGlmWkpwb3FZUDMtWURtdXNtVXhXZldmLUxlMklnREUzRU1GN3RzMi03d21LRDFCMHpXdFhIbHNfbDFkVUlGT1dwVF9ndEFEWVh2YWEwZC1Rb1dfaXdoNzhhS2ZLQUFMcFFLWWlwOGZmUzUtUXcyd1huNDB5MnFBNXNwZXczOGZHY24yZjBRSTZwb2I2cGNnbElUZHF3RjBXM1hCQWlKQkM4eDVKMENRNldBUDJ3b21Qcll1NzJUOWtKd2lBNFUwdzY4WW1FRkpOZXhMS1dqb1BzdXJibFNxTi1qYWZaVDBDaFpoMmItcXF3VExDZ09uMUlhMmJ2MXVBU05LR1Y3a1VkQVM1QWVSb2VRTQ?oc=5",
+          "date": "Sun, 27 Dec 2026 10:54:14 GMT"
+        },
+        {
+          "title": "التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا خلال الفصل الدراسي الثاني",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3eE50WjR6RjFyOHZ2N2t4MXU1ZkZyVmN4YTZSMjNyRWlNWFh0ZkhGeU5JTlNwWWZHV1hVR2ZMNWxkYXlGZVE?oc=5",
+          "date": "Sun, 27 Dec 2026 10:52:42 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "اتحاد أمهات مصر: 2026 عام الطفرة والإنجاز في التعليم المصري",
           "src": "صدى البلد",
@@ -129,73 +149,55 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPUXVEUXNQakxCSEg4UlhQaWpUNmlIYWZGbm1GWFFCN2lQSFdqb0pXaTIxRnZrTlpnanMtdVFGMjBEZ2NFREFTUk9mVVNUVDRQYjJaUWdHZ1BHSDVMLW05OVY2elhqOHhBV1pZd0xzZjBqWm1SMnNPSlc2a21ORTlZeGxsb2RJZC1WSm5vOWpiY3VsdGJqaVdTbDF3SFk3cnRmcU1yWXFmeHdjUFhtUUhlMmdRY0V3bzJ1YXNQREcwdHpKdnRmQk9BT0x0cllDN2s4YTBaUWdEem94TnIzS2t1SGdydEtmRS1QdVRZWGFfOG9LTkdWbVVpQ2pUdTlqdXpoTVhHeWFvbmttQ21hbkMyZENqWEhEajBLVG9Lb2NjdVRFUVowMlVlOFczWEhtTFNRTGlicHoya252c2Fna0xVak1CVU5UdHZZUHJQVVZGa0lYajVSN0pOQ2V4eGtpajByY0xqYTd6NDN4RDhYNkoyc19DQ3FoTWVKbzI0UmUzUFdxN2dHcnByYlg5TU95S3dEbEl6REUzNTlyR2paaTV2MUVZa3VwSGdOb2FVS09LeTFzXzVmVHUzSEQwcTRYMXhHRXZ0M1gyWG9rUnpQb21aa2lQRzNFcko5RFhiMGNjZklPZjFabnZGNm1iYUpOakhiQXA3U0l0aW9WYk5Zam5UMWVjZHZPQ3QzdUlPZFNEOU5iUldOMEh6Ty16RURaSUE2QzVVV0pJQWRBZEN5bmkzbk1IdkJXb0JNNUVNNS1VZUFuX210SkktMmpzWkdLdWc?oc=5",
           "date": "Sun, 27 Dec 2026 06:58:13 GMT"
-        },
-        {
-          "title": "أخبار مصر : برلماني: ربط التعليم بسوق العمل «ضرورة» لإعداد كوادر مؤهلة ودعم تنافسية الاقتصاد المصري",
-          "src": "نافذة على العالم",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PeUxRQXRoOXF4d2h0a1FTdmRoZE1kU1VNQ21pWFZCVkdDM01FWG5EajFBN3Z5RU9QVGQwYk9URmpVa0Q2NWFUamhTZUFfdkliRVHSAVdBVV95cUxPOUdtUTlCREtaQ19LeExVSmZEeE9xeDlZVFZFSndJTWF1bVdTOWl4NGw1b21uX1duVHphM1hPZGFuUXJSekZmLWNoQUgtcUItSzRfenFmTHM?oc=5",
-          "date": "Sat, 26 Dec 2026 23:44:02 GMT"
-        },
-        {
-          "title": "تنفيذا لتوصيات منتدى مصر 2026 : توأمة بين التعليم الخاص و المدارس الحكومية بالمنيا ورفع كفاءة المنشآت التعليمية وسد ا…",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMiigpBVV95cUxQRXdEZ1hESWhOSTZoMDhsRUY2OTVITGgwNXFENWN5OU9EUTMxd0tNajhnN2hzVHFST2JQejVBb092clRod2owSmtNamNXVVJpVEhuS1E2TU5TN1Vzc200d1RnTS1sT0tPb3l1Ri04T0FoMk5ub1BEZ0owRUdpa1J1aUFOQmRNZklvRU02OVdyQTlfdXFJSzBzOVBvamFMNHNMd2dvTnI4Z2VQTWlXR09CMDYtSWlhRlR4VUd0czRDU01PQTZMUkltX09paTNPc2VmbjM5NFJsUFZaTGRQdFRzYzk0cHhCU21pejBPVWdDTGppMV9acTZKSXBhZEpOUFlQcVdDMmVDeHpDeFNQbXlCRWJZNWtueXcyaVYzOF9yMmlwSjlmclRLLUpINFRMZGIwTFQwOVFHRXZ1MTVUVC1ibnp5VnpWLTNJMjVoUnk1SG5sckwwNFhaU2pNaWRmT2lxeUpsRENBcm5vUHMydUNwNVVQa1pSNUlJeTQ5bWthR0VybzFnT05XQUtkNlZyYTl4V1hLY2F3VVVqSVJpdE1kLUtwb08zUWxmRWFCRlZWSmhZd21wRTF2TzBuZkR0M0tXaU1GTVpyUzhuY21EYkZqa2RfcDk4ZVBpSEY0TVBoQUNVVlV0QTNOU3lfaVRoTzN5SXpMbDVTaHRxLTZpdzZUcG94TFcyemNiS1FyN25fS1Y3U2VlSV85RUJsQW9ZR0FOZ2lyOEd5TlV1ZUhFaEdvbWZqUFFGRXpCbW96MkdfMzUyS3F2LWh1bHEwUTV3cHpDUFM1THFacTlZRlR4T19sOXFXV09TdHhLQ1VMZnhfM1NEYlVFbFVQc0V5amhBYTFMRlVWa3Fja0g0eS01Z0NGTDB0b2xhTU1lWWN1azBtbWRldXZlc003SUs5OWI1U09rMFM4NkhHSHlsYXZHbFF5T3pKNE5hNGwzTG00U0VEYW5jSVlldHVtSXEtSzV0TkRBT0xSNEdSSzRLa3FZTVhJTXM0RmgwX2g5VXVzQ3hLeGl0cnUzTkZmQXk5S0laUjdjYXJYWjhvVnZtNGhxQTFETWlxTVhsZmlhbkxTbndxYmJkZ3lQQUlOZUpxbXlWd0lPRm1aWDBpVUFTQmNSVDU0Z1J5ZUtQdDROWWpCRzZ1M1pRMnBLY1E3WWIzUkQ0NDFybnNfRzg1bllBb19uTmVJZTZ5MmNKYm9JV3BkTlhPZ0xBTnhENGItSElScUtabEhkQ0VIRW8ySExKYzJHNWctOElSdXU2UWl0NkxCZzQwMG9NTTh2Rzh4eXNIcV9CRWFtWTF4ckZYOGhBUHlMaHI3YzFwd0xaQmlBNVFEaHVwUGZ4ZUN0X3lxLU1NVE1zdmhVeGlrVWV4dnRBM2Q0bk5LNkNNR0RJNFU5NmdXdlZpU3VsLXZCdnRVXzdvR2tKOHBHVmFtLURYUERqMEhfYi1Sbkg1aEhtSzFFM1hyZWEtV0hyWlBkNU9nMXJiME5WSGRPM2R5MzVaVk92a0lLaEttQzE5TVFCY2lPRjlkSzBkMWRvMWZZekhPSDVXbjlRdk5SYjV6OGxudG5sM2lITExQSEF4R09jeGU4NjhSSldlLU04UXBoTmJyTnBXM3dndXFEbFY2MnhWb3BUY0RvVlh6ZDlXSlR1Zl9DSWhHZ3FXS1VCdmt6encyNG1MUl8yS0pQdFAzbHRnczJic1oxS0JQYXRPaUhwNmxVemc?oc=5",
-          "date": "Sat, 26 Dec 2026 22:04:23 GMT"
-        },
-        {
-          "title": "طلاب الثانوية العامة يواصلون تسجيل الاستمارة الإلكترونية.. أكثر من 600 ألف طالب انتهوا من ملء البيانات.. التعليم توجه…",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQYklGVkNhU2VzSlNtcGhNMU93b040cDRDOVExcTR2OHZlVXBCMnhpV2ViRmsxWjBxZ3VYbVlmeGZGOXNLMm14bW15LTgzVlhfcEl2clp3T2ozdDROajBWY3RvQkRwcUxOMldvd3NBZHVVVDlYX0hlVmlmbjA3ejAybGl1SGV0UE9IeHpVUGpLOHduNmhoVXVzYndQejBnUWZyVG4xVlA1TGo2TGZwT290Yi1nLXRLS0hqUW11V1BkaDN0X2ozcjZUb1NUWEtxMEVZOVZHd21XTld5QW5ySmFJNUhYdUtpRGVqTGp5Ukp0XzV3Vk1uT1pUdm1CN3gyNVJWdTcyTkVwQzdSNkxTQ2dXTVVFM3ItUDh1azdMcnpFZ0RuUFdFNVJrTlBxaEhVb0Y2d3pqMjloX1dFcmdVRl9sNHBka0FocFRIbU56UUdFWVFNejl1cDltVVNrX0NMUEpkMkMyZExJbmd0X0tVaUVzZHBDTE1aVGFaVUdTSzUtR055ZlR6TnVucDJZTVdhRVBvNXFYU3pZZWZzNmgtTTZWSzQ4QzAwYlc5MUxXR29TN2hSN0VXOWtQdUdhcl84VkdtRnZFVWJUTUNBcldoQWlOV3NBdjdEQTVvODlZVG90MUJkTFk1ZVhRRHNrRnU1TUxTU0NrSEFzTXBDV0JHUjB1Mjl3YmozSFcyamdBXzc4cmllVHJvZDJHVlllTDF4LWNRZVcyaWNNc2JtT1HSAaYEQVVfeXFMTVlqZmZyVHcxX1hmdVlxOE8xWFp2TnhkeTYycW9MYTU2RGFyZ2JqMG5hWW9FY25zb1BVNVo4VzlkRm5RbEl0QWpxNURCTS1YaTBRLWFIUUlZdDdqZU85SHFLVnpxTmFQQlg4Umx1cE43RXBpOWVSTVdRSV9uY0lpYmdwbWh1YXg1YzB6ak45Rjk0X3dzNXJ1VGdGc3ZLQmlhc1N3cjVtcWhJdnJETjR5cnZYOW1MY3hEMHZXMGFUdGVrRVMzWTNLWXRpcVdVUUlLRFBDMlZMMzVjOGJHeDEzeDhZajVVeVVPNnhUN3dUU0xGVW9pOGdETVg5bjFCemJNWmctSEdXUTJKbkdlVDVGNTg5TjRsLU0yVTl4ck1MLVBhX2lMZ210NENyNDc0b2ZlYjQ5TS1UeHgzczBuT1p5TnlzSHg4RmV1LUhtT2ZxTHhzaXZHYnJOT2xmZmRvaXhWdU1CT1lqbjZTOEZPcGhtX1N4cXZ5UjJBMEFmWk9MN0ZMQk0xSDJSMHpwZElscEtmS1FjZzJ5WVQ3bVpjcTJVb3BrTEVLamdGU1BSdzdST2hGdWFKMnVFWHhhZTNkdzBvRFRVbGJJMWQzbm1JTWppelI2S1RLcXM1d2Z3UzlYN3dVOF90aDR5SDhOSkJsUGxDZ2ZrZ0ZMQUd2ZGVZRU44WV9FTFBQc1M4VDFNaFJXOWo1ZUl6SVJPNUk1cEk0VUx6c25Cb2RpZw?oc=5",
-          "date": "Sat, 26 Dec 2026 22:00:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "12:30",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
         {
-          "title": "إصابة 3 أفراد من أسرة واحدة باشتباه تسمم غذائي بعد تناول الرنجة في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQY1BfSThELWlkYmxueG8wcFdZb2lJX0RWRG1aTTVNcUtTYTJ0b2F0Xy1ES1pyRG5jd3hoY3UxZExXVzlHdG1FT2JuclpPa0R0OHhfMzZ3dnVvd1hVQktLSjdyVlczcnBuc2ZOUW5TUnNXUFZMY3B1ODg1Z2lBYW42NUM4dW1Fa3FBYW5oOHU4WWZselRpOWhSU0NoZGdrajRoUlhCNGwwbnJ1djRJTDAwcU1leWdoOWNtRy01VG9raUVlUjdOZUNhYUFYelF4Vm94eEVTVjZUVXYwNjZSVnBtcmVweEVvTnJhT1lQU2Z3d2xnbEpaNmRDV2UySlNBYVJmYzdfT1M2ZnNMVWhQYV9XRDlCTnM4MXhoTnhhaE8xc3JsRHFDX2xod2JNNTM2UmpNcG5XYkgzTGZuMktiSGIxN2YtdkFXY1R3cmFNUGlpS2dJaVBzSFhsRnRyUDJHM1ozTEhYaW1aRi1TRUdLcTRwS0FSdFczVDRHMDVBcHBWMDFid2Fkb0RYbkNKNHRXMmZVMzBKSWdTZmprV3hKVnNfd3VxbjZMaTZj0gGjA0FVX3lxTE9mQVYwYUtzWUdCbm1XLTNEbDh2YkxDTFg5UEFCN0Z0THk3QUVCbUtobUVGM0pqMExmOTF0QVhqX05xd19ZSzc0TVBpaXdwMVlCWGF4bXdJYXl0bFgtaW5KOHNvajJHRlhjenF5NjY0VWtTemhUS1FrNHlCdDFhZXJQOTlGYWI5RkdqNlA5b0RhYWV1U1pzblk4R2I1QmhyTTJUUTBpUG9kZzZfeEt5SmE4UE9UUGFPYXVJa1dveUE5YTlMVkVTYm0yel85TUdHOTRNZlN1YUo1VmgwbmJkYVV5TV9vdGM0MDFJU05taWhFcEtOcVlTYnFiemNKTlFkMzNQbGsxOHd0MEhHTFI0bW1tUzlKLXpQX0dxUlI0bWQ2UU9NajJtNzlKNWwwNlhKam81YWc0VDRkRVNIbGUwX3RuamhJZGJIWDJNSmFRcEk1cnVqSjI2TjlEX3I2Vjd0RGtaX0lsXzJXa2xNQ1hPbF9WdV9xX2p5Nnl4TE5MMUlxaWFfNTlvczhjWmZ4MlB3bHZiUXoyNjQ1U3BlM2pkZWp4RnFZ?oc=5",
-          "date": "Sun, 27 Dec 2026 10:05:00 GMT"
-        },
-        {
-          "title": "سقط من قطار المنوفية.. إصابة شاب بتهتك في القدم اليسرى",
+          "title": "التموين تكشف تفاصيل ضبط 350 بطاقة تموينية و5 شكائر دقيق بمخبز في المنوفية",
           "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPRHBKOEJ2Tl94d0dQMGl4UG0tN2Zhazk5WUUyUGUzNnFnbzRkWWtLdVRGR19tVDFuVjZUcFlaSlVHa1FoR1JPWVJidmxIWmhsaF9aZTMxNVc3dE1VV1ZDQVVzdHZLbzJRSENsWnBZdGJVZ0h5dE85c2FlMS1Rcm5oWVhzWmp3WDNFdUo3RU5SUHJsU2VkMmdTb3BFU0xGMHlpaWlKcldBQ2JPbWZEMV84TkQxdTMwRGtPMnFZT1RaRmNhSEFzTmJGYmJ0T00zcEdhaFVyN3NEX1JFTHd3MUJxUzRCSzdoMHRpdFhKdFNvMkpIaDhQeXpQeXRvS1dxbmRBUTlTODlLenZCOC1PZU1GOVpEYV9VTHl0QTV2ZEVKa1BlaGNJaFNHbl9JRzFTRUg0bm5qTF9UbDFmV1c5NTJGNkZUUkpzeTBVWE5ZRkJYb2pSWDBYcE1oc3pKenV1N2V3OWstOVFpQS1WZlNsMUNNTmdkeGxLY05odWxmbGlVYWl3N3RGMlc1b25US183M0h5b2dQSUhqRnB6TU5pYTJjQ1JCakZxWGpKVjE2b3JwM3RVQVI1QXFRcUhR?oc=5",
-          "date": "Sun, 27 Dec 2026 09:58:39 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZkc5aXlnZXhjQU5NYnhNOVhOZXd0VWNtYi1pdERDTHY0NlZxYWNoQjNPT3NuTkxzeWRnZThVdFdOMDRYQXR6dlVPVmhQTUNNTFFWc29YcXRJYzB4TEcwSVNHek85SHVSeHBaS3lhNlN1NlhwWllwckxCWDF6M1dHaElQeDVQWnlpcWF3RlA4N0M3d1M0M0xPQWt1TDZSbFJGTDhHOHNDcUpRWFlDVERVdjBESUxGWUtUeDVCMnhad2dBandOQ0dPWERGMG1WMHU4LTBmYV83SnlLYUJkNU9mMTI1cTlkM3FBWG53R1NEYnluTzJKLVQzQ2hGZU5kOUlmZ1dEM0o5Wk11czFMalNQWHdwbWowM3k1Rnpzd21TVG5CWXliNFA4NjM5SnF6aU1BVnZGYzUxV2E5VE0wbU55bE1HMlh3bUk0VEFqWDlOZzNBX01hbVV6TE5mLU1wandhdXdIYXplSzNtTDdwS3JtdkpydWlaUVQ4ZnNST2tNbXNlel8yckp2Nmg5MWlPSGd2NVhFRVU5SVlJV3l4X3B2djRsUkF2RnZvSUlqOEVuRGliZzZYZ21jZUN5ck5nR3h4WmRockZGa3NTOFY0eXVUZ0hKQ0x1bTJKeTc2cmxPOGxWck5TRktoOHRlN0lBaWhRcGdJMEdVR2Zucl9DYjJ4bm9uRzhBc09mYXpaVEVHVE1QUzRDMUZYZktLQVRDR2ZROVRuajR1d3hzY1l1OFY1UkVRSWZxbWl6dTM4?oc=5",
+          "date": "Sun, 27 Dec 2026 10:52:00 GMT"
         },
         {
-          "title": "يـ 10 طعنات.. ضبط شاب متهم بإنهاء حياة والدته في المنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNOGdzQ0VQamFxX1ZTU0VBRjRsSENVNzV4X1RjUHFOOG1xZERGeGlOVjU3UUJWOU1VTklIcFNkX0s1d2FBWWp1dUJRMlp1NTB5V3ZvdVFvSjlQUF9jNFFjQkNucXVuWU0yc3ZWQzNiaFN2OE1veV9WVGkyeUdqVnljZHVUY2t5b2lFSHF6a1ZnOEQzVkxCenRTM0RjY1FWNmNmTnZTM1ZyNlhsTGVNMVMzd0hreGlRR1EwUXBBeTVRRVpabC13bTFSYjFRTW5CekZ0VGpCUk5OT1RTR0tBb1AyWk5RNWNCeEZUWnRfQ0dWR01Hb29TNU5VYWZpLTd6bjVCcGhEUjVHdk0yRFdnb1lwUGljaTh3c1RxUU5qSklUVTdmUjAzZ3kwRW5kVXlGdFpJQkJveEN5YlBUV0RIbFNaYk1nUVZVcjlSenhLZGdldDE0SUNLdFNXamhnZUFoY0hfaXNyMHlmQk8zeUxjZ2VfbjVDNi1jdjdZeERsNFZDdDlnUE1Bel9PcHUzZ19oaVc0YnlBdXhRaXNMRExLc3FpNVhxZWZlRUpBTWhnWVlFNVlmV0FfcDA0ZTY3VVhOa3B4VFNfZkdB?oc=5",
-          "date": "Sun, 27 Dec 2026 09:57:18 GMT"
+          "title": "التموين تحسم الجدل حول فيديو مخبز المنوفية: الواقعة قديمة والمخبز مغلق",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPUTZsdHFFM2M5aDI5bFhmWDlOR3J2V0dhLVNmTXBJZGtrQVphbWdraTB6dEx1X3psR2t5cWVMV0wzdVRpS21rT00ydXhoM3N1dEM4eWptMGN2SVNtRGV3QnlUMzhoU0FWbnhWYnpqLUFmVjBacGhSZzU1d1RjY0dscFVqSF85YkF4V2JNdUxOQmFWdllZMTFCeUFIdTJKTDdtaG5QbWhtOW4yeS1NUFBVX3Y0eUdqWDRMU25GVm9lRm82SnJtbUZrZHZ6MDBaQVJIaUtLeF90RlJ3UXQ4TXVXUjIzX3hxUjFWeUk3VHZKeDBVTDlVb0gxY1VKUVdiNjUxOFBpR0JmUWlmU01vY1BFR1duY3dTbXpPQ1dUaHcwaEJsbWh2blhNWWJBVDlrYkFKMl9jSXdFYTREbEtqTWNkcFY0dGxsSzFKajFiaEwtM19NVWVPbDNJZUNoVUxiYWV2UlVTYkZHbFZCSVdWX3E1QnE5cTU2VEphaTI4dlR4V2dHSldqX0Z2Yks4ekZrdk5oNU1fSndfeEdNMWNVUms5R0UzRWVKOGZKNUdUZVp4cm9laEZ4VUhwQVFkTTQ4NkdXY0lWNnBWTmNxUHJ5dFM2RzNaM2ZIOHhGWDBfUHM0WjBNaEpCMkVKWkdxMFhJMTV6eHljYzA3aTZhcFNCWTgxQzg2SVBqQm9qSGcxQ3o0cGpHYW5iR0FsTmJ5YkJrWGFQSEZuZmZvU3FzNE1ablIzOG5La2ZpOWM?oc=5",
+          "date": "Sun, 27 Dec 2026 10:46:46 GMT"
         },
         {
-          "title": "المتهم بقتل والدته بـ 10 طعنات في المنوفية: \"كانت بتلومني ومش بتحبني\"",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQUFEza21RaW1vTHJORzlIT3lUVW0zRm5yWG5zbGVCNTdValF1YldrSGRJeUxhYzZ3NkF1bzVRT1JiYWJxQUZDbVc2ZmhOV241eTlOMWZYbmtuODhRUWFvMGV1c21JeVVZZFd6NU5xdkVtSllac1hQY1B0OW9zV0lmLTkzQmEtaEs3Qzk4bzNiRDZGdEhhbHFsbHd0blNqUVRUeVZEd29VRURuNy1xbjFZSVFUc0UyNlpqb3pWa2daeU42bG1zWjROMVNkSkpuaVdYMlJFMEZKemc1T2JXeS1jb25mc2J6bWUwZDRjQzdveVdIU1Exby1kSWFNZWFtVmQ2anNaRjVDRmtabmVKMUhDZkozcGtDQ1hjS2VRazlWcG5SV3pwNVNxR3hVSXRuMDMyZnJxZDRkV2NnNDU2QmdIcFNDUmxhRHBHNzFqdHpNd0h0Xy1YVkFLTnRKTTcyRmpZeVhwcU5pUVZTRGp1S1BKbHotcmZnQ25nb0drSkVkQTRGczZJc2R0aGtDaFRkR0xieW9mS1N0U01qNTV5RmhVOVFISVcxeTZMbi1pTVBPejMxaFZqSHZLT3hpMVhPWWo2YlFlVG1YSFpqal9ZUFRjclNkcjRNNERIZEFGVEdyZk8yTGdWQTNFRWNEVzJLUHJMMGRHZl9DRUFWdVU4THhCZzBZU0F3WkVHUVBFSHhmNkljMW5qMWJHZjZqQlNyeEotc3VsRGVYSURPUGZjWW9tcUZpb9IBuARBVV95cUxPVF9WYlB6NXAwLVZNVXhSMDBoT0RNNmp0N3QyOF9rdUNxNHJxUTd3VTBCR2t3SXFwM05mQjB1bzh5cnNKNldob1pVcmlzNWxsT0RDdW1nT3E1Ml9tR01DQ0Q1WmY1bXZLQzRCcmFfY3ZnOEhlOFhqamphQ21kbzBfUXN3X1NIY21RWDU3NUhRZFc5c2U0MXB0UmdpaF9VY1lkZmtkQ0ozVUpxQWhJRmMwWEs3cFNORmNuWFptdklITHQ0d2NmMU9sMEd1eVpoYnV6Qjc3eFNIcEFlQ1BORE03Q0hQTXRfZzRVVUxpVW1OSW9XM3hXNmJxOVdUZjE0Zm5BckU4bDh1VEc2bE4wMThQb3JPZ09MbGxvUnhORFNCX2luTkxXNlR1c0FoSS1mQ0pDWGFjaWdNQmlhcXhUWHJTRGplUjFSdVh4cWttR0NhYUNWSnk2U1BuRE5jY2lKenU3YWg3ZnZwRHFpQjBtYmhvNnRHQWFOMFJvQ1BCdzdfci1FM0Z4emd2WkJlZVlsSWI3NXVXSmZEQ2F2RXlIRnRJWGZqdjZqdjRhdkhKOU91eURvVTRNOU9CdGFpWWstYUxHS0YweW55T1ZTaVgyajFTX3hQdDE0Zm5xTk1EQVZDMHdJcEFLSnlobG8ybmdyNTdwQVo3MjFMM3E0QjI1dlV1X3V6QkFsOHFFMTd2OUhuVVhDaUJQaVhBVjVYNGNpVTlRNGJ0ZzhNR2ljQ05HU09TYk1Da2czY01n?oc=5",
-          "date": "Sun, 27 Dec 2026 09:50:28 GMT"
-        },
-        {
-          "title": "من أسرة واحدة.. إصابة 3 سيدات باشتباه تسمم غذائي بعد تناول رنجة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tejc0ckdibDFGMFgtTW9vS2d4WVktNVp3eUpwZHd0RS1nc0NJMnd5Q0c1Y1hnTHZvbTRURGxBWHdBOGt3eGc?oc=5",
-          "date": "Sun, 27 Dec 2026 09:43:54 GMT"
+          "title": "ضبط عاطل بتهمة إنهاء حياة والدته طعناً بسكين في مدينة السادات بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZUpsd08zZV9LSXFsc0Z5S3dacWVScXhQS1RGLTVlMXpDbTlUanN4OVl3bUlOV2MzQzVLamtrc1A3YzNZNVNNVlkzWVJiYzJiODlQc21n?oc=5",
+          "date": "Sun, 27 Dec 2026 10:44:00 GMT"
         },
         {
           "title": "محافظ المنوفية يهنئ الأقباط بعيد الميلاد.. ويوجه برفع درجة الجاهزية بمحيط الكنائس",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXdTN19JLWU5WkdIbDR2YU5lcmhCS0dMTERieWVMUTI0LWN0R2N2SThtY0lhbnJkRzNhVVFuZE9vdDNjMjQ0ajg0WloxU3ByTUtrazExWFk5Y1dOV2hmNHJTNEQ0bE9SMVdMRFRRU1pLTXR5RWpZNU5zd3NEODlPdi1WYWROcHlobFhuUkdndjl0c2lkWmVXNm5GS1RXNDFzNDB0a29ocw?oc=5",
-          "date": "Sun, 27 Dec 2026 09:18:28 GMT"
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxOc1ZWTmlweXpob0prSjNCV3locTJBbHJ2OUVfTnNRam1jelZyRkZ0SnkwUFVZQ25jbTN6WXh6MU5rZ0FLSDNEOU1GSWZZWUNnMk83YTJLVjg0RjVmNERSb0E2NWpkYnBvbGJVcmpZSGJ4OGhtTndpa0x5dDBOOUFmZ2s3MGRoU0o2ZlJRWXZ1RUhELVhVa3Q0eEVudGlCT2dLemFmYkZPVEF0OGJNREFtTjBhNFBjdW4yWHRiSExBSkV0UTJNTmx4emtub3VrWjRHaVJ5Wnh0clo2QnZXRHdiUENHNzJWc1RkWkJ4cFQ1NTNNMXY3OVhaMlBxQ0pOcUxGV0xBU1AtbG5TZTY4QnVROEs3d0FfT3NjdVpWNWVVUWdXQW8yWWwwZGV5MWFIc3kwNWpzTk4wSDFST2RUSFlyTjd4M1NIckZmWVpyVUg4Y1BaVVhORTJYSzVDOE0wSUREREFZaDFqbXppQUh2djA2MFdkZ2N3d1VXU253NDNHS0tJQTBGdzg3YkZZLVdvZGRXYzRsUG5qbXJfSDd6MUlGRXBLbFU4ZGZFVWlTQjlFS1o4ZnBBR3dsOTJHOXFtMGV3N3ZRazZXcEZIX3AwQjRNbU5Sbi1WTHNPNTNMTUtMLWxha3hJXy1lcUw0UlVCVGRYRVF0ZklsNFJCUml5M2JhWE9vVDdfZDJ1TW5aNDBSR2hZOTlwVGU3WjZCb2JGT0l4aUpmN0x5WHk5U3RRUXBMc0dDOVV3SENJTnFxOW1uMjR5VXluSFN5dTlZZVFyYkt4Q2JNcDdUbWFnakt2aUdldXpPWEQ5R2dGbGhmR0JpS2VYcmgwYVRaNm1NZkRuRklkMXAyak5jOA?oc=5",
+          "date": "Sun, 27 Dec 2026 10:41:20 GMT"
+        },
+        {
+          "title": "بسبب وجبه رنجة.. إصابة 3 سيدات بإشتباه تسمم في المنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNUlQ4bFpSa2JLTnNmcnI1bFZTZmxKU0VCV25HWUpPd2RXRWsySlRWa0doRU1mOURsdFV3VmxkemxWYUt2LVpESWhsUURyb0xldl9iVmd3QjNDa0VVVFJxSmFKZEZaSHcxMWRsN2FINUk0S3kwSWQ5ZlNVbzRfZ1VJeGNvY0JUWEo5dG5vRFZNdEI5YVlqczhtcnoxdEQwX1hyZlhQeTBNQnZIcFU3WWwyMlJNRUZsUVpEeFVsaXNKazVIUVlCWlZ3VUZ2MmJ6b3JlS0xQUlFIeU5FdHRSLVNwcXhkM1ZMeS1WcUN2WFZnOXBPUDN5MnlJenlZdUw2a2dTdGNXRTNqR2F4RlNBcHNxSk91RnBwQmt3MGxralo4aGNwOGRwcW9hRmNUQzVWaEY3MFRoOXRsbml6d3pCSnM3bjVjaVZFaDB0ZlFsbG1oMWczWF81QTdreWpGVi1ONHRVbUlLSnZJTFR1OGYxTjB0bUt5V2twTmZUYkRLZ2ZHNEtRNUM5TnMySjhWOFllRWVISWZ0c1BmM2dZS3J6Z19Td05qZnFGODJndjlhTkJCTl9CVjVTOE1fdkZ6ckZVc28xNVBz?oc=5",
+          "date": "Sun, 27 Dec 2026 10:38:03 GMT"
+        },
+        {
+          "title": "إصابة شاب إثر سقوطه من قطار قويسنا بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KN1ZsaUNwTmx0UE1zUDctS3U5ek41RGc3T2JTM0JRQnFjTERfOUR1bzFKT0tOSmk4aE5HNTYzUk9aWVFCX3Nj?oc=5",
+          "date": "Sun, 27 Dec 2026 10:35:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "12:15 م",
+      "updated": "1:00 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
