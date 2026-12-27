@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:05:02+02:00",
+  "generatedAt": "2026-12-27T09:49:25+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "09:00",
+      "updated": "09:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "09:05",
+      "updated": "09:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "بيان صادر عن الهيئة القومية لسلامة الغذاء: المركز الإعلامي للهيئة القومية لسلامة الغذاء يصدر تقريره الأسبوعي الـ49 لع…",
+          "src": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxQNklTci1NMk92VzRvVTF0NlNsUTdyLVh5S3U2bXlSUzAwU3NkV2JaZVQ0c1FSb2Z2ZkhmQ1N3Sk9WRERnV0hlanJ6VG9Cc3VuR09yZ0EwUXM3RGFTN0NZTFlIbThodFh4RS11YnAzUm0xZFJ2WVNMZDBBZlhtQWxPcEZBMlBXWjJiUnpKbjVhU0gyY1poeEtsWVBvQ2ljaGNESV9pVFlhejhYYkZjQXlGTTkzNDFpdUJ4TDZnMkdJamVyMW5lcndOYzBLQ19zUm91dU1SM3VKZGZQSGhnVU1waFF4dXdkUGxuR3hjNkdaRUw5a05ScUtIWktsN3JKa21xYWlGaTZ5YXFudFozYlhFS1pIMzZtdlpmZUJjU1Q3YnJzMjRrLVZSYzNuVnBMYmlhbElybnFTaUtRTjMxWERzMVZKMThWaVU5ZFdmbGE0TXhJdkVNOHdOZ0lGQ0tSVE1qYm9hR2RYemtrQS1ZLVRQSDRHS1hHQ0VrT1g3aWs0MzEtVE1iTmtqb0g1bFRwelRQTjd2NlZ6Y01maXdtY3ZKTlAxbXkySUd3bmM2MU9mU005S2t4bExZbkE4bjJndzRBV1gwd3B6dlhfdGF4d1ZXb2piRUF5NzlNWG1oaXlZMVN4dWFKdlBTYng4MkktS2ZyTkVQbHRLTm5fMDUybTV5X050NTI0UXVwRklZcUtRY2FjdkMtaUc4a01SSDR4YjVHVmpFdW9LSmxkaTZtNTZjY2JFcnV0bk5ueVhzNHZ4UGNvUmNvTlZNbEpiUUZnekF0MFVkNTVpS2N4ZjdiQ2RZbFpib08xTWFwVkdWSUlCLXQ3a1ZiejlKd3lQSGRPOXVJS3d5MVQ3OGl4NDlKemN0Q1hiNFNUd1Jid3dwT05ZX3JGdw?oc=5",
+          "date": "Sun, 27 Dec 2026 07:47:14 GMT"
+        },
         {
           "title": "بعد تحذيرات مرصد حماية المستهلك .. هل يمكن للذكاء الاصطناعي استخراج بصمات الأصابع من الصور؟",
           "src": "SNRTnews",
@@ -93,12 +99,6 @@
           "date": "Sat, 26 Dec 2026 12:12:11 GMT"
         },
         {
-          "title": "منع “الديطاي” وغرامة 10 آلاف درهم.. “حماية المستهلكين” تنفي الإشاعة وتكشف شروط بيع المواد الغذائية بالتقسيط",
-          "src": "العمق المغربي",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FbUEwbkV6aWU3QW8tWEJEWDNPenpZZ3R1R3V0YlB2RG1CTjE3ejM5dzZTMG04VTlfUVY1emdZbGFaTXhaaHfSAUtBVV95cUxOMnU4UGVaSTNIVl9DWllxN2ZXMmgzN19sMFVGMXNINVdQSmRTX3dwb29xRHl6c2tsZVVvWktwbTl4NkVpSUxqTXdXTHc?oc=5",
-          "date": "Sat, 26 Dec 2026 10:00:10 GMT"
-        },
-        {
           "title": "حماية المستهلك تسترجع 39,500 ريال لصالح مستهلكة بمسقط - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdjY4cGtmN3lzWVJkeF9MeDJxRjZUbTZPYVlTRzBNZnh6MkJHVm5sdWhVQTQwVm5MOUp4MFhrZDQteE5mS3ZfN1lEbDdQMGdfTGRhS3hzOHE5eVBteW1xNE93ekdVMTdrTlk3WTJDUzZkQzduemV2SExBSkpsVzZrelMyS2UzdHVPNlZBN25iX1QyOEJqRER0S1I2MXNEU2cxODh3ajNKWmdTbkdsTGw5RXpDUURUZnhkd0RGX1gtMUU0WG1LYnJpVGw0NzcwTG1UbjFmWjR5bno3Q0pSRXBjTWFTdElNRXNUVkZsa29JV0ZWTlVORzJlRFJWQ1Y4YTZvOXkyTnFPLUhBc3czY1ZHWmlZdHo3OGVDeUpuYU1sTGdoN1ZROU5fbVFVM0RMTWhkamxCY2hJUnlGN1RWRjZnSlYzeTd0UjNJbUh4dW5LdWhoSjYxREZEaElBQzFtZjM5U0szLWtDNU5pT3F6dlI2LU1RWEVEQWcxaXIybXdUZHJ1Zk9jMWhfRDY1WVpta1VCLWY3SlExWjdGaVU?oc=5",
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "09:05",
+      "updated": "09:49",
       "source": "Google News",
       "items": [
         {
@@ -151,14 +151,14 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "09:05",
+      "updated": "09:49",
       "source": "Google News",
       "items": [
         {
-          "title": "ضبط المتهم بترويع طبيب بسلاح ناري في المنوفية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOTGpuaHFEQURjS3dza183X1FtWjVocllKSjR5dlYyOXVkZ1dFOHBEaXVYcWlyM3hVT0ZvSHB6bkwxSUZsNWdMUmwtcXFMXzRLOWhCUElhbmVCRG8zcFVnUm52eXpMTlY2ZEZQcDVQd09Id2tqR2d5NFMyd3NjN2kydzduaVJfN3hhMDFYRDRYTV9PM3Fwem9DMzVCUXMwV3ZCdXZtSlpwdEJfbFFIOG5TclluZU1BNXo0T1lDOGJvQ0F6dUhmbHA0aWVHYTJyeThzcHZnZTBCUUhOOU92YmNLODFfa2k0U1JtOTZ1SjR5VGhPdGR3cW44S3NlbVJRbXBtTzY0N0RjRGZiUUpXbl9lVUIwTF9pamt3UnhneHRFWEtPd1NLbXZ6bkZaWmNGWnp5dGZ4SGlsdFJkbVJwZllOby1UUWVTSE9hT1ZER2NGR0pfY3FLN0V3STVsU0RxVzRaUjd1aWF0MzR5NTRGRUc2Sw?oc=5",
-          "date": "Sun, 27 Dec 2026 03:22:33 GMT"
+          "title": "حكاية دكان عمره أكثر من 100 عام يواكب تطور صناعة المفاتيح بالمنوفية (صور)",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOYnFnMUhJQm80dnhGRW1yVngzUjVWZ3RDdFdTUTl2cGxSM1kwQUxtSnJrZS1jMEJBMUcxbFZ4T2ZZc0FrOUk3Tlo0akhoN0k1QTVsSkdXWHVrV3Z1dzAwMW5MbnI3WTRMTzlrcmRPTlI0WkptRmg3M0wwQjFKUDAxLTc0c2FEcFFFSkRLWXJtc2dDYkl4NTF1YmVhNW5DSEtyWlZZYmNSVEpwSnhSaU9JUHVUMERrc2k5TzBOQ1IxY0d2aFF3VkUzVldHOVJqSWd5RnctMFB2MmQ1ZFRQVkFJUWJXa2RibzhhYlViX3FxWlRtZ2NVVFMyeFU5dXVTNVRKMWk5M3hpU3ZvNjdUTmtXam0tMEFJNDVZSDNBTUV6UnBuSXRTZUJIdHp3dS15Q29tbWwwZEJCbkNSRGt3RUtMSUo3dnVmQWVzamtWNW5GWUdCYWlva2VnVC1JOTQzRTI3Vk91S0p1VGhrOUh1Z1N4ODlCblNkd2c1MDNLMl9NSlJkRWxuaDBXX2lxdDFZeDMtS2FIdENiT3ppRF9BaXpsZlNxYmd1bXRiNDd5X0Y1T3p0NEE3LTBrMExSdVdHOXQwdlFhMmZsbklRSzdQekdWNFg1NW8yMTQtaGo5Rjg0RzBkaThSd2dtV29pSDJqYlhNal9iQkdyeDNsd2Y2OUFtVHZpbnd4d3JBd1BUM21aRkhRV1VPWXNEeTJoLVJ4cFhRMXpndnVpMU9VYUJEOFF6Y2F1UnFkT0s3QUYyNnI0RllVdmZsVVh0UFZSRURXQdIB0wRBVV95cUxQWnZNNUlPYURtRzNQWXVJSWJCSk5GMVdybjQ2eGhDLThteVBMZDhVWmpWbU1KNnktSHpvck9WclNfaXoyUXFwdVVFVW4yS1lER0pUaHpfRTctVDlVWWZvNmRGTlNJMkdraVNDZnpjRjFzSkUyTUM2dTZzUF8tWnVsdno5T1p4RmtPU01iMTZBTUN6bnJsRHIwaTl5RmR0VmZwOFdvZExXQ0M0TTJkV0t6TFRMdlNoSnV3a1BLYWNmS2ViZDFDQ1BCamUyU0VtckJ2bFluVW1xQkdxbjQyNHcxMlZzcmFrbjNOaXVRVXlDV3hFUkhINGJwTGM4ZlhIdEY2SWxhLW50aG5zYlpfVElpMHJYNzNJTkNRYmtBWjEycVU2aGcyeEVTc1lwT3plRjVyQUFxdC1QWVg2NWNWbmp3MFpHRW5tSnhVcVN6SmdCU1hIT1NaLVZ4dGl5UXJkQVF0N3ZPLUVsbFhGUG5nS2VWS1FuNEVudm4wd3lzSURzc05pR2I2bmhIME5ZUUppeWU2bU1TR2tJN3d0cTNRZUZPdFQxeE9FRWV1cVl5dEFvTjk3UzRTakItbC1BcnMwclVWT21SeFFaUi1MSkpZQkFpY3U2OHprX0NCWG9WYWpQSW00OENjcUF1cWpEVjJmQ0J2ZWlhQWN6OG5fT3pCZ0hfaFVvMEJwbE9mMGYxQms0Ujd4ZTIwdEpaY282aEpUbHZrc0dGSm1zM2RRM3hjclFaSWJGd2pmbmdtdW9JV25yMlZvVldsTUktT0pWeVNzSGJFUXJn?oc=5",
+          "date": "Sun, 27 Dec 2026 07:00:00 GMT"
         },
         {
           "title": "بعد استغاثة أسرتها.. محافظ المنوفية يستجيب لحالة الصغيرة جنى ويوجه بتقديم الدعم الطبي اللازم لها",
@@ -194,7 +194,7 @@
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "8:45 ص",
+      "updated": "9:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
