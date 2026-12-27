@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:02:48+02:00",
+  "generatedAt": "2026-12-27T11:34:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي"
+          "value": "18° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,14 +65,14 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "11:02",
+      "updated": "11:34",
       "source": "Google News",
       "items": [
         {
           "title": "جمعيات المستهلك تحذر من تخفيضات رأس السنة بمواقع التواصل الاجتماعي",
           "src": "Hespress",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaHRaOXU2by1yVkRxOTVmb3pyY2FON1hXQ3h0UzlsVVRSdVVmbVFtZVltUjZuaTFYd2VCZG1NNU9ycUwzZUVJTS1laWJUaVk5MXVrajU2QXpHYjBYbGtHRUhKeXF2cDBic0puZ1pZVE4tRE1nRjRwX0VnWVJaT0o5d0VObFdpTEQ2MFlOaE5BOUhlbjFjNlpiX0xBNHVBTzZLbDRtWnR5ZUlNUC0zT0RGWGJPbHJXcEszZEd0MkEtSktBeU1vcTNsdHppTDFzWW1ZMHNyNFRuaHBJU0pYVGRTb3VleGMwQkpDdnNRbTR4RWZGZ2h6WGlhNmZCY0Zmd0J1WFJ1ZmkyNFVKMWwyTS1zZEpaNnl1RG42aV95SklCbmV3WDVxd0E0SU04d2NBaDAtZ195c1RmQkx2TmFQbnRHZ2p3V1RKMkcza0MycGJySQ?oc=5",
-          "date": "Sun, 27 Dec 2026 08:04:36 GMT"
+          "date": "Sun, 27 Dec 2026 08:03:45 GMT"
         },
         {
           "title": "بيان صادر عن الهيئة القومية لسلامة الغذاء: المركز الإعلامي للهيئة القومية لسلامة الغذاء يصدر تقريره الأسبوعي الـ49 لع…",
@@ -108,9 +108,22 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "11:02",
+      "updated": "11:34",
       "source": "Google News",
       "items": [
+        {
+          "title": "اتحاد أمهات مصر: 2026 عام الطفرة والإنجاز في التعليم المصري",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJeTV2X1p6XzFVSnl6Q3J6VzhBb3NJWE5lWnEzVkN4RzNFQ0pYalpDbktyY2gzSUJmR2JlSzZCZlZMd2NzRUhR?oc=5",
+          "date": "Sun, 27 Dec 2026 09:07:00 GMT"
+        },
+        {
+          "title": "اتحاد أمهات مصر: 2026 عام الإنجازات في التعليم.. تطبيق البكالوريا المصرية والتوسع في المدارس التكنولوجية والجامعات",
+          "src": "www.elzmannews.com",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZRmlRSzBnbkVObUdPVmdfWDh2X3daR1RuNy02YTlOODZOQ2NxSDhuRUhhZWU5ZEQ1VGNrN1I2c3hUM244MHJHSg?oc=5",
+          "date": "Sun, 27 Dec 2026 07:21:07 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "أبرز علماء الفيزياء في مصر.. وزير التعليم العالي ينعي الدكتور أحمد أمين حمزة",
           "src": "مبتدا",
@@ -134,67 +147,55 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQYklGVkNhU2VzSlNtcGhNMU93b040cDRDOVExcTR2OHZlVXBCMnhpV2ViRmsxWjBxZ3VYbVlmeGZGOXNLMm14bW15LTgzVlhfcEl2clp3T2ozdDROajBWY3RvQkRwcUxOMldvd3NBZHVVVDlYX0hlVmlmbjA3ejAybGl1SGV0UE9IeHpVUGpLOHduNmhoVXVzYndQejBnUWZyVG4xVlA1TGo2TGZwT290Yi1nLXRLS0hqUW11V1BkaDN0X2ozcjZUb1NUWEtxMEVZOVZHd21XTld5QW5ySmFJNUhYdUtpRGVqTGp5Ukp0XzV3Vk1uT1pUdm1CN3gyNVJWdTcyTkVwQzdSNkxTQ2dXTVVFM3ItUDh1azdMcnpFZ0RuUFdFNVJrTlBxaEhVb0Y2d3pqMjloX1dFcmdVRl9sNHBka0FocFRIbU56UUdFWVFNejl1cDltVVNrX0NMUEpkMkMyZExJbmd0X0tVaUVzZHBDTE1aVGFaVUdTSzUtR055ZlR6TnVucDJZTVdhRVBvNXFYU3pZZWZzNmgtTTZWSzQ4QzAwYlc5MUxXR29TN2hSN0VXOWtQdUdhcl84VkdtRnZFVWJUTUNBcldoQWlOV3NBdjdEQTVvODlZVG90MUJkTFk1ZVhRRHNrRnU1TUxTU0NrSEFzTXBDV0JHUjB1Mjl3YmozSFcyamdBXzc4cmllVHJvZDJHVlllTDF4LWNRZVcyaWNNc2JtT1HSAaYEQVVfeXFMTVlqZmZyVHcxX1hmdVlxOE8xWFp2TnhkeTYycW9MYTU2RGFyZ2JqMG5hWW9FY25zb1BVNVo4VzlkRm5RbEl0QWpxNURCTS1YaTBRLWFIUUlZdDdqZU85SHFLVnpxTmFQQlg4Umx1cE43RXBpOWVSTVdRSV9uY0lpYmdwbWh1YXg1YzB6ak45Rjk0X3dzNXJ1VGdGc3ZLQmlhc1N3cjVtcWhJdnJETjR5cnZYOW1MY3hEMHZXMGFUdGVrRVMzWTNLWXRpcVdVUUlLRFBDMlZMMzVjOGJHeDEzeDhZajVVeVVPNnhUN3dUU0xGVW9pOGdETVg5bjFCemJNWmctSEdXUTJKbkdlVDVGNTg5TjRsLU0yVTl4ck1MLVBhX2lMZ210NENyNDc0b2ZlYjQ5TS1UeHgzczBuT1p5TnlzSHg4RmV1LUhtT2ZxTHhzaXZHYnJOT2xmZmRvaXhWdU1CT1lqbjZTOEZPcGhtX1N4cXZ5UjJBMEFmWk9MN0ZMQk0xSDJSMHpwZElscEtmS1FjZzJ5WVQ3bVpjcTJVb3BrTEVLamdGU1BSdzdST2hGdWFKMnVFWHhhZTNkdzBvRFRVbGJJMWQzbm1JTWppelI2S1RLcXM1d2Z3UzlYN3dVOF90aDR5SDhOSkJsUGxDZ2ZrZ0ZMQUd2ZGVZRU44WV9FTFBQc1M4VDFNaFJXOWo1ZUl6SVJPNUk1cEk0VUx6c25Cb2RpZw?oc=5",
           "date": "Sat, 26 Dec 2026 22:00:00 GMT"
-        },
-        {
-          "title": "التعليم العالي يستعرض حصاد ملف الطلاب الوافدين خلال عام 2026.. تطوير الخ�",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPMEpTM3NnNE84eXF6T25xM080cjVPYW40amVaT0lQT002RDAzWC03VmRNdlFIdVVuOEczUnNlVjEzYWpwZVEyXzZDbk5EY1ozUDB0NEVucXIwcTBMOEkyUlZ1bThPSmUyRUV4M0NLb0Foa3o3VWczUW1PcF9IN1plc0RFbkRmcHJVRGJTeVlHZDc3S0gxWkU4cUswZFVyY21jVG5RTXl0Mm82aHdmdUEtX2o5cTVqM2wwQVhBSGlpNUFtalNWRDVYM19Fei1OTldJanJFZ2pCU1NLNjNnc1pua3l0NGs0QmxXaUtRY2puOGhKNzlkWGFLajMxSWZ3X1RucVNBZVpaZGFDNmxBNUo2QWpMeXQySGN2WEsxRTkyMUxrQVZfclFMQzdpZ1Q3ckVMbkZ6VUktN3lLSW9vLXRMMEt1RXd6bXBPTG5YUWlWY2w0QQ?oc=5",
-          "date": "Sat, 26 Dec 2026 21:57:28 GMT"
-        },
-        {
-          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
-          "date": "Sat, 26 Dec 2026 16:03:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "11:02",
+      "updated": "11:34",
       "source": "Google News",
       "items": [
         {
-          "title": "شاب يقتل والدته بـ10 طعنات في المنوفية.. والأمن يضبط المتهم",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15cVkyZU1fYjVxNzlVRFlQajliTFMxNERYaEhkNjVfZVJ1RVp5aG5yeXdHbUJGWmFxdGhZRW1CWHNob3R5VlE?oc=5",
-          "date": "Sun, 27 Dec 2026 08:23:51 GMT"
-        },
-        {
-          "title": "ضبط عاطل قتل والدته بسلاح أبيض بسبب خلافات بينهما فى السادات بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNdEFib3kxSUNYUUxzRzZYd0hVa0l6NnJjb1hYYVowWHhOcVVvTG9fODc4SmlYcU5jMVVuLUdaaHFQenR2czlzWk9vbWRocXE3RW5KTlZyLWJJaVN2U0JmcWNfdy1jbG5FekF6NE55RzFUR1VJRXM2MlMyRkVqcWlYX0tFY3hsSG04TldqTkVzaXNoZnlmS3hTck02U0lCdGxnMXMzUG0wYjBGOFNyVW5YUXZ4aHNtZ3JZUWxxa3l0ekNEbWxZbWxoSFNNek9FdS1OaVdmT2FRMmpsMXlqbmk5RFh5R3VEem16SVJfNTZPR2s1QW1wU0Q2cXlhNVRKMjFrTHJidUlBdWxieUpDaE9CVlBOb0ZRZ0J3TnkxQ2VSTGhyYnU1S2NCdVFweXJnaVhSTVNMeS1XU3Nna2hDZkFOdzNid29HTl9zZExfVW9acWFsTXJEM2tHN3UxQW5adXAxb1p6a0hleThNcnl0WjkyV05kUmdtMDlzY2VjZEExNG80MFVUTW9qX2dNQjAydUNFMFVHZ0NHVWlJa0R5Vm5HTkNsNDhLMEZoNzJsc3BmYloxYkVkcW1sNVZUQVl5OG_SAboDQVVfeXFMUGRSbG52bG1OUlZNdnF2X2R1eG04a1Rwb0sySzZZWkJnVEVocTZKTVBMM1NYcTJyQVRvVUk1SGNoS2ZaSjlZXzZYNG1EVTlvR3JJOGRzelp0UUlpMi1MLVBXS2JKNFR6Zjc0QTVCQW1nYkhOZTZRLWF5SXdaV1cwbThyN2VRUGlEWWFlNmJJVEM0ejQ4N1JOWkhrcE1NT29xTmdNa1dPdmVLX3labC1idGZWdWJoVThWYjdXb2VwVkVUZlR2UE4tZkcyM3l1dkRPZ3RlNjlwZE5oUHcyTzg1eFVhYnhYMW00OFVpamVnZzNJT2plLWtQSmNMSVpnczlUVm1rbHZUWXdNbW1FMWVNTmJMN2VHc0VmTl8wYVV2SEZEMVZxU2V6ZU00Q3dIek9TQ0xVbVczaGlzRFVpa1VxZUtKRWp3eE9uckR2R1Y1UVhaWUtXSHAza3hZYUcybVdsTGxMY3Y1ak90RV9iZUtjejhkSTNFeEUzU2RIVmpaS2xXX2k0b29zU1pDdE5odnBickRCX2VycmR6dC16ejV1QmFrZllIVXpVM0lOb2pJRHA4VDduMWFrLVhIdw?oc=5",
-          "date": "Sun, 27 Dec 2026 08:04:00 GMT"
-        },
-        {
-          "title": "حكاية دكان عمره أكثر من 100 عام يواكب تطور صناعة المفاتيح بالمنوفية (صور)",
+          "title": "شاب يقتل والدته بـ 10 طعنات في السادات بالمنوفية",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOYnFnMUhJQm80dnhGRW1yVngzUjVWZ3RDdFdTUTl2cGxSM1kwQUxtSnJrZS1jMEJBMUcxbFZ4T2ZZc0FrOUk3Tlo0akhoN0k1QTVsSkdXWHVrV3Z1dzAwMW5MbnI3WTRMTzlrcmRPTlI0WkptRmg3M0wwQjFKUDAxLTc0c2FEcFFFSkRLWXJtc2dDYkl4NTF1YmVhNW5DSEtyWlZZYmNSVEpwSnhSaU9JUHVUMERrc2k5TzBOQ1IxY0d2aFF3VkUzVldHOVJqSWd5RnctMFB2MmQ1ZFRQVkFJUWJXa2RibzhhYlViX3FxWlRtZ2NVVFMyeFU5dXVTNVRKMWk5M3hpU3ZvNjdUTmtXam0tMEFJNDVZSDNBTUV6UnBuSXRTZUJIdHp3dS15Q29tbWwwZEJCbkNSRGt3RUtMSUo3dnVmQWVzamtWNW5GWUdCYWlva2VnVC1JOTQzRTI3Vk91S0p1VGhrOUh1Z1N4ODlCblNkd2c1MDNLMl9NSlJkRWxuaDBXX2lxdDFZeDMtS2FIdENiT3ppRF9BaXpsZlNxYmd1bXRiNDd5X0Y1T3p0NEE3LTBrMExSdVdHOXQwdlFhMmZsbklRSzdQekdWNFg1NW8yMTQtaGo5Rjg0RzBkaThSd2dtV29pSDJqYlhNal9iQkdyeDNsd2Y2OUFtVHZpbnd4d3JBd1BUM21aRkhRV1VPWXNEeTJoLVJ4cFhRMXpndnVpMU9VYUJEOFF6Y2F1UnFkT0s3QUYyNnI0RllVdmZsVVh0UFZSRURXQdIB0wRBVV95cUxQWnZNNUlPYURtRzNQWXVJSWJCSk5GMVdybjQ2eGhDLThteVBMZDhVWmpWbU1KNnktSHpvck9WclNfaXoyUXFwdVVFVW4yS1lER0pUaHpfRTctVDlVWWZvNmRGTlNJMkdraVNDZnpjRjFzSkUyTUM2dTZzUF8tWnVsdno5T1p4RmtPU01iMTZBTUN6bnJsRHIwaTl5RmR0VmZwOFdvZExXQ0M0TTJkV0t6TFRMdlNoSnV3a1BLYWNmS2ViZDFDQ1BCamUyU0VtckJ2bFluVW1xQkdxbjQyNHcxMlZzcmFrbjNOaXVRVXlDV3hFUkhINGJwTGM4ZlhIdEY2SWxhLW50aG5zYlpfVElpMHJYNzNJTkNRYmtBWjEycVU2aGcyeEVTc1lwT3plRjVyQUFxdC1QWVg2NWNWbmp3MFpHRW5tSnhVcVN6SmdCU1hIT1NaLVZ4dGl5UXJkQVF0N3ZPLUVsbFhGUG5nS2VWS1FuNEVudm4wd3lzSURzc05pR2I2bmhIME5ZUUppeWU2bU1TR2tJN3d0cTNRZUZPdFQxeE9FRWV1cVl5dEFvTjk3UzRTakItbC1BcnMwclVWT21SeFFaUi1MSkpZQkFpY3U2OHprX0NCWG9WYWpQSW00OENjcUF1cWpEVjJmQ0J2ZWlhQWN6OG5fT3pCZ0hfaFVvMEJwbE9mMGYxQms0Ujd4ZTIwdEpaY282aEpUbHZrc0dGSm1zM2RRM3hjclFaSWJGd2pmbmdtdW9JV25yMlZvVldsTUktT0pWeVNzSGJFUXJn?oc=5",
-          "date": "Sun, 27 Dec 2026 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQOUxoOGJod3hLeVdFVy0yazhyYmt3amdPNTczZ0xUMERhUGNvSzdzbnp3UmRFQ0NtVm12dC1BX05PNzJGS1FlWklXR0FiUG5yVnd5U3VIaDdpTnIwT0tVdGZmcVdxRDdlQlZ5Z21UakMxNTBLWkh3N0lSTDlJQ2hHS21kVU90TFhYUmZYazR6LXQ1WjVHX3lqNk92MnFnQnBHNVl5RXRUZlZjaWVwT2gyUEtqZkZTbWJXei1qRGFtQlVLVGM4VFFhS2h1bXFTMjlRTjRsSFRjWXRBVWEzMkhyWWJvZVVJVFZoaUx4dXVQOFlRbzZ6SGVrcU9jbGFtNlpJVkRYWjlzS1hWV2wxYTJ4RmZFd2hHRENpVG5YbjNQOHVDaU16NkRtaF9PaGFWYzF6bmduNHc5cFV0OUItZThhek1mTE83VjMweDk3UVVIdEJUMEdtWmdGd2ZUVl9sTTJNTmxNMUZiOW1jVzByVkxBRklxZm5FTERTMVBOblF6bjg0SUJ2bWN3bHJ2X2pjZUZLQWRabWNha2NWenVfUGF4UVExODZpU2dJeUU0a2VrRUdHand4MkHSAbsDQVVfeXFMTktQbHB1UVlScG90bmRGVlhtUVRUbm5qWWlna0x6Wm9lMnZaQ3ZLSGJaRGlRbmN6T1V6Q25pYjkzaE5RZjQzNDRMUllDRVBIMXpoX2tiaUFkbHNfbFhOOVo0SUUyNjhQVDIwLUQtVUZ3cXgxUFVnTXgyVUhaTnhtWWgzZHp2UEJjem1Bb1NRWW1NcXpCbzF6STBHSWs3cjNrWlBvY0pubjFNT2drbmNHTFVaVlo3Y0cyOEw3NG16SHg0aEZmMFliQnQyZ05UX3JiU29sQ3M3T2VTcXdkbEpCNDJTQmVFQ3FSQUIxNnZVSHZuV05qUjl2MVRKYUVTS2lvaXNuRmxzTUhTdHpIM2VoaW5oR21zZ05yNVZzUFFrVFBUcHZnMzNmbHVzQkVFYi1fWDlnXzBMVTJaUkhDZHh3SG4xSVJIRzdXQkxodGlya3IxSjZyMlktVFlZbDBzTm9kQ0NxWWowT0ZFNmx6OFZxemFsS0ZCbzRsWEtrWW9sQU44ZnJmQmNIX3B4a3MxbzJaUHItaGVVeHZrb2U5eW1NSjZ4d3g2N1FiUEFTLXdJZ0FqMlFuM1NkNUJNMUE?oc=5",
+          "date": "Sun, 27 Dec 2026 09:19:00 GMT"
         },
         {
-          "title": "ضبط المتهم بترويع طبيب بسلاح ناري في المنوفية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOTGpuaHFEQURjS3dza183X1FtWjVocllKSjR5dlYyOXVkZ1dFOHBEaXVYcWlyM3hVT0ZvSHB6bkwxSUZsNWdMUmwtcXFMXzRLOWhCUElhbmVCRG8zcFVnUm52eXpMTlY2ZEZQcDVQd09Id2tqR2d5NFMyd3NjN2kydzduaVJfN3hhMDFYRDRYTV9PM3Fwem9DMzVCUXMwV3ZCdXZtSlpwdEJfbFFIOG5TclluZU1BNXo0T1lDOGJvQ0F6dUhmbHA0aWVHYTJyeThzcHZnZTBCUUhOOU92YmNLODFfa2k0U1JtOTZ1SjR5VGhPdGR3cW44S3NlbVJRbXBtTzY0N0RjRGZiUUpXbl9lVUIwTF9pamt3UnhneHRFWEtPd1NLbXZ6bkZaWmNGWnp5dGZ4SGlsdFJkbVJwZllOby1UUWVTSE9hT1ZER2NGR0pfY3FLN0V3STVsU0RxVzRaUjd1aWF0MzR5NTRGRUc2Sw?oc=5",
-          "date": "Sun, 27 Dec 2026 03:22:33 GMT"
+          "title": "محافظ المنوفية يهنئ الأقباط بعيد الميلاد.. ويوجه برفع درجة الجاهزية بمحيط الكنائس",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXdTN19JLWU5WkdIbDR2YU5lcmhCS0dMTERieWVMUTI0LWN0R2N2SThtY0lhbnJkRzNhVVFuZE9vdDNjMjQ0ajg0WloxU3ByTUtrazExWFk5Y1dOV2hmNHJTNEQ0bE9SMVdMRFRRU1pLTXR5RWpZNU5zd3NEODlPdi1WYWROcHlobFhuUkdndjl0c2lkWmVXNm5GS1RXNDFzNDB0a29ocw?oc=5",
+          "date": "Sun, 27 Dec 2026 09:18:28 GMT"
         },
         {
-          "title": "بعد استغاثة أسرتها.. محافظ المنوفية يستجيب لحالة الصغيرة جنى ويوجه بتقديم الدعم الطبي اللازم لها",
+          "title": "القبض على المتهم بقتل والدته بـ10 طعنات في مدينة السادات بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVmxPeHI2LXB2OXpWY3BURVVmT1RadXhiQUtXdjhDT1BmcmRfQTZOTDlQZTBiRFJ4QWkybHU1RHVNemY1X2Z6WnJFSFhqSjJyUXJZOFQwOFNjVWFw?oc=5",
+          "date": "Sun, 27 Dec 2026 09:17:43 GMT"
+        },
+        {
+          "title": "مقتل سيدة بـ 10 طعنات على يد نجلها في المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VcUhVSFFnZHVnOV9tNFlpNDhJY1NFSVN1dGcwX1QwQ1dPR3gxdDRYSUhPdG5qZUVLU1F2WU1hRFVQZkQ2UEhV?oc=5",
+          "date": "Sun, 27 Dec 2026 09:17:00 GMT"
+        },
+        {
+          "title": "إصابة شاب سقط من القطار في قويسنا بالمنوفية",
           "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Pc0dhOERRYUxxVXNOaE9EMXZ1WkRVaGZndXlpbjVNbTZyclg4YVQzV3FEbUlBbVRQaVNqYURfN2pxak1LOUE?oc=5",
-          "date": "Sun, 27 Dec 2026 03:05:04 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjclhGa1RORDlzb2JGOE1rZnJQd1BJNjVTMnFyWm9QdUFtbkZJSlNwdXpkLU1sVDN1T0loUEhRd1FFMF85WWc?oc=5",
+          "date": "Sun, 27 Dec 2026 09:03:51 GMT"
         },
         {
-          "title": "ضبط عامل أشعل الخلاف مع جاره وأتلف سيارته بسلاح ناري في المنوفية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zWXpzSEVjeTc4X0p2cDdUQUlwU2o1dUdHN3pySkxUSXhKaEoyeVJnbllLMmxhUkl6V3Z2eU0yUlY1ejFYSDU2cHhnbHE4QXFxTGc?oc=5",
-          "date": "Sun, 27 Dec 2026 02:40:58 GMT"
+          "title": "أسعار الفراخ البيضاء اليوم الأحد 27-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQYi0wVjVaMWRNb1IxSC1xdmNUN0RyWEgyd1lVZHhlVlVzWGZwUUs3c1pWYmRmZEVCQmVoYlZXbWdDYi1yMGgydk5helFxZVpwOWREQzVXQkNWa2R5OERzUXRHVzlDaTNwRnRnZ1RhckpJdlFTc3Q1SWZ2OWVlY3loN2tsQmhZS3ZsZ1lsYlRpRGRmQUwyTFNGSkdsai1IOGpJcnZrNVdDd1gxSFJOeGh5VTdEbU9aX1VwbXptelVpV3BMcWdkYlZNY25wVTFtZm8xZm9EWGw1STRmVG8yUDVzY293RXpOQ05OUERMUE5oS0NZRUFTSEp4QTIzeWhZM3Z1TUQyT2s0amtpTjQ1NnprVElNXy02RldyT0J3dmZuTDlUSHVmNldZYTh5MGI3VUg3MUhqcXZyMFV0cFF0T1pfUWFWT0d6SzFUZFFUQXdsVzZOMHhlTE5jenBPUjN5S1lkejJfdWFnOGFpSXVEdnlhVE1nNlphNWdGcFo1ajNxdEZfX01HM29ZTG1IQVN2eC1FUHNYYmQ4OGJCTUw5TGlYV29R?oc=5",
+          "date": "Sun, 27 Dec 2026 09:02:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "10:30 ص",
+      "updated": "11:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
