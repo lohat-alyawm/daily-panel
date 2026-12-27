@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:45:17+02:00",
+  "generatedAt": "2026-12-27T07:06:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "06:45",
+      "updated": "07:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "06:45",
+      "updated": "07:06",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "06:45",
+      "updated": "07:07",
       "source": "Google News",
       "items": [
         {
@@ -130,6 +130,12 @@
           "date": "Sat, 26 Dec 2026 21:57:28 GMT"
         },
         {
+          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
+          "date": "Sat, 26 Dec 2026 17:37:41 GMT"
+        },
+        {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
@@ -141,18 +147,12 @@
           "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQV21NSDhjZWEzRi1mM3F4ZEN1UUN2NzBXRGpkTU1Lbzh0R08zZHNWRDFsMDlQZ1N5aXJieUtUQTY2SlNMMG1QQ281VHZReThVZG9ZQlhlT3ZtLUNseFo5RmI0WldTN2dtRkdpWGNfUElJSTVQOVRzc3VIWDRCQmozbDRkV3pRb3dWT19aeXMtSHNsaWNTSzduVnlXMmhyMTZ5dEVad3BuVUhTNlBpMVBVSGg3QVU3dzJUTjNib3FRZTVGRWdfM2o0RjlvUXB0bG9RdE9ZTWJxSmNNSnVPN05zTHR0RVRDLW5JMUt5eVVCWHFPbEFhYWlQdUVsUmhxVjVZbjBiSlBDaFY1RURNSi1sVFdGZEJXbzFVajhBYTB3?oc=5",
           "date": "Sat, 26 Dec 2026 14:04:37 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaTZldmo4Mi1hZW5tS3lWRUlmVWtfVlIxOVNHdHM1MVlBM3QxSFYxX25WbHlESUxpODkwd0dLNWF6TDFGZVQxbzltRjhiQnhZZlc3b3REQkZBNmd0Tk9ZTXRpeXFXaHBfejZDT25xNzN1dkQtTTgxZ1dyelhENE92N3FmVjZRVjgzeXpOc3o5Tmg1X0ZBSUliRVYxQlRPYzdfZU1FLUxUNzZBRU04NTZUdi1wWXdYUElBY2VWWnlCcjVsQ3FoSkY1aUFmaElneV9XcURBVmdUZlRJMW9Oc1NRM0p2aVF0ZkNMQW9Tc0JPVE5BbU1NZnNWb0ZvTjZCS3pnU2dpSWR4ZjcxWWU5aHFpMVlKalJHOE5KREU1cW81d01pVEF5cmNBQTZVcDlIMVFYeVREZy1QcVFXaEZrMUNrMmNvREJmY1F1dGs2MWV2TDhJVHNxWkEzSHRUMGpvdGFXc013QkdteUZRWWpsUzkyYVUwMG5QUmlNOGptTjZwQ2c1MEV5cFhfY1pIR0ZuS3NJNUFRYmx0ZHQwTWRPRTloQXE0MUlFUWJ1NU5MNGhkd2N6UFQtb09nSjBYSVMwbnluLU5jcjh6bFREVEpSNkRPVnRZc0xfYkdLZmhFbFpIMlh2akFzMmlhM0tzZy1ES093ZDZrRVBockY5WVBVai1rVTZwMy03bElDUktVdFZKQWw4aGotUlVfd0wzUEdjeWdWYmJDamxCZjlQY1NvcVRsV3NnTGdCS0UzNTNMRy0tUDNmUQ?oc=5",
-          "date": "Sat, 26 Dec 2026 12:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "06:45",
+      "updated": "07:07",
       "source": "Google News",
       "items": [
         {
@@ -174,6 +174,12 @@
           "date": "Sat, 26 Dec 2026 23:30:00 GMT"
         },
         {
+          "title": "من مشادة بين الجيران إلى واقعة موثقة بالفيديو.. كشف تفاصيل تحطيم سيارة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkFxN1laLWFfZ0E4S1loWFFqeXJrajN0NmxCR0JfMWlBWkpKM0ZFZDNzRnhoeF8yeDFVcG1EUU9RMm43RFJfNVZiUVoxV1VsdGJ1ZXZn?oc=5",
+          "date": "Sat, 26 Dec 2026 21:58:00 GMT"
+        },
+        {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح محدث صوت بسبب خلافات الجيرة في المنوفية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MGZLZnEyYmN4UXNVNVFHbmdrcW92NHQ3LUxEdTN1bHNyaUJETEZMeTh0aFduM2tySUw0QkFOdS1CZGprMEt3?oc=5",
@@ -184,18 +190,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
           "date": "Sat, 26 Dec 2026 20:37:02 GMT"
-        },
-        {
-          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
-          "date": "Sat, 26 Dec 2026 19:58:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "6:30 ص",
+      "updated": "6:45 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
