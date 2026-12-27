@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:03:50+02:00",
+  "generatedAt": "2026-12-27T14:42:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,9 +65,21 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "14:03",
+      "updated": "14:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "inews.ma",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBna3JzMUtyMHV1SnhmWHF6WHNkc1EtdDRDR2tXUXVFaW9Ma3NJOFhLbEt5dWR5N3J0eWRoTlNyUVNNa3M?oc=5",
+          "date": "Sun, 27 Dec 2026 12:13:41 GMT"
+        },
+        {
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "Achtari 24",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUXNKN2JfektCZ0p2eGlQUWV0aE91bWZxQXJZc0F1NTU2SEtvckdWR0ZsUGI1cDEwR3ZMbERFa2pvU3N3NDhjU0lmQVJkSGRYWWRDaC1pUVd2TjJLMkxMYXp3bGVMdG1kd2Qybk1pUnR6VjMtbTBYdzJ0VTVxY3FxQmxlb1RmVFBia1RHZEh3bkxuZ3IzOEgyVjExbTBCUC1SSWxuV3A3R2Z0MDVSY01VdkctLTlPSGZ0eDFJYjFQbklnNEozZWdXQm44bDlVclZVcHZ5cUlRZGp6VmNNekpEcmF2OXl4amUyZ1FEM2hwSENZMU1scmFNMUtKNzQ5S2NHOUV0Z2xydXJFc0Jrc2pxQ1ZrRktXa1BhSmdpeTlqcFR1Mlo3bENOR1puX2drY2NJR0hTUVJTZF9PZGdZcVludlZwaVZVRTEz?oc=5",
+          "date": "Sun, 27 Dec 2026 12:07:00 GMT"
+        },
         {
           "title": "جمعيات حماية المستهلك تحذر المغاربة من فخ تخفيضات السنة على مواقع التواصل الاجتماعي",
           "src": "العالم 24",
@@ -91,24 +103,12 @@
           "src": "SNRTnews",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVF9UbUk2dDlnR2VYZm04RVJfSkdQSHV0bFFCdnI4WlZaVk9OVWZfeTBQNHFEX2ZBbjlIaW1jLUdUT2lhMzhCQU5TR0RKSUE?oc=5",
           "date": "Sun, 27 Dec 2026 03:38:32 GMT"
-        },
-        {
-          "title": "«المستهلك الرقمي».. حماية الحقوق التجارية في الكويت بضغطة زر",
-          "src": "جريدة الأنباء الكويتية",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03ZWo0SHVmN3p0ZUhJV3I4d0s0bzFTNDBQUl81al9nTVJPd3lHaUZESFNraVNmNmhLLWdLYzlTU0taNjFMWnJBcQ?oc=5",
-          "date": "Sat, 26 Dec 2026 18:27:36 GMT"
-        },
-        {
-          "title": "جلود أبقار ودجاج فاسد .. \"واقعة البيضاء\" تضع سلامة الغذاء تحت المجهر",
-          "src": "Hespress",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPUDJXVmhlYnlBYzc1OFBBZ0FYZTVWUEE3YXBzaXI5NHRtMkdXOVRTZUw3YU91S3h2ZnZtMzRoeWFoTGRQbG43OWJ1RkFiVU1haVNMT3BmUzA0Z2txTkw4X1N5dmFzd3lJRWJoNE5XUDZzNkFoQlRBZzY3bWZtNHFfSGZoMGE3eFdLNTB2OGtXaVhKMDZOX0h3ODZlampkVk40X1dWMUxpZ2hWT0F4XzM4ZGh3bUtIaHFFRDMyUWNONzNMSEdIRGhtMXdkQXJGQUQyeWZyLWtNbnhTU1g5SDJSa05EdVhtZ0R4MkhsaUVXakswYW9taUNUU3ZmSzJWa00wN3djTWZPMEtWcm85SWxXbjJSM1lkSl9tWVhjR29yTGNhZ1lTamFLcHptaVluYTFqdGJCOVNBVm1teDVFblY3Vjdja2ZUdTZtcUcyX2JRaw?oc=5",
-          "date": "Sat, 26 Dec 2026 18:03:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "14:03",
+      "updated": "14:42",
       "source": "Google News",
       "items": [
         {
@@ -156,9 +156,33 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "14:03",
+      "updated": "14:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع شخص وإصابة 6 فى تصادم سيارتين على طريق شبين الكوم – طملاى بالمنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNNUhJOFJydTlib3VwVTlORXNGalp3dk9sSUVlZVlmZ2hIODdkUlYwbUFrWkFJanp0RDhMcHpMSzRZSlJDclM0cnl1UTR2WTk0UHlkTTR3RTVac2dEV0tlM2s0WTBJcEM3RTZ3enNjZmJYWkJFRkM3NG9oZURWSWpMbE01SHlKZXBuRmQ0anJUdU55VXlzSkc5eTJVR1NVVlN4bkpoTDAxUEJRTllDVjQ4MVF2RE5HRGFBOHZ6Yjh3U080cEc2djRpVU5UTERTbDMzSXlHcjVVRWRabnBSeGhzdlpMX1dfenRXa3RvTEJNSW1KVVZFcW5Hc2NoYlNhM0Q5MUVIT2JFTTVHOGpYR1oxTzhlRXBqSXRCR0lRb1B0MlpHUEFPSWlic3YwRHZ1TjA0T0lfd2lWaXFuZGdRbDFYY0lEa2N1VGRzLUJVT25UTEJEQ0Z5QlJIakJnSTM4d0Z6UTFwNS13c0V0cUlSdUJ2WjJpUmx0SnEtNDRQSmh6WWFDNm5PUk1oNE1OSzhrNDlZZ1pLMEdrNW7SAZMDQVVfeXFMUHF5Qzl4TDhGcWMteWY0U1VwSWxYT0h4RzFILUVUOHJ3dlgwbjlDTmVXUGV4UjVyYXBUZEY1eGY2WEVNM0hhSzM1RFByZ0t1STlGMG5MNk12RTBfZFhoWVZ2aEpxTWtpSGRVcFJad2JYc1NZNHVDWHlzWUQ1UV9CT1IweTNGeGVJVlljelNxUW9KcGhpRGJVdHJ3bEFSMHlGaEFuT0ZrRVNhYklreFQ1czVTcEhRZjA1U1RfNTNfV1l1dUlSa3Q5bWxfNDllSDN6dUdKR3dpeUlUaHg3aGZkbDAzMlo3M2pWWHlJUWZoRmtNeEZzZEQxZ1lsa1Y4TU1xZWZuWVV5NTdSTE5IRTBIMHpUbDZPWk5HMWtIT3liNzEwcFZEakszZDIwRkxNcjduTnBOdWx3Tk1XdFJHZ2NHWkxsRnVPaU0xLWVUNUtTNTdFSm1nZEpUdk54Tk1hYm44WXhFQkN2eDh5cmtXTG5iZHozTFhndHI1bDNESzE4ZW5Wbm5JTGdndWJmUnJaYmJHanloYw?oc=5",
+          "date": "Sun, 27 Dec 2026 12:10:00 GMT"
+        },
+        {
+          "title": "مصرع شخص وإصابة 7 آخرين في انقلاب ميكروباص بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PeG5GRnRvNXRPbDhtSUFmRnJpTU90elpRenNyaWdTenpIeTY2eXRkajQ1MzBlbVZmLW14dC1iUEtzOVhzRWc?oc=5",
+          "date": "Sun, 27 Dec 2026 12:05:25 GMT"
+        },
+        {
+          "title": "الطماطم بـ 30 جنيها.. أسعار الخضراوات والفاكهة اليوم الأحد في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWjlUbjNEZDVRMEIwWjBRLXFGSnFWVlhTTlRZLXV0MmFRRDV0RDR4U0tHQUZubjA5dS1QRjVCMVBHT2FtOUpyUTRrNzZyWl9hUGFPbmFmRGNJM0VGOVpQSjQ4UW1HOUdrc2EteGtGU2M3RGJucjNpWl9oTF9kQzl3TXFJY2x0RGNjSjRWOEFTRjl1Zm8wek1RT29ONzl1cThZR1BHTzBwSWNrUl9KMldmNlNINmFaaXJCNkhFbkYwN1BMUVI0STVPNXdxQXY0MTBLODNYMHk5NjVwalNRMDhZbUc4b2JCOS1QejFnZWptdWh2OWx3aFNlRlVVRkFpUmhMYV9HdktFbXpZYU14NUUzRGVmWmxMM2Q2eUlsNXpqQ0w2c2tYcERHRTlmRlBKeTdwdUYzTkRNRjduWXM5RXBNUDNpdUtTWktqY0dlTXJyN3RoSXNDM3hSc1lHdVVQa1NVbWgxeko0eUJ4NjJoVlB1akhSYVhOU3M4NnNkcmdSUy1BdDJ4d2gwX0FmSUxqeUFIaTB6RDhRbWdCWDAwX0RLenpkWTU5Z25SRnZSZHpZZmV3SHBSaEM4QUVJRS1SQmlBNFhKTkoxZl95YjFTaXhaMFBfTHEtSk8wOXp2dWxnXy1XcXlYNWh4M1dR?oc=5",
+          "date": "Sun, 27 Dec 2026 12:03:17 GMT"
+        },
+        {
+          "title": "تسمم 3 سيدات من أسرة واحدة في المنوفية بعد وجبة رنجة",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPOXJFVGY1OHVEOHo3OXJVWUxmeWZaR0tncWFDSGlWOHlEanF4R01odXBLaHVGUUxGc1kyNF9PRGI2NVMtd0ZxMEU5MjkxSXhoNWZXWU5YdkVFTGVoMnV0S3ZpYVlpZ056MF9ncVpGM3NtN0k0WkFWTGVZX3N6Ty0zZERBRXFNbGdmWm90MExkSjhXUXUwNlczMkNfYVpDWEhjOTA0Nlh5eG1Mal9nMWZWZmhrZFNrUFhPcVR2cWVqREdrMktmbE1UQWVPTGptcWFHeWxCeFpqWkVhM0t4SUJpeGo5YWpkY2hVV1NadHV2bXpKc1lOUWl2aUFJZlVWQU85TmxTZkY3T2NwS2pCTkxaWUdWTURLd2E2akxPOGN1Q190d3VSR1RQZi01TU0zMTNzOGZJMmFIZEo3QVFJbHZiTlQya2g4ZTM3ZTI0N1VwVHhwZ2VjUHFHMkdxdTNwaGdWbXpTNGpjOFNSdFRSaktVNEhKWE9TLVo4eG9Wdk9SOFE1djBmX2JrVWxiUXdpODVRcUtVMmFWeXJ6Q2tQRklHOWgxbnRSQXlkeUxuaWhEZ3EtbXliVmJpMlpUS1VpMGdFMGxGSWxweUJWVzJ6bTRF0gHUA0FVX3lxTFBYbGNRNFNRRi1jSnROZkc1Rzk0Z2d1d0w2alhoaG4wbzk5bzk3R2w5VWpTaTRnMi14QXZiMnV1YUMzTU1uMjZmUkxtRWtMTkswaGJlcUVqVjZoNG5tMjdKUFphNVlhSjZ4QnBtLXhsWmlJUi1sOW1wYzdaWDJuNWJVVXRGalVoZ0pYVGp2SjFwbHlGeUJZdzlmWk9odWRMWC1CMThUaXJRd3VMeXd2cWhMVmJIS2N4TjhpQ3ZpU1J5b045b3ZuRS1hb3lyTFdEOHl4cVRJeEttdnZHV0k3TFE5RWdRbEpxbktrTGpHVlhsbWJZS1NkcTZ6WXc0XzI4Z0U1Vk5LNEVaSjlRblVDTTc2c19QTDdjNjNvaFZPME52WDhpeDRTWDNnSndjN2pyM0FZN29BdXlibXNRTmtaN2dqdXpjT0hLeUlEdnRHeHFVbUJ2ZEFXaEJ0cEg2MVRjbXRYNVN6M2JlY1BzV0hPQXZQZHVRRDhvWk1DQk9ZQXlScnA2ZXlGSFZDVjhVbVRyVU0xOVgycnU2bFEyS0tJdmlaOENiSHdOdnFQY2hyd0ROaG9fWVFxUUZSZWs5T1A3ajg3X0tMYUd4bXkwNnA3ajRLcTJGRA?oc=5",
+          "date": "Sun, 27 Dec 2026 12:00:59 GMT"
+        },
         {
           "title": "السجن المشدد 3 سنوات لأعضاء تنظيم زاوية الناعورة بالمنوفية",
           "src": "اليوم السابع",
@@ -170,36 +194,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iRDBrb3BrRFh6REJWUlFkX2p6ck1ZLXMtMDlSMnBsSkNpWlJGeWpfRi0wNml6ZTZ3RlZYTzYzOUFoQjhEaTdSZVVLclV1T2ZrRGtwbkVDRkkzdkg5?oc=5",
           "date": "Sun, 27 Dec 2026 11:28:31 GMT"
-        },
-        {
-          "title": "التموين: غلق مخبز بالمنوفية بعد ضبط 350 بطاقة تموينية و5 شكائر دقيق مدعم",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOQm1vTmJQc1owUzM0UEJuVmkxU1YxVTFFc25id3RxS0gyRnAxam8teEhzSVJIT2tGaktGaDJkUkhTaG4tQllqQWQ2STZnZXFjYXpLRThnSE1MWmJvelBhQnBBX05iSGZ1MF9hRWQyNjU2ZjhaY1VNM1YxQUFWM3NGTzB1NkpsU3dJWmdmM3lUZDZ6dTI0Z1pkQVNQamRZZ1BydEVDS3hFcnNMakgwaEcxZFlMQktzVzFrSXd0NGZjWGF5VkRYZC1ORzFHTmxSV0p0cldDRmthdUNnQ3dVdUpfRjZQR2pSNWwwb2NKbURVZVMyX3Iza0RudlVwLVZjSThJQ3pJSGF6MmZ2aUF0RHU0SWxtaEtJeTdRTDFJbEtsVDJfcmpUcjhwbmJDb2hsUWFBN09RZ05VWDFVVHlxdDVfbmNiRUZQdmY4U3BocE1LNkdIRHpodFM3VlFBYm95NzU3cC1Kdk1pVFdVVGFzUzVjVnVwV2FWeklEUE5LamRWUFVUNlZFVUF0T09FUGQ0V25TRms1b3FRU0xwQWVvcWZnc0JhdGFJd1RHY3ZNSkhRMHpSdExyQmp5eWxOVjFWV0ozbkNpSHprQVViMFZKMzdrSjkxVFpCVTVrSFNiWlhFM2xKYm9vM2lmb0Y0dkxiREZRUkVTZGVwTE42MXJFM0thX21ZNDdyaFk1ZVhPMHdXTktsdmJwZnprMmV2cFVkMGY4ZzNhVkFWX0tQM3ppSi1ndFBIOUQwOVdYZXM2bEplTV9WUVHSAcgEQVVfeXFMUDlPc1hGblBYZjJwNDNjU1B1UG5KUFpXVVBTaGlDQTJ6cnhaeFA1SU9udzgwNWdqYkdVVGZMc3FGWUc5T1ZsSVBoN1dpWnFPcDJQcEtUaERCSFBPUm5HbDNnMlV0NTNNQVVaRnd3a2NWc3lqYVo1YWc1YVpOUFhKdW1RNTBjc1V4bFR2cXBRb1pyMTRyTHpoLVdMWWNLc3NRcTdwTFFEUE1LYzdzTm9FTWNoQjhDeS1jc1BDNzl0SVhIbWdnZjRzSmMwVkh6R0pfeXdLaTRTMk1ua0k2NVJrY2lxelh0RmhMdDRZZ3huUnpGTmdnQXhDUHpCTF8wVkl1RnlpbWQ2czRiMlNKWjZkb0R1MGdIWVRtVTJqM09qX3ZiY1VCbVliQTVhNEhiZVFqbmdZYW5YVmZHWllacXlEME4xVHpHYjRKQ2JjVHBaMDQteXlYc0JPYUdaRjc0YmdjNmVuM2lRcmRmaV9rN1FWbWJLSmo4MkIyTVRmLUJ3bTVZeGRtWWRCbjZTZW11ZkpqQXlWSTNzLXR3RHhEWWNFODhzLWd0RU5kUTZkcmhEOVlDOTZMTXEzN1owMHlNWHc5d1cySmxfQTdjMlp3MlBwUHR1WnZjVm10NEduQTM1dFJQNkU3VUVfalN3MUhDRGY5VGdGbzlQMDk5VF9ZVjdyXzREZFl5RnlxN3BVSVdtM1dmMkI3TnVHaFplbkJkMnE0R1hSS1JvNTl3SUUxMW1TRnBIdm9wd2NSMzgxcEN4VGtBQ2cyaEh5UjQ?oc=5",
-          "date": "Sun, 27 Dec 2026 11:26:04 GMT"
-        },
-        {
-          "title": "التموين: غلق مخبز بالمنوفية شهرًا بعد ضبط 350 بطاقة و5 أجولة دقيق مدعم",
-          "src": "جريدة حابي",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOMmVvSkVyeVZnZlVUcDFfMzRmclh6S0dpNU9zWHJxN3lOajV1emdhZ1Ixb0l1SWJaTnNiTFBGbU1TZUY1NlMwMFZfZ25HdEtwSFQ4dFRwdDQtNDhxTjVSemNkeXZEczJ5ZHR0SDFQV3FQLVUwNzctSmZ3cEZmZXBGMTlPdkUzQjJ5VEE0MGp5dUc5bmlOM3hueURyVnlkbDBTMllKMWJDdWZ4MEt0MXdpZTJzeEtoWGNxdlVZR1pGTGZfclhuYWE1S2QzaHpLTUU1dWI2THJsT2pVNlJQa0NRczNZZGFzeDdSemEtcERWZlY0TDZsdDI4OWxGVXhNWHRPWHJCMTg4T1dlT29Jblh3S1JwZWZpSnNib2JMSzlFMFJ1S3VadkVNVllsZzc4VDdlb0xhOHpMb0I1VGM0dkhZbUV2bW1yNHFWVXNZVmZldU5TbHg3?oc=5",
-          "date": "Sun, 27 Dec 2026 11:16:37 GMT"
-        },
-        {
-          "title": "إصابة 3 سيدات من أسرة واحدة باشتباه تسمم غذائي عقب تناول «رنجة» في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82SHFwWjB4X3F5RVJSQXptTzU3RXhxdEZfT0dXWk43OTZmSFptTTgwZHNEVDFtRXhNajcwNFFiaXdieVdtZlJuMU5ucm1uR3g3bmhWemFFU1JNalFyN0Uw?oc=5",
-          "date": "Sun, 27 Dec 2026 11:11:00 GMT"
-        },
-        {
-          "title": "ضبط سيارة محملة بنحو 2 طن طيور نافقة بطريق الخطاطبة الصحراوي بالمنوفية قبل ترويجها| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Xd1F0ZnJFdjBJcDZXcnkxcFM3MGprX0xiWWhVd0xEU2pKYXJ0NXR6YmIyTjRGaXcxRkUtWEN0VEg4LUxHWEdtRlhDb2tzSlp1aVp0blB3?oc=5",
-          "date": "Sun, 27 Dec 2026 11:04:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "1:30 م",
+      "updated": "2:30 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
