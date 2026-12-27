@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:07:04+02:00",
+  "generatedAt": "2026-12-27T18:31:58+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -55,19 +55,25 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "19° / 7°"
+          "value": "20° / 7°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 9° · غيوم متفرقة"
+          "value": "18° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "18:07",
+      "updated": "18:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
+          "src": "برلمان.كوم",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPaFhlaGFYcURwUXA2bzFyQWs5dlFieFo2QUNkRGtIV2JyVld5dDFjRm1TTWVKY1VYV1MxaFR4NzlTNkRqZEpuQ1RwTUMtSlF2YVpzY3l4WnhpVVdMc3hVN1JudXJRbVQtU1kzRlMyN3RGTWcxNGRWeFA1VEJkVlF6ZFJ1X0pQeHpfaTBmcWxUS2UyVmNGc0ZHeVdxeXZKbVI2Y1c1TGJIamMycG0zc2VLLS1laUIwenpVVkZ5azlWdkZ0cGRfT29TaWRnSWhUYVM5RDJjbjZFOUd2cHF6Z0pTN1N1cml6c05oTVVPNnJ5VHhHMDFJSGtmcEhFSjFSX3JjcHhDUGNBS1B1OTJyYldqUnE2SDhyZVh3TFgxUThlR3dsOHRweTBYQjVnTWRNZ1QzZTlXMkZyVEJEcXFIaWtvZg?oc=5",
+          "date": "Sun, 27 Dec 2026 16:09:51 GMT"
+        },
         {
           "title": "مواد فاسدة وبدائل رخيصة.. \"حماة المستهلك\" يحذرون من الغش في مواد غذائية",
           "src": "LeSiteinfo.com",
@@ -97,18 +103,12 @@
           "src": "LeSiteinfo.com",
           "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbG5id0IzNlNHZ3hTV3BpUkswYkVlQW1aN1g5T0dESWZUbGd6WFYzM3dXb0loVGwyNHVSTy1kVUxCSVpEX2pTMDBHRU9DZFlOQTVlNTZhTnptSTlLc2ZTMzZmX1U3U3JWN2ZWSHpEdWl5YzJEZk5WUldTWkh5STFHMThWRmd5X1hNOWRnQzRUWElSM212a2pQRFdZMVNLMWlJckpqN3M5aTlZYmd1UWxoZGZKeWxCVy1FTU8tbVZhdDhFWDRLOURzS1BMX3plUEhwb0VhZGhOVHJ3NzJiQnF1d01mUkxUekF6U1k1bmpEaVllRDBYWFo5aDBaQldmQ0MwWUoyYl91NjZENTNPYkhJSDY4eUU4cm5zQXVocVJtVk9lMlM3VndIMmwwZ181M3R2clpZVGpXLVp1X3BocmlxT0pYVm5jTjlSQkx3LU5PRDlfaVhYdmFNdGhBRDQwNVU?oc=5",
           "date": "Sun, 27 Dec 2026 12:46:17 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
-          "src": "inews.ma",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBna3JzMUtyMHV1SnhmWHF6WHNkc1EtdDRDR2tXUXVFaW9Ma3NJOFhLbEt5dWR5N3J0eWRoTlNyUVNNa3M?oc=5",
-          "date": "Sun, 27 Dec 2026 12:13:41 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "18:07",
+      "updated": "18:32",
       "source": "Google News",
       "items": [
         {
@@ -154,9 +154,21 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "18:07",
+      "updated": "18:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية ونقيب المهندسين يبحثان تسخير الخبرات الهندسية لدعم المشروعات القومية",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMjlJS0xEc3lDTHRTWkVQVl9uTVRwVVh1czBMQ1VtVmd5ZWZBMjR2OEdtUUJiVzBlU0RBRl9Wc2hkNGRLWWh6ZElQZTNlUQ?oc=5",
+          "date": "Sun, 27 Dec 2026 16:22:54 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي نقيب المهندسين لبحث تعزيز التعاون المشترك ودعم خطط التنمية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RMXY2QzVyTzR1UnhfTW9VeDc2ekUxdG9RX2pacHgxV1ExT2tYeUJUck5pMjRQY1VZMVRoTTN5a2Vzd2xwM2c?oc=5",
+          "date": "Sun, 27 Dec 2026 16:16:13 GMT"
+        },
         {
           "title": "ضبط 11 طن لحوم ومواد غذائية غير صـالحة للاستهـلاك الآدمي بالمنوفية",
           "src": "أهل مصر",
@@ -180,24 +192,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNM2pCQmVQVGJkR2xYV3hOYmFGTzRnd0J0dVR3WmtnQXliRE9zcFoxMWZCbFFCQVUzdHRuOXhhQlZHZHhUT2JsQ0ZURTFJYzUwUnJlcjNYdmVzRUJMT1pjSjBISmpFbGpRMURfUlFpUGRDcDJNZUsxT1ZWVzByaDB5SkRWWHhnVXYyNmIwT1VWdVRicWcyZmIxZnBLMEM4dkMwLTVfdjNkSXNONHg5M2Ywb3lCQXlScEVJZmFwaHBMdHNEelljQll5eEFDMkV1NVZOa1pZRmdKQTJIdDRHR29teVk4cGN0V0IxREZ2Rzc5d25aZUxLX2E2NnN3bzJvVFpfYVdYZTRTaU1ucXczX1ppdVpCRGRLYXk0b1luSEVNZVdNUmpBNlhjeHV6RWZYTEYxbXdKSlZXeTRoRXJGNHl4dTJZcW1Ha1Vta2FmMExVNVAwU1hpU3dyZ01Nb0drNW5LQm9zMGwzSVQxdjN4N0dtcF9oa2Nha2d6dXNxZlNqZFYyRTE5akxGR0Y5aWdpd3huLW16N0EwZ2xxelFwWlRJUUtjdFIwVm5XTnktUXM3dVZtcEZDbHNwRUJpZlpzT19oN0HSAbwDQVVfeXFMTThKZGFzRjNfcndCV3ZMSXdVV0JrNGl6Qi0wQjgzYldwZE9fd2N0X1V4V2dtOUhSQ3k3ZXZIREo5a29FRkhaRFBPLXpfem96UDFGOFljcDA5Y0M4ajlTTmV1QVJqN2l0Nm5LOTRmSzFBMTBWaEpzWUh2NjFWT1YwOEw5RHhZY2VkOVlwb2tQV1RzaTFrcTZhYTJqYndtUTFVeDBzcTRPNGczcE9lWVV2RTh4WF9yNlZsU29OMkJqUzNzdmFZaVIwTzJzY3BxdkkxRER0dEJJdmJCOTdVYk03SXFpeEZKODlIRjVTR2RRVDVFN2RIdHJTRFZnOTJjN3RQb3FtT19fWG9WOWRJQmJXTFBWMlNmNG9Xc0wwVkM2eDFjSWV6MF9SWFZKcUZtVU0zVks1Y3VzMHg2N19oa0ZMSDlocWxidFdhRlg2eV9vVUZDZFc5YzVnUU9FTklwX0lhOXFwajRnNVFtaVpoLWNIbGZVWEFHOVd2RXBhcmxEaXVvWlduTWNody1vZjBLa2JRQlZJTEw2VW5NTHhMcHV5Vlp5eklfaXFYbktmSXMwVG9ubTdyUThGV3FTM3oz?oc=5",
           "date": "Sun, 27 Dec 2026 14:26:43 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بوضع جدول زمني لإنهاء إجراءات تقنين أراضي الإصلاح الزراعي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iTnEwR05TQzd4dHZyT0VqSnhOWThHNzVaTTRnMGxFTFBlQkZTTzQ0SXU4MHpINHY5bUd6SWRoVHRjelJLMkE?oc=5",
-          "date": "Sun, 27 Dec 2026 14:13:30 GMT"
-        },
-        {
-          "title": "ضبط 11 طن لحوم ومواد غذائية غير صالحة للاستهلاك الآدمي خلال حملات رقابية بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wOTgzQzJSQ1RRR2RNcUJNWERzUHNOSTlSaGluaDZMTDlXTlJPeC1ZQ2hyM0pESDB0Y0Q1OGtzWlJzY2UxUmc?oc=5",
-          "date": "Sun, 27 Dec 2026 13:48:52 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "5:45 م",
+      "updated": "6:15 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
