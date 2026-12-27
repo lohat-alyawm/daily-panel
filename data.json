@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:05:52+02:00",
+  "generatedAt": "2026-12-27T04:44:43+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,7 +65,7 @@
     },
     "cpa": {
       "asOf": "2026-12-26",
-      "updated": "04:05",
+      "updated": "04:44",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "04:05",
+      "updated": "04:44",
       "source": "Google News",
       "items": [
         {
@@ -122,6 +122,12 @@
           "src": "وطنى",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPMEpTM3NnNE84eXF6T25xM080cjVPYW40amVaT0lQT002RDAzWC03VmRNdlFIdVVuOEczUnNlVjEzYWpwZVEyXzZDbk5EY1ozUDB0NEVucXIwcTBMOEkyUlZ1bThPSmUyRUV4M0NLb0Foa3o3VWczUW1PcF9IN1plc0RFbkRmcHJVRGJTeVlHZDc3S0gxWkU4cUswZFVyY21jVG5RTXl0Mm82aHdmdUEtX2o5cTVqM2wwQVhBSGlpNUFtalNWRDVYM19Fei1OTldJanJFZ2pCU1NLNjNnc1pua3l0NGs0QmxXaUtRY2puOGhKNzlkWGFLajMxSWZ3X1RucVNBZVpaZGFDNmxBNUo2QWpMeXQySGN2WEsxRTkyMUxrQVZfclFMQzdpZ1Q3ckVMbkZ6VUktN3lLSW9vLXRMMEt1RXd6bXBPTG5YUWlWY2w0QQ?oc=5",
           "date": "Sat, 26 Dec 2026 21:57:28 GMT"
+        },
+        {
+          "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
+          "date": "Sat, 26 Dec 2026 16:03:00 GMT"
         },
         {
           "title": "الأوراق المطلوبة.. مكان وموعد تسليم ملفات طلاب الدمج لامتحانات الشهادات 2027",
@@ -140,20 +146,20 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUHJ0OWtNQW9ZUmh1Y3VhZzQwWFNkQ1lPUG5YYks4VEZCdDAwS2JWRFRzVXJXT0ZmRVVSdWVBMGlwcXg1SERBY09zWlkyWTlKM0t1a1ZYbENySnVEVXc0?oc=5",
           "date": "Sat, 26 Dec 2026 11:10:00 GMT"
-        },
-        {
-          "title": "التعليم العالي تستعرض حصاد منظومة الطلاب الوافدين خلال عام 2026",
-          "src": "الاقتصادي نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaU5JZ19BTE1CUjcwc3hGX1lFb0VJSEY4cmhMMEppN1Q3ckRfNDVkTWUyR3FQZXV2a0F1enAtNVFST0tIZWREb0RnTXloVDRRck0yQkhVSlhQN1RsNG5JVGU5MGszODhsMTlwQ0VHYTFQbFd4QURsRFlmQmZRXzBmTWN4VTJCZkVwWVBWTkh2TWZBa0dlUVcxeV9nck9PejV5QWNCWHZiWXlxWi1PNUJrdnYyTkpvaGhORzlYdXd6cHF3N0NDcjJvcFBxRnNtcndkRVNuWFJscGRwX3ZMMnlpX2dVUGdXX2RzMmp0UVBzcThCcV95MU5BRkpwOTIza3FRY045RVBGN0k2THNOaXcwc01HYk5qWUdCYVAzSWREV0VDdVFmQkRXbG1sczh2WkRuSzIxQUFGM1JYVTBza2FMa2tCOXpWb1J3?oc=5",
-          "date": "Sat, 26 Dec 2026 09:20:59 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "04:06",
+      "updated": "04:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط عامل أشعل الخلاف مع جاره وأتلف سيارته بسلاح ناري في المنوفية",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zWXpzSEVjeTc4X0p2cDdUQUlwU2o1dUdHN3pySkxUSXhKaEoyeVJnbllLMmxhUkl6V3Z2eU0yUlY1ejFYSDU2cHhnbHE4QXFxTGc?oc=5",
+          "date": "Sun, 27 Dec 2026 02:40:58 GMT"
+        },
         {
           "title": "التعليم العالي: مستشفيات جامعة المنوفية تجري نحو 2 مليون تحليل طبي خلال عام",
           "src": "Masrawy",
@@ -183,18 +189,12 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0RsWi1VZjBmdlYtRDNYUDB0cEY1TmZ0Q1JGWTIwQkJmRzN2OE9GLVhuVmZxODhlRmJVN19Tb1NPNVAyYnhWZjRyT1VVblpyVnhGS1htMjUybTRpQ1Bv?oc=5",
           "date": "Sat, 26 Dec 2026 19:51:00 GMT"
-        },
-        {
-          "title": "أسفرت عن إصابة 5 أشخاص.. ضبط 6 متهمين في مشاجرة بالأسلحة البيضاء في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5Ym40YTVuVTRvQjZBSXNxWkQzd3hBeTg1UU1ydkJOMGxMc0Y3SFpmdmV2UjhQZFZwaF91R3p2N2ZONDlrSU9VVm1vTVRGMmdwc0poU1JXbm1CbURmZ0FV?oc=5",
-          "date": "Sat, 26 Dec 2026 19:45:00 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "3:45 ص",
+      "updated": "4:00 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
