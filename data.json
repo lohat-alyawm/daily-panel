@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:32:05+02:00",
+  "generatedAt": "2026-12-28T01:06:57+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "00:30",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -70,10 +70,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-27",
-      "updated": "00:32",
+      "asOf": "2026-12-28",
+      "updated": "01:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "مكافحة المضاربة والاحتكار.. الحكومة تخصص ميزانية إضافية لمراقبي الأسواق",
+          "src": "مدار21",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55aDE2Q1VmeG53TlFIcEhqYWREQVpYaW5fTC1ZdV9HM0ozOThoWkFzQ002WHVpbTE2STVRaWt3SFRtUENlaWc?oc=5",
+          "date": "Sun, 27 Dec 2026 23:05:42 GMT"
+        },
         {
           "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
           "src": "برلمان.كوم",
@@ -103,18 +109,12 @@
           "src": "Aabbir",
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
           "date": "Sun, 27 Dec 2026 13:00:04 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
-          "src": "inews.ma",
-          "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
-          "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "00:32",
+      "updated": "01:07",
       "source": "Google News",
       "items": [
         {
@@ -159,10 +159,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-27",
-      "updated": "00:32",
+      "asOf": "2026-12-28",
+      "updated": "01:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "الحماية المدنية تسيطر على حريق في نخلة على كورنيش شبين الكوم بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VRnJGM08xQ0cxU0xTN2ZXajJTRXlwWU8xd1FybHFFQVAtWHotSlNrWE5oSUJoamd6VXNlcE5DVmN3NkotWXc?oc=5",
+          "date": "Sun, 27 Dec 2026 22:33:52 GMT"
+        },
         {
           "title": "«التموين»: واقعة فيديو مخبز المنوفية قديمة",
           "src": "بوابة الأهرام",
@@ -192,12 +198,6 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cVJfUXl5MWR1NGxhYkF1Wlk3aV9xZkZlVmVOYm90WEhrTS00cC0td3czektaeGZIYWxxV05XdG5fWk9fVkFCajdrdG5vQWE4SVE?oc=5",
           "date": "Sun, 27 Dec 2026 20:58:22 GMT"
-        },
-        {
-          "title": "وفاة مسنة من المنوفية أثناء توجهها إلى المدينة المنورة عقب إتمام مناسك العمرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HOUh1cm9GYkVPYXBqaTVzbE5Za09QdUpVend5Y2cxbDFRZGc1MUxDN2NrRV9FM19nVFpodWhHUUg2NGl2WWlj?oc=5",
-          "date": "Sun, 27 Dec 2026 20:58:00 GMT"
         }
       ]
     },
