@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:02:50+02:00",
+  "generatedAt": "2026-12-27T08:47:34+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · صافي"
+          "value": "11° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,13 +59,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 10° · غيوم متفرقة"
+          "value": "18° / 9° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "08:02",
+      "updated": "08:47",
       "source": "Google News",
       "items": [
         {
@@ -108,7 +108,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "08:02",
+      "updated": "08:47",
       "source": "Google News",
       "items": [
         {
@@ -130,6 +130,12 @@
           "date": "Sat, 26 Dec 2026 21:57:28 GMT"
         },
         {
+          "title": "مصروفات التعليم في مصر تكشف «تفاوتاً طبقياً كبيراً»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMzJkZ0h3cWFEMzFGRmxxa1oxTm1HMzZKSnRUbzQ0eFc4YWdfRVVrTjRrdlVkYWY2S2MtcmtzcFJHZ0FLSGV2eFdkWTFUQWZsbzRXUGt4d0hFcnRIUS0yODhmbVM4YmxLUlhsVTlHUjlPM3EzM0xTbFRRSjVhSnp5bFF2UTdEU1hLazcySjIwRlZCb0dzeXNMZXlWMTZ3OGpsQXBrVEFnWF9sWW5sUFBWQXU5c2NUdlB3dWxkR29zT0Q3ZnBIZFRubVhqdXB6TjA3am9UNUlOclFJS00taWZ3d0k0azhpZWVFRGlwNnNEVk1UaWUtVTVJSTdreTZEanRTOTU5T0JFYmo2RVBubGw4dHdleGNoWEVfVWd3dFBGdUlIcnd6VmZkRHNWRzRnT09XRndaT1BJc19YS196RmQ1MG5rdGF1NmVDN1hxeWtRbC1FRjV6S0Vmb1BVNklGSEl3LXdqYXIxVS1vcEU0cHpuVEVOY3R3MFQzb2VXdWpBSC1SQ3JGdzhlb2pQR3JFbWVYNi1YZzhnSUNwWHd3NS1oNlRRRFhqZTREU1lMMm5ISmU0NU9sRUx4YXNLdk0zZ3dYdkwyc2hVQ29Xa0FBcDg3Zm44RHVzZDdBWVJOQ3Vyc3NLTkF2UjVwa3d3NFE2Y09WWEpxWHhGeDJINXYxWFJYRXJ3RHZiTEk0T1lpcE5WVUxPUFNVNE5OOTkzWFVsQWxfYWxNZ0dYNkk2aWJwT1Q3ZE1QMEZIRHdhQXNzRjFkeXdSckVDTThQZzBlN1U5eFA3WEt3dW9Dbw?oc=5",
+          "date": "Sat, 26 Dec 2026 17:37:41 GMT"
+        },
+        {
           "title": "قنصوة: استمرار العمل لتعزيز تنافسية التعليم العالي المصري إقليميًا ودوليًا",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S2JmWktXV1pvOC1MNkFMMXZCaTY5UU52OHlkX2Uwc3lGNDh3anNCTERTcTVJMHdvZHZZNGNQNmhucDhlN2Vtcm9uVnl4T2pUS0loajZ5RDRpSVNEUkRj?oc=5",
@@ -140,18 +146,12 @@
           "src": "صوت الأمة",
           "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPaTZldmo4Mi1hZW5tS3lWRUlmVWtfVlIxOVNHdHM1MVlBM3QxSFYxX25WbHlESUxpODkwd0dLNWF6TDFGZVQxbzltRjhiQnhZZlc3b3REQkZBNmd0Tk9ZTXRpeXFXaHBfejZDT25xNzN1dkQtTTgxZ1dyelhENE92N3FmVjZRVjgzeXpOc3o5Tmg1X0ZBSUliRVYxQlRPYzdfZU1FLUxUNzZBRU04NTZUdi1wWXdYUElBY2VWWnlCcjVsQ3FoSkY1aUFmaElneV9XcURBVmdUZlRJMW9Oc1NRM0p2aVF0ZkNMQW9Tc0JPVE5BbU1NZnNWb0ZvTjZCS3pnU2dpSWR4ZjcxWWU5aHFpMVlKalJHOE5KREU1cW81d01pVEF5cmNBQTZVcDlIMVFYeVREZy1QcVFXaEZrMUNrMmNvREJmY1F1dGs2MWV2TDhJVHNxWkEzSHRUMGpvdGFXc013QkdteUZRWWpsUzkyYVUwMG5QUmlNOGptTjZwQ2c1MEV5cFhfY1pIR0ZuS3NJNUFRYmx0ZHQwTWRPRTloQXE0MUlFUWJ1NU5MNGhkd2N6UFQtb09nSjBYSVMwbnluLU5jcjh6bFREVEpSNkRPVnRZc0xfYkdLZmhFbFpIMlh2akFzMmlhM0tzZy1ES093ZDZrRVBockY5WVBVai1rVTZwMy03bElDUktVdFZKQWw4aGotUlVfd0wzUEdjeWdWYmJDamxCZjlQY1NvcVRsV3NnTGdCS0UzNTNMRy0tUDNmUQ?oc=5",
           "date": "Sat, 26 Dec 2026 12:27:00 GMT"
-        },
-        {
-          "title": "حصاد 2026.. جهود استقطاب الطلاب الوافدين وتطوير منصة «ادرس في مصر»",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPQ1g0Vy1NX0l2S3NFS0V1MW5jcWxPd3llby16bk1wR2p0Qk95MHZXTXJrMXJibFNadmFtSUtNZkNkSk82UWpiQ0tlbk1IM3lTemtwaGFDYjQ0b1BPSjMxQ1M2YXZXbWNwbDlkZ3duRVNSNkx3X19nM0cybzh4TE9kcm8tczBiRkR3V3d6ekh5Z1k2bnJGNGZibWV0ak1yZFA1YmM0Z0ZmSHFtSmNHdFNPVlY4OXFYdFQ5enlSdEFFU3hlSzBxa0dUZzFWaEdLNU9yWnplanBSSnJqemZvejlrcXNCZXNiSVc0QzRJOHIxTFIzbjNydkdyTldneUJ0eGdGVl9UU3pYVkpNZkZEMkdZa0dEQ1lyQzZhcDlrU096bmJrUEdlNzFNZFRLY0xJNmlBQkt4RmVJVXNIQjMwN19rRUxDQU1aNmhYWTdQZTEzSmtPRUVETXl5YWlva1FiU21UM3ZoS2dSU3YzM0xhcHZpQWZVMWlvNTRseDk1S0pUZVdkWWhjQUtRWlpzN19zUDA1RGpqTFRjQVpUZnJ6Q19CMEJIMDMtVXA1M0E4OHRvWDdsZ292S29TSUM4MHVMZkVTY0xkVkVfTk1TRE4tUURiOUJNWXdvaXZWTnRKWndRZUQ3WExBR3FWYnotMV9TZXpwWE9BNThRUjBvOVRhY3h2QkdGZlc3RHh5T1dHR1dsRjdacTNDNlJVX0lLQjgyOERoT1I00gGoBEFVX3lxTE5wcnRPMzRtYjlEYnQxbGhaYzBFbWp5SVlBSWlOdXJiSHVWOGk4SjhXNDBFNlVjOVhTZkNKQ1lCYUd0N2RVd2YzVG9mMzJqaFNHYWxDSUJXUlRlU3VNSlhhd29ZZlZQUXlSWUs1ckR0UkZqdWVSTTFoaG1DU0s3cDA1RHZxWUF6VTJUZmcyR2N0eHhJSjVQdFZsV19vWjJ4STVRZUZBS0tRam81Z0p2N3V2cjhFX1pmdTFvYTdCbm5zNjFFcGdyM2tUVkpiRTFfcFVwNnNMOW16djJBQmlucUhyZ2ZLcWdEVV9kbUhMMndFeFB3T01WUmhldE51MDAyOE1yLS1ob0pkMG82UkJiR28tSWJwRUZWZENFRndPQkxWMms4R1pnNXFESkZGSUJqb1VlYUt0b3BKTlp1SmxLVmRiczhrMjRRVUJUX09OQTdNbXdoeFJTZ2lJUG5SQ0M4RWliaEpVMlVveUxEc1JVWTY3ak9sMkpKVVdfUWRPNHo0NVBkcUNjQmpvaG1oY0NQamVMNnkyS3AtdGxYTzM5Y0YwaVpSTHl4R2xZeWVFVGQxWXJNQnNxNld6Ti1uU25XUThGMV91cGxZTzZFeFJvOEd0T0NqUzRES3dXSWtmNWNDaEJuT0NWMXdfNzJmYjViR1BVUHdiM3QyQ3JCVHlOUmFMNlR4R3VVR1BoNTUzOUNaWUJuZkVaU2Y3R1FxeWRwb0gwNTZXRF80OA?oc=5",
-          "date": "Sat, 26 Dec 2026 12:16:58 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "08:02",
+      "updated": "08:47",
       "source": "Google News",
       "items": [
         {
@@ -173,12 +173,6 @@
           "date": "Sat, 26 Dec 2026 23:30:00 GMT"
         },
         {
-          "title": "من مشادة بين الجيران إلى واقعة موثقة بالفيديو.. كشف تفاصيل تحطيم سيارة بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkFxN1laLWFfZ0E4S1loWFFqeXJrajN0NmxCR0JfMWlBWkpKM0ZFZDNzRnhoeF8yeDFVcG1EUU9RMm43RFJfNVZiUVoxV1VsdGJ1ZXZn?oc=5",
-          "date": "Sat, 26 Dec 2026 21:58:00 GMT"
-        },
-        {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح محدث صوت بسبب خلافات الجيرة في المنوفية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MGZLZnEyYmN4UXNVNVFHbmdrcW92NHQ3LUxEdTN1bHNyaUJETEZMeTh0aFduM2tySUw0QkFOdS1CZGprMEt3?oc=5",
@@ -189,12 +183,18 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
           "date": "Sat, 26 Dec 2026 20:37:02 GMT"
+        },
+        {
+          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
+          "date": "Sat, 26 Dec 2026 19:58:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "7:45 ص",
+      "updated": "8:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
