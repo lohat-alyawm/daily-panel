@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:29:03+02:00",
+  "generatedAt": "2026-12-27T18:07:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,13 +45,13 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "17:15",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي تقريبًا"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -65,9 +65,15 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "17:29",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "مواد فاسدة وبدائل رخيصة.. \"حماة المستهلك\" يحذرون من الغش في مواد غذائية",
+          "src": "LeSiteinfo.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPMTZ0WTQzVHhxc3Vac1A0VWExdlEtWVp1S0R3U1FBZ29RYlMzUDU5dkw5akpOZkh2SDZxY0V5SG5XOVpLeUMtUExJYXBQckY0ZW9ZVGlHSnF6WGw4a0l2NTFITmpTM19aamowUUdKTmp2YW1xcl9RWlJNajlEMmptZHFFejdXM0puMVlQaE4wdkwtcVhtSkVBa3phQ0NCN0g1enNSZmZRNHY2YURoSkZQVzVIUWhERW1UejhhLXdDWU1SQk9lcHZ0VDJVMkNZMnpOQUJ1ZVY4Mk9YTlRiOHlSZVJzMW80UHJpMlFhdnhIckdfM0NTaTJvT0IxdXdvLTh4QmhSUjlPN2ROMDNQZlZfOWFQemxKLXZ2N3NmOHp6WUt0LTR2TFEzcGJyU1Z5ZGlfTTk1MklaQ05TemlYa0g5NDV3VkxlbjVJVW9XbUtOR3UycVBCV3Fv?oc=5",
+          "date": "Sun, 27 Dec 2026 15:35:23 GMT"
+        },
         {
           "title": "سلامة الغذاء تبحث مع الخدمات البيطرية تعزيز التعاون والتكامل لحماية المستهلك",
           "src": "الهيئة الوطنية للإعلام",
@@ -97,18 +103,12 @@
           "src": "inews.ma",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBna3JzMUtyMHV1SnhmWHF6WHNkc1EtdDRDR2tXUXVFaW9Ma3NJOFhLbEt5dWR5N3J0eWRoTlNyUVNNa3M?oc=5",
           "date": "Sun, 27 Dec 2026 12:13:41 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
-          "src": "Achtari 24",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUXNKN2JfektCZ0p2eGlQUWV0aE91bWZxQXJZc0F1NTU2SEtvckdWR0ZsUGI1cDEwR3ZMbERFa2pvU3N3NDhjU0lmQVJkSGRYWWRDaC1pUVd2TjJLMkxMYXp3bGVMdG1kd2Qybk1pUnR6VjMtbTBYdzJ0VTVxY3FxQmxlb1RmVFBia1RHZEh3bkxuZ3IzOEgyVjExbTBCUC1SSWxuV3A3R2Z0MDVSY01VdkctLTlPSGZ0eDFJYjFQbklnNEozZWdXQm44bDlVclZVcHZ5cUlRZGp6VmNNekpEcmF2OXl4amUyZ1FEM2hwSENZMU1scmFNMUtKNzQ5S2NHOUV0Z2xydXJFc0Jrc2pxQ1ZrRktXa1BhSmdpeTlqcFR1Mlo3bENOR1puX2drY2NJR0hTUVJTZF9PZGdZcVludlZwaVZVRTEz?oc=5",
-          "date": "Sun, 27 Dec 2026 12:07:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "17:29",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -154,7 +154,7 @@
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "17:29",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -197,7 +197,7 @@
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "5:15 م",
+      "updated": "5:45 م",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
