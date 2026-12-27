@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:05:55+02:00",
+  "generatedAt": "2026-12-27T05:44:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-27",
@@ -45,7 +45,7 @@
     },
     "weather": {
       "asOf": "2026-12-27",
-      "updated": "05:00",
+      "updated": "05:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -64,10 +64,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-26",
-      "updated": "05:06",
+      "asOf": "2026-12-27",
+      "updated": "05:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد تحذيرات مرصد حماية المستهلك .. هل يمكن للذكاء الاصطناعي استخراج بصمات الأصابع من الصور؟",
+          "src": "SNRTnews",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVF9UbUk2dDlnR2VYZm04RVJfSkdQSHV0bFFCdnI4WlZaVk9OVWZfeTBQNHFEX2ZBbjlIaW1jLUdUT2lhMzhCQU5TR0RKSUE?oc=5",
+          "date": "Sun, 27 Dec 2026 03:38:32 GMT"
+        },
         {
           "title": "«المستهلك الرقمي».. حماية الحقوق التجارية في الكويت بضغطة زر",
           "src": "جريدة الأنباء الكويتية",
@@ -97,20 +103,20 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdjY4cGtmN3lzWVJkeF9MeDJxRjZUbTZPYVlTRzBNZnh6MkJHVm5sdWhVQTQwVm5MOUp4MFhrZDQteE5mS3ZfN1lEbDdQMGdfTGRhS3hzOHE5eVBteW1xNE93ekdVMTdrTlk3WTJDUzZkQzduemV2SExBSkpsVzZrelMyS2UzdHVPNlZBN25iX1QyOEJqRER0S1I2MXNEU2cxODh3ajNKWmdTbkdsTGw5RXpDUURUZnhkd0RGX1gtMUU0WG1LYnJpVGw0NzcwTG1UbjFmWjR5bno3Q0pSRXBjTWFTdElNRXNUVkZsa29JV0ZWTlVORzJlRFJWQ1Y4YTZvOXkyTnFPLUhBc3czY1ZHWmlZdHo3OGVDeUpuYU1sTGdoN1ZROU5fbVFVM0RMTWhkamxCY2hJUnlGN1RWRjZnSlYzeTd0UjNJbUh4dW5LdWhoSjYxREZEaElBQzFtZjM5U0szLWtDNU5pT3F6dlI2LU1RWEVEQWcxaXIybXdUZHJ1Zk9jMWhfRDY1WVpta1VCLWY3SlExWjdGaVU?oc=5",
           "date": "Sat, 26 Dec 2026 09:18:35 GMT"
-        },
-        {
-          "title": "هيئة حماية المستهلك تعيد 39.5 ألف ريال لمستهلكة في مسقط",
-          "src": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5URUlVZFpHUmJLMGVnNm42VFJldk53M2RRYlBnS3ZrbEZLWjh5Y0hwQTlJMnBVQU9tc0lr?oc=5",
-          "date": "Sat, 26 Dec 2026 08:35:15 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "05:06",
+      "updated": "05:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "أخبار مصر : برلماني: ربط التعليم بسوق العمل «ضرورة» لإعداد كوادر مؤهلة ودعم تنافسية الاقتصاد المصري",
+          "src": "نافذة على العالم",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PeUxRQXRoOXF4d2h0a1FTdmRoZE1kU1VNQ21pWFZCVkdDM01FWG5EajFBN3Z5RU9QVGQwYk9URmpVa0Q2NWFUamhTZUFfdkliRVHSAVdBVV95cUxPOUdtUTlCREtaQ19LeExVSmZEeE9xeDlZVFZFSndJTWF1bVdTOWl4NGw1b21uX1duVHphM1hPZGFuUXJSekZmLWNoQUgtcUItSzRfenFmTHM?oc=5",
+          "date": "Sat, 26 Dec 2026 23:44:02 GMT"
+        },
         {
           "title": "طلاب الثانوية العامة يواصلون تسجيل الاستمارة الإلكترونية.. أكثر من 600 ألف طالب انتهوا من ملء البيانات.. التعليم توجه…",
           "src": "اليوم السابع",
@@ -140,18 +146,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPQ1g0Vy1NX0l2S3NFS0V1MW5jcWxPd3llby16bk1wR2p0Qk95MHZXTXJrMXJibFNadmFtSUtNZkNkSk82UWpiQ0tlbk1IM3lTemtwaGFDYjQ0b1BPSjMxQ1M2YXZXbWNwbDlkZ3duRVNSNkx3X19nM0cybzh4TE9kcm8tczBiRkR3V3d6ekh5Z1k2bnJGNGZibWV0ak1yZFA1YmM0Z0ZmSHFtSmNHdFNPVlY4OXFYdFQ5enlSdEFFU3hlSzBxa0dUZzFWaEdLNU9yWnplanBSSnJqemZvejlrcXNCZXNiSVc0QzRJOHIxTFIzbjNydkdyTldneUJ0eGdGVl9UU3pYVkpNZkZEMkdZa0dEQ1lyQzZhcDlrU096bmJrUEdlNzFNZFRLY0xJNmlBQkt4RmVJVXNIQjMwN19rRUxDQU1aNmhYWTdQZTEzSmtPRUVETXl5YWlva1FiU21UM3ZoS2dSU3YzM0xhcHZpQWZVMWlvNTRseDk1S0pUZVdkWWhjQUtRWlpzN19zUDA1RGpqTFRjQVpUZnJ6Q19CMEJIMDMtVXA1M0E4OHRvWDdsZ292S29TSUM4MHVMZkVTY0xkVkVfTk1TRE4tUURiOUJNWXdvaXZWTnRKWndRZUQ3WExBR3FWYnotMV9TZXpwWE9BNThRUjBvOVRhY3h2QkdGZlc3RHh5T1dHR1dsRjdacTNDNlJVX0lLQjgyOERoT1I00gGoBEFVX3lxTE5wcnRPMzRtYjlEYnQxbGhaYzBFbWp5SVlBSWlOdXJiSHVWOGk4SjhXNDBFNlVjOVhTZkNKQ1lCYUd0N2RVd2YzVG9mMzJqaFNHYWxDSUJXUlRlU3VNSlhhd29ZZlZQUXlSWUs1ckR0UkZqdWVSTTFoaG1DU0s3cDA1RHZxWUF6VTJUZmcyR2N0eHhJSjVQdFZsV19vWjJ4STVRZUZBS0tRam81Z0p2N3V2cjhFX1pmdTFvYTdCbm5zNjFFcGdyM2tUVkpiRTFfcFVwNnNMOW16djJBQmlucUhyZ2ZLcWdEVV9kbUhMMndFeFB3T01WUmhldE51MDAyOE1yLS1ob0pkMG82UkJiR28tSWJwRUZWZENFRndPQkxWMms4R1pnNXFESkZGSUJqb1VlYUt0b3BKTlp1SmxLVmRiczhrMjRRVUJUX09OQTdNbXdoeFJTZ2lJUG5SQ0M4RWliaEpVMlVveUxEc1JVWTY3ak9sMkpKVVdfUWRPNHo0NVBkcUNjQmpvaG1oY0NQamVMNnkyS3AtdGxYTzM5Y0YwaVpSTHl4R2xZeWVFVGQxWXJNQnNxNld6Ti1uU25XUThGMV91cGxZTzZFeFJvOEd0T0NqUzRES3dXSWtmNWNDaEJuT0NWMXdfNzJmYjViR1BVUHdiM3QyQ3JCVHlOUmFMNlR4R3VVR1BoNTUzOUNaWUJuZkVaU2Y3R1FxeWRwb0gwNTZXRF80OA?oc=5",
           "date": "Sat, 26 Dec 2026 12:16:58 GMT"
-        },
-        {
-          "title": "التعليم العالي: تطوير منظومة «الوافدين» وتعزيز تنافسية الجامعات المصرية دوليًا خلال 2026",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUHJ0OWtNQW9ZUmh1Y3VhZzQwWFNkQ1lPUG5YYks4VEZCdDAwS2JWRFRzVXJXT0ZmRVVSdWVBMGlwcXg1SERBY09zWlkyWTlKM0t1a1ZYbENySnVEVXc0?oc=5",
-          "date": "Sat, 26 Dec 2026 11:10:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-27",
-      "updated": "05:06",
+      "updated": "05:45",
       "source": "Google News",
       "items": [
         {
@@ -173,6 +173,12 @@
           "date": "Sat, 26 Dec 2026 23:30:00 GMT"
         },
         {
+          "title": "من مشادة بين الجيران إلى واقعة موثقة بالفيديو.. كشف تفاصيل تحطيم سيارة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkFxN1laLWFfZ0E4S1loWFFqeXJrajN0NmxCR0JfMWlBWkpKM0ZFZDNzRnhoeF8yeDFVcG1EUU9RMm43RFJfNVZiUVoxV1VsdGJ1ZXZn?oc=5",
+          "date": "Sat, 26 Dec 2026 21:58:00 GMT"
+        },
+        {
           "title": "ضبط عامل حطم سيارة طبيب بسلاح محدث صوت بسبب خلافات الجيرة في المنوفية",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MGZLZnEyYmN4UXNVNVFHbmdrcW92NHQ3LUxEdTN1bHNyaUJETEZMeTh0aFduM2tySUw0QkFOdS1CZGprMEt3?oc=5",
@@ -183,18 +189,12 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQY3dxMm44YVp0c2oxcERZbGt6V0wwVUxBajFGdXdteGdGSDVydHcyUVNoSkFqR1NyOTlsQUg1T2N5NmQ0VEQ4NnlYTFc5TGNoZTNPUWl4TUtwbi1UUktFNVZxNjRlLXhPb3ptWkRPQjJMYnpIQUI1UXhZRTFVUHA5NFE4VDdHT2RCNXZ4dUlOZFdReHdvejVRR3NSblZ5TklnbE1YYlJLWmRVNm9KRnR2ODhYSG5wWndYQnc5bW5kam1QSFRMX21nNmtnRnRxR3U3Y3A4M3JsalVSRkFtX0J0amdrVjgtSXNzM29hOFdkbWhiVXRoZzktUjdicHBtVUxYRmxjTjgyT3hJUUVENjNGM0lMOTlYbWYwbG03eVdwYV9Lc1F6U2dMa3JjUFJ2WU1aTDFIc2UtZDRHWWZ4U0lJbzBHb3NWRmExWHJLZHp3LVBmS3B1VERWUFU4MTZWaHFROVBPUV9mclhoM1JTcWtiU3NZOWRqNlBiOVdSSzZXX2JFWHYyNjlCMjdwdDd6Vy1UTE00cGpBNjRMRWt0RklBT2lKN0hFclVGemVNcjBKNzhtRTgyNjNfVU5uejUzNGJmVDhyMlVrZkRDUTRKLUlPZzJxZGNQOVA2VGFQeVhkcUNSV3Rm?oc=5",
           "date": "Sat, 26 Dec 2026 20:37:02 GMT"
-        },
-        {
-          "title": "ضبط عامل حطم سيارة طبيب بسلاح صوت بسبب خلافات الجيرة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TE15bFhvNzItcHlKRXFqR3hQQlNKTlRuNU5xMFhiQ1hHQzdrZFRDNm5qZ0s5ZHRnZTNOLV83YWExcGZ2dWc?oc=5",
-          "date": "Sat, 26 Dec 2026 19:58:32 GMT"
         }
       ]
     },
     "gold": {
       "asOf": "2026-12-27",
-      "updated": "4:45 ص",
+      "updated": "5:15 ص",
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
