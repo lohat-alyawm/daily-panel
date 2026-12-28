@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:06:48+02:00",
+  "generatedAt": "2026-12-28T15:59:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -67,54 +67,55 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "19° / 9° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "15:06",
+      "updated": "15:59",
       "source": "Google News",
       "items": [
         {
-          "title": "900 عبوة دواء مجهولة المصدر.. سقوط مركزين غير مرخصين لبيع الأدوية فى وادي النطرون",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNV3NUV29Mc0IzbFlyRlY5MVJpOC01R3B1T0lMS0ExTnlSNk81SlVrMWFmdl96WU56aHhDcENySDVrZ3AwNEZiaE44azhidU5LbUlBeE5sWGhsMmRQcGt2X2FUZG1QeGNxWGJNUkdTVGlnR28zS3FDNUF4WElkUUc1N1BPeGd0WS1MalczWDVQcG52UXhoLUtyRjZQalF3SDhHTDFrcE91WHcxMlJwTXNyREVwd0hQZUIwYW5pMEZqUTNpSHA5QWdrOUhQYUdSUDNnVi1XN3QwY3ZDN19NWW1Ick5KRHI1cGpxcVlBbzJIMFprUWMxSXo2UEdZLUVWQ3J0SkR4cXpRd3pQUE51NU5Rd1IxbnZFT1E5WmtuajVOSlZGSXVHMUk4cE1DNVJvdjlqLUE4SE41NFZlSHpuWHVGSWRCVkV3b0k4UlN5QjkwdFhjall6TEdTUmlSTEtfWm5uZGk0NGFsS09pTmRRQVAxd0MtLXp4b3NpaHJmdGNEczNUaGNBcmZkRmRteFBXNzZVNUNiMlZROFh4UHVmWk9oakctRnBTTmlnNnQ4OFM5TWFzY1F2NXRzaG1yLUdNaER0RWpZ0gG-A0FVX3lxTE9DT0wzaUllWWhwMngtT09waEdBZ2hKRnhxdVVCNTJNeV8tXzRrbVVIUXNNSllKOTh2MFIzY0tBdGRIV2ZaemRmbjNUZUF4TjVzR1VfUV9TcFpBaW53YmNITEFRd25BUW16a1F2ZjZyRjFJWV9lS3p2OG1lYWxsZkhWZDZsTjZNdldscnBaY0sxaFk3SDZqUmpHY2xyQkQtLWxnSjdZakZMdk9kNWJZd0dFNXcyNDgza3JTRmo1dC1ycnNkTG5walpRTVYydDdsczliREk4cnctYk00dG5OM2NJeGVXYTgyV3E0V1NXTjBnYXBzeWVTdVF3VGFIdHVMaHQzZ3lfZjNJem0xTzdXQlk2emQzcW5jUm5jYVU4REVfLWI5c2Jabk5UcE1tdk1LcWVnOVpFNnRHeXV4cUhrZUY1RDRHUWJxb05EZ0VLY2l0WGhCTUpSa0FDTEJicTdEMjdYUHhweVltRkpoUHdnRjRRczlYenlkbkFTSHY4Ny1MQWtvNGduT19YTGNmVlc1WF96RnVjTDlMVHlvZ1F5aTZFcXV5UzhwREVmMENYazFlZFJlS1MxbS1XbXY3MmxB?oc=5",
-          "date": "Mon, 28 Dec 2026 12:54:00 GMT"
+          "title": "\"حماية المستهلك\": ضبط 975 عبوة من الأدوية والمكملات الغذائية مجهولة المصدر داخل مركزين غير مرخصين وصالة ألعاب",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40bGZOQjJDV3dMaV8wcTJkLWxPdnJ1dV9nT0gwQThuaHUxS2pYZFdqaGNvZ2EwMkg2YlkzRzFJMmZDZkNUa1hqWnlxbnhhOGZlZ2c?oc=5",
+          "date": "Mon, 28 Dec 2026 13:40:10 GMT"
         },
         {
-          "title": "حماية المستهلك يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4RFM5bEtOeFZQVDNNVF95ZFdVUGluSXpIdk4wRU54cVk5RDNtRmFvM0hGQ0F5bzhTbnoydmFuRGhxakRnbG1DanFUVTE?oc=5",
-          "date": "Mon, 28 Dec 2026 12:50:00 GMT"
+          "title": "«حماية المستهلك» يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
+          "src": "أموال الغد",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYTVyYXllMHpYcV9pd2dGTVdZMHpxQnJSMnhRQXN2S0ppemlLRXdNaFNtR3RLOWxjMXNlTllBcUFoZzZ5NjZWbElheExUTHJDYTVTVkUwazF3aGF5UEZHU1NFTW1ZbWE4SlpDaGI0MXlKVWJXN3JVT1NadmljemVvTmphY2hWM2N6MFBUVTZzNjBiRzNNa190RTdYLU1MWXY0eThsR0ttWXhXaUZObW5jZkVRLWhJYUpiRmZMNXVOcERUQ0I5VF8xSXh5V2o4YkxzODIyMlFfMVR2ZFZuMmx6ZDBOcXpsOEh2MWcyM2ZNLWdsUUZfT0ZTeW51ZXpMSTRWNTU3X2VrQk1TNXdPQndRaVRwY2l2WmwzdXhZenREczRqUlIxS3NuVjI1dElId3NxbnoxcUlTYUhTbm01X0RfUg?oc=5",
+          "date": "Mon, 28 Dec 2026 13:24:35 GMT"
         },
         {
-          "title": "\"حماية المستهلك\" تتلقى 3917 شكوى خلال 2026",
-          "src": "وكالة عمان جو الاخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NW1LTXhaZmM4N2Q0TnZ4UmYzV3k3c3NCWU5CRnRJZmlyYjVyS1ljZEhCV0dOWk94clM5QkQ1OEZ4UU5lME11SkhrRlRsZw?oc=5",
-          "date": "Mon, 28 Dec 2026 12:35:38 GMT"
+          "title": "هيئة حماية المستهلك تستدعي 1,457 مركبة من ثلاثة طرازات - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNc01ZSjZOMDJMSENfa1FkTV9jaFFhOWxNb1c0STdtdTAxRGZPQ00yaHBHWnRrN1Z1YlVHZ2pmUDhuZXhBMVc3M1RyVlJ4OUxKWi1aSFRlS3QxaGRkMWhBeURzaEdfVklqYU5kdktxLThOeHUtTDBlWHhCaTM3ZDJoeEo0VlUzQUluZWxWUkNiSHZmOXZFb3lMeHh3Znlsb3hhbFgyV2dMTVFNYlJBZ3FrQlhiclItdXZSNU84UFRXdGtQdkItWjJneVotQ18td0lMU1ZGeXB2ZjR3MUVJdzZpeXZLamxERHJNZGdEOW5hQVJoY2o0aWw5cHhFUDZZQ0hoUUZSaWEyRVgwSDF6cHpHaFlueFBVNFFSQnJaT2V3QmZmVVNWN29rV3B5WVpJX3QwX0ZuT2UwcURSZEVNSC12cDlwQ1F3UmFwWGgzSzNoU3V2eDFiRjZJNlBKemJTLXlpcDBOZ2JNT1E2YlhTSHJiOG1zU0pneE1DeTdNV1RGa1pnanJxc0V6dWI5RVJKOGZnQ2ZVTWl3cWI5VGFrUG9kb3hEWQ?oc=5",
+          "date": "Mon, 28 Dec 2026 13:22:20 GMT"
         },
         {
-          "title": "ارتفاع شكاوى حماية المستهلك بنسبة 114% في 2026.. ومعالجة ملفات بقيمة 27.58 مليون دينار",
-          "src": "رؤيا الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uTzE2NVM0b1hOSHNHMmt6MnZNbDV2ZTFGc182c0tFS1QwMUg4U0FnZnJQamNpZVpyVXpoMDJHV3lxSVFEUGc?oc=5",
-          "date": "Mon, 28 Dec 2026 12:14:01 GMT"
+          "title": "حماية المستهلك تضبط 975 عبوة أدوية ومكملات مجهولة المصدر في وادي النطرون",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMDB3VmI5SWVxTXBzdW03QWx4XzFvQm43bC1oWkN2NlNvekp5aWRwd3dXWU52WHdldHJ6em5EOTZ3cWs0X2hyVURCY215VG9KY0stWjdB?oc=5",
+          "date": "Mon, 28 Dec 2026 13:19:00 GMT"
         },
         {
-          "title": "3917 شكوى لحماية المستهلك خلال العام الحالي وإعادة 1.91 مليون دينار",
-          "src": "أخبار حياة",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPNVl5aXhseTBBODNvUGxTb2dCbmpOLUFNWkhpQU1raHF5QmxFN0h6RHJ4RTZDZ3VjT0cyUm5INTRpNXBNa0oza21MYVU3T0lBX1o3dTZaMmVzMXBWdEhjZ3plaUdLWDhweXphdThObzlLVDFPYkV1Z0E3M3ZJNjFfaEpVRFUzeFdqN0NhaW5rSkhtd25NQTZPUVZZV3BiZHM4N3RCemo5VS03cWdfSFlKVFh4aDJncllOeWlwdVdXNFJfejdybGh5cVVtcmtONG5ubTBtc1dNemVHQUlyV1Q4dWJJZnVOQkctVVdRTGgyMjRsRUJIZ0lPLTdkM2FUMTdUZ1VOaTVYZ0Fsb3QzREtUR0d6aTN3M0xPMEEtMEk1clAwYTNIT21aLUpUSmd5UENTUWRwVnFYbW1uRlNkdUF5N2tfcjNsSWc5VEVNSw?oc=5",
-          "date": "Mon, 28 Dec 2026 12:10:24 GMT"
+          "title": "900 عبوة أدوية مجهولة المصدر داخل مركزين غير مرخصين.. وحماية المستهلك تحيل الواقعة للنيابة",
+          "src": "بوابة الغد",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5xYjVNbDZzREZ2bVFlc3dDTmhOWFdISHdrYi1hcFBaLVhqZGVhT2VfbkdXUWNiTzlkYllhTWwwMzg?oc=5",
+          "date": "Mon, 28 Dec 2026 13:18:49 GMT"
         },
         {
-          "title": "نائب أمير نجران يتابع جهود وزارة التجارة فى الرقابة على الأسواق وحماية المستهلك",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPYzdMNUlpVG5qOFBzaXpiNUhBdERTTEsxc2VOUFQ5R0Jfck9pbDRaaE5xdFBoTHdtY2tub3FQWF9VSjB3eFh4X044dy1lYkd5X2VKQk5YcVZXRGJ5cWxBdEdzaHpiQlJfZUY5VzNiYktlUmZiSlpacldla1NzaTVCQjR4cWJsRkUzbFg1RnNUSWFHYmJFT1IwUU1fMi16UWFDQlVGZVN3WnM3Q3R6UkduQWltTFdhQzZWSUY1UmFta0EyS08zOURwVGR2MUx6V1BhNmthRVdzN2NCYVdUWWVpdjdHVFhjZjlRc2t6RTh0WVNPcmhqTUJJTVZGa19ZY2hidUlMQW56V1lzLU4tRkxYaW5qZmJxeWl4NWR4MGhzcG1UWjViaU5XbExLOTkyMHlSZk83cWRZYW5adURyeHJxTlN3aHpzNGVGcGswY3k4Skc2R2cyVnBXdHgycUpib3BSdFE2TFhoX19JeXVHZDZNNV9yOEhnRUp4WThsbEpNUlhJRGFhTkEwbktpSVVHOTRpMlFGZkk1bVp2aDZZYUQ0VWoxb19yMVdpRVlzcXFjN2ZucHVGZGdSMFB5aGlRcjF3MW5WUWhRWElXRlVLY3UtX2FNQVNwVk3SAdIDQVVfeXFMTXdvbENRNU4zcnlpcTBYZ0VoNzQyX2ZhNFVKY3BKbnRBZ0NLR0h6bDJsWVltekZ1S2pNSU9PeTByd29fRmd6VVNEQlpZSUpSYjFqUkVGTEtVb3Q1SDJseG01OTY3SlZPdkVHZGc2aEMwemFCWi1rSi03V0J6X2NjZVk0ZWZILTkxbDM1UGx1dFcyTmNyZ295X3lndnRyN05HdVNqQjdFZ3pCc3VxMThCZ1lRU0p6SUt6U3JlYVJWMG5Qc2poUXJvQ1JtRVdrMWwyNlR4cUYzVGF5YVJ0bXpWaUsyWFRiTjhtNUVwWUxOcVVPSWxsVC1HT2tmUUxyVDl6TU1KOUF5MGlnT2RmaVZkTDhaTzlVNEMtdkY4Wjc3b1ZEVEFGTTVTa21xY28xQTJueTZsVWU5dDJFME1EX3hYMzZJeF9PdE9HV2gxT291djVNeVNrU050TUdfUFAwVUxma1NHRDV2YnZyUDh3S0RsZ0I5bFpEZGRiTE1ZbHFQQzNSRmk4dnl5bkF2VnN1MFJqY0lCQUYxQUd6d3dEdWtuZU5SUVA5VTEybElibU42SGpZX3MzYVBDYVk4eU9VR2pvMTZDRThxTmJCS2s1Zm9HM2VTUQ?oc=5",
-          "date": "Mon, 28 Dec 2026 11:46:00 GMT"
+          "title": "ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بوادي النطرون.. وإحالة الوقائع للنيابة العامة",
+          "src": "العالم اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Vc1RwLXppUTd6Z0xUX20wT3hGMjN6QjRxcVNiWlhJZk5UemdSNHROYWNESnBPM19WRXlEN3gyeEMyM1huaWc?oc=5",
+          "date": "Mon, 28 Dec 2026 13:13:33 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "15:06",
+      "updated": "15:59",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +160,27 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "15:06",
+      "updated": "15:59",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتفقد رصف طريق دمشلي – الخطاطبة والمدفن الصحي بكفر داود",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxORkZUTTNCQ0RoVlA2VDNxOEVsem9MaVp0QXJzTjdtOXd4QVhjMXJYZXExOEFPVFFQSi1KN1MzRU1pVUdMbmdFWXNYeHlOVFItRVlIM0Z3LWxGX0tFcWJrY3lfVXJ4SHhSTkpaSXlKcXlNSDROTlRMUFQ0ekVrcmozd0ItS3VYbW8tY2pxWW92WExZejUxbGpCRWx1TlRFTWwyLVVJalV2OVV5eklMd2hpQTJtMXFJcUxlOUllalBHQ0FVTDk4R2I5bHE3TXBMVFhIUXFrZWhIbkdwQVAzYUZydU9xWHFhejRaZFlUTDBjM2tlR0p5ZmhWU2huWjBUVW9QeTFMNEhGQ0hZTnFQcFNpbHhSX1FzSWJGcm8zR05YLXQwM3A0V2JBamhBUDQxYXRhaGNMOTNERGZ0anBrNnl5eXJTMXVibkhiVk4yTDlVbFB6eXZMWmVYak1OdU9XVXNFc0NHeE0yRU5MdGZRZ3hhSjJ3eW80THpSb2w3QXliNFRiZERSanhlNXVvbVdsdm4yV1piREotSk9WZzdqNW5RUE9Kek1uZElwVC05Y09teUNHRkhGYkEyS1VyLVlZbXVZdEdEMFZqQVNVSXowWWRFMEYxQ2c5UE14a1dRWHBYZUZqOGFaaXpuV3N0TU4xbmJVZUZrMFY0UW00YUlUTWN0cUxXUdIB_gNBVV95cUxPdFZCd3IxT1Q3eWY3R29hcGNjc2FQc29ZVGV0VTlBQlphdVNvdUQ5UWRyZHNxQXlRdTRnWXlLRU0yRWppWmQ5VkNkZExwOG1CZ2VCaEtKbXJLWjR6WG9wZEFzcjhWWkNzSnRiZzhueE5fTGxiTUVtNV9Wd2pyZEhOS21UWjR4SHIybDFFOEpNTmxJUTZ1R0ptaE9xTWo5QTlWWHN1d1dmNHJrWXd5WUM4M2xQWVppVnNGZXdTdVpaMUNOMXZGXzY2eEJmSmlONHprS0x0U3VDeUZRMG51RkR6SnFhV1FCRzVsVGduQlZFX0FkSHJsTFlQWmt2b3UtTEp6b3N2VldHSms5UzhVRTdGdkZZLTNHR0t4aWhjbmxza082X2VhX0FCTHMtLXBMWHpxeXlZX05fblNrY3Zwd1R1R3lRU2VNMVg2UkViNzlmaXFhQ01JSzQ0RzhYSkRkNURabmdZTm9kRE1qNmVQWDNFNGlodlVVQ212cTV6ZzEwMjQyNFFhdVludmVRSENaSXFVTF9BYlFSVkZ5UHRNNnlxVVQyS1huMGZpd1BpM0RWQi1pM0RpU0xwSEhNb0ZVbVdpYjZxalZmbTE1dUZlMkVCTURISHh4djNUWHFlc2JQRnZ3VmIxa0o3OWgwZGhDQkFXSXhNT01Jalo4SjdkS2c?oc=5",
+          "date": "Mon, 28 Dec 2026 13:38:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد أعمال رصف وتطوير طريق «دمشلي - الخطاطبة»",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOSUhNdlV0cmNZSWhHWGtuSllsNHpySEptMWdKMTlPVjZ1SGw0Qk9pQmlFTXgzQjdJbUM1cmh4RmpTbE1BR2RZY2JPbE5ORzBQSEVYQmdLdGVxVXVEcFM0bTByNXdZV1YyVUQwUEdsRVdZc2JISE5KX0hpRDZWdzZjQzhIUFJJYzhiNTFEWWpOTko4MnljaG9OOUR4UkhRblRsdGdic2x6NmhVaGVUZWNjMnF2cmw0V1BHYnNSeTFKMVhvR1V4MjBHcTlqVU04WHV1TkJfeWJidl9xRjVIRXh5QTFZMy03ejMwVDRzMXJrWExNVFhtZE9TVGNJaW5YMDBEY3pzdklNMlZ2Ukp1RHhGVmw2Ul9JLUdQTktsNS1KeE5VVE5UY1V4WEJYdjRBUENnaDZZaHk4ZGh0N2NLQWlyZGg5dFVsN2NkdlgzcVd0T2V3Umd5ZmIxRDBOYm9zN2g5dldCaklVQmYxZ0ZwUHk1UENPS2RsdUk?oc=5",
+          "date": "Mon, 28 Dec 2026 13:34:09 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNS0ItY0NHTVlaaHBnTGtDWXpENFZKVHdvVjhhTUVHaXdXM1k1azRpUWRkU05zNnhKZlNUMXZoUEx6dlhSeFRQelVWWFZPSUZMQnFKcjZxVGIxS21Na3RUX1RBeVlZMHFZbWc4QkZTeDJ2WGZmam5adUZYUkZJOEdERHlrR1VMQW04b3BMREdXYXNPTmd5cGFNZ3pVbG1BUmlZaFJ5WmxBNjRtS0FnWUxlREVZQ003ZXI4U3dLLU4xT1JyZTBGaFd6ZWNfNGpvOXR4ZFFDQXhocllucFRBSldHZFIwWG85RHNHcXNxYklyb0R1N1J1bC1FQzZKZXppRFR2RWVnYzNxcnhsbldDQjl4OXBYSkdVMjl1d2ZwMnZFblYzdFc0dWNhUTJMVDEtb1lTWkxPTl91Nm8zcTFkTmc0M2kxcTAtQTJIUlRSWjItd2xnSGQ5MWhaeVljTDFyOExGNGxzNG80MkVtMHkwMXlyRnFVVHFVbVE?oc=5",
+          "date": "Mon, 28 Dec 2026 13:20:07 GMT"
+        },
         {
           "title": "مزارعو المنوفية يحتفلون بحصاد العروة الشتوية من البطاطس.. والكيلو بـ15 جنيها",
           "src": "الوطن",
@@ -179,24 +198,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTGtCRXlwa2sydHVyS3JPb3lMV3I0TjN4MjZoVUtkd2prS0I5RkJTRXdiZUdMTHB0dFZnYWdBSXFQcm5PVDlKbHdkX3FKdFUyenVDVnpHdU1OSThhQzdB?oc=5",
           "date": "Mon, 28 Dec 2026 12:32:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يطلق إشارة تسريع العمل بطريق \"دمشلي – الخطاطبة\" بـ50 مليون جنيه",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aRlZJNGNsaE5vaTlGOXdzQkNodVpwZ2hHbDJ6Q1RVNmhUNzNLeHR4TTNVR2JLQ3VYQ2VxWnNzc2ZTRTYzd0I4WjNrYzFIQQ?oc=5",
-          "date": "Mon, 28 Dec 2026 12:06:43 GMT"
-        },
-        {
-          "title": "توقف ترميم «معهد كفر طبندي» بالمنوفية على طاولة البرلمان اليوم",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VN09CZm9YRWs0c09rOG5FVDVKbmpFTEJtMVhMMUlaM25mcHZKc3pZanhtUjNBSjZyUTY0amJsQlR5OXJWUUVKRkVuamZmemU0YkJCbWZoeHQ1WjFobU9v?oc=5",
-          "date": "Mon, 28 Dec 2026 12:02:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يأمر بإعداد تقرير مفصل عن النواقص الدوائية بمستشفى الخطاطبة وسرعة توفيرها",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05ZXc1Ti1JWmtOUlp0NXA2Z1d0eE5LdWIzVVhITkhGenpHMVZoWDNvSGZ5Q3NSY0RTMm5jVTlkNnRpYTNBN0RsNmRGWVpobV9kZzlVenNZeFhpbnZzNGpZ?oc=5",
-          "date": "Mon, 28 Dec 2026 12:01:00 GMT"
         }
       ]
     },
@@ -207,13 +208,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6394.0,
-          "bid": 6371.0
+          "ask": 6400.0,
+          "bid": 6377.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5595.0,
-          "bid": 5575.0
+          "ask": 5600.0,
+          "bid": 5580.0
         },
         {
           "k": "عيار ١٨",
