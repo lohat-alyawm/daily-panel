@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:51:48+02:00",
+  "generatedAt": "2026-12-28T15:06:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,21 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "900 عبوة دواء مجهولة المصدر.. سقوط مركزين غير مرخصين لبيع الأدوية فى وادي النطرون",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNV3NUV29Mc0IzbFlyRlY5MVJpOC01R3B1T0lMS0ExTnlSNk81SlVrMWFmdl96WU56aHhDcENySDVrZ3AwNEZiaE44azhidU5LbUlBeE5sWGhsMmRQcGt2X2FUZG1QeGNxWGJNUkdTVGlnR28zS3FDNUF4WElkUUc1N1BPeGd0WS1MalczWDVQcG52UXhoLUtyRjZQalF3SDhHTDFrcE91WHcxMlJwTXNyREVwd0hQZUIwYW5pMEZqUTNpSHA5QWdrOUhQYUdSUDNnVi1XN3QwY3ZDN19NWW1Ick5KRHI1cGpxcVlBbzJIMFprUWMxSXo2UEdZLUVWQ3J0SkR4cXpRd3pQUE51NU5Rd1IxbnZFT1E5WmtuajVOSlZGSXVHMUk4cE1DNVJvdjlqLUE4SE41NFZlSHpuWHVGSWRCVkV3b0k4UlN5QjkwdFhjall6TEdTUmlSTEtfWm5uZGk0NGFsS09pTmRRQVAxd0MtLXp4b3NpaHJmdGNEczNUaGNBcmZkRmRteFBXNzZVNUNiMlZROFh4UHVmWk9oakctRnBTTmlnNnQ4OFM5TWFzY1F2NXRzaG1yLUdNaER0RWpZ0gG-A0FVX3lxTE9DT0wzaUllWWhwMngtT09waEdBZ2hKRnhxdVVCNTJNeV8tXzRrbVVIUXNNSllKOTh2MFIzY0tBdGRIV2ZaemRmbjNUZUF4TjVzR1VfUV9TcFpBaW53YmNITEFRd25BUW16a1F2ZjZyRjFJWV9lS3p2OG1lYWxsZkhWZDZsTjZNdldscnBaY0sxaFk3SDZqUmpHY2xyQkQtLWxnSjdZakZMdk9kNWJZd0dFNXcyNDgza3JTRmo1dC1ycnNkTG5walpRTVYydDdsczliREk4cnctYk00dG5OM2NJeGVXYTgyV3E0V1NXTjBnYXBzeWVTdVF3VGFIdHVMaHQzZ3lfZjNJem0xTzdXQlk2emQzcW5jUm5jYVU4REVfLWI5c2Jabk5UcE1tdk1LcWVnOVpFNnRHeXV4cUhrZUY1RDRHUWJxb05EZ0VLY2l0WGhCTUpSa0FDTEJicTdEMjdYUHhweVltRkpoUHdnRjRRczlYenlkbkFTSHY4Ny1MQWtvNGduT19YTGNmVlc1WF96RnVjTDlMVHlvZ1F5aTZFcXV5UzhwREVmMENYazFlZFJlS1MxbS1XbXY3MmxB?oc=5",
+          "date": "Mon, 28 Dec 2026 12:54:00 GMT"
+        },
+        {
+          "title": "حماية المستهلك يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4RFM5bEtOeFZQVDNNVF95ZFdVUGluSXpIdk4wRU54cVk5RDNtRmFvM0hGQ0F5bzhTbnoydmFuRGhxakRnbG1DanFUVTE?oc=5",
+          "date": "Mon, 28 Dec 2026 12:50:00 GMT"
+        },
         {
           "title": "\"حماية المستهلك\" تتلقى 3917 شكوى خلال 2026",
           "src": "وكالة عمان جو الاخبارية",
@@ -97,24 +109,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPYzdMNUlpVG5qOFBzaXpiNUhBdERTTEsxc2VOUFQ5R0Jfck9pbDRaaE5xdFBoTHdtY2tub3FQWF9VSjB3eFh4X044dy1lYkd5X2VKQk5YcVZXRGJ5cWxBdEdzaHpiQlJfZUY5VzNiYktlUmZiSlpacldla1NzaTVCQjR4cWJsRkUzbFg1RnNUSWFHYmJFT1IwUU1fMi16UWFDQlVGZVN3WnM3Q3R6UkduQWltTFdhQzZWSUY1UmFta0EyS08zOURwVGR2MUx6V1BhNmthRVdzN2NCYVdUWWVpdjdHVFhjZjlRc2t6RTh0WVNPcmhqTUJJTVZGa19ZY2hidUlMQW56V1lzLU4tRkxYaW5qZmJxeWl4NWR4MGhzcG1UWjViaU5XbExLOTkyMHlSZk83cWRZYW5adURyeHJxTlN3aHpzNGVGcGswY3k4Skc2R2cyVnBXdHgycUpib3BSdFE2TFhoX19JeXVHZDZNNV9yOEhnRUp4WThsbEpNUlhJRGFhTkEwbktpSVVHOTRpMlFGZkk1bVp2aDZZYUQ0VWoxb19yMVdpRVlzcXFjN2ZucHVGZGdSMFB5aGlRcjF3MW5WUWhRWElXRlVLY3UtX2FNQVNwVk3SAdIDQVVfeXFMTXdvbENRNU4zcnlpcTBYZ0VoNzQyX2ZhNFVKY3BKbnRBZ0NLR0h6bDJsWVltekZ1S2pNSU9PeTByd29fRmd6VVNEQlpZSUpSYjFqUkVGTEtVb3Q1SDJseG01OTY3SlZPdkVHZGc2aEMwemFCWi1rSi03V0J6X2NjZVk0ZWZILTkxbDM1UGx1dFcyTmNyZ295X3lndnRyN05HdVNqQjdFZ3pCc3VxMThCZ1lRU0p6SUt6U3JlYVJWMG5Qc2poUXJvQ1JtRVdrMWwyNlR4cUYzVGF5YVJ0bXpWaUsyWFRiTjhtNUVwWUxOcVVPSWxsVC1HT2tmUUxyVDl6TU1KOUF5MGlnT2RmaVZkTDhaTzlVNEMtdkY4Wjc3b1ZEVEFGTTVTa21xY28xQTJueTZsVWU5dDJFME1EX3hYMzZJeF9PdE9HV2gxT291djVNeVNrU050TUdfUFAwVUxma1NHRDV2YnZyUDh3S0RsZ0I5bFpEZGRiTE1ZbHFQQzNSRmk4dnl5bkF2VnN1MFJqY0lCQUYxQUd6d3dEdWtuZU5SUVA5VTEybElibU42SGpZX3MzYVBDYVk4eU9VR2pvMTZDRThxTmJCS2s1Zm9HM2VTUQ?oc=5",
           "date": "Mon, 28 Dec 2026 11:46:00 GMT"
-        },
-        {
-          "title": "القضاة: تطوير منظومة الرقابة وتعزيز حماية المستهلك أولوية وطنية",
-          "src": "صحيفة الأنباط",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBLURFS0J3Tnh0ZDYtWkh4aVNkTl9XZDR3Q3ZuaUJtbTF5eW9xbUFFaXY2bzM3Q0dqZTdwNXhFYmwzcndPRlpxUXU4dW01Qlk?oc=5",
-          "date": "Mon, 28 Dec 2026 11:45:10 GMT"
-        },
-        {
-          "title": "شكاوى حماية المستهلك ترتفع إلى 3917 خلال 2026 ونسبة الإغلاق 87%",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RVXFsMnNlZ2xpUkRHdGZjTi1jM0RvU2RTdktwNEVpSnlKZVczb291bkJWeEM5WWlQOU9kWnNEeDVrOWVoS3BrYVVDSQ?oc=5",
-          "date": "Mon, 28 Dec 2026 11:29:54 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -128,13 +128,6 @@
           "src": "Tourism Daily News",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUktSbzhuYWxTTTBxWkVlNHBQdHp4QTRqN2Q0bHpqOGR2cm1YbUMzTHl6TGJXczRWN2s2NFRDN1lHX01iU1VZR1hqM0NhVVozQ0ZsSEV3MC1xbk03YVlqeUstNWU5MDFvanU2MmNrUXA0Y3NfOGNhSGJhMW41cWd4QWMxckdzSnpVcUJFVGllVXhmbmRvVEk1cVQwSXRzTFl6T1FzUy1pVnFNaGM3cmV5bG85ZnNTclhOYS1lWlBIZmNvUTRlc0JwU05PaWJZQXItVU5tVlZlLUhybWlxTXhVbGlnY1VLVEVaRXYwNG45QkdtdzRQTVFwVWlWTmJENFBXSWZ2ZldBZzdDSEJJZGdOYUZxNXFIXzRhYmlJNXdoX2ZlVko4NlNjTmlsLXpnSFJnQ2dDXzE3WW5TWEpVenhnY3lOR2RlS0thWV82bVlCeXVremFObEZqSA?oc=5",
           "date": "Mon, 28 Dec 2026 08:42:16 GMT"
-        },
-        {
-          "title": "موعد طرح النماذج الاسترشادية لطلاب الثانوية العامة والبكالوريا المصرية",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84QmlKNEo0em1wRDVLV09TRzloVFdtT21TLTNmVUNGTXNxZTQ3TTdkc21zaVhuSjlsNlNUVktLd2RINXB4?oc=5",
-          "date": "Mon, 28 Dec 2026 08:41:17 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
@@ -155,14 +148,26 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
+        },
+        {
+          "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
+          "date": "Sun, 27 Dec 2026 18:42:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "14:51",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "مزارعو المنوفية يحتفلون بحصاد العروة الشتوية من البطاطس.. والكيلو بـ15 جنيها",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoWjFRSXNReEVTdGIzQkwyMHRiWWs1N1NzMFE3MDdmWUF2LWpKckFCdEpMVzJtRzJTWU5TMHhMRjl4Nk5obDRUZzU5RTVkOFZmaU15RmsxMGI0dmdm?oc=5",
+          "date": "Mon, 28 Dec 2026 12:56:02 GMT"
+        },
         {
           "title": "شركتان تنفردان بمزاد قطن المنوفية من صنف جيزة 97",
           "src": "جريدة المال",
@@ -192,12 +197,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05ZXc1Ti1JWmtOUlp0NXA2Z1d0eE5LdWIzVVhITkhGenpHMVZoWDNvSGZ5Q3NSY0RTMm5jVTlkNnRpYTNBN0RsNmRGWVpobV9kZzlVenNZeFhpbnZzNGpZ?oc=5",
           "date": "Mon, 28 Dec 2026 12:01:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعلن تطوير مستشفى الخطاطبة وتوسعة وحدة الأخماس بـ5 ملايين",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPZUNQRDB6Y0RlYmt0OXZERjNxQkUxVWJZTDVCMWFlc3VXWEVyOXYwUTdYUU1oR1ZfNTVYdnJXS2VDSUpDOXpMMTFhRjdkYnhrZE03STdXSmlmOEtIZFRtc1pkRVlMQmVVQ2JJbzZaaDd4YVVkVnc2VlpENzVXMksySkVGVDdveGNsUmdpQ2tFN2dVaVp5YW5saGNsY1VDaVlLbVJfZV91d1hHQ2ZmMDRNVkNfcjNUWFFGcG5YeXpUS0Y4TGJlaHZ0RDF2aW5LLXdKME83R3dRbHAxTVlXOU5HVkVTaFpEbGpTdGxld2x4MngtNkpaaVhiWEdqLUowbjlWYy14M1JYT0ZNaV9vaWxjVkREWHo1eXZqNm42YlIyN25xLUV3UW5VcEdmRm9WUTA5VGUtdkQ4RHNHZ2RWcnZpZXF2UEJxYzA0WXEtU21OYWlselQtNXBZX2V4eDdBOEZIdTZiUjdTQUZ2SWNIMi00SWFqdXpFcW9iTDVkV3h0SlZrT21CYWVZZkxwY0o1YUp1WjJQWjJxbXQzX0lKN2M2b1VodlVoTUFaUl8xOUJKYjlmajI0MU1RTnpucEl1QTNrWEpsRy02aElaNWU1dW1LUW9oZE10aVVnTzJVT09GcFJ1eDNWMFBuaHdaeGtjMDNYbWpWVnBSRkZlQ0hzQy04NjktQTNkNGJvbGpmWGo1OWF5cXZrTWlFU2xiNGRMN2ZLOXpMVWxuckVFVE5SdWVrcTcweG14ejFseXZIbGt6TmRieWN6c2E1SGx3N1JUTmF4YnJRU1piQmlGUEVjN3ZseENJVDRTNWczLTF3NnJEb9IB9ARBVV95cUxORGc1UEU3SG9SQlV0UHAxdmphZjBjY0w1NU5aaFVoSTFCd3UwbVVYSi1SVFBkc3IwN2tmUXVxbnNtX1V4ejRXcG1ONkgwT2cyTFBNTlBNcFRpOEdTODhzR2FraERTaF9TZTJWRjBMdmRvcjF6dU1vbzRLSzVzbTZobEVhbDhnaTJJV0FwejJHaTNHcUliaHhQVjRVdHI3cTBtTWhfYnRMN0ROdVlNb2E0T3cwSDFuVndRdVRRQjVGVjM2TWNyd0xQTWtzNDM0Zzd1OTZuaXhDY2hfVkJsV3dfRUc1MmN1dWhiYU5hTVUxM3gtdjcxSi1ZdlYzdDdiaWFfTlMzTHdiNFRKclNWZ05MMVh5ZDBCSHlNandNNUdyQUtBTm54QjhxeGRQYVdSWDMwMllqWHEtd1FGM1czNENBTE9TYkFGQ0s4UnhQUmNBVC1hODVOd3QtMUZVS2NYZGJNSGJDYklDbXo5RE1UVEktTEdBYkFHU3BBNXFKV01xUGhtU3JQQjZ1UUx1TzlDQXg1dFB0RkNfbVZsU1lQZmgzck0xanhFdlF1cGRldGVNRHdSQXY3RHNsbngyTFdXRnFmRE01Q0E3aW5fQkxKeVVRbUZiMzk2a1Z3OHhGYzYyVXRUc29DYm1jMmZ6dXZjeVNQVXBPTWtTNzhLX0hLVjZGS2RYR3EyQTlpZkVZdU5GOWdDZ0c3VWNWUVBzWGlRT0REMTlzWnFnbVpzN0M5Z19YN3RrOEFjbzJmUGFEaWpHN1BNbXB5YjBIS2VHUVRSSmU5c29HTU83SkNnMFN3aUxaSy1UTkhwUDkzbEtzWGVuVlpRczFO?oc=5",
-          "date": "Mon, 28 Dec 2026 11:56:52 GMT"
         }
       ]
     },
@@ -208,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6400.0,
-          "bid": 6377.0
+          "ask": 6394.0,
+          "bid": 6371.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5605.0,
-          "bid": 5585.0
+          "ask": 5595.0,
+          "bid": 5575.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4804.0,
-          "bid": 4787.0
+          "ask": 4796.0,
+          "bid": 4779.0
         }
       ]
     },
