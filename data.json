@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:07:16+02:00",
+  "generatedAt": "2026-12-28T20:43:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -87,42 +87,36 @@
           "date": "Mon, 28 Dec 2026 17:03:38 GMT"
         },
         {
+          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
+          "src": "صحيفة المقر",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GWHVIS0Rkc2w0QkQxdTFpR1dmcHg3OFAteHR4SzQ1cDNqVlFNc3ZXQzg1ano2Z1FGZnlYNkVUeVh0TVhUQXBjbA?oc=5",
+          "date": "Mon, 28 Dec 2026 14:50:37 GMT"
+        },
+        {
           "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWWV3WUlLeFFaNTJsVEM0a2JKTXZjQk1kS1NJdmVIbjVEUzNTbHFUQVMzTHNpTEtDQ2lhbl9MUjE3My1nN2VZ?oc=5",
           "date": "Mon, 28 Dec 2026 14:41:00 GMT"
         },
         {
+          "title": "\"حماية المستهلك\" تتلقى 3917 شكوى خلال 2026",
+          "src": "وكالة عمان جو الاخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NW1LTXhaZmM4N2Q0TnZ4UmYzV3k3c3NCWU5CRnRJZmlyYjVyS1ljZEhCV0dOWk94clM5QkQ1OEZ4UU5lME11SkhrRlRsZw?oc=5",
+          "date": "Mon, 28 Dec 2026 13:25:25 GMT"
+        },
+        {
           "title": "«حماية المستهلك» يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
           "src": "أموال الغد",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYTVyYXllMHpYcV9pd2dGTVdZMHpxQnJSMnhRQXN2S0ppemlLRXdNaFNtR3RLOWxjMXNlTllBcUFoZzZ5NjZWbElheExUTHJDYTVTVkUwazF3aGF5UEZHU1NFTW1ZbWE4SlpDaGI0MXlKVWJXN3JVT1NadmljemVvTmphY2hWM2N6MFBUVTZzNjBiRzNNa190RTdYLU1MWXY0eThsR0ttWXhXaUZObW5jZkVRLWhJYUpiRmZMNXVOcERUQ0I5VF8xSXh5V2o4YkxzODIyMlFfMVR2ZFZuMmx6ZDBOcXpsOEh2MWcyM2ZNLWdsUUZfT0ZTeW51ZXpMSTRWNTU3X2VrQk1TNXdPQndRaVRwY2l2WmwzdXhZenREczRqUlIxS3NuVjI1dElId3NxbnoxcUlTYUhTbm01X0RfUg?oc=5",
           "date": "Mon, 28 Dec 2026 13:24:35 GMT"
-        },
-        {
-          "title": "هيئة حماية المستهلك تستدعي 1,457 مركبة من ثلاثة طرازات - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNc01ZSjZOMDJMSENfa1FkTV9jaFFhOWxNb1c0STdtdTAxRGZPQ00yaHBHWnRrN1Z1YlVHZ2pmUDhuZXhBMVc3M1RyVlJ4OUxKWi1aSFRlS3QxaGRkMWhBeURzaEdfVklqYU5kdktxLThOeHUtTDBlWHhCaTM3ZDJoeEo0VlUzQUluZWxWUkNiSHZmOXZFb3lMeHh3Znlsb3hhbFgyV2dMTVFNYlJBZ3FrQlhiclItdXZSNU84UFRXdGtQdkItWjJneVotQ18td0lMU1ZGeXB2ZjR3MUVJdzZpeXZLamxERHJNZGdEOW5hQVJoY2o0aWw5cHhFUDZZQ0hoUUZSaWEyRVgwSDF6cHpHaFlueFBVNFFSQnJaT2V3QmZmVVNWN29rV3B5WVpJX3QwX0ZuT2UwcURSZEVNSC12cDlwQ1F3UmFwWGgzSzNoU3V2eDFiRjZJNlBKemJTLXlpcDBOZ2JNT1E2YlhTSHJiOG1zU0pneE1DeTdNV1RGa1pnanJxc0V6dWI5RVJKOGZnQ2ZVTWl3cWI5VGFrUG9kb3hEWQ?oc=5",
-          "date": "Mon, 28 Dec 2026 13:22:20 GMT"
-        },
-        {
-          "title": "حماية المستهلك تضبط 975 عبوة أدوية ومكملات مجهولة المصدر في وادي النطرون",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMDB3VmI5SWVxTXBzdW03QWx4XzFvQm43bC1oWkN2NlNvekp5aWRwd3dXWU52WHdldHJ6em5EOTZ3cWs0X2hyVURCY215VG9KY0stWjdB?oc=5",
-          "date": "Mon, 28 Dec 2026 13:19:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
-        {
-          "title": "الحكومة تضع خريطة جديدة لتطوير التعليم.. ومدبولي يوجه بسرعة التنفيذ",
-          "src": "أصول مصر",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mZTh2UTBsNGRjLVFlT0hpZGVfaVg0Um1IcmlTNEhWTnpROV8zM2xlbEdfZ2plVXNjc1ZGY2gwU2V1ME8yb1VqbzZ0cU85NFp0SVE?oc=5",
-          "date": "Mon, 28 Dec 2026 15:46:29 GMT"
-        },
         {
           "title": "رئيس الوزراء يتابع تنفيذ التكليفات الرئاسية في ملف التعليم",
           "src": "الهيئة الوطنية للإعلام",
@@ -153,12 +147,19 @@
           "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:38:04 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
+          "date": "Mon, 28 Dec 2026 03:06:01 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
