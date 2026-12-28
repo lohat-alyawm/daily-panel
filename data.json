@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:44:46+02:00",
+  "generatedAt": "2026-12-28T22:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "21:44",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "21:44",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -159,14 +159,32 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "21:44",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع خمسيني في حادث على الطريق الإقليمي عند نزلة شما بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPRW5QcE9FU1pjaUVwTDN5NmRmajBJVUhFeGJwTkQ2eXd1dWNobmVjSmYtazFBNVpmeEJabmg2cGJuNk9jTWsxTUtvbjdDWHZZXzZmNWJPM3BqdkRHWjFtNmkzTVNVTDNIRUc1RDZEMDVsaGF2X1RMeDZ1Z04zY0REN3c0NXcxdngwLTJpQ2h6WmFiNWR5NE0zdEF3bGdxZFpBcjl6WkFwa0tWUzE5XzNVSDlQeEQ5UUJvRlh0eENWcDNxekNFNzZhREUwLVZ2SnNBVlFyNlNyRE9OTW9HVkF3YXhPRnk5Y1Y0WXVMalFrdXhIWmphZ2J1MERBM0lCNkIxMFBYUTd5ZTBfZGtnZEJKMG1iZVhYRXloeUI0OVVnbTJCMGVIZkJVb3p1NGJ3Q1ZIeWpienVhanZoRzRMaXFtX1NDMUZPMWIzN2oxMWV6R1dNY3NITXBkN1FVV016NGdyTmp6RFRhbVlicW05MXAxcjJxX0Z6RmNCM21hdHpJVUV3X2lzcklYN0VZVU1TZDF6aVZiWUFiVmc5MUJMYVFsVG40RGtwcXVrdWNMdFJDVllPSlRYZGFJNGlLaTFzbE5hck1QcEo0ek1fNjFKVm5TeUMxcFhyc1hpTWp4T0RwVFB4dHNwSDlkVVMzOUhmR25kQ0stcW4wQXFhVlh2MkxxUXhXY2dQbEFCNTl2OGdiUlZaOGJOY083d01YRnRiamZtMHNlR05n0gGrBEFVX3lxTE5ldHdPczhuVndNSDZESnBhTlVqX2IwQWZTRDZ2QlpYSzU3Q3djNWJ0WWxpUGlmYWdwZ3k2Z2F4SFV0ckc1YlVfZ0luQ3kxalZUYmV5T2R0OHRJbmx5MXJhOFctazZmeWEtQng0YU5GX3VfN1ljV0tUdnVvTkVKM2RGUU8xZXRQZERKdndBaEpDT2MzUGoyM1kzTFVBbnlwc3d4VDlEcTFKX0hXYUpsYk5HVWJHelZsanRYYWNreTUwRFZwVHAwZ1drQlZDQWI3cmVfQnhJcF9MWWZWMU8zWmNCQ1dsV2lZY2JuUGswY1lpNlFnNjhLby1fTGtyMV95VWpER0pySTBOWHBCNnlSYjZTS0xtYkZFLVVMX1JYWkh4TVF2Y0pwSTcyd05kUnk0bndHY1lKa2ZJSXB5SEJpeTY3Y3BQLWhxZ2NtY3FCR1NUQ0pjXy1vUlE3dEdHN3dITWdaZHBJYmMzRWtyem1fZ2M1bHJZaGladnNxSndUVWJ0MlN2UUxhZ1lOM0dQVGhKYWctbElpbm45WFdkRng5d1BwOHJjZktNaVZzSHVMUk9uZE9rRVc0Nk5mSDdjbXprY3BsU3puLWZxNFY4MUVNNVpaS2I5emp1M1ZHREZvT0RwTXlOT0JMTXZveEo4NWQ0bTl5Z09jOVZoanNRekJvMjI3cGJ0QXRQdTRwYldMemxWeEJIVHhsY0QxQ0RuZHBtTTd1TnFVNWRLbHZoRQ?oc=5",
+          "date": "Mon, 28 Dec 2026 19:53:25 GMT"
+        },
+        {
+          "title": "اللجنة التنسيقية للسكان بالمنوفية تبحث التحليل الديموجرافي وأولويات العمل السكاني",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93TWdkdDZvb3ktdXA0eV9MT0w2c2hFbmwzcXY4Wm1FR3NWMUFwUUFfa05EYUtuMFlILWxGSmNZVDdhRWdCaXR5Z2R5QWdyaElONVNBTllJQVBVU1ZLNXNz?oc=5",
+          "date": "Mon, 28 Dec 2026 19:44:00 GMT"
+        },
         {
           "title": "أمن المنوفية يكشف تفاصيل اعتداء عاطل على صاحب محل مأكولات بسلاح أبيض مرتين",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ZlVQZE5xUlFNeUpFQ2l1RnRtd081ZjZoRkRlYjBPUlBKVUd3al9VUVRtYlpyLVZ2bFJFSnNXY05obDRzcGtsbC1MUUdBQmN4OFpqWG1OZWYwM1QyZ0s4?oc=5",
           "date": "Mon, 28 Dec 2026 19:38:00 GMT"
+        },
+        {
+          "title": "إصابة شابين في تصادم موتوسيكل على طريق أبو عوالي بأشمون في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPVnlRNTlYYmtubHEzU0RVclQwT1o0bGc3SzhpcXBZMmptd0ROSm5tZEp0TU5xVUxJRnpzNHdJTDNQVHZDNVdseTRldTdWWHdZOW41c2xZZGZyRHptU21GS0k2SHZhUUxmWFc0NHRpUGlBUnpqTXhnc0Y4dS1IT1BEbndUbmM3ZTU5akVYelo0T0gycTY2dWRBRmwwMHBrN01HYzgybmpWX3FFMTRfdWhXWTFHeEVYWDktWnRrcEVUb3lpbDI1NEN2bGZjZ2ZsRTNRSlJqZmRib3NlS19kNy1ZMFVmekVydDEtZDlUdURYZ3hRbEI0WDNjRVlfM1VSVUR1enJGdU5Ub091b1dKMnhkUEFLekZYbVJjaTZ3NHRCaE0wbHlRbGNKWUFPRmlZWWhuTkZYTklnZ1pUcXRZVS03aG5PWXJ6NDRfelIzczF0MEZWMjlvYU9WMkU4VnA1NU5BSEV3Q2lzZHVEMDhXREhwZEN6b2JjUm11VVdBSWd3XzZ0NXA0Rld3MEt2U2o2OFB4RWtIT3BobXVpblFLS2Q1N0tsUElmSDZqTXVja0s4bGlxaXdNZFJRZjl4Z3JSeXdVS09keEt0aXJ2QTFaT29oWG5GV3ZqLW9MVm12RWZaa25kYkVvM0RTTEpscDVhdjlCX0ozR2FXcDFNY2dMYUR4eDhVeWFoNVZaOXhnQkZCckN3ZGlrOG1INm5Sc0g0aXZaU2lMV3h5VldrQ3Q5S3c3M1JLcTgtUDA5Wl8wa3AyX3RiV2twXzNj0gHMBEFVX3lxTFBKMlRYTTZtVHlZdC1NdXlJemZ5QkFHMG1fZ2F4VmR6bURFVjFzV3RtM1RhcE5VMEFQWjlQUVFOWUhhZWpRV1Z4MHZaTUNJbjlkcHVLbXotUzhvb2dOaDZnUm5PR2xxcVQ2R3dNb1labEJSM1gzOGF6OERWX1JHbDFXZzN5bVZBYmFrYzRzM3Y3UXFmUUpJaUM5MnFsTjRhSUZkNWh3Z2Q1aW5FdDJoZ1BTczk1Tjg0VE40RHp3VXFyN01kdVduZnlLcnNYeFlHcUROQlA0bjNKanZ3anVQcmZ1MWpURVBBSy14RzNWemd6NjVKeTRJUG85VWt6WWhEOWQwVGc3VnhtWUx6bjZPVHhXVHlodnUyNVA5QXhiMFhaaDJfdXFPX0tRd1J1bUxmaFFBbVR1Zm1ncWJZZjdzNmxNOHphMGxvYmtULUlzaWZMRU1KLWJlNkwtUkI0bWhfV2c4b00tVENQbEl4eVhHME14OXJENW1scU1RMlE4bzNTeW5rQ3Rudk5tcVNSR2Q4RzZEa3NyWGR3ZVhtVGRpLXhRZDhDeEljZkgxb3NKSU1fQ3FXSGxPY3NDdmZyZzE2UnNwNWExN0hBNkJ4TWdJZURCMXR6NzBKQTc1b3V0WUJCWmtBZnpaUGw5VG5MTXBlZXlmMkJnTHZUbnNSZ0xQRGZVdl9SWlAyR0d3b1ZWYk9Xb1c4eHl0ck9IMVVkUjU5YmY0YlNEYXY5SWNXdEVVOVpva2ZKRUlVbkdyQ1JIUTBUN1RUTmM2MU5rQ1ZhdQ?oc=5",
+          "date": "Mon, 28 Dec 2026 19:31:25 GMT"
         },
         {
           "title": "صحة المنوفية: جولات مفاجئة لـ«الرعاية الأساسية» وإحالة متغيبين للتحقيق",
@@ -179,24 +197,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQOVZnVzBlRWJ5WUJFUURnaEQ2azN3RzZZTGxyVG1JczBlOG5iaFFXQ19FczExc1FwRUZoc0JsMVJXdlFtRi1NZVM2QV9Eb3REcUdyc2x1MWhrSEFqSTR1UlhZaktLY2VLWlZaRTVFbU12UFYzd2Vzdmk2anhUM2VlVkp1ek81YmdIcUM5WlBRZHlrOWNfTmRXNllGb3BrcE5rUlZBQjNXNDV6TlgtMmRBeXliWnNJYlg2OW4wYjc2aEZCMldJenFBRW5KbGZGVnptTjA4cUpHMnlKaTZpMC00REU4d2ZNQnJNRVZHY0w3SGc1VFQ3REZoTzRjWEw5VnprNTRlSWlvVnhLY1hhOGNqSVlDNEo0XzhOMlZNc3V6VWhQZU91OXA3cDNxMU42WlZpOFowRHE4TlBWbG52OWVVOU5zOUU0QlZPSkJNX2lPbUtPSnRpXzVWeE1VVU5WelExalR0LUUtaEpDVkdNZXg2UndIYmFrQ3lQUzB6RFln?oc=5",
           "date": "Mon, 28 Dec 2026 19:13:25 GMT"
-        },
-        {
-          "title": "أكثر من 2.7 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQemtVSkJxSjVMYUNwclg5YkRISnRBeDBrVkNKeUkwWmVKMEZ5UWtLZ0pudWduZlFuSVpqWHNHRmw4U0t2YlFoZ2hlTS1FYUE4NjV4Umo4T20yN09DYVR4S1BIM3JQTmdWUnBlaExMc183R29LRTdvcWQ5X1VZVU9vTkpOWkJzajR1UXV1ZUVLZHFud3oybUg0bElZRTJsVEFrSmFLYThDT3lVZVN3cWcyRGdRZHZVVHhjWDVIVHc2QzVVbmtBUUVoMl9sQ0JtQXRvQlZmOTlCU2hCYXNzclBlSmtyRUl6LW9jYXVOaW9ZMWNJcTJZWlVfRmxHeTAtR1dxa0U5bTZ0VEJ0YTdUOEFBQVpSaFJwNVFad0JtaUVNUklmVFlRdEU1R0xQZ1FPd01ZT2wxaEtvXzh2VDlaanEyQVlGaEFMUGIxRGZJSGNLMzhwMlB4LUJwRTZwZGRJdjhwMlpB?oc=5",
-          "date": "Mon, 28 Dec 2026 18:59:22 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يبحث شكاوى مواطنين في لقاء موسع بمركز ومدينة السادات",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPNDhLbUhxRzlxeFdSR01tSHhQMmw0ZlB0VEl3YmlYUkEwM0VIM3RJN0NjWDdXRkE0TVFsZkJWaWlDdkJ4c0dTMzZJZWlLeDgwRVN4U3BmaUFsOFh4clJTSnp4bWpIVUZXRURfbEpELVJrUkhiUHlROVpDby00LUwzRWlDQ01QU1k0bUJDcW9CU0F3VUdVNFAxZlRXamp3Y09RLWxTX3BydnNiZVNpQUJyZE1qVzg2THZVa0YzaHhBdTAwN0RZWFluQzV6OG1mLV95NGVtSWswU3FPdVJ5MkwyNjF6NzJ6NWNsWFUxNm5TMWc2UlAwM0s3X2pXRERQMlc4OUR5NmFlNG5YVENiWFdrT0hiNEtKSE5DX05RckVPd2FQZmlZNUU1cC1KVW5URTVQLWxESmRSVmpPNHhRSzF1UmI5SlBEbU9Xd0k1ZldEVzFhSkl1NzRadVUyVWsxOThrX3JxWWM0NHhyQUVUSEV5ejQwUmpmbkE?oc=5",
-          "date": "Mon, 28 Dec 2026 18:55:19 GMT"
-        },
-        {
-          "title": "ما موقف تعطيل الدراسة والامتحانات غدا بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FRlJ6S0Y2bDlRSm1KcDNrWjJKQXFBbGxkQlVTMk9jaERyVHBJS2c3MTdnWmQ3dW91QWl1R0hDaEI4dVFGU0RV?oc=5",
-          "date": "Mon, 28 Dec 2026 18:51:00 GMT"
         }
       ]
     },
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6363.0,
-          "bid": 6340.0
+          "ask": 6352.0,
+          "bid": 6329.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5563.0,
-          "bid": 5543.0
+          "ask": 5552.0,
+          "bid": 5532.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4763.0,
-          "bid": 4746.0
+          "ask": 4752.0,
+          "bid": 4735.0
         }
       ]
     },
