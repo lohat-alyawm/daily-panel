@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:05:53+02:00",
+  "generatedAt": "2026-12-28T22:36:43+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "22:05",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "22:06",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "22:06",
+      "updated": "22:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "انقطاع مفاجئ لمياه الشرب في الباجور بالمنوفية ومصدر يكشف السبب",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPTTFzdVpRWGhGanFPOTlVMmpTX0psS3VURGlqSnctZ09rbFVSWlFwcXJWdjlhWkx6cmRjWlRWSmw4UTZOd252dzZnSHhIaVE3MTBvRUJ5b0ktdkVRT2FxZDY3di1UNksxOGxGZk5VUEtHTkpCU0JOajRKUVRmbTY2UUpiTjNERnAwN2w1MW5uUEFvMWhpaDhyb3VmOWhVZHFwS2o4WVJsSUhPZV9kWjREa3FJNU9Gc0tyaldnMGZKcGZtT2dWV1dVRWh1bkMybTRFR2hSeC1QTDhGcnJJWkxKTGFqd0FTbEpaM3g2ZV9HaHpaWFZ0YzJCQm13N3RwMWdoN3BZZFhBMFNNRmhxUURkMkNvRGNuN3hrSTl0MDFPMk85NDRyTHo4UDFncU54VmRXcmtpQUJ0Vms2cENlRG1NbV9FZjcydnByTS1vS185dE0zV1A3VEcxa1JqNTNpTnZyZjJjUWtUeTNtcVdydzNYeUJaRldhdU9hRE85UUwtZkNPbmZwRm1aZGZfVWxrRnlORk5zaUppSXI3RzlwRVJaSWpVeDFDSWhsb3JTZkE1Q2VQQ3NzSTVEbF9MSmEwUGE5Z18zV2lEWkItRm94RXQ2QkhYUUNDdENKSGpQQzNNYUlmdkF6WmtqT1Z5dWtwN3MzTVIzSTdUVXFPMmlka0MtbzRDeDZwU3dpLVV4VXBqeUJUMmtRRFg5Si1PMURrczVLN2M0X0hfa0NXOVdL0gGyBEFVX3lxTE5pU3RiVm9IbTV2ZHRMTFhGNjVodGN0WmlvTnMxdTFzXy1vVDBoVGlQbVBXQW9ZTHR6VXBTcXdmcktMOXdsYlRPTktjM0RmX2h6QXBSOHhCTW1GZ2ZRX0k2TklpcXBhdF9VdHhzQTRmbHBObkY1Sm55Rktkd2hRT2RkSm5FYmRnelZ1Q3c3azZ3RHhHZWo5cFJUUHlOXzlseF9scmo0LXhibWdEUjEzSDBkQ3RtVC1UODRKTlNQbW9JVEpzcklwb25NOF9fWTlyZ1U0WkpIN1VEdVRveV84V0pBeHN5MVZHV2NmellrT1NRN2tJeks2djJWb0hVNG5aekRSQTlrdDl5d3h4MGFEbWNJZlluNkR0VkNIWFVnSHotZmJrT29sbnkyU0E1MTJjc3RJTmNieG5wcExoaDM2MXFsQXB0Qy1xZ1QxV1ozYm9jVWtWSnNVVHF6TkpxZ1pwc2lmTHM1bUt3U1hjdGp3bUxWT3QtWkxpcnlPMTVrb0hhekV5X3BBQzFVUE1YZlRFZm1hQldKZHZkTEtMTzNlUHdpT1gzanVUVFpHZVJubWc4STlReHFxU0NtVV9MVk9lNmR2TWRHclpPMkxqOC0xQlVObHJqd3l4TzVIajJsM0hiT08tTFBnb3lnVmU4TUpKdENlbHE5X19saUFjX3BRWnVYZ2JOdlZYYWFoUXltVlRBX2k3dUN3YjZndFdQU3pzYXdyclNsQWJlb09xLWhWVm9VbWc?oc=5",
+          "date": "Mon, 28 Dec 2026 20:12:21 GMT"
+        },
         {
           "title": "مصرع خمسيني في حادث على الطريق الإقليمي عند نزلة شما بالمنوفية",
           "src": "Masrawy",
@@ -191,12 +197,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWWxRUlZjTGFDcnBraHQwb3RnbXFsMUxwVHpKQmtwUFNpNS1HQXBfRDg1eEJSTWw0R0pZRGFtYjMzYmdtT2tsd3M4STYzQ1JkS1BCNEt5cDlhTnVxY2ctaU5uRkVpUHFLUEhaNmFTeV9CMEk4TVpuc2pJbW5sbVY0dEpoMk5tWDhyZU9JYXVPQnpQUFpscjZEVUEtaXZ2UFRILXNvN016LTFSZ1dDWWx5bVN4UUpKTUFDNHNhakpvOUdCTjh2Sm11Nll1N1NRbDhBdm5YRTBYQ3lGenNhdG9wQl9ZVlpGY3JVbFlVX18xZFRWenlVeTZKdHNmbnkzamJXVk43LUdrYjA4b1M3Y3JRNHNSVG5aYnBOZXN3dWdjT3N3cVRVTFRYd2pibERVNFctVF9rR1pVajdhWnpDX0RheXVuU2hnbVBPWGZKUWhaZGxjdWZ6RV8wUWdTc2o1cnh1MmxMaTgwS3lBNGc2ZUJnVUNVUk1HbXM?oc=5",
           "date": "Mon, 28 Dec 2026 19:22:40 GMT"
-        },
-        {
-          "title": "اللجنة التنسيقية للسكان بالمنوفية تناقش التحليل الديموجرافي وأولويات العمل السكاني",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQOVZnVzBlRWJ5WUJFUURnaEQ2azN3RzZZTGxyVG1JczBlOG5iaFFXQ19FczExc1FwRUZoc0JsMVJXdlFtRi1NZVM2QV9Eb3REcUdyc2x1MWhrSEFqSTR1UlhZaktLY2VLWlZaRTVFbU12UFYzd2Vzdmk2anhUM2VlVkp1ek81YmdIcUM5WlBRZHlrOWNfTmRXNllGb3BrcE5rUlZBQjNXNDV6TlgtMmRBeXliWnNJYlg2OW4wYjc2aEZCMldJenFBRW5KbGZGVnptTjA4cUpHMnlKaTZpMC00REU4d2ZNQnJNRVZHY0w3SGc1VFQ3REZoTzRjWEw5VnprNTRlSWlvVnhLY1hhOGNqSVlDNEo0XzhOMlZNc3V6VWhQZU91OXA3cDNxMU42WlZpOFowRHE4TlBWbG52OWVVOU5zOUU0QlZPSkJNX2lPbUtPSnRpXzVWeE1VVU5WelExalR0LUUtaEpDVkdNZXg2UndIYmFrQ3lQUzB6RFln?oc=5",
-          "date": "Mon, 28 Dec 2026 19:13:25 GMT"
         }
       ]
     },
