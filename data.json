@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:15:04+02:00",
+  "generatedAt": "2026-12-28T10:02:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "09:15",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي"
+          "value": "15° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "09:15",
+      "updated": "10:02",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "09:15",
+      "updated": "10:02",
       "source": "Google News",
       "items": [
         {
@@ -143,23 +143,22 @@
           "date": "Sun, 27 Dec 2026 18:42:00 GMT"
         },
         {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Sun, 27 Dec 2026 18:34:13 GMT",
-          "tag": "بكالوريا"
-        },
-        {
           "title": "«تقييمات البكالوريا» تُربك الطلاب المصريين قبل أيام من بدء الدراسة",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPVkY3RlRfNVV1UklaY053X1BTNFk3TFY4Q3NLVlgxT0VfcnNLcWZka3FmM082bDVLQjQzYzF4cnBqTGZveGZ3cWY1MGNEX29DVnp5WHhkM3ZLUjVsV0dxTjJyb1YyQllvZUE5X3JnQ3gzb2lEMktWc2pzcXFCOHVSWHA0dXY1OEFnMDJPZWk0VGhsQlJKUUx5ZktIOVhOQkhsd05FRE1vdmhmcEhJeExiRmRuNTRGVEdoOFlXVDFNeWZxb2ZFckdOYUowWklvbE9ZUURmUlhOdzVGVTZqX21mV0xseXpyZkVjUWItRUZydHhuTmtDejJjRWt5VGRTdmRrZ0RCSXlRajc2SGZWVkR3TkdtN0g0Zk13TXp0Q243UzF5R2s4dHZ5dUJlN2RSdV9PQUc3aTJXcmNLSy0wdVJXbGljWWJFc1BxaDRRalFCQVducFR5QWFQREhUX25CNjlFXzhGWnBmb2tlQ21SdnhsQU0ybnZvZ3htVlo1dTMyZWtobWxhdVVWelk1WFdKQ3U1NDlEcGY2U0RVRmNydFZaZ1d1MHpfZGZrQ0FxMTE1QzBfWlNyT3JGWVY5cEJIaUIzZXFOOUk5SmVYNXdEYVFGbzMtVmk1WFd4N3h5VE14bk55SVRabDg2dVpOaUNTb1c1U2dMT2ZIb2JQcU1wVVJ3YkNZdEV2LUlSa1FCV21YS3ZpQVo2a1ZJTGphS0xJSTBhekxRS3RjYm5mZkU3YXpCeDY2YWRfbmhqblN6QlI1b3lIWHQ4empQQ2JQc3pad2kwcFRnejV2YnlBcVRBYktJN0tYX2xSejFhQTZxSTlWeDJFdkdNdHJrZzZhWGU5TUtObVdvOGhiU0hhaDNvU2hfSjV0czRvN05lQVJXZFJGU3ROMUpBR1g1SUlIcjRwU0tleElMbW10VG9ua1Y2Tjc2TkRB?oc=5",
           "date": "Sun, 27 Dec 2026 18:31:15 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Sun, 27 Dec 2026 18:00:43 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "09:15",
+      "updated": "10:02",
       "source": "Google News",
       "items": [
         {
