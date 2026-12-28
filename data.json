@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:06:07+02:00",
+  "generatedAt": "2026-12-28T05:05:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "04:00",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "04:06",
+      "updated": "05:05",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "04:06",
+      "updated": "05:05",
       "source": "Google News",
       "items": [
         {
@@ -136,13 +136,6 @@
           "date": "Sun, 27 Dec 2026 18:00:43 GMT"
         },
         {
-          "title": "التعليم تعلن موعد طرح النماذج الاسترشادية للثانوية العامة والبكالوريا 2027",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOdkF3QVV0amFCLTdsRXJUZnFnNXdwdzZ0MkZmWGJpWnZBc19oTmw3MjR3NndmUjh3RUxld1Z2NkZ5cHVXdEpkZUFITWpFM2tfcjJJbURwRGhzclA5X01veXg3ZUJMaVRyV3BGQjczU1oyN2t0NWhZa1NNWDdPX0R4d2tzczZJNndNYUdRVm9feDNhMlZnUGEwWEZrbE1iQ014bjI0X0oxQVE4a3ZJVWRIam04ampkN0MzMFEzN0xTdXAwTXdJTW1QcmRhTTlJSHdBZ2VQQUJ3Mm9JWnZGRUZqTE9TdW4xM1hyc1p1aDZZOVpDTnZDRHFJUTc4QW93alBiLVQ5b24xeHBlb0h1S1RENEpZZm55a0dhNzdINzQxODU5V1pEdDNHYlh4Uk9BUHIwLWhhcndTLW5MM1ZHQ0RBMjhyLTFWR3RNT2N3SkRHZVBtcDhwQVo2LXhwWDg5OFBQc2EwcmxDbHl6WGM0NEo2MWU0LXBjbXJsNUI1OV9FNXRIQ1RkMTRzZTBILURoYUl4YWJPcnY1VldBYUJuS3BmVzNtYlV6ZWRjR2I1emZjT2pEczFSOG8wYjktSHhjY1pPMkdlMnoxRlNDUFNhRmRTcnlMQkZhbmsxU1pmanpfdFlUNUE3bjR2cmhHczJaakRXb0xRX0tZdXVNQTQ5RjU0MU92NXVPN2N0enlQNk41SXBIaVZCZ0xuRUF6dWtQVUVtN1dTa1JyVjd6Q1ozT3NCeXdJTTFieW5Tal9HVTRobUtoTVJHdW5oS0VDSXVDRm1PUUE?oc=5",
-          "date": "Sun, 27 Dec 2026 16:41:51 GMT",
-          "tag": "بكالوريا"
-        },
-        {
           "title": "التعليم تستعد لطرح نماذج امتحانات البكالوريا والثانوية العامة بالإجابات",
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SW5ocHc2MTIxa2NEVEFIMVQ4QkktU1VRbkZ2bWhkYWJwM0JOUGVXV3VZMFE4T2hIX2NackROWmhpUGd1U05YbUxaMnE?oc=5",
@@ -155,12 +148,18 @@
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
+          "src": "ايكونومي بلس",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XMkpfeGpsOGFZeEEtNzJDRzlMSTJSUVVabGlSRE9uVUZJZUg4MGRuWW50V1J6NzZCUVZpdjE2Uzd1cVRHZC1HN185a1pmd3Ex?oc=5",
+          "date": "Sun, 27 Dec 2026 13:04:46 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "04:06",
+      "updated": "05:05",
       "source": "Google News",
       "items": [
         {
