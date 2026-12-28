@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:02:51+02:00",
+  "generatedAt": "2026-12-28T10:56:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي"
+          "value": "16° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,9 +71,21 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "10:02",
+      "updated": "10:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "المرصد المغربي لحماية المستهلك يطالب بتشديد مراقبة التمور المستوردة",
+          "src": "العالم 24",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kSF9CZERxRTZ1V2JDSDFJOUsxV0l3dUJkWHJwVHlsYkp1TUR1OThYejd2N19kSkVCUms0czFTam5uRlVweFRwdQ?oc=5",
+          "date": "Mon, 28 Dec 2026 08:15:45 GMT"
+        },
+        {
+          "title": "مع تخفيضات نهاية السنة.. مرصد حماية المستهلك يحذر من فخاخ الاحتيال الإلكتروني",
+          "src": "البلد",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBXUkVMbS1nOVl3M0RYUjB3bGpnSlFxektodDc1X1I5VEdVeU4zbnNHWktscXRoNEpGWWVwUTJqbVQ3cTQ?oc=5",
+          "date": "Mon, 28 Dec 2026 08:04:43 GMT"
+        },
         {
           "title": "مكافحة المضاربة والاحتكار.. الحكومة تخصص ميزانية إضافية لمراقبي الأسواق",
           "src": "مدار21",
@@ -97,26 +109,21 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNdlNBSU9pQWR0bTdwY2g1N1BBM3gzeDNfTUtVWnRCU0RJaVh1dFBuUFNWV2YtZGxSVjNrb2V3QmtjYkhHSHRhQWRzVGpwVXdxY3d6Q1pFSVl1UE1IYzVTUUJYeWJ2dGVxM3B4ZXR4Q2dHbzNDZ0N4VnUyRFhzOEFyQ2N1anNvTl8zRkNUaW1nTll2NzQ3amstSWIyYUNYeUF5aUM0eGdMR1hmOGxVdUxpUWp6eVRuMWoxd3lfT2xvX19kbWwzb1RCNkJjODhmdHBwcWx1eVJZQ2hsT1BTc1ZJeG1kSkYwSkZlV3VQa1hNN0hkMXlMeVk0WHp0STNDTWdhbkdDUHJSaURTNE5tcXUxdHpKUVpuOFF6a2tuam5sV2xpOHgyUVI2d0FMTVhuaXlFdWtJZExna3ZmZzVjMEdESkpoREJnWXNDaDZoNm5PLTBNT2ZYakdoSW5qMVZZTzNpTXMzZVdPUm10ZlNCRy1MMUg5eHRsVVIzaVpubEpjcER0ZXNTQnJYaElaMlZ4ZzhPUDIxNkxBUHd4ZjRIVjVBNWdDS2pjYmcxOFBzN2I4UGJnZ1duYjUzTzFoWnBUSUFjdWFCZjlDOXd5UE5mVUhpX211MVhWV29fcHdRUXA3a0pIem1IN05md1M1eWs5YXdWajZCZHVoTlZXVHY2cUNLTHhlWUpnRFUwLTJhQ2RKNTdlbzV6eDJrV2Z3aVVFcVlkbk9udnlseEFSaklNd0ptSWFPVUx4WDRYUWQ3bWNrNEtaTE11Q1VJWW5BTTAxMXJ6QzJISURLRWlmb1VBMTJwbTBnNFFtdkFQXzlUNC0tQXlTQkdJLVo1NDNvekE?oc=5",
           "date": "Sun, 27 Dec 2026 14:21:00 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة.. مرصد حماية المستهلك يحذر من الاحتيال الإلكتروني ويدعو إلى تتبع الأموال",
-          "src": "Aabbir",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
-          "date": "Sun, 27 Dec 2026 13:00:04 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
-          "src": "inews.ma",
-          "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
-          "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "10:02",
+      "updated": "10:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNQnBtSlJLeDM5anYyd05IRVUzWVN3Um91ckViTmdPSTQ2Z1BnczRYeUxmd08xVlJ3QTluTVZHdWoxNmVPNk9ZbTZOOGN5N1BiSHNFM240Ynp2MG4wZkpHSDJNUjRqQWVSeUlyalpFOUFsOGhyazBHcmFqR0o1LXRTOEFDQzIzc2NrZ2w0OVFnMFQ4djV3QWNiamZVZTdReW1BVG5RcmJ2ZjRSY0txaE00bTFCU0NiNjRscllVTE9scnpEeTJ2OURVYzVacHJfY3JPVEIxNlNIZ2tpT2RuZ1J0OEd3N3ZHUEtvb3JxNDQxc0cyU2VRblZNMVVfa2NIbFE0RTlEbkVwYXozSW9qMmNiNU82Z0hxSndWdV8zeU5CNXNXbk1YNzZrcHh5VnFfcVBOYmFUVG5aVGFFZmJDak5pV1diM1d4S2dNQm9HbDlNMlIySkxZWW1WRmRwSEZJVU4wTUgwa1o3T3lHdzJJTUo3UWdjM1VXMDB0NXUtLWN5ZTVNSjYzc1JhaEdCUTBUY3FFU1l6eUJRdE9VT2dtTFVxSDd0WW1zYnVZZHZGMUk2UldCLW95bjdIZG1HVWxWN0NCdXFkRVRTWWlkNDUzX3RJUENTa3dFb0locE1LM2xwTml3b1JxSGdwc0p5MzdQX3VJN3F2VmlLM0lLMHl3MVB0cGduWkk2LXUyZmxWMWRHXzVSbGNJcUd3Ni1za2Qtd1VXbDhxS25zVFplTm42OU5Xb1QxRVAySHhUSTdIMDloUW9pWWQ4V09wSHNINDREX1JsSkdaak1FUnc2Nk5vakVLa1lJX1hpSjJRNVgxNk53V1IyM2k0c0lUTHJuMHpJQ1lobzVCUkpB0gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
+          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "نماذج امتحانات البكالوريا المصرية 2027",
           "src": "صوت الأمة",
@@ -147,20 +154,32 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPVkY3RlRfNVV1UklaY053X1BTNFk3TFY4Q3NLVlgxT0VfcnNLcWZka3FmM082bDVLQjQzYzF4cnBqTGZveGZ3cWY1MGNEX29DVnp5WHhkM3ZLUjVsV0dxTjJyb1YyQllvZUE5X3JnQ3gzb2lEMktWc2pzcXFCOHVSWHA0dXY1OEFnMDJPZWk0VGhsQlJKUUx5ZktIOVhOQkhsd05FRE1vdmhmcEhJeExiRmRuNTRGVEdoOFlXVDFNeWZxb2ZFckdOYUowWklvbE9ZUURmUlhOdzVGVTZqX21mV0xseXpyZkVjUWItRUZydHhuTmtDejJjRWt5VGRTdmRrZ0RCSXlRajc2SGZWVkR3TkdtN0g0Zk13TXp0Q243UzF5R2s4dHZ5dUJlN2RSdV9PQUc3aTJXcmNLSy0wdVJXbGljWWJFc1BxaDRRalFCQVducFR5QWFQREhUX25CNjlFXzhGWnBmb2tlQ21SdnhsQU0ybnZvZ3htVlo1dTMyZWtobWxhdVVWelk1WFdKQ3U1NDlEcGY2U0RVRmNydFZaZ1d1MHpfZGZrQ0FxMTE1QzBfWlNyT3JGWVY5cEJIaUIzZXFOOUk5SmVYNXdEYVFGbzMtVmk1WFd4N3h5VE14bk55SVRabDg2dVpOaUNTb1c1U2dMT2ZIb2JQcU1wVVJ3YkNZdEV2LUlSa1FCV21YS3ZpQVo2a1ZJTGphS0xJSTBhekxRS3RjYm5mZkU3YXpCeDY2YWRfbmhqblN6QlI1b3lIWHQ4empQQ2JQc3pad2kwcFRnejV2YnlBcVRBYktJN0tYX2xSejFhQTZxSTlWeDJFdkdNdHJrZzZhWGU5TUtObVdvOGhiU0hhaDNvU2hfSjV0czRvN05lQVJXZFJGU3ROMUpBR1g1SUlIcjRwU0tleElMbW10VG9ua1Y2Tjc2TkRB?oc=5",
           "date": "Sun, 27 Dec 2026 18:31:15 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Sun, 27 Dec 2026 18:00:43 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "10:02",
+      "updated": "10:57",
       "source": "Google News",
       "items": [
+        {
+          "title": "استجابة لشكاوى الأهالي.. حملات مرورية مكثفة بشوارع قرية البتانون في المنوفية لضبط المخالفين",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVQ2lsY0VtTUZ3bmR1UkRYendsWTBJSExoWEFsTU9qZG11cjdxLWpGUkhSZnBDTFJEYjNfRUxORmZsSW9WeC1GdUtiMXd6blIzTHB1U05XSUp1LWhkdFFN?oc=5",
+          "date": "Mon, 28 Dec 2026 08:46:00 GMT"
+        },
+        {
+          "title": "النيابة تعاين موقع حريق كورنيش شبين الكوم بالمنوفية.. والحماية المدنية تسيطر على النيران",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBveHQ4OVFaN1l4a3dVRjZ4SVg3bkdVY2hBeHE0VFFTbU56LVRlRmRQRGVRSGRFRG0xUkdIc1pkOE1EVzRzZWRvb3NtUEpmUzIwR3dZOWhwdEJ6dG5lZkIw?oc=5",
+          "date": "Mon, 28 Dec 2026 08:45:00 GMT"
+        },
+        {
+          "title": "قطع المياه 4 ساعات عن 15 قرية بالمنوفية اليوم",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Pc0p3UXRoamNzMGNKTl9EanRUNHFKcTVRUHdJNWdNQ3JCYWNxV0hIVVU1RXdGTDFDUGNLUHI1akt2dHNjVkVxQkNlclI3SHNUVWNqN21VNFhhTmJsTEw0?oc=5",
+          "date": "Mon, 28 Dec 2026 08:35:00 GMT"
+        },
         {
           "title": "قطع المياه اليوم عن 15 قرية بالمنوفية لمدة 4 ساعات",
           "src": "فيتو",
@@ -178,24 +197,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOURxNjFTWW1SUWFFdV9BM2stbk9CcmE3X1NYR3Q1MTRsTjRzY1QyalhDbnpfVTFSUEVNZ1QyN0hKREZPWUFSdTRMWnFBYk1vVzl4VlplNFNOcXRU?oc=5",
           "date": "Mon, 28 Dec 2026 02:59:41 GMT"
-        },
-        {
-          "title": "«يوم عيد في الغيط».. حصاد الفاصوليا البيضاء يجمع العائلات بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZkJFSzNaaHd2SGJza0czVVRQUHBHLUdCdUkzUmk1TVl2Z1hMVUxJdlA5eV91V29iMTNrR1k1TDR1NDlWUHByaVFad3Buc3lKUGd0NEVnbWp6VVlo?oc=5",
-          "date": "Mon, 28 Dec 2026 01:39:22 GMT"
-        },
-        {
-          "title": "ضبط سائقين إثر مشاجرة على أولوية تحميل الركاب بأحد المواقف في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uUVV3Vkd3U2tDMkFTbjdvemZORG01ejhpNjhaXy1CODcxemhrT3JhWXJUeDlmRUhlREN6R1R0NkVoTlNfVkhaQjctQldnaDJUZkxDQ1ZrQk1uZWo2?oc=5",
-          "date": "Mon, 28 Dec 2026 01:27:07 GMT"
-        },
-        {
-          "title": "شاب ينهي حياة والدته بـ10 طعنات فى المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTFJIeTFCUEk1MF9uTzJqcl81SUMzdTY0Y1lWMmxXQV9yMGNsczY1Wl9QZ0pUMTFaUGpvbFhLV2ZMSlh4WGxtOU9vRUdLcjAwM3FLMWR1ZDlnZVV4eVBN?oc=5",
-          "date": "Sun, 27 Dec 2026 23:55:00 GMT"
         }
       ]
     },
