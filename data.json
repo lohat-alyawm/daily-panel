@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:07:41+02:00",
+  "generatedAt": "2026-12-28T18:47:11+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "18:00",
+      "updated": "18:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,15 +71,9 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "18:07",
+      "updated": "18:47",
       "source": "Google News",
       "items": [
-        {
-          "title": "حماية المستهلك تستقبل أربعة آلاف شكوى خلال عام 2026",
-          "src": "صراحة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMEhYVkVuOUswd0hCbHJ5MkJCelg5U1NPcV9qVHlqajBtNGl3blR3RDlrOEpVNzVKSkxkVE5rN1VEeEpaSGdzcFFOOXNHM0N6UWplUHF1bmI4bzVaODBzV1pfQzZ6X1FMVUc3TGNpZ25JZ0VuaEFHVUxWaUlnb3F2RG56LW42LUx5Y3N0ZXc1Sjkxb0Jpdkh3MTBsNnBINWZFUVB5cEVzVUhMVE1UMlNhUFhfb1hsRWJMcVcxOUFPdnFoTDRDak9lOWRzclB6WktKZU5QZ0hMNE1TdE9paU5wQU9aSWlKbnI2MFFwUU8zeXlzT2xOWXhZSVI3cDIwajBsS2FmU0xKSVZxb0NnWkY0R19PZTV4UmVEY05KSHRhRnBvbmJ1RUhkWUtwdFFfYzVwQVBrOFQ1Q0VxWkI0M19mMlJvMHlXUnpMUl9wc25hZzVfR1E?oc=5",
-          "date": "Mon, 28 Dec 2026 15:51:45 GMT"
-        },
         {
           "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
           "src": "صدى البلد",
@@ -109,12 +103,18 @@
           "src": "بوابة الغد",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5xYjVNbDZzREZ2bVFlc3dDTmhOWFdISHdrYi1hcFBaLVhqZGVhT2VfbkdXUWNiTzlkYllhTWwwMzg?oc=5",
           "date": "Mon, 28 Dec 2026 13:18:49 GMT"
+        },
+        {
+          "title": "ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بوادي النطرون.. وإحالة الوقائع للنيابة العامة",
+          "src": "العالم اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Vc1RwLXppUTd6Z0xUX20wT3hGMjN6QjRxcVNiWlhJZk5UemdSNHROYWNESnBPM19WRXlEN3gyeEMyM1huaWc?oc=5",
+          "date": "Mon, 28 Dec 2026 13:13:33 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "18:07",
+      "updated": "18:47",
       "source": "Google News",
       "items": [
         {
@@ -133,12 +133,19 @@
           "title": "\"أمهات مصر\": 2026 عام الطفرة والإنجاز في التعليم المصري",
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
-          "date": "Mon, 28 Dec 2026 10:25:26 GMT"
+          "date": "Mon, 28 Dec 2026 10:41:36 GMT"
+        },
+        {
+          "title": "موعد طرح النماذج الاسترشادية لطلاب الثانوية العامة والبكالوريا المصرية",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84QmlKNEo0em1wRDVLV09TRzloVFdtT21TLTNmVUNGTXNxZTQ3TTdkc21zaVhuSjlsNlNUVktLd2RINXB4?oc=5",
+          "date": "Mon, 28 Dec 2026 08:41:17 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNQnBtSlJLeDM5anYyd05IRVUzWVN3Um91ckViTmdPSTQ2Z1BnczRYeUxmd08xVlJ3QTluTVZHdWoxNmVPNk9ZbTZOOGN5N1BiSHNFM240Ynp2MG4wZkpHSDJNUjRqQWVSeUlyalpFOUFsOGhyazBHcmFqR0o1LXRTOEFDQzIzc2NrZ2w0OVFnMFQ4djV3QWNiamZVZTdReW1BVG5RcmJ2ZjRSY0txaE00bTFCU0NiNjRscllVTE9scnpEeTJ2OURVYzVacHJfY3JPVEIxNlNIZ2tpT2RuZ1J0OEd3N3ZHUEtvb3JxNDQxc0cyU2VRblZNMVVfa2NIbFE0RTlEbkVwYXozSW9qMmNiNU82Z0hxSndWdV8zeU5CNXNXbk1YNzZrcHh5VnFfcVBOYmFUVG5aVGFFZmJDak5pV1diM1d4S2dNQm9HbDlNMlIySkxZWW1WRmRwSEZJVU4wTUgwa1o3T3lHdzJJTUo3UWdjM1VXMDB0NXUtLWN5ZTVNSjYzc1JhaEdCUTBUY3FFU1l6eUJRdE9VT2dtTFVxSDd0WW1zYnVZZHZGMUk2UldCLW95bjdIZG1HVWxWN0NCdXFkRVRTWWlkNDUzX3RJUENTa3dFb0locE1LM2xwTml3b1JxSGdwc0p5MzdQX3VJN3F2VmlLM0lLMHl3MVB0cGduWkk2LXUyZmxWMWRHXzVSbGNJcUd3Ni1za2Qtd1VXbDhxS25zVFplTm42OU5Xb1QxRVAySHhUSTdIMDloUW9pWWQ4V09wSHNINDREX1JsSkdaak1FUnc2Nk5vakVLa1lJX1hpSjJRNVgxNk53V1IyM2k0c0lUTHJuMHpJQ1lobzVCUkpB0gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:38:04 GMT",
           "tag": "بكالوريا"
         },
@@ -148,55 +155,49 @@
           "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
           "date": "Mon, 28 Dec 2026 03:06:01 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "تمويلات بـ4.5 مليون يورو.. قفزة في مشاركة مصر ببرنامج «أفق أوروبا» خلال 2026",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
-          "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "18:07",
+      "updated": "18:47",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يصدق على تعيين الدفعة الثانية من المعلمين المساعدين",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQTUNNcUppRHgwTWlodGk0Q2ZUNlF0T2l3dlNRMmI0YUl4V1pjQmFpUzE4U2RzWnc4ZFliMzNkclFfT19abGJNcnRaY3FHeVEtTUM5bEhtUk9nX3IwSThFclpYQ1FucTBkN2pvVzlFSEZoaVF0VFM0S0lTNUFvYmplVTZrZkxhV1FWRS0zNndBZnh3XzVmTHQ1eUo3enphSnlyXzB1MS1fb2thSmpiV1BTRjltMUdaS2d2MDVQc045elZYeHFlRDdIcVpEUVpFdnZMX2JrZV9lWXYtUVBPRkV6M2ppdk5BS0hsd2lmY3p3QUIzcndhYjhZNF9McGdNZGNhVkVEOGJ2LU9tWXdzTE90enZiZ0lZQW1XWWRNMi1kT2dkQ0dQX25oY0J4bzBCcXk3NnhKS1k2NVZoQTZCNkd6SnhDU21QRWJac1EyVmxtVngtc0YxeGxITjM0a3NBa0RYTjFCdXRNY21nX0RWakVndlBFQjRlOGt0WGtoWG9wbzQwbzBVWFhyODlIa2pxSjJZOHdfUnJkTXdvOE9KMXhQd2NvTzJPYkVNZ1IxNnA2UUJqY0dKc3hWWVFkRkV0N0QwUzRmNnVzNUdyZlNKQ3hYdjF3U000MzdHbFg0T0JZRkxnWFpuLTZ4eURxT2h0WVdCSnhGQzFrSG9xcjNOZ0x0NTdZZS02SFJlQllYSWVaVmJFM1BPdWlhaEVIWWdZUTk5YVA3TUtuRkhmOTNIQmFXcFlxQUc4WkdMbVZuWERhdEpHRjg?oc=5",
-          "date": "Mon, 28 Dec 2026 15:56:00 GMT"
+          "title": "بعد إصابته بجرح في الرقبة.. عاطل يعاود الاعتداء على صاحب محل بسلاح أبيض في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fWWhxbDN1R0loeXJ2TzQtREZqcjVlU3hmdUtvZnJNVVU2UFdmUmp6WkNvVFk0ZWxRZ0xxNnBudlUyVFBCOFQtQ3NhT19fRVVOWVozMjBmVTZ4VGRaRXdR?oc=5",
+          "date": "Mon, 28 Dec 2026 16:41:00 GMT"
         },
         {
-          "title": "محافظ المنوفية فحص قرارات الإزالة بكفر داوود الجديدة ودراسة تطوير مدرستين.",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOaFRxLVRSd1JyOXZJRHdPb0RZdnJKeVVkaERyXzhvczZZcHRMYnU1QW5ubmtXLWdxRFVnOGFZVjkxX25TLTRzVGJDbmJVbzc0U2hXclkwd0c3eTJRU2h0VGtmTEpsSDFBX0had2tkZnRpQzhtZ0pMWFgwdnVPWnY0RXBCaDZ2NDBWclZGQkZuNXZhSFA1VHdOX0I1MVFKTW5Qb05xR0dna201Vkswc3dqMlFFMm1CaW5WbWZ5aXVzU2JMX1M5YlpIU2NDS0FPT1YtZFJrWW5xd2JoZ1gxazBTcUQ0NXhBbF9SX3Z5WlVxRXUySzRqUmI5czRZVnZlTzBQRWJONU4wa3I1ZmFrYjgtUFRRZnFCTnJJeUZVZE1yTUl5TXhtOEhjMkh2UkZaTkNid3VZMnNKTTFzUzdRTmhYOFhsRDgxcUdRQ1h0UU4xRFZ5VmFhUFhfdUZBdnI2YmtBNHcyTTFjZTMxN1A2T3BjZTZWbnc1YnpTZkZReWE1RDI2YmlSOFBiQmhfMlByRWt5Z2xYQjhWZDFjYUstODQ1RWtfaDI4dktOQVJXQTNKMEhmWV93a1BZTXpGLWdPZERJeWJ5RnZDNlM5WmRqV2hPeXRYMFBfU1F1a3g4SUdXb0kwVHQ1Tmp2cVE1ZFR4ZmNLS0VoMmpVcDk5a1VnaVY1SlV6NE1PWDBYa1JsczU5dnh1X3RScXYxbmxvNXl6czlOQlV5SmNOMNIBogRBVV95cUxQdDBGS2tTZzVJUmFRMGRvZ1lmSkFhNTZPMFV5d3hNVlBzUkR2RGhiamFUSlVxMGxhdWlHc3A0ajFBdVpiQlUwNjFLWW5taHp4dnhScm9xbVdsS0hFRlFWcHRwOHktWHRtZnBpa2VNOUFxSTdGTkg1cnRQSG51ODY3X1gyUk90Qm9VVVRtR0FIU0lBdmRXamlHMVo2QjJrQWVjRDZVQkFYZ0IwYWJTbURucXVJT2ZqOGxOMTM1TmtDc25mOEY2TG5obzVGazY4M0VJY053eG5YelFKNTBsT1VXZ0N0bmxSczBjZGd0MlVuQkQ3Yi1PcENieGsza1p4RWRJWEI0ZEZxTGwwR2I5MzJrNXlGZ3ZMOFZMZWtoRlFxY2JaY0o0ZGd0VWd2QURXRF9TMmFua0NYMTdsNm1QSUVzWmdtSTh1NFlKWk0xcDh3RDFuU1dIM0huRUZoSUkzWnNQR3ozWF9vV3k5eXNFWFo3ZmNBOV9jQUF3b2lHWkhDUGRzckM4R0tvYndoS1IwcTdTY0JmekRWWFpXdTloajRkMERmM0o5WGRqc2dFaWNyWGRjOHl5czk5N1VBQW00MFI4bjdlNi1VQllDTnBJMEtFZmdsSmRiS2djWjFKWUhtQmhCbEVDWEVhOGdwTm5hYVZyVFdWcURFcWVyWkFUcmdIdHVWVHc2cEtSczdlQWZKSF85cElVRU1yT2F5cjlzOG5XLXc?oc=5",
-          "date": "Mon, 28 Dec 2026 15:00:00 GMT"
+          "title": "ضبط المتهم بالتعدى على شخص بسلاح أبيض في المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10eG1zQWZiYU42TWRfMkQwaHh6YWFrWnNKSDV2WHBqOEdUWmJ3cERBSWxDTHpndWFFSjVWMm9FbFVTZ0FGUFQ4?oc=5",
+          "date": "Mon, 28 Dec 2026 16:40:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObmZrUVJhM2ZTbUhtdXE4VDktRU5ORTFRSi01MlIzOTY3b3NwbWJvS2htNGQ2bFZraG8tb0ZNcnpONnJUYzRHUTZaNGoxbnNMTUVBbW9ISzI4VU1ldkI5ME5GSzFnekE1WmtndTE1Rm11dGZ5UHJHVjZscXMtdWlkZjZYWWVyWUh4bnlLX2lTQU5hR196MTc3enl3VjQyVXI2V3hqZXA4ZjkxUmZYOVZtUXlCbV9oWk5DU2pEaDA3Zmo4U21wc2NvZjZmcEJtSmV6eFRqWlZjTy0tdXpmd1RibUlnTl9tNC1OQnkwc0ZZSTFpN3RpY1hhcnB0MDJpYjhIQkx3WTFVWWdwcGVmaHlyd29mMEdWS0g0SUEzY09ycFpzRGQ2THRJUzZsdjdlZW96VFA5RkxCckVjVmU2ZTlZSS1HSW0wQlE5T1U5QWk1STdhQVhoeWE4ZEFFWHZXRDJZVTNvSXY3SF9FbzN0aHhOWnp1cnNEalJpMm9fM3FYNHV0MHZpazN2YVpyZ3NWVzVoN2E5bFQzaG5FODZQSXQwOXM5eU5mYmNEWTlmM1VDVWxVY2VvSWVVYWxzTUlkUWJHcXZjY3JFUm43eXBIUWVKU0ppVkpFVV9ERlpIZEtTMzNCdWx6UzkyWWNCcExDQVBhX0xRYkZ5WGdjNlZzdmpIS0ZIZGJjUkl3ZnUyeXpSZ0VlUkhkUW1HYmlVNndGNVFCWnRWZGtRSm1SYzRIQVREdkNPYjhBalhNdVcwSkZGVGNEdTRLTUtkd2hkUHJGTEVac1RB?oc=5",
-          "date": "Mon, 28 Dec 2026 14:45:00 GMT"
+          "title": "بالأرقام والمؤشرات.. المنوفية ترسم ملامح خطتها السكانية الجديدة",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51R2p3RjJoZGt3QXIzTHFELTB2eWVKdVFpYV9iVVoyNG0yUmkxd0ZTeXZ5ZGFfNFJYRC1Kd041anNUMHhoWVY3LUZmUUxFUQ?oc=5",
+          "date": "Mon, 28 Dec 2026 16:28:07 GMT"
         },
         {
-          "title": "محافظ المنوفية يستجيب لشكاوى المواطنين ويوجه بحلول فورية بمركز السادات",
+          "title": "عاطل يعتدي على صاحب محل مأكولات في المنوفية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOOG5tQm0xblBWR2k5WXRoSXJRRHUyWS16WkRNSUFmWFgwTTRhcElYRWl2OHRGelRxNzNLTklLQVcyLThiWkdBUFpJVHgxSzRkZnI4cnhPd0JIUzUtRnVPdU0wRHpLRFEzZ0djVFRIMTg5bFpHU0RRWno5NW9XRU56TkV2YWxXbC1ER01TRmFiU2JEV3NBT0NuSmoycVpFX3pLbEVrWHB0ZkNYcTVWYnRGZnI4dEliUGhwT1M5Qmp2cnNzOWlGZU55VVhqak1wVGNUb3lXS1NLWEZ3ZXhxWGdqYXp4ZWx6ZHduY0hMMjk1bWhERXlqcWp4cFMwdGlFQ2w2QWItb0hyTWhacGZ5SjdNSmVVdE9RSFBkNm1wd2JjM2poWmVfVkFSeU9lMHJmVGVXU0E3SVhfUVdiRnA0SDB2MmpqOTdscWRXUGgxVkh6Zmp0MEJocE1aR1dmanpwOXgtdERqNkNGOG4tUkIyakhEMjlSc28weGh2?oc=5",
+          "date": "Mon, 28 Dec 2026 16:27:56 GMT"
+        },
+        {
+          "title": "المنوفية تناقش المؤشرات السكانية وتحدد أولويات التدخلات التنموية",
           "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENlktcjk4U2lIaUZEQlFVQmpFcTd6blpWY2txV2YycE9RUnpzX1Z0cUNKQ1duVzJWcDdzTHNzaGRQeGVWWVdxd1hjTGxqYUZHNGc?oc=5",
-          "date": "Mon, 28 Dec 2026 14:29:17 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tNFkyVGQ3RmgwTG9obl8xVGlCVkF1MUs2VFNoXzV5Tl9vQU4wR1BrR2pMVVk4UTBDU0pTajkybUlYcUZScVpMZk9CdGQ4Q3QwOVE?oc=5",
+          "date": "Mon, 28 Dec 2026 16:25:58 GMT"
         },
         {
-          "title": "محافظ المنوفية يستقبل شكاوى أهالي السادات.. مساعدات وقرارات لتحسين الخدمات بالقرى",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNjNRR0tIaG8xLU5mQ2pST1RyU1FxNUtnS3FZUXZqUmJqT0N2anZlMy1VUFBrbXk0WmdpOWo0LVEyUVJrc3NDemphdG5pSGJQc1R4MTRaYThsS3ZJ?oc=5",
-          "date": "Mon, 28 Dec 2026 14:18:16 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي المواطنين بمركز السادات ويوجه بحلول عاجلة لشكاواهم وصرف مساعدات للحالات الإنسانية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zM19SYUQ3UFp4YXBtV1dIMnFiWlpIUS16TTRFSnFKeDVUcl9KN3ZWTUF1ZUFEMjk4TTNFZENBeW55Njk2bkE?oc=5",
-          "date": "Mon, 28 Dec 2026 14:13:58 GMT"
+          "title": "بـ 10 طعنات.. تفاصيل مقتل سيدة على يد نجلها في السادات بالمنوفية | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tQnlnTlBkWVM2MU1ZekpwQlBSbEtRYVJZMndZUGZUQURNTGQxeUUyZXJqZXhMSnduU0d1bjNJNXBMaU1iYloxcjVkRQ?oc=5",
+          "date": "Mon, 28 Dec 2026 16:17:13 GMT"
         }
       ]
     },
