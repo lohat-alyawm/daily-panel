@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:06:52+02:00",
+  "generatedAt": "2026-12-28T09:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,27 +51,27 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "08:00",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "13° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "18° / 10°"
+          "value": "19° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 9° · غايم"
+          "value": "19° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "08:06",
+      "updated": "09:06",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "08:07",
+      "updated": "09:07",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "08:07",
+      "updated": "09:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "قطع المياه اليوم عن 15 قرية بالمنوفية لمدة 4 ساعات",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zM1p3TU9UajYwUXZhWmlzcUV0aDl3ZDUwcEFNODJmNG1nbGl5akVzRHZ5VDJhUlAyMUI0SlllZTZWb3RCZkhr?oc=5",
+          "date": "Mon, 28 Dec 2026 06:35:00 GMT"
+        },
         {
           "title": "صحة المنوفية والأوقاف تنظمان ندوة توعوية لمواجهة الإيدز",
           "src": "القاهرة 24",
@@ -191,12 +197,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTFJIeTFCUEk1MF9uTzJqcl81SUMzdTY0Y1lWMmxXQV9yMGNsczY1Wl9QZ0pUMTFaUGpvbFhLV2ZMSlh4WGxtOU9vRUdLcjAwM3FLMWR1ZDlnZVV4eVBN?oc=5",
           "date": "Sun, 27 Dec 2026 23:55:00 GMT"
-        },
-        {
-          "title": "حريق بكورنيش شبين الكوم في المنوفية.. والحماية المدنية تتدخل",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UM3ZYOVVHbEI5dDdFSmdWM2l5RjdVeTZOVGs1R2N5aENYbUU2WFd0VmdiWXBkTVBZb05Hb2FTSlFGd2FOTGFv?oc=5",
-          "date": "Sun, 27 Dec 2026 23:19:00 GMT"
         }
       ]
     },
