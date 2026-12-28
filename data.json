@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:06:52+02:00",
+  "generatedAt": "2026-12-29T00:36:18+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -85,11 +85,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "19° / 10° · غايم"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "00:06",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +133,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "00:06",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +178,7 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "00:07",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
