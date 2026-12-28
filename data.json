@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:44:24+02:00",
+  "generatedAt": "2026-12-28T14:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,21 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "13:44",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب أمير نجران يتابع جهود وزارة التجارة فى الرقابة على الأسواق وحماية المستهلك",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPYzdMNUlpVG5qOFBzaXpiNUhBdERTTEsxc2VOUFQ5R0Jfck9pbDRaaE5xdFBoTHdtY2tub3FQWF9VSjB3eFh4X044dy1lYkd5X2VKQk5YcVZXRGJ5cWxBdEdzaHpiQlJfZUY5VzNiYktlUmZiSlpacldla1NzaTVCQjR4cWJsRkUzbFg1RnNUSWFHYmJFT1IwUU1fMi16UWFDQlVGZVN3WnM3Q3R6UkduQWltTFdhQzZWSUY1UmFta0EyS08zOURwVGR2MUx6V1BhNmthRVdzN2NCYVdUWWVpdjdHVFhjZjlRc2t6RTh0WVNPcmhqTUJJTVZGa19ZY2hidUlMQW56V1lzLU4tRkxYaW5qZmJxeWl4NWR4MGhzcG1UWjViaU5XbExLOTkyMHlSZk83cWRZYW5adURyeHJxTlN3aHpzNGVGcGswY3k4Skc2R2cyVnBXdHgycUpib3BSdFE2TFhoX19JeXVHZDZNNV9yOEhnRUp4WThsbEpNUlhJRGFhTkEwbktpSVVHOTRpMlFGZkk1bVp2aDZZYUQ0VWoxb19yMVdpRVlzcXFjN2ZucHVGZGdSMFB5aGlRcjF3MW5WUWhRWElXRlVLY3UtX2FNQVNwVk3SAdIDQVVfeXFMTXdvbENRNU4zcnlpcTBYZ0VoNzQyX2ZhNFVKY3BKbnRBZ0NLR0h6bDJsWVltekZ1S2pNSU9PeTByd29fRmd6VVNEQlpZSUpSYjFqUkVGTEtVb3Q1SDJseG01OTY3SlZPdkVHZGc2aEMwemFCWi1rSi03V0J6X2NjZVk0ZWZILTkxbDM1UGx1dFcyTmNyZ295X3lndnRyN05HdVNqQjdFZ3pCc3VxMThCZ1lRU0p6SUt6U3JlYVJWMG5Qc2poUXJvQ1JtRVdrMWwyNlR4cUYzVGF5YVJ0bXpWaUsyWFRiTjhtNUVwWUxOcVVPSWxsVC1HT2tmUUxyVDl6TU1KOUF5MGlnT2RmaVZkTDhaTzlVNEMtdkY4Wjc3b1ZEVEFGTTVTa21xY28xQTJueTZsVWU5dDJFME1EX3hYMzZJeF9PdE9HV2gxT291djVNeVNrU050TUdfUFAwVUxma1NHRDV2YnZyUDh3S0RsZ0I5bFpEZGRiTE1ZbHFQQzNSRmk4dnl5bkF2VnN1MFJqY0lCQUYxQUd6d3dEdWtuZU5SUVA5VTEybElibU42SGpZX3MzYVBDYVk4eU9VR2pvMTZDRThxTmJCS2s1Zm9HM2VTUQ?oc=5",
+          "date": "Mon, 28 Dec 2026 11:46:00 GMT"
+        },
+        {
+          "title": "القضاة: تطوير منظومة الرقابة وتعزيز حماية المستهلك أولوية وطنية",
+          "src": "صحيفة الأنباط",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBLURFS0J3Tnh0ZDYtWkh4aVNkTl9XZDR3Q3ZuaUJtbTF5eW9xbUFFaXY2bzM3Q0dqZTdwNXhFYmwzcndPRlpxUXU4dW01Qlk?oc=5",
+          "date": "Mon, 28 Dec 2026 11:45:10 GMT"
+        },
         {
           "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
           "src": "قناة المملكة",
@@ -81,16 +93,10 @@
           "date": "Mon, 28 Dec 2026 11:42:10 GMT"
         },
         {
-          "title": "«التجارة» تغرم 24 وكالة سيارات بـ 5.8 مليون ريال لمخالفة أنظمة حماية المستهلك",
-          "src": "صحيفة الوئام",
-          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaF9qQzU0RUR5MVYyV3hsLXdLZ3dIb3JMemVuazAtY2FMVW1COXRhaUY4T3lIb04zU2drbHhXM2xiNzFpMnlmVXVXMkFidkgzMjFCYTVkM1VrOGtzZHNyVlVEb1hkSkFLaGhQd2JJVzAyNzNWU0puclEzYUtxU0FyQTNZQktXU1RlbGVEODZPV3ozNVBUeU91Y1ZxMUs1ZlJ4WjdVQ2dZNmxGQ0pRTmh4Z3hVLXBzeGx5aWlhM3laNG9YWloyM3J5UldfeG1hQ0dVcUtuSGM1bEs5N2xFa0M0VXRFa2J6bllldW81V3FXYWxHNHV2Qms3VnN0cG1VZWRfTlpZTmxxYUEzNndadzUzaVFLYUFwejBQM3Eya0dfbWh4am15VGNQSFN1LTNIU1d1RnQxNWJFVmdfZ3I4VWRKUUtjN3pMRmtXN0l3?oc=5",
-          "date": "Mon, 28 Dec 2026 11:19:16 GMT"
-        },
-        {
-          "title": "القضاة: تطوير منظومة الرقابة وتعزيز حماية المستهلك أولوية وطنية",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQSkxsX2tZUGQ3MENwZmh4VzBnSVYzbDNoTnZSQ2pORzNscFFCclNndUVpMExrcG5EQzhobUZFOEh0b0ljYkFTbmUyb242a3hfZ1JYYVBiZVdKNDNWRXBjNlhQbjdxSWVJak5aSTNCOXRraE5Ub2ZUdUl1R3JYUWtWdmt3T0xOajdnTlBNaGloV3FYQm1CTC03ZWRNUGduZjdKZXFLVEJFU09LZWZBVXNkZ0VLeC1fajc3UW1HM0xleUNmMTYwallFTmRZUW5pQWd4UjNMVEdWNGdMVlI0eHZPSFA2X0NyUWUxYkR2bGRfdnJlQXFhUDZGeHZ3b2FZRHJtbEwzRVBESmFwcGVXVzRpZjVOQmFGWG5HSXR5UjFYVWhoV3pSWDYtRlBrQ3I4U216ZWdjNTR6TDZLSHlIbjZzV05wUTQ3bk5OcFlyZmlWSkNmcVQxWk0tZWo2THR2c0QtNnN0NXJLd3pTQk0wXzIybFltTE91N3d3R3EwY3BCVk03U3c1dndmWDR5akJyd09rREZaZmgxbW41OWg0dFZtcElWMDJGY0thczZaa0wyNTl6U0ltdm5RcXVDc185WEFXQlJJVm9HbGdWTUpZdE1RbVpMeXBNUC1xMENZMDRxTENHbURTa01Kc2tHd3NFT0tVVWd3XzMxTlRnRlRibVRKN1FEMlU0cUwwNkZST0NIQlo?oc=5",
-          "date": "Mon, 28 Dec 2026 11:10:09 GMT"
+          "title": "شكاوى حماية المستهلك ترتفع إلى 3917 خلال 2026 ونسبة الإغلاق 87%",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RVXFsMnNlZ2xpUkRHdGZjTi1jM0RvU2RTdktwNEVpSnlKZVczb291bkJWeEM5WWlQOU9kWnNEeDVrOWVoS3BrYVVDSQ?oc=5",
+          "date": "Mon, 28 Dec 2026 11:29:54 GMT"
         },
         {
           "title": "مرصد حماية المستهلك يدعو إلى تشديد مراقبة استيراد التمور",
@@ -103,18 +109,12 @@
           "src": "العالم 24",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kSF9CZERxRTZ1V2JDSDFJOUsxV0l3dUJkWHJwVHlsYkp1TUR1OThYejd2N19kSkVCUms0czFTam5uRlVweFRwdQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:15:45 GMT"
-        },
-        {
-          "title": "مع تخفيضات نهاية السنة.. مرصد حماية المستهلك يحذر من فخاخ الاحتيال الإلكتروني",
-          "src": "البلد",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBXUkVMbS1nOVl3M0RYUjB3bGpnSlFxektodDc1X1I5VEdVeU4zbnNHWktscXRoNEpGWWVwUTJqbVQ3cTQ?oc=5",
-          "date": "Mon, 28 Dec 2026 08:04:43 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "13:44",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -159,44 +159,44 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "13:44",
+      "updated": "14:07",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يتابع رصف وتطوير طريق «دمشلي - الخطاطبة» بتكلفة 50 مليون جنيه",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90WVlrUExTWU1KMTREWTNxVVRRdEZiUEpoZGo4eVdUcUk0WDdVWXhVS3RjNFlUY0tDVGJDdHJNTVlyUF9lbkJlaGtGM1hwZ1B4RkVGN3dDZ0FVdEJ3?oc=5",
-          "date": "Mon, 28 Dec 2026 11:35:04 GMT"
+          "title": "توقف ترميم «معهد كفر طبندي» بالمنوفية على طاولة البرلمان اليوم",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VN09CZm9YRWs0c09rOG5FVDVKbmpFTEJtMVhMMUlaM25mcHZKc3pZanhtUjNBSjZyUTY0amJsQlR5OXJWUUVKRkVuamZmemU0YkJCbWZoeHQ1WjFobU9v?oc=5",
+          "date": "Mon, 28 Dec 2026 12:02:00 GMT"
         },
         {
-          "title": "باستثمارات 50 مليون جنيه.. محافظ المنوفية يتفقد المدفن الصحي بكفر داود وأعمال رصف طريق دمشلي - الخطاطبة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBGQnlrd1B6NFRrWW05TlR2ek1MMktORnNTSkdNVEU2eG5odVo4LVJ1ZXBIYnBTdmJRUTM5N1UtQVBNX0dMd3c?oc=5",
-          "date": "Mon, 28 Dec 2026 11:12:12 GMT"
+          "title": "محافظ المنوفية يأمر بإعداد تقرير مفصل عن النواقص الدوائية بمستشفى الخطاطبة وسرعة توفيرها",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05ZXc1Ti1JWmtOUlp0NXA2Z1d0eE5LdWIzVVhITkhGenpHMVZoWDNvSGZ5Q3NSY0RTMm5jVTlkNnRpYTNBN0RsNmRGWVpobV9kZzlVenNZeFhpbnZzNGpZ?oc=5",
+          "date": "Mon, 28 Dec 2026 12:01:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس بالسادات| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BU2c2ZkIwVHhQNXZBeXY1aTd1YlRKWV9TWXBaTk5WNkEwdWNJbjlpV29zYmpCN0hvNDlieWxGRzF2SGRCX3B0MElXZDBIRDhueER0Nmln?oc=5",
-          "date": "Mon, 28 Dec 2026 11:02:00 GMT"
+          "title": "محافظ المنوفية يعلن تطوير مستشفى الخطاطبة وتوسعة وحدة الأخماس بـ5 ملايين",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPZUNQRDB6Y0RlYmt0OXZERjNxQkUxVWJZTDVCMWFlc3VXWEVyOXYwUTdYUU1oR1ZfNTVYdnJXS2VDSUpDOXpMMTFhRjdkYnhrZE03STdXSmlmOEtIZFRtc1pkRVlMQmVVQ2JJbzZaaDd4YVVkVnc2VlpENzVXMksySkVGVDdveGNsUmdpQ2tFN2dVaVp5YW5saGNsY1VDaVlLbVJfZV91d1hHQ2ZmMDRNVkNfcjNUWFFGcG5YeXpUS0Y4TGJlaHZ0RDF2aW5LLXdKME83R3dRbHAxTVlXOU5HVkVTaFpEbGpTdGxld2x4MngtNkpaaVhiWEdqLUowbjlWYy14M1JYT0ZNaV9vaWxjVkREWHo1eXZqNm42YlIyN25xLUV3UW5VcEdmRm9WUTA5VGUtdkQ4RHNHZ2RWcnZpZXF2UEJxYzA0WXEtU21OYWlselQtNXBZX2V4eDdBOEZIdTZiUjdTQUZ2SWNIMi00SWFqdXpFcW9iTDVkV3h0SlZrT21CYWVZZkxwY0o1YUp1WjJQWjJxbXQzX0lKN2M2b1VodlVoTUFaUl8xOUJKYjlmajI0MU1RTnpucEl1QTNrWEpsRy02aElaNWU1dW1LUW9oZE10aVVnTzJVT09GcFJ1eDNWMFBuaHdaeGtjMDNYbWpWVnBSRkZlQ0hzQy04NjktQTNkNGJvbGpmWGo1OWF5cXZrTWlFU2xiNGRMN2ZLOXpMVWxuckVFVE5SdWVrcTcweG14ejFseXZIbGt6TmRieWN6c2E1SGx3N1JUTmF4YnJRU1piQmlGUEVjN3ZseENJVDRTNWczLTF3NnJEb9IB9ARBVV95cUxORGc1UEU3SG9SQlV0UHAxdmphZjBjY0w1NU5aaFVoSTFCd3UwbVVYSi1SVFBkc3IwN2tmUXVxbnNtX1V4ejRXcG1ONkgwT2cyTFBNTlBNcFRpOEdTODhzR2FraERTaF9TZTJWRjBMdmRvcjF6dU1vbzRLSzVzbTZobEVhbDhnaTJJV0FwejJHaTNHcUliaHhQVjRVdHI3cTBtTWhfYnRMN0ROdVlNb2E0T3cwSDFuVndRdVRRQjVGVjM2TWNyd0xQTWtzNDM0Zzd1OTZuaXhDY2hfVkJsV3dfRUc1MmN1dWhiYU5hTVUxM3gtdjcxSi1ZdlYzdDdiaWFfTlMzTHdiNFRKclNWZ05MMVh5ZDBCSHlNandNNUdyQUtBTm54QjhxeGRQYVdSWDMwMllqWHEtd1FGM1czNENBTE9TYkFGQ0s4UnhQUmNBVC1hODVOd3QtMUZVS2NYZGJNSGJDYklDbXo5RE1UVEktTEdBYkFHU3BBNXFKV01xUGhtU3JQQjZ1UUx1TzlDQXg1dFB0RkNfbVZsU1lQZmgzck0xanhFdlF1cGRldGVNRHdSQXY3RHNsbngyTFdXRnFmRE01Q0E3aW5fQkxKeVVRbUZiMzk2a1Z3OHhGYzYyVXRUc29DYm1jMmZ6dXZjeVNQVXBPTWtTNzhLX0hLVjZGS2RYR3EyQTlpZkVZdU5GOWdDZ0c3VWNWUVBzWGlRT0REMTlzWnFnbVpzN0M5Z19YN3RrOEFjbzJmUGFEaWpHN1BNbXB5YjBIS2VHUVRSSmU5c29HTU83SkNnMFN3aUxaSy1UTkhwUDkzbEtzWGVuVlpRczFO?oc=5",
+          "date": "Mon, 28 Dec 2026 11:56:52 GMT"
         },
         {
-          "title": "مستشفى معهد الأورام بجامعة المنوفية يخدم 101.620 مستفيدًا خلال عام 2026",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOeUR6Q1ZjeUcwZzB2NW5BZjYxOFhLTTYybkxIRW5idW54UFF3R2lvMGNLUk9kZ2wyTDB6dkU5X2M0T2VFTERsa2t1ZEhLMzlTa3hPMzZoalZXWjB3aTdzSjRyY3JHb0txcTNSMDV4dFdkNGNPLV9fX0JIQm55MU1KMEcwVi1BOFR1R1lOM3g4cHpwMl84MEZLVnNET2VuX0kwU3VhLVoxRWs2aWJLVjhqVHJQdGVjRC1zaklvZHN6dkpiNXkyYmV5aV92N2NJYWI0REdPazZSSzdXaU0zOEg0NEQ0Ukt4Y1g4ZE5Gdlp5cnh6NGNZVlNDNkJlcHB5RU5FS2lNVFVrSGtJbzg3TDdSdTltQzUwU3FPNHFQQ1p0alQ3OEItc1pCNUpRd3RselV5WjJ1YlRPM19xZDVBWFp2V2ZaLThySzBENWdPTjF0MUJkRGlkTFBoSmE1TW5aelZDN1BCUkRrVmtDbnllRGQyWEZFM0JRaTAzSkRSemM3VkdNbVBlc0ZuSkVNOEFlT3JnTk5qbEZ0cWY2UFZtdms4WGFNQ2dpeHFLLVI0UFFjdWNQMXpWa2RrWk9EbDlMX0hndElxWXFzQkVmR0M0RTVlZ2JKVzBUZEYtWkQweTAxWGhRNTZ1UmdGb3RpYzhoUm9OU0RYNWtKbl9rN3V4cWx5THdQdlo5cGt2?oc=5",
-          "date": "Mon, 28 Dec 2026 10:49:00 GMT"
+          "title": "إصابة 3 سيدات وطفل في انقلاب تروسيكل على طريق طملاي – السادات بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbVVVVW5MN3RpbndOT0RTeXhpTlQ3ZXQxREJRSktxRm1uaXJVdXVqV0xjSDVMZFFTSWZHLThIUmh6VEZ0RjhPdDdFcXZhc2p5YjdZdVN0OGllN25LcWtR?oc=5",
+          "date": "Mon, 28 Dec 2026 11:55:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس لمتابعة انتظام سير العمل",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JRHNXOXc2TkV3MHhYRlFlVXc1RDdYSGpqTDJOWFZEd19fVUZ2U0NDam9sQkcyY0IzeXVNOVZlSnFhZG5MbjRn?oc=5",
-          "date": "Mon, 28 Dec 2026 10:38:00 GMT"
+          "title": "جولات مفاجئة على الوحدات الصحية بالمنوفية.. إحالة المتغيبين للتحقيق واستدعاء مرضى لصرف علاج نفقة الدولة",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14MlhGSi1GMk5JOVNTWTlnbHdFYXNHOE9lNVNZWi1EZi1HTUFNTHR6V1JxVnJILVJBZEtmaGpJLUVST2tiQVJPa2hDRzFoeU5vanRuT2hJc0ZFWWZscktN?oc=5",
+          "date": "Mon, 28 Dec 2026 11:53:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس بالسادات",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPaG55c0syY0J2SWlSbmRxa2RiS1dmR1RaNGs2QzVJaGduWkZlVzBUZjVSckVZZVc5UGxVb0Y1UGpmdDF5cjVVZGZabUlTRllPdWFYdWxrM2VHbl9PTW5INXlNVTdmZi01UzRISktNblNQeHgtRFZpOHRHN1hXeU9hbHJPQnBCbEJfalJIZlNaYTJfTmJydDdDRjAwQU9FTUZCUG01WGFub0Y4T01ld1RxUWdfRVBwYkxFRGQweFZ4LXhSeFdlelhMcDBSYXBLRlA0blgySkxqQUhEamZObXhnUm1NdmdacmoyZEY4Z24tV2RyQ1hCaTJKVTZNOHJOY2tpYmJhSTlMVXA3RzVrdDlIMmZFR2JOWFVzVnBBWDJkeGQ5aFR3YU9RazZxVk5EU1hnMkc4LWstSGVzZTlaeE1vc055RTNtMG11ZWoyMmN3RTdMMkg0SGRqRFhtXzR3MzByc0Voek1qcy02V2tROXM4NURxQ3QwVkRndjdwQUpVa3JUdFdSQlpJY3ljT0U5U0ZsQlhoNXBmaHVIS0hPMDllU2V0bFR4bExaRkhkZHhFUG1rYmZiLTIxUFFLblUyVEJVa2hMUDE5OWsxUzBOX2FQX01DenJCa09RdlAwSW1EMXNMWkt4VEtaVjh2Ul9BSVlERjVEZVpIVFVKaWJ3ZHNMT2Q1ODRrSEtSS2NpczBLTk56T3ZrOU9PTkpIT2dxbHl5YzBxMGpCVjctTExNek5WaXBmSENmei1Lc2FvdUw4U3FvekRtTlln0gHCBEFVX3lxTFBkblU1eEpkYkpaanNibHY2NktVUTh4ejlrOVJ0R1R1a2wyM2pyU1RVc1NCODJfc3pDdDNnMHVlZU81TmZMZjBBMXdPeTQtcnhmd1BZM2toZUhkRlJsQjhQNDlxckpFbl8zOEdSWldmeUNzMVpYTUR4cFNUV0VIcVoxNFgwUzZ4clZnMFp5enlVRmJxcmY5VmVMd19LalBCZDFXX1hwVEppbGdXSHdBLVhrWjhhOHdUYnVVLXdZMk1tQjQxd2FFc0I0UnJhVnZkRGRULUNmYVh4SkRHMF85bWV2Y3RtMG9CUnFISzBfOHJhTEJ5NlR4cmV2SjBacnV3RkxFM2FOeWo0RURtaUtLY3pvNHNIWm5JT2tGUk14SmVieDFDZjZ2LVlsbW0xdFBMWmM0NmtEOTZVSjUxc2o5Um9GWEVxUHc5OTFfWVdmWVdtQzZicWVuazM1MGFIWGI5NHNrWjRSbzRqZ2ctUjRyOC0tMEQyLUtmR2oyaU81LU9xRFp3Q0JOaGREeDlfay1yUmc0ck5hWncxSjBBVXljM0dOX1pEbWkzcjlFdzFPcTJFMWFiMl9hWmV5eEZFTENUTzhRSllhMEhPNFY4SjZlWjlOUDVNWUtxajJLQkNPdmY1bk45cEg5bzdQLWxFZjlGdjE1X1JzRHJDQmZmOHljXzdEcjVhY1pCOGNBUlJFby1NUW1RUUtLM1JJd0Z6RWxKcHBUWnhFSWw5Q0syS1FielgtOGQtVWpoNGlsWXlleGNDTjZB?oc=5",
-          "date": "Mon, 28 Dec 2026 10:37:00 GMT"
+          "title": "مستشفى معهد الأورام بجامعة المنوفية يقدم أكثر من 101 ألف خدمة طبية خلال عام 2026.. و25 ألف جلسة علاج كيماوي و976 عملي…",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1Y2JDOUFCLS1tbjQ0ZnRkRUNnNzdYSDlrMlJuOGtFZ3paS1VReVRCenpOeGZtYWNHcXUyNXhORnoycm1KLV93U25uQ04?oc=5",
+          "date": "Mon, 28 Dec 2026 11:42:00 GMT"
         }
       ]
     },
