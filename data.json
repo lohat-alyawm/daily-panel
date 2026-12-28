@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:05:50+02:00",
+  "generatedAt": "2026-12-28T08:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "07:00",
+      "updated": "08:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي"
+          "value": "11° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "07:05",
+      "updated": "08:06",
       "source": "Google News",
       "items": [
         {
@@ -99,22 +99,22 @@
           "date": "Sun, 27 Dec 2026 14:21:00 GMT"
         },
         {
-          "title": "تخفيضات رأس السنة بالمغرب.. حين يصبح المستهلك سلعة",
-          "src": "Attasiaa",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ppZEJZNlB5X0dRczJyY3BSbVZXR3FYM3FablpQYVphdFdRZV9zckZDREF0bjJuNWZFMmlYSXAtU1pIOFBURmg1emc4TkFzZ1ZwT1gyVHV5NW5XTU1xdXR5SEJwcUJ4b0V3c2tvcVBHVDE3R3hRYTJ4bkZZT1N4LVQ2NlBiX194RW1LUEg0SThVaHMzc0NCcVZrN1BQX1ExQ2xCUWx5c2FieGRoVXZVNUdBR2R6dWpQa3c?oc=5",
-          "date": "Sun, 27 Dec 2026 13:48:17 GMT"
-        },
-        {
           "title": "عروض نهاية السنة.. مرصد حماية المستهلك يحذر من الاحتيال الإلكتروني ويدعو إلى تتبع الأموال",
           "src": "Aabbir",
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
           "date": "Sun, 27 Dec 2026 13:00:04 GMT"
+        },
+        {
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "inews.ma",
+          "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
+          "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "07:05",
+      "updated": "08:07",
       "source": "Google News",
       "items": [
         {
@@ -131,35 +131,35 @@
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         },
         {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Sun, 27 Dec 2026 18:53:08 GMT"
+        },
+        {
           "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
           "date": "Sun, 27 Dec 2026 18:42:00 GMT"
         },
         {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Sun, 27 Dec 2026 18:33:22 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Sun, 27 Dec 2026 18:00:43 GMT"
-        },
-        {
-          "title": "التعليم تستعد لطرح نماذج امتحانات البكالوريا والثانوية العامة بالإجابات",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SW5ocHc2MTIxa2NEVEFIMVQ4QkktU1VRbkZ2bWhkYWJwM0JOUGVXV3VZMFE4T2hIX2NackROWmhpUGd1U05YbUxaMnE?oc=5",
-          "date": "Sun, 27 Dec 2026 14:48:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Sun, 27 Dec 2026 18:34:13 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "«تقييمات البكالوريا» تُربك الطلاب المصريين قبل أيام من بدء الدراسة",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPVkY3RlRfNVV1UklaY053X1BTNFk3TFY4Q3NLVlgxT0VfcnNLcWZka3FmM082bDVLQjQzYzF4cnBqTGZveGZ3cWY1MGNEX29DVnp5WHhkM3ZLUjVsV0dxTjJyb1YyQllvZUE5X3JnQ3gzb2lEMktWc2pzcXFCOHVSWHA0dXY1OEFnMDJPZWk0VGhsQlJKUUx5ZktIOVhOQkhsd05FRE1vdmhmcEhJeExiRmRuNTRGVEdoOFlXVDFNeWZxb2ZFckdOYUowWklvbE9ZUURmUlhOdzVGVTZqX21mV0xseXpyZkVjUWItRUZydHhuTmtDejJjRWt5VGRTdmRrZ0RCSXlRajc2SGZWVkR3TkdtN0g0Zk13TXp0Q243UzF5R2s4dHZ5dUJlN2RSdV9PQUc3aTJXcmNLSy0wdVJXbGljWWJFc1BxaDRRalFCQVducFR5QWFQREhUX25CNjlFXzhGWnBmb2tlQ21SdnhsQU0ybnZvZ3htVlo1dTMyZWtobWxhdVVWelk1WFdKQ3U1NDlEcGY2U0RVRmNydFZaZ1d1MHpfZGZrQ0FxMTE1QzBfWlNyT3JGWVY5cEJIaUIzZXFOOUk5SmVYNXdEYVFGbzMtVmk1WFd4N3h5VE14bk55SVRabDg2dVpOaUNTb1c1U2dMT2ZIb2JQcU1wVVJ3YkNZdEV2LUlSa1FCV21YS3ZpQVo2a1ZJTGphS0xJSTBhekxRS3RjYm5mZkU3YXpCeDY2YWRfbmhqblN6QlI1b3lIWHQ4empQQ2JQc3pad2kwcFRnejV2YnlBcVRBYktJN0tYX2xSejFhQTZxSTlWeDJFdkdNdHJrZzZhWGU5TUtObVdvOGhiU0hhaDNvU2hfSjV0czRvN05lQVJXZFJGU3ROMUpBR1g1SUlIcjRwU0tleElMbW10VG9ua1Y2Tjc2TkRB?oc=5",
+          "date": "Sun, 27 Dec 2026 18:31:15 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "07:05",
+      "updated": "08:07",
       "source": "Google News",
       "items": [
         {
