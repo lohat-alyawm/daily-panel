@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:04:51+02:00",
+  "generatedAt": "2026-12-28T12:52:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "12:00",
+      "updated": "12:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "12:04",
+      "updated": "12:52",
       "source": "Google News",
       "items": [
         {
@@ -105,18 +105,24 @@
           "date": "Sun, 27 Dec 2026 14:21:00 GMT"
         },
         {
-          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
-          "src": "Achtari 24",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUXNKN2JfektCZ0p2eGlQUWV0aE91bWZxQXJZc0F1NTU2SEtvckdWR0ZsUGI1cDEwR3ZMbERFa2pvU3N3NDhjU0lmQVJkSGRYWWRDaC1pUVd2TjJLMkxMYXp3bGVMdG1kd2Qybk1pUnR6VjMtbTBYdzJ0VTVxY3FxQmxlb1RmVFBia1RHZEh3bkxuZ3IzOEgyVjExbTBCUC1SSWxuV3A3R2Z0MDVSY01VdkctLTlPSGZ0eDFJYjFQbklnNEozZWdXQm44bDlVclZVcHZ5cUlRZGp6VmNNekpEcmF2OXl4amUyZ1FEM2hwSENZMU1scmFNMUtKNzQ5S2NHOUV0Z2xydXJFc0Jrc2pxQ1ZrRktXa1BhSmdpeTlqcFR1Mlo3bENOR1puX2drY2NJR0hTUVJTZF9PZGdZcVludlZwaVZVRTEz?oc=5",
-          "date": "Sun, 27 Dec 2026 12:07:00 GMT"
+          "title": "عروض نهاية السنة.. مرصد حماية المستهلك يحذر من الاحتيال الإلكتروني ويدعو إلى تتبع الأموال",
+          "src": "Aabbir",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
+          "date": "Sun, 27 Dec 2026 13:00:04 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "12:04",
+      "updated": "12:52",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"أمهات مصر\": 2026 عام الطفرة والإنجاز في التعليم المصري",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
+          "date": "Mon, 28 Dec 2026 10:25:26 GMT"
+        },
         {
           "title": "38 ألف طالب وافد.. مصر تفتح بوابة جديدة لتصدير التعليم",
           "src": "Tourism Daily News",
@@ -144,12 +150,6 @@
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         },
         {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Sun, 27 Dec 2026 18:53:08 GMT"
-        },
-        {
           "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
@@ -159,44 +159,44 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "12:04",
+      "updated": "12:52",
       "source": "Google News",
       "items": [
         {
-          "title": "101 ألف مستفيد من خدمات معهد الأورام بجامعة المنوفية خلال 2026",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQTHBjRWVuRVZnMk1mSDVuMXJiOENocF9xcG91endQXy1oUFpoUTVrNUExeVhOZnVuUk9mWnpzb2RrMHU4enZUc1VoRC1wY3o3VW5TRWdRal9tUGRYbDA0TEgyVG1CX2FKSzJxS2EyQVdPY2dfU3drMm5meDV1RWlpdEtIRHd4YWZpV1dESlg0UDhhN19iWXZvV0JxQkdjVENweEJtdjVtNXJUdEdRNDhSWmJJbktBS09RMDJDd0lfcldnWDNINjNqY2Mxak9IeUFSX1hPdWtLdldfWm9IQVF3c011WjVYOHUzVjd6X1ZEUXR3XzFUMkdiU3JqZy1QQkdZUldxdnR0ZUxjWlRacWViM29obTYzVEpiWjZKQVpzUHB3ZzhJRUM0VFExMEszZ0lHYmU2UVNHN0pFVEZuUDJHTU9EdURERXRKWEF4MEJYYXhST3FDcWtjV1ZZam5OM3NOOVJjX0pranhRWHRVcFpMcEpvNDBpbGh0emVHX1JHYkhhUWU5Ti1maVU5WXA3Yms1bDJacDU3Vmo0bUpDbGJZNjJBRnBFTDRoTzFfVnJEUmxiR25sWnRFMk1UYkdIYTFBYk1RY1VHZG81UUNHaGc?oc=5",
-          "date": "Mon, 28 Dec 2026 09:59:31 GMT"
+          "title": "مستشفى معهد الأورام بجامعة المنوفية يخدم 101.620 مستفيدًا خلال عام 2026",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOeUR6Q1ZjeUcwZzB2NW5BZjYxOFhLTTYybkxIRW5idW54UFF3R2lvMGNLUk9kZ2wyTDB6dkU5X2M0T2VFTERsa2t1ZEhLMzlTa3hPMzZoalZXWjB3aTdzSjRyY3JHb0txcTNSMDV4dFdkNGNPLV9fX0JIQm55MU1KMEcwVi1BOFR1R1lOM3g4cHpwMl84MEZLVnNET2VuX0kwU3VhLVoxRWs2aWJLVjhqVHJQdGVjRC1zaklvZHN6dkpiNXkyYmV5aV92N2NJYWI0REdPazZSSzdXaU0zOEg0NEQ0Ukt4Y1g4ZE5Gdlp5cnh6NGNZVlNDNkJlcHB5RU5FS2lNVFVrSGtJbzg3TDdSdTltQzUwU3FPNHFQQ1p0alQ3OEItc1pCNUpRd3RselV5WjJ1YlRPM19xZDVBWFp2V2ZaLThySzBENWdPTjF0MUJkRGlkTFBoSmE1TW5aelZDN1BCUkRrVmtDbnllRGQyWEZFM0JRaTAzSkRSemM3VkdNbVBlc0ZuSkVNOEFlT3JnTk5qbEZ0cWY2UFZtdms4WGFNQ2dpeHFLLVI0UFFjdWNQMXpWa2RrWk9EbDlMX0hndElxWXFzQkVmR0M0RTVlZ2JKVzBUZEYtWkQweTAxWGhRNTZ1UmdGb3RpYzhoUm9OU0RYNWtKbl9rN3V4cWx5THdQdlo5cGt2?oc=5",
+          "date": "Mon, 28 Dec 2026 10:49:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس لمتابعة مستوى الخدمات الطبية بالسادات",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LdUZ5Y1l2R0ZkQkZPbUJTMHNVSS04NEdKVUltZlBkR1FUckZleGZYWDlsZ0FwZ05xY0N2WmJ6SXRyb1o1RVE?oc=5",
-          "date": "Mon, 28 Dec 2026 09:55:45 GMT"
-        },
-        {
-          "title": "مستشفى معهد الأورام بجامعة المنوفية يخدم 101620 مستفيدا خلال عام 2026",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNTUVHUmJJS1BYa2FfMUxjdUtwUHhjRXByQlYtQXdLV3BUbDZQZjZRcUVpU1I3NzBiRkxXakRyM0wzNlVOUXdINGk5Z2ZPU0xLenM3QTdzbnU1cWZXU2wwazBpNmhaODVQU1NOZXpUZUh5d2J6UmIydnA3V1l4TXNqRzAwLW1IaWlpNGtYRmlNamQzMHlLakdFeHVLMXpmcjBzbnhSWlhZZXZsTUFDVUFXUkVfM2lMR1RuT1VBZFdKaHROMFdWT2s4UGhsS2dNV0J5d1g0b09oTlVyWk5tSWV2WXJGQmtYRXE0UTF2b3VfMkV2TWpvVGRDZVotNUtrUG5VWFM2MTg4dEJPeE96elo1X1lVd1EtdnF3UEVLcklFakFjZTh3YWM5RXlaUWhXRlBhd3RSTE1jWVU5QnI1WmNXSkkyRUszcDRHQ0xCNGE3Y0pQd0Nld2Iybm02aTdaN3g1c1JraHhpamVrcGNzbWhWYWNvMU9mYW9QMU1nUmUxU3FxWkhUcUFxeDhDbU4zTEdGNlIwVTl1U3VNUVIxaFluSHB1NHNiem84cnM5Tjk2MkJ3Znp0QnhyUmlTNnNGMUJ2amMxcTdwbmFmbTdXRWViQktFRnhuSTlxdWZsSjZjYU9CbnlxTVNQOFM0LWx1ckNuclVQV283SdIB8gNBVV95cUxONkNnZzFveUZuWF96bElPMWhnWGNTWFlJb2RyTy15OGlhRlVWWGg5cXE5OGlrU29GdGtqWWNhODlYOEI4b2hsdmdNSUhOMW5SX3ZiVDExSlh5Tmo0Wld4QXNnSGVzMHMwamx5ZW5ZYzZWaG41QkMtWlN3REFjS2RwSklMMTMwMVo0enFTd1BYX2ZhT3BPbnFESGdpOGY5emk4ZG13Qk9qWlFla18xQmlPbVlaVjA3UlFxOVZkWExNOFBra2tNTVNrRkh3YkZEdVhMUFlmUTFGMmJfUjJQSnd6WHJrd0R2MXdXRlRQdElEM0UwZWZRWkFZc1d2N29UWlZiZkZ2VFpncE9mVEFCaktYdkJoVFhzY0pFak1Zdk16R29fdlJHOTZYLTJ6TENtU2RtMjBnb2l1cHVRRGJqcTA4U0JLU3NnYVJBVUZwSEJwMFVaaWxxVHhENVZJN3plWWhrV09YZXphLTZ0QVpYVVVQR2RVM0wtZG0zS296NTRYaHBzOHdUMmFvTGFyNGRINUd5MWJVQUdxaDBZbjlpbThoYWF3Q2tpNzh3TURxTnJ6M1ZIdENsLWkteFUxMWtnZ3duQWo5clN2TXVzcWV4RGVqV216YmppdC1sSndIQnBUdTFPMWNSQVpUTWFyTjBFMmYtMkE?oc=5",
-          "date": "Mon, 28 Dec 2026 09:40:15 GMT"
-        },
-        {
-          "title": "جولات مفاجئة لمديرية الصحة بالمنوفية وإحالة المتغيبين للتحقيق وتدريب 1200 من الأطقم الطبية",
+          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس لمتابعة انتظام سير العمل",
           "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtQVB6VVRudTB4SU5mcy11RTd1cE45anYwdV9lWXdaRmtod0NMQkMzNm80S2JQMHFyVl93Y3l2Yjk4cWJacnU4?oc=5",
-          "date": "Mon, 28 Dec 2026 09:32:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JRHNXOXc2TkV3MHhYRlFlVXc1RDdYSGpqTDJOWFZEd19fVUZ2U0NDam9sQkcyY0IzeXVNOVZlSnFhZG5MbjRn?oc=5",
+          "date": "Mon, 28 Dec 2026 10:38:00 GMT"
         },
         {
-          "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 28-12-2026 فى المنوفية",
+          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس بالسادات",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQb1BnMnNZaWtrcG5lLVp5bVV2M3VYaklud0JWX1kzR0xEU2NnLWZuRTFWUlFWZHJRQk1VVmdMdENnOThSV1JRUVdvVnE3SlpBTEJuM05VNFozY2RaZmNHa2hJRGtyMHg3dWpMdGpLeGw5OXZoYzgtM3ZBOHg2WFFHTmZvMGFTa2VsWlhPQ3NKSGRSRE5YSGk2WFQwNXRSbnBqTVIxRzV3R3p1S0g0QllPUnAxYWRlNU9pY29mbi1qcEdvc3owMjJYNi1GSklpcUpmRjhPRnpNQ2dzR20yRTVQWVJ6YUdCRHBZX1BwNjRkQ01FMlFUVUtDQk5ab213aHRvVDh2VDJvbElnMURIQjFENmwxbno1OFhwbGZkdGhITHNyYzlJdVFxTC1NRFlqZDFMam9NX2k5ZUxfOVduZVF4YmFqV1ZaQk0xblREWGM4VjJEVEt0UGJJenhNUTRCZ2lxTlpBcGhjd0FTaDlJNEtZdnRzdjRTQ19VaWdmekdUQW5aZDhxNlhQN2tKZXZ6cTdfdE80MjBVdTE4Znd6b3JZeW1COFc1R1YwTWs0aW9tN3VWZlZjZ1ZRMklJU3dCb2FaM0dqazFOOHBrX1hjcjBsMkxB?oc=5",
-          "date": "Mon, 28 Dec 2026 09:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPaG55c0syY0J2SWlSbmRxa2RiS1dmR1RaNGs2QzVJaGduWkZlVzBUZjVSckVZZVc5UGxVb0Y1UGpmdDF5cjVVZGZabUlTRllPdWFYdWxrM2VHbl9PTW5INXlNVTdmZi01UzRISktNblNQeHgtRFZpOHRHN1hXeU9hbHJPQnBCbEJfalJIZlNaYTJfTmJydDdDRjAwQU9FTUZCUG01WGFub0Y4T01ld1RxUWdfRVBwYkxFRGQweFZ4LXhSeFdlelhMcDBSYXBLRlA0blgySkxqQUhEamZObXhnUm1NdmdacmoyZEY4Z24tV2RyQ1hCaTJKVTZNOHJOY2tpYmJhSTlMVXA3RzVrdDlIMmZFR2JOWFVzVnBBWDJkeGQ5aFR3YU9RazZxVk5EU1hnMkc4LWstSGVzZTlaeE1vc055RTNtMG11ZWoyMmN3RTdMMkg0SGRqRFhtXzR3MzByc0Voek1qcy02V2tROXM4NURxQ3QwVkRndjdwQUpVa3JUdFdSQlpJY3ljT0U5U0ZsQlhoNXBmaHVIS0hPMDllU2V0bFR4bExaRkhkZHhFUG1rYmZiLTIxUFFLblUyVEJVa2hMUDE5OWsxUzBOX2FQX01DenJCa09RdlAwSW1EMXNMWkt4VEtaVjh2Ul9BSVlERjVEZVpIVFVKaWJ3ZHNMT2Q1ODRrSEtSS2NpczBLTk56T3ZrOU9PTkpIT2dxbHl5YzBxMGpCVjctTExNek5WaXBmSENmei1Lc2FvdUw4U3FvekRtTlln0gHCBEFVX3lxTFBkblU1eEpkYkpaanNibHY2NktVUTh4ejlrOVJ0R1R1a2wyM2pyU1RVc1NCODJfc3pDdDNnMHVlZU81TmZMZjBBMXdPeTQtcnhmd1BZM2toZUhkRlJsQjhQNDlxckpFbl8zOEdSWldmeUNzMVpYTUR4cFNUV0VIcVoxNFgwUzZ4clZnMFp5enlVRmJxcmY5VmVMd19LalBCZDFXX1hwVEppbGdXSHdBLVhrWjhhOHdUYnVVLXdZMk1tQjQxd2FFc0I0UnJhVnZkRGRULUNmYVh4SkRHMF85bWV2Y3RtMG9CUnFISzBfOHJhTEJ5NlR4cmV2SjBacnV3RkxFM2FOeWo0RURtaUtLY3pvNHNIWm5JT2tGUk14SmVieDFDZjZ2LVlsbW0xdFBMWmM0NmtEOTZVSjUxc2o5Um9GWEVxUHc5OTFfWVdmWVdtQzZicWVuazM1MGFIWGI5NHNrWjRSbzRqZ2ctUjRyOC0tMEQyLUtmR2oyaU81LU9xRFp3Q0JOaGREeDlfay1yUmc0ck5hWncxSjBBVXljM0dOX1pEbWkzcjlFdzFPcTJFMWFiMl9hWmV5eEZFTENUTzhRSllhMEhPNFY4SjZlWjlOUDVNWUtxajJLQkNPdmY1bk45cEg5bzdQLWxFZjlGdjE1X1JzRHJDQmZmOHljXzdEcjVhY1pCOGNBUlJFby1NUW1RUUtLM1JJd0Z6RWxKcHBUWnhFSWw5Q0syS1FielgtOGQtVWpoNGlsWXlleGNDTjZB?oc=5",
+          "date": "Mon, 28 Dec 2026 10:37:00 GMT"
         },
         {
-          "title": "استجابة لشكاوى الأهالي.. حملات مرورية مكثفة بشوارع قرية البتانون في المنوفية لضبط المخالفين",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVQ2lsY0VtTUZ3bmR1UkRYendsWTBJSExoWEFsTU9qZG11cjdxLWpGUkhSZnBDTFJEYjNfRUxORmZsSW9WeC1GdUtiMXd6blIzTHB1U05XSUp1LWhkdFFN?oc=5",
-          "date": "Mon, 28 Dec 2026 08:46:00 GMT"
+          "title": "جولة موسعة لمحافظ المنوفية داخل المنشآت الصحية بالخطاطبة والأخماس",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84cXUtWUtjVUlHcVd1VGY5YUZCWlJSamVjNUVNWVlpVDNZcGFMNVIwTkJQcFZwQ2puQ29sUy1mN1ZBQklfVWYtRjNHN1ZVWDZaX3N2NWd1YjBfdnFu?oc=5",
+          "date": "Mon, 28 Dec 2026 10:30:32 GMT"
+        },
+        {
+          "title": "جولات مفاجئة لصحة المنوفية.. إحالة متغيبين للتحقيق وتدريب 1200 من الأطقم الطبية",
+          "src": "elghad.news",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96cjlRRldSN2NMMjFZck5oNGMtU0h2UkJSVGc1Q0xnbUJldWMtNXY3amdlSU9BdHlhOGNvWEx6cjU?oc=5",
+          "date": "Mon, 28 Dec 2026 10:29:16 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يواجه المرضى ويأمر بحصر فوري لنواقص الأدوية في «الخطاطبة المركزي».",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jRzMyNWtNSlNHSFo2dThSUXI2aThsTGtJZnhrbERuMnFCX3NCNTZmd2YyX3ZkdHI2dEdRWlF1MkpUTXE1Q3FtcWp1WWQxUQ?oc=5",
+          "date": "Mon, 28 Dec 2026 10:20:19 GMT"
         }
       ]
     },
@@ -207,13 +207,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6417.0,
-          "bid": 6383.0
+          "ask": 6411.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5585.0
+          "ask": 5610.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
