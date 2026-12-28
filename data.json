@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:05:53+02:00",
+  "generatedAt": "2026-12-28T13:44:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,9 +71,27 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "13:05",
+      "updated": "13:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
+          "src": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQWHZRYUxWdlFXMDRlbXowb1BZcFNhOG05cmVMLVUxS2UzblZ4Y21DRE1yYTlITTNYMzFjX19PeXpDb05FcjBjcmdkblAzWS12SnluSmQ5MVY0dk8zWnJzdzBsSXJBRzVrTWk3b0lKZk4xYWZPWWc5TURiSGNCM1o2akNCRnlJWE1wcENGMHpXM2I1Qzg2ZWo1VUstb2d0blNTUzM5QlpGdEFKMGx1eXJ5bzFEby1pWDdTTUs0NGh5WlJLVWhWWkRoQWFGaUhmZXR2aFBsNkwwd3RRenVZamQxOXJ4OW03UzRqOFRrd2ZTUDRzeWhGM1cxaTJaMGJjS0EtelBvN08xbmh2ellNdkFiQlFZdlhodVpmSFhFZGJIMEVieW1icGUzTnlzWmJ2NnVJM3JybEpDSEtlcENiYmlocE9lcXhMc1NITnFWYzM1ZEU1UWJOWXo2TV9vQnR0TWxjNFByZ1VWSmNzcFlrdk5FSWhXNGpEX05XeHVHM2lqaWlmSDQ5X2NvNzBaXzJ2XzVMS3RFLXJkcTd4ZWQ3a3hMNVJ4cWI1ajlOZEd1aVQ3M05ucHF1MGZTQVFNWkFtYWVvdnY4N1Q4akg5TTBFZFJKUTAtYm9fYklaYlZIa0JycUp0eW9MeC1lNnZPdUI?oc=5",
+          "date": "Mon, 28 Dec 2026 11:42:10 GMT"
+        },
+        {
+          "title": "«التجارة» تغرم 24 وكالة سيارات بـ 5.8 مليون ريال لمخالفة أنظمة حماية المستهلك",
+          "src": "صحيفة الوئام",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaF9qQzU0RUR5MVYyV3hsLXdLZ3dIb3JMemVuazAtY2FMVW1COXRhaUY4T3lIb04zU2drbHhXM2xiNzFpMnlmVXVXMkFidkgzMjFCYTVkM1VrOGtzZHNyVlVEb1hkSkFLaGhQd2JJVzAyNzNWU0puclEzYUtxU0FyQTNZQktXU1RlbGVEODZPV3ozNVBUeU91Y1ZxMUs1ZlJ4WjdVQ2dZNmxGQ0pRTmh4Z3hVLXBzeGx5aWlhM3laNG9YWloyM3J5UldfeG1hQ0dVcUtuSGM1bEs5N2xFa0M0VXRFa2J6bllldW81V3FXYWxHNHV2Qms3VnN0cG1VZWRfTlpZTmxxYUEzNndadzUzaVFLYUFwejBQM3Eya0dfbWh4am15VGNQSFN1LTNIU1d1RnQxNWJFVmdfZ3I4VWRKUUtjN3pMRmtXN0l3?oc=5",
+          "date": "Mon, 28 Dec 2026 11:19:16 GMT"
+        },
+        {
+          "title": "القضاة: تطوير منظومة الرقابة وتعزيز حماية المستهلك أولوية وطنية",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQSkxsX2tZUGQ3MENwZmh4VzBnSVYzbDNoTnZSQ2pORzNscFFCclNndUVpMExrcG5EQzhobUZFOEh0b0ljYkFTbmUyb242a3hfZ1JYYVBiZVdKNDNWRXBjNlhQbjdxSWVJak5aSTNCOXRraE5Ub2ZUdUl1R3JYUWtWdmt3T0xOajdnTlBNaGloV3FYQm1CTC03ZWRNUGduZjdKZXFLVEJFU09LZWZBVXNkZ0VLeC1fajc3UW1HM0xleUNmMTYwallFTmRZUW5pQWd4UjNMVEdWNGdMVlI0eHZPSFA2X0NyUWUxYkR2bGRfdnJlQXFhUDZGeHZ3b2FZRHJtbEwzRVBESmFwcGVXVzRpZjVOQmFGWG5HSXR5UjFYVWhoV3pSWDYtRlBrQ3I4U216ZWdjNTR6TDZLSHlIbjZzV05wUTQ3bk5OcFlyZmlWSkNmcVQxWk0tZWo2THR2c0QtNnN0NXJLd3pTQk0wXzIybFltTE91N3d3R3EwY3BCVk03U3c1dndmWDR5akJyd09rREZaZmgxbW41OWg0dFZtcElWMDJGY0thczZaa0wyNTl6U0ltdm5RcXVDc185WEFXQlJJVm9HbGdWTUpZdE1RbVpMeXBNUC1xMENZMDRxTENHbURTa01Kc2tHd3NFT0tVVWd3XzMxTlRnRlRibVRKN1FEMlU0cUwwNkZST0NIQlo?oc=5",
+          "date": "Mon, 28 Dec 2026 11:10:09 GMT"
+        },
         {
           "title": "مرصد حماية المستهلك يدعو إلى تشديد مراقبة استيراد التمور",
           "src": "Assabah",
@@ -91,30 +109,12 @@
           "src": "البلد",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBXUkVMbS1nOVl3M0RYUjB3bGpnSlFxektodDc1X1I5VEdVeU4zbnNHWktscXRoNEpGWWVwUTJqbVQ3cTQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:04:43 GMT"
-        },
-        {
-          "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
-          "src": "برلمان.كوم",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPaFhlaGFYcURwUXA2bzFyQWs5dlFieFo2QUNkRGtIV2JyVld5dDFjRm1TTWVKY1VYV1MxaFR4NzlTNkRqZEpuQ1RwTUMtSlF2YVpzY3l4WnhpVVdMc3hVN1JudXJRbVQtU1kzRlMyN3RGTWcxNGRWeFA1VEJkVlF6ZFJ1X0pQeHpfaTBmcWxUS2UyVmNGc0ZHeVdxeXZKbVI2Y1c1TGJIamMycG0zc2VLLS1laUIwenpVVkZ5azlWdkZ0cGRfT29TaWRnSWhUYVM5RDJjbjZFOUd2cHF6Z0pTN1N1cml6c05oTVVPNnJ5VHhHMDFJSGtmcEhFSjFSX3JjcHhDUGNBS1B1OTJyYldqUnE2SDhyZVh3TFgxUThlR3dsOHRweTBYQjVnTWRNZ1QzZTlXMkZyVEJEcXFIaWtvZg?oc=5",
-          "date": "Sun, 27 Dec 2026 16:11:46 GMT"
-        },
-        {
-          "title": "سلامة الغذاء تبحث مع الخدمات البيطرية تعزيز التعاون والتكامل لحماية المستهلك",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNdlNBSU9pQWR0bTdwY2g1N1BBM3gzeDNfTUtVWnRCU0RJaVh1dFBuUFNWV2YtZGxSVjNrb2V3QmtjYkhHSHRhQWRzVGpwVXdxY3d6Q1pFSVl1UE1IYzVTUUJYeWJ2dGVxM3B4ZXR4Q2dHbzNDZ0N4VnUyRFhzOEFyQ2N1anNvTl8zRkNUaW1nTll2NzQ3amstSWIyYUNYeUF5aUM0eGdMR1hmOGxVdUxpUWp6eVRuMWoxd3lfT2xvX19kbWwzb1RCNkJjODhmdHBwcWx1eVJZQ2hsT1BTc1ZJeG1kSkYwSkZlV3VQa1hNN0hkMXlMeVk0WHp0STNDTWdhbkdDUHJSaURTNE5tcXUxdHpKUVpuOFF6a2tuam5sV2xpOHgyUVI2d0FMTVhuaXlFdWtJZExna3ZmZzVjMEdESkpoREJnWXNDaDZoNm5PLTBNT2ZYakdoSW5qMVZZTzNpTXMzZVdPUm10ZlNCRy1MMUg5eHRsVVIzaVpubEpjcER0ZXNTQnJYaElaMlZ4ZzhPUDIxNkxBUHd4ZjRIVjVBNWdDS2pjYmcxOFBzN2I4UGJnZ1duYjUzTzFoWnBUSUFjdWFCZjlDOXd5UE5mVUhpX211MVhWV29fcHdRUXA3a0pIem1IN05md1M1eWs5YXdWajZCZHVoTlZXVHY2cUNLTHhlWUpnRFUwLTJhQ2RKNTdlbzV6eDJrV2Z3aVVFcVlkbk9udnlseEFSaklNd0ptSWFPVUx4WDRYUWQ3bWNrNEtaTE11Q1VJWW5BTTAxMXJ6QzJISURLRWlmb1VBMTJwbTBnNFFtdkFQXzlUNC0tQXlTQkdJLVo1NDNvekE?oc=5",
-          "date": "Sun, 27 Dec 2026 14:21:00 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة.. مرصد حماية المستهلك يحذر من الاحتيال الإلكتروني ويدعو إلى تتبع الأموال",
-          "src": "Aabbir",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVDRWd3JCYlFZanllY0M0YVZ2V2NYMTJQVWhaNmZKLUpSbmFMZ0JUYmJrSGlrSDlGQVB0QVBkUXJKd0x3OG9DRHFCcklsN3NYSFZLZVlWamNKQkVRYy1RbWdzR3RobF9yZGJJTWJ5YXdPeEFyTkpLWFFCMnVlbTZqRjh1c3JSQk02V0QzV2syT0pvalZGbFRtOVQ2R1FuVzRta3ZoVTlCbl9odXdVNnpjRkN0OGxLV2U3MWdVWVluQ21VTGRIVWlqNUxrQjZnRFpoaUZFWjI4SDczRWowbDJFa2w5TlM3NEFtZjFvNXltc2pET2pRZl9YcWhvQ0t3RzVsZGcwaVU3aVowSE5FemVpZk4zZjhwT3NmXzVERVBCbEZUZVpWQmFpNGVFdlJlclFYSzU0aUd1SmV1cmR0LWJJ0gHHAkFVX3lxTFA3bDBLeVNtd3hfSDhsYzhqcjJWN3BNTjlleGlZLVZ6dm9LLXRzT05QQXhzeTdLelNGems5ZFhNQnBTQ1J0Z09UQ3I2MkNVc2FNckRrWEVJNjBqOFBvLV9CSmFudUp4T3BHeXR3dDRLMjA2LVJKaThpQjFsZ3FEanRrT0dzRmZrQVlWY3ZPOFJpclVudlRCc1otbVVteF9QMUdPUlhIRVhMMDNMSGg5WkJqLWFVQ2RuTm5oMkxTa3VaUV9CWmJOdm55N1R2bHNTSjNSNWNkRERiekpER2V2Tk15WV9OQTNGYnd1R1kwcjBmRVpNUkQxbnoxaS1sTHVZa0lRMnVaZ3F4Rm1DVnp5N2g2VXI2amdBVWloMm5mRTFYQ2k4SW1XVjBLMGRUY19BRFJTTmNvUG0xM3ZnTzJOaVlsV2VyaFg4VQ?oc=5",
-          "date": "Sun, 27 Dec 2026 13:00:04 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "13:06",
+      "updated": "13:44",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,21 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "13:06",
+      "updated": "13:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتابع رصف وتطوير طريق «دمشلي - الخطاطبة» بتكلفة 50 مليون جنيه",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90WVlrUExTWU1KMTREWTNxVVRRdEZiUEpoZGo4eVdUcUk0WDdVWXhVS3RjNFlUY0tDVGJDdHJNTVlyUF9lbkJlaGtGM1hwZ1B4RkVGN3dDZ0FVdEJ3?oc=5",
+          "date": "Mon, 28 Dec 2026 11:35:04 GMT"
+        },
+        {
+          "title": "باستثمارات 50 مليون جنيه.. محافظ المنوفية يتفقد المدفن الصحي بكفر داود وأعمال رصف طريق دمشلي - الخطاطبة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBGQnlrd1B6NFRrWW05TlR2ek1MMktORnNTSkdNVEU2eG5odVo4LVJ1ZXBIYnBTdmJRUTM5N1UtQVBNX0dMd3c?oc=5",
+          "date": "Mon, 28 Dec 2026 11:12:12 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس بالسادات| صور",
           "src": "بوابة الأهرام",
@@ -185,18 +197,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPaG55c0syY0J2SWlSbmRxa2RiS1dmR1RaNGs2QzVJaGduWkZlVzBUZjVSckVZZVc5UGxVb0Y1UGpmdDF5cjVVZGZabUlTRllPdWFYdWxrM2VHbl9PTW5INXlNVTdmZi01UzRISktNblNQeHgtRFZpOHRHN1hXeU9hbHJPQnBCbEJfalJIZlNaYTJfTmJydDdDRjAwQU9FTUZCUG01WGFub0Y4T01ld1RxUWdfRVBwYkxFRGQweFZ4LXhSeFdlelhMcDBSYXBLRlA0blgySkxqQUhEamZObXhnUm1NdmdacmoyZEY4Z24tV2RyQ1hCaTJKVTZNOHJOY2tpYmJhSTlMVXA3RzVrdDlIMmZFR2JOWFVzVnBBWDJkeGQ5aFR3YU9RazZxVk5EU1hnMkc4LWstSGVzZTlaeE1vc055RTNtMG11ZWoyMmN3RTdMMkg0SGRqRFhtXzR3MzByc0Voek1qcy02V2tROXM4NURxQ3QwVkRndjdwQUpVa3JUdFdSQlpJY3ljT0U5U0ZsQlhoNXBmaHVIS0hPMDllU2V0bFR4bExaRkhkZHhFUG1rYmZiLTIxUFFLblUyVEJVa2hMUDE5OWsxUzBOX2FQX01DenJCa09RdlAwSW1EMXNMWkt4VEtaVjh2Ul9BSVlERjVEZVpIVFVKaWJ3ZHNMT2Q1ODRrSEtSS2NpczBLTk56T3ZrOU9PTkpIT2dxbHl5YzBxMGpCVjctTExNek5WaXBmSENmei1Lc2FvdUw4U3FvekRtTlln0gHCBEFVX3lxTFBkblU1eEpkYkpaanNibHY2NktVUTh4ejlrOVJ0R1R1a2wyM2pyU1RVc1NCODJfc3pDdDNnMHVlZU81TmZMZjBBMXdPeTQtcnhmd1BZM2toZUhkRlJsQjhQNDlxckpFbl8zOEdSWldmeUNzMVpYTUR4cFNUV0VIcVoxNFgwUzZ4clZnMFp5enlVRmJxcmY5VmVMd19LalBCZDFXX1hwVEppbGdXSHdBLVhrWjhhOHdUYnVVLXdZMk1tQjQxd2FFc0I0UnJhVnZkRGRULUNmYVh4SkRHMF85bWV2Y3RtMG9CUnFISzBfOHJhTEJ5NlR4cmV2SjBacnV3RkxFM2FOeWo0RURtaUtLY3pvNHNIWm5JT2tGUk14SmVieDFDZjZ2LVlsbW0xdFBMWmM0NmtEOTZVSjUxc2o5Um9GWEVxUHc5OTFfWVdmWVdtQzZicWVuazM1MGFIWGI5NHNrWjRSbzRqZ2ctUjRyOC0tMEQyLUtmR2oyaU81LU9xRFp3Q0JOaGREeDlfay1yUmc0ck5hWncxSjBBVXljM0dOX1pEbWkzcjlFdzFPcTJFMWFiMl9hWmV5eEZFTENUTzhRSllhMEhPNFY4SjZlWjlOUDVNWUtxajJLQkNPdmY1bk45cEg5bzdQLWxFZjlGdjE1X1JzRHJDQmZmOHljXzdEcjVhY1pCOGNBUlJFby1NUW1RUUtLM1JJd0Z6RWxKcHBUWnhFSWw5Q0syS1FielgtOGQtVWpoNGlsWXlleGNDTjZB?oc=5",
           "date": "Mon, 28 Dec 2026 10:37:00 GMT"
-        },
-        {
-          "title": "جولة موسعة لمحافظ المنوفية داخل المنشآت الصحية بالخطاطبة والأخماس",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84cXUtWUtjVUlHcVd1VGY5YUZCWlJSamVjNUVNWVlpVDNZcGFMNVIwTkJQcFZwQ2puQ29sUy1mN1ZBQklfVWYtRjNHN1ZVWDZaX3N2NWd1YjBfdnFu?oc=5",
-          "date": "Mon, 28 Dec 2026 10:30:32 GMT"
-        },
-        {
-          "title": "جولات مفاجئة لصحة المنوفية.. إحالة متغيبين للتحقيق وتدريب 1200 من الأطقم الطبية",
-          "src": "elghad.news",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96cjlRRldSN2NMMjFZck5oNGMtU0h2UkJSVGc1Q0xnbUJldWMtNXY3amdlSU9BdHlhOGNvWEx6cjU?oc=5",
-          "date": "Mon, 28 Dec 2026 10:29:16 GMT"
         }
       ]
     },
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6406.0,
+          "bid": 6383.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5610.0,
-          "bid": 5590.0
+          "ask": 5605.0,
+          "bid": 5585.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4804.0,
+          "bid": 4787.0
         }
       ]
     },
