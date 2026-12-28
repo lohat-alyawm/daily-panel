@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:43:40+02:00",
+  "generatedAt": "2026-12-28T21:04:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "20:43",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "20:43",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,27 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "20:43",
+      "updated": "21:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "أكثر من 2.7 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQemtVSkJxSjVMYUNwclg5YkRISnRBeDBrVkNKeUkwWmVKMEZ5UWtLZ0pudWduZlFuSVpqWHNHRmw4U0t2YlFoZ2hlTS1FYUE4NjV4Umo4T20yN09DYVR4S1BIM3JQTmdWUnBlaExMc183R29LRTdvcWQ5X1VZVU9vTkpOWkJzajR1UXV1ZUVLZHFud3oybUg0bElZRTJsVEFrSmFLYThDT3lVZVN3cWcyRGdRZHZVVHhjWDVIVHc2QzVVbmtBUUVoMl9sQ0JtQXRvQlZmOTlCU2hCYXNzclBlSmtyRUl6LW9jYXVOaW9ZMWNJcTJZWlVfRmxHeTAtR1dxa0U5bTZ0VEJ0YTdUOEFBQVpSaFJwNVFad0JtaUVNUklmVFlRdEU1R0xQZ1FPd01ZT2wxaEtvXzh2VDlaanEyQVlGaEFMUGIxRGZJSGNLMzhwMlB4LUJwRTZwZGRJdjhwMlpB?oc=5",
+          "date": "Mon, 28 Dec 2026 18:59:22 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يبحث شكاوى مواطنين في لقاء موسع بمركز ومدينة السادات",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPNDhLbUhxRzlxeFdSR01tSHhQMmw0ZlB0VEl3YmlYUkEwM0VIM3RJN0NjWDdXRkE0TVFsZkJWaWlDdkJ4c0dTMzZJZWlLeDgwRVN4U3BmaUFsOFh4clJTSnp4bWpIVUZXRURfbEpELVJrUkhiUHlROVpDby00LUwzRWlDQ01QU1k0bUJDcW9CU0F3VUdVNFAxZlRXamp3Y09RLWxTX3BydnNiZVNpQUJyZE1qVzg2THZVa0YzaHhBdTAwN0RZWFluQzV6OG1mLV95NGVtSWswU3FPdVJ5MkwyNjF6NzJ6NWNsWFUxNm5TMWc2UlAwM0s3X2pXRERQMlc4OUR5NmFlNG5YVENiWFdrT0hiNEtKSE5DX05RckVPd2FQZmlZNUU1cC1KVW5URTVQLWxESmRSVmpPNHhRSzF1UmI5SlBEbU9Xd0k1ZldEVzFhSkl1NzRadVUyVWsxOThrX3JxWWM0NHhyQUVUSEV5ejQwUmpmbkE?oc=5",
+          "date": "Mon, 28 Dec 2026 18:55:19 GMT"
+        },
+        {
+          "title": "ما موقف تعطيل الدراسة والامتحانات غدا بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FRlJ6S0Y2bDlRSm1KcDNrWjJKQXFBbGxkQlVTMk9jaERyVHBJS2c3MTdnWmQ3dW91QWl1R0hDaEI4dVFGU0RV?oc=5",
+          "date": "Mon, 28 Dec 2026 18:51:00 GMT"
+        },
         {
           "title": "«قتلوا عبدالله بسبب دراجة نارية».. إحالة أوراق 5 متهمين لمفتي الجمهورية في المنوفية",
           "src": "الوطن",
@@ -179,24 +197,6 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxOSFVIbHhSNUlfOEhuY3dmWGtfNWJtMXdFdGhsRXIzUzBWSHJUSlNzSW5tU01aWWpkODdNWTM3UmVFZkRZbng3WF92VEl1UTgxNEdFdWw3M21tSVFMZ2dVYmFhRGVxaFdNbnJXM25LckxnVXB1c1dhTXlvNkNDWlFYbGQ5OS11SjRSUGN6cHdYaXFPS2dJeS1scXo4T0VNZU5CYzlDdHhRYk1RQ1J6MkU0WkN6SWJmZzZKNUFzQVJqTDA4V3BHWllqLXNWMnlSY0JLRGEwMFdLUlZsM2QzV1JPR0RwVkh2aG1GMGE2Q1BzSXhmMUhqc2NzU2E2SFFrWW96UzBPek1sN0V2WFQwZFFDVG95S3o2T0lHb29TOUxwSkVaQ1lWQkVRWEkyUGJVT1JFVjFPTmNNWUFvNGQ0ajhCQ3pYaUVYaFQ2blJNR3VMa3M0WTZndkN6blgwOGp3dWFNcktJOEVsdGpCMVp4UUFUR1VfY1llRUFfWVlDWkUwZGFZMGtpY3FjUUpwVmNMNlpKaWwyZTM0aktVNjlQZ0l1WmlNczNXeXZENURiaTVfS1k1RXRoemlCekNiaHhnM2JxUzdtQ21kbWN2TUNReWtsSV91dTc5Ny1qQUJ4R3VFZ21Dbm5YNVZMTVFOYjNBV1V0T05GZU00aGlvZmZPNmpjLUlRNU9jdWNXWklZMUM4TXBydTRTMFZ6YkZxeU1GZkRJak1PQUg4alBNTnhkYmZtY0lVdGxna1J1aXZEc010YnEtQ1p3NEp2c2hVcVlXa3pyZXljVFpDV0ZyUGtjbUd6OWtIak9LVGxNaXFzcHNtaC0xZ1hVa3oxZGVVblZnYUhPaUZROHRQT1pFTDF6UzY2SC00b0FFaFNjZjQ0M0I0ekhjMWs3YlhVejk0eHVMWnppaVZaMHVqNlV1eDhISmo5V2YyUjJJMDA?oc=5",
           "date": "Mon, 28 Dec 2026 17:38:12 GMT"
-        },
-        {
-          "title": "إحالة أوراق المتهمين بقتل شاب بطلق ناري في المنوفية إلى المفتي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yc0lCTVFvcmR3U0FWbVZrT3lTb0ZGbGNTVUVvQ05VejllekQ3eFQ2akREelV6X09lR2hsNmdJelR6RXJSOUE?oc=5",
-          "date": "Mon, 28 Dec 2026 17:04:15 GMT"
-        },
-        {
-          "title": "بعد إصابته بجرح في الرقبة.. عاطل يعاود الاعتداء على صاحب محل بسلاح أبيض في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fWWhxbDN1R0loeXJ2TzQtREZqcjVlU3hmdUtvZnJNVVU2UFdmUmp6WkNvVFk0ZWxRZ0xxNnBudlUyVFBCOFQtQ3NhT19fRVVOWVozMjBmVTZ4VGRaRXdR?oc=5",
-          "date": "Mon, 28 Dec 2026 16:41:00 GMT"
-        },
-        {
-          "title": "ضبط المتهم بالتعدى على شخص بسلاح أبيض في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10eG1zQWZiYU42TWRfMkQwaHh6YWFrWnNKSDV2WHBqOEdUWmJ3cERBSWxDTHpndWFFSjVWMm9FbFVTZ0FGUFQ4?oc=5",
-          "date": "Mon, 28 Dec 2026 16:40:00 GMT"
         }
       ]
     },
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6356.0,
-          "bid": 6333.0
+          "ask": 6363.0,
+          "bid": 6340.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5556.0,
-          "bid": 5536.0
+          "ask": 5563.0,
+          "bid": 5543.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4756.0,
-          "bid": 4739.0
+          "ask": 4763.0,
+          "bid": 4746.0
         }
       ]
     },
