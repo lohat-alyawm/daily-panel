@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:01:43+02:00",
+  "generatedAt": "2026-12-28T07:05:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "07:01",
+      "updated": "07:05",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "07:01",
+      "updated": "07:05",
       "source": "Google News",
       "items": [
         {
@@ -123,6 +123,12 @@
           "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
           "date": "Mon, 28 Dec 2026 03:06:01 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "تمويلات بـ4.5 مليون يورو.. قفزة في مشاركة مصر ببرنامج «أفق أوروبا» خلال 2026",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
+          "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         },
         {
           "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
@@ -148,19 +154,12 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SW5ocHc2MTIxa2NEVEFIMVQ4QkktU1VRbkZ2bWhkYWJwM0JOUGVXV3VZMFE4T2hIX2NackROWmhpUGd1U05YbUxaMnE?oc=5",
           "date": "Sun, 27 Dec 2026 14:48:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "التعليم تستعد لطرح نماذج الاسترشادية وإجاباتها لطلاب البكالوريا والثانوية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
-          "date": "Sun, 27 Dec 2026 14:13:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "07:01",
+      "updated": "07:05",
       "source": "Google News",
       "items": [
         {
