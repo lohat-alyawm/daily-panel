@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:05:06+02:00",
+  "generatedAt": "2026-12-28T17:45:44+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "17:00",
+      "updated": "17:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "17:05",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
         {
@@ -114,9 +114,15 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "17:05",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس الوزراء يتابع تنفيذ التكليفات الرئاسية في ملف التعليم",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUW5ZRURTRkZzTTZzc3RUajQ1eng4QTUtbkFYbE0tQ3NZa1lEdDN4SWQtQVRwbURlbC1YclBnNTBwWEJtdzQyejZYeWFRVmRwNzgzTVhGN1Y5RVRBdk5YQUxXcDVNSzRvUjBVOHNZME9ybEoxUkN2dDRYY1Qzc21keUhpZDZqX0lKaEl1eEU1NC02c2pXcW0tcGtCYjUzVlA4UEx5bXNrR0liT1ZtM3BIdnB3SlJXMUJLSDhlQUI5X3VuUDlvdXQzcG9pMjhYMGNHbURnVVcyX1pnUlR1UkJhLWR3YWQ1X05YMkk3X2JIczJaU1NqNDBIYl8xWWxwRG4tci1YMFFFeHJydWZxUGFQZ1JQa1pxeTQ0cFU1NWFSai13ZDdEUkU4WWU4bEl5WUpYcGhyc2xidmpjemhRNUthWm9kcmJDMjNRZk1JSWttMVFhYUw5ZDhLYjZ0WlY4MXhuazJIMHU1MDBWSHdOOThLcl9MclkyTVdYLWNvV0p6dmc1dEF5WGZWNU9RcE53bnEtQnllT0VfWnphSHJfSFpma2d5NWpTNFkzSjJlYU5ubnFmUVVkb1FzOW1sdWZoQzNYUWVobXVEaHpIVWI0bkk0N2VfV2NXb1R2Y0RCZGdnYk52bG80S2laN3V2YXZQMU45WXMzNWZFYw?oc=5",
+          "date": "Mon, 28 Dec 2026 15:27:00 GMT"
+        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -148,18 +154,12 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
-        },
-        {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Sun, 27 Dec 2026 18:44:45 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "17:05",
+      "updated": "17:45",
       "source": "Google News",
       "items": [
         {
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6394.0,
-          "bid": 6371.0
+          "ask": 6400.0,
+          "bid": 6377.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5595.0,
-          "bid": 5575.0
+          "ask": 5600.0,
+          "bid": 5580.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4796.0,
-          "bid": 4779.0
+          "ask": 4800.0,
+          "bid": 4783.0
         }
       ]
     },
