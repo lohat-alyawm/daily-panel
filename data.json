@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:06:49+02:00",
+  "generatedAt": "2026-12-28T23:35:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "10° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,9 +71,21 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "23:06",
+      "updated": "23:35",
       "source": "Google News",
       "items": [
+        {
+          "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
+          "date": "Mon, 28 Dec 2026 21:32:00 GMT"
+        },
+        {
+          "title": "القضاة: تطوير منظومة الرقابة وتـعـزيـز حـمـايـة المستهلك أولويـة وطنـيـة",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPXzZQa0k4ckhSclplVG1reUF5QUxSTDlNQXpLd3BSWmoweVdQTnFVeGlTYzdzU2JjUnZOaTBCcjIxa25icDh1QXpic0dvRGkzY0xmUm1OdGR2eEJTMW16WGpGWlhwdzJNSXlnbHliYy1rRm50N3p6UUxTRFRZdGF0QlBKSEFUYkduYjF3SnhKYXhzQTFwNGNDZ2EtNHZUTnJRSkZyTDd0dGtZd01EVVFTMFJCenQwQmQ3NEpFa3ROQzBHZHhBMHZRdXc3VTJXNUg2MFItY09UY3JpYkt1Q1RoTjVfcHFkdGwxWXNIRkd5V1NwcDBQYzNqaEQ3YXh2U1hzV2IyZUNpNWNObHFBXzBJUURRQ3dnLUVrX2pjRno1TjNKOVhwV0pHNzR4SFc0T1h0ajFKQ0Y1ZFdUTGtpZTgyV1Rzck5sRHhoaktIa3U1V1NmWHBuSGRZNjI5dUItZHNmSlBZbXY4SU9BYkhzbVhJNnRoYVNxN3Rlbnp0c1ZUdGMtRUd3TEd2Y3RUbEg2NDlUMV8yenB5SVVoTkFsZF9yRWZFWXJqVnYxQzlwMDJUZW1DcGdQUVJnREhNWDJJa3J6ZFBqRzNkMlFQa0NTNGl2czItWjRJb3ZiTkxxclFEYlEtcGlsdUtvRl9BVmdXYjdJTU5mb052b2c4Smg5X0dySlpmRjB1Q3AwanpsNERTa3NkQ2oyWjZ4cUFNdW55VS01Z2p2SWVaZG5VT2g3Rml2QjdIYTZXOHZwaTFLR1RBZThCenZSLUVKM1VMQzg5YlVTWWI4MGl4OFM?oc=5",
+          "date": "Mon, 28 Dec 2026 21:21:46 GMT"
+        },
         {
           "title": "مجموعة ألمانية لحماية المستهلكين تحذّر Meta من شروط وكيل Muse للذكاء الاصطناعي",
           "src": "Unite.AI",
@@ -97,24 +109,12 @@
           "src": "جريدة الدستور",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
           "date": "Mon, 28 Dec 2026 17:03:38 GMT"
-        },
-        {
-          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
-          "src": "صحيفة المقر",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GWHVIS0Rkc2w0QkQxdTFpR1dmcHg3OFAteHR4SzQ1cDNqVlFNc3ZXQzg1ano2Z1FGZnlYNkVUeVh0TVhUQXBjbA?oc=5",
-          "date": "Mon, 28 Dec 2026 14:50:37 GMT"
-        },
-        {
-          "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWWV3WUlLeFFaNTJsVEM0a2JKTXZjQk1kS1NJdmVIbjVEUzNTbHFUQVMzTHNpTEtDQ2lhbl9MUjE3My1nN2VZ?oc=5",
-          "date": "Mon, 28 Dec 2026 14:41:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "23:06",
+      "updated": "23:35",
       "source": "Google News",
       "items": [
         {
@@ -159,13 +159,25 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "23:07",
+      "updated": "23:35",
       "source": "Google News",
       "items": [
         {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات عاجلة للأسر الأولى بالرعاية ويفحص شكاوى المواطنين بالسادات",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ub3hUQTFzYnB5SmJFNXBFTWtNVldycXJBaDhyd2VqbVU3c0M0cEdycHR4NW1fYWtUTHVXd3ZTZXNpRVFXVFRCN1VvQUJYdlBmNUE?oc=5",
+          "date": "Mon, 28 Dec 2026 21:21:33 GMT"
+        },
+        {
+          "title": "إحالة أوراق متهمين بقتل شاب حاول مساعدة صديقه لاستعادة دراجته المسروقة في المنوفية للمفتي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRXBRSGotVV93NEE4LS0zSFhYb0YzRFBLNTlBcUZPRlZNMi1YSkZjN29NM0thU0diT2NRNG43alBCWkxfeWtVZ005N204a3VSdkhEQ29CanFReng0cHZJ?oc=5",
+          "date": "Mon, 28 Dec 2026 21:08:00 GMT"
+        },
+        {
           "title": "أسعار الفراخ البيضاء اليوم الإثنين 28-12-2026 في المنوفية",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNYUhxR1d0N1h3blJzLWk0ZDNQS2pUWlJVUUl2eHY2alNIYTZmWWVyeHotSXcwUlZLVVFibk44bzgxc0YxSlVWemFDV0dfWl8yb3FRQVd3WkJpWGlQeWQ2UEc1c0JGcnZaMTFjX2xRd19sbXI4cmhqY0tId293Vzdid2xxN0hoT2hlbEhyanRmdWFYTGxTVUVZdUhranRVNE1MQW04aktFZzdCalR4SFp6cVUyRE9tejdPQ2tKMldtUkdSdTlmZGc4N3Rtb3B1QVllbmo3SWwyQmVONHNQb0xuRmNna1M5UXJmMHc4d0I3azNNVk5uU3owLTZ3N2EwSmVrZmIwQTZBdG1pbU9FVjNleTd6UmQtSWcySkxFcXJMLXNyRTVpZldFSWp2RTlmODEtZkxCcmRkUEpTMWpJanNYcHNoZ2FocEF5UTZCOV8wV1RoMDR0MjFNQk1RWWxnRmJMd094YTRaOV9DQUlCZnVhQVhad0p3c1RUZ09pU1YyZmNxZkZleHM4Sk10LUpjNWxGR2tjMTdDZmowaVk3enJPU0dFUGJ1M01BR1pSNTNicS12Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNYUhxR1d0N1h3blJzLWk0ZDNQS2pUWlJVUUl2eHY2alNIYTZmWWVyeHotSXcwUlZLVVFibk44bzgxc0YxSlVWemFDV0dfWl8yb3FRQVd3WkJpWGlQeWQ2UEc1c0JGcnZaMTFjX2xRd19sbXI4cmhqY0tId293Vzdid2xxN0hoT2hlbEhyanRmdWFYTGxTVUVZdUhranRVNE1MQW04aktFZzdCalR4SFp6cVUyRE9tejdPQ2tKMldtUkdSdTlmZGc4N3Rtb3B1QVllbmo3SWwyQmVONHNQb0xuRmNna1M5UXJmMHc4d0I3azNNVk5uU3owLTZ3N2EwSmVrZmIwQTZBdG1pbU9FVjNleTd6UmQtSWcySkxFcXJMLXNyRTVpZldFSWp2RTlmODEtZkxCcmRkUEpTMWpJanNYcHNoZ2FocEF5UTZCOV8wV1RoMDR0MjFNQk1RWWxnRmJMd094YTRaOV9DQUlCZnVhQVhad0p3c1RUZ09pU1YyZmNxZkZleHM4Sk10LUpjNWxGR2tjMTdDZmowaVk3enJPU0dFUGJ1M01BR1pSNTNicS12Z9IBrANBVV95cUxQT2NIVW53LWc5cDZWcDVUbXg1VnFWMmxJcmdLWVZkVmxVSVdvVmc1eXU3WHBCczA3VlVuWmRyY2FrbmRLOU54R25TVHJ6MmNyTXFtT2s4RnA5RUt2Mkl5cmFnY1ZIanhlYVZvWlFyTFQtcXBHbU5WQ2FIQjlNLUVuWWNLVGNBWDJJNjh5d0E5b0IzdnpST3RJMWs2dVY2b0hNTWl3aVdQblFOUWJET0ZnLWZCT0ZBWllBellVRE5CWkFHNW5kaldSZnlnckx4d3dUclo5V3otUFpya184UXNfcUxvN2NHdVA1QXl6ZHlCNHU0aC1WWWVDR0RKeEtZVHBNcFBhRUNmdF9lSkNnSVpMTUlyRG5qTXQzZ3NKc0ZETWxHM0tMd19pU1RmdUdlOFF1RzE5b2hHTFlUbTV0TDFFVEt5bUgtLVFwYmlEQlVCcUJUVDMwV0tSOVBiRVNNNXVDdTVISHVfR045eXBEdnJ3WVFCcmZpdVpfb3lTQ254Y3hmUk1seWFEQ0paRGs5SFpQeVppcGZCTWdGTEdBM3pNb2Q0Z1ktWVBNdlUwSg?oc=5",
           "date": "Mon, 28 Dec 2026 21:00:00 GMT"
         },
         {
@@ -185,18 +197,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNaTIzeExxdTJXcGJ6TkZteHNZRmNaeHJHMFEtbmlpUHJ0X2RWR1c2XzhvRHBhWlJKdDJOLTU1TWZSZUx4MXk2R08zdkE3OUJ1aVFIdHJWWjhFaUhsQzBFNWw2bzNBM1psYjVlS2NYeU5QTGNIMTR2bUhWZi0tMnM3T181VzQzN3dCR0xuWW9jZWR5d2IzUG9teURGWjdwdDBBd3NXaWhOeFNONUd2YWZNcUdOYVF3ZDV5OUVfUzBzMUtlcndmdGVxUmxvQW9oRWRNV0dyN1p1VWNPY1dWWTN2OWtoaV9IaUpBSWVVN3d1RGZWajBCVWxJZVBRbmhjNlVveE92UDNQNTVwZnFHSFo1OFBYU3BzRWsxaEVMQ0tjWHl2Y3dCelpzeGc5Tkh0STNfOUtqNXhrLWtyUWFZRlY5ZUZSN20ydF8wNkstR2EwMlVNZFo2Wm9vQURlbkoyb2ZuZThLYWhlWWJNSzBlOHg2QndGdEtXOHFMRjdIUU83M3NoRmEyaXp0LXJ0QmEya3JCMVJDU01PdkhmckhjNjV6TEk3NjNCRGVPVFVUY01uazY0ZGJuczBGODd4WkdxMGI4SFVyOU93TVZua2FLTS1YMkw4RTRTVHFYa1J6XzdyM0thY2JWeVdPenJfQzQwbDJ4eDdxOGYzRFhhaEJ1WklqWmdvOTFjR0RYTVJ5R0J2enA4M1ZzQ0NxWWRCWGc2ZE1wbVVmdmJITHVqV2ZfaHZzQ3M3aFpxYXpubXJWSFR6b1hhNWVkb2t6U25SbWdTdW5iODBNLVFrcU0yRjFsMEQ2Q0E2Tk1VVF9lQi1aalM5M3hKVktsZ005YTZZaUtqa05zNjZQV2VoWHJRUdIBjwVBVV95cUxORThQX0JHQWxjMG9LaG5LamVjX2xRbFpBMmFsOUJyUmh4UFo0WGhEVkI0NjdFWXQ1aXpOWG1QRXkzX0doXzR3Ymo4bGpZV1dqa2Z6YVBsM2hkRkEydGdxZllRQWJZc3BYVFJQM003Mkh4aGtJWEpVZGZrUnRpT283SHdnNHpJdkhCdFNMUmQtMG9NNi15LXVaeHNWLVh5NzFDOU1BUU9WbU9Da3RpQ2JuOVBTbnZPQVN5dU1TM1hpMDNDUnM0ejdiSTR6MmtCUERXRTZfNnpSTkEtc043aDJPdHdnbUdkb2VRdE9VVE94V3FHamlZb1laVmlGa042RUFrVHpEaVNDeXVwbnN6M3hrc2NZZEhnVjFUcTQ3eWliSkhDM1NDVTJUU3k2X1hXUURXNDV0TlZYR0ZlaE9qQmtMSzBCZ0ttYkEyRkZKc2kteDZKQUFwVVJ5V2t1TWxZcm5aaElJbXlUWHBXd2dfN2dDOUlHWWxHblFqb1NocWt2UXBLTzE4ZDJBZGR1Ym0tendYaVpGOGtKQzZ1ZkNjOTZGNkxPZEZmUDBQLWVxNVNCWTJnT2dERk0zalZQWDNFUDFNMTh0TTIxTlF3UnJRSEdqSkhEVG9NOUhXbHdSa19aREdtdDJTVXZ4ZS1La0RKTkwxdVNQX3l1ekc1MllBX0cwQ1E3V0FKR3hWRTI4R2doSGlVdnJRb0E0R0FXRnZTU1FPQlV1aXFlQWJtT3BIbTZ2SWNXTXlzVkZDcXZ1QzVVR0txbVN0M0VsYmYyemQ0VWs5NXFTa0liQ3E0MVJ6OGtyZWdlaFo2ejU1SER1TXZEbEViYXVid3p4MC1HZDdqaEpFSld6V185bkR2MnBuNmY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:25:45 GMT"
-        },
-        {
-          "title": "انقطاع مفاجئ لمياه الشرب في الباجور بالمنوفية ومصدر يكشف السبب",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPTTFzdVpRWGhGanFPOTlVMmpTX0psS3VURGlqSnctZ09rbFVSWlFwcXJWdjlhWkx6cmRjWlRWSmw4UTZOd252dzZnSHhIaVE3MTBvRUJ5b0ktdkVRT2FxZDY3di1UNksxOGxGZk5VUEtHTkpCU0JOajRKUVRmbTY2UUpiTjNERnAwN2w1MW5uUEFvMWhpaDhyb3VmOWhVZHFwS2o4WVJsSUhPZV9kWjREa3FJNU9Gc0tyaldnMGZKcGZtT2dWV1dVRWh1bkMybTRFR2hSeC1QTDhGcnJJWkxKTGFqd0FTbEpaM3g2ZV9HaHpaWFZ0YzJCQm13N3RwMWdoN3BZZFhBMFNNRmhxUURkMkNvRGNuN3hrSTl0MDFPMk85NDRyTHo4UDFncU54VmRXcmtpQUJ0Vms2cENlRG1NbV9FZjcydnByTS1vS185dE0zV1A3VEcxa1JqNTNpTnZyZjJjUWtUeTNtcVdydzNYeUJaRldhdU9hRE85UUwtZkNPbmZwRm1aZGZfVWxrRnlORk5zaUppSXI3RzlwRVJaSWpVeDFDSWhsb3JTZkE1Q2VQQ3NzSTVEbF9MSmEwUGE5Z18zV2lEWkItRm94RXQ2QkhYUUNDdENKSGpQQzNNYUlmdkF6WmtqT1Z5dWtwN3MzTVIzSTdUVXFPMmlka0MtbzRDeDZwU3dpLVV4VXBqeUJUMmtRRFg5Si1PMURrczVLN2M0X0hfa0NXOVdL0gGyBEFVX3lxTE5pU3RiVm9IbTV2ZHRMTFhGNjVodGN0WmlvTnMxdTFzXy1vVDBoVGlQbVBXQW9ZTHR6VXBTcXdmcktMOXdsYlRPTktjM0RmX2h6QXBSOHhCTW1GZ2ZRX0k2TklpcXBhdF9VdHhzQTRmbHBObkY1Sm55Rktkd2hRT2RkSm5FYmRnelZ1Q3c3azZ3RHhHZWo5cFJUUHlOXzlseF9scmo0LXhibWdEUjEzSDBkQ3RtVC1UODRKTlNQbW9JVEpzcklwb25NOF9fWTlyZ1U0WkpIN1VEdVRveV84V0pBeHN5MVZHV2NmellrT1NRN2tJeks2djJWb0hVNG5aekRSQTlrdDl5d3h4MGFEbWNJZlluNkR0VkNIWFVnSHotZmJrT29sbnkyU0E1MTJjc3RJTmNieG5wcExoaDM2MXFsQXB0Qy1xZ1QxV1ozYm9jVWtWSnNVVHF6TkpxZ1pwc2lmTHM1bUt3U1hjdGp3bUxWT3QtWkxpcnlPMTVrb0hhekV5X3BBQzFVUE1YZlRFZm1hQldKZHZkTEtMTzNlUHdpT1gzanVUVFpHZVJubWc4STlReHFxU0NtVV9MVk9lNmR2TWRHclpPMkxqOC0xQlVObHJqd3l4TzVIajJsM0hiT08tTFBnb3lnVmU4TUpKdENlbHE5X19saUFjX3BRWnVYZ2JOdlZYYWFoUXltVlRBX2k3dUN3YjZndFdQU3pzYXdyclNsQWJlb09xLWhWVm9VbWc?oc=5",
-          "date": "Mon, 28 Dec 2026 20:12:21 GMT"
-        },
-        {
-          "title": "مصرع خمسيني في حادث على الطريق الإقليمي عند نزلة شما بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPRW5QcE9FU1pjaUVwTDN5NmRmajBJVUhFeGJwTkQ2eXd1dWNobmVjSmYtazFBNVpmeEJabmg2cGJuNk9jTWsxTUtvbjdDWHZZXzZmNWJPM3BqdkRHWjFtNmkzTVNVTDNIRUc1RDZEMDVsaGF2X1RMeDZ1Z04zY0REN3c0NXcxdngwLTJpQ2h6WmFiNWR5NE0zdEF3bGdxZFpBcjl6WkFwa0tWUzE5XzNVSDlQeEQ5UUJvRlh0eENWcDNxekNFNzZhREUwLVZ2SnNBVlFyNlNyRE9OTW9HVkF3YXhPRnk5Y1Y0WXVMalFrdXhIWmphZ2J1MERBM0lCNkIxMFBYUTd5ZTBfZGtnZEJKMG1iZVhYRXloeUI0OVVnbTJCMGVIZkJVb3p1NGJ3Q1ZIeWpienVhanZoRzRMaXFtX1NDMUZPMWIzN2oxMWV6R1dNY3NITXBkN1FVV016NGdyTmp6RFRhbVlicW05MXAxcjJxX0Z6RmNCM21hdHpJVUV3X2lzcklYN0VZVU1TZDF6aVZiWUFiVmc5MUJMYVFsVG40RGtwcXVrdWNMdFJDVllPSlRYZGFJNGlLaTFzbE5hck1QcEo0ek1fNjFKVm5TeUMxcFhyc1hpTWp4T0RwVFB4dHNwSDlkVVMzOUhmR25kQ0stcW4wQXFhVlh2MkxxUXhXY2dQbEFCNTl2OGdiUlZaOGJOY083d01YRnRiamZtMHNlR05n0gGrBEFVX3lxTE5ldHdPczhuVndNSDZESnBhTlVqX2IwQWZTRDZ2QlpYSzU3Q3djNWJ0WWxpUGlmYWdwZ3k2Z2F4SFV0ckc1YlVfZ0luQ3kxalZUYmV5T2R0OHRJbmx5MXJhOFctazZmeWEtQng0YU5GX3VfN1ljV0tUdnVvTkVKM2RGUU8xZXRQZERKdndBaEpDT2MzUGoyM1kzTFVBbnlwc3d4VDlEcTFKX0hXYUpsYk5HVWJHelZsanRYYWNreTUwRFZwVHAwZ1drQlZDQWI3cmVfQnhJcF9MWWZWMU8zWmNCQ1dsV2lZY2JuUGswY1lpNlFnNjhLby1fTGtyMV95VWpER0pySTBOWHBCNnlSYjZTS0xtYkZFLVVMX1JYWkh4TVF2Y0pwSTcyd05kUnk0bndHY1lKa2ZJSXB5SEJpeTY3Y3BQLWhxZ2NtY3FCR1NUQ0pjXy1vUlE3dEdHN3dITWdaZHBJYmMzRWtyem1fZ2M1bHJZaGladnNxSndUVWJ0MlN2UUxhZ1lOM0dQVGhKYWctbElpbm45WFdkRng5d1BwOHJjZktNaVZzSHVMUk9uZE9rRVc0Nk5mSDdjbXprY3BsU3puLWZxNFY4MUVNNVpaS2I5emp1M1ZHREZvT0RwTXlOT0JMTXZveEo4NWQ0bTl5Z09jOVZoanNRekJvMjI3cGJ0QXRQdTRwYldMemxWeEJIVHhsY0QxQ0RuZHBtTTd1TnFVNWRLbHZoRQ?oc=5",
-          "date": "Mon, 28 Dec 2026 19:53:25 GMT"
         }
       ]
     },
