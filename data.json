@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:28:40+02:00",
+  "generatedAt": "2026-12-28T02:03:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "01:15",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-27",
-      "updated": "01:28",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "01:28",
+      "updated": "02:03",
       "source": "Google News",
       "items": [
         {
@@ -160,9 +160,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "01:28",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "شاب ينهي حياة والدته بـ10 طعنات فى المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTFJIeTFCUEk1MF9uTzJqcl81SUMzdTY0Y1lWMmxXQV9yMGNsczY1Wl9QZ0pUMTFaUGpvbFhLV2ZMSlh4WGxtOU9vRUdLcjAwM3FLMWR1ZDlnZVV4eVBN?oc=5",
+          "date": "Sun, 27 Dec 2026 23:55:00 GMT"
+        },
         {
           "title": "حريق بكورنيش شبين الكوم في المنوفية.. والحماية المدنية تتدخل",
           "src": "صدى البلد",
@@ -192,12 +198,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZEhpRXFzQ0VqTmplNC1zX0txYVl2MkUyZEd5eUVnNW1vOExka1NCTGRqVjFfcURwYVEzRFhWcmRWYktvZzFoM3E5X3BfcmtpZzdDN3Fn?oc=5",
           "date": "Sun, 27 Dec 2026 21:43:00 GMT"
-        },
-        {
-          "title": "ضبط سائقين تشاجرا بسبب أولوية تحميل الركاب بموقف في المنوفية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQdVFzazRtSER0RGdGYzF6SHgtRUtacE5RMWlvcDFOVDdVcVA0ZWxYYzhXM3NnRklTYU9fellYSElURG84QVFEWnNTRktJcm9YM2pYWjdrN2hwVTdwQ0wtSzZoVmFTaFYxSFlTRURycS1BZGhpYmRqVkhHZVh1Z0o2Mlpfbm5TUnRXNDR0R2ZjWHNhWXY2M3g0aEFrN09NdFEyQUZJSUxFQ3I3eXJpQmZERy1kZkN3cHI5U3FVemxXV0EyZDFSU3JnSHJ4OEdCTEJsdVlXT3c1eVVjUjZNZ3lFN0c4WWdhcThmZUxFenR0N1M5MFpvMmxGWjl0U2hRcFlDRjBCdjNYMHhRWm5FUk1qVUJyeFF0cjNVbXNWczVpUGVjdGxvUDZ3elNfTHNNRHlXVXZqUXN5a3J2YjUyOURPTWRibU93QUJxMXVhZmxpeFN6N2RzN1p3UGlqZkotbXFTc1BrUFQ4TG9zclNlSkh1czR2b0tGcDA?oc=5",
-          "date": "Sun, 27 Dec 2026 21:13:27 GMT"
         }
       ]
     },
