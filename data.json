@@ -1,57 +1,75 @@
 {
-  "generatedAt": "2026-12-28T23:35:07+02:00",
+  "generatedAt": "2026-12-29T00:06:52+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "FilGoal",
       "items": [
         {
-          "t": "17:00",
-          "home": "الجونة",
-          "away": "غزل المحلة",
-          "comp": "الدوري المصري"
+          "t": "03:45",
+          "home": "بيرنلي",
+          "away": "لينكولن سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
           "t": "17:00",
-          "home": "المقاولون العرب",
-          "away": "أبو قير للأسمدة",
+          "home": "طلائع الجيش",
+          "away": "سيراميكا كليوباترا",
+          "comp": "الدوري المصري"
+        },
+        {
+          "t": "17:00",
+          "home": "وادي دجلة",
+          "away": "بترول أسيوط",
           "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
-          "home": "الأهلي",
-          "away": "الاتحاد السكندري",
+          "home": "زد",
+          "away": "سموحة",
           "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
-          "home": "القناة",
-          "away": "م.السـويس بتروجت",
+          "home": "مودرن سبورت",
+          "away": "المصري",
           "comp": "الدوري المصري"
         },
         {
           "t": "20:00",
-          "home": "ماريتيمو",
-          "away": "سبورتنج براجا",
-          "comp": "الدوري البرتغالي"
+          "home": "ريكسهام",
+          "away": "بلاكبرن",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         },
         {
           "t": "20:45",
-          "home": "جل فيسنتي",
-          "away": "أروكا",
+          "home": "كاسا بيا",
+          "away": "فاماليكاو",
           "comp": "الدوري البرتغالي"
         },
         {
-          "t": "22:45",
-          "home": "بورتو",
-          "away": "ناسيونال ماديرا",
-          "comp": "الدوري البرتغالي"
+          "t": "21:30",
+          "home": "توتنام هوتسبر",
+          "away": "برايتون",
+          "comp": "الدوري الإنجليزي الممتاز"
+        },
+        {
+          "t": "21:30",
+          "home": "هال سيتي",
+          "away": "ليدز يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
+        },
+        {
+          "t": "21:45",
+          "home": "بريستول سيتي",
+          "away": "ستوك سيتي",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-28",
-      "updated": "23:30",
+      "asOf": "2026-12-29",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -65,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 9° · غايم"
+          "value": "19° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "23:35",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "23:35",
+      "updated": "00:06",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +177,33 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "23:35",
+      "updated": "00:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "السجن 10 سنوات لمتهم بقتل زوجته ورضيعه بالمنوفية لتعديه على أحد أفراد الحراسة أثناء التحقيق",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02clozWWR6UUFJQ1l3TW4tLVRjMktvSTVLWEpTbkcxZGg0ZldCLXQ2TmZpYlNPLUlXNk04OVZkN3psWEFnNVpQcTV4Nm9yQzhLQjNfdjFwMUJtOTFxN1Vj?oc=5",
+          "date": "Mon, 28 Dec 2026 21:48:00 GMT"
+        },
+        {
+          "title": "إحالة أوراق المتهمين بقتل شاب في المنوفية إلى فضيلة المفتي",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tN0lEUGR6R1hUWWFINkhLUnRUU1Q1Q0FWbXlSdjRGa0xTWkxTT2ZCbUFTMy00UG1GUnZKVWpqS080Y3o0OWI4?oc=5",
+          "date": "Mon, 28 Dec 2026 21:45:00 GMT"
+        },
+        {
+          "title": "عودة مياه الشرب إلى مدينة الباجور بالمنوفية بعد إصلاح العطل المفاجئ -صور",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQWGZjZjJNb28zeDhzb2g1Z01ZaW9pb0JaYkNZdGxBYlNwTEJBUldpbGhhTF9Wb0xMRG55WG1ya1RqLVJfTEJLVm5tMkt4RVpEYjNfZXJ1ZXRIMWtsZ2RnZHJYVDBueFZad0hqQzJ1bUljc05EcjNYMURVQVhEX1VpQklOWWRDSjBrTlRqcXQ4ZExCTE5BN2FDR09wbnhZaG1nLVktR3ZGRDNMdU1LcUFjYmZxZkhZOVBfbGVKMVcyMWk5eDVNcXJiNW9CZHVBeXZVbGd4UUlhdjJzUGVqVHdiWGVlcTlhMHFQWGJNZENVTS1oVXh4NU1XN2NaQWN2Rmd3YmtrcTJFQk4wSXBkTnNfdjgzMjVaV0tTbVE5WWJxWkZCNU8tZGdHRHRtYmhTbVZwTUllaFpxeVF2MFB6VWdrNGlmeFY4WXFEWXhiOHdBSXMyaUNVd1R1UkhXTzNYVWpLUVU1SEVvb0FpaGxWaHZQQlFUa2ZIN3NuR2Fwc2R3S21YRjFJVG13YzZGaDdlaDI1MVVvQzY4UlhhcjBJR29MVmlvSzJhdlJtUG9uenVEdHlTUzlGWUYwY0htVWVXbkhRMnRQV2ZNSWYxZHVRTVZPLVdaSUJoQzl1OTBzd2dXSjlkR0NuejZUdGtwUVBWYU1BX1NWYk54M19ZQ243UGh1M3UyYlJ5Y21Zb0UzdEhzOVY1b1pRT1Axc1ctaDgzOVpvWmZBNFBvVjIyM082TTFuX3d5XzNMMFhDVmFZTW84Y1RJRnpTRVNSOXVBYWhOcFNJU0lrTUY1NWJKLXpsbnZLOHZjRkpZRkhK0gHuBEFVX3lxTFBjVjlnMXhBRVk0d01KcGdfekRYZW9mOVdoT2liZ2NucjJybXhDbjZrTnkxTWpaV0FNNTB3VUhEenpVdHhmQWotdWttaTFKclFIMVRYUDRPVnIwOFVjNkxYQXdVTzlpN01jbThYaFB6TjhmUzRKdktrc1NaVXJPX1hpdjZ6TFlnemQ1TXN1cEVoVnMtTWtuVXpXWTNZWnJ3LWtxWkpJVDR0SFRiNmlXaUNXZ1BtSmFvR2l2TVl3eEh4SjlhQVh0XzhCbHc4TUxJM3hWTnYxejRWenpST0VNUkI4R280Wkx4MVNoeGo0N19NUDVrVFV6ODNtc2lZcHBzM2JvY2pfVThuY1Y4a0VxREVPSXg3N25MeXlpWmNuMW93WTJvV0RFSVNDOEJJSUZ1b0cxUDg3RkE2U0hTclVmQ052ajBBN1pjNktUTV94WWxaLUJacmUzWTR2UFZhWnh3S3NadlYtTE0yQU9GdnRpWkR4Z05HMklGV3VRM2M4SGFlM0V5VENMb3htVFI3blNvSUIyTjFXQ3FTYVZ0YzJpd2x4WnN5UkpqSGNlUzF3NS1TSkprUkp1bWFtN190NDhsRXhfMDRYWWVPUndxNWpkRzhLVEZFblR0SVBnWVlBam5FYWtWa1ltNkVwejBxUk5jYms5ZXYzU0ZWX2wzbXBlMXdpN2RDLXROQ3VjYVNvSFE2N2EtSkZnT0NhWUd3LTRMSndOS3JKQ3pVME9QSFZaR2RGN2sxS0ZWNE5JWE40UVpSal9mbVU4M3liZTJRS2QyZHRNZFJKVUlIOTdLWGJfZlR0b04ycmFuZVNzN1VyUHc?oc=5",
+          "date": "Mon, 28 Dec 2026 21:40:17 GMT"
+        },
+        {
+          "title": "السجن 10 سنوات لمتهم بالاعتداء على حراسته داخل النيابة في المنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrOUVvbGJ1QUdHRzROU245RlhyWWRYbVUydk52OVZ2TkhmU1hKQUx6ZkhZM0wweWVzcmJHN2Uwc0hOcEJfZW93?oc=5",
+          "date": "Mon, 28 Dec 2026 21:40:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يوجه بصرف مساعدات عاجلة للأسر الأولى بالرعاية ويفحص شكاوى المواطنين بالسادات",
           "src": "بوابة دار الهلال",
@@ -173,30 +215,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRXBRSGotVV93NEE4LS0zSFhYb0YzRFBLNTlBcUZPRlZNMi1YSkZjN29NM0thU0diT2NRNG43alBCWkxfeWtVZ005N204a3VSdkhEQ29CanFReng0cHZJ?oc=5",
           "date": "Mon, 28 Dec 2026 21:08:00 GMT"
-        },
-        {
-          "title": "أسعار الفراخ البيضاء اليوم الإثنين 28-12-2026 في المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNYUhxR1d0N1h3blJzLWk0ZDNQS2pUWlJVUUl2eHY2alNIYTZmWWVyeHotSXcwUlZLVVFibk44bzgxc0YxSlVWemFDV0dfWl8yb3FRQVd3WkJpWGlQeWQ2UEc1c0JGcnZaMTFjX2xRd19sbXI4cmhqY0tId293Vzdid2xxN0hoT2hlbEhyanRmdWFYTGxTVUVZdUhranRVNE1MQW04aktFZzdCalR4SFp6cVUyRE9tejdPQ2tKMldtUkdSdTlmZGc4N3Rtb3B1QVllbmo3SWwyQmVONHNQb0xuRmNna1M5UXJmMHc4d0I3azNNVk5uU3owLTZ3N2EwSmVrZmIwQTZBdG1pbU9FVjNleTd6UmQtSWcySkxFcXJMLXNyRTVpZldFSWp2RTlmODEtZkxCcmRkUEpTMWpJanNYcHNoZ2FocEF5UTZCOV8wV1RoMDR0MjFNQk1RWWxnRmJMd094YTRaOV9DQUlCZnVhQVhad0p3c1RUZ09pU1YyZmNxZkZleHM4Sk10LUpjNWxGR2tjMTdDZmowaVk3enJPU0dFUGJ1M01BR1pSNTNicS12Z9IBrANBVV95cUxQT2NIVW53LWc5cDZWcDVUbXg1VnFWMmxJcmdLWVZkVmxVSVdvVmc1eXU3WHBCczA3VlVuWmRyY2FrbmRLOU54R25TVHJ6MmNyTXFtT2s4RnA5RUt2Mkl5cmFnY1ZIanhlYVZvWlFyTFQtcXBHbU5WQ2FIQjlNLUVuWWNLVGNBWDJJNjh5d0E5b0IzdnpST3RJMWs2dVY2b0hNTWl3aVdQblFOUWJET0ZnLWZCT0ZBWllBellVRE5CWkFHNW5kaldSZnlnckx4d3dUclo5V3otUFpya184UXNfcUxvN2NHdVA1QXl6ZHlCNHU0aC1WWWVDR0RKeEtZVHBNcFBhRUNmdF9lSkNnSVpMTUlyRG5qTXQzZ3NKc0ZETWxHM0tMd19pU1RmdUdlOFF1RzE5b2hHTFlUbTV0TDFFVEt5bUgtLVFwYmlEQlVCcUJUVDMwV0tSOVBiRVNNNXVDdTVISHVfR045eXBEdnJ3WVFCcmZpdVpfb3lTQ254Y3hmUk1seWFEQ0paRGs5SFpQeVppcGZCTWdGTEdBM3pNb2Q0Z1ktWVBNdlUwSg?oc=5",
-          "date": "Mon, 28 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "إصابة شابين في تصادم موتوسيكل على طريق أبو عوالي بالمنوفية.. أحدهما 15 عامًا",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xR1VaSkpnelBMZ1I5Q1o0cUtpbi1HNzF1Qy1NSGN6SXg4MHRzdWpONTRlYy0wUGw5MThpeVZrWDlOVEZmWmw3cEpaTDlmTUdCWlNEenFWUUMwZy1NSjVF?oc=5",
-          "date": "Mon, 28 Dec 2026 20:56:00 GMT"
-        },
-        {
-          "title": "السجن 10 سنوات لمتهم بالاعتداء على أمين شرطة أثناء التحقيق معه بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRzZRS2NmeG9BUGk5Z04tcm5ObkxmanNWU2FOZ28zU3ZJa3BPdUtQdmVPekJBUDA2WWdvY1JscHRRLS1VTXQ2a0lReTJwUlJmMGlIZjZTQ3gzcVNi?oc=5",
-          "date": "Mon, 28 Dec 2026 20:38:05 GMT"
-        },
-        {
-          "title": "جنايات شبين الكوم تحيل أوراق 5 متهمين بقتل الشاب عبدالله الزقزوقي إلى المفتي",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNaTIzeExxdTJXcGJ6TkZteHNZRmNaeHJHMFEtbmlpUHJ0X2RWR1c2XzhvRHBhWlJKdDJOLTU1TWZSZUx4MXk2R08zdkE3OUJ1aVFIdHJWWjhFaUhsQzBFNWw2bzNBM1psYjVlS2NYeU5QTGNIMTR2bUhWZi0tMnM3T181VzQzN3dCR0xuWW9jZWR5d2IzUG9teURGWjdwdDBBd3NXaWhOeFNONUd2YWZNcUdOYVF3ZDV5OUVfUzBzMUtlcndmdGVxUmxvQW9oRWRNV0dyN1p1VWNPY1dWWTN2OWtoaV9IaUpBSWVVN3d1RGZWajBCVWxJZVBRbmhjNlVveE92UDNQNTVwZnFHSFo1OFBYU3BzRWsxaEVMQ0tjWHl2Y3dCelpzeGc5Tkh0STNfOUtqNXhrLWtyUWFZRlY5ZUZSN20ydF8wNkstR2EwMlVNZFo2Wm9vQURlbkoyb2ZuZThLYWhlWWJNSzBlOHg2QndGdEtXOHFMRjdIUU83M3NoRmEyaXp0LXJ0QmEya3JCMVJDU01PdkhmckhjNjV6TEk3NjNCRGVPVFVUY01uazY0ZGJuczBGODd4WkdxMGI4SFVyOU93TVZua2FLTS1YMkw4RTRTVHFYa1J6XzdyM0thY2JWeVdPenJfQzQwbDJ4eDdxOGYzRFhhaEJ1WklqWmdvOTFjR0RYTVJ5R0J2enA4M1ZzQ0NxWWRCWGc2ZE1wbVVmdmJITHVqV2ZfaHZzQ3M3aFpxYXpubXJWSFR6b1hhNWVkb2t6U25SbWdTdW5iODBNLVFrcU0yRjFsMEQ2Q0E2Tk1VVF9lQi1aalM5M3hKVktsZ005YTZZaUtqa05zNjZQV2VoWHJRUdIBjwVBVV95cUxORThQX0JHQWxjMG9LaG5LamVjX2xRbFpBMmFsOUJyUmh4UFo0WGhEVkI0NjdFWXQ1aXpOWG1QRXkzX0doXzR3Ymo4bGpZV1dqa2Z6YVBsM2hkRkEydGdxZllRQWJZc3BYVFJQM003Mkh4aGtJWEpVZGZrUnRpT283SHdnNHpJdkhCdFNMUmQtMG9NNi15LXVaeHNWLVh5NzFDOU1BUU9WbU9Da3RpQ2JuOVBTbnZPQVN5dU1TM1hpMDNDUnM0ejdiSTR6MmtCUERXRTZfNnpSTkEtc043aDJPdHdnbUdkb2VRdE9VVE94V3FHamlZb1laVmlGa042RUFrVHpEaVNDeXVwbnN6M3hrc2NZZEhnVjFUcTQ3eWliSkhDM1NDVTJUU3k2X1hXUURXNDV0TlZYR0ZlaE9qQmtMSzBCZ0ttYkEyRkZKc2kteDZKQUFwVVJ5V2t1TWxZcm5aaElJbXlUWHBXd2dfN2dDOUlHWWxHblFqb1NocWt2UXBLTzE4ZDJBZGR1Ym0tendYaVpGOGtKQzZ1ZkNjOTZGNkxPZEZmUDBQLWVxNVNCWTJnT2dERk0zalZQWDNFUDFNMTh0TTIxTlF3UnJRSEdqSkhEVG9NOUhXbHdSa19aREdtdDJTVXZ4ZS1La0RKTkwxdVNQX3l1ekc1MllBX0cwQ1E3V0FKR3hWRTI4R2doSGlVdnJRb0E0R0FXRnZTU1FPQlV1aXFlQWJtT3BIbTZ2SWNXTXlzVkZDcXZ1QzVVR0txbVN0M0VsYmYyemQ0VWs5NXFTa0liQ3E0MVJ6OGtyZWdlaFo2ejU1SER1TXZEbEViYXVid3p4MC1HZDdqaEpFSld6V185bkR2MnBuNmY0?oc=5",
-          "date": "Mon, 28 Dec 2026 20:25:45 GMT"
         }
       ]
     },
@@ -207,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6357.0,
-          "bid": 6334.0
+          "ask": 6350.0,
+          "bid": 6327.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5557.0,
-          "bid": 5537.0
+          "ask": 5550.0,
+          "bid": 5530.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4757.0,
-          "bid": 4740.0
+          "ask": 4750.0,
+          "bid": 4733.0
         }
       ]
     },
