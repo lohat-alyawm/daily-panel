@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:53:28+02:00",
+  "generatedAt": "2026-12-28T06:05:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "05:45",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "05:53",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
         {
@@ -113,10 +113,17 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-27",
-      "updated": "05:53",
+      "asOf": "2026-12-28",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
+          "date": "Mon, 28 Dec 2026 03:06:01 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
           "src": "البوابة نيوز",
@@ -148,18 +155,12 @@
           "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPR1FsVjNlTkN2M3BjaTRuNHBvUDZ1UXdwNjk2NDVpc2JFUFNsMi1hYjB2d3ZydnlVTllNR3Q5UWVUeXNjLURnT3RLN2lDR2loQ1J3elFjZ3lJLUQ0SzcyZTJfSW1SNHZSUWNZY1FMWXNPNUNnWS05Q1dnZkpJYURxaW04M3pWLWs5UFhKbXlKSU0tLTJJQ1Vwak9mbEJDbklWd1pMeGhlQm55VzRmQVlXemxBUzZlUTIyR0YzMFhMclNxUGE3czA2NWRnei0tWHBDUUFGb1Q5Z2NvcThaa2R6ejZncXhOU01udHJWVFVMeVotdzJsMmZKdmZ4TWZvMW5wM2k5OTRXdklkU3BiVG1oOElLY2Exd1kycVJiNE84MnRVclFBR0xWRVk0bmFQN1oxelJBT0xENWtkWEVFNkNvcjZNTVlpektwc05Dang5b0w5XzVTUC1iWGQ4bm53VElIaUgyX0M3c29nNkxrTGRPcWIyQU9ja3NfSVJPT1VFNDk4M0J4Tmo2OUZ5b1FDaTRaMDhnQWVyNTRWMXFlZFY3bmNLTmM5bmJMTmZGTWZVMVZUaXJJb3kyUlZvSEhmckdCazJhMFU4UHhVR2E3UF9QTl9ZaGZ2S3hZbklmMFVmWGpONnpSaDhXUy1wNVJkSFRXZ2FsdEViWklEMnRYdnVBYU9vZE5xbEtsUXV2d2VWRERlY3hqaTBieXk2OGJBX2w5eklVTlZObkFFTTVzWGFfREMzelRkcHhvcmxCVXhqZFd5WlRVWWdjdlR3QWlrRHNPMGdOdVppV2IyY1FXVlBfS2tmcWduWGNFbEZMaXZ30gHoBEFVX3lxTE5LUHdyVFpSaUNqb1RZbExSYU9idkl0Y0M5dG9rX1FnWVIteTFpMmtZbENSdmJ5ZUhacUE0cl92dDRJQ3lxMUpMS2pzdVlMS0drRkNqVGNVV3E1THdISlJqQmNERkZnd3dKN3I1aEVmZWhyMUVOWUQ0UzZJYTlJcFQ2ZFZ2QWI2YTJ4bjdIT2hGZFY4Q2h6ZV8xRndsbk50N0lVNDdlaUUyZGRKaTVJemVhWmVoRTYzZzI5R3otSFNSOFpGaXBHSHE1LXdRMlhDRjBONnNNRzVBMGxmUS1BQ0JwMHJpbHB2Tl96VUo1MGk2V3BOLVIyQWZ5cEtRd0xmSjlOb3VoOGxoY1dHamZ3SVZLRG1uT3hoVTZxVkg1MG9mN1Nhb3ZDSHU2LWF1WlJNREtkRGtLNUxvMkFUNnA0am9MUG9sYzhfbDFEOWhPYnpxZEtqNjlqQWtiRHdhV0JjWU0wMUx3UDJ4Z3duZUJZd3Y0UVRsMmw3WHVOeDVWLUpFNkEtX2w0bHNKamtMVmNIX2hhZjFYNThHVEJFTnhhZS1HVFlJeUYzaVo5bGJzX3c0MjRsUkk3SmZnbGh0ZXkwN3ZHQjZXS3FZM1ZrOFRQamZranNKMmpRTnBtRUMzVlVXN1ZLQzRrNzVMcDNydTZ0ckNkVmlVMnBQem1yejBRR1BweHZhcnpkamlGNHFNZWNhWk9nSDFzY1ZTcFEyRlMzTUR4M0EzRFpPSUF5WHh0TTJVWE1LXy0yaUdOTEdnamY2Nzlfa3V1WS1SU1k4Q1FYSlR2LVdaM1dIZm5zT2dpUjlNVE84NXFaTmE?oc=5",
           "date": "Sun, 27 Dec 2026 14:13:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر تطلق منظومة إلكترونية للربط بين مخرجات التعليم ومتطلبات سوق العمل",
-          "src": "ايكونومي بلس",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XMkpfeGpsOGFZeEEtNzJDRzlMSTJSUVVabGlSRE9uVUZJZUg4MGRuWW50V1J6NzZCUVZpdjE2Uzd1cVRHZC1HN185a1pmd3Ex?oc=5",
-          "date": "Sun, 27 Dec 2026 13:04:46 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "05:53",
+      "updated": "06:05",
       "source": "Google News",
       "items": [
         {
