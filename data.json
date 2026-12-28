@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:57:13+02:00",
+  "generatedAt": "2026-12-28T12:04:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي"
+          "value": "18° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "11:57",
+      "updated": "12:04",
       "source": "Google News",
       "items": [
         {
@@ -105,16 +105,16 @@
           "date": "Sun, 27 Dec 2026 14:21:00 GMT"
         },
         {
-          "title": "ملتقى حماية المستهلك بالداخلية يخرج بعدد من المبادرات في ختام أعماله",
-          "src": "وكالة الأنباء العمانية (العمانية)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX3l3Q2ZBeERCSFlUT0FWLTQtMWEyVDJtU3RCUlhpZFVTZkZUODR3VlV2SHE0RFVaV2E4clRwMkczTk9uQ3FINUc0UEFRb1VOcjVRSHN5QnhPTFFuRVE?oc=5",
-          "date": "Sun, 27 Dec 2026 11:44:58 GMT"
+          "title": "عروض نهاية السنة تستنفر مرصد حماية المستهلك بسبب احتيال المنصات الرقمية",
+          "src": "Achtari 24",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUXNKN2JfektCZ0p2eGlQUWV0aE91bWZxQXJZc0F1NTU2SEtvckdWR0ZsUGI1cDEwR3ZMbERFa2pvU3N3NDhjU0lmQVJkSGRYWWRDaC1pUVd2TjJLMkxMYXp3bGVMdG1kd2Qybk1pUnR6VjMtbTBYdzJ0VTVxY3FxQmxlb1RmVFBia1RHZEh3bkxuZ3IzOEgyVjExbTBCUC1SSWxuV3A3R2Z0MDVSY01VdkctLTlPSGZ0eDFJYjFQbklnNEozZWdXQm44bDlVclZVcHZ5cUlRZGp6VmNNekpEcmF2OXl4amUyZ1FEM2hwSENZMU1scmFNMUtKNzQ5S2NHOUV0Z2xydXJFc0Jrc2pxQ1ZrRktXa1BhSmdpeTlqcFR1Mlo3bENOR1puX2drY2NJR0hTUVJTZF9PZGdZcVludlZwaVZVRTEz?oc=5",
+          "date": "Sun, 27 Dec 2026 12:07:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "11:57",
+      "updated": "12:04",
       "source": "Google News",
       "items": [
         {
@@ -159,14 +159,20 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "11:57",
+      "updated": "12:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "101 ألف مستفيد من خدمات معهد الأورام بجامعة المنوفية خلال 2026",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQTHBjRWVuRVZnMk1mSDVuMXJiOENocF9xcG91endQXy1oUFpoUTVrNUExeVhOZnVuUk9mWnpzb2RrMHU4enZUc1VoRC1wY3o3VW5TRWdRal9tUGRYbDA0TEgyVG1CX2FKSzJxS2EyQVdPY2dfU3drMm5meDV1RWlpdEtIRHd4YWZpV1dESlg0UDhhN19iWXZvV0JxQkdjVENweEJtdjVtNXJUdEdRNDhSWmJJbktBS09RMDJDd0lfcldnWDNINjNqY2Mxak9IeUFSX1hPdWtLdldfWm9IQVF3c011WjVYOHUzVjd6X1ZEUXR3XzFUMkdiU3JqZy1QQkdZUldxdnR0ZUxjWlRacWViM29obTYzVEpiWjZKQVpzUHB3ZzhJRUM0VFExMEszZ0lHYmU2UVNHN0pFVEZuUDJHTU9EdURERXRKWEF4MEJYYXhST3FDcWtjV1ZZam5OM3NOOVJjX0pranhRWHRVcFpMcEpvNDBpbGh0emVHX1JHYkhhUWU5Ti1maVU5WXA3Yms1bDJacDU3Vmo0bUpDbGJZNjJBRnBFTDRoTzFfVnJEUmxiR25sWnRFMk1UYkdIYTFBYk1RY1VHZG81UUNHaGc?oc=5",
+          "date": "Mon, 28 Dec 2026 09:59:31 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس لمتابعة مستوى الخدمات الطبية بالسادات",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LdUZ5Y1l2R0ZkQkZPbUJTMHNVSS04NEdKVUltZlBkR1FUckZleGZYWDlsZ0FwZ05xY0N2WmJ6SXRyb1o1RVE?oc=5",
-          "date": "Mon, 28 Dec 2026 09:55:57 GMT"
+          "date": "Mon, 28 Dec 2026 09:55:45 GMT"
         },
         {
           "title": "مستشفى معهد الأورام بجامعة المنوفية يخدم 101620 مستفيدا خلال عام 2026",
@@ -191,12 +197,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVQ2lsY0VtTUZ3bmR1UkRYendsWTBJSExoWEFsTU9qZG11cjdxLWpGUkhSZnBDTFJEYjNfRUxORmZsSW9WeC1GdUtiMXd6blIzTHB1U05XSUp1LWhkdFFN?oc=5",
           "date": "Mon, 28 Dec 2026 08:46:00 GMT"
-        },
-        {
-          "title": "النيابة تعاين موقع حريق كورنيش شبين الكوم بالمنوفية.. والحماية المدنية تسيطر على النيران",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBveHQ4OVFaN1l4a3dVRjZ4SVg3bkdVY2hBeHE0VFFTbU56LVRlRmRQRGVRSGRFRG0xUkdIc1pkOE1EVzRzZWRvb3NtUEpmUzIwR3dZOWhwdEJ6dG5lZkIw?oc=5",
-          "date": "Mon, 28 Dec 2026 08:45:00 GMT"
         }
       ]
     },
@@ -207,8 +207,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6411.0,
-          "bid": 6388.0
+          "ask": 6417.0,
+          "bid": 6383.0
         },
         {
           "k": "عيار ٢١",
@@ -217,8 +217,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4792.0
+          "ask": 4813.0,
+          "bid": 4787.0
         }
       ]
     },
