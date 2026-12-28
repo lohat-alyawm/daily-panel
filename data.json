@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:36:43+02:00",
+  "generatedAt": "2026-12-28T23:06:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "22:36",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "مجموعة ألمانية لحماية المستهلكين تحذّر Meta من شروط وكيل Muse للذكاء الاصطناعي",
+          "src": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
+          "date": "Mon, 28 Dec 2026 20:26:05 GMT"
+        },
         {
           "title": "وزارة الصناعة: معظم شكاوى المستهلكين ترد من القطاعين التجاري والخدمي",
           "src": "جو 24",
@@ -103,18 +109,12 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWWV3WUlLeFFaNTJsVEM0a2JKTXZjQk1kS1NJdmVIbjVEUzNTbHFUQVMzTHNpTEtDQ2lhbl9MUjE3My1nN2VZ?oc=5",
           "date": "Mon, 28 Dec 2026 14:41:00 GMT"
-        },
-        {
-          "title": "\"حماية المستهلك\" وهيئة الدواء و\"العلاج الحر\" يضبطون 900 عبوة من الأدوية مجهولة المصدر وغير صالحة للاستخدام",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBieGs4R2E2emlqdU90LXJrektEWHlwZW40aU5icmRxdXR6UFh2bzdkUmNwWlVTRG1zWTJFUDlNZ191cjlGNDNweVFCaUxXQQ?oc=5",
-          "date": "Mon, 28 Dec 2026 13:30:37 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "22:36",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,33 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "22:36",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الإثنين 28-12-2026 في المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNYUhxR1d0N1h3blJzLWk0ZDNQS2pUWlJVUUl2eHY2alNIYTZmWWVyeHotSXcwUlZLVVFibk44bzgxc0YxSlVWemFDV0dfWl8yb3FRQVd3WkJpWGlQeWQ2UEc1c0JGcnZaMTFjX2xRd19sbXI4cmhqY0tId293Vzdid2xxN0hoT2hlbEhyanRmdWFYTGxTVUVZdUhranRVNE1MQW04aktFZzdCalR4SFp6cVUyRE9tejdPQ2tKMldtUkdSdTlmZGc4N3Rtb3B1QVllbmo3SWwyQmVONHNQb0xuRmNna1M5UXJmMHc4d0I3azNNVk5uU3owLTZ3N2EwSmVrZmIwQTZBdG1pbU9FVjNleTd6UmQtSWcySkxFcXJMLXNyRTVpZldFSWp2RTlmODEtZkxCcmRkUEpTMWpJanNYcHNoZ2FocEF5UTZCOV8wV1RoMDR0MjFNQk1RWWxnRmJMd094YTRaOV9DQUlCZnVhQVhad0p3c1RUZ09pU1YyZmNxZkZleHM4Sk10LUpjNWxGR2tjMTdDZmowaVk3enJPU0dFUGJ1M01BR1pSNTNicS12Zw?oc=5",
+          "date": "Mon, 28 Dec 2026 21:00:00 GMT"
+        },
+        {
+          "title": "إصابة شابين في تصادم موتوسيكل على طريق أبو عوالي بالمنوفية.. أحدهما 15 عامًا",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xR1VaSkpnelBMZ1I5Q1o0cUtpbi1HNzF1Qy1NSGN6SXg4MHRzdWpONTRlYy0wUGw5MThpeVZrWDlOVEZmWmw3cEpaTDlmTUdCWlNEenFWUUMwZy1NSjVF?oc=5",
+          "date": "Mon, 28 Dec 2026 20:56:00 GMT"
+        },
+        {
+          "title": "السجن 10 سنوات لمتهم بالاعتداء على أمين شرطة أثناء التحقيق معه بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRzZRS2NmeG9BUGk5Z04tcm5ObkxmanNWU2FOZ28zU3ZJa3BPdUtQdmVPekJBUDA2WWdvY1JscHRRLS1VTXQ2a0lReTJwUlJmMGlIZjZTQ3gzcVNi?oc=5",
+          "date": "Mon, 28 Dec 2026 20:38:05 GMT"
+        },
+        {
+          "title": "جنايات شبين الكوم تحيل أوراق 5 متهمين بقتل الشاب عبدالله الزقزوقي إلى المفتي",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNaTIzeExxdTJXcGJ6TkZteHNZRmNaeHJHMFEtbmlpUHJ0X2RWR1c2XzhvRHBhWlJKdDJOLTU1TWZSZUx4MXk2R08zdkE3OUJ1aVFIdHJWWjhFaUhsQzBFNWw2bzNBM1psYjVlS2NYeU5QTGNIMTR2bUhWZi0tMnM3T181VzQzN3dCR0xuWW9jZWR5d2IzUG9teURGWjdwdDBBd3NXaWhOeFNONUd2YWZNcUdOYVF3ZDV5OUVfUzBzMUtlcndmdGVxUmxvQW9oRWRNV0dyN1p1VWNPY1dWWTN2OWtoaV9IaUpBSWVVN3d1RGZWajBCVWxJZVBRbmhjNlVveE92UDNQNTVwZnFHSFo1OFBYU3BzRWsxaEVMQ0tjWHl2Y3dCelpzeGc5Tkh0STNfOUtqNXhrLWtyUWFZRlY5ZUZSN20ydF8wNkstR2EwMlVNZFo2Wm9vQURlbkoyb2ZuZThLYWhlWWJNSzBlOHg2QndGdEtXOHFMRjdIUU83M3NoRmEyaXp0LXJ0QmEya3JCMVJDU01PdkhmckhjNjV6TEk3NjNCRGVPVFVUY01uazY0ZGJuczBGODd4WkdxMGI4SFVyOU93TVZua2FLTS1YMkw4RTRTVHFYa1J6XzdyM0thY2JWeVdPenJfQzQwbDJ4eDdxOGYzRFhhaEJ1WklqWmdvOTFjR0RYTVJ5R0J2enA4M1ZzQ0NxWWRCWGc2ZE1wbVVmdmJITHVqV2ZfaHZzQ3M3aFpxYXpubXJWSFR6b1hhNWVkb2t6U25SbWdTdW5iODBNLVFrcU0yRjFsMEQ2Q0E2Tk1VVF9lQi1aalM5M3hKVktsZ005YTZZaUtqa05zNjZQV2VoWHJRUdIBjwVBVV95cUxORThQX0JHQWxjMG9LaG5LamVjX2xRbFpBMmFsOUJyUmh4UFo0WGhEVkI0NjdFWXQ1aXpOWG1QRXkzX0doXzR3Ymo4bGpZV1dqa2Z6YVBsM2hkRkEydGdxZllRQWJZc3BYVFJQM003Mkh4aGtJWEpVZGZrUnRpT283SHdnNHpJdkhCdFNMUmQtMG9NNi15LXVaeHNWLVh5NzFDOU1BUU9WbU9Da3RpQ2JuOVBTbnZPQVN5dU1TM1hpMDNDUnM0ejdiSTR6MmtCUERXRTZfNnpSTkEtc043aDJPdHdnbUdkb2VRdE9VVE94V3FHamlZb1laVmlGa042RUFrVHpEaVNDeXVwbnN6M3hrc2NZZEhnVjFUcTQ3eWliSkhDM1NDVTJUU3k2X1hXUURXNDV0TlZYR0ZlaE9qQmtMSzBCZ0ttYkEyRkZKc2kteDZKQUFwVVJ5V2t1TWxZcm5aaElJbXlUWHBXd2dfN2dDOUlHWWxHblFqb1NocWt2UXBLTzE4ZDJBZGR1Ym0tendYaVpGOGtKQzZ1ZkNjOTZGNkxPZEZmUDBQLWVxNVNCWTJnT2dERk0zalZQWDNFUDFNMTh0TTIxTlF3UnJRSEdqSkhEVG9NOUhXbHdSa19aREdtdDJTVXZ4ZS1La0RKTkwxdVNQX3l1ekc1MllBX0cwQ1E3V0FKR3hWRTI4R2doSGlVdnJRb0E0R0FXRnZTU1FPQlV1aXFlQWJtT3BIbTZ2SWNXTXlzVkZDcXZ1QzVVR0txbVN0M0VsYmYyemQ0VWs5NXFTa0liQ3E0MVJ6OGtyZWdlaFo2ejU1SER1TXZEbEViYXVid3p4MC1HZDdqaEpFSld6V185bkR2MnBuNmY0?oc=5",
+          "date": "Mon, 28 Dec 2026 20:25:45 GMT"
+        },
         {
           "title": "انقطاع مفاجئ لمياه الشرب في الباجور بالمنوفية ومصدر يكشف السبب",
           "src": "Masrawy",
@@ -173,30 +197,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPRW5QcE9FU1pjaUVwTDN5NmRmajBJVUhFeGJwTkQ2eXd1dWNobmVjSmYtazFBNVpmeEJabmg2cGJuNk9jTWsxTUtvbjdDWHZZXzZmNWJPM3BqdkRHWjFtNmkzTVNVTDNIRUc1RDZEMDVsaGF2X1RMeDZ1Z04zY0REN3c0NXcxdngwLTJpQ2h6WmFiNWR5NE0zdEF3bGdxZFpBcjl6WkFwa0tWUzE5XzNVSDlQeEQ5UUJvRlh0eENWcDNxekNFNzZhREUwLVZ2SnNBVlFyNlNyRE9OTW9HVkF3YXhPRnk5Y1Y0WXVMalFrdXhIWmphZ2J1MERBM0lCNkIxMFBYUTd5ZTBfZGtnZEJKMG1iZVhYRXloeUI0OVVnbTJCMGVIZkJVb3p1NGJ3Q1ZIeWpienVhanZoRzRMaXFtX1NDMUZPMWIzN2oxMWV6R1dNY3NITXBkN1FVV016NGdyTmp6RFRhbVlicW05MXAxcjJxX0Z6RmNCM21hdHpJVUV3X2lzcklYN0VZVU1TZDF6aVZiWUFiVmc5MUJMYVFsVG40RGtwcXVrdWNMdFJDVllPSlRYZGFJNGlLaTFzbE5hck1QcEo0ek1fNjFKVm5TeUMxcFhyc1hpTWp4T0RwVFB4dHNwSDlkVVMzOUhmR25kQ0stcW4wQXFhVlh2MkxxUXhXY2dQbEFCNTl2OGdiUlZaOGJOY083d01YRnRiamZtMHNlR05n0gGrBEFVX3lxTE5ldHdPczhuVndNSDZESnBhTlVqX2IwQWZTRDZ2QlpYSzU3Q3djNWJ0WWxpUGlmYWdwZ3k2Z2F4SFV0ckc1YlVfZ0luQ3kxalZUYmV5T2R0OHRJbmx5MXJhOFctazZmeWEtQng0YU5GX3VfN1ljV0tUdnVvTkVKM2RGUU8xZXRQZERKdndBaEpDT2MzUGoyM1kzTFVBbnlwc3d4VDlEcTFKX0hXYUpsYk5HVWJHelZsanRYYWNreTUwRFZwVHAwZ1drQlZDQWI3cmVfQnhJcF9MWWZWMU8zWmNCQ1dsV2lZY2JuUGswY1lpNlFnNjhLby1fTGtyMV95VWpER0pySTBOWHBCNnlSYjZTS0xtYkZFLVVMX1JYWkh4TVF2Y0pwSTcyd05kUnk0bndHY1lKa2ZJSXB5SEJpeTY3Y3BQLWhxZ2NtY3FCR1NUQ0pjXy1vUlE3dEdHN3dITWdaZHBJYmMzRWtyem1fZ2M1bHJZaGladnNxSndUVWJ0MlN2UUxhZ1lOM0dQVGhKYWctbElpbm45WFdkRng5d1BwOHJjZktNaVZzSHVMUk9uZE9rRVc0Nk5mSDdjbXprY3BsU3puLWZxNFY4MUVNNVpaS2I5emp1M1ZHREZvT0RwTXlOT0JMTXZveEo4NWQ0bTl5Z09jOVZoanNRekJvMjI3cGJ0QXRQdTRwYldMemxWeEJIVHhsY0QxQ0RuZHBtTTd1TnFVNWRLbHZoRQ?oc=5",
           "date": "Mon, 28 Dec 2026 19:53:25 GMT"
-        },
-        {
-          "title": "اللجنة التنسيقية للسكان بالمنوفية تبحث التحليل الديموجرافي وأولويات العمل السكاني",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93TWdkdDZvb3ktdXA0eV9MT0w2c2hFbmwzcXY4Wm1FR3NWMUFwUUFfa05EYUtuMFlILWxGSmNZVDdhRWdCaXR5Z2R5QWdyaElONVNBTllJQVBVU1ZLNXNz?oc=5",
-          "date": "Mon, 28 Dec 2026 19:44:00 GMT"
-        },
-        {
-          "title": "أمن المنوفية يكشف تفاصيل اعتداء عاطل على صاحب محل مأكولات بسلاح أبيض مرتين",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ZlVQZE5xUlFNeUpFQ2l1RnRtd081ZjZoRkRlYjBPUlBKVUd3al9VUVRtYlpyLVZ2bFJFSnNXY05obDRzcGtsbC1MUUdBQmN4OFpqWG1OZWYwM1QyZ0s4?oc=5",
-          "date": "Mon, 28 Dec 2026 19:38:00 GMT"
-        },
-        {
-          "title": "إصابة شابين في تصادم موتوسيكل على طريق أبو عوالي بأشمون في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPVnlRNTlYYmtubHEzU0RVclQwT1o0bGc3SzhpcXBZMmptd0ROSm5tZEp0TU5xVUxJRnpzNHdJTDNQVHZDNVdseTRldTdWWHdZOW41c2xZZGZyRHptU21GS0k2SHZhUUxmWFc0NHRpUGlBUnpqTXhnc0Y4dS1IT1BEbndUbmM3ZTU5akVYelo0T0gycTY2dWRBRmwwMHBrN01HYzgybmpWX3FFMTRfdWhXWTFHeEVYWDktWnRrcEVUb3lpbDI1NEN2bGZjZ2ZsRTNRSlJqZmRib3NlS19kNy1ZMFVmekVydDEtZDlUdURYZ3hRbEI0WDNjRVlfM1VSVUR1enJGdU5Ub091b1dKMnhkUEFLekZYbVJjaTZ3NHRCaE0wbHlRbGNKWUFPRmlZWWhuTkZYTklnZ1pUcXRZVS03aG5PWXJ6NDRfelIzczF0MEZWMjlvYU9WMkU4VnA1NU5BSEV3Q2lzZHVEMDhXREhwZEN6b2JjUm11VVdBSWd3XzZ0NXA0Rld3MEt2U2o2OFB4RWtIT3BobXVpblFLS2Q1N0tsUElmSDZqTXVja0s4bGlxaXdNZFJRZjl4Z3JSeXdVS09keEt0aXJ2QTFaT29oWG5GV3ZqLW9MVm12RWZaa25kYkVvM0RTTEpscDVhdjlCX0ozR2FXcDFNY2dMYUR4eDhVeWFoNVZaOXhnQkZCckN3ZGlrOG1INm5Sc0g0aXZaU2lMV3h5VldrQ3Q5S3c3M1JLcTgtUDA5Wl8wa3AyX3RiV2twXzNj0gHMBEFVX3lxTFBKMlRYTTZtVHlZdC1NdXlJemZ5QkFHMG1fZ2F4VmR6bURFVjFzV3RtM1RhcE5VMEFQWjlQUVFOWUhhZWpRV1Z4MHZaTUNJbjlkcHVLbXotUzhvb2dOaDZnUm5PR2xxcVQ2R3dNb1labEJSM1gzOGF6OERWX1JHbDFXZzN5bVZBYmFrYzRzM3Y3UXFmUUpJaUM5MnFsTjRhSUZkNWh3Z2Q1aW5FdDJoZ1BTczk1Tjg0VE40RHp3VXFyN01kdVduZnlLcnNYeFlHcUROQlA0bjNKanZ3anVQcmZ1MWpURVBBSy14RzNWemd6NjVKeTRJUG85VWt6WWhEOWQwVGc3VnhtWUx6bjZPVHhXVHlodnUyNVA5QXhiMFhaaDJfdXFPX0tRd1J1bUxmaFFBbVR1Zm1ncWJZZjdzNmxNOHphMGxvYmtULUlzaWZMRU1KLWJlNkwtUkI0bWhfV2c4b00tVENQbEl4eVhHME14OXJENW1scU1RMlE4bzNTeW5rQ3Rudk5tcVNSR2Q4RzZEa3NyWGR3ZVhtVGRpLXhRZDhDeEljZkgxb3NKSU1fQ3FXSGxPY3NDdmZyZzE2UnNwNWExN0hBNkJ4TWdJZURCMXR6NzBKQTc1b3V0WUJCWmtBZnpaUGw5VG5MTXBlZXlmMkJnTHZUbnNSZ0xQRGZVdl9SWlAyR0d3b1ZWYk9Xb1c4eHl0ck9IMVVkUjU5YmY0YlNEYXY5SWNXdEVVOVpva2ZKRUlVbkdyQ1JIUTBUN1RUTmM2MU5rQ1ZhdQ?oc=5",
-          "date": "Mon, 28 Dec 2026 19:31:25 GMT"
-        },
-        {
-          "title": "صحة المنوفية: جولات مفاجئة لـ«الرعاية الأساسية» وإحالة متغيبين للتحقيق",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWWxRUlZjTGFDcnBraHQwb3RnbXFsMUxwVHpKQmtwUFNpNS1HQXBfRDg1eEJSTWw0R0pZRGFtYjMzYmdtT2tsd3M4STYzQ1JkS1BCNEt5cDlhTnVxY2ctaU5uRkVpUHFLUEhaNmFTeV9CMEk4TVpuc2pJbW5sbVY0dEpoMk5tWDhyZU9JYXVPQnpQUFpscjZEVUEtaXZ2UFRILXNvN016LTFSZ1dDWWx5bVN4UUpKTUFDNHNhakpvOUdCTjh2Sm11Nll1N1NRbDhBdm5YRTBYQ3lGenNhdG9wQl9ZVlpGY3JVbFlVX18xZFRWenlVeTZKdHNmbnkzamJXVk43LUdrYjA4b1M3Y3JRNHNSVG5aYnBOZXN3dWdjT3N3cVRVTFRYd2pibERVNFctVF9rR1pVajdhWnpDX0RheXVuU2hnbVBPWGZKUWhaZGxjdWZ6RV8wUWdTc2o1cnh1MmxMaTgwS3lBNGc2ZUJnVUNVUk1HbXM?oc=5",
-          "date": "Mon, 28 Dec 2026 19:22:40 GMT"
         }
       ]
     },
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6357.0,
+          "bid": 6334.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5552.0,
-          "bid": 5532.0
+          "ask": 5557.0,
+          "bid": 5537.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4752.0,
-          "bid": 4735.0
+          "ask": 4757.0,
+          "bid": 4740.0
         }
       ]
     },
