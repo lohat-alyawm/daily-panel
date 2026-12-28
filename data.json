@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:05:50+02:00",
+  "generatedAt": "2026-12-28T04:00:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "03:00",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -110,11 +110,12 @@
           "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPd2JNckZsd2xWUU1uSzJVamFvbTVISC15X1h3SnloTWw3bUpmRDB5YVFub3BXQ3RsTkNDaUxrdnNDdXl5LXktOVdSc0Nkandkc2ZVOFZselA2UXhrQlRtY2h2aGoxSE5IczR5MkZ1MDdJc0NUVkZ2UXhPSVgwTmV2eS0xQVZaY1BFWVpjamJIaWhtZk4xWnd3LW5tXzVCeG90VDJUOTNCR3lQS0JIQWVyQUtsVEtkSnJyUUgxUi1qalpjYmRXay1zeUZjUzUzSXBhV0NES1JZN21JM3E2cjRxRzFENGFTNE5NbC10bTAzZmgwbFlKeEt4c0xOaUNQMWpTU1FZaFVrTUF5N25CaWd3bGp1bjhSblo2UThMeGdlcFdEQ2xLSWlvQ0dWdG4wXzNZSjA5WG9tTEs0MHozVmFiWnFhSjJlMVlwRExmR3g3WjRrOGFDRnc4T0o2ZWZ5TTFFUkRhQ0NzaEtHY0FCOEc3QzdwYWhhbGp4MlpPVzNudTFnazNSUHpsOWU5alJST3BEQV9VcXYyMnI4RUxscFJjUEoteGdrR3dGUExxMzJzNUVSZGFOR1NIZlpXVTZaWFd3Tk55eHVUWnN4LURPN1BQY1dhbjM1eWhIVTY4TWQ2VTlPUnRoOUtiQVBKcThVdXRCSWR4MkxoZ3VWdF9PeFhuNWo3NXFRYTJsbUI5ZVF1VVNYM085Ykg1TEV2a3VzLWo5VmFLblVqMzJHcndwMWpZd1FxYjFMT3l5OUt4eEhWc2o2RV85OWRyWjhtX2xvSzlqM1J0QVBlNHdEb0pIV2Jibm9Oc21zaVdDdXp4dUxNbmxIUVgzUWtoSkllaHBLTXBTSERpQjd3c2V4UjROXzVTaw?oc=5",
           "date": "Sun, 27 Dec 2026 12:21:26 GMT"
         }
-      ]
+      ],
+      "carried": "ValueError: section returned no items"
     },
     "education": {
       "asOf": "2026-12-27",
-      "updated": "03:05",
+      "updated": "04:00",
       "source": "Google News",
       "items": [
         {
@@ -160,9 +161,21 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "03:05",
+      "updated": "04:00",
       "source": "Google News",
       "items": [
+        {
+          "title": "«يوم عيد في الغيط».. حصاد الفاصوليا البيضاء يجمع العائلات بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZkJFSzNaaHd2SGJza0czVVRQUHBHLUdCdUkzUmk1TVl2Z1hMVUxJdlA5eV91V29iMTNrR1k1TDR1NDlWUHByaVFad3Buc3lKUGd0NEVnbWp6VVlo?oc=5",
+          "date": "Mon, 28 Dec 2026 01:39:22 GMT"
+        },
+        {
+          "title": "ضبط سائقين إثر مشاجرة على أولوية تحميل الركاب بأحد المواقف في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uUVV3Vkd3U2tDMkFTbjdvemZORG01ejhpNjhaXy1CODcxemhrT3JhWXJUeDlmRUhlREN6R1R0NkVoTlNfVkhaQjctQldnaDJUZkxDQ1ZrQk1uZWo2?oc=5",
+          "date": "Mon, 28 Dec 2026 01:27:07 GMT"
+        },
         {
           "title": "شاب ينهي حياة والدته بـ10 طعنات فى المنوفية",
           "src": "المصري اليوم",
@@ -186,18 +199,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPQm14elluTGNhYXZNLVFuOHlFOGluMUI4TXFyaVRuMGRCOHkxbllKUFU5Tjc3UThHMDR3dExqOXNjcnZJSlg1VzF1T3Qzajd5MHBVV1Y5cmtjTU5zTVQxZ0Rza1VPTXl4VTNTbEZPVVZqMVlDYm94LTNfUEtIeXR5Q2xLclZDVkJqbUNaVzVCQnI4blJCLTB2RU9kMi1vXzZLdXA1Skhza3N4cURjTUFpZjlyc0pMeWlMWUxHODVUbjFFRlR4cnRCUVlFdi1CWER1YTVyQ05yMDA1NEFlZE5uUkNYM25td1lrd3BjZ0FlbkJyRXNJRXhoX25uOWp0REtFTFJ6el9yTXJhdUY1SHRHQWpkMmxiZkZyaUk3T1NFQTlOa1pNdi14eTBBeXdXSjZ0SEhsSHRqR1g5ZkdYOUNHelc2RzRKaXVFa2pRQ0pOUW05S2xaU2RZQXM2UjZ3NTlDYXFvdDk4dVRhNFlINjNvWjlabXpkQ2NZcEprcEhnYm5YeEk3MjBPOHpWLVdMVnNLSDIzNjAxZURTamVGemN0NmY3NWwyZzAyWi1GcA?oc=5",
           "date": "Sun, 27 Dec 2026 21:50:12 GMT"
-        },
-        {
-          "title": "350 بطاقة في واقعة مخبز بالمنوفية.. كيف تعمل الرقابة على منظومة الدعم؟",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBncFB4Ri1jbklGNlVaT19pUlNjem9NQXZFakVHcnNmdmRZNWcyMU9PTk5ISkVVdUF1X0tYaHFOZ2tfQWpySnln?oc=5",
-          "date": "Sun, 27 Dec 2026 21:44:00 GMT"
-        },
-        {
-          "title": "ضبط سائقين تشاجرا داخل موقف سيارات بالمنوفية بسبب أولوية تحميل الركاب",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZEhpRXFzQ0VqTmplNC1zX0txYVl2MkUyZEd5eUVnNW1vOExka1NCTGRqVjFfcURwYVEzRFhWcmRWYktvZzFoM3E5X3BfcmtpZzdDN3Fn?oc=5",
-          "date": "Sun, 27 Dec 2026 21:43:00 GMT"
         }
       ]
     },
