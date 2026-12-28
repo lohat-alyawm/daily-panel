@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:02:50+02:00",
+  "generatedAt": "2026-12-29T01:36:30+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "01:02",
+      "updated": "01:36",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "01:02",
+      "updated": "01:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم العالي: طالب بجامعة الجلالة يحقق المركز الأول على مستوى مصر والشرق الأوسط والسادس عالميًا في برنامج GCI World…",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93aUFtVGZJNlVya2I0bnk4MW1meUFVRzN5bUJ6Vk5SdG5BcDFocmxrVG9XeGpuUkRzTU1jckFtN05rQUllMGV2Q2JkTy1na2VH?oc=5",
+          "date": "Mon, 28 Dec 2026 17:19:38 GMT"
+        },
         {
           "title": "رئيس الوزراء يتابع تنفيذ التكليفات الرئاسية في ملف التعليم",
           "src": "الهيئة الوطنية للإعلام",
@@ -165,19 +171,12 @@
           "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:38:04 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "نماذج امتحانات البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
-          "date": "Mon, 28 Dec 2026 03:06:01 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "01:02",
+      "updated": "01:36",
       "source": "Google News",
       "items": [
         {
@@ -219,7 +218,7 @@
       ]
     },
     "gold": {
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "updated": null,
       "source": "iSagha والبنوك المصرية",
       "items": [
