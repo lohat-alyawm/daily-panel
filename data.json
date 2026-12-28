@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:52:46+02:00",
+  "generatedAt": "2026-12-28T13:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "12:45",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "12:52",
+      "updated": "13:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "مرصد حماية المستهلك يدعو إلى تشديد مراقبة استيراد التمور",
+          "src": "Assabah",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlSXlqUDcyNGFvRnRkdm1seXRLTjdTcjBEYW8xbWFuZXdGX05OMFRDakZ3MXJsZWpNXzNndWtHcHRpSzhr?oc=5",
+          "date": "Mon, 28 Dec 2026 10:53:23 GMT"
+        },
         {
           "title": "المرصد المغربي لحماية المستهلك يطالب بتشديد مراقبة التمور المستوردة",
           "src": "العالم 24",
@@ -85,12 +91,6 @@
           "src": "البلد",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBXUkVMbS1nOVl3M0RYUjB3bGpnSlFxektodDc1X1I5VEdVeU4zbnNHWktscXRoNEpGWWVwUTJqbVQ3cTQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:04:43 GMT"
-        },
-        {
-          "title": "مكافحة المضاربة والاحتكار.. الحكومة تخصص ميزانية إضافية لمراقبي الأسواق",
-          "src": "مدار21",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55aDE2Q1VmeG53TlFIcEhqYWREQVpYaW5fTC1ZdV9HM0ozOThoWkFzQ002WHVpbTE2STVRaWt3SFRtUENlaWc?oc=5",
-          "date": "Sun, 27 Dec 2026 23:05:36 GMT"
         },
         {
           "title": "تحذيرات من التخفيضات الوهمية بالمغرب.. جمعيات حماية المستهلك تدق ناقوس الخطر مع اقتراب رأس السنة",
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "12:52",
+      "updated": "13:06",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "12:52",
+      "updated": "13:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس بالسادات| صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BU2c2ZkIwVHhQNXZBeXY1aTd1YlRKWV9TWXBaTk5WNkEwdWNJbjlpV29zYmpCN0hvNDlieWxGRzF2SGRCX3B0MElXZDBIRDhueER0Nmln?oc=5",
+          "date": "Mon, 28 Dec 2026 11:02:00 GMT"
+        },
         {
           "title": "مستشفى معهد الأورام بجامعة المنوفية يخدم 101.620 مستفيدًا خلال عام 2026",
           "src": "الهيئة الوطنية للإعلام",
@@ -191,12 +197,6 @@
           "src": "elghad.news",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96cjlRRldSN2NMMjFZck5oNGMtU0h2UkJSVGc1Q0xnbUJldWMtNXY3amdlSU9BdHlhOGNvWEx6cjU?oc=5",
           "date": "Mon, 28 Dec 2026 10:29:16 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يواجه المرضى ويأمر بحصر فوري لنواقص الأدوية في «الخطاطبة المركزي».",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jRzMyNWtNSlNHSFo2dThSUXI2aThsTGtJZnhrbERuMnFCX3NCNTZmd2YyX3ZkdHI2dEdRWlF1MkpUTXE1Q3FtcWp1WWQxUQ?oc=5",
-          "date": "Mon, 28 Dec 2026 10:20:19 GMT"
         }
       ]
     },
@@ -217,8 +217,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4787.0
+          "ask": 4809.0,
+          "bid": 4792.0
         }
       ]
     },
