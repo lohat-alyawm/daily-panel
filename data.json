@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:56:52+02:00",
+  "generatedAt": "2026-12-28T11:03:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "10:45",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "10:56",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "10:56",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "10:57",
+      "updated": "11:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الخضراوات والفاكهة اليوم الاثنين 28-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQb1BnMnNZaWtrcG5lLVp5bVV2M3VYaklud0JWX1kzR0xEU2NnLWZuRTFWUlFWZHJRQk1VVmdMdENnOThSV1JRUVdvVnE3SlpBTEJuM05VNFozY2RaZmNHa2hJRGtyMHg3dWpMdGpLeGw5OXZoYzgtM3ZBOHg2WFFHTmZvMGFTa2VsWlhPQ3NKSGRSRE5YSGk2WFQwNXRSbnBqTVIxRzV3R3p1S0g0QllPUnAxYWRlNU9pY29mbi1qcEdvc3owMjJYNi1GSklpcUpmRjhPRnpNQ2dzR20yRTVQWVJ6YUdCRHBZX1BwNjRkQ01FMlFUVUtDQk5ab213aHRvVDh2VDJvbElnMURIQjFENmwxbno1OFhwbGZkdGhITHNyYzlJdVFxTC1NRFlqZDFMam9NX2k5ZUxfOVduZVF4YmFqV1ZaQk0xblREWGM4VjJEVEt0UGJJenhNUTRCZ2lxTlpBcGhjd0FTaDlJNEtZdnRzdjRTQ19VaWdmekdUQW5aZDhxNlhQN2tKZXZ6cTdfdE80MjBVdTE4Znd6b3JZeW1COFc1R1YwTWs0aW9tN3VWZlZjZ1ZRMklJU3dCb2FaM0dqazFOOHBrX1hjcjBsMkxB0gHMA0FVX3lxTFA4V0lUTjRJQ3djRzVma3pUWmRXSkRqV0VYTE9sQXN4WjNrbWhub29pTkNRcDdNalRNZnc3aGxIYmYteFp6QTg3Z2QxZ1BSWkEwRjg1SWFhUmdGelAtWi01V2JqdHM5bzlZa2p3bzBfLTVQOG1jS0RUYWdjbFVyYXdUUHBMMmVjSnhlSWVsUlVkMGsxMXc1TzE1MlYyUmVULU02R1B4NWR2Z3NzSTdXcmxGTHcyX3JmSHhHUmVadEExbi00Si0yS2RSR2R0LWlrc2ZqQUYwRERXNmwybVNKN0Y2bkVwUUpVT1k1THFfTDhzcDg4Y2lFN1RVckJDQXVaYkJUeG1WU09LR3FzYzV0ei1rT21udlF0MTVvb193Q3FTbWRTRVlNX0FKYkpscXg0WWhxb2pvbVM2ZGozU0IzQnhxTW1adnEtempBaFJraUcwbDY4aWtyODdHa2t1Rkl1dDlUeHVIcEwzZ3lrRHA1QmdmZUdsSmtwLXdFd0luUzBSMUVfUnZnNnhMR1N5UWtRVnlCcUVVM2pvSG9UWklPb3FOSkxmWE1abTFwOEU5OTc1TmtNU2VnNEZGLTY2MUpXRnRmVUp2cTZMcTlva3c?oc=5",
+          "date": "Mon, 28 Dec 2026 09:00:00 GMT"
+        },
         {
           "title": "استجابة لشكاوى الأهالي.. حملات مرورية مكثفة بشوارع قرية البتانون في المنوفية لضبط المخالفين",
           "src": "المصري اليوم",
@@ -191,12 +197,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JYjQ2ek5WMFBnVVdxNTYwVFhFazU4SjNjMmJuZDZFTHJadG5ZTVZ0N1p4b1ZYeFI3STl5Q3BhZUZsYllJNFE?oc=5",
           "date": "Mon, 28 Dec 2026 03:48:58 GMT"
-        },
-        {
-          "title": "قطع المياه لمدة 4 ساعات عن 15 قرية بالمنوفية بسبب الصيانة الدورية اليوم",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOURxNjFTWW1SUWFFdV9BM2stbk9CcmE3X1NYR3Q1MTRsTjRzY1QyalhDbnpfVTFSUEVNZ1QyN0hKREZPWUFSdTRMWnFBYk1vVzl4VlplNFNOcXRU?oc=5",
-          "date": "Mon, 28 Dec 2026 02:59:41 GMT"
         }
       ]
     },
