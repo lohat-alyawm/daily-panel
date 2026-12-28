@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:54:21+02:00",
+  "generatedAt": "2026-12-28T17:05:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,7 +71,7 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "16:54",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
         {
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "16:54",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "16:54",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية فحص قرارات الإزالة بكفر داوود الجديدة ودراسة تطوير مدرستين.",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOaFRxLVRSd1JyOXZJRHdPb0RZdnJKeVVkaERyXzhvczZZcHRMYnU1QW5ubmtXLWdxRFVnOGFZVjkxX25TLTRzVGJDbmJVbzc0U2hXclkwd0c3eTJRU2h0VGtmTEpsSDFBX0had2tkZnRpQzhtZ0pMWFgwdnVPWnY0RXBCaDZ2NDBWclZGQkZuNXZhSFA1VHdOX0I1MVFKTW5Qb05xR0dna201Vkswc3dqMlFFMm1CaW5WbWZ5aXVzU2JMX1M5YlpIU2NDS0FPT1YtZFJrWW5xd2JoZ1gxazBTcUQ0NXhBbF9SX3Z5WlVxRXUySzRqUmI5czRZVnZlTzBQRWJONU4wa3I1ZmFrYjgtUFRRZnFCTnJJeUZVZE1yTUl5TXhtOEhjMkh2UkZaTkNid3VZMnNKTTFzUzdRTmhYOFhsRDgxcUdRQ1h0UU4xRFZ5VmFhUFhfdUZBdnI2YmtBNHcyTTFjZTMxN1A2T3BjZTZWbnc1YnpTZkZReWE1RDI2YmlSOFBiQmhfMlByRWt5Z2xYQjhWZDFjYUstODQ1RWtfaDI4dktOQVJXQTNKMEhmWV93a1BZTXpGLWdPZERJeWJ5RnZDNlM5WmRqV2hPeXRYMFBfU1F1a3g4SUdXb0kwVHQ1Tmp2cVE1ZFR4ZmNLS0VoMmpVcDk5a1VnaVY1SlV6NE1PWDBYa1JsczU5dnh1X3RScXYxbmxvNXl6czlOQlV5SmNOMNIBogRBVV95cUxQdDBGS2tTZzVJUmFRMGRvZ1lmSkFhNTZPMFV5d3hNVlBzUkR2RGhiamFUSlVxMGxhdWlHc3A0ajFBdVpiQlUwNjFLWW5taHp4dnhScm9xbVdsS0hFRlFWcHRwOHktWHRtZnBpa2VNOUFxSTdGTkg1cnRQSG51ODY3X1gyUk90Qm9VVVRtR0FIU0lBdmRXamlHMVo2QjJrQWVjRDZVQkFYZ0IwYWJTbURucXVJT2ZqOGxOMTM1TmtDc25mOEY2TG5obzVGazY4M0VJY053eG5YelFKNTBsT1VXZ0N0bmxSczBjZGd0MlVuQkQ3Yi1PcENieGsza1p4RWRJWEI0ZEZxTGwwR2I5MzJrNXlGZ3ZMOFZMZWtoRlFxY2JaY0o0ZGd0VWd2QURXRF9TMmFua0NYMTdsNm1QSUVzWmdtSTh1NFlKWk0xcDh3RDFuU1dIM0huRUZoSUkzWnNQR3ozWF9vV3k5eXNFWFo3ZmNBOV9jQUF3b2lHWkhDUGRzckM4R0tvYndoS1IwcTdTY0JmekRWWFpXdTloajRkMERmM0o5WGRqc2dFaWNyWGRjOHl5czk5N1VBQW00MFI4bjdlNi1VQllDTnBJMEtFZmdsSmRiS2djWjFKWUhtQmhCbEVDWEVhOGdwTm5hYVZyVFdWcURFcWVyWkFUcmdIdHVWVHc2cEtSczdlQWZKSF85cElVRU1yT2F5cjlzOG5XLXc?oc=5",
+          "date": "Mon, 28 Dec 2026 15:00:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس",
           "src": "الهيئة الوطنية للإعلام",
@@ -191,12 +197,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxORkZUTTNCQ0RoVlA2VDNxOEVsem9MaVp0QXJzTjdtOXd4QVhjMXJYZXExOEFPVFFQSi1KN1MzRU1pVUdMbmdFWXNYeHlOVFItRVlIM0Z3LWxGX0tFcWJrY3lfVXJ4SHhSTkpaSXlKcXlNSDROTlRMUFQ0ekVrcmozd0ItS3VYbW8tY2pxWW92WExZejUxbGpCRWx1TlRFTWwyLVVJalV2OVV5eklMd2hpQTJtMXFJcUxlOUllalBHQ0FVTDk4R2I5bHE3TXBMVFhIUXFrZWhIbkdwQVAzYUZydU9xWHFhejRaZFlUTDBjM2tlR0p5ZmhWU2huWjBUVW9QeTFMNEhGQ0hZTnFQcFNpbHhSX1FzSWJGcm8zR05YLXQwM3A0V2JBamhBUDQxYXRhaGNMOTNERGZ0anBrNnl5eXJTMXVibkhiVk4yTDlVbFB6eXZMWmVYak1OdU9XVXNFc0NHeE0yRU5MdGZRZ3hhSjJ3eW80THpSb2w3QXliNFRiZERSanhlNXVvbVdsdm4yV1piREotSk9WZzdqNW5RUE9Kek1uZElwVC05Y09teUNHRkhGYkEyS1VyLVlZbXVZdEdEMFZqQVNVSXowWWRFMEYxQ2c5UE14a1dRWHBYZUZqOGFaaXpuV3N0TU4xbmJVZUZrMFY0UW00YUlUTWN0cUxXUdIB_gNBVV95cUxPdFZCd3IxT1Q3eWY3R29hcGNjc2FQc29ZVGV0VTlBQlphdVNvdUQ5UWRyZHNxQXlRdTRnWXlLRU0yRWppWmQ5VkNkZExwOG1CZ2VCaEtKbXJLWjR6WG9wZEFzcjhWWkNzSnRiZzhueE5fTGxiTUVtNV9Wd2pyZEhOS21UWjR4SHIybDFFOEpNTmxJUTZ1R0ptaE9xTWo5QTlWWHN1d1dmNHJrWXd5WUM4M2xQWVppVnNGZXdTdVpaMUNOMXZGXzY2eEJmSmlONHprS0x0U3VDeUZRMG51RkR6SnFhV1FCRzVsVGduQlZFX0FkSHJsTFlQWmt2b3UtTEp6b3N2VldHSms5UzhVRTdGdkZZLTNHR0t4aWhjbmxza082X2VhX0FCTHMtLXBMWHpxeXlZX05fblNrY3Zwd1R1R3lRU2VNMVg2UkViNzlmaXFhQ01JSzQ0RzhYSkRkNURabmdZTm9kRE1qNmVQWDNFNGlodlVVQ212cTV6ZzEwMjQyNFFhdVludmVRSENaSXFVTF9BYlFSVkZ5UHRNNnlxVVQyS1huMGZpd1BpM0RWQi1pM0RpU0xwSEhNb0ZVbVdpYjZxalZmbTE1dUZlMkVCTURISHh4djNUWHFlc2JQRnZ3VmIxa0o3OWgwZGhDQkFXSXhNT01Jalo4SjdkS2c?oc=5",
           "date": "Mon, 28 Dec 2026 13:38:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد أعمال رصف وتطوير طريق «دمشلي - الخطاطبة»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOSUhNdlV0cmNZSWhHWGtuSllsNHpySEptMWdKMTlPVjZ1SGw0Qk9pQmlFTXgzQjdJbUM1cmh4RmpTbE1BR2RZY2JPbE5ORzBQSEVYQmdLdGVxVXVEcFM0bTByNXdZV1YyVUQwUEdsRVdZc2JISE5KX0hpRDZWdzZjQzhIUFJJYzhiNTFEWWpOTko4MnljaG9OOUR4UkhRblRsdGdic2x6NmhVaGVUZWNjMnF2cmw0V1BHYnNSeTFKMVhvR1V4MjBHcTlqVU04WHV1TkJfeWJidl9xRjVIRXh5QTFZMy03ejMwVDRzMXJrWExNVFhtZE9TVGNJaW5YMDBEY3pzdklNMlZ2Ukp1RHhGVmw2Ul9JLUdQTktsNS1KeE5VVE5UY1V4WEJYdjRBUENnaDZZaHk4ZGh0N2NLQWlyZGg5dFVsN2NkdlgzcVd0T2V3Umd5ZmIxRDBOYm9zN2g5dldCaklVQmYxZ0ZwUHk1UENPS2RsdUk?oc=5",
-          "date": "Mon, 28 Dec 2026 13:34:09 GMT"
         }
       ]
     },
