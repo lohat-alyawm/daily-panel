@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:45:44+02:00",
+  "generatedAt": "2026-12-28T18:07:41+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "17:45",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تستقبل أربعة آلاف شكوى خلال عام 2026",
+          "src": "صراحة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMEhYVkVuOUswd0hCbHJ5MkJCelg5U1NPcV9qVHlqajBtNGl3blR3RDlrOEpVNzVKSkxkVE5rN1VEeEpaSGdzcFFOOXNHM0N6UWplUHF1bmI4bzVaODBzV1pfQzZ6X1FMVUc3TGNpZ25JZ0VuaEFHVUxWaUlnb3F2RG56LW42LUx5Y3N0ZXc1Sjkxb0Jpdkh3MTBsNnBINWZFUVB5cEVzVUhMVE1UMlNhUFhfb1hsRWJMcVcxOUFPdnFoTDRDak9lOWRzclB6WktKZU5QZ0hMNE1TdE9paU5wQU9aSWlKbnI2MFFwUU8zeXlzT2xOWXhZSVI3cDIwajBsS2FmU0xKSVZxb0NnWkY0R19PZTV4UmVEY05KSHRhRnBvbmJ1RUhkWUtwdFFfYzVwQVBrOFQ1Q0VxWkI0M19mMlJvMHlXUnpMUl9wc25hZzVfR1E?oc=5",
+          "date": "Mon, 28 Dec 2026 15:51:45 GMT"
+        },
         {
           "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
           "src": "صدى البلد",
@@ -103,18 +109,12 @@
           "src": "بوابة الغد",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5xYjVNbDZzREZ2bVFlc3dDTmhOWFdISHdrYi1hcFBaLVhqZGVhT2VfbkdXUWNiTzlkYllhTWwwMzg?oc=5",
           "date": "Mon, 28 Dec 2026 13:18:49 GMT"
-        },
-        {
-          "title": "ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بوادي النطرون.. وإحالة الوقائع للنيابة العامة",
-          "src": "العالم اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Vc1RwLXppUTd6Z0xUX20wT3hGMjN6QjRxcVNiWlhJZk5UemdSNHROYWNESnBPM19WRXlEN3gyeEMyM1huaWc?oc=5",
-          "date": "Mon, 28 Dec 2026 13:13:33 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,15 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "17:45",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يصدق على تعيين الدفعة الثانية من المعلمين المساعدين",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQTUNNcUppRHgwTWlodGk0Q2ZUNlF0T2l3dlNRMmI0YUl4V1pjQmFpUzE4U2RzWnc4ZFliMzNkclFfT19abGJNcnRaY3FHeVEtTUM5bEhtUk9nX3IwSThFclpYQ1FucTBkN2pvVzlFSEZoaVF0VFM0S0lTNUFvYmplVTZrZkxhV1FWRS0zNndBZnh3XzVmTHQ1eUo3enphSnlyXzB1MS1fb2thSmpiV1BTRjltMUdaS2d2MDVQc045elZYeHFlRDdIcVpEUVpFdnZMX2JrZV9lWXYtUVBPRkV6M2ppdk5BS0hsd2lmY3p3QUIzcndhYjhZNF9McGdNZGNhVkVEOGJ2LU9tWXdzTE90enZiZ0lZQW1XWWRNMi1kT2dkQ0dQX25oY0J4bzBCcXk3NnhKS1k2NVZoQTZCNkd6SnhDU21QRWJac1EyVmxtVngtc0YxeGxITjM0a3NBa0RYTjFCdXRNY21nX0RWakVndlBFQjRlOGt0WGtoWG9wbzQwbzBVWFhyODlIa2pxSjJZOHdfUnJkTXdvOE9KMXhQd2NvTzJPYkVNZ1IxNnA2UUJqY0dKc3hWWVFkRkV0N0QwUzRmNnVzNUdyZlNKQ3hYdjF3U000MzdHbFg0T0JZRkxnWFpuLTZ4eURxT2h0WVdCSnhGQzFrSG9xcjNOZ0x0NTdZZS02SFJlQllYSWVaVmJFM1BPdWlhaEVIWWdZUTk5YVA3TUtuRkhmOTNIQmFXcFlxQUc4WkdMbVZuWERhdEpHRjg?oc=5",
+          "date": "Mon, 28 Dec 2026 15:56:00 GMT"
+        },
         {
           "title": "محافظ المنوفية فحص قرارات الإزالة بكفر داوود الجديدة ودراسة تطوير مدرستين.",
           "src": "اليوم السابع",
@@ -191,12 +197,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zM19SYUQ3UFp4YXBtV1dIMnFiWlpIUS16TTRFSnFKeDVUcl9KN3ZWTUF1ZUFEMjk4TTNFZENBeW55Njk2bkE?oc=5",
           "date": "Mon, 28 Dec 2026 14:13:58 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد رصف طريق دمشلي – الخطاطبة والمدفن الصحي بكفر داود",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxORkZUTTNCQ0RoVlA2VDNxOEVsem9MaVp0QXJzTjdtOXd4QVhjMXJYZXExOEFPVFFQSi1KN1MzRU1pVUdMbmdFWXNYeHlOVFItRVlIM0Z3LWxGX0tFcWJrY3lfVXJ4SHhSTkpaSXlKcXlNSDROTlRMUFQ0ekVrcmozd0ItS3VYbW8tY2pxWW92WExZejUxbGpCRWx1TlRFTWwyLVVJalV2OVV5eklMd2hpQTJtMXFJcUxlOUllalBHQ0FVTDk4R2I5bHE3TXBMVFhIUXFrZWhIbkdwQVAzYUZydU9xWHFhejRaZFlUTDBjM2tlR0p5ZmhWU2huWjBUVW9QeTFMNEhGQ0hZTnFQcFNpbHhSX1FzSWJGcm8zR05YLXQwM3A0V2JBamhBUDQxYXRhaGNMOTNERGZ0anBrNnl5eXJTMXVibkhiVk4yTDlVbFB6eXZMWmVYak1OdU9XVXNFc0NHeE0yRU5MdGZRZ3hhSjJ3eW80THpSb2w3QXliNFRiZERSanhlNXVvbVdsdm4yV1piREotSk9WZzdqNW5RUE9Kek1uZElwVC05Y09teUNHRkhGYkEyS1VyLVlZbXVZdEdEMFZqQVNVSXowWWRFMEYxQ2c5UE14a1dRWHBYZUZqOGFaaXpuV3N0TU4xbmJVZUZrMFY0UW00YUlUTWN0cUxXUdIB_gNBVV95cUxPdFZCd3IxT1Q3eWY3R29hcGNjc2FQc29ZVGV0VTlBQlphdVNvdUQ5UWRyZHNxQXlRdTRnWXlLRU0yRWppWmQ5VkNkZExwOG1CZ2VCaEtKbXJLWjR6WG9wZEFzcjhWWkNzSnRiZzhueE5fTGxiTUVtNV9Wd2pyZEhOS21UWjR4SHIybDFFOEpNTmxJUTZ1R0ptaE9xTWo5QTlWWHN1d1dmNHJrWXd5WUM4M2xQWVppVnNGZXdTdVpaMUNOMXZGXzY2eEJmSmlONHprS0x0U3VDeUZRMG51RkR6SnFhV1FCRzVsVGduQlZFX0FkSHJsTFlQWmt2b3UtTEp6b3N2VldHSms5UzhVRTdGdkZZLTNHR0t4aWhjbmxza082X2VhX0FCTHMtLXBMWHpxeXlZX05fblNrY3Zwd1R1R3lRU2VNMVg2UkViNzlmaXFhQ01JSzQ0RzhYSkRkNURabmdZTm9kRE1qNmVQWDNFNGlodlVVQ212cTV6ZzEwMjQyNFFhdVludmVRSENaSXFVTF9BYlFSVkZ5UHRNNnlxVVQyS1huMGZpd1BpM0RWQi1pM0RpU0xwSEhNb0ZVbVdpYjZxalZmbTE1dUZlMkVCTURISHh4djNUWHFlc2JQRnZ3VmIxa0o3OWgwZGhDQkFXSXhNT01Jalo4SjdkS2c?oc=5",
-          "date": "Mon, 28 Dec 2026 13:38:00 GMT"
         }
       ]
     },
