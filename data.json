@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:04:09+02:00",
+  "generatedAt": "2026-12-28T21:44:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,15 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "21:04",
+      "updated": "21:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزارة الصناعة: معظم شكاوى المستهلكين ترد من القطاعين التجاري والخدمي",
+          "src": "جو 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ER0RDdXUtalhxU0I5NEN6QXRTbGZRY0JhMkE1Q2J2WnBWcGpkV3lCclVGZi00NVJ0cFhOSFJnWlBlNTNDdUE?oc=5",
+          "date": "Mon, 28 Dec 2026 19:25:12 GMT"
+        },
         {
           "title": "عروض نهاية السنة تتحول إلى فخاخ إلكترونية.. “مرصد حماية المستهلك” يحذر من ضياع أموال المغاربة!",
           "src": "كيفاش",
@@ -99,22 +105,16 @@
           "date": "Mon, 28 Dec 2026 14:41:00 GMT"
         },
         {
-          "title": "\"حماية المستهلك\" تتلقى 3917 شكوى خلال 2026",
-          "src": "وكالة عمان جو الاخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NW1LTXhaZmM4N2Q0TnZ4UmYzV3k3c3NCWU5CRnRJZmlyYjVyS1ljZEhCV0dOWk94clM5QkQ1OEZ4UU5lME11SkhrRlRsZw?oc=5",
-          "date": "Mon, 28 Dec 2026 13:25:25 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
-          "src": "أموال الغد",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYTVyYXllMHpYcV9pd2dGTVdZMHpxQnJSMnhRQXN2S0ppemlLRXdNaFNtR3RLOWxjMXNlTllBcUFoZzZ5NjZWbElheExUTHJDYTVTVkUwazF3aGF5UEZHU1NFTW1ZbWE4SlpDaGI0MXlKVWJXN3JVT1NadmljemVvTmphY2hWM2N6MFBUVTZzNjBiRzNNa190RTdYLU1MWXY0eThsR0ttWXhXaUZObW5jZkVRLWhJYUpiRmZMNXVOcERUQ0I5VF8xSXh5V2o4YkxzODIyMlFfMVR2ZFZuMmx6ZDBOcXpsOEh2MWcyM2ZNLWdsUUZfT0ZTeW51ZXpMSTRWNTU3X2VrQk1TNXdPQndRaVRwY2l2WmwzdXhZenREczRqUlIxS3NuVjI1dElId3NxbnoxcUlTYUhTbm01X0RfUg?oc=5",
-          "date": "Mon, 28 Dec 2026 13:24:35 GMT"
+          "title": "\"حماية المستهلك\" وهيئة الدواء و\"العلاج الحر\" يضبطون 900 عبوة من الأدوية مجهولة المصدر وغير صالحة للاستخدام",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBieGs4R2E2emlqdU90LXJrektEWHlwZW40aU5icmRxdXR6UFh2bzdkUmNwWlVTRG1zWTJFUDlNZ191cjlGNDNweVFCaUxXQQ?oc=5",
+          "date": "Mon, 28 Dec 2026 13:30:37 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "21:04",
+      "updated": "21:44",
       "source": "Google News",
       "items": [
         {
@@ -159,9 +159,27 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "21:04",
+      "updated": "21:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "أمن المنوفية يكشف تفاصيل اعتداء عاطل على صاحب محل مأكولات بسلاح أبيض مرتين",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ZlVQZE5xUlFNeUpFQ2l1RnRtd081ZjZoRkRlYjBPUlBKVUd3al9VUVRtYlpyLVZ2bFJFSnNXY05obDRzcGtsbC1MUUdBQmN4OFpqWG1OZWYwM1QyZ0s4?oc=5",
+          "date": "Mon, 28 Dec 2026 19:38:00 GMT"
+        },
+        {
+          "title": "صحة المنوفية: جولات مفاجئة لـ«الرعاية الأساسية» وإحالة متغيبين للتحقيق",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQWWxRUlZjTGFDcnBraHQwb3RnbXFsMUxwVHpKQmtwUFNpNS1HQXBfRDg1eEJSTWw0R0pZRGFtYjMzYmdtT2tsd3M4STYzQ1JkS1BCNEt5cDlhTnVxY2ctaU5uRkVpUHFLUEhaNmFTeV9CMEk4TVpuc2pJbW5sbVY0dEpoMk5tWDhyZU9JYXVPQnpQUFpscjZEVUEtaXZ2UFRILXNvN016LTFSZ1dDWWx5bVN4UUpKTUFDNHNhakpvOUdCTjh2Sm11Nll1N1NRbDhBdm5YRTBYQ3lGenNhdG9wQl9ZVlpGY3JVbFlVX18xZFRWenlVeTZKdHNmbnkzamJXVk43LUdrYjA4b1M3Y3JRNHNSVG5aYnBOZXN3dWdjT3N3cVRVTFRYd2pibERVNFctVF9rR1pVajdhWnpDX0RheXVuU2hnbVBPWGZKUWhaZGxjdWZ6RV8wUWdTc2o1cnh1MmxMaTgwS3lBNGc2ZUJnVUNVUk1HbXM?oc=5",
+          "date": "Mon, 28 Dec 2026 19:22:40 GMT"
+        },
+        {
+          "title": "اللجنة التنسيقية للسكان بالمنوفية تناقش التحليل الديموجرافي وأولويات العمل السكاني",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQOVZnVzBlRWJ5WUJFUURnaEQ2azN3RzZZTGxyVG1JczBlOG5iaFFXQ19FczExc1FwRUZoc0JsMVJXdlFtRi1NZVM2QV9Eb3REcUdyc2x1MWhrSEFqSTR1UlhZaktLY2VLWlZaRTVFbU12UFYzd2Vzdmk2anhUM2VlVkp1ek81YmdIcUM5WlBRZHlrOWNfTmRXNllGb3BrcE5rUlZBQjNXNDV6TlgtMmRBeXliWnNJYlg2OW4wYjc2aEZCMldJenFBRW5KbGZGVnptTjA4cUpHMnlKaTZpMC00REU4d2ZNQnJNRVZHY0w3SGc1VFQ3REZoTzRjWEw5VnprNTRlSWlvVnhLY1hhOGNqSVlDNEo0XzhOMlZNc3V6VWhQZU91OXA3cDNxMU42WlZpOFowRHE4TlBWbG52OWVVOU5zOUU0QlZPSkJNX2lPbUtPSnRpXzVWeE1VVU5WelExalR0LUUtaEpDVkdNZXg2UndIYmFrQ3lQUzB6RFln?oc=5",
+          "date": "Mon, 28 Dec 2026 19:13:25 GMT"
+        },
         {
           "title": "أكثر من 2.7 مليون مستفيد من الخدمات الطبية بمستشفيات جامعة المنوفية خلال 2026",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -179,24 +197,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FRlJ6S0Y2bDlRSm1KcDNrWjJKQXFBbGxkQlVTMk9jaERyVHBJS2c3MTdnWmQ3dW91QWl1R0hDaEI4dVFGU0RV?oc=5",
           "date": "Mon, 28 Dec 2026 18:51:00 GMT"
-        },
-        {
-          "title": "«قتلوا عبدالله بسبب دراجة نارية».. إحالة أوراق 5 متهمين لمفتي الجمهورية في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mWXV4N19tLUEyMUwzd1BENVBNa214ZlBlQVBzT1J3c2k4cS1wS2ZXLWxiUUsxaHhWbUxIdW1CY1dpemYydTZPNVQ5U1g2LW1oS3d5Y3p2SHJWNzlY?oc=5",
-          "date": "Mon, 28 Dec 2026 17:41:05 GMT"
-        },
-        {
-          "title": "إصابة شابين في حادث سير بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNWFF1UTJmcXRBZTl6d2ZaMjBlRjZxY245Ym1kYllMbWUxQUNLR1k5bW0wcE82aElBVHN1MDlZZjhiUDdaOHFJb215MFVaWjd6aVY3QnBReVRaUm1ic2R2WlBwSDVRR3RvYjFsWlBmYXhLSDFmYV85T3pJN3JZTVVwdjhHbzZmTnpWM2diQVdzTnFzSnpFLU9tRW13LVZXWngwNUxXdmZfWDlUZ2dkM21BV3pvbFgyU3c4RnlOUEkzYjNrWjlfTHBHV0NERVlrb3I4RlhCSHlXRHpUVV9PZ2FGUUx2ZE9CVmJxZE1UNFhPY1FFbDB5Ty0zcHI3cU52cTRIaUIzR2RYeE15SGtfOWhJUEt5WVl3X2hEbDZYZzlMTThaSC1DNF94REQ1RGgwRWRKZmU1SXhPRS1YRHVfRkdzVGlGMFc?oc=5",
-          "date": "Mon, 28 Dec 2026 17:39:53 GMT"
-        },
-        {
-          "title": "كان ليحاول يرجع موتوسيكل صاحبه.. إحاله أوراق المتهمين بقتل شاب في المنوفية لمفتي الجمهورية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxOSFVIbHhSNUlfOEhuY3dmWGtfNWJtMXdFdGhsRXIzUzBWSHJUSlNzSW5tU01aWWpkODdNWTM3UmVFZkRZbng3WF92VEl1UTgxNEdFdWw3M21tSVFMZ2dVYmFhRGVxaFdNbnJXM25LckxnVXB1c1dhTXlvNkNDWlFYbGQ5OS11SjRSUGN6cHdYaXFPS2dJeS1scXo4T0VNZU5CYzlDdHhRYk1RQ1J6MkU0WkN6SWJmZzZKNUFzQVJqTDA4V3BHWllqLXNWMnlSY0JLRGEwMFdLUlZsM2QzV1JPR0RwVkh2aG1GMGE2Q1BzSXhmMUhqc2NzU2E2SFFrWW96UzBPek1sN0V2WFQwZFFDVG95S3o2T0lHb29TOUxwSkVaQ1lWQkVRWEkyUGJVT1JFVjFPTmNNWUFvNGQ0ajhCQ3pYaUVYaFQ2blJNR3VMa3M0WTZndkN6blgwOGp3dWFNcktJOEVsdGpCMVp4UUFUR1VfY1llRUFfWVlDWkUwZGFZMGtpY3FjUUpwVmNMNlpKaWwyZTM0aktVNjlQZ0l1WmlNczNXeXZENURiaTVfS1k1RXRoemlCekNiaHhnM2JxUzdtQ21kbWN2TUNReWtsSV91dTc5Ny1qQUJ4R3VFZ21Dbm5YNVZMTVFOYjNBV1V0T05GZU00aGlvZmZPNmpjLUlRNU9jdWNXWklZMUM4TXBydTRTMFZ6YkZxeU1GZkRJak1PQUg4alBNTnhkYmZtY0lVdGxna1J1aXZEc010YnEtQ1p3NEp2c2hVcVlXa3pyZXljVFpDV0ZyUGtjbUd6OWtIak9LVGxNaXFzcHNtaC0xZ1hVa3oxZGVVblZnYUhPaUZROHRQT1pFTDF6UzY2SC00b0FFaFNjZjQ0M0I0ekhjMWs3YlhVejk0eHVMWnppaVZaMHVqNlV1eDhISmo5V2YyUjJJMDA?oc=5",
-          "date": "Mon, 28 Dec 2026 17:38:12 GMT"
         }
       ]
     },
