@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:02:49+02:00",
+  "generatedAt": "2026-12-28T19:43:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,20 +71,20 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "19:02",
+      "updated": "19:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "4 آلاف شكوى لحماية المستهلك في 2026.. و27 مليون دينار قيمة المطالبات المتعامل معها",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
+          "date": "Mon, 28 Dec 2026 17:03:38 GMT"
+        },
         {
           "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWWV3WUlLeFFaNTJsVEM0a2JKTXZjQk1kS1NJdmVIbjVEUzNTbHFUQVMzTHNpTEtDQ2lhbl9MUjE3My1nN2VZ?oc=5",
           "date": "Mon, 28 Dec 2026 14:41:00 GMT"
-        },
-        {
-          "title": "ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر داخل مراكز غير مرخصة وجيم بالبحيرة",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kMmJXaldyOWdmOUxObEFNU05DejdDQzl4djNSdmZ6eTRFS0VtSVZ5WWhmOVVWNk5JNlhkMVEwSjQya196?oc=5",
-          "date": "Mon, 28 Dec 2026 14:19:39 GMT"
         },
         {
           "title": "«حماية المستهلك» يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
@@ -114,7 +114,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "19:02",
+      "updated": "19:43",
       "source": "Google News",
       "items": [
         {
@@ -122,6 +122,12 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUW5ZRURTRkZzTTZzc3RUajQ1eng4QTUtbkFYbE0tQ3NZa1lEdDN4SWQtQVRwbURlbC1YclBnNTBwWEJtdzQyejZYeWFRVmRwNzgzTVhGN1Y5RVRBdk5YQUxXcDVNSzRvUjBVOHNZME9ybEoxUkN2dDRYY1Qzc21keUhpZDZqX0lKaEl1eEU1NC02c2pXcW0tcGtCYjUzVlA4UEx5bXNrR0liT1ZtM3BIdnB3SlJXMUJLSDhlQUI5X3VuUDlvdXQzcG9pMjhYMGNHbURnVVcyX1pnUlR1UkJhLWR3YWQ1X05YMkk3X2JIczJaU1NqNDBIYl8xWWxwRG4tci1YMFFFeHJydWZxUGFQZ1JQa1pxeTQ0cFU1NWFSai13ZDdEUkU4WWU4bEl5WUpYcGhyc2xidmpjemhRNUthWm9kcmJDMjNRZk1JSWttMVFhYUw5ZDhLYjZ0WlY4MXhuazJIMHU1MDBWSHdOOThLcl9MclkyTVdYLWNvV0p6dmc1dEF5WGZWNU9RcE53bnEtQnllT0VfWnphSHJfSFpma2d5NWpTNFkzSjJlYU5ubnFmUVVkb1FzOW1sdWZoQzNYUWVobXVEaHpIVWI0bkk0N2VfV2NXb1R2Y0RCZGdnYk52bG80S2laN3V2YXZQMU45WXMzNWZFYw?oc=5",
           "date": "Mon, 28 Dec 2026 15:27:00 GMT"
+        },
+        {
+          "title": "وزارة التعليم العالي تنظم ندوة \"الطب في مصر القديمة والحضارة المصرية العظيمة\" بكلية طب قصر العيني",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByLXMzWUE1U1VEUVRHb01wenU5TV9uOTlkTWtUZmdKUi1KWldUZWhYdW5KeUh3cmVLazZfb0s4b0o5cTZLWFdSeXd0S2JjYVp6?oc=5",
+          "date": "Mon, 28 Dec 2026 11:20:22 GMT"
         },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
@@ -148,55 +154,49 @@
           "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
           "date": "Mon, 28 Dec 2026 03:06:01 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "تمويلات بـ4.5 مليون يورو.. قفزة في مشاركة مصر ببرنامج «أفق أوروبا» خلال 2026",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
-          "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "19:02",
+      "updated": "19:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "«قتلوا عبدالله بسبب دراجة نارية».. إحالة أوراق 5 متهمين لمفتي الجمهورية في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mWXV4N19tLUEyMUwzd1BENVBNa214ZlBlQVBzT1J3c2k4cS1wS2ZXLWxiUUsxaHhWbUxIdW1CY1dpemYydTZPNVQ5U1g2LW1oS3d5Y3p2SHJWNzlY?oc=5",
+          "date": "Mon, 28 Dec 2026 17:41:05 GMT"
+        },
+        {
+          "title": "إصابة شابين في حادث سير بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNWFF1UTJmcXRBZTl6d2ZaMjBlRjZxY245Ym1kYllMbWUxQUNLR1k5bW0wcE82aElBVHN1MDlZZjhiUDdaOHFJb215MFVaWjd6aVY3QnBReVRaUm1ic2R2WlBwSDVRR3RvYjFsWlBmYXhLSDFmYV85T3pJN3JZTVVwdjhHbzZmTnpWM2diQVdzTnFzSnpFLU9tRW13LVZXWngwNUxXdmZfWDlUZ2dkM21BV3pvbFgyU3c4RnlOUEkzYjNrWjlfTHBHV0NERVlrb3I4RlhCSHlXRHpUVV9PZ2FGUUx2ZE9CVmJxZE1UNFhPY1FFbDB5Ty0zcHI3cU52cTRIaUIzR2RYeE15SGtfOWhJUEt5WVl3X2hEbDZYZzlMTThaSC1DNF94REQ1RGgwRWRKZmU1SXhPRS1YRHVfRkdzVGlGMFc?oc=5",
+          "date": "Mon, 28 Dec 2026 17:39:53 GMT"
+        },
+        {
+          "title": "كان ليحاول يرجع موتوسيكل صاحبه.. إحاله أوراق المتهمين بقتل شاب في المنوفية لمفتي الجمهورية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxOSFVIbHhSNUlfOEhuY3dmWGtfNWJtMXdFdGhsRXIzUzBWSHJUSlNzSW5tU01aWWpkODdNWTM3UmVFZkRZbng3WF92VEl1UTgxNEdFdWw3M21tSVFMZ2dVYmFhRGVxaFdNbnJXM25LckxnVXB1c1dhTXlvNkNDWlFYbGQ5OS11SjRSUGN6cHdYaXFPS2dJeS1scXo4T0VNZU5CYzlDdHhRYk1RQ1J6MkU0WkN6SWJmZzZKNUFzQVJqTDA4V3BHWllqLXNWMnlSY0JLRGEwMFdLUlZsM2QzV1JPR0RwVkh2aG1GMGE2Q1BzSXhmMUhqc2NzU2E2SFFrWW96UzBPek1sN0V2WFQwZFFDVG95S3o2T0lHb29TOUxwSkVaQ1lWQkVRWEkyUGJVT1JFVjFPTmNNWUFvNGQ0ajhCQ3pYaUVYaFQ2blJNR3VMa3M0WTZndkN6blgwOGp3dWFNcktJOEVsdGpCMVp4UUFUR1VfY1llRUFfWVlDWkUwZGFZMGtpY3FjUUpwVmNMNlpKaWwyZTM0aktVNjlQZ0l1WmlNczNXeXZENURiaTVfS1k1RXRoemlCekNiaHhnM2JxUzdtQ21kbWN2TUNReWtsSV91dTc5Ny1qQUJ4R3VFZ21Dbm5YNVZMTVFOYjNBV1V0T05GZU00aGlvZmZPNmpjLUlRNU9jdWNXWklZMUM4TXBydTRTMFZ6YkZxeU1GZkRJak1PQUg4alBNTnhkYmZtY0lVdGxna1J1aXZEc010YnEtQ1p3NEp2c2hVcVlXa3pyZXljVFpDV0ZyUGtjbUd6OWtIak9LVGxNaXFzcHNtaC0xZ1hVa3oxZGVVblZnYUhPaUZROHRQT1pFTDF6UzY2SC00b0FFaFNjZjQ0M0I0ekhjMWs3YlhVejk0eHVMWnppaVZaMHVqNlV1eDhISmo5V2YyUjJJMDA?oc=5",
+          "date": "Mon, 28 Dec 2026 17:38:12 GMT"
+        },
+        {
+          "title": "إخلاء سبيل لم ينه الخلاف.. عاطل يعود بسلاح أبيض للاعتداء على صاحب محل بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Qc0I1dEc4STlVeEM3dXlBSXZNYUI0LXM1Vy1mWTY2VnlmdDVEa0Z2eEFLRzl3dW5hTUNBZG1vUnUzRF9CUjVtSXlqMGxfenZoY1UycHFB?oc=5",
+          "date": "Mon, 28 Dec 2026 17:14:00 GMT"
+        },
+        {
+          "title": "إحالة أوراق المتهمين بقتل شاب بطلق ناري في المنوفية إلى المفتي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yc0lCTVFvcmR3U0FWbVZrT3lTb0ZGbGNTVUVvQ05VejllekQ3eFQ2akREelV6X09lR2hsNmdJelR6RXJSOUE?oc=5",
+          "date": "Mon, 28 Dec 2026 17:04:15 GMT"
+        },
         {
           "title": "بعد إصابته بجرح في الرقبة.. عاطل يعاود الاعتداء على صاحب محل بسلاح أبيض في المنوفية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fWWhxbDN1R0loeXJ2TzQtREZqcjVlU3hmdUtvZnJNVVU2UFdmUmp6WkNvVFk0ZWxRZ0xxNnBudlUyVFBCOFQtQ3NhT19fRVVOWVozMjBmVTZ4VGRaRXdR?oc=5",
           "date": "Mon, 28 Dec 2026 16:41:00 GMT"
-        },
-        {
-          "title": "ضبط المتهم بالتعدى على شخص بسلاح أبيض في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10eG1zQWZiYU42TWRfMkQwaHh6YWFrWnNKSDV2WHBqOEdUWmJ3cERBSWxDTHpndWFFSjVWMm9FbFVTZ0FGUFQ4?oc=5",
-          "date": "Mon, 28 Dec 2026 16:40:00 GMT"
-        },
-        {
-          "title": "بالأرقام والمؤشرات.. المنوفية ترسم ملامح خطتها السكانية الجديدة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51R2p3RjJoZGt3QXIzTHFELTB2eWVKdVFpYV9iVVoyNG0yUmkxd0ZTeXZ5ZGFfNFJYRC1Kd041anNUMHhoWVY3LUZmUUxFUQ?oc=5",
-          "date": "Mon, 28 Dec 2026 16:28:07 GMT"
-        },
-        {
-          "title": "عاطل يعتدي على صاحب محل مأكولات في المنوفية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOOG5tQm0xblBWR2k5WXRoSXJRRHUyWS16WkRNSUFmWFgwTTRhcElYRWl2OHRGelRxNzNLTklLQVcyLThiWkdBUFpJVHgxSzRkZnI4cnhPd0JIUzUtRnVPdU0wRHpLRFEzZ0djVFRIMTg5bFpHU0RRWno5NW9XRU56TkV2YWxXbC1ER01TRmFiU2JEV3NBT0NuSmoycVpFX3pLbEVrWHB0ZkNYcTVWYnRGZnI4dEliUGhwT1M5Qmp2cnNzOWlGZU55VVhqak1wVGNUb3lXS1NLWEZ3ZXhxWGdqYXp4ZWx6ZHduY0hMMjk1bWhERXlqcWp4cFMwdGlFQ2w2QWItb0hyTWhacGZ5SjdNSmVVdE9RSFBkNm1wd2JjM2poWmVfVkFSeU9lMHJmVGVXU0E3SVhfUVdiRnA0SDB2MmpqOTdscWRXUGgxVkh6Zmp0MEJocE1aR1dmanpwOXgtdERqNkNGOG4tUkIyakhEMjlSc28weGh2?oc=5",
-          "date": "Mon, 28 Dec 2026 16:27:56 GMT"
-        },
-        {
-          "title": "المنوفية تناقش المؤشرات السكانية وتحدد أولويات التدخلات التنموية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tNFkyVGQ3RmgwTG9obl8xVGlCVkF1MUs2VFNoXzV5Tl9vQU4wR1BrR2pMVVk4UTBDU0pTajkybUlYcUZScVpMZk9CdGQ4Q3QwOVE?oc=5",
-          "date": "Mon, 28 Dec 2026 16:25:58 GMT"
-        },
-        {
-          "title": "بـ 10 طعنات.. تفاصيل مقتل سيدة على يد نجلها في السادات بالمنوفية | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tQnlnTlBkWVM2MU1ZekpwQlBSbEtRYVJZMndZUGZUQURNTGQxeUUyZXJqZXhMSnduU0d1bjNJNXBMaU1iYloxcjVkRQ?oc=5",
-          "date": "Mon, 28 Dec 2026 16:17:13 GMT"
         }
       ]
     },
@@ -207,100 +207,99 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6400.0,
-          "bid": 6377.0
+          "ask": 6356.0,
+          "bid": 6333.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5600.0,
-          "bid": 5580.0
+          "ask": 5595.0,
+          "bid": 5575.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4800.0,
-          "bid": 4783.0
+          "ask": 4796.0,
+          "bid": 4779.0
         }
       ]
     },
     "goods": {
-      "asOf": "2026-12-20",
+      "asOf": null,
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
         {
           "name": "الأرز",
-          "price": 35.06,
-          "chg": 0.83,
+          "price": 34.48,
+          "chg": -1.4,
           "unit": "كجم"
         },
         {
           "name": "الزيت",
-          "price": 110.28,
-          "chg": -3.51,
+          "price": 109.7,
+          "chg": 0.86,
           "unit": "لتر"
         },
         {
           "name": "السكر",
-          "price": 35.58,
-          "chg": -0.17,
+          "price": 33.49,
+          "chg": -5.13,
           "unit": "كجم"
         },
         {
           "name": "الفراخ",
-          "price": 100.4,
-          "chg": -0.34,
+          "price": 97.54,
+          "chg": -2.22,
           "unit": "كجم"
         },
         {
           "name": "اللحمة",
-          "price": 435.28,
-          "chg": -4.14,
+          "price": 439.91,
+          "chg": 0.07,
           "unit": "كجم"
         },
         {
           "name": "البيض",
-          "price": 121.56,
-          "chg": -0.39,
+          "price": 124.42,
+          "chg": 2.65,
           "unit": "كرتونة"
         },
         {
           "name": "الطماطم",
-          "price": 20.86,
-          "chg": 14.99,
+          "price": 23.92,
+          "chg": 3.06,
           "unit": "كجم"
         },
         {
           "name": "البطاطس",
-          "price": 30.0,
-          "chg": 5.63,
+          "price": 26.18,
+          "chg": -4.03,
           "unit": "كجم"
         },
         {
           "name": "البصل",
-          "price": 23.43,
-          "chg": -5.14,
+          "price": 23.68,
+          "chg": 1.72,
           "unit": "كجم"
         },
         {
           "name": "الملوخية",
-          "price": 20.63,
-          "chg": -2.09,
+          "price": 19.33,
+          "chg": -2.67,
           "unit": "كجم"
         },
         {
           "name": "الخيار",
-          "price": 23.97,
-          "chg": -2.32,
+          "price": 22.88,
+          "chg": -3.99,
           "unit": "كجم"
         },
         {
           "name": "الليمون",
-          "price": 32.73,
-          "chg": 3.31,
+          "price": 33.1,
+          "chg": -0.21,
           "unit": "كجم"
         }
-      ],
-      "carried": "ValueError: section returned no items"
+      ]
     }
   }
 }
