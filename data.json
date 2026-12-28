@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:06:52+02:00",
+  "generatedAt": "2026-12-28T14:51:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,7 +51,7 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -71,9 +71,27 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "14:06",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"حماية المستهلك\" تتلقى 3917 شكوى خلال 2026",
+          "src": "وكالة عمان جو الاخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NW1LTXhaZmM4N2Q0TnZ4UmYzV3k3c3NCWU5CRnRJZmlyYjVyS1ljZEhCV0dOWk94clM5QkQ1OEZ4UU5lME11SkhrRlRsZw?oc=5",
+          "date": "Mon, 28 Dec 2026 12:35:38 GMT"
+        },
+        {
+          "title": "ارتفاع شكاوى حماية المستهلك بنسبة 114% في 2026.. ومعالجة ملفات بقيمة 27.58 مليون دينار",
+          "src": "رؤيا الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uTzE2NVM0b1hOSHNHMmt6MnZNbDV2ZTFGc182c0tFS1QwMUg4U0FnZnJQamNpZVpyVXpoMDJHV3lxSVFEUGc?oc=5",
+          "date": "Mon, 28 Dec 2026 12:14:01 GMT"
+        },
+        {
+          "title": "3917 شكوى لحماية المستهلك خلال العام الحالي وإعادة 1.91 مليون دينار",
+          "src": "أخبار حياة",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPNVl5aXhseTBBODNvUGxTb2dCbmpOLUFNWkhpQU1raHF5QmxFN0h6RHJ4RTZDZ3VjT0cyUm5INTRpNXBNa0oza21MYVU3T0lBX1o3dTZaMmVzMXBWdEhjZ3plaUdLWDhweXphdThObzlLVDFPYkV1Z0E3M3ZJNjFfaEpVRFUzeFdqN0NhaW5rSkhtd25NQTZPUVZZV3BiZHM4N3RCemo5VS03cWdfSFlKVFh4aDJncllOeWlwdVdXNFJfejdybGh5cVVtcmtONG5ubTBtc1dNemVHQUlyV1Q4dWJJZnVOQkctVVdRTGgyMjRsRUJIZ0lPLTdkM2FUMTdUZ1VOaTVYZ0Fsb3QzREtUR0d6aTN3M0xPMEEtMEk1clAwYTNIT21aLUpUSmd5UENTUWRwVnFYbW1uRlNkdUF5N2tfcjNsSWc5VEVNSw?oc=5",
+          "date": "Mon, 28 Dec 2026 12:10:24 GMT"
+        },
         {
           "title": "نائب أمير نجران يتابع جهود وزارة التجارة فى الرقابة على الأسواق وحماية المستهلك",
           "src": "اليوم السابع",
@@ -87,34 +105,16 @@
           "date": "Mon, 28 Dec 2026 11:45:10 GMT"
         },
         {
-          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
-          "src": "قناة المملكة",
-          "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQWHZRYUxWdlFXMDRlbXowb1BZcFNhOG05cmVMLVUxS2UzblZ4Y21DRE1yYTlITTNYMzFjX19PeXpDb05FcjBjcmdkblAzWS12SnluSmQ5MVY0dk8zWnJzdzBsSXJBRzVrTWk3b0lKZk4xYWZPWWc5TURiSGNCM1o2akNCRnlJWE1wcENGMHpXM2I1Qzg2ZWo1VUstb2d0blNTUzM5QlpGdEFKMGx1eXJ5bzFEby1pWDdTTUs0NGh5WlJLVWhWWkRoQWFGaUhmZXR2aFBsNkwwd3RRenVZamQxOXJ4OW03UzRqOFRrd2ZTUDRzeWhGM1cxaTJaMGJjS0EtelBvN08xbmh2ellNdkFiQlFZdlhodVpmSFhFZGJIMEVieW1icGUzTnlzWmJ2NnVJM3JybEpDSEtlcENiYmlocE9lcXhMc1NITnFWYzM1ZEU1UWJOWXo2TV9vQnR0TWxjNFByZ1VWSmNzcFlrdk5FSWhXNGpEX05XeHVHM2lqaWlmSDQ5X2NvNzBaXzJ2XzVMS3RFLXJkcTd4ZWQ3a3hMNVJ4cWI1ajlOZEd1aVQ3M05ucHF1MGZTQVFNWkFtYWVvdnY4N1Q4akg5TTBFZFJKUTAtYm9fYklaYlZIa0JycUp0eW9MeC1lNnZPdUI?oc=5",
-          "date": "Mon, 28 Dec 2026 11:42:10 GMT"
-        },
-        {
           "title": "شكاوى حماية المستهلك ترتفع إلى 3917 خلال 2026 ونسبة الإغلاق 87%",
           "src": "الوقائع الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RVXFsMnNlZ2xpUkRHdGZjTi1jM0RvU2RTdktwNEVpSnlKZVczb291bkJWeEM5WWlQOU9kWnNEeDVrOWVoS3BrYVVDSQ?oc=5",
           "date": "Mon, 28 Dec 2026 11:29:54 GMT"
-        },
-        {
-          "title": "مرصد حماية المستهلك يدعو إلى تشديد مراقبة استيراد التمور",
-          "src": "Assabah",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlSXlqUDcyNGFvRnRkdm1seXRLTjdTcjBEYW8xbWFuZXdGX05OMFRDakZ3MXJsZWpNXzNndWtHcHRpSzhr?oc=5",
-          "date": "Mon, 28 Dec 2026 10:53:23 GMT"
-        },
-        {
-          "title": "المرصد المغربي لحماية المستهلك يطالب بتشديد مراقبة التمور المستوردة",
-          "src": "العالم 24",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kSF9CZERxRTZ1V2JDSDFJOUsxV0l3dUJkWHJwVHlsYkp1TUR1OThYejd2N19kSkVCUms0czFTam5uRlVweFRwdQ?oc=5",
-          "date": "Mon, 28 Dec 2026 08:15:45 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "14:06",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
         {
@@ -128,6 +128,13 @@
           "src": "Tourism Daily News",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUktSbzhuYWxTTTBxWkVlNHBQdHp4QTRqN2Q0bHpqOGR2cm1YbUMzTHl6TGJXczRWN2s2NFRDN1lHX01iU1VZR1hqM0NhVVozQ0ZsSEV3MC1xbk03YVlqeUstNWU5MDFvanU2MmNrUXA0Y3NfOGNhSGJhMW41cWd4QWMxckdzSnpVcUJFVGllVXhmbmRvVEk1cVQwSXRzTFl6T1FzUy1pVnFNaGM3cmV5bG85ZnNTclhOYS1lWlBIZmNvUTRlc0JwU05PaWJZQXItVU5tVlZlLUhybWlxTXhVbGlnY1VLVEVaRXYwNG45QkdtdzRQTVFwVWlWTmJENFBXSWZ2ZldBZzdDSEJJZGdOYUZxNXFIXzRhYmlJNXdoX2ZlVko4NlNjTmlsLXpnSFJnQ2dDXzE3WW5TWEpVenhnY3lOR2RlS0thWV82bVlCeXVremFObEZqSA?oc=5",
           "date": "Mon, 28 Dec 2026 08:42:16 GMT"
+        },
+        {
+          "title": "موعد طرح النماذج الاسترشادية لطلاب الثانوية العامة والبكالوريا المصرية",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84QmlKNEo0em1wRDVLV09TRzloVFdtT21TLTNmVUNGTXNxZTQ3TTdkc21zaVhuSjlsNlNUVktLd2RINXB4?oc=5",
+          "date": "Mon, 28 Dec 2026 08:41:17 GMT",
+          "tag": "بكالوريا"
         },
         {
           "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
@@ -148,20 +155,32 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNemZUREdTRzJKZk52eXdVX2pMTkJBbzJUVDEzLWtpMWxUZWdud2pMbF9VNm4tQ0lwWUVUenVVeHlJbVdOY1FUa2NqQndIQk5rQmtmS0dNWXl1YTFDODJqX3VwQ1AyaFRZaDJnbnlheWxFdFZEMEFhd2JMd3ZsY2JPbm0tYWZRTlk5MEgzNzFiWmNaU0paSWxGVEJWc2NlOUFzV0RuSktIaFJHRzJlVDNUQVlYU25LYlZYT3JHZHJGQ3RXalN2RDFTMjB3VnUxMVRWSUpIZ3hhSzdYV1Zwc0VpdEgxVVJiU2tHVVpSaGQ0Rjk1ZjlEcExWZlA4N05mTE9uLTZCY3pLRG96NlFqelk4dkwxbU1mQm9oT3lPUkJEYmM5dGdTZ3FHMzdWZnBhUzZ5aldqQXVKR1BLaXJXQXhycGZOaWFNaXNhbWNBRGNnampXaGhkS0FNRzl3dEtUNGJYb1B1b0VDN1ZFRGZIUFdicW1DQ1lqRXcxb1ZSeG9SSEpLUmJrOFktUUJmZHNxS2ZmcFRpMm9mc3U5alFKSU5GbE03bHdqMnkyNXJyaEVRSzBYTFdDTC1pTENkSE55N1BVeU1kM05UckFxVWV6aXdoeUxaSjlQcjVGdXJHRnJiNXJET2ExV2FVTWZReTZadFZKT2h6d0tndEhYZUNhYkhBNkJUNjBac2NFMkM4SjV1S29scnFfRXlEVXc1amtvTEdaVndQVHcwRnJPOFRvZXVEa3ZQaWpEVVdwNzRsRG56NmdfYncyMVJBcVJVM08xRXhK0gHWBEFVX3lxTE5KalhKREp1YU9FSEdlelRmdDV2Z2tWenBnUHJQcWpTZzM4SXRXVEVncG5aenRkQmlabVhzajhWODNpelJzRGE3MVVCVHR0LXBGVjd2TzI5MjVENDlfbXkzUVZWUEhUdHo3d1VpUGZzQW5qNW1TUlJ1Tnd0SVFJUnJrS0ZPSmtzTFZYa2tBY2x3Y0tnVmI3alFkemo2MHFtY21KTFZlbHdwVGYzbWFSWmxkM3RsYlpHbjRIYW9ndkhHQ1BqLXJlaEhVWmNoRWpFd3owaWpDV2xjUmc4SUVWUFZSMkFBZElfWF83UmZucFRkcmVBczZQY2U4ZGlmNE5OY0NBckE3aXFNbTBCUnh2Zzk3azdCQWhMQWVZVFhWZzlOblVpS1lJTXowOEtLbFpRaWtkVHRmSE5BNGI1ZzhUX2NVcUlkR1RFM2MtMnRzZmZFSkxpR1htRFpEcWVkNFUxeGtPYXVCYlU0SVNndVpMS3loQndPTTNZRWRlcXdsSWptTzlwWV9WamtoX3Z6NkMzNUZyd0dpWHhDbnlpUVRVcXc3TjBPWWZBUW1tZ2hXSFpkbzRXRHh2Qi1hcmp5clNCQ0hmbWp6aVpIdHY1NENtUVFSTFd5WnRrWElMZmJFT2x5OHJNUkRCYU1MRldUT3dfd1Y1QUY3OGZ5RDJOWHVwUjRVVWhnV1M3RzhCZXk1SHR5b1RlZHc5Zm82TTQySUo2VmlNQTlBM2tsZXVFWm1sWms2LVZ0WGRZZ0pUT01vSlZKbzZXTndPY0EyUExkVVI4bkYtYW1GRFE?oc=5",
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
-        },
-        {
-          "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
-          "date": "Sun, 27 Dec 2026 18:42:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "14:07",
+      "updated": "14:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "شركتان تنفردان بمزاد قطن المنوفية من صنف جيزة 97",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQV3hsMU1kWU0zY1llRjNBemtIT04yZVltUGM0N3lsTDdVdlF0SFJmOGtDMzV0SGtyaU9TSHlfNnhrcUg1N0Q2eG9CLWlCZVNjZk5RYS1pX0xSc2pjYjV4bFc1SEkyT0VYR2FrS0tzN0JfQUo0Zkc2Z1hxVEMwblFTYlY3SEl3Ym1xWEtGZTB0UnJjMmtpeTM5eW81V1hjYy1paDBBSDlEMmYzbWpkbE5Ec18tRUNocERGQlJqVzVJRENfZmQwa3g5bGExUDVDWTZaaTNCMUJtUUloTWt6NC1SQUx6Uk5oQkxZSG1ZV2tEYTVvUDF6WElCbWxrMXpva04xMUcyRS1tVEQ1MWtjNVR1YmpKS0swZ2pFbTFhUEVsemJ2RVVuNVJWV0NWM0h4T3hUX2ZoQnYwaFBMS0UyZy1yVmxzS3ZMMXk3cFZ1aDYwdGdtS1BqMHFwUjZ0QXBnQQ?oc=5",
+          "date": "Mon, 28 Dec 2026 12:35:19 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي في جولة ميدانية موسعة بالسادات",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTGtCRXlwa2sydHVyS3JPb3lMV3I0TjN4MjZoVUtkd2prS0I5RkJTRXdiZUdMTHB0dFZnYWdBSXFQcm5PVDlKbHdkX3FKdFUyenVDVnpHdU1OSThhQzdB?oc=5",
+          "date": "Mon, 28 Dec 2026 12:32:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يطلق إشارة تسريع العمل بطريق \"دمشلي – الخطاطبة\" بـ50 مليون جنيه",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aRlZJNGNsaE5vaTlGOXdzQkNodVpwZ2hHbDJ6Q1RVNmhUNzNLeHR4TTNVR2JLQ3VYQ2VxWnNzc2ZTRTYzd0I4WjNrYzFIQQ?oc=5",
+          "date": "Mon, 28 Dec 2026 12:06:43 GMT"
+        },
         {
           "title": "توقف ترميم «معهد كفر طبندي» بالمنوفية على طاولة البرلمان اليوم",
           "src": "المصري اليوم",
@@ -179,24 +198,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPZUNQRDB6Y0RlYmt0OXZERjNxQkUxVWJZTDVCMWFlc3VXWEVyOXYwUTdYUU1oR1ZfNTVYdnJXS2VDSUpDOXpMMTFhRjdkYnhrZE03STdXSmlmOEtIZFRtc1pkRVlMQmVVQ2JJbzZaaDd4YVVkVnc2VlpENzVXMksySkVGVDdveGNsUmdpQ2tFN2dVaVp5YW5saGNsY1VDaVlLbVJfZV91d1hHQ2ZmMDRNVkNfcjNUWFFGcG5YeXpUS0Y4TGJlaHZ0RDF2aW5LLXdKME83R3dRbHAxTVlXOU5HVkVTaFpEbGpTdGxld2x4MngtNkpaaVhiWEdqLUowbjlWYy14M1JYT0ZNaV9vaWxjVkREWHo1eXZqNm42YlIyN25xLUV3UW5VcEdmRm9WUTA5VGUtdkQ4RHNHZ2RWcnZpZXF2UEJxYzA0WXEtU21OYWlselQtNXBZX2V4eDdBOEZIdTZiUjdTQUZ2SWNIMi00SWFqdXpFcW9iTDVkV3h0SlZrT21CYWVZZkxwY0o1YUp1WjJQWjJxbXQzX0lKN2M2b1VodlVoTUFaUl8xOUJKYjlmajI0MU1RTnpucEl1QTNrWEpsRy02aElaNWU1dW1LUW9oZE10aVVnTzJVT09GcFJ1eDNWMFBuaHdaeGtjMDNYbWpWVnBSRkZlQ0hzQy04NjktQTNkNGJvbGpmWGo1OWF5cXZrTWlFU2xiNGRMN2ZLOXpMVWxuckVFVE5SdWVrcTcweG14ejFseXZIbGt6TmRieWN6c2E1SGx3N1JUTmF4YnJRU1piQmlGUEVjN3ZseENJVDRTNWczLTF3NnJEb9IB9ARBVV95cUxORGc1UEU3SG9SQlV0UHAxdmphZjBjY0w1NU5aaFVoSTFCd3UwbVVYSi1SVFBkc3IwN2tmUXVxbnNtX1V4ejRXcG1ONkgwT2cyTFBNTlBNcFRpOEdTODhzR2FraERTaF9TZTJWRjBMdmRvcjF6dU1vbzRLSzVzbTZobEVhbDhnaTJJV0FwejJHaTNHcUliaHhQVjRVdHI3cTBtTWhfYnRMN0ROdVlNb2E0T3cwSDFuVndRdVRRQjVGVjM2TWNyd0xQTWtzNDM0Zzd1OTZuaXhDY2hfVkJsV3dfRUc1MmN1dWhiYU5hTVUxM3gtdjcxSi1ZdlYzdDdiaWFfTlMzTHdiNFRKclNWZ05MMVh5ZDBCSHlNandNNUdyQUtBTm54QjhxeGRQYVdSWDMwMllqWHEtd1FGM1czNENBTE9TYkFGQ0s4UnhQUmNBVC1hODVOd3QtMUZVS2NYZGJNSGJDYklDbXo5RE1UVEktTEdBYkFHU3BBNXFKV01xUGhtU3JQQjZ1UUx1TzlDQXg1dFB0RkNfbVZsU1lQZmgzck0xanhFdlF1cGRldGVNRHdSQXY3RHNsbngyTFdXRnFmRE01Q0E3aW5fQkxKeVVRbUZiMzk2a1Z3OHhGYzYyVXRUc29DYm1jMmZ6dXZjeVNQVXBPTWtTNzhLX0hLVjZGS2RYR3EyQTlpZkVZdU5GOWdDZ0c3VWNWUVBzWGlRT0REMTlzWnFnbVpzN0M5Z19YN3RrOEFjbzJmUGFEaWpHN1BNbXB5YjBIS2VHUVRSSmU5c29HTU83SkNnMFN3aUxaSy1UTkhwUDkzbEtzWGVuVlpRczFO?oc=5",
           "date": "Mon, 28 Dec 2026 11:56:52 GMT"
-        },
-        {
-          "title": "إصابة 3 سيدات وطفل في انقلاب تروسيكل على طريق طملاي – السادات بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbVVVVW5MN3RpbndOT0RTeXhpTlQ3ZXQxREJRSktxRm1uaXJVdXVqV0xjSDVMZFFTSWZHLThIUmh6VEZ0RjhPdDdFcXZhc2p5YjdZdVN0OGllN25LcWtR?oc=5",
-          "date": "Mon, 28 Dec 2026 11:55:00 GMT"
-        },
-        {
-          "title": "جولات مفاجئة على الوحدات الصحية بالمنوفية.. إحالة المتغيبين للتحقيق واستدعاء مرضى لصرف علاج نفقة الدولة",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14MlhGSi1GMk5JOVNTWTlnbHdFYXNHOE9lNVNZWi1EZi1HTUFNTHR6V1JxVnJILVJBZEtmaGpJLUVST2tiQVJPa2hDRzFoeU5vanRuT2hJc0ZFWWZscktN?oc=5",
-          "date": "Mon, 28 Dec 2026 11:53:00 GMT"
-        },
-        {
-          "title": "مستشفى معهد الأورام بجامعة المنوفية يقدم أكثر من 101 ألف خدمة طبية خلال عام 2026.. و25 ألف جلسة علاج كيماوي و976 عملي…",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1Y2JDOUFCLS1tbjQ0ZnRkRUNnNzdYSDlrMlJuOGtFZ3paS1VReVRCenpOeGZtYWNHcXUyNXhORnoycm1KLV93U25uQ04?oc=5",
-          "date": "Mon, 28 Dec 2026 11:42:00 GMT"
         }
       ]
     },
@@ -207,8 +208,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6406.0,
-          "bid": 6383.0
+          "ask": 6400.0,
+          "bid": 6377.0
         },
         {
           "k": "عيار ٢١",
