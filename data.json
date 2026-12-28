@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:02:57+02:00",
+  "generatedAt": "2026-12-28T16:54:21+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-28",
@@ -51,13 +51,13 @@
     },
     "weather": {
       "asOf": "2026-12-28",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غيوم متفرقة"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,14 +71,14 @@
     },
     "cpa": {
       "asOf": "2026-12-28",
-      "updated": "16:03",
+      "updated": "16:54",
       "source": "Google News",
       "items": [
         {
-          "title": "\"حماية المستهلك\": ضبط 975 عبوة من الأدوية والمكملات الغذائية مجهولة المصدر داخل مركزين غير مرخصين وصالة ألعاب بالبحيرة",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CSHRlLWtCNTZKVllra2s4RWU5cnp1QXB6V1phaE9vQ09iSzJ2ZHdRT1F2NEF1YzZVQmVCQ3FGcDBSbWhtM0tmSWtzYTFHUQ?oc=5",
-          "date": "Mon, 28 Dec 2026 13:56:18 GMT"
+          "title": "حماية المستهلك: ضبط 975 عبوة أدوية ومكملات غذائية مجهولة المصدر بالبحيرة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWWV3WUlLeFFaNTJsVEM0a2JKTXZjQk1kS1NJdmVIbjVEUzNTbHFUQVMzTHNpTEtDQ2lhbl9MUjE3My1nN2VZ?oc=5",
+          "date": "Mon, 28 Dec 2026 14:41:00 GMT"
         },
         {
           "title": "«حماية المستهلك» يضبط 975 عبوة أدوية ومكملات مجهولة المصدر بالبحيرة",
@@ -114,20 +114,20 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "16:03",
+      "updated": "16:54",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Mon, 28 Dec 2026 10:49:46 GMT"
+        },
         {
           "title": "\"أمهات مصر\": 2026 عام الطفرة والإنجاز في التعليم المصري",
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
           "date": "Mon, 28 Dec 2026 10:25:26 GMT"
-        },
-        {
-          "title": "38 ألف طالب وافد.. مصر تفتح بوابة جديدة لتصدير التعليم",
-          "src": "Tourism Daily News",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUktSbzhuYWxTTTBxWkVlNHBQdHp4QTRqN2Q0bHpqOGR2cm1YbUMzTHl6TGJXczRWN2s2NFRDN1lHX01iU1VZR1hqM0NhVVozQ0ZsSEV3MC1xbk03YVlqeUstNWU5MDFvanU2MmNrUXA0Y3NfOGNhSGJhMW41cWd4QWMxckdzSnpVcUJFVGllVXhmbmRvVEk1cVQwSXRzTFl6T1FzUy1pVnFNaGM3cmV5bG85ZnNTclhOYS1lWlBIZmNvUTRlc0JwU05PaWJZQXItVU5tVlZlLUhybWlxTXhVbGlnY1VLVEVaRXYwNG45QkdtdzRQTVFwVWlWTmJENFBXSWZ2ZldBZzdDSEJJZGdOYUZxNXFIXzRhYmlJNXdoX2ZlVko4NlNjTmlsLXpnSFJnQ2dDXzE3WW5TWEpVenhnY3lOR2RlS0thWV82bVlCeXVremFObEZqSA?oc=5",
-          "date": "Mon, 28 Dec 2026 08:42:16 GMT"
         },
         {
           "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
@@ -150,18 +150,42 @@
           "date": "Mon, 28 Dec 2026 02:30:00 GMT"
         },
         {
-          "title": "التعليم العالي: مصر تستضيف المؤتمر الدولي للاقتصاد الأزرق بالقاهرة في سبتمبر 2027",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vNE9lN0otcHRCYVhwWVVhYTc0UVNXYV82S2FEcXIwQ3dVQzFfZEpGX0E3VWxVaUVFU2tlR2t3c3U1bHRQS3VmcDc5U0U?oc=5",
-          "date": "Sun, 27 Dec 2026 18:42:00 GMT"
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Sun, 27 Dec 2026 18:44:45 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "16:03",
+      "updated": "16:54",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي ووحدة طب الأسرة بالأخماس",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxObmZrUVJhM2ZTbUhtdXE4VDktRU5ORTFRSi01MlIzOTY3b3NwbWJvS2htNGQ2bFZraG8tb0ZNcnpONnJUYzRHUTZaNGoxbnNMTUVBbW9ISzI4VU1ldkI5ME5GSzFnekE1WmtndTE1Rm11dGZ5UHJHVjZscXMtdWlkZjZYWWVyWUh4bnlLX2lTQU5hR196MTc3enl3VjQyVXI2V3hqZXA4ZjkxUmZYOVZtUXlCbV9oWk5DU2pEaDA3Zmo4U21wc2NvZjZmcEJtSmV6eFRqWlZjTy0tdXpmd1RibUlnTl9tNC1OQnkwc0ZZSTFpN3RpY1hhcnB0MDJpYjhIQkx3WTFVWWdwcGVmaHlyd29mMEdWS0g0SUEzY09ycFpzRGQ2THRJUzZsdjdlZW96VFA5RkxCckVjVmU2ZTlZSS1HSW0wQlE5T1U5QWk1STdhQVhoeWE4ZEFFWHZXRDJZVTNvSXY3SF9FbzN0aHhOWnp1cnNEalJpMm9fM3FYNHV0MHZpazN2YVpyZ3NWVzVoN2E5bFQzaG5FODZQSXQwOXM5eU5mYmNEWTlmM1VDVWxVY2VvSWVVYWxzTUlkUWJHcXZjY3JFUm43eXBIUWVKU0ppVkpFVV9ERlpIZEtTMzNCdWx6UzkyWWNCcExDQVBhX0xRYkZ5WGdjNlZzdmpIS0ZIZGJjUkl3ZnUyeXpSZ0VlUkhkUW1HYmlVNndGNVFCWnRWZGtRSm1SYzRIQVREdkNPYjhBalhNdVcwSkZGVGNEdTRLTUtkd2hkUHJGTEVac1RB?oc=5",
+          "date": "Mon, 28 Dec 2026 14:45:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يستجيب لشكاوى المواطنين ويوجه بحلول فورية بمركز السادات",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENlktcjk4U2lIaUZEQlFVQmpFcTd6blpWY2txV2YycE9RUnpzX1Z0cUNKQ1duVzJWcDdzTHNzaGRQeGVWWVdxd1hjTGxqYUZHNGc?oc=5",
+          "date": "Mon, 28 Dec 2026 14:29:17 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يستقبل شكاوى أهالي السادات.. مساعدات وقرارات لتحسين الخدمات بالقرى",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNjNRR0tIaG8xLU5mQ2pST1RyU1FxNUtnS3FZUXZqUmJqT0N2anZlMy1VUFBrbXk0WmdpOWo0LVEyUVJrc3NDemphdG5pSGJQc1R4MTRaYThsS3ZJ?oc=5",
+          "date": "Mon, 28 Dec 2026 14:18:16 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي المواطنين بمركز السادات ويوجه بحلول عاجلة لشكاواهم وصرف مساعدات للحالات الإنسانية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zM19SYUQ3UFp4YXBtV1dIMnFiWlpIUS16TTRFSnFKeDVUcl9KN3ZWTUF1ZUFEMjk4TTNFZENBeW55Njk2bkE?oc=5",
+          "date": "Mon, 28 Dec 2026 14:13:58 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد رصف طريق دمشلي – الخطاطبة والمدفن الصحي بكفر داود",
           "src": "اليوم السابع",
@@ -173,30 +197,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOSUhNdlV0cmNZSWhHWGtuSllsNHpySEptMWdKMTlPVjZ1SGw0Qk9pQmlFTXgzQjdJbUM1cmh4RmpTbE1BR2RZY2JPbE5ORzBQSEVYQmdLdGVxVXVEcFM0bTByNXdZV1YyVUQwUEdsRVdZc2JISE5KX0hpRDZWdzZjQzhIUFJJYzhiNTFEWWpOTko4MnljaG9OOUR4UkhRblRsdGdic2x6NmhVaGVUZWNjMnF2cmw0V1BHYnNSeTFKMVhvR1V4MjBHcTlqVU04WHV1TkJfeWJidl9xRjVIRXh5QTFZMy03ejMwVDRzMXJrWExNVFhtZE9TVGNJaW5YMDBEY3pzdklNMlZ2Ukp1RHhGVmw2Ul9JLUdQTktsNS1KeE5VVE5UY1V4WEJYdjRBUENnaDZZaHk4ZGh0N2NLQWlyZGg5dFVsN2NkdlgzcVd0T2V3Umd5ZmIxRDBOYm9zN2g5dldCaklVQmYxZ0ZwUHk1UENPS2RsdUk?oc=5",
           "date": "Mon, 28 Dec 2026 13:34:09 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد محطة معالجة بهناي ومشروع صرف صحي بي العرب",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNS0ItY0NHTVlaaHBnTGtDWXpENFZKVHdvVjhhTUVHaXdXM1k1azRpUWRkU05zNnhKZlNUMXZoUEx6dlhSeFRQelVWWFZPSUZMQnFKcjZxVGIxS21Na3RUX1RBeVlZMHFZbWc4QkZTeDJ2WGZmam5adUZYUkZJOEdERHlrR1VMQW04b3BMREdXYXNPTmd5cGFNZ3pVbG1BUmlZaFJ5WmxBNjRtS0FnWUxlREVZQ003ZXI4U3dLLU4xT1JyZTBGaFd6ZWNfNGpvOXR4ZFFDQXhocllucFRBSldHZFIwWG85RHNHcXNxYklyb0R1N1J1bC1FQzZKZXppRFR2RWVnYzNxcnhsbldDQjl4OXBYSkdVMjl1d2ZwMnZFblYzdFc0dWNhUTJMVDEtb1lTWkxPTl91Nm8zcTFkTmc0M2kxcTAtQTJIUlRSWjItd2xnSGQ5MWhaeVljTDFyOExGNGxzNG80MkVtMHkwMXlyRnFVVHFVbVE?oc=5",
-          "date": "Mon, 28 Dec 2026 13:20:07 GMT"
-        },
-        {
-          "title": "مزارعو المنوفية يحتفلون بحصاد العروة الشتوية من البطاطس.. والكيلو بـ15 جنيها",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoWjFRSXNReEVTdGIzQkwyMHRiWWs1N1NzMFE3MDdmWUF2LWpKckFCdEpMVzJtRzJTWU5TMHhMRjl4Nk5obDRUZzU5RTVkOFZmaU15RmsxMGI0dmdm?oc=5",
-          "date": "Mon, 28 Dec 2026 12:56:02 GMT"
-        },
-        {
-          "title": "شركتان تنفردان بمزاد قطن المنوفية من صنف جيزة 97",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQV3hsMU1kWU0zY1llRjNBemtIT04yZVltUGM0N3lsTDdVdlF0SFJmOGtDMzV0SGtyaU9TSHlfNnhrcUg1N0Q2eG9CLWlCZVNjZk5RYS1pX0xSc2pjYjV4bFc1SEkyT0VYR2FrS0tzN0JfQUo0Zkc2Z1hxVEMwblFTYlY3SEl3Ym1xWEtGZTB0UnJjMmtpeTM5eW81V1hjYy1paDBBSDlEMmYzbWpkbE5Ec18tRUNocERGQlJqVzVJRENfZmQwa3g5bGExUDVDWTZaaTNCMUJtUUloTWt6NC1SQUx6Uk5oQkxZSG1ZV2tEYTVvUDF6WElCbWxrMXpva04xMUcyRS1tVEQ1MWtjNVR1YmpKS0swZ2pFbTFhUEVsemJ2RVVuNVJWV0NWM0h4T3hUX2ZoQnYwaFBMS0UyZy1yVmxzS3ZMMXk3cFZ1aDYwdGdtS1BqMHFwUjZ0QXBnQQ?oc=5",
-          "date": "Mon, 28 Dec 2026 12:35:19 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد مستشفى الخطاطبة المركزي في جولة ميدانية موسعة بالسادات",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTGtCRXlwa2sydHVyS3JPb3lMV3I0TjN4MjZoVUtkd2prS0I5RkJTRXdiZUdMTHB0dFZnYWdBSXFQcm5PVDlKbHdkX3FKdFUyenVDVnpHdU1OSThhQzdB?oc=5",
-          "date": "Mon, 28 Dec 2026 12:32:00 GMT"
         }
       ]
     },
@@ -207,18 +207,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6389.0,
-          "bid": 6366.0
+          "ask": 6394.0,
+          "bid": 6371.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5590.0,
-          "bid": 5570.0
+          "ask": 5595.0,
+          "bid": 5575.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4791.0,
-          "bid": 4774.0
+          "ask": 4796.0,
+          "bid": 4779.0
         }
       ]
     },
