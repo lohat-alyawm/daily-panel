@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-12-29T13:42:27+02:00",
+  "generatedAt": "2026-12-29T14:06:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
       "source": "FilGoal",
       "items": [
-        {
-          "t": "03:45",
-          "home": "بيرنلي",
-          "away": "لينكولن سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
         {
           "t": "17:00",
           "home": "طلائع الجيش",
@@ -61,15 +55,21 @@
         },
         {
           "t": "21:45",
-          "home": "بريستول سيتي",
-          "away": "ستوك سيتي",
+          "home": "وست بروميتش ألبيون",
+          "away": "بريستون",
+          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+        },
+        {
+          "t": "21:45",
+          "home": "واتفورد",
+          "away": "ولفرهامبتون",
           "comp": "الدوري الإنجليزي | الدرجة الأولى"
         }
       ]
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 10° · غايم"
+          "value": "19° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "13:42",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -97,6 +97,12 @@
           "src": "Howl.Link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qR0N0TlVSWVItV0N5d2pPMmpHclBPR295LXlsWVdtMGgzODV6bDlia09COGZhNFJLZDNz?oc=5",
           "date": "Tue, 29 Dec 2026 10:55:55 GMT"
+        },
+        {
+          "title": "مركز حماية مستهلك في ألمانيا يوجه إنذاراً قانونياً إلى «ميتا» بسبب شروط «ميوز»",
+          "src": "https://emirates24.net/",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tVngzbFNOSUNDa2RhVEZSQS1mdUR4Rm1hNDZtRm5UandVcDZLbGJHbUdFMnp5V0huWjJSM0gzRldRRXgxYzRpcW15NnVHREpqSW0zdEZ5d1BodzRjVUE?oc=5",
+          "date": "Tue, 29 Dec 2026 09:47:08 GMT"
         },
         {
           "title": "حماية المستهلك تضبط 1321 كيس طحين في خانيونس",
@@ -121,24 +127,24 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
           "date": "Mon, 28 Dec 2026 21:32:00 GMT"
-        },
-        {
-          "title": "مجموعة ألمانية لحماية المستهلكين تحذّر Meta من شروط وكيل Muse للذكاء الاصطناعي",
-          "src": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
-          "date": "Mon, 28 Dec 2026 20:26:05 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "13:42",
+      "updated": "14:07",
       "source": "Google News",
       "items": [
         {
+          "title": "رئيس هيئة جودة التعليم: إتاحة المؤهلات المصرية على المنصات تعزز الاعتراف بها",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxNMTZSQXJhMnBaS19UUlhGZzdwaGZuWTRwbnFaLU5fMG1PcDdOYUJMUEp5N010UVlybmE4Zk51YUVBN2ZHbWZjU1NSMnZpV1o3NzZ4OC1EdzJ4V3FzNkRBbjFreGxKT1BtU0RYQ1VMTm5fMjdYX21qOVlCOWF4OUdVeWxOVU1menFtejRWa181bjlNTHh6dU9zZ2dMaWswckJ3dFBZTGs1Um9XRWdMWGJ5Y0ZJZlBzTC1NV1c2bUdram9KOG1kSmxSdFFEbTRjZjhWV1FDaXd0b1Rod0tBLWF4MGpIcW1DZlhOQlNyV0s3TUR2RFVqSFBlRHRXdENsamY5SHB1aGFMQVNzWEFiVDFTLVNQS0N0NzN3Ul9OcTRkS18zVEYybXAxZTNLaUlPVzZZZFlCR3BMOWxqMTBUMkV5SkpybmNTemZlVjRab1RQUkhqakNjTjlSNC1FcVBDY010dzFUbUFYdERMc0pYbEtVUFlvRGVnZTZuQmtuM1lSLUZBRGZfVUJlamdhMU5NNTVBdXVRTFZkeGFNWEozVjViUDhGRjVnRld4LUY4TUpQQ1dDRGwyQXJQZnNWM0pUWnFPZHlZc1lHS2VRMVdhdG5sNTB5LVJZaUVzUDd1YUl4V0k1VktUQ1p0U2dabmd6MWxnRHdWeXdNVllPODM3TlVKMFF3YjQzOFNRNDJOWmM1VjNBYk5wRWhXSDZ0ai1yUFF0a0ZFaElwMllKcHFZUl9OcTR0ZDUzT0R4VDg3NWljckFJUlE0anFwTTF6dkdjNXc5Y3VnWDMwYlY4UlQ2Zzdwc2QyTl83b2t3ZGFJ?oc=5",
+          "date": "Tue, 29 Dec 2026 11:56:00 GMT"
+        },
+        {
           "title": "موعد تسجيل استمارة شهادة البكالوريا لطلاب الصف الثانى الثانوى",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB0gGIBEFVX3lxTE9SOXRMM1NMd0ZycUpLZkIwRlJ3ZnRyTWlVcDFYbG8tOVc2czl6dk9qallMaGhDUE0tdmN0U0lMcTRUMjVObnZLRTVHa3RGQXlBUW1sZk9yMnp1OEtMa2I0V1U0SDY1ZGpuZ09oWkliX2hSWGMyTW85LXpGNE40OUJGcDdpS1BFODY4XzJ2bmp1TjN1dHFsQ2FwQ0JwYkZuWVM2Tm9rNWxEVnNnREtLTTAxeWVScFVqM0MwdnpjNmFTN3ZjUTduLVowcmxjNXEweGhINlRtb0t4VXE4c3JGV0xEb3ZSLVp2ZlRrbUZhRFdHWUNSOUFrMFI5anBpUVJpNXBoRkxpUnk1X3phcUpMNEwxMUo5RF84cEw4Ulh5Y1JIZnNPSWRsY2FrMmJlUEhIZWhZdWtyZU9KV29hTFllT3JpNFpOLWtZaEhOWFpFdC1GTkdGRWY0Q1Jqc0lZTm9IbTRTSDZLWkVyQmFwTlBuMFVOWTlrZVhqSDc4SkM3UkZwRklPSENEQnhad3lLQjdHQTlUeWhzU05Wd2hyLUd3RUNXVFdWeGQ1N2xNSVBGT1VQb2xRd09nQ0J3RHZwUnlwektwMkxiVmU5ckZzZkZiZVpBdmRIbnNSNWdDLUtpMk16M3RwalQtV1l6bG5md3F0ejEwX0s0My11WVZtV3pGX1FOT2xXcnhEanQ?oc=5",
           "date": "Tue, 29 Dec 2026 09:01:35 GMT",
           "tag": "بكالوريا"
         },
@@ -166,20 +172,32 @@
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93aUFtVGZJNlVya2I0bnk4MW1meUFVRzN5bUJ6Vk5SdG5BcDFocmxrVG9XeGpuUkRzTU1jckFtN05rQUllMGV2Q2JkTy1na2VH?oc=5",
           "date": "Mon, 28 Dec 2026 17:19:38 GMT"
-        },
-        {
-          "title": "رئيس الوزراء يتابع تنفيذ التكليفات الرئاسية في ملف التعليم",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUW5ZRURTRkZzTTZzc3RUajQ1eng4QTUtbkFYbE0tQ3NZa1lEdDN4SWQtQVRwbURlbC1YclBnNTBwWEJtdzQyejZYeWFRVmRwNzgzTVhGN1Y5RVRBdk5YQUxXcDVNSzRvUjBVOHNZME9ybEoxUkN2dDRYY1Qzc21keUhpZDZqX0lKaEl1eEU1NC02c2pXcW0tcGtCYjUzVlA4UEx5bXNrR0liT1ZtM3BIdnB3SlJXMUJLSDhlQUI5X3VuUDlvdXQzcG9pMjhYMGNHbURnVVcyX1pnUlR1UkJhLWR3YWQ1X05YMkk3X2JIczJaU1NqNDBIYl8xWWxwRG4tci1YMFFFeHJydWZxUGFQZ1JQa1pxeTQ0cFU1NWFSai13ZDdEUkU4WWU4bEl5WUpYcGhyc2xidmpjemhRNUthWm9kcmJDMjNRZk1JSWttMVFhYUw5ZDhLYjZ0WlY4MXhuazJIMHU1MDBWSHdOOThLcl9MclkyTVdYLWNvV0p6dmc1dEF5WGZWNU9RcE53bnEtQnllT0VfWnphSHJfSFpma2d5NWpTNFkzSjJlYU5ubnFmUVVkb1FzOW1sdWZoQzNYUWVobXVEaHpIVWI0bkk0N2VfV2NXb1R2Y0RCZGdnYk52bG80S2laN3V2YXZQMU45WXMzNWZFYw?oc=5",
-          "date": "Mon, 28 Dec 2026 15:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "13:42",
+      "updated": "14:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط سائق ميني باص بالمنوفية لاتهامه بتحصيل أجرة أعلى من التعريفة المقررة",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwUzUxM3VnMXkzSWhDOVRHRTdiTzBuaktxR1VQQkotUVRQZEYydjJnV0Z2OV9WdVBWVlc5a0lUOTBUcVJKdEw0NnFLbE5fNEpSTVE?oc=5",
+          "date": "Tue, 29 Dec 2026 12:04:39 GMT"
+        },
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الثلاثاء 29-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOU0E1RU1hLTVwQjY0MGJPeFhsZEx4NFZUOU42VHdkc3RQcWxrUlZPcUJOOHU2WE03WWJTVkx4dWpxaFdKR2E2Y05kNEllcVZrNmwyTE5qRU1nRVZMVlgtTl84Ym5XT0lLb2lRWHJjS011eHBpVkdjM1VFZHBXQldOWVpGN1FkYWhpVmpERk1iT1lPakRVS2YxNVp2WC1Ja045QW5JSFliUHExUld2amRLSW4zQjNtcnl1dG1XVmFCbTFTNXdoNmF2T0NTVUwzUlhFMXU4Q3hIVy1vN29BSC1GQXJtdHp0WS1uT1N5bC1mZzNCZl9BQTFsTVVmOGdCVmJDd3ZRTnpBWHdtRG5vdmJSR01LMmZyLTM2WmJIRGpoSDJOU3ZhdzhudWU1dHotY0dxT0ZrOEZ0UFdoTmJWZW5wVWY0YW4waXVicGtJWXlxbHAySDJFbld1Z2t2aTJBdC10SmEtaWl0RGpsLTNQVzUydjRGTTNsUW1pR3hYcHhDS3Y4dm0xZ0ZPODhCcHh2ZjRDTTFLZUYtWkFFdFZqUFlVWWRZb0F6UmRhT1JDX29abFZ5aTEyQms0dG5n0gG0A0FVX3lxTFBqOUhIWVVzQjYxb1hSeUgwcE9LaTNYWEdXNjYzWmFVSjRqRWxPLVNxbk53S0tmbFV2VXplNmZlOXNsMW52N0doTnhJREVHc3pZUEM0RzNyRXlXRlFuRkxWYnpoRE5SNnUzak5fQ0x1X2pCTHA2MmtlVHZLcmRZY2tWQlRTaHRHUU05OEgtWFU1YUt4UHo4U3dQOG9qYS10eEl0UENvclhNc0E0VnJydmdCN1lFYnlmaUMwNVVZRE8zUWVQWkJSWXVtSF83RUxSdFF6YkFBWXI3M2laVXVXVjVJWGlNVkhqM24zU2FlU1ZXVExCYnROUWduMWJBYi1KcXhVMWZrTWJJZ0pLY0lWUlpaRmFsSVE3ZlI2b1pLLVptU0Q5VzNYUm9tZ3JNSlRjZmxHMlhWLVI2SllFbkxnTnVuaF9BMkk1aGhUdWYxLWNTV0poZy10YXVvMUNJcGduRXhTSXJfQXZwWWZyWkJIdmY3cVotYm9FTFFLWjZheDRCX2NyLVFrZThqdHU4MEl3TDhKTTMxdWZRVnpHQXVJQ3lhWEJYNFpSRjVYeHd4dFVRbzBobmk?oc=5",
+          "date": "Tue, 29 Dec 2026 12:04:18 GMT"
+        },
+        {
+          "title": "ضبط سائق ميني باص بالمنوفية لطلب أجرة أعلى من التعريفة المقررة",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjJDMThsVGhpVXR5T1hhZktsUXIxVFJwcWVhc1lxV2w0eWZQZlVqdlBiZUlpZ0dablVwQWdVbnEyR2d4dURfVXREV29FU2hxN3NSRXFNVTdZUFBoNEV6OVFadml0LWdNcmlhUDVUdVBNaWYyU1VzdW5MZ3J2THEta2lQeUJjREdFd3F0aWRpSVloOGZ1c0dWRnNaRnBKQ2htMnhuNWE5MA?oc=5",
+          "date": "Tue, 29 Dec 2026 11:52:10 GMT"
+        },
         {
           "title": "ضبط سائق ميني باص لمخالفته تعريفة الركوب بالمنوفية",
           "src": "المصري اليوم",
@@ -197,24 +215,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPRS16VmRZU1pKemE0MktweUhHc0JKYzdJdmtNTWF3RTNQSndfbzJ2ZmFheUl3UXFXbTVtMFg5bUE1Wl9heDNXVEdWanhnck52d2ZLUWNoaE83LXVBZ0piSEs3SXo5Y280RC1pd184RU1WMkRhUWh0OTgtUUZjUnFzUmRTRlpBRTcyXzhLYTZ2QzRVTGFtcXJFeVlZWlJqR1lyVndYMU5wdnVqVlI1REFTR3JZcjVEdW5OclBFN05nZDNxVVFzQ1VRMUQxR2Q5LUZqdGxfZldUdW56OTZnTlRtM0JMRFlZZDQ2UllzODRtYkZ0a25KdVNGYnctZGJ6X0xUOXAxeTl2NnNnU2xLazBRRnBBeGJ4U2NMTTlhTjVuMC1qajNQdWMyUTN2dWFoY1F5UC1iUllKZDVnTkdtcWhpQjBLSHJJd3J6VVNwQTJPOVhVZU8tbGlwWHc1RVE5Wlp5TlBtTjU4VnhGTXpDQ0NnMU9YZXB6ZW9lV2llSHlneUVpODl6WmZxal85cThWbVU1S1E2Ym0xQ1BPY052YjM2UGFPTDE3NlVGbEtzdk9IdHBvT1E0emdOY2Y3Qlk0Z2pJVkZaNTlOeVdSVEhFeUxGOVBITjBzdUt5VTVDc0pLMDMxcWpQdkxSMDZQWXdzYU5aeUZQWk9Lcy16c3djYmxrU2tucjBsYURXUHI3bmdMdG12QThrOEVsSi1xMXJmTERiYVHSAacEQVVfeXFMTm9GbG5QVnJCYnhmb3poQUI0MC1tRlRiODQzVERsREg0bWtmQXBnTzZ6MWlDMjU3djhRY2VQZ1BlMU5aVUNyTnBSdDZtbng2RVBRbXp0allDVUk3YmM1ZHlreTEtbkp0b1ZSemFDVUxaUlFvOW11UWJlSFhDdkRLbFBmM0Y1Nkd3ajFrcm5lcFFiNkdNQnVOcnkzR29hV0FDa2lzMmlZVkhuRkhrd3FYYTVCQ3VkYTFsQzU2cW1GTU0yTUlfMEhKaDM2UVp4ZDJUM3FOVzlzT19qMUJEMDBhVzN3ODN6aF9YVjVDUDFUVjJwRnBVeXo5OEUyd196VFJjbWhyUVFGNFppTUc4Tm9wNGJNOGlaYnNteW5xc3R2bGdDaHQ2eXhjSjdGV1lZRDE2SWhEc2N1LW4wTzNlcUJrQUN3WjlVUjVScnBvNk1TNkFMa3pkeXZ1dDJHOFRWMk1ER1VwakVCY213cWJrX0dDdzRxNnJCWERDcjhTNnN4UEJqczRKZnlFd2dDdm95bUZOdXZPUkFqZVNVSXVUSjZkMWVlcjRVU0pGdHYtaV9MTGJtM0tUSFF0LUZ4alBmMlI1bjgxeDNrWG5qTXNwSVJEOFM5bUJnSUdGY0Ntd1FmOEJlVWZsNGZ6cHdXYTlyZnhOVDZmOUlVT0dTbjN5Y29felBBU3ZWLS14TWFTdnl4eExTUUs1eTFrdkpaRWt4eUJ2MVZJNThyNGM?oc=5",
           "date": "Tue, 29 Dec 2026 11:31:34 GMT"
-        },
-        {
-          "title": "المنوفية ترسم خريطة تنموية جديدة بمشروعات الطرق والصحة والتعليم وحياة كريمة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOYmlaTEVNWWFqR3p2ckZGZ1oxSlZlemcwYnlDSlNhd1UzUkE0MnJjVzd4ZVJhV05JWFVNNm5CUXlRckhlMW51bEU4WjZPVzRuTU1YRGZxTGdPNXBQc3libm5odFp1Y2hIYXJDWko2d1F1SlloMEZhelV6bHRHUkpEMWFvZmZzeFk4THZUWWhQUnRPeURLVURBS0hMVzFuMmJPaVNMU0Z3N3V0c3FPZGlCSzJWMVROQ0ZEN1ZNYTlCMG5JWEd1MGxFaDNkUGVDc0FGaWlaa2dvSFhRTVJ0S2cxYm41TEVNOC0xM1hqaHZpT0FyclJSeFI3YnRwVjduaVNzcEFVa2phVVBvdDZhZFBzZ2xxd2cwazc5UHVCYnlVNU9tb1p0RE1XWlBvTDktSUxvbTBXYUZnS2RRcjZBa2ttd181QWJ0QkRxSm5SQWpYSnBWODNpME1rQVBaMURFdVRDdkgtS252eWRiYldCeDFrLUNyeXVPREx5bDVmakFQck50azE2Q0lacy1zc1JMVnk3UUpjRkpqa3JiaXVBRTh5azdqcC04SmtOZG1RSFZnZkxwclktMFdNMWRtd2t3QTRkZ1lQbVpWRUVmRjUzTVc3cGphSTkyeVBRS0xfc0JTbm5zMGVEem1rbHFRVnFTYkUzZXBYMXNodzl6QV9TNU44cXI4cTJsRW84cHdYcWoya3I3cjE4X3NwelV5VVdOY0t5elJLMFFtU1ZrXzdyYzV6QUY2T2dsZUlTeGhDd3lKODBfTlpQUDRz0gHCBEFVX3lxTE5XcnlGYjU5VjFlY1h6TzNVOVd4WXpwQnI5SERYX1FPZV80S056OW1lbVhqeVpxcXR4WFNKNXkwMFQtNDI1RWp2LWgzX1Y0d1RVUks3aXJLOFJBbXFuaVpCZllxbjhnOTBfVTBwRWVjVHZKdEY4eHp5bmRMN0twSDVObWJ6TzRaWGZseEZOU2RYUG1TV3ZsYno5cEVOZ01KbVJ1QXc4REstd3dSYmZPMWpvTjVnVEFKdkNqVDdFbGw4SWk2eGJHU2ZUMDhMVDl5WG9zVDZpcGZ5aFZaVEJ5aUdRd19mSE5ENGxUSjdScElBMURJLVg0TjJsNUphdFk1dEhXNFhlVFdoRWFJdEIzVHFtNWJEUktBMGM2MmtXZWRFbllYNDgwSFhVSHNvcnQ4dGpFOFQ4eHBTZEItaTZiM1VqbWZRVUgxYkEzbXM2eTZsYWpVWFg1VVJXd1daYV9pNFlvNkI1blh4eWlHNTdCVjR1cHVsVWJaU2RwX1hTZ3FUeFRoWWNFOXJlUFVidGlDejVDdkdJS1R2aUNNUFhNTDBJR1lIclFFeUV0OWNaWmNJZWFKWDFXMWQzMWNIc0xBdUI2eGt0OFk4ODlLZ2x2VTFKREVPdnd1bC03SFF6RWE2Zk9PNnNGUWozTW4zTWFKNWcwY0NCa0h0YjVnX25WajYwQjBaeFZKdG1kMkIyaVhDa3pwc1dISW84U0hHcmNoRGVRNEdwNVNzMmk2NmJRNVZLSUhYd3RkVmZoVW9NNDFGODB3?oc=5",
-          "date": "Tue, 29 Dec 2026 11:02:00 GMT"
-        },
-        {
-          "title": "القبض على سائق ميني باص بالمنوفية طلب أجرة أعلى من التعريفة الرسمية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaDR0SGFEZ3RwcHpBWXZIQ1cybTBDX0Z2a1Z2aXBqdGZ6ckx4cTc1M1JfOElJeXhZaDhBdGdGM1NwaHkxOTlnMS1JdDdPRHB6R0swRUlQY3d5VFJKRERlQlRjOUZWWnc2aFVTMWpVV0VySE94cERjVnI4X0JRZkZLTjVSNWtId1hCaEpPQWNmYnV6Q081aF96VzNwNTZvTURMZzB2akxGSF9TOTJ5YUQtbWJyR3BGX1VEUDVFR2ppS0RQcjlxZ0VwWGhub19KVjR4bERVNXNxQXJ3TnF0eGotekpiWkd0VGt0aFJKQ2lLdjZqdFF6MUhXRnRzdDZlVFFVTDlETWs3RVp3ZHZvUDFFRnpzbzRjdmI1TVlBcnIwRkpnczlwclJhZ1FBVTM3bEZhSld1cmxjS3VHU2ZEWFU3TVpwRkRCcjZxVll0Mk81VUNvRFRnVklYejVNaWFUb0hlYU12c095TmdCY1pnNHVrMw?oc=5",
-          "date": "Tue, 29 Dec 2026 10:50:32 GMT"
-        },
-        {
-          "title": "ضبط سائق ميني باص في شبين الكوم بالمنوفية لمخالفة التسعيرة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQRnVSMG9DN1ByY3BNMDZ6aG96N1NkRlFlc3hzSEZ2OHlyVlFTQkY3amRaaHdYRWVvRUU2YmZGSUVUWHY5OGlPeEhYbE5WNGdmd24xOHFnWkVSQ3lGSC1HS0hJRmh4V2ViaFgyMmpCbnR4cXV2Vy1sNzdscUp1d2pJSHNqVUFWQjExV2ROS0pBeE10cXdxY3VIRkxsTFB6RkJQVk1OUWpvX1FrMnhSVURSbTktTkROUWJnUXFVSE1pd0RMaUF2QUVXM0ZPOGtyMC1UcWhMNlZ3R0RoQ2VIQkJ1cFpEa09sTXYzNFNkOW9GY2FHVUhLRl9CemdzUW16OFJYV1FCcmRfR1EwZWVHZktjTGs1alhzOWltb2F6Y1dPLTNHUDdFeUZONmJ6dVRCUVhDeXUteFplWWptVnc4VkNCbUh1eEdQcjVURnExekJiM0hWYzdGVlNHak9lZTc0c2xqeFQ0OUdleFNVWGJmMjkxYV9SWVJ5MjMxaWdpV2w0MWN0OTVNV0xRYjVOblo4RVNYYTJFaWxmTlVLZG5COU1mVUQ3d1RXa2d5Q1cxMjFrUE01Yl9mNGcyby1CLVdSNExzS2g0ZDg2V0pyQjAzRE9ZUjloN0tRVlotd3lHUWpiMTllZXVmUDlsbEM1Q0tPNFnSAeoDQVVfeXFMUEFHb1FEMUNxT05JOVlMN1B2VlJaZWNlZGhpNHZFb2g3c2F2N2dFcUxUb1lnZFNxVW1JdVNmV09yOG43VVhnQTZZeE5JSDBvS2ctMU9RTXVnOWw1VjYyTGx1UXo0b3lRbjZPM1pBSlhGSW9TSS13R0pxYTBWVlhFNVJVbV9KMUMwbk9aQm5ub1ZPX0tnVXVQR2lnOXN0VlFSN1E4WnlGT0loTUhlVmxCRC03eWZ6a3FvX0ZLODV5bEt6MkNvbTR1amxHeFZseUJzcGRtRXhldnBnZlRkQXUycmt2UEVpRGkzajZDd0l2Vi1ONDFqVXd3VmxoQ0FKNmlWTWVZWmNKLTU2a3hnN2pabThJYm42WDN5REhKQTE1ME5rS3pSN0Nmc2Z3dGh2S0dDMmduS05WaDJOdlEzbmw1OE00NXBmQ0ZqSms5OUh1d21DeGxrNmJqMUhQYnNKV1JXRmlsSE1BM3VPd1VfWjQ0SUhOYU1fb19ndDJnenZKWGJ6UjJ3Qjk0QS1pdkpHbjVvazNiVW9XWmNhWlY5emVCcWppd0dWd0tXWVdiQ0xqSlo5NXFHc3pOR0tpdXEtSEtDZUluQ2dJMzh1NTFSQmtrNWJSMEM3T3pLYUw5OFlqVkFnRWd3dTVWTmd1Zw?oc=5",
-          "date": "Tue, 29 Dec 2026 10:37:00 GMT"
         }
       ]
     },
@@ -235,8 +235,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4770.0,
-          "bid": 4753.0
+          "ask": 4767.0,
+          "bid": 4750.0
         }
       ]
     },
