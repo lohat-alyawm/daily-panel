@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:02:50+02:00",
+  "generatedAt": "2026-12-29T21:47:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "21:00",
+      "updated": "21:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · غيوم متفرقة"
+          "value": "12° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "21:02",
+      "updated": "21:47",
       "source": "Google News",
       "items": [
         {
@@ -103,6 +103,12 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWc25jRlZjU3NFNXhmMzNpRmU4SEhjbmR1N0d1bmZsRE1Bdl9RdFZScHFQamNaNmJ2clZNRGdZemdEaWVhUHVNMFlxU3Q3R21wTWo1dkFaeHdWVENu?oc=5",
           "date": "Tue, 29 Dec 2026 17:06:59 GMT"
+        },
+        {
+          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
+          "date": "Tue, 29 Dec 2026 16:45:30 GMT"
         },
         {
           "title": "حماية المستهلك تنتقد غرامات شركات الاتصالات وتطالب بتحرير السوق",
@@ -121,18 +127,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNUzhVd3RmNkxDZkF6elJ0dDFQN0ZKU0hBYVhiMlQwbDVxSWZTNHdndnkxTXhlb0h6anRBZmkycFJKRF9tYTBTVUZuNlhaZUd1OG1tYloxZDBnTXBVUS1fRmtINDRZRnlZXzg4WEVjT1hRdGNsMGxnWmRwTnNDSmpmcGJUbkdCQkZhU2lyaUFOSnA5a3Z3bjlmQy1KTG81c2RZMXlVSkxqLWN1QVNLeHBZQzNBa3lMSkdsWEx1c1k0Zm93NXUySlRHSjhvX1JFRTdOUkhwNE9HNmdTRDBJalVLWGU5Z2FPX29TRjFCSUQ5UDlCRnNLdmhlTktjNmIxRUE5aWtwbGtZOVRvMktzZU5ROTc1V0JQVEU1QUZUelF4d1FFaEJWMVBjcDE3X3dXVXc1TnFsN1lWNGliREdleUtzX1RycEo5MjhMUUU3NDRPRzFwUjlNLXExSmFSVkFERXBiQng4ZFZKLTNzWHZwVk56c0laYWcwcWhncmo4alFjX0dHVTlueGJLOTBuX3BBQ200bERZb29EMUZ3S24xNWZ2bU1FdXo0QQ?oc=5",
           "date": "Tue, 29 Dec 2026 13:38:49 GMT"
-        },
-        {
-          "title": "حماية المنافسة توافق على 4 صفقات استحواذ وشراكة تضم حسن علام وأمريكانا",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQVnRZNHFGVVBGUUpFcnJLLXBNUFRDOWVYdGdzTlI3QmVkUXgwTjlucFZWNkswVTVrSzA4Sm9qZEVqR2NHUXU1YWdvVjlIVkhNYTMyUTI0OTlQWHRPMEFwNjRHVEtYY3Y1RlRfeE15RkEwdmxMWlE3d0RZTzVwNkY4LVpDMkJGVVQ5ZEpsUUtfNEROZC1XbmczT2U1MFR1YTRBaE0wNnotZTlwRk9ZaHRyM3FNRVBpT194Wi03WDBlU1d1SE9WTU50M2NPdWFRQlBJVTRrMmFsMF9RWlhfY1V1Q0pmeTdQZGgyTnFiSTc0RUVlbmUzZlpYNmhXc1pBT1paX2tMdDlTZ1JTbUxxZTBWVHczVEtwSmtUdHlUcFc5TG9lWWZhcTVMaHRHXy1zNlFMWEpmUTZnSDdmLWJvNkZKRFZYcXYxYUVESXVJdkR4NXkxaks4TXdkeUNIQmczc01ObW15RGh4OUxiRG5fN2VOVy1aSWhtSkRvaFItNmFfcWdKRnROZXgwSDRUb0NSZVEyZVl4S0M0R0R1aFc3SUhqd2tQeC0wLWRYTmE0U25sRzUyZzhvV1JoUC1EZXN5Q1pfYm1KdEZ2bVhPUnAwajVKUVBJU0FGWkVlWE9DamtjNE5TQlJnMXV2NHk0TUNYNVBiTFR3aTZlZVktUjl0c1JuZFQyYzZRYmR2TUc2bTU1S0J3VU1nMjc2bld1eFpsRVVWbE8xbU1rSFhjZHd4YWQxWkJwdkxPZw?oc=5",
-          "date": "Tue, 29 Dec 2026 13:23:27 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "21:02",
+      "updated": "21:47",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "21:02",
+      "updated": "21:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "إحالة أوراق عاطل قتل نجل عمه بسبب خلافات أسرية بالمنوفية إلى المفتى",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPV0pCTHhTbXVlSDBsamR4cnlLX3RxRVpVZGpubmhURHYwY1puRzB1RmwzLUxtZlNfVzFuQi1DU3NnVVlxQ2c3Z1NRQk5rbVFPc2Z6U2RrU2xZN19jbFBLVjVvbkYwNzVrbW9rZW9iS0U0NnZnMHVqc0VPWFBmUDZGWlFjVnllVGVxV0NCQ3F1SUYyX2FWQXQ4YXd3TXVkYWxVVUJjaTRFT1ltdGFRbktWaUp2ZVVPU1dDWTlMVTV5U25pOHJRZzI5R1QyTjFJd09NZWRMTDFUUzZZaGRMcEhCcXdrUXNUckNsREpkSTVnV2ptcVdPbXVDek14NWVmSGxyNjF4X1N1TFoxZzd6aTJ3Q3VRMGh1ZXRPN3NXQ2pQTTVlclZVWjAyc2RiQlYwUFlZRUlUeUtlVjkwS1VYdjZkQ0l0cXd4ZFhwTzhvUmw3cng2R0k3cGlWcjlxVUFGVzdhZFB1V3V1d3FQLUR3N1NzZ3NvUWd3S2JyZmFTdVV2NlROM1dCUEVheHNSV3BSTGFMZkNwMWFjcmEzZjFjb0x4RlhiNUM3TkVwb1o0TG9nNTdwRGx5YjZZVWdGX2FuVHp6c1l4ZV8tWWlSXzhuNjRwUldWcXcxcFU3N1ZzY3pZTdIB2gNBVV95cUxQbXViendqeUU1TkJZUzUyX3BUQVFIdl9wMV95ZEdhV2hoQ0dHRko2R0VueGl1NGZwdm1uUjBvZ2EwdVdPOGIybFAyUkZiSk1Lbm95UkU5ZFpaQTVwbjNhWmdrR1VhcnFJT0dFb0hkeXdEQW1UUXFGdi1rczFHa0xYUEU1cERmc1FTQzNJTVhSVmEtMG1lNWdlQjBncmZTWi1TUWVGcVBHeVE4aFotRUcwb2NtVkNQYjBLaFFva0NmSm5IZW5QbE9sa21ITTU3b0JFUnQxRHU3NGdwRjJTc3BDUGpnLXh4ZmFMbnhVRHJkeDZIY0pIM2RJS1J1Q0djcXFGcEJTNktKcWtfSVBMRWEtVkVRU28zeFFMMUVMXzJ6OFp6ZExLR3VLQktEMjhSRDY1M2lMZkwzV1lYSk8wRXkwYXN2dE4xeXJWM0YyWFI3Z3F2c1kxYXY2LUJ5WHZUR1pBT0NMVWNoMkJwRkZhNm9LMTB6ZFE0eUV3TURYeUpJZDhTQ3hya3VYRlhrQ1JsMTdnUGZOSW5YSWNOR2ZVNWx4QU1UTGtBLWpvWWhBaUdnMFRzdmw5UHVBbTAxeXZIMWVMV3o1SXdjTE5WWHVKeVkzRUZpQlBaUlRFZUE?oc=5",
+          "date": "Tue, 29 Dec 2026 19:16:23 GMT"
+        },
         {
           "title": "ضربوا بعض في الشارع.. أمن المنوفية يفحص فيديو واقعة جديدة للسيدة المتهمة بقطع أذن محامٍ",
           "src": "القاهرة 24",
@@ -209,12 +215,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XZVJ2MjRfeDczekI0eFdOdzFQdEJrQzlNVkF5OXVIcjhrcEx0bkp0S2Z6NHQwUDhOWTZacDJlQnJkM2hMSDRHWGx3RVdBMFdGbDBnem40alZkbFFh?oc=5",
           "date": "Tue, 29 Dec 2026 16:17:42 GMT"
-        },
-        {
-          "title": "إصابة شخصين في تصادم موتوسيكل وسيارة ملاكي بطريق عزبة العلامية بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pYW43WHo3X2JmRDZmdlM4UDA5cDNwU2hPQkJHamlpN3VvdXpxWE9zZHI0MEhiVE0wVmdUTEhQU0N6MUNQSXByV1BsX3JsM0dfNVVXS1AzTS1PYzZ5?oc=5",
-          "date": "Tue, 29 Dec 2026 16:08:11 GMT"
         }
       ]
     },
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6336.0,
-          "bid": 6313.0
+          "ask": 6352.0,
+          "bid": 6329.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5538.0,
-          "bid": 5518.0
+          "ask": 5553.0,
+          "bid": 5533.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4740.0,
-          "bid": 4723.0
+          "ask": 4754.0,
+          "bid": 4737.0
         }
       ]
     },
