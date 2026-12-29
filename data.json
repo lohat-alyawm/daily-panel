@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:05:50+02:00",
+  "generatedAt": "2026-12-29T10:51:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,14 +89,32 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "10:05",
+      "updated": "10:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك تضبط 1321 كيس طحين في خانيونس",
+          "src": "وكالة الرأي الفلسطينية -",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2hUVWo4UEljRFNJRENlbVJ2eUZkM1ZIWEJrYzRuWXFmQUYtVkVoWmFaVlg0MWZ3R3gtYnR5NWtjRWMtZzk0cHBNVUo4RzNuQWhrZi1OTEhTNU1PbjBHMTBmZkxlUFlQc0JRLVdnMVNHSndkQWZQdGFWV0NZeTFHY1RyUGFiekFyaUx4RjE5VXJmS0V2ZU51RFRFZXNwSUNGRGk3SkI2RmtBZWE4cWFNTHZfWjg1RW9wbUJ1Vk01cmNNRUx4d3o2T01meFZ6M2EyRUh5RzNEMlo0eldIbUdEZnhSd1c5MHVwZ01wQWIyZi1tYVVmMTljdG1LNjdtQjFsV2YtS2hvY0d2cGEtbmtVM1pHOFA0VjlsYUI5Q0ZOZkFWRjUyRzQ1TGJwalJseGZ5MV9hXzVXRjNYdnd5emxWdlBLV3A1UDB4RmF0dkpKU2dxRFkzemMzU3ZmRXJiQQ?oc=5",
+          "date": "Tue, 29 Dec 2026 08:44:18 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» في ألمانيا ينذر «ميتا» بسبب بنود «ميوز» القانونية",
+          "src": "البيان",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zMkV2a0hjNDFwLVRIU0w5d3FiSkQyMWtCLUlvLW9leHo5aXNZX2xWdGtmeEtSenptbzNNb181MndDdGxHRGQ2WlJTMVZpQlktOGh1LTNvcE5sT0lyNDA1bGdRRUpSWlBZMGJ5TXB3?oc=5",
+          "date": "Tue, 29 Dec 2026 08:29:00 GMT"
+        },
         {
           "title": "وزارة الصناعة والتجارة تتخذ إجراءات حازمة بحق منشأة لبيع الأثاث وتغلقها إداريًا لمنعها من استلام طلبات جديدة إثر تكرا…",
           "src": "Alayam.com",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMWEM5UVkyVUdXMVM0VjFBaGdvRGlTWExzYVZEM0pRZ0N5RUcwQU1OVmR3M1RkaEJLeElheWxaVmVmU0tqeWg1emJIODBxTVZZdjNoRWpjanVJUl9nVUJXalkzcw?oc=5",
           "date": "Tue, 29 Dec 2026 06:33:51 GMT"
+        },
+        {
+          "title": "نائب أمير منطقة نجران يطّلع على البرامج الرقابية لفرع التجارة",
+          "src": "جريدة الجزيرة",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRVF5MS04XzlWVkMzNnk5aGtPeDVUalo4d0dwUTBucnU5S1ZpS1dMVlBIX1c1c181c2kxWE1tME1Ed0pyYUtnVkRkMldWdllSX0htQURWMlp3T3ltd1E?oc=5",
+          "date": "Mon, 28 Dec 2026 23:57:45 GMT"
         },
         {
           "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
@@ -109,30 +127,12 @@
           "src": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
-        },
-        {
-          "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
-          "date": "Mon, 28 Dec 2026 18:53:56 GMT"
-        },
-        {
-          "title": "عروض نهاية السنة تتحول إلى فخاخ إلكترونية.. “مرصد حماية المستهلك” يحذر من ضياع أموال المغاربة!",
-          "src": "كيفاش",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUFg4RTRoZ29ENlZiUWNBODEycDdhdU1GdnhreEx0UFdBNnF6dmZ2ZVloTFF4dldMcFRtMHRtNkY1ZWtLbDFZaWYyN3RtbElTMVZyTzJ4ejFzdVllcmpQTTg1UDNUWVBTYmp5djB6TDFYeWxHbmR4eWl6bUZwY1VTaXNOTTdYQjhwM2YwRXItSGZHSE5scGpPNU5VV3hQOU11WUdOTnVSLUozUFBWUmhoREZYcWVPRFZ6YkRpaERyNU4tcFR3NHlWSWhSS2tvMEZnY3FWMTZkd3RUclBjZEdXTzBRQTBmUTIyMkNSQy0zRGtuclc3MWVhQTVfSFZLU2NHaVVTemNpZ283aENqd1JiMU9VMV9kLUlTVllrX0owTkw1MlpCeENaVFpLakVoTzhqUG5PcWctaU1rbE10cFNqOGctUENnNXZBUHc?oc=5",
-          "date": "Mon, 28 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك: 3917 شكوى خلال 2026 مقارنة بـ 1831 شكوى في 2025 وإعادة 1.91 مليون دينار",
-          "src": "ديرتنا نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xTElsRzdFREFIR3JXNTNqZVFuRlp4X3VsMG43cWhucjRtcGtScFpQY0NoYk9Ja3lhNmhRcUFrNEhTanNSOWZHZF9WRVZ4MTZrMG93?oc=5",
-          "date": "Mon, 28 Dec 2026 17:29:57 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "10:05",
+      "updated": "10:51",
       "source": "Google News",
       "items": [
         {
@@ -140,13 +140,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPSjJJVjZSWTNLOFZtVTR2MWJHX01rbWlGdUtTZ2hCV3RKSWJlZjlzNHFhc095WTJrUHQ1UHJOMjBuY0NmWDNPZVhwVDlodEs5aXlfd2xfZWRWTzRsVjNoclVQU3dSeklIaGVuME0xRUNRUVFzQkxnc0NITkNzX1pESzllY1JvOWljQ2ZGNjROVm9HcXNBemI5ZDdQS1JxMTFibFJONTY4YVVjdDhNT2RQMDFNak1lNDh1RGN2cjVNSUpqZF8zMU9mNUlmeGpLeUlzdWkyYWtfWk1MaXRraU12QmhqRlNJMlBCQ0xmbkZ6cUpNQ25Fd1hmX3diYzVucjZCazhnUU5NdENSUXQ0Ulp5SU50dkZ1aWNWN2pjU0YtZFFxdTgtVUpjQktScGVQek9zY1RMM3pINktCSUdNY29jdFh6aU95TThId0JoMWNpY1lVajFPd2xtRE9PLTc1VEYtbm5TVVQxakc5NW9tb3ZqNTZ2ZWllSTVXNmtOTE9pZThSX0h2WFpMNzJ5OHhxWXhld1pSQ0NGLURySWptWi1XNEhYTkVqelJoMURNaXJwUnlxTVVGb05HT3lOQllYWnQ5MnM2S216TmFQbUtpY3dwbnpadzNkMEtCYndLaXA3bWIydFdURzZucHZXRElWTEZER1ptWWdVS281OUo0NExucE1YUG5QdEFhX3BwUHNueEduRHhuVmJ0Qms2X1Yxa3E1cDltZ3FQV3AtX1h0bTgzcTFIVV9wejdvYzJ6LVFaeFF6SUhqX1R1M1FlMTJVWjFMdmJ2aF92QmVxeG8wcXBZaG1ueHcwQ3pQbVFxa0tuY3VMR2xKOE9PU3BDOFdzWnI2cUF2cmd0TDgtSVlHNmhEQVI2dHQ1QnZvZ0poQk9zb9IBmgVBVV95cUxQdkxETTdVOEpGajZSQWFVQUpBeWhUeXJ4NDZnZ1V1R0tQWldWN0I4aW96RDhieXF2Q0pMM2ZuWHAtWGVRdkdEZnp2bWJfWkYzdEM0MXdmUm4tbS16dXNNVjM3cDBBTnh0aXo3VUFrZDdyMjdvdGI0VFJXbzlZZjl2NHIzUmdvOFZVNGluZ2J2azdVZm5oR25BNUc0WjJibG1EdTRXUXpEOHNxTWluellsM2NKZjR4QlYxSG5Sdl80NkJjWjNsQkxVUDFCOGZ2ZTJjMTI4djdzTDNxMkRLTzRHRlMwOFNiLWZuVVdwdnJTOWY5OEI2ODJzaDlGckNUOG54VXBCSmloblVDRE9Lc1V2TUxXOTY0ajJsREZ1RVd4bk1lWWQ5YVdRYmV1UDdPak5FUHplS3hLN2piUG1MaGY1TnNQbUhQcVRDUWVtdF9ySjBmTHgtY2puNlpRd3oyWjRNT1Jid1BxRDZkRjNaTHk4bUFUNTBBYjZPcmdDdG4zRHoxZlF6WDRURkdwbWVncXhrdE9KVTktbFJKUkc1Tk9INnIzT0tGTHdMT3A5NlNYM0JoOE9YbUlKMDJCTndVQjFtam9DLTdub1F3Q29FRnExZjJTWVNYT1FlT3R5NDg0UzZmcmVZeElBOFRPT1RHY2plSG9uRWRYUTBMTUtzUzJpa0g4cmFkSmlGT1dRd1NKYlZRdmlPZk1zci1nUGtQeFNlQnZzU29lWEpCb3Utb01LS3VnMmVBVzRqS1hyTjAxbEF3b0pHZ2QzY3lxSENld21qN3pMem1OZjU3VVJzVksyQnVHTUh4T1VCYXZacjktUXA0d2E2aW1CRkZ0UmJ3c0xodE9vOF9rWDMtUWVHcEdRR1Joc0wtYUxUb1E?oc=5",
           "date": "Tue, 29 Dec 2026 06:00:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Mon, 28 Dec 2026 22:13:11 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -172,14 +165,33 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
           "date": "Mon, 28 Dec 2026 10:41:36 GMT"
+        },
+        {
+          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
+          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "10:05",
+      "updated": "10:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "طقس المنوفية اليوم.. أجواء شتوية معتدلة نهارًا وشبورة صباحية والحرارة العظمى 20 درجة",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUU3NqQmljcUJrclMtUHREdFZxVGV2RU1XMjhHTW15V1FLbUZROWNOS1g2WHZwZ1YzY3laREkzaVFVbVlMcGxEeGwzd1R4WC1qZklSZ0R2SW1rNENEUmRv?oc=5",
+          "date": "Tue, 29 Dec 2026 08:28:00 GMT"
+        },
+        {
+          "title": "إصابة 23 شخصًا إثر انقلاب سيارة تقل عمالا من المنوفية في الرياح الناصري بالبحيرة",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SNzI3MGI2X1pfT1RkTzVfaDRhYWl3VDcwNUJZbUVNX1FGLVlwNHVkTUdFR01Bcm50Q2RvOV9vTmMyWUNPUHc?oc=5",
+          "date": "Tue, 29 Dec 2026 08:18:06 GMT"
+        },
         {
           "title": "انقلاب سيارة نقل محملة بالعمال وسقوطها من أعلى معدية في المنوفية",
           "src": "المصري اليوم",
@@ -203,18 +215,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOVGVVZEZNcGVOME1iMnBNSktSZmpPb09aOHJ6MGxJX2FMYU5yeGNlNDR6QUhZM25WdWtpYW5CRXktaXctVU9xTGV4UTdSZ3lXNjRuSzNlVFZaSk1rOTYwcjllZXR4eW44MzRDeHhkME1KUWh3Nm9EcWt3bFRQSHpwUzRtanFQSFBVQTQyNUxxQTdaTmUzeld5SVEzMXZUVFFtcVZUQkR5SmdUWW1WWG82VS12YVlwRloxd1hGbmtmdUY0V2lmcHBtZWdPZ3lybjdDaXdMbkdSakN6dklEWmQzbXUzSEgwRV9aS1JKUXdjRlp3QWNuRnVMRF9JT0h4cjRHakFoTDRPT0hqVFdTRzlLU21ENERsRkdwM094cTBKMzlNd0pEcEhFVlVXQjNGRHVqTjN1b1pfMjR4Q2hYa19Cd3RtSHV3T0ZjU09UOXdYU3E4a1VWQldLelluUWxaYk9hZm1tb1ZBczkyd29GcnRFVDd5WjNLQ0UyWkhMME5JT0FjQnlNajJHaWpQZmlpU3BkUmFjR29aNTJMR2FrX3M4NFQxaE52UlVlZDRlWUNieWdNT0lQdlU4MVowZG9CZVljN0UxUHFIUENXWXcxM05xYVdqWW5KMjlJLTZVWldEMVNPSnVBX1Zja0pQZ0hHZjVYVnVMUTFvYWxaQW4zOG9IelBPcXZ6NzTSAYIEQVVfeXFMTjdWbmJpa2g3V0luM0dMRWdZVzZsUDBPS2FsTGg1QlNKVmUzY19XUGszWklNV2tpOGxYYVM1djRMN3ZvMFFiYzRJNmJCRlh0Ym1rOV96eDRKNU1ULU1tOFE0aTdPbEp3VzV0VHl5NVdxZlBLNHh6ZTVNZGUyV2pCelQ2RjNweG9BWlJ2V0k0eGN2VU8zcEpXclVtc0dZVzZwYjBHekF0NG5vQV9Ib2dXTzZ6ekxZQ3I0amdSaWZOU2VNWmEycjhhYlQzU094N3VPdnlQU2U0VVVVZ0Q2OWNHb1VPZlE0RnBmZHA2bExxRXdKR2FPRlI0dWl4elcxektNSUJ2WHpmZHZMeWpfUnVkdkFmSzB3anBZRUowN0JMdDJ6Zk11Ry1nU01paHk0Y0FqMS01bmY1RGMzcFR0TTNWYUdOVnhUdWY0UE5ybmhEMTN2ZjdXbzJEd3pGa3hGUm93dUk5Vkk2UWU2Mjg3YnRCVzdxMExHWWp5aDdNZm5zRE1mb3VxR0ZtUTJES29yTkh2aXJlVDlOUmF0ZXBHX2lXSzhOS1ZMNndtanFQLTNtblZGb3pxR2xlVmtxb0p1NmlyV0UxSFp5UjR4VVRLTFlhZG0xWjZqOUk5NllGQkZacWM2X09BQU5OMFZZUUs0azd2SzNLRVlCMmpPdnFaLVQyZU9HZw?oc=5",
           "date": "Tue, 29 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "السجن 10 سنوات لمتهم بقتل زوجته ورضيعه بالمنوفية لتعديه على أحد أفراد الحراسة أثناء التحقيق",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02clozWWR6UUFJQ1l3TW4tLVRjMktvSTVLWEpTbkcxZGg0ZldCLXQ2TmZpYlNPLUlXNk04OVZkN3psWEFnNVpQcTV4Nm9yQzhLQjNfdjFwMUJtOTFxN1Vj?oc=5",
-          "date": "Mon, 28 Dec 2026 21:48:00 GMT"
-        },
-        {
-          "title": "إحالة أوراق المتهمين بقتل شاب في المنوفية إلى فضيلة المفتي",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tN0lEUGR6R1hUWWFINkhLUnRUU1Q1Q0FWbXlSdjRGa0xTWkxTT2ZCbUFTMy00UG1GUnZKVWpqS080Y3o0OWI4?oc=5",
-          "date": "Mon, 28 Dec 2026 21:45:00 GMT"
         }
       ]
     },
@@ -225,8 +225,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6350.0,
-          "bid": 6327.0
+          "ask": 6363.0,
+          "bid": 6340.0
         },
         {
           "k": "عيار ٢١",
