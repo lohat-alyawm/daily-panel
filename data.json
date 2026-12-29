@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:02:50+02:00",
+  "generatedAt": "2026-12-29T11:49:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "18° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "11:02",
+      "updated": "11:49",
       "source": "Google News",
       "items": [
         {
@@ -111,6 +111,12 @@
           "date": "Tue, 29 Dec 2026 06:33:51 GMT"
         },
         {
+          "title": "نائب أمير منطقة نجران يطّلع على البرامج الرقابية لفرع التجارة",
+          "src": "جريدة الجزيرة",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRVF5MS04XzlWVkMzNnk5aGtPeDVUalo4d0dwUTBucnU5S1ZpS1dMVlBIX1c1c181c2kxWE1tME1Ed0pyYUtnVkRkMldWdllSX0htQURWMlp3T3ltd1E?oc=5",
+          "date": "Mon, 28 Dec 2026 23:57:45 GMT"
+        },
+        {
           "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
@@ -121,26 +127,39 @@
           "src": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
-        },
-        {
-          "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
-          "date": "Mon, 28 Dec 2026 18:53:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "11:02",
+      "updated": "11:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "موعد تسجيل استمارة شهادة البكالوريا لطلاب الصف الثانى الثانوى",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB?oc=5",
+          "date": "Tue, 29 Dec 2026 09:01:35 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "وزارة التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا والثانوية العامة عبر قناة «مدرستنا 3».. 5 نماذج فى كل…",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPSjJJVjZSWTNLOFZtVTR2MWJHX01rbWlGdUtTZ2hCV3RKSWJlZjlzNHFhc095WTJrUHQ1UHJOMjBuY0NmWDNPZVhwVDlodEs5aXlfd2xfZWRWTzRsVjNoclVQU3dSeklIaGVuME0xRUNRUVFzQkxnc0NITkNzX1pESzllY1JvOWljQ2ZGNjROVm9HcXNBemI5ZDdQS1JxMTFibFJONTY4YVVjdDhNT2RQMDFNak1lNDh1RGN2cjVNSUpqZF8zMU9mNUlmeGpLeUlzdWkyYWtfWk1MaXRraU12QmhqRlNJMlBCQ0xmbkZ6cUpNQ25Fd1hmX3diYzVucjZCazhnUU5NdENSUXQ0Ulp5SU50dkZ1aWNWN2pjU0YtZFFxdTgtVUpjQktScGVQek9zY1RMM3pINktCSUdNY29jdFh6aU95TThId0JoMWNpY1lVajFPd2xtRE9PLTc1VEYtbm5TVVQxakc5NW9tb3ZqNTZ2ZWllSTVXNmtOTE9pZThSX0h2WFpMNzJ5OHhxWXhld1pSQ0NGLURySWptWi1XNEhYTkVqelJoMURNaXJwUnlxTVVGb05HT3lOQllYWnQ5MnM2S216TmFQbUtpY3dwbnpadzNkMEtCYndLaXA3bWIydFdURzZucHZXRElWTEZER1ptWWdVS281OUo0NExucE1YUG5QdEFhX3BwUHNueEduRHhuVmJ0Qms2X1Yxa3E1cDltZ3FQV3AtX1h0bTgzcTFIVV9wejdvYzJ6LVFaeFF6SUhqX1R1M1FlMTJVWjFMdmJ2aF92QmVxeG8wcXBZaG1ueHcwQ3pQbVFxa0tuY3VMR2xKOE9PU3BDOFdzWnI2cUF2cmd0TDgtSVlHNmhEQVI2dHQ1QnZvZ0poQk9zb9IBmgVBVV95cUxQdkxETTdVOEpGajZSQWFVQUpBeWhUeXJ4NDZnZ1V1R0tQWldWN0I4aW96RDhieXF2Q0pMM2ZuWHAtWGVRdkdEZnp2bWJfWkYzdEM0MXdmUm4tbS16dXNNVjM3cDBBTnh0aXo3VUFrZDdyMjdvdGI0VFJXbzlZZjl2NHIzUmdvOFZVNGluZ2J2azdVZm5oR25BNUc0WjJibG1EdTRXUXpEOHNxTWluellsM2NKZjR4QlYxSG5Sdl80NkJjWjNsQkxVUDFCOGZ2ZTJjMTI4djdzTDNxMkRLTzRHRlMwOFNiLWZuVVdwdnJTOWY5OEI2ODJzaDlGckNUOG54VXBCSmloblVDRE9Lc1V2TUxXOTY0ajJsREZ1RVd4bk1lWWQ5YVdRYmV1UDdPak5FUHplS3hLN2piUG1MaGY1TnNQbUhQcVRDUWVtdF9ySjBmTHgtY2puNlpRd3oyWjRNT1Jid1BxRDZkRjNaTHk4bUFUNTBBYjZPcmdDdG4zRHoxZlF6WDRURkdwbWVncXhrdE9KVTktbFJKUkc1Tk9INnIzT0tGTHdMT3A5NlNYM0JoOE9YbUlKMDJCTndVQjFtam9DLTdub1F3Q29FRnExZjJTWVNYT1FlT3R5NDg0UzZmcmVZeElBOFRPT1RHY2plSG9uRWRYUTBMTUtzUzJpa0g4cmFkSmlGT1dRd1NKYlZRdmlPZk1zci1nUGtQeFNlQnZzU29lWEpCb3Utb01LS3VnMmVBVzRqS1hyTjAxbEF3b0pHZ2QzY3lxSENld21qN3pMem1OZjU3VVJzVksyQnVHTUh4T1VCYXZacjktUXA0d2E2aW1CRkZ0UmJ3c0xodE9vOF9rWDMtUWVHcEdRR1Joc0wtYUxUb1E?oc=5",
           "date": "Tue, 29 Dec 2026 06:00:00 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Mon, 28 Dec 2026 22:02:20 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Mon, 28 Dec 2026 21:53:37 GMT"
         },
         {
           "title": "التعليم العالي: طالب بجامعة الجلالة يحقق المركز الأول على مستوى مصر والشرق الأوسط والسادس عالميًا في برنامج GCI World…",
@@ -153,33 +172,32 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUW5ZRURTRkZzTTZzc3RUajQ1eng4QTUtbkFYbE0tQ3NZa1lEdDN4SWQtQVRwbURlbC1YclBnNTBwWEJtdzQyejZYeWFRVmRwNzgzTVhGN1Y5RVRBdk5YQUxXcDVNSzRvUjBVOHNZME9ybEoxUkN2dDRYY1Qzc21keUhpZDZqX0lKaEl1eEU1NC02c2pXcW0tcGtCYjUzVlA4UEx5bXNrR0liT1ZtM3BIdnB3SlJXMUJLSDhlQUI5X3VuUDlvdXQzcG9pMjhYMGNHbURnVVcyX1pnUlR1UkJhLWR3YWQ1X05YMkk3X2JIczJaU1NqNDBIYl8xWWxwRG4tci1YMFFFeHJydWZxUGFQZ1JQa1pxeTQ0cFU1NWFSai13ZDdEUkU4WWU4bEl5WUpYcGhyc2xidmpjemhRNUthWm9kcmJDMjNRZk1JSWttMVFhYUw5ZDhLYjZ0WlY4MXhuazJIMHU1MDBWSHdOOThLcl9MclkyTVdYLWNvV0p6dmc1dEF5WGZWNU9RcE53bnEtQnllT0VfWnphSHJfSFpma2d5NWpTNFkzSjJlYU5ubnFmUVVkb1FzOW1sdWZoQzNYUWVobXVEaHpIVWI0bkk0N2VfV2NXb1R2Y0RCZGdnYk52bG80S2laN3V2YXZQMU45WXMzNWZFYw?oc=5",
           "date": "Mon, 28 Dec 2026 15:27:00 GMT"
-        },
-        {
-          "title": "وزارة التعليم العالي تنظم ندوة \"الطب في مصر القديمة والحضارة المصرية العظيمة\" بكلية طب قصر العيني",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByLXMzWUE1U1VEUVRHb01wenU5TV9uOTlkTWtUZmdKUi1KWldUZWhYdW5KeUh3cmVLazZfb0s4b0o5cTZLWFdSeXd0S2JjYVp6?oc=5",
-          "date": "Mon, 28 Dec 2026 11:20:22 GMT"
-        },
-        {
-          "title": "\"أمهات مصر\": 2026 عام الطفرة والإنجاز في التعليم المصري",
-          "src": "الأخبار المسائى",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
-          "date": "Mon, 28 Dec 2026 10:41:36 GMT"
-        },
-        {
-          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
-          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "11:03",
+      "updated": "11:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "50 مليون جنيه لتطوير ورصف الطرق بحي شرق شبين الكوم خلال العام المالي الحالي",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQnh6d3dNZnE3WU5uUUxXN3JwS0NqLXVjU041alY3NDh2NGRiejlsYlotMFoyYWRFNVFncEdHWWVJVHRnSHc4STM1T3ZUUDJmcmI0S1QtbnBRem5I?oc=5",
+          "date": "Tue, 29 Dec 2026 09:38:11 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يتفقد أعمال رصف وتطوير طريق مصطفى كامل البحرى بحى شرق",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNeFhiY3hJd0N3VVM3dkYwQmx1LXdRdEZPOTZrMDh3SGFKNjNtdXdGRjlJOXFXX3BWRmNtc2tuMl9jOVpUQmhSNUh5dktPdzBwR09vUW9BN2hnQU45NjViWGR1OVN6WEtLVEExUnpVZFVyS3VpM2hHRl9EMUkzbGp1VDAwV203MDE3cXdPWFlERERLYXBwdDUteU5UaUw3QVJNWlFxSWp1dld1ODhvSzc0aUROaGRFcDZjZ3NwTEpIQkVaX0I2VkpsUzhTR3lpajJ1Q0xoTGw4NTNvZ1gxcTlvZUFhMG9tR2gtaEtWRVRnWVd5MjlVaWtNNGctczlMSWlLekx2YUlBcExIa294ZkZjYk1wdGpjUXJ4VjlDTW5NcUNPeDFzN2lIQjRpYmkwY3FWUGVQZExhYUxYcjhkSFJPeDhYYkVBZ19yWUpFb29BN0dDb0pVZnlSX0Z4WEZncUppQUkyMzlEXzNaU2tNQXZIZ3pPWGtsVW5Ccm1uOXV6azJ3bGxpZ3dJaG11UXkzNHRWRlltMEpxZVNJeGtPSHZJeFVnMk02MlE3NW1WRVdzQS03ZDBzdHBfQjFpUzhXV25Jc2JhTXlTTldKLVBSQVN6LXVSRFJVUXJwN20xMFJNQUJQTkxrejloZU9IamlfNWtRelhyTXJoOFFhVTJHT0o40gH6A0FVX3lxTE1vRmZwaUxwNTFaZ2U1VjZTbEhpNnhjaDU0ZTBmZGsxUk9JUlBkTnFKTVJpZFB6SVhicnpVNXN4Y2lCeVFfYXRLSXVUdmdnOXFJQUxoNkJKN1gzb1N3andtTDlZT3dBLVVvdGVhT1Y1WkktaEJsRjhTSjZaSFRNZ3BDdGpCM1pZZ1QxSkJocUVONEFUMGY2RTRzVG5PNDhJMjRnb2dCeE5UZWNKZ3FvSWlONU5pZ3VUU0p6T2pEWmZuYUVJY184NXhXajc0RWdQZmxHaTJtdzh2aUM0X1ROWnJ6S0xXRjZwVFRWck9VVXktV3JDSW05ZXJoZjgzSm16TXpBcjQ3OWV3dXBHYWRUa2E1SXd3YXhodlFPc0pGaXVfeFRmaWd4WVN0cmxCRmtOUi1GVlRrdXBBcFJfbWRPcnJ1WVVZeHlHRDdyNTBwR3BRdnZ6bElJUG1fNVFNRmhfWjR3dk42dEVzMUNkcnQ3dWpBb25XdTdmZ09SeE9Nc3JfcTVZTnhtaVRGZ2RuS2l1ZnY2RDZZbmRhYUxvN3Y5bFhaMERGTzA2aEgycjdySWRJSEUtWEtDNE1jVjZZdGMybmpWRVJJcUJMa3VpR1ZSdFBmQS1DSy03QmJuX0ZtUUVGVmItYkRLc0tJMnlOYkpRNmtNejdjOXAwZDlR?oc=5",
+          "date": "Tue, 29 Dec 2026 09:33:46 GMT"
+        },
+        {
+          "title": "بالأسماء- ارتفاع مصابي سقوط سيارة عمال المنوفية في مياه الرياح إلى 20 شخصًا",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxOWUF2WGtobE16dlYzWWtJTUtLejhYNGdNX2ZHRmpGQTZoUjQwN0dZcjFsNS1ZNFY5UjF3WnJfVDFacnVNc0lhWF9paGR0NDA3bTFWZ0JXd2szVENNR1RoTGs5S21NQ3RMSWhldHMxVGJEVmdBX1pvcjJ5X2hrUG9SRHpkMnIwdTI3SmJ5U0V4SXJDdDExa0drY29Fa0NUYU1qN19QMlMxU3VCV3NoQUlLc2dmdzFhOVFfUlpHQ2d2cHdoMnBQd2VWNW55dWEzbFVXV0NiaUdEbG1BS2ZBNlh5ZE92dElXZEZNd1dheVNwejR0WTZjeFVOMWFaQ2hFcTRJODJ6d3JwT0xId3JYZXB4SF90TV9xZlZNY2VGMk52Z3NVbGdMR016UG94SFoxM3JKQjhlQnJ5Ui14cDliSlBoQUdDdkdyQ2lVUzlrZlhrM1lFWHhLbWJjLVdtRm5Tc0hLZDVUbEhPODN4RGdzZWNOTEVfUjFrMVpiYmRjQXJTTUsxUF9JcnpycVlZR1BtN2pMOE1nOG4xeGdndDNEV2lYNzh6QWk3NXZzUU1Mek1hNVQ1c01FbkZaT2FPSzN6cDJVdjRkaG95VmFneUF6ME1rbmF3TE9venhiUHBfX3h4TDI1Yk9uLVlid201ODlHcUtYWU5EekhGT2xsd3VCYzByem5HMFZEYkJrdU42aGlIWTR4czFDSUY2NEEyZjFXNl9YcF9oWnhDSFlxaWpReWMzdjM3ckZuMWE1MlM2UkVDZzZ0ZmhQUzI4dkc3Si04cGvSAesEQVVfeXFMUHhFMXppenQ1VmRjdjhfb3ZMY1Zud3hGUXdWRk1kTVRQZ3JabXlfVmlkRi0wUkg3aDVYVDcxTkRBelhXWjhHdlFpMm4wM25fcE9XVWhHaEUwcTlMUXJNczMtNjJLRmRrOXVjZEdSY1FNUkVnbjN3REFhYU1lcjRRQ1ZJdXlld3ZBaVhWUWMzVFRSV0xFQWZoTnJoQXhoLWpocnJ4ZF9WaXNYMVBNN3prMG5oSjJxMEQtUUlTNmstLU9KdmhoT0ZQMmZ3MXZoRTdFdWRFWkswS2JMRzJYRlhGTEFXOGwxSVBRQkNSTkRQaFBBS1NNU0tyV2x5eTFjRC1KY18ta005enVvaV9JbnJ3eEhsbGlBeHJBemNSUUY5NFJkb1VZX0ZuMDhkR3lsbE10T0lTZUs3RWpNeWZFMmx1eF9MbXhGWGlyczQ5a3RSdW9lVU55NXl0bEFBUzR6LUlnajZMM1NZbFhLaGg2ejZoMExYX1k4RFBOMWtHQ3U1R1Rvanp4RzJQZHFna0RCMFZFSGd3MFpRODhnZzJuNUZTZkNnRlZiZ3JaSlRIUVpac19WRE4wR1ZSVnc1ZzRtWjI0Y2NxNXN6QUlWUE4xZmhWZzczR192M1hpTzNMdWlFeWRBRW1UT1hQeEJWYlR1S3dIeDhUNEdYMU5wd3J3bHp1cmVRQmNBRC1oX3k1aS0tVWZRamp2OTFMVS1EZWNHOC16SnVtTnRqRzhZcEJqR19pZWFvZEVQVDBlaG5WSmVZQzc3VGN4RlhsVURBUTR2MUlwZmxXVW1LaWxjdnVnbXhqaGxyZHdaZGVxVWhDQQ?oc=5",
+          "date": "Tue, 29 Dec 2026 09:01:00 GMT"
+        },
         {
           "title": "طقس المنوفية اليوم.. أجواء شتوية معتدلة نهارًا وشبورة صباحية والحرارة العظمى 20 درجة",
           "src": "المصري اليوم",
@@ -197,24 +215,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPR1MzV21wWGpPRDlzeWYwWUhsUURaSEp4cFBMaElsa1RJa29leG9ORmlZOVhxUktuYWlaYzZmOHZYUGhUUy1YUTBEbnFVelF4UmVhbHRWMjNwYWdKQmhN?oc=5",
           "date": "Tue, 29 Dec 2026 07:47:00 GMT"
-        },
-        {
-          "title": "شاهد عيان على وفاة مسنة من المنوفية خلال العمرة: شافت رؤية قبل وفاتها",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KTHFQZlpDV09Qa1dyU29PUlR3MEVtaFBDOHhlNGlkRk1yYk94SGRkLXNzYUJsQmdQQmxBYXNYZkU5TlZLamc?oc=5",
-          "date": "Tue, 29 Dec 2026 05:20:42 GMT"
-        },
-        {
-          "title": "«زراعة المنوفية» تنفذ إزالتين للتعديات بمنوف وتكثف الرقابة على الأسمدة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SeE9pUWU1dl8yRlJlZU1jRUNacHZCRXZYa3RGU1dIaGNkb3k2QUhyOHZPU04zMnFnaEVJcXUyLWZ4NWVydXlfcE1YYWxBRWxmUy03dzFEcVprWWRZ?oc=5",
-          "date": "Tue, 29 Dec 2026 02:39:01 GMT"
-        },
-        {
-          "title": "محشي الشتاء يبدأ من حقول المنوفية.. المزارعون يكشفون أسرار موسم الكرنب: أرباح جيدة وتكاليف أقل وخصوبة الأرض سبب الإنت…",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOVGVVZEZNcGVOME1iMnBNSktSZmpPb09aOHJ6MGxJX2FMYU5yeGNlNDR6QUhZM25WdWtpYW5CRXktaXctVU9xTGV4UTdSZ3lXNjRuSzNlVFZaSk1rOTYwcjllZXR4eW44MzRDeHhkME1KUWh3Nm9EcWt3bFRQSHpwUzRtanFQSFBVQTQyNUxxQTdaTmUzeld5SVEzMXZUVFFtcVZUQkR5SmdUWW1WWG82VS12YVlwRloxd1hGbmtmdUY0V2lmcHBtZWdPZ3lybjdDaXdMbkdSakN6dklEWmQzbXUzSEgwRV9aS1JKUXdjRlp3QWNuRnVMRF9JT0h4cjRHakFoTDRPT0hqVFdTRzlLU21ENERsRkdwM094cTBKMzlNd0pEcEhFVlVXQjNGRHVqTjN1b1pfMjR4Q2hYa19Cd3RtSHV3T0ZjU09UOXdYU3E4a1VWQldLelluUWxaYk9hZm1tb1ZBczkyd29GcnRFVDd5WjNLQ0UyWkhMME5JT0FjQnlNajJHaWpQZmlpU3BkUmFjR29aNTJMR2FrX3M4NFQxaE52UlVlZDRlWUNieWdNT0lQdlU4MVowZG9CZVljN0UxUHFIUENXWXcxM05xYVdqWW5KMjlJLTZVWldEMVNPSnVBX1Zja0pQZ0hHZjVYVnVMUTFvYWxaQW4zOG9IelBPcXZ6NzTSAYIEQVVfeXFMTjdWbmJpa2g3V0luM0dMRWdZVzZsUDBPS2FsTGg1QlNKVmUzY19XUGszWklNV2tpOGxYYVM1djRMN3ZvMFFiYzRJNmJCRlh0Ym1rOV96eDRKNU1ULU1tOFE0aTdPbEp3VzV0VHl5NVdxZlBLNHh6ZTVNZGUyV2pCelQ2RjNweG9BWlJ2V0k0eGN2VU8zcEpXclVtc0dZVzZwYjBHekF0NG5vQV9Ib2dXTzZ6ekxZQ3I0amdSaWZOU2VNWmEycjhhYlQzU094N3VPdnlQU2U0VVVVZ0Q2OWNHb1VPZlE0RnBmZHA2bExxRXdKR2FPRlI0dWl4elcxektNSUJ2WHpmZHZMeWpfUnVkdkFmSzB3anBZRUowN0JMdDJ6Zk11Ry1nU01paHk0Y0FqMS01bmY1RGMzcFR0TTNWYUdOVnhUdWY0UE5ybmhEMTN2ZjdXbzJEd3pGa3hGUm93dUk5Vkk2UWU2Mjg3YnRCVzdxMExHWWp5aDdNZm5zRE1mb3VxR0ZtUTJES29yTkh2aXJlVDlOUmF0ZXBHX2lXSzhOS1ZMNndtanFQLTNtblZGb3pxR2xlVmtxb0p1NmlyV0UxSFp5UjR4VVRLTFlhZG0xWjZqOUk5NllGQkZacWM2X09BQU5OMFZZUUs0azd2SzNLRVlCMmpPdnFaLVQyZU9HZw?oc=5",
-          "date": "Tue, 29 Dec 2026 00:00:00 GMT"
         }
       ]
     },
@@ -225,8 +225,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6363.0,
-          "bid": 6340.0
+          "ask": 6367.0,
+          "bid": 6344.0
         },
         {
           "k": "عيار ٢١",
