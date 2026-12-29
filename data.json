@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:49:04+02:00",
+  "generatedAt": "2026-12-29T12:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 10° · غايم"
+          "value": "20° / 10° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "11:49",
+      "updated": "12:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "11:49",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
         {
@@ -150,18 +150,6 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Mon, 28 Dec 2026 22:02:20 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Mon, 28 Dec 2026 21:53:37 GMT"
-        },
-        {
           "title": "التعليم العالي: طالب بجامعة الجلالة يحقق المركز الأول على مستوى مصر والشرق الأوسط والسادس عالميًا في برنامج GCI World…",
           "src": "جريدة الأهالي المصرية",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93aUFtVGZJNlVya2I0bnk4MW1meUFVRzN5bUJ6Vk5SdG5BcDFocmxrVG9XeGpuUkRzTU1jckFtN05rQUllMGV2Q2JkTy1na2VH?oc=5",
@@ -172,14 +160,32 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUW5ZRURTRkZzTTZzc3RUajQ1eng4QTUtbkFYbE0tQ3NZa1lEdDN4SWQtQVRwbURlbC1YclBnNTBwWEJtdzQyejZYeWFRVmRwNzgzTVhGN1Y5RVRBdk5YQUxXcDVNSzRvUjBVOHNZME9ybEoxUkN2dDRYY1Qzc21keUhpZDZqX0lKaEl1eEU1NC02c2pXcW0tcGtCYjUzVlA4UEx5bXNrR0liT1ZtM3BIdnB3SlJXMUJLSDhlQUI5X3VuUDlvdXQzcG9pMjhYMGNHbURnVVcyX1pnUlR1UkJhLWR3YWQ1X05YMkk3X2JIczJaU1NqNDBIYl8xWWxwRG4tci1YMFFFeHJydWZxUGFQZ1JQa1pxeTQ0cFU1NWFSai13ZDdEUkU4WWU4bEl5WUpYcGhyc2xidmpjemhRNUthWm9kcmJDMjNRZk1JSWttMVFhYUw5ZDhLYjZ0WlY4MXhuazJIMHU1MDBWSHdOOThLcl9MclkyTVdYLWNvV0p6dmc1dEF5WGZWNU9RcE53bnEtQnllT0VfWnphSHJfSFpma2d5NWpTNFkzSjJlYU5ubnFmUVVkb1FzOW1sdWZoQzNYUWVobXVEaHpIVWI0bkk0N2VfV2NXb1R2Y0RCZGdnYk52bG80S2laN3V2YXZQMU45WXMzNWZFYw?oc=5",
           "date": "Mon, 28 Dec 2026 15:27:00 GMT"
+        },
+        {
+          "title": "وزارة التعليم العالي تنظم ندوة \"الطب في مصر القديمة والحضارة المصرية العظيمة\" بكلية طب قصر العيني",
+          "src": "جريدة الأهالي المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByLXMzWUE1U1VEUVRHb01wenU5TV9uOTlkTWtUZmdKUi1KWldUZWhYdW5KeUh3cmVLazZfb0s4b0o5cTZLWFdSeXd0S2JjYVp6?oc=5",
+          "date": "Mon, 28 Dec 2026 11:20:22 GMT"
+        },
+        {
+          "title": "\"أمهات مصر\": 2026 عام الطفرة والإنجاز في التعليم المصري",
+          "src": "الأخبار المسائى",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
+          "date": "Mon, 28 Dec 2026 10:41:36 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "11:49",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "لدعم البنية التحتية.. محافظ المنوفية: 50 مليون جنيه استثمارات لرصف الطرق بشرق شبين",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYVc1TnQ0RUlST2FSV1BZcjBFMWdKbGJPOFphQk9FOUs3NDNNN2pvc1B4VXhzQWF2T19JcmtycF92VG5xRWh6bkFJVnY3VmEwSGZBMnZ4SU01UFd1aUIw?oc=5",
+          "date": "Tue, 29 Dec 2026 09:54:00 GMT"
+        },
         {
           "title": "50 مليون جنيه لتطوير ورصف الطرق بحي شرق شبين الكوم خلال العام المالي الحالي",
           "src": "الوطن",
@@ -209,12 +215,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SNzI3MGI2X1pfT1RkTzVfaDRhYWl3VDcwNUJZbUVNX1FGLVlwNHVkTUdFR01Bcm50Q2RvOV9vTmMyWUNPUHc?oc=5",
           "date": "Tue, 29 Dec 2026 08:18:06 GMT"
-        },
-        {
-          "title": "انقلاب سيارة نقل محملة بالعمال وسقوطها من أعلى معدية في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPR1MzV21wWGpPRDlzeWYwWUhsUURaSEp4cFBMaElsa1RJa29leG9ORmlZOVhxUktuYWlaYzZmOHZYUGhUUy1YUTBEbnFVelF4UmVhbHRWMjNwYWdKQmhN?oc=5",
-          "date": "Tue, 29 Dec 2026 07:47:00 GMT"
         }
       ]
     },
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6367.0,
-          "bid": 6344.0
+          "ask": 6384.0,
+          "bid": 6361.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5563.0,
-          "bid": 5543.0
+          "ask": 5582.0,
+          "bid": 5562.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4763.0,
-          "bid": 4746.0
+          "ask": 4780.0,
+          "bid": 4763.0
         }
       ]
     },
