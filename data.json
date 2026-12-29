@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:06:54+02:00",
+  "generatedAt": "2026-12-29T07:50:06+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غيوم متفرقة"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "07:06",
+      "updated": "07:50",
       "source": "Google News",
       "items": [
         {
@@ -131,17 +131,10 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-29",
-      "updated": "07:07",
+      "asOf": "2026-12-28",
+      "updated": "07:50",
       "source": "Google News",
       "items": [
-        {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Mon, 28 Dec 2026 22:13:11 GMT",
-          "tag": "بكالوريا"
-        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -171,14 +164,27 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
           "date": "Mon, 28 Dec 2026 10:41:36 GMT"
+        },
+        {
+          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
+          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "07:07",
+      "updated": "07:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "شاهد عيان على وفاة مسنة من المنوفية خلال العمرة: شافت رؤية قبل وفاتها",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KTHFQZlpDV09Qa1dyU29PUlR3MEVtaFBDOHhlNGlkRk1yYk94SGRkLXNzYUJsQmdQQmxBYXNYZkU5TlZLamc?oc=5",
+          "date": "Tue, 29 Dec 2026 05:20:42 GMT"
+        },
         {
           "title": "«زراعة المنوفية» تنفذ إزالتين للتعديات بمنوف وتكثف الرقابة على الأسمدة",
           "src": "الوطن",
@@ -208,12 +214,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQWGZjZjJNb28zeDhzb2g1Z01ZaW9pb0JaYkNZdGxBYlNwTEJBUldpbGhhTF9Wb0xMRG55WG1ya1RqLVJfTEJLVm5tMkt4RVpEYjNfZXJ1ZXRIMWtsZ2RnZHJYVDBueFZad0hqQzJ1bUljc05EcjNYMURVQVhEX1VpQklOWWRDSjBrTlRqcXQ4ZExCTE5BN2FDR09wbnhZaG1nLVktR3ZGRDNMdU1LcUFjYmZxZkhZOVBfbGVKMVcyMWk5eDVNcXJiNW9CZHVBeXZVbGd4UUlhdjJzUGVqVHdiWGVlcTlhMHFQWGJNZENVTS1oVXh4NU1XN2NaQWN2Rmd3YmtrcTJFQk4wSXBkTnNfdjgzMjVaV0tTbVE5WWJxWkZCNU8tZGdHRHRtYmhTbVZwTUllaFpxeVF2MFB6VWdrNGlmeFY4WXFEWXhiOHdBSXMyaUNVd1R1UkhXTzNYVWpLUVU1SEVvb0FpaGxWaHZQQlFUa2ZIN3NuR2Fwc2R3S21YRjFJVG13YzZGaDdlaDI1MVVvQzY4UlhhcjBJR29MVmlvSzJhdlJtUG9uenVEdHlTUzlGWUYwY0htVWVXbkhRMnRQV2ZNSWYxZHVRTVZPLVdaSUJoQzl1OTBzd2dXSjlkR0NuejZUdGtwUVBWYU1BX1NWYk54M19ZQ243UGh1M3UyYlJ5Y21Zb0UzdEhzOVY1b1pRT1Axc1ctaDgzOVpvWmZBNFBvVjIyM082TTFuX3d5XzNMMFhDVmFZTW84Y1RJRnpTRVNSOXVBYWhOcFNJU0lrTUY1NWJKLXpsbnZLOHZjRkpZRkhK0gHuBEFVX3lxTFBjVjlnMXhBRVk0d01KcGdfekRYZW9mOVdoT2liZ2NucjJybXhDbjZrTnkxTWpaV0FNNTB3VUhEenpVdHhmQWotdWttaTFKclFIMVRYUDRPVnIwOFVjNkxYQXdVTzlpN01jbThYaFB6TjhmUzRKdktrc1NaVXJPX1hpdjZ6TFlnemQ1TXN1cEVoVnMtTWtuVXpXWTNZWnJ3LWtxWkpJVDR0SFRiNmlXaUNXZ1BtSmFvR2l2TVl3eEh4SjlhQVh0XzhCbHc4TUxJM3hWTnYxejRWenpST0VNUkI4R280Wkx4MVNoeGo0N19NUDVrVFV6ODNtc2lZcHBzM2JvY2pfVThuY1Y4a0VxREVPSXg3N25MeXlpWmNuMW93WTJvV0RFSVNDOEJJSUZ1b0cxUDg3RkE2U0hTclVmQ052ajBBN1pjNktUTV94WWxaLUJacmUzWTR2UFZhWnh3S3NadlYtTE0yQU9GdnRpWkR4Z05HMklGV3VRM2M4SGFlM0V5VENMb3htVFI3blNvSUIyTjFXQ3FTYVZ0YzJpd2x4WnN5UkpqSGNlUzF3NS1TSkprUkp1bWFtN190NDhsRXhfMDRYWWVPUndxNWpkRzhLVEZFblR0SVBnWVlBam5FYWtWa1ltNkVwejBxUk5jYms5ZXYzU0ZWX2wzbXBlMXdpN2RDLXROQ3VjYVNvSFE2N2EtSkZnT0NhWUd3LTRMSndOS3JKQ3pVME9QSFZaR2RGN2sxS0ZWNE5JWE40UVpSal9mbVU4M3liZTJRS2QyZHRNZFJKVUlIOTdLWGJfZlR0b04ycmFuZVNzN1VyUHc?oc=5",
           "date": "Mon, 28 Dec 2026 21:40:17 GMT"
-        },
-        {
-          "title": "السجن 10 سنوات لمتهم بالاعتداء على حراسته داخل النيابة في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrOUVvbGJ1QUdHRzROU245RlhyWWRYbVUydk52OVZ2TkhmU1hKQUx6ZkhZM0wweWVzcmJHN2Uwc0hOcEJfZW93?oc=5",
-          "date": "Mon, 28 Dec 2026 21:40:00 GMT"
         }
       ]
     },
@@ -224,18 +224,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6360.0,
-          "bid": 6337.0
+          "ask": 6367.0,
+          "bid": 6344.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5540.0
+          "ask": 5567.0,
+          "bid": 5547.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4761.0,
-          "bid": 4744.0
+          "ask": 4760.0,
+          "bid": 4743.0
         }
       ]
     },
