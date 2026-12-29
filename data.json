@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:02:08+02:00",
+  "generatedAt": "2026-12-29T15:55:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,27 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "15:02",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المنافسة توافق على 4 صفقات استحواذ وشراكة تضم حسن علام وأمريكانا",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQVnRZNHFGVVBGUUpFcnJLLXBNUFRDOWVYdGdzTlI3QmVkUXgwTjlucFZWNkswVTVrSzA4Sm9qZEVqR2NHUXU1YWdvVjlIVkhNYTMyUTI0OTlQWHRPMEFwNjRHVEtYY3Y1RlRfeE15RkEwdmxMWlE3d0RZTzVwNkY4LVpDMkJGVVQ5ZEpsUUtfNEROZC1XbmczT2U1MFR1YTRBaE0wNnotZTlwRk9ZaHRyM3FNRVBpT194Wi03WDBlU1d1SE9WTU50M2NPdWFRQlBJVTRrMmFsMF9RWlhfY1V1Q0pmeTdQZGgyTnFiSTc0RUVlbmUzZlpYNmhXc1pBT1paX2tMdDlTZ1JTbUxxZTBWVHczVEtwSmtUdHlUcFc5TG9lWWZhcTVMaHRHXy1zNlFMWEpmUTZnSDdmLWJvNkZKRFZYcXYxYUVESXVJdkR4NXkxaks4TXdkeUNIQmczc01ObW15RGh4OUxiRG5fN2VOVy1aSWhtSkRvaFItNmFfcWdKRnROZXgwSDRUb0NSZVEyZVl4S0M0R0R1aFc3SUhqd2tQeC0wLWRYTmE0U25sRzUyZzhvV1JoUC1EZXN5Q1pfYm1KdEZ2bVhPUnAwajVKUVBJU0FGWkVlWE9DamtjNE5TQlJnMXV2NHk0TUNYNVBiTFR3aTZlZVktUjl0c1JuZFQyYzZRYmR2TUc2bTU1S0J3VU1nMjc2bld1eFpsRVVWbE8xbU1rSFhjZHd4YWQxWkJwdkxPZw?oc=5",
+          "date": "Tue, 29 Dec 2026 13:23:27 GMT"
+        },
+        {
+          "title": "حماية المستهلك تستدعي 100 مركبة «جينيسيس G90» بسلطنة عُمان - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNUzhVd3RmNkxDZkF6elJ0dDFQN0ZKU0hBYVhiMlQwbDVxSWZTNHdndnkxTXhlb0h6anRBZmkycFJKRF9tYTBTVUZuNlhaZUd1OG1tYloxZDBnTXBVUS1fRmtINDRZRnlZXzg4WEVjT1hRdGNsMGxnWmRwTnNDSmpmcGJUbkdCQkZhU2lyaUFOSnA5a3Z3bjlmQy1KTG81c2RZMXlVSkxqLWN1QVNLeHBZQzNBa3lMSkdsWEx1c1k0Zm93NXUySlRHSjhvX1JFRTdOUkhwNE9HNmdTRDBJalVLWGU5Z2FPX29TRjFCSUQ5UDlCRnNLdmhlTktjNmIxRUE5aWtwbGtZOVRvMktzZU5ROTc1V0JQVEU1QUZUelF4d1FFaEJWMVBjcDE3X3dXVXc1TnFsN1lWNGliREdleUtzX1RycEo5MjhMUUU3NDRPRzFwUjlNLXExSmFSVkFERXBiQng4ZFZKLTNzWHZwVk56c0laYWcwcWhncmo4alFjX0dHVTlueGJLOTBuX3BBQ200bERZb29EMUZ3S24xNWZ2bU1FdXo0QQ?oc=5",
+          "date": "Tue, 29 Dec 2026 13:17:30 GMT"
+        },
+        {
+          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
+          "date": "Tue, 29 Dec 2026 11:45:30 GMT"
+        },
         {
           "title": "ضبط 1222 منتجًا مخالفًا في منشأة تجارية بولاية السيب",
           "src": "Howl.Link",
@@ -109,30 +127,12 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2hUVWo4UEljRFNJRENlbVJ2eUZkM1ZIWEJrYzRuWXFmQUYtVkVoWmFaVlg0MWZ3R3gtYnR5NWtjRWMtZzk0cHBNVUo4RzNuQWhrZi1OTEhTNU1PbjBHMTBmZkxlUFlQc0JRLVdnMVNHSndkQWZQdGFWV0NZeTFHY1RyUGFiekFyaUx4RjE5VXJmS0V2ZU51RFRFZXNwSUNGRGk3SkI2RmtBZWE4cWFNTHZfWjg1RW9wbUJ1Vk01cmNNRUx4d3o2T01meFZ6M2EyRUh5RzNEMlo0eldIbUdEZnhSd1c5MHVwZ01wQWIyZi1tYVVmMTljdG1LNjdtQjFsV2YtS2hvY0d2cGEtbmtVM1pHOFA0VjlsYUI5Q0ZOZkFWRjUyRzQ1TGJwalJseGZ5MV9hXzVXRjNYdnd5emxWdlBLV3A1UDB4RmF0dkpKU2dxRFkzemMzU3ZmRXJiQQ?oc=5",
           "date": "Tue, 29 Dec 2026 08:44:18 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» في ألمانيا ينذر «ميتا» بسبب بنود «ميوز» القانونية",
-          "src": "البيان",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zMkV2a0hjNDFwLVRIU0w5d3FiSkQyMWtCLUlvLW9leHo5aXNZX2xWdGtmeEtSenptbzNNb181MndDdGxHRGQ2WlJTMVZpQlktOGh1LTNvcE5sT0lyNDA1bGdRRUpSWlBZMGJ5TXB3?oc=5",
-          "date": "Tue, 29 Dec 2026 08:29:00 GMT"
-        },
-        {
-          "title": "وزارة الصناعة والتجارة تتخذ إجراءات حازمة بحق منشأة لبيع الأثاث وتغلقها إداريًا لمنعها من استلام طلبات جديدة إثر تكرا…",
-          "src": "Alayam.com",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMWEM5UVkyVUdXMVM0VjFBaGdvRGlTWExzYVZEM0pRZ0N5RUcwQU1OVmR3M1RkaEJLeElheWxaVmVmU0tqeWg1emJIODBxTVZZdjNoRWpjanVJUl9nVUJXalkzcw?oc=5",
-          "date": "Tue, 29 Dec 2026 06:33:51 GMT"
-        },
-        {
-          "title": "وزارة الصناعة والتجارة تتخذ إجراءات حازمة بحق منشأة لبيع الأثاث وتغلقها إدارياً لمنعها من استلام طلبات جديدة إثر تكرا…",
-          "src": "جريدة البلاد",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN05iVTcyOXJXVWNySzJOS2ZBRUI1WUh3VnVFM0NUckYzaDh6cHJSckNDSHdQbnlfdmNWTHdJa2VIWHJwajlsUFpMcFJ2WXQ2X3pMSTM1b3hSYWNrQnBRNmd3NHQxVnViQ0NQbjN2alVCdw?oc=5",
-          "date": "Tue, 29 Dec 2026 04:57:02 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "15:02",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
         {
@@ -144,7 +144,7 @@
         {
           "title": "موعد تسجيل استمارة شهادة البكالوريا لطلاب الصف الثانى الثانوى",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB0gGIBEFVX3lxTE9SOXRMM1NMd0ZycUpLZkIwRlJ3ZnRyTWlVcDFYbG8tOVc2czl6dk9qallMaGhDUE0tdmN0U0lMcTRUMjVObnZLRTVHa3RGQXlBUW1sZk9yMnp1OEtMa2I0V1U0SDY1ZGpuZ09oWkliX2hSWGMyTW85LXpGNE40OUJGcDdpS1BFODY4XzJ2bmp1TjN1dHFsQ2FwQ0JwYkZuWVM2Tm9rNWxEVnNnREtLTTAxeWVScFVqM0MwdnpjNmFTN3ZjUTduLVowcmxjNXEweGhINlRtb0t4VXE4c3JGV0xEb3ZSLVp2ZlRrbUZhRFdHWUNSOUFrMFI5anBpUVJpNXBoRkxpUnk1X3phcUpMNEwxMUo5RF84cEw4Ulh5Y1JIZnNPSWRsY2FrMmJlUEhIZWhZdWtyZU9KV29hTFllT3JpNFpOLWtZaEhOWFpFdC1GTkdGRWY0Q1Jqc0lZTm9IbTRTSDZLWkVyQmFwTlBuMFVOWTlrZVhqSDc4SkM3UkZwRklPSENEQnhad3lLQjdHQTlUeWhzU05Wd2hyLUd3RUNXVFdWeGQ1N2xNSVBGT1VQb2xRd09nQ0J3RHZwUnlwektwMkxiVmU5ckZzZkZiZVpBdmRIbnNSNWdDLUtpMk16M3RwalQtV1l6bG5md3F0ejEwX0s0My11WVZtV3pGX1FOT2xXcnhEanQ?oc=5",
           "date": "Tue, 29 Dec 2026 09:01:35 GMT",
           "tag": "بكالوريا"
         },
@@ -153,6 +153,13 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPSjJJVjZSWTNLOFZtVTR2MWJHX01rbWlGdUtTZ2hCV3RKSWJlZjlzNHFhc095WTJrUHQ1UHJOMjBuY0NmWDNPZVhwVDlodEs5aXlfd2xfZWRWTzRsVjNoclVQU3dSeklIaGVuME0xRUNRUVFzQkxnc0NITkNzX1pESzllY1JvOWljQ2ZGNjROVm9HcXNBemI5ZDdQS1JxMTFibFJONTY4YVVjdDhNT2RQMDFNak1lNDh1RGN2cjVNSUpqZF8zMU9mNUlmeGpLeUlzdWkyYWtfWk1MaXRraU12QmhqRlNJMlBCQ0xmbkZ6cUpNQ25Fd1hmX3diYzVucjZCazhnUU5NdENSUXQ0Ulp5SU50dkZ1aWNWN2pjU0YtZFFxdTgtVUpjQktScGVQek9zY1RMM3pINktCSUdNY29jdFh6aU95TThId0JoMWNpY1lVajFPd2xtRE9PLTc1VEYtbm5TVVQxakc5NW9tb3ZqNTZ2ZWllSTVXNmtOTE9pZThSX0h2WFpMNzJ5OHhxWXhld1pSQ0NGLURySWptWi1XNEhYTkVqelJoMURNaXJwUnlxTVVGb05HT3lOQllYWnQ5MnM2S216TmFQbUtpY3dwbnpadzNkMEtCYndLaXA3bWIydFdURzZucHZXRElWTEZER1ptWWdVS281OUo0NExucE1YUG5QdEFhX3BwUHNueEduRHhuVmJ0Qms2X1Yxa3E1cDltZ3FQV3AtX1h0bTgzcTFIVV9wejdvYzJ6LVFaeFF6SUhqX1R1M1FlMTJVWjFMdmJ2aF92QmVxeG8wcXBZaG1ueHcwQ3pQbVFxa0tuY3VMR2xKOE9PU3BDOFdzWnI2cUF2cmd0TDgtSVlHNmhEQVI2dHQ1QnZvZ0poQk9zb9IBmgVBVV95cUxQdkxETTdVOEpGajZSQWFVQUpBeWhUeXJ4NDZnZ1V1R0tQWldWN0I4aW96RDhieXF2Q0pMM2ZuWHAtWGVRdkdEZnp2bWJfWkYzdEM0MXdmUm4tbS16dXNNVjM3cDBBTnh0aXo3VUFrZDdyMjdvdGI0VFJXbzlZZjl2NHIzUmdvOFZVNGluZ2J2azdVZm5oR25BNUc0WjJibG1EdTRXUXpEOHNxTWluellsM2NKZjR4QlYxSG5Sdl80NkJjWjNsQkxVUDFCOGZ2ZTJjMTI4djdzTDNxMkRLTzRHRlMwOFNiLWZuVVdwdnJTOWY5OEI2ODJzaDlGckNUOG54VXBCSmloblVDRE9Lc1V2TUxXOTY0ajJsREZ1RVd4bk1lWWQ5YVdRYmV1UDdPak5FUHplS3hLN2piUG1MaGY1TnNQbUhQcVRDUWVtdF9ySjBmTHgtY2puNlpRd3oyWjRNT1Jid1BxRDZkRjNaTHk4bUFUNTBBYjZPcmdDdG4zRHoxZlF6WDRURkdwbWVncXhrdE9KVTktbFJKUkc1Tk9INnIzT0tGTHdMT3A5NlNYM0JoOE9YbUlKMDJCTndVQjFtam9DLTdub1F3Q29FRnExZjJTWVNYT1FlT3R5NDg0UzZmcmVZeElBOFRPT1RHY2plSG9uRWRYUTBMTUtzUzJpa0g4cmFkSmlGT1dRd1NKYlZRdmlPZk1zci1nUGtQeFNlQnZzU29lWEpCb3Utb01LS3VnMmVBVzRqS1hyTjAxbEF3b0pHZ2QzY3lxSENld21qN3pMem1OZjU3VVJzVksyQnVHTUh4T1VCYXZacjktUXA0d2E2aW1CRkZ0UmJ3c0xodE9vOF9rWDMtUWVHcEdRR1Joc0wtYUxUb1E?oc=5",
           "date": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Mon, 28 Dec 2026 22:13:11 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -166,55 +173,49 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Mon, 28 Dec 2026 21:53:37 GMT"
-        },
-        {
-          "title": "التعليم العالي: طالب بجامعة الجلالة يحقق المركز الأول على مستوى مصر والشرق الأوسط والسادس عالميًا في برنامج GCI World…",
-          "src": "جريدة الأهالي المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93aUFtVGZJNlVya2I0bnk4MW1meUFVRzN5bUJ6Vk5SdG5BcDFocmxrVG9XeGpuUkRzTU1jckFtN05rQUllMGV2Q2JkTy1na2VH?oc=5",
-          "date": "Mon, 28 Dec 2026 17:19:38 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "15:02",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
         {
-          "title": "التحفظ على ميني باص بعد ضبط سائقه لتحصيل أجرة أزيد من المقررة بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HRVFfMGVZeV9odmt3cUt6Sm83YnEySWVKTl9pWUtkdHJiMUJxWEdLV0NsYTgxTnlvc2I2dVZpS2dxWGhqUm84bUtOSFgyWjFySmx5S1d3?oc=5",
-          "date": "Tue, 29 Dec 2026 12:56:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد أعمال الرصف والتطوير بطريق مصطفى كامل البحرى بحى شرق",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVXFmQXpSRW1UWnh0T2c3Z0dibVdnLTBRMlB0aldUVWRMdGFrVVZKLTQyRjR3LTFoYWoyMG9LUzVIZnVoaFNR?oc=5",
-          "date": "Tue, 29 Dec 2026 12:39:00 GMT"
-        },
-        {
-          "title": "ضبط سائق ميني باص بالمنوفية لاتهامه بتحصيل أجرة أعلى من التعريفة المقررة",
-          "src": "صدى العرب",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZk5pUXJLaUhjdHNiTjFNVUZfdXNvYVBsU2tDcV9sZ0pRbGppNVBoN2djSWtWZVB5NzhXbnZiT0pCNUdCektiRQ?oc=5",
-          "date": "Tue, 29 Dec 2026 12:33:00 GMT"
-        },
-        {
-          "title": "إصابة 22 عاملا من أبناء قرية دبركي بالمنوفية في انقلاب سيارة بالبحيرة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uN0FjZ3pZX2ZQUFRQZ3lYUFJLWl9lazRfSmVaQ25VQmRGX2hZcXlrOE1kRWM5ZXhBYURRZ0U0XzlHdXhxSmVn?oc=5",
-          "date": "Tue, 29 Dec 2026 12:17:00 GMT"
-        },
-        {
-          "title": "طب الأسنان بجامعة المنوفية تقدم 93 ألف خدمة علاجية منذ بدء تشغيل عياداتها",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPWjg4TWk5X1M2cUlqQzl5eTZoT2h6ZThPYXVlbEtuSmxGUFBjYTNwRDlVNGVfSHd5RGEwRW94bUkzR2xVSzFNRjlTS2wwOVpxUVN6a2ZYNHZRNlM2Q0l2cnoxa1lGRUMwekNZa1VzT2N5ODRtWERwWkpDemFzaFJSTUphejZZa3hjeVRFQ2I0V050aXRxUTZYZExlVkIxeUc5akI4aUx3ak1reGtac3VSdXRmS3ZseWFIZURsZEZYTmJiNzRYb2J5X0FvcVpUUWtPbEp5LWN6bzJQTDltS01pdG1haElXTUdWNlBJWGtlUlJYWDNYOVlRb2I0RTBDdEJZUk05TTMyYXhjV2dVclRVd1BDcjB2TkhXNVdOUTFKY0RieXN4MjIyOTJOcXJkdEdMYkRyUWZsTW5jem43cFlMU3lqMUcxVUhPUFJwQ2ktQ1BHWk8tNjBxdW9WdVFRUlNrVHRv?oc=5",
-          "date": "Tue, 29 Dec 2026 12:16:49 GMT"
-        },
-        {
-          "title": "​المواطن أولاً في المنوفية 7 مليارات جنيه استثمارات وإنجاز 1609 مشروعات بـ«حياة كريمة»",
+          "title": "\"أوقاف المنوفية\" تكرّس قيم التعايش في صالون الأطباء الثقافي",
           "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQlE1UjVETWJuMUo5SklvZ293LWJoUEQwSEZka3Z1Z1hRRmRJT2ltbmo0Y2lkbkJ0Q1RPNTFOc1kxdkpwaUh2RFB6bHZMQQ?oc=5",
-          "date": "Tue, 29 Dec 2026 12:14:44 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZZFRzM2FaZHpoOTQwMlhlazByUVpuWkFiNzRLdS1FYk00VEdtZUlfaW1fR0VzRTBNMVdXcHhGRjJINFZ4V1BpcGVpWnI3dw?oc=5",
+          "date": "Tue, 29 Dec 2026 13:51:50 GMT"
+        },
+        {
+          "title": "محافظ المنوفية: تنفيذ مشروعات تنموية بمليارين و650 مليون جنيه خلال 2026.. ومشروعات بـ 3.92 مليار جنيه في 2027",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zeWhOUGpTSk1fNEExQ25hbGZhX2hkSlN5QmFKVk9GZWNHYi00QzVjX1BFRmhmSGpzVjR5VEdhOWtwME14TEJsVGhzdV9tWTZVX1E?oc=5",
+          "date": "Tue, 29 Dec 2026 13:34:05 GMT"
+        },
+        {
+          "title": "حملات تفتيشية على أسواق المواشي والدواجن بالشهداء والباجور في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ReG5NUXZYRnFscmpnRHVsbGFmMjF2WW1FQVZJYkVnUXYzbExjWDUwUjhqWjdSeDZrdWttcTdXVjBZTmhTakZuN2JILUVUa3luVlRoM2ZOOEJtSm1KaElN?oc=5",
+          "date": "Tue, 29 Dec 2026 13:33:00 GMT"
+        },
+        {
+          "title": "وفاة والد الفتاة حبيبة حزنًا على رحيلها بعد شهر من إنقاذ شقيقَيها بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNM1RqbjZ2ZnBrTUpOV3BDVFZ4RDV4MHBFSnA2QzEyVW9OVWw3S1lzR0NXQUFvVFp3NENJQlVUeF9DdkNQcG9vOFdwb0ZhaUN4U2JmS3AzRVRSRThVRG5oa1ZXRGlkOFZ6Y2pRdjhxSEZRc2daU0VRd19LbW0wUk1qa0FLUTFPZ19iR1dvRGZRTU55TVB6VlVOSWNFTTdKZ0ZmUVgtalhFS2R4cU9wdjNFZ2VnOHppalNDbE5IYlhKRXRzQklhckE5VGlfQjJrYWdZYkEzVF91ajMwVnU4YkktdE1ZSDgzVWdSY2RUeGVrTWQ0TGgtallYUGd0UW05cXBTR01JNm1lMUZxLXJoWTN1RlhQOVptV1JQR3Fzc1RPV0oyMjJfanhReXY0NlBfdVU3anFWcUJhaXM3QXBldjNmblR1aDZYbV82elVEMFgtVDg2bUUwLXN6Skx4b1czeDVrbjNNbXhOVUFjMFQxWnp3aWQ4ampMSHdTTFZPa19OR01jM2tlQmg1bXRlTHhYbGpaX2VjeVpRaHBkQ011bi1iRXRqbzd1LXpjZkhnV0psMy1LRmJEVllTWmJjWng5OTlsVUtDWkZDQ05Ec1N3dDdFQVdBTlFheG5lUnRONzdGbXNWUUw3X0E4SFp2MUtmY2ZPcDhyWlBhSGo4d09fNTJ2cGVoU1U3by1zc1BodEE0Y1ZWeTZFSzM4WHNOSlFrTGpMeGtSYl9JV1poR3BmQXZESFZWVU56bDhYQ0FwZGJuNjlXMlFWc2d1bkxGYkNwT0pjQjhzTlFRa3JjTGhOUmdONDdacmRDT3h1WWdpaFEzTmx6S0nSAfgEQVVfeXFMTm9FWlUzWmQxcURmN3k1cE80SE1PXzdwaVN4Rm5Tcjl0TU5rX0V4V2xDZEVjRWJCMy1UMzlaVnJpUzZrcHJRakd0NHJlNTdOUmdUV01PNXV0aUdxbUt0TzJfT0NGRDlRYUEzT3VTNnJsRFcxRU02dTVFMjdSQW1EZzRyUm9WNnk0TDNYNi1GZURfYWZraUFpb01Zem9SZFU1elZoaWFmckM3X2FzUVFhcVRqdFctNHJmSU1WTW9DLUI0ajBnQ3o0cGRRTmlkaVE3b2FiRjNuSVFxczVwRmtBeFlsNnE0WHVicUxRNFhqTzh4MEY2VG51QlpseW4tQjNWQ3JHeVFaVUVzOEtvNUlMQ05DU1JnZzlsNUYwS3JpU3hraUM5Q2ZQalNpYTU3OGltYWh4a1VHZmxVV2pLX1k5eEFDVThWd2hOamp3NEpySGNOcjlycFV1ZEcxelRQbXk2My02bV9mVzkxVXkySGJ6WXNfb3J6SnI4RDNTME1qdUc2RWc3VFRRVm1rX2M5Uk1POEhNcG81M1hkQWRMR0lJNENKUE5xalk4cTQ0eW96R2otV1p1cVloWVJoenhEeUNoMjlTSThQeTUzaGVPRmthNm5XeUdRb0tLNDRnTDN4TkRRWktfYXZuYXR3RDVCWnUzMjBQTE1ULTRvVWdaTzZyWlFkVW9wZnJsMUtsckFHbjR0dWloc0RVQlhiZzBPT2N5Y2RSSS1VUlBjaVVfOHR1UVg2bEZfdU1FeTRCS0pESEZrNlRVR3JGa1V0Nl9wN2dtUDk4enhEUkstaU9GYjd6UU5yaDBZMHhwZXFyZjJmWUU4UU1zTkliUTA?oc=5",
+          "date": "Tue, 29 Dec 2026 13:30:52 GMT"
+        },
+        {
+          "title": "صحة المنوفية تكثف ندواتها التوعوية لدعم الرضاعة الطبيعية تحت شعار «حليب الأم.. درع الحياة الأول»",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKVmc0UW9XUEpobjV3aEE3Ti1UM2dZYnlJVVM3NFktLVBLN2hULVJzTDhVajhBUDJTdGhtemJ2ZFByaFVkQm1z?oc=5",
+          "date": "Tue, 29 Dec 2026 13:10:00 GMT"
+        },
+        {
+          "title": "بمشاركة 720 أسرة.. تكريم وكيل صحة المنوفية خلال إعلان نتائج المسح التدريجي الصحي لعام 2026",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwajFYNXdvUFNWeWJHSm1TRThzWGxUU002MFFyQzN0Y2dMQ09rZmZOUUlYQ2c1NWE0bEdGMFN1U0lJaDlYQlE?oc=5",
+          "date": "Tue, 29 Dec 2026 13:05:54 GMT"
         }
       ]
     },
@@ -225,8 +226,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6367.0,
-          "bid": 6344.0
+          "ask": 6358.0,
+          "bid": 6335.0
         },
         {
           "k": "عيار ٢١",
