@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:06:51+02:00",
+  "generatedAt": "2026-12-29T03:04:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "02:00",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غيوم متفرقة"
+          "value": "11° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "02:06",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
         {
@@ -105,34 +105,34 @@
           "date": "Mon, 28 Dec 2026 21:32:00 GMT"
         },
         {
-          "title": "القضاة: تطوير منظومة الرقابة وتـعـزيـز حـمـايـة المستهلك أولويـة وطنـيـة",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPXzZQa0k4ckhSclplVG1reUF5QUxSTDlNQXpLd3BSWmoweVdQTnFVeGlTYzdzU2JjUnZOaTBCcjIxa25icDh1QXpic0dvRGkzY0xmUm1OdGR2eEJTMW16WGpGWlhwdzJNSXlnbHliYy1rRm50N3p6UUxTRFRZdGF0QlBKSEFUYkduYjF3SnhKYXhzQTFwNGNDZ2EtNHZUTnJRSkZyTDd0dGtZd01EVVFTMFJCenQwQmQ3NEpFa3ROQzBHZHhBMHZRdXc3VTJXNUg2MFItY09UY3JpYkt1Q1RoTjVfcHFkdGwxWXNIRkd5V1NwcDBQYzNqaEQ3YXh2U1hzV2IyZUNpNWNObHFBXzBJUURRQ3dnLUVrX2pjRno1TjNKOVhwV0pHNzR4SFc0T1h0ajFKQ0Y1ZFdUTGtpZTgyV1Rzck5sRHhoaktIa3U1V1NmWHBuSGRZNjI5dUItZHNmSlBZbXY4SU9BYkhzbVhJNnRoYVNxN3Rlbnp0c1ZUdGMtRUd3TEd2Y3RUbEg2NDlUMV8yenB5SVVoTkFsZF9yRWZFWXJqVnYxQzlwMDJUZW1DcGdQUVJnREhNWDJJa3J6ZFBqRzNkMlFQa0NTNGl2czItWjRJb3ZiTkxxclFEYlEtcGlsdUtvRl9BVmdXYjdJTU5mb052b2c4Smg5X0dySlpmRjB1Q3AwanpsNERTa3NkQ2oyWjZ4cUFNdW55VS01Z2p2SWVaZG5VT2g3Rml2QjdIYTZXOHZwaTFLR1RBZThCenZSLUVKM1VMQzg5YlVTWWI4MGl4OFM?oc=5",
-          "date": "Mon, 28 Dec 2026 21:21:46 GMT"
-        },
-        {
           "title": "مجموعة ألمانية لحماية المستهلكين تحذّر Meta من شروط وكيل Muse للذكاء الاصطناعي",
           "src": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
         },
         {
-          "title": "وزارة الصناعة: معظم شكاوى المستهلكين ترد من القطاعين التجاري والخدمي",
-          "src": "جو 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ER0RDdXUtalhxU0I5NEN6QXRTbGZRY0JhMkE1Q2J2WnBWcGpkV3lCclVGZi00NVJ0cFhOSFJnWlBlNTNDdUE?oc=5",
-          "date": "Mon, 28 Dec 2026 19:25:12 GMT"
-        },
-        {
           "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
           "src": "الوقائع الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
           "date": "Mon, 28 Dec 2026 18:53:56 GMT"
+        },
+        {
+          "title": "عروض نهاية السنة تتحول إلى فخاخ إلكترونية.. “مرصد حماية المستهلك” يحذر من ضياع أموال المغاربة!",
+          "src": "كيفاش",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUFg4RTRoZ29ENlZiUWNBODEycDdhdU1GdnhreEx0UFdBNnF6dmZ2ZVloTFF4dldMcFRtMHRtNkY1ZWtLbDFZaWYyN3RtbElTMVZyTzJ4ejFzdVllcmpQTTg1UDNUWVBTYmp5djB6TDFYeWxHbmR4eWl6bUZwY1VTaXNOTTdYQjhwM2YwRXItSGZHSE5scGpPNU5VV3hQOU11WUdOTnVSLUozUFBWUmhoREZYcWVPRFZ6YkRpaERyNU4tcFR3NHlWSWhSS2tvMEZnY3FWMTZkd3RUclBjZEdXTzBRQTBmUTIyMkNSQy0zRGtuclc3MWVhQTVfSFZLU2NHaVVTemNpZ283aENqd1JiMU9VMV9kLUlTVllrX0owTkw1MlpCeENaVFpLakVoTzhqUG5PcWctaU1rbE10cFNqOGctUENnNXZBUHc?oc=5",
+          "date": "Mon, 28 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "title": "4 آلاف شكوى لحماية المستهلك في 2026.. و27 مليون دينار قيمة المطالبات المتعامل معها",
+          "src": "جريدة الدستور",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
+          "date": "Mon, 28 Dec 2026 17:03:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "02:06",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
         {
@@ -175,10 +175,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-28",
-      "updated": "02:06",
+      "asOf": "2026-12-29",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "محشي الشتاء يبدأ من حقول المنوفية.. المزارعون يكشفون أسرار موسم الكرنب: أرباح جيدة وتكاليف أقل وخصوبة الأرض سبب الإنت…",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOVGVVZEZNcGVOME1iMnBNSktSZmpPb09aOHJ6MGxJX2FMYU5yeGNlNDR6QUhZM25WdWtpYW5CRXktaXctVU9xTGV4UTdSZ3lXNjRuSzNlVFZaSk1rOTYwcjllZXR4eW44MzRDeHhkME1KUWh3Nm9EcWt3bFRQSHpwUzRtanFQSFBVQTQyNUxxQTdaTmUzeld5SVEzMXZUVFFtcVZUQkR5SmdUWW1WWG82VS12YVlwRloxd1hGbmtmdUY0V2lmcHBtZWdPZ3lybjdDaXdMbkdSakN6dklEWmQzbXUzSEgwRV9aS1JKUXdjRlp3QWNuRnVMRF9JT0h4cjRHakFoTDRPT0hqVFdTRzlLU21ENERsRkdwM094cTBKMzlNd0pEcEhFVlVXQjNGRHVqTjN1b1pfMjR4Q2hYa19Cd3RtSHV3T0ZjU09UOXdYU3E4a1VWQldLelluUWxaYk9hZm1tb1ZBczkyd29GcnRFVDd5WjNLQ0UyWkhMME5JT0FjQnlNajJHaWpQZmlpU3BkUmFjR29aNTJMR2FrX3M4NFQxaE52UlVlZDRlWUNieWdNT0lQdlU4MVowZG9CZVljN0UxUHFIUENXWXcxM05xYVdqWW5KMjlJLTZVWldEMVNPSnVBX1Zja0pQZ0hHZjVYVnVMUTFvYWxaQW4zOG9IelBPcXZ6NzTSAYIEQVVfeXFMTjdWbmJpa2g3V0luM0dMRWdZVzZsUDBPS2FsTGg1QlNKVmUzY19XUGszWklNV2tpOGxYYVM1djRMN3ZvMFFiYzRJNmJCRlh0Ym1rOV96eDRKNU1ULU1tOFE0aTdPbEp3VzV0VHl5NVdxZlBLNHh6ZTVNZGUyV2pCelQ2RjNweG9BWlJ2V0k0eGN2VU8zcEpXclVtc0dZVzZwYjBHekF0NG5vQV9Ib2dXTzZ6ekxZQ3I0amdSaWZOU2VNWmEycjhhYlQzU094N3VPdnlQU2U0VVVVZ0Q2OWNHb1VPZlE0RnBmZHA2bExxRXdKR2FPRlI0dWl4elcxektNSUJ2WHpmZHZMeWpfUnVkdkFmSzB3anBZRUowN0JMdDJ6Zk11Ry1nU01paHk0Y0FqMS01bmY1RGMzcFR0TTNWYUdOVnhUdWY0UE5ybmhEMTN2ZjdXbzJEd3pGa3hGUm93dUk5Vkk2UWU2Mjg3YnRCVzdxMExHWWp5aDdNZm5zRE1mb3VxR0ZtUTJES29yTkh2aXJlVDlOUmF0ZXBHX2lXSzhOS1ZMNndtanFQLTNtblZGb3pxR2xlVmtxb0p1NmlyV0UxSFp5UjR4VVRLTFlhZG0xWjZqOUk5NllGQkZacWM2X09BQU5OMFZZUUs0azd2SzNLRVlCMmpPdnFaLVQyZU9HZw?oc=5",
+          "date": "Tue, 29 Dec 2026 00:00:00 GMT"
+        },
         {
           "title": "السجن 10 سنوات لمتهم بقتل زوجته ورضيعه بالمنوفية لتعديه على أحد أفراد الحراسة أثناء التحقيق",
           "src": "المصري اليوم",
@@ -208,12 +214,6 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ub3hUQTFzYnB5SmJFNXBFTWtNVldycXJBaDhyd2VqbVU3c0M0cEdycHR4NW1fYWtUTHVXd3ZTZXNpRVFXVFRCN1VvQUJYdlBmNUE?oc=5",
           "date": "Mon, 28 Dec 2026 21:21:33 GMT"
-        },
-        {
-          "title": "إحالة أوراق متهمين بقتل شاب حاول مساعدة صديقه لاستعادة دراجته المسروقة في المنوفية للمفتي",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRXBRSGotVV93NEE4LS0zSFhYb0YzRFBLNTlBcUZPRlZNMi1YSkZjN29NM0thU0diT2NRNG43alBCWkxfeWtVZ005N204a3VSdkhEQ29CanFReng0cHZJ?oc=5",
-          "date": "Mon, 28 Dec 2026 21:08:00 GMT"
         }
       ]
     },
