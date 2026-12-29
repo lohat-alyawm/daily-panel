@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:06:53+02:00",
+  "generatedAt": "2026-12-29T19:40:41+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "19:06",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "رئيس جهاز حماية المستهلك السابق: الوعي بقضايا الوطن ضرورة لمواجهة الأفكار المتطرفة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWc25jRlZjU3NFNXhmMzNpRmU4SEhjbmR1N0d1bmZsRE1Bdl9RdFZScHFQamNaNmJ2clZNRGdZemdEaWVhUHVNMFlxU3Q3R21wTWo1dkFaeHdWVENu?oc=5",
+          "date": "Tue, 29 Dec 2026 17:06:59 GMT"
+        },
         {
           "title": "حماية المستهلك تنتقد غرامات شركات الاتصالات وتطالب بتحرير السوق",
           "src": "صراحة نيوز",
@@ -121,18 +127,12 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
           "date": "Tue, 29 Dec 2026 13:00:38 GMT"
-        },
-        {
-          "title": "مركز حماية مستهلك في ألمانيا يوجه إنذاراً قانونياً إلى «ميتا» بسبب شروط «ميوز»",
-          "src": "https://emirates24.net/",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tVngzbFNOSUNDa2RhVEZSQS1mdUR4Rm1hNDZtRm5UandVcDZLbGJHbUdFMnp5V0huWjJSM0gzRldRRXgxYzRpcW15NnVHREpqSW0zdEZ5d1BodzRjVUE?oc=5",
-          "date": "Tue, 29 Dec 2026 09:47:08 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "19:07",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
         {
@@ -178,7 +178,7 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "19:07",
+      "updated": "19:40",
       "source": "Google News",
       "items": [
         {
@@ -226,18 +226,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6350.0,
+          "bid": 6327.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5548.0,
-          "bid": 5528.0
+          "ask": 5546.0,
+          "bid": 5526.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4754.0,
-          "bid": 4737.0
+          "ask": 4748.0,
+          "bid": 4731.0
         }
       ]
     },
