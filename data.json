@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:50:23+02:00",
+  "generatedAt": "2026-12-29T15:02:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -123,16 +123,16 @@
           "date": "Tue, 29 Dec 2026 06:33:51 GMT"
         },
         {
-          "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
-          "date": "Mon, 28 Dec 2026 21:32:00 GMT"
+          "title": "وزارة الصناعة والتجارة تتخذ إجراءات حازمة بحق منشأة لبيع الأثاث وتغلقها إدارياً لمنعها من استلام طلبات جديدة إثر تكرا…",
+          "src": "جريدة البلاد",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN05iVTcyOXJXVWNySzJOS2ZBRUI1WUh3VnVFM0NUckYzaDh6cHJSckNDSHdQbnlfdmNWTHdJa2VIWHJwajlsUFpMcFJ2WXQ2X3pMSTM1b3hSYWNrQnBRNmd3NHQxVnViQ0NQbjN2alVCdw?oc=5",
+          "date": "Tue, 29 Dec 2026 04:57:02 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
         {
@@ -144,7 +144,7 @@
         {
           "title": "موعد تسجيل استمارة شهادة البكالوريا لطلاب الصف الثانى الثانوى",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB0gGIBEFVX3lxTE9SOXRMM1NMd0ZycUpLZkIwRlJ3ZnRyTWlVcDFYbG8tOVc2czl6dk9qallMaGhDUE0tdmN0U0lMcTRUMjVObnZLRTVHa3RGQXlBUW1sZk9yMnp1OEtMa2I0V1U0SDY1ZGpuZ09oWkliX2hSWGMyTW85LXpGNE40OUJGcDdpS1BFODY4XzJ2bmp1TjN1dHFsQ2FwQ0JwYkZuWVM2Tm9rNWxEVnNnREtLTTAxeWVScFVqM0MwdnpjNmFTN3ZjUTduLVowcmxjNXEweGhINlRtb0t4VXE4c3JGV0xEb3ZSLVp2ZlRrbUZhRFdHWUNSOUFrMFI5anBpUVJpNXBoRkxpUnk1X3phcUpMNEwxMUo5RF84cEw4Ulh5Y1JIZnNPSWRsY2FrMmJlUEhIZWhZdWtyZU9KV29hTFllT3JpNFpOLWtZaEhOWFpFdC1GTkdGRWY0Q1Jqc0lZTm9IbTRTSDZLWkVyQmFwTlBuMFVOWTlrZVhqSDc4SkM3UkZwRklPSENEQnhad3lLQjdHQTlUeWhzU05Wd2hyLUd3RUNXVFdWeGQ1N2xNSVBGT1VQb2xRd09nQ0J3RHZwUnlwektwMkxiVmU5ckZzZkZiZVpBdmRIbnNSNWdDLUtpMk16M3RwalQtV1l6bG5md3F0ejEwX0s0My11WVZtV3pGX1FOT2xXcnhEanQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPeFE0YmhNa21nbWRSMWZXN0pJNVN4Rnh6RHdpZUx1dEZpSklaQk5NMUs1U2dXd2dTWWRrSDl2ZnE0NkxOVWpoQ3kyQ2NhZjVqaXFiNGhNMTlzY2ItTEJBRkJSa1ZQckhqZUM0SU9IckRXMHVNNVZOQTVxMGtyZ002R1Q1UDkteHdVMG1nSEdyYkZ3RTFxQmxxM3VzOXpuQ2F4eEF5WjFjWENsdkdZWkhfcGxiN2R5VUw5VjNkZXVBcmM4YkMzMnZJSVJDdGFVZmVVMHR0YkRwMFpPeFBmWVA5ZDRwdHJoUHk3UzZfdUFZdGd0d3VyVzhUZU5rOERpN3hUOHN1d2dTWGg2U2hNQ0FvNmlSRFRaRk5iZWxPWUg5SG9GZU9YZDJTWUtEaUFDUExGaHd1d2VtOEJOV1h5UmtRTXhxenJ0eVRSZkMzVS1lN3kyT1BOazhqb011UzNnXzYyd1VoZWdtN3hXOHNvUUJNVXZTYkNaWHZGSzVpUGphOHdOMlVPN1o5N19VSXZUT1FIWk9NOWpwcjR6TkhfWWw3RTNWTGdIdldGajRJbzA2WDM3SEhsZmtwamhoTEJGOURvZ1BzMjRsbUQ0NHRRczRHTTMzUkVvSktxT3JWX0V1WlRrNXJnUWVyUEtRb0lZYzZmUTh2dnFLazRxS1RrYUNibjhmMmt6NU1qNWgxTlpB?oc=5",
           "date": "Tue, 29 Dec 2026 09:01:35 GMT",
           "tag": "بكالوريا"
         },
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "14:50",
+      "updated": "15:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "التحفظ على ميني باص بعد ضبط سائقه لتحصيل أجرة أزيد من المقررة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HRVFfMGVZeV9odmt3cUt6Sm83YnEySWVKTl9pWUtkdHJiMUJxWEdLV0NsYTgxTnlvc2I2dVZpS2dxWGhqUm84bUtOSFgyWjFySmx5S1d3?oc=5",
+          "date": "Tue, 29 Dec 2026 12:56:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يتفقد أعمال الرصف والتطوير بطريق مصطفى كامل البحرى بحى شرق",
           "src": "صدى البلد",
@@ -209,12 +215,6 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQlE1UjVETWJuMUo5SklvZ293LWJoUEQwSEZka3Z1Z1hRRmRJT2ltbmo0Y2lkbkJ0Q1RPNTFOc1kxdkpwaUh2RFB6bHZMQQ?oc=5",
           "date": "Tue, 29 Dec 2026 12:14:44 GMT"
-        },
-        {
-          "title": "كلية طب الأسنان بجامعة المنوفية تقدم 93 ألف خدمة علاجية منذ بدء تشغيل عياداتها",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fNHIxYUgtaldwZk80blNUQkpWVHVHOWNXTExIOHhibHhPdEhDWHpuaTVoSS1idld6S1FfUnNfUXY5N0JaMldqNTRpUFVvMk9jai12UnRpNUItdC1E?oc=5",
-          "date": "Tue, 29 Dec 2026 12:11:35 GMT"
         }
       ]
     },
