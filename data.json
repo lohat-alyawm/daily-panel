@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:51:48+02:00",
+  "generatedAt": "2026-12-29T11:02:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "10:45",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "10:51",
+      "updated": "11:02",
       "source": "Google News",
       "items": [
         {
@@ -111,12 +111,6 @@
           "date": "Tue, 29 Dec 2026 06:33:51 GMT"
         },
         {
-          "title": "نائب أمير منطقة نجران يطّلع على البرامج الرقابية لفرع التجارة",
-          "src": "جريدة الجزيرة",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRVF5MS04XzlWVkMzNnk5aGtPeDVUalo4d0dwUTBucnU5S1ZpS1dMVlBIX1c1c181c2kxWE1tME1Ed0pyYUtnVkRkMldWdllSX0htQURWMlp3T3ltd1E?oc=5",
-          "date": "Mon, 28 Dec 2026 23:57:45 GMT"
-        },
-        {
           "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
@@ -127,12 +121,18 @@
           "src": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
+        },
+        {
+          "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
+          "date": "Mon, 28 Dec 2026 18:53:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "10:51",
+      "updated": "11:02",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "10:51",
+      "updated": "11:03",
       "source": "Google News",
       "items": [
         {
@@ -230,13 +230,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5550.0,
-          "bid": 5530.0
+          "ask": 5563.0,
+          "bid": 5543.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4750.0,
-          "bid": 4733.0
+          "ask": 4763.0,
+          "bid": 4746.0
         }
       ]
     },
