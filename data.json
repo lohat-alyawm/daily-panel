@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:40:06+02:00",
+  "generatedAt": "2026-12-29T23:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "22:40",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
         {
@@ -117,22 +117,22 @@
           "date": "Tue, 29 Dec 2026 15:59:15 GMT"
         },
         {
+          "title": "\"حماية المستهلك\" تقف على توافر السلع في سوق \"سلال\"",
+          "src": "جريدة الرؤية العمانية",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOaU56cHgtVUxncHlrQXoxcUVRcWxSTnN1ZG5xSG54N2lrRjhCS1hUVXpVTEZrWlpZbFpicDlBMXVTZ2FTMngzYXdfbjFGRVNVTk9RcV9vTC0xcEo5a2x5VGNacDVQTU51aVNxNGRscXhheDNQRlp5cVM2Rl9zaHFhQm5aXzc1dUV2enhwSjQwNktHV0w1eFVkQXBacVpiNlE5ekpNSnNPTEJhYzZLMnpBcUhnOU9DNVVmTjVQNHppdXJUMFJLSFV3c2ZpUWlVQ3BCR1M5YXRUUUhrOENpdVV6dGZHeTNCdkdLTmR4MXFzM3VfVUlBcThIdFJqcTVUNmdyUjVJMnRoTUoxMXBPMV9TcThxaGlVb1ByeHBVNlNHQ1hDbnl1MHpVYjFMQjl5MmlUV2FtR2tsYnpQalRUQTVmTDBDZlpLYmRIeVNVeFl6X043Rzd0TnczbTFFb1JWVzVQcEl2REZObXhaWjNvUjc1OHA5MDZvWllMcGVGQWxIdw?oc=5",
+          "date": "Tue, 29 Dec 2026 15:10:00 GMT"
+        },
+        {
           "title": "اتصالات النواب تبحث إشراك جهاز حماية المستهلك في مواجهة مخاطر لعبة GTA",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNHQ5RWFKc0ROMUFVbGtHSkhia2llRXk3czd3Tzdzb3ZvSVdkc0RVUl9MYUkzcTZWV1hBZ3duN3Ryd3EtMHlwaFlYcmtrbEpzcXQ4YlFWMXVfQVNPRGREV0hJQ2tkVUJsT0VKbS1VTC1iMEJ0LWZ5aHY5b1kwVEM5RTFXdjltQ2ZHUjBUMVN1anFXWWFxV0dSVTFzN25mRzU3VXZEOWx0MHE5eEN2aEZDamVQWXc0RE9CeUNzR1RyZkRkUXJKZDNEQlR3NE5RLTRmRmF4RnF3T0hFQ2hja2F6VnZjV3ZZUGFza183NElneGE2d21TaW4yRnhScGNhbC05RTA0SEUwMG9XdmFQSVJXT0FPWFhNRzZUWW1fcGJCTVZ6QnJMZkhHeFpVNmtCSmtMajhLMXpQd3hiUW5jZExmQ0NNVzF1VXZEa1lhLWFyWVU2TDl1OGRPOElTeDlnYmZKVU9UVnFmeWxaSWZaT1llNEVqSnptMHRtSFBHVnMxTDJtWmRNdnA3RW8yY2VlRlFkaU1TNDg5NG8tZjlrZ2d1YzBsV3c5TlpiSmJLQldIYmprby1KZ3ZxS2gwSTNYampGaUhGSW1ndUQ3WmdnX3FCZmotR0dib1pmX3BHV2VQVW01QU16cmZLMWNGWmppaElWeXhvNTJWejRjTXp6dmtCQWN5ZGJPNDTSAYIEQVVfeXFMTkM4LVkwT3lXTjJMWEJpNnFweDdxUGdnUmR4MXY1QUphU3NCVGdubUVEbDdXb3NUTkdDdUg5blBVdVd5Mmk3U0laazAyVk9oNTJSSzZhSG5mM3VjOE5Ia0x2TlpMNnRfQVd1Y0JZVmRoVHIxZ2NUZTdKdVQ4LXpNV1E1SWNKWFJBOWhhcVlCdU9rTS1Da0tfYmRFbl9RVF9Ib3JxcEdfNkoyczY4YlA4T1dveWJfOFpyb1gxRVpZNGRCUHRGZmRPSU5BS3MzcFE2Q1hhU29EdGN4R213em9HVFNydUhBcERWWDFMZXhyQnpiSmhhYkM3Y2RBdFBlU0p0d2VndGZBX1Y0NmtnaS1LUHIxcFR2X25fRkotT0xGYWZ1MDVTTlpFSDJMSnRoLXJCR2E0aU5MMm8taDlnc1JaUWdkSUhLeUFMd0dvck5oajA0Y09DY0JUd2hJWjJHNFRPLURaOTBzczh3NzdoTjdDendKaWpHejZUcWx4eUUyelBPdmJjanE0X2EtX1NqSmtQRDFIc1lTZnpRQk9aaGI2WVpTYk16U0hrN0tzVFBMN1hxNXJUUU9DSGoyOHJVeFBmVTN0SFlGVUpPai1JREZ2dTQtc1pBWGNtMXUwbzRBQnlaZDFJQWN4VnNrNkdXWHJJeG9vYkNwNlMzQm4tUUs2ODdlUQ?oc=5",
           "date": "Tue, 29 Dec 2026 14:42:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك تستدعي 100 مركبة «جينيسيس G90» بسلطنة عُمان - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNUzhVd3RmNkxDZkF6elJ0dDFQN0ZKU0hBYVhiMlQwbDVxSWZTNHdndnkxTXhlb0h6anRBZmkycFJKRF9tYTBTVUZuNlhaZUd1OG1tYloxZDBnTXBVUS1fRmtINDRZRnlZXzg4WEVjT1hRdGNsMGxnWmRwTnNDSmpmcGJUbkdCQkZhU2lyaUFOSnA5a3Z3bjlmQy1KTG81c2RZMXlVSkxqLWN1QVNLeHBZQzNBa3lMSkdsWEx1c1k0Zm93NXUySlRHSjhvX1JFRTdOUkhwNE9HNmdTRDBJalVLWGU5Z2FPX29TRjFCSUQ5UDlCRnNLdmhlTktjNmIxRUE5aWtwbGtZOVRvMktzZU5ROTc1V0JQVEU1QUZUelF4d1FFaEJWMVBjcDE3X3dXVXc1TnFsN1lWNGliREdleUtzX1RycEo5MjhMUUU3NDRPRzFwUjlNLXExSmFSVkFERXBiQng4ZFZKLTNzWHZwVk56c0laYWcwcWhncmo4alFjX0dHVTlueGJLOTBuX3BBQ200bERZb29EMUZ3S24xNWZ2bU1FdXo0QQ?oc=5",
-          "date": "Tue, 29 Dec 2026 13:38:49 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "22:40",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "22:40",
+      "updated": "23:07",
       "source": "Google News",
       "items": [
         {
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6346.0,
-          "bid": 6323.0
+          "ask": 6334.0,
+          "bid": 6311.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5548.0,
-          "bid": 5528.0
+          "ask": 5536.0,
+          "bid": 5516.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4750.0,
-          "bid": 4733.0
+          "ask": 4738.0,
+          "bid": 4721.0
         }
       ]
     },
