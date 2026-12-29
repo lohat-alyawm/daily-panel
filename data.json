@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:36:30+02:00",
+  "generatedAt": "2026-12-29T02:06:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غيوم متفرقة"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -88,10 +88,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-28",
-      "updated": "01:36",
+      "asOf": "2026-12-29",
+      "updated": "02:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب أمير منطقة نجران يطّلع على البرامج الرقابية لفرع التجارة",
+          "src": "جريدة الجزيرة",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRVF5MS04XzlWVkMzNnk5aGtPeDVUalo4d0dwUTBucnU5S1ZpS1dMVlBIX1c1c181c2kxWE1tME1Ed0pyYUtnVkRkMldWdllSX0htQURWMlp3T3ltd1E?oc=5",
+          "date": "Mon, 28 Dec 2026 23:57:45 GMT"
+        },
         {
           "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
           "src": "بوابة الأهرام",
@@ -111,28 +117,22 @@
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
         },
         {
-          "title": "عروض نهاية السنة تتحول إلى فخاخ إلكترونية.. “مرصد حماية المستهلك” يحذر من ضياع أموال المغاربة!",
-          "src": "كيفاش",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUFg4RTRoZ29ENlZiUWNBODEycDdhdU1GdnhreEx0UFdBNnF6dmZ2ZVloTFF4dldMcFRtMHRtNkY1ZWtLbDFZaWYyN3RtbElTMVZyTzJ4ejFzdVllcmpQTTg1UDNUWVBTYmp5djB6TDFYeWxHbmR4eWl6bUZwY1VTaXNOTTdYQjhwM2YwRXItSGZHSE5scGpPNU5VV3hQOU11WUdOTnVSLUozUFBWUmhoREZYcWVPRFZ6YkRpaERyNU4tcFR3NHlWSWhSS2tvMEZnY3FWMTZkd3RUclBjZEdXTzBRQTBmUTIyMkNSQy0zRGtuclc3MWVhQTVfSFZLU2NHaVVTemNpZ283aENqd1JiMU9VMV9kLUlTVllrX0owTkw1MlpCeENaVFpLakVoTzhqUG5PcWctaU1rbE10cFNqOGctUENnNXZBUHc?oc=5",
-          "date": "Mon, 28 Dec 2026 18:00:00 GMT"
+          "title": "وزارة الصناعة: معظم شكاوى المستهلكين ترد من القطاعين التجاري والخدمي",
+          "src": "جو 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ER0RDdXUtalhxU0I5NEN6QXRTbGZRY0JhMkE1Q2J2WnBWcGpkV3lCclVGZi00NVJ0cFhOSFJnWlBlNTNDdUE?oc=5",
+          "date": "Mon, 28 Dec 2026 19:25:12 GMT"
         },
         {
-          "title": "4 آلاف شكوى لحماية المستهلك في 2026.. و27 مليون دينار قيمة المطالبات المتعامل معها",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
-          "date": "Mon, 28 Dec 2026 17:03:38 GMT"
-        },
-        {
-          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
-          "src": "صحيفة المقر",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GWHVIS0Rkc2w0QkQxdTFpR1dmcHg3OFAteHR4SzQ1cDNqVlFNc3ZXQzg1ano2Z1FGZnlYNkVUeVh0TVhUQXBjbA?oc=5",
-          "date": "Mon, 28 Dec 2026 14:50:37 GMT"
+          "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
+          "date": "Mon, 28 Dec 2026 18:53:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "01:36",
+      "updated": "02:06",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2026-12-28",
-      "updated": "01:36",
+      "updated": "02:06",
       "source": "Google News",
       "items": [
         {
