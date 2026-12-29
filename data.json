@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:50:06+02:00",
+  "generatedAt": "2026-12-29T08:04:49+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "07:45",
+      "updated": "08:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غايم"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "07:50",
+      "updated": "08:04",
       "source": "Google News",
       "items": [
         {
@@ -131,10 +131,17 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-28",
-      "updated": "07:50",
+      "asOf": "2026-12-29",
+      "updated": "08:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزارة التعليم تستعد لإتاحة النماذج الاسترشادية لطلاب البكالوريا والثانوية العامة عبر قناة «مدرستنا 3».. 5 نماذج فى كل…",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPSjJJVjZSWTNLOFZtVTR2MWJHX01rbWlGdUtTZ2hCV3RKSWJlZjlzNHFhc095WTJrUHQ1UHJOMjBuY0NmWDNPZVhwVDlodEs5aXlfd2xfZWRWTzRsVjNoclVQU3dSeklIaGVuME0xRUNRUVFzQkxnc0NITkNzX1pESzllY1JvOWljQ2ZGNjROVm9HcXNBemI5ZDdQS1JxMTFibFJONTY4YVVjdDhNT2RQMDFNak1lNDh1RGN2cjVNSUpqZF8zMU9mNUlmeGpLeUlzdWkyYWtfWk1MaXRraU12QmhqRlNJMlBCQ0xmbkZ6cUpNQ25Fd1hmX3diYzVucjZCazhnUU5NdENSUXQ0Ulp5SU50dkZ1aWNWN2pjU0YtZFFxdTgtVUpjQktScGVQek9zY1RMM3pINktCSUdNY29jdFh6aU95TThId0JoMWNpY1lVajFPd2xtRE9PLTc1VEYtbm5TVVQxakc5NW9tb3ZqNTZ2ZWllSTVXNmtOTE9pZThSX0h2WFpMNzJ5OHhxWXhld1pSQ0NGLURySWptWi1XNEhYTkVqelJoMURNaXJwUnlxTVVGb05HT3lOQllYWnQ5MnM2S216TmFQbUtpY3dwbnpadzNkMEtCYndLaXA3bWIydFdURzZucHZXRElWTEZER1ptWWdVS281OUo0NExucE1YUG5QdEFhX3BwUHNueEduRHhuVmJ0Qms2X1Yxa3E1cDltZ3FQV3AtX1h0bTgzcTFIVV9wejdvYzJ6LVFaeFF6SUhqX1R1M1FlMTJVWjFMdmJ2aF92QmVxeG8wcXBZaG1ueHcwQ3pQbVFxa0tuY3VMR2xKOE9PU3BDOFdzWnI2cUF2cmd0TDgtSVlHNmhEQVI2dHQ1QnZvZ0poQk9zb9IBmgVBVV95cUxQdkxETTdVOEpGajZSQWFVQUpBeWhUeXJ4NDZnZ1V1R0tQWldWN0I4aW96RDhieXF2Q0pMM2ZuWHAtWGVRdkdEZnp2bWJfWkYzdEM0MXdmUm4tbS16dXNNVjM3cDBBTnh0aXo3VUFrZDdyMjdvdGI0VFJXbzlZZjl2NHIzUmdvOFZVNGluZ2J2azdVZm5oR25BNUc0WjJibG1EdTRXUXpEOHNxTWluellsM2NKZjR4QlYxSG5Sdl80NkJjWjNsQkxVUDFCOGZ2ZTJjMTI4djdzTDNxMkRLTzRHRlMwOFNiLWZuVVdwdnJTOWY5OEI2ODJzaDlGckNUOG54VXBCSmloblVDRE9Lc1V2TUxXOTY0ajJsREZ1RVd4bk1lWWQ5YVdRYmV1UDdPak5FUHplS3hLN2piUG1MaGY1TnNQbUhQcVRDUWVtdF9ySjBmTHgtY2puNlpRd3oyWjRNT1Jid1BxRDZkRjNaTHk4bUFUNTBBYjZPcmdDdG4zRHoxZlF6WDRURkdwbWVncXhrdE9KVTktbFJKUkc1Tk9INnIzT0tGTHdMT3A5NlNYM0JoOE9YbUlKMDJCTndVQjFtam9DLTdub1F3Q29FRnExZjJTWVNYT1FlT3R5NDg0UzZmcmVZeElBOFRPT1RHY2plSG9uRWRYUTBMTUtzUzJpa0g4cmFkSmlGT1dRd1NKYlZRdmlPZk1zci1nUGtQeFNlQnZzU29lWEpCb3Utb01LS3VnMmVBVzRqS1hyTjAxbEF3b0pHZ2QzY3lxSENld21qN3pMem1OZjU3VVJzVksyQnVHTUh4T1VCYXZacjktUXA0d2E2aW1CRkZ0UmJ3c0xodE9vOF9rWDMtUWVHcEdRR1Joc0wtYUxUb1E?oc=5",
+          "date": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -164,19 +171,12 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
           "date": "Mon, 28 Dec 2026 10:41:36 GMT"
-        },
-        {
-          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
-          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "07:50",
+      "updated": "08:05",
       "source": "Google News",
       "items": [
         {
@@ -234,8 +234,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4760.0,
-          "bid": 4743.0
+          "ask": 4767.0,
+          "bid": 4750.0
         }
       ]
     },
