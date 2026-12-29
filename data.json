@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:40:41+02:00",
+  "generatedAt": "2026-12-29T20:02:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "19:40",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "د. أحمد الجعفري يستعرض أبرز المستجدات النظامية وأثرها على حقوق الشركات والتزاماتها",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91TXdTdFVSME1HUTBZVW9lVmNnajItZHNmR0wzako2SEc3M3lYS0RtQ2VjVW1CdERQTlBjSTlIWEx0Yjd0SlhleHFrdEctZw?oc=5",
+          "date": "Tue, 29 Dec 2026 17:57:24 GMT"
+        },
         {
           "title": "رئيس جهاز حماية المستهلك السابق: الوعي بقضايا الوطن ضرورة لمواجهة الأفكار المتطرفة",
           "src": "الوطن",
@@ -121,18 +127,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQVnRZNHFGVVBGUUpFcnJLLXBNUFRDOWVYdGdzTlI3QmVkUXgwTjlucFZWNkswVTVrSzA4Sm9qZEVqR2NHUXU1YWdvVjlIVkhNYTMyUTI0OTlQWHRPMEFwNjRHVEtYY3Y1RlRfeE15RkEwdmxMWlE3d0RZTzVwNkY4LVpDMkJGVVQ5ZEpsUUtfNEROZC1XbmczT2U1MFR1YTRBaE0wNnotZTlwRk9ZaHRyM3FNRVBpT194Wi03WDBlU1d1SE9WTU50M2NPdWFRQlBJVTRrMmFsMF9RWlhfY1V1Q0pmeTdQZGgyTnFiSTc0RUVlbmUzZlpYNmhXc1pBT1paX2tMdDlTZ1JTbUxxZTBWVHczVEtwSmtUdHlUcFc5TG9lWWZhcTVMaHRHXy1zNlFMWEpmUTZnSDdmLWJvNkZKRFZYcXYxYUVESXVJdkR4NXkxaks4TXdkeUNIQmczc01ObW15RGh4OUxiRG5fN2VOVy1aSWhtSkRvaFItNmFfcWdKRnROZXgwSDRUb0NSZVEyZVl4S0M0R0R1aFc3SUhqd2tQeC0wLWRYTmE0U25sRzUyZzhvV1JoUC1EZXN5Q1pfYm1KdEZ2bVhPUnAwajVKUVBJU0FGWkVlWE9DamtjNE5TQlJnMXV2NHk0TUNYNVBiTFR3aTZlZVktUjl0c1JuZFQyYzZRYmR2TUc2bTU1S0J3VU1nMjc2bld1eFpsRVVWbE8xbU1rSFhjZHd4YWQxWkJwdkxPZw?oc=5",
           "date": "Tue, 29 Dec 2026 13:23:27 GMT"
-        },
-        {
-          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
-          "date": "Tue, 29 Dec 2026 13:00:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "19:40",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
         {
@@ -178,9 +178,21 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "19:40",
+      "updated": "20:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "إصابة شخصين إثر تصادم ميكروباص بدراجة نارية على طريق طوخ دلكة بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NDFOLVc3eU1uQWl6dEQ0eXByTDN1UjRPZTVuRVVfRWxvRm1fc0xHRjJnNHg3ajRZSnFUQ3c0UWROYXRocEJVZVB1di13UEZZSWdwNHI0bmxpeWNJM2xr?oc=5",
+          "date": "Tue, 29 Dec 2026 17:51:00 GMT"
+        },
+        {
+          "title": "مصدر بـ\"تعليم المنوفية\" يكشف كواليس واقعة توقيع طالب عمره 7 سنوات على إقرار وفصله",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPeVVqM2JVQjA2emZyVTMyai1TNWg0dHEzY1p2Z1JCZEptNThHdVpYaURDNldBR3ZKRk92UnlNSjF4NzhnTUNCdkIxTEVwUnRFeXd4emhib0pBSndoYkFxb0FXU2VKSXFPcTNJdVREdE80LUtoa0JoaDcwdnZpd2RVd1JQYzktZF9hN21uS2RncFUtSi1yTndlSVoxWGRMcEg4MnNqSDlZdzI1RVR6LUNDWVcxZFREdUM4MHQwOWVSRklPUVNadWJGdUlGa0FnS0JlVmtOYWFwR0hXWXV6S1FPZVl6bzAwbmZjWGxaWlFBWThCSjdsaEgxVHFNVDljX3Q5bkhKS1JuMm9MdGt2Y0dkbVZHUm9oR1g4YjBYYWExR0lUalRjRlRrY1dZeXJFMEN5RWhDRG83QWJfQ2poSUhEZzN0VG1QN1RzRDA2ZVhmNjJiQTl2bG1aUkpUNUF3QnlWbk1La3hJb2V4MTlzeVFOVzR6M240S0pjN0RKWW41WDNOMm5Cd3NYQjYyNFJTLWxQTFFYa1g4WG5tUWtRWW51WmRXN01vYTRTWEU5NmhYZldLRHFpMTQ0ZEtSUDBhRW1BQ004Rkw0OUMxWjRzR1BvMzVNRTZLYzZBWHVZOUxZeTFsRk1DbXVLUVRBdVdSekczZ2J4bllWYzZsamExN2FLN3l6VDZqc2o5alVRRE43TDNDalVNaWRwWFJTSjdVSzNOR1lTa2hHVFJmbTdLR0xaNFBpLVk3cExGUUNBRHhhZWt1N0twRk4zblE1THJYbVhNMTVLelpaclhzeVA2T0VKZmk3ZTlMeUR1Uk44ZzVDQWVnLVY5Xzd6NW1oYS02M2F1dEZDdXQtU3N2YmpaYVU5c0pnR2rSAZoFQVVfeXFMT2lnUTBjbjJNV2RlVVNpd0g1VVgwR0l3cl9GeHo2Tmh5S0hmbnpTbmlPZ0JoVWdrVWV0Y1dlSl92WUJyRXB0d2ltZWIxZ3JsNnpXRDQwUmVvSDN6MEdoeWxMUzdOZUprTkx1dk44aUV4eFVpVjFhTTd3OFZOc3M1dzAxT2NDeTVYdUdIblJ0Ymt3azZxQmtLYlNLR2MwTFR0b3NzTklkeVo5MFR5NWFIcVFBNjhJY01GVnhOSVQ1SHoyM1lQWExjODF0YU9ZblRpcmtXVUpNUV9mVDJ5SlFVODNKQTctLWMtdndENjNoN3BfaXNFaUlVV1FyMnU0WU11dDJEdUZrTDRBY0FFUVgtTEMyc1FRZVBoRzJQV0s5b2phTkhhNTByYkVhVXZQdFUzQ0FTZE9VYjV2M2t5TnRNZVJPM1hNY19yM3pVV21tYWZfak8wTERWcjJYX2x6dWFLVnpkcmpDQVlkUFNLQUxzZEhvWDE3Tm5kNTNXSWFBTm10NDllRzlEbEJUejM1UjlCSDROaTdQdUZhSldkSWNPQ2Ywa3p0RDZnbnM5ZVhWTWZSX2FET2lkczkyTExsMi1rYlUxWlBkYlNobXhfWXFrSDVLUGgxb1A3dDVmbDNkQkFYZmlXemw5OGY3bjI3ZWxVUHpMbm9KT3FudndqVS11QXQ4VzNpM01mTXY0WFpCdVByQkkxZGJfTXNOVkRtSVdzNGNfQUNIdV82ZXVjcVBHdkx2VTA0d1hLbU5BekJ1Mkg1YnVMQlpSVHZoTlpPRjFoZWlwc1JrZVZXdUJjMEdNaHVoeXU1WENtd1NZUHZTOVkzSmZXRFlpSmlwUnRxbmsxeDVjUEVaU0tCWG9ERlN5am1FLUpRSEh4bm53?oc=5",
+          "date": "Tue, 29 Dec 2026 17:26:00 GMT"
+        },
         {
           "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي",
           "src": "القاهرة 24",
@@ -204,18 +216,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQc0NzUEJzaW81VlRXU3p0anI5RTR5Ti0xN0g5dm9TZWlzc0FMWTdYSzBQY0l6MzZkUlhmWFFCMWllMklreFpBaGU2dEhrMWtPYkx6bFlha3NhSTVhLTNVSVJ6U0JxaEpmMUJncHNIRGpsZ1FVWTFjLVdPLVNfNE5XVWllaGVxeV9tRlhtRWlyOW9FVlpIbllnWTRzN21aQk1OY09WQU85dVM3SFpaMlhjX203NjEtdDhEdkExNzhMTWxvVUhCR1gxeGl2Nkl4REN3OVdwNkE4QXBtUFNrcEgyVlEwZTdVS1FRS2ttUjlrNE1MVlU3VVNfM3V4RXlEMXpUU2dkSUNhbGtSS0FhNS1SZFVRV05VMGN1bzJWRU5rbENSTWVHN2hBV2NINDZtWERIMTZMckh4X2ktMm5JVTlwRUhabDZTbFBFaG0xX01nWQ?oc=5",
           "date": "Tue, 29 Dec 2026 14:38:45 GMT"
-        },
-        {
-          "title": "مضوا طفل 7 سنوات على إقرار وفصلوه.. أزمة داخل مدرسة خاصة في المنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5IX0t6eGZjUVJJVVoyWFhQMEk3bUExYzl0VFFWMDVrUVNmcExzbVFpbWxLSWNmUTIyRjRlSmVvVWRJT25iX1ln?oc=5",
-          "date": "Tue, 29 Dec 2026 14:19:00 GMT"
-        },
-        {
-          "title": "حصاد مشروعات المنوفية فى 2026.. استثمارات بـ2.65 مليار جنيه وافتتاحات جديدة",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQWk4wQjduT1IwNDJqSmdNdzdvX3YxMFdyT3YzYTBpYXV1eFpNenhBZkpZNmlNMHRjTWhuQjlYVHJKNVlyd0ZoU001QkJRdXpnYkNFS1lNSzdIUkRaNVZKU3g5SVBCbkg3Rm1Ia0wzYjhEZW5GZnRCa1I5dUxpSW4xT2t6WU9XMlotV2s3SnVVVnBnR3Nia0o5V0tPaG96OG9Kank0anJUbE1HQ1d4Y2txS1RmOGpBRU9wT1JKUldabDkwZFlHQWdVNXZCU0sxTnMwLWx0VmVMUGQ2bGdsbWdubUJ6cWNmNTdiSjJ1VFBwbnQ5RGFmQkxhckFoYTlBeGFvRUxlMUV6MzZvdHE4UUdZcC10YnZmOUw5Rm8tS2xVdzlfMUFtbFBSVkZpVkxFVG5FQWlLc3BLNjFZSllNeXY0Q05Hb05jdnoyTEh3Rl96OG1jcjdhTjZHVVBTUnJRTHNYUW5aTkRYcEFDTW01Vm9Tb3FCTXJKYXlKT2trODdxV1c1MzRZN0hKN3N3S2d5Ynl0OUF1MzBBdHUxOVUxWk93dnZlUGVUeTFCQXRtbFlaSERRUXN3T0FVWNIBswNBVV95cUxQejhMOUpTNUliR3FyeG5QSjhtSkVzdkdBZEhOLXBiU3BUWUEzUUZTMGhLUWVtWUlFaVJXaXgyNThfMVVlNDg2UmRraC1TbktoYTRKR3FfS2VXWS0yNkwtV2NwMTU3Ukg1NkpqM3dLOVBteHYyU0E5RHFDTGRWQkotYXo2dTVlbXFXLXlRSFBHNXU5N2gyUS16eHpzeWVwUVg5SF8tREZPcTAxQnJYX0F0LWUtNGx1TnRGTy1DTjBnM0dkaVJWdS01UXlEUUFuU1A5OVNUaURkcmRQWHhaMUl0T3FUaGtha3FISEtUbng2V0FCUnF5akd6Z3BiMzlvOVlCQXp2R0FEc05OMVFBRnBWM3F0NVNoRXFfMHpZOEJYN3Z4VkliSEdyS2ZfVUtqeTd5NlhFN3czUTJwRnBrRlR6MTJuTkdhRXZvbVUyTGxueEppbF9LZWFxeEJqcTNBZldNQkJFelNkbTVHSzZ4OHRwOXZRbGZRakY5QmZJTkdubVFaYWxmandTcnQ1ZUlUc3dlSk5lLTBmLTVzS1RyaWVWalNLNmVOSDRTdFppcUcxLUhDUlE?oc=5",
-          "date": "Tue, 29 Dec 2026 14:15:00 GMT"
         }
       ]
     },
@@ -231,13 +231,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5546.0,
-          "bid": 5526.0
+          "ask": 5551.0,
+          "bid": 5531.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4748.0,
-          "bid": 4731.0
+          "ask": 4752.0,
+          "bid": 4735.0
         }
       ]
     },
