@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:47:10+02:00",
+  "generatedAt": "2026-12-29T22:06:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "21:45",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "21:47",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "21:47",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "21:47",
+      "updated": "22:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "«يوم في قريتنا».. رفع 60 طن مخلفات وزراعة 200 شجرة بالمنوفية",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XakhCSlF1SlZCblNPdHFob2xuZlpWNldWcWlaS0s0b3cwUzJaRndfMHQ1VHRMamJzRHdFSkJsSDZmTTB2REtNUDBzWHBkTlQ1Y2c?oc=5",
+          "date": "Tue, 29 Dec 2026 20:04:20 GMT"
+        },
         {
           "title": "إحالة أوراق عاطل قتل نجل عمه بسبب خلافات أسرية بالمنوفية إلى المفتى",
           "src": "اليوم السابع",
@@ -209,12 +215,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QeFpRaEltYnpSYnJjZVptTWt2alJJci1nUUszNFpvd04tbi14akdIY0JJdXJtSEpFXzZKdW44NWpFWG5neUE?oc=5",
           "date": "Tue, 29 Dec 2026 16:43:44 GMT"
-        },
-        {
-          "title": "مات كمدا.. وفاة أب بعد شهر من رحيل ابنته في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XZVJ2MjRfeDczekI0eFdOdzFQdEJrQzlNVkF5OXVIcjhrcEx0bkp0S2Z6NHQwUDhOWTZacDJlQnJkM2hMSDRHWGx3RVdBMFdGbDBnem40alZkbFFh?oc=5",
-          "date": "Tue, 29 Dec 2026 16:17:42 GMT"
         }
       ]
     },
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6346.0,
+          "bid": 6323.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5553.0,
-          "bid": 5533.0
+          "ask": 5548.0,
+          "bid": 5528.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4754.0,
-          "bid": 4737.0
+          "ask": 4750.0,
+          "bid": 4733.0
         }
       ]
     },
