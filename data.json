@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:05:58+02:00",
+  "generatedAt": "2026-12-29T05:06:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "04:00",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "04:06",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "04:06",
+      "updated": "05:07",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "04:06",
+      "updated": "05:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "«زراعة المنوفية» تنفذ إزالتين للتعديات بمنوف وتكثف الرقابة على الأسمدة",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SeE9pUWU1dl8yRlJlZU1jRUNacHZCRXZYa3RGU1dIaGNkb3k2QUhyOHZPU04zMnFnaEVJcXUyLWZ4NWVydXlfcE1YYWxBRWxmUy03dzFEcVprWWRZ?oc=5",
+          "date": "Tue, 29 Dec 2026 02:39:01 GMT"
+        },
         {
           "title": "محشي الشتاء يبدأ من حقول المنوفية.. المزارعون يكشفون أسرار موسم الكرنب: أرباح جيدة وتكاليف أقل وخصوبة الأرض سبب الإنت…",
           "src": "اليوم السابع",
@@ -208,12 +214,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrOUVvbGJ1QUdHRzROU245RlhyWWRYbVUydk52OVZ2TkhmU1hKQUx6ZkhZM0wweWVzcmJHN2Uwc0hOcEJfZW93?oc=5",
           "date": "Mon, 28 Dec 2026 21:40:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بصرف مساعدات عاجلة للأسر الأولى بالرعاية ويفحص شكاوى المواطنين بالسادات",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ub3hUQTFzYnB5SmJFNXBFTWtNVldycXJBaDhyd2VqbVU3c0M0cEdycHR4NW1fYWtUTHVXd3ZTZXNpRVFXVFRCN1VvQUJYdlBmNUE?oc=5",
-          "date": "Mon, 28 Dec 2026 21:21:33 GMT"
         }
       ]
     },
@@ -224,13 +224,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6357.0,
-          "bid": 6334.0
+          "ask": 6358.0,
+          "bid": 6335.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5557.0,
-          "bid": 5537.0
+          "ask": 5558.0,
+          "bid": 5538.0
         },
         {
           "k": "عيار ١٨",
