@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:06:53+02:00",
+  "generatedAt": "2026-12-29T14:50:23+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غايم"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "14:06",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "14:07",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
         {
@@ -177,44 +177,44 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "14:07",
+      "updated": "14:50",
       "source": "Google News",
       "items": [
         {
+          "title": "محافظ المنوفية يتفقد أعمال الرصف والتطوير بطريق مصطفى كامل البحرى بحى شرق",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVXFmQXpSRW1UWnh0T2c3Z0dibVdnLTBRMlB0aldUVWRMdGFrVVZKLTQyRjR3LTFoYWoyMG9LUzVIZnVoaFNR?oc=5",
+          "date": "Tue, 29 Dec 2026 12:39:00 GMT"
+        },
+        {
           "title": "ضبط سائق ميني باص بالمنوفية لاتهامه بتحصيل أجرة أعلى من التعريفة المقررة",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwUzUxM3VnMXkzSWhDOVRHRTdiTzBuaktxR1VQQkotUVRQZEYydjJnV0Z2OV9WdVBWVlc5a0lUOTBUcVJKdEw0NnFLbE5fNEpSTVE?oc=5",
-          "date": "Tue, 29 Dec 2026 12:04:39 GMT"
+          "src": "صدى العرب",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZk5pUXJLaUhjdHNiTjFNVUZfdXNvYVBsU2tDcV9sZ0pRbGppNVBoN2djSWtWZVB5NzhXbnZiT0pCNUdCektiRQ?oc=5",
+          "date": "Tue, 29 Dec 2026 12:33:00 GMT"
         },
         {
-          "title": "أسعار الفراخ البيضاء اليوم الثلاثاء 29-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOU0E1RU1hLTVwQjY0MGJPeFhsZEx4NFZUOU42VHdkc3RQcWxrUlZPcUJOOHU2WE03WWJTVkx4dWpxaFdKR2E2Y05kNEllcVZrNmwyTE5qRU1nRVZMVlgtTl84Ym5XT0lLb2lRWHJjS011eHBpVkdjM1VFZHBXQldOWVpGN1FkYWhpVmpERk1iT1lPakRVS2YxNVp2WC1Ja045QW5JSFliUHExUld2amRLSW4zQjNtcnl1dG1XVmFCbTFTNXdoNmF2T0NTVUwzUlhFMXU4Q3hIVy1vN29BSC1GQXJtdHp0WS1uT1N5bC1mZzNCZl9BQTFsTVVmOGdCVmJDd3ZRTnpBWHdtRG5vdmJSR01LMmZyLTM2WmJIRGpoSDJOU3ZhdzhudWU1dHotY0dxT0ZrOEZ0UFdoTmJWZW5wVWY0YW4waXVicGtJWXlxbHAySDJFbld1Z2t2aTJBdC10SmEtaWl0RGpsLTNQVzUydjRGTTNsUW1pR3hYcHhDS3Y4dm0xZ0ZPODhCcHh2ZjRDTTFLZUYtWkFFdFZqUFlVWWRZb0F6UmRhT1JDX29abFZ5aTEyQms0dG5n0gG0A0FVX3lxTFBqOUhIWVVzQjYxb1hSeUgwcE9LaTNYWEdXNjYzWmFVSjRqRWxPLVNxbk53S0tmbFV2VXplNmZlOXNsMW52N0doTnhJREVHc3pZUEM0RzNyRXlXRlFuRkxWYnpoRE5SNnUzak5fQ0x1X2pCTHA2MmtlVHZLcmRZY2tWQlRTaHRHUU05OEgtWFU1YUt4UHo4U3dQOG9qYS10eEl0UENvclhNc0E0VnJydmdCN1lFYnlmaUMwNVVZRE8zUWVQWkJSWXVtSF83RUxSdFF6YkFBWXI3M2laVXVXVjVJWGlNVkhqM24zU2FlU1ZXVExCYnROUWduMWJBYi1KcXhVMWZrTWJJZ0pLY0lWUlpaRmFsSVE3ZlI2b1pLLVptU0Q5VzNYUm9tZ3JNSlRjZmxHMlhWLVI2SllFbkxnTnVuaF9BMkk1aGhUdWYxLWNTV0poZy10YXVvMUNJcGduRXhTSXJfQXZwWWZyWkJIdmY3cVotYm9FTFFLWjZheDRCX2NyLVFrZThqdHU4MEl3TDhKTTMxdWZRVnpHQXVJQ3lhWEJYNFpSRjVYeHd4dFVRbzBobmk?oc=5",
-          "date": "Tue, 29 Dec 2026 12:04:18 GMT"
+          "title": "إصابة 22 عاملا من أبناء قرية دبركي بالمنوفية في انقلاب سيارة بالبحيرة",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uN0FjZ3pZX2ZQUFRQZ3lYUFJLWl9lazRfSmVaQ25VQmRGX2hZcXlrOE1kRWM5ZXhBYURRZ0U0XzlHdXhxSmVn?oc=5",
+          "date": "Tue, 29 Dec 2026 12:17:00 GMT"
         },
         {
-          "title": "ضبط سائق ميني باص بالمنوفية لطلب أجرة أعلى من التعريفة المقررة",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjJDMThsVGhpVXR5T1hhZktsUXIxVFJwcWVhc1lxV2w0eWZQZlVqdlBiZUlpZ0dablVwQWdVbnEyR2d4dURfVXREV29FU2hxN3NSRXFNVTdZUFBoNEV6OVFadml0LWdNcmlhUDVUdVBNaWYyU1VzdW5MZ3J2THEta2lQeUJjREdFd3F0aWRpSVloOGZ1c0dWRnNaRnBKQ2htMnhuNWE5MA?oc=5",
-          "date": "Tue, 29 Dec 2026 11:52:10 GMT"
+          "title": "طب الأسنان بجامعة المنوفية تقدم 93 ألف خدمة علاجية منذ بدء تشغيل عياداتها",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPWjg4TWk5X1M2cUlqQzl5eTZoT2h6ZThPYXVlbEtuSmxGUFBjYTNwRDlVNGVfSHd5RGEwRW94bUkzR2xVSzFNRjlTS2wwOVpxUVN6a2ZYNHZRNlM2Q0l2cnoxa1lGRUMwekNZa1VzT2N5ODRtWERwWkpDemFzaFJSTUphejZZa3hjeVRFQ2I0V050aXRxUTZYZExlVkIxeUc5akI4aUx3ak1reGtac3VSdXRmS3ZseWFIZURsZEZYTmJiNzRYb2J5X0FvcVpUUWtPbEp5LWN6bzJQTDltS01pdG1haElXTUdWNlBJWGtlUlJYWDNYOVlRb2I0RTBDdEJZUk05TTMyYXhjV2dVclRVd1BDcjB2TkhXNVdOUTFKY0RieXN4MjIyOTJOcXJkdEdMYkRyUWZsTW5jem43cFlMU3lqMUcxVUhPUFJwQ2ktQ1BHWk8tNjBxdW9WdVFRUlNrVHRv?oc=5",
+          "date": "Tue, 29 Dec 2026 12:16:49 GMT"
         },
         {
-          "title": "ضبط سائق ميني باص لمخالفته تعريفة الركوب بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GTFhDUk9uVWFHY3NHenFKZGNSZzB2cTZYRXpDV1lGTFBTelRzanRWTlFWb0NTd2RzZ0ZIRXo0U1VBRE1hUFBIWkpib283dXVPa19ub1NxX21xczA4TTNz?oc=5",
-          "date": "Tue, 29 Dec 2026 11:35:00 GMT"
+          "title": "​المواطن أولاً في المنوفية 7 مليارات جنيه استثمارات وإنجاز 1609 مشروعات بـ«حياة كريمة»",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQlE1UjVETWJuMUo5SklvZ293LWJoUEQwSEZka3Z1Z1hRRmRJT2ltbmo0Y2lkbkJ0Q1RPNTFOc1kxdkpwaUh2RFB6bHZMQQ?oc=5",
+          "date": "Tue, 29 Dec 2026 12:14:44 GMT"
         },
         {
-          "title": "مليون و400 ألف مستفيد من المرحلة الثانية لـ«حياة كريمة» في المنوفية",
+          "title": "كلية طب الأسنان بجامعة المنوفية تقدم 93 ألف خدمة علاجية منذ بدء تشغيل عياداتها",
           "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZU2ttNHJ3bmVtVEs0UjNEWnBZdEZJTTIzYkNya3ZPNnVIRkpKSE5RN3ZheUV0akYwbzZIZ0t0MFAtbVRRLXFRa2ZySEhBQ25pT3VuTXFYS1RUTGZf?oc=5",
-          "date": "Tue, 29 Dec 2026 11:34:02 GMT"
-        },
-        {
-          "title": "الداخلية تضبط سائق ميكروباص الهرم وآخر رفع الأجرة بشبين الكوم",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPRS16VmRZU1pKemE0MktweUhHc0JKYzdJdmtNTWF3RTNQSndfbzJ2ZmFheUl3UXFXbTVtMFg5bUE1Wl9heDNXVEdWanhnck52d2ZLUWNoaE83LXVBZ0piSEs3SXo5Y280RC1pd184RU1WMkRhUWh0OTgtUUZjUnFzUmRTRlpBRTcyXzhLYTZ2QzRVTGFtcXJFeVlZWlJqR1lyVndYMU5wdnVqVlI1REFTR3JZcjVEdW5OclBFN05nZDNxVVFzQ1VRMUQxR2Q5LUZqdGxfZldUdW56OTZnTlRtM0JMRFlZZDQ2UllzODRtYkZ0a25KdVNGYnctZGJ6X0xUOXAxeTl2NnNnU2xLazBRRnBBeGJ4U2NMTTlhTjVuMC1qajNQdWMyUTN2dWFoY1F5UC1iUllKZDVnTkdtcWhpQjBLSHJJd3J6VVNwQTJPOVhVZU8tbGlwWHc1RVE5Wlp5TlBtTjU4VnhGTXpDQ0NnMU9YZXB6ZW9lV2llSHlneUVpODl6WmZxal85cThWbVU1S1E2Ym0xQ1BPY052YjM2UGFPTDE3NlVGbEtzdk9IdHBvT1E0emdOY2Y3Qlk0Z2pJVkZaNTlOeVdSVEhFeUxGOVBITjBzdUt5VTVDc0pLMDMxcWpQdkxSMDZQWXdzYU5aeUZQWk9Lcy16c3djYmxrU2tucjBsYURXUHI3bmdMdG12QThrOEVsSi1xMXJmTERiYVHSAacEQVVfeXFMTm9GbG5QVnJCYnhmb3poQUI0MC1tRlRiODQzVERsREg0bWtmQXBnTzZ6MWlDMjU3djhRY2VQZ1BlMU5aVUNyTnBSdDZtbng2RVBRbXp0allDVUk3YmM1ZHlreTEtbkp0b1ZSemFDVUxaUlFvOW11UWJlSFhDdkRLbFBmM0Y1Nkd3ajFrcm5lcFFiNkdNQnVOcnkzR29hV0FDa2lzMmlZVkhuRkhrd3FYYTVCQ3VkYTFsQzU2cW1GTU0yTUlfMEhKaDM2UVp4ZDJUM3FOVzlzT19qMUJEMDBhVzN3ODN6aF9YVjVDUDFUVjJwRnBVeXo5OEUyd196VFJjbWhyUVFGNFppTUc4Tm9wNGJNOGlaYnNteW5xc3R2bGdDaHQ2eXhjSjdGV1lZRDE2SWhEc2N1LW4wTzNlcUJrQUN3WjlVUjVScnBvNk1TNkFMa3pkeXZ1dDJHOFRWMk1ER1VwakVCY213cWJrX0dDdzRxNnJCWERDcjhTNnN4UEJqczRKZnlFd2dDdm95bUZOdXZPUkFqZVNVSXVUSjZkMWVlcjRVU0pGdHYtaV9MTGJtM0tUSFF0LUZ4alBmMlI1bjgxeDNrWG5qTXNwSVJEOFM5bUJnSUdGY0Ntd1FmOEJlVWZsNGZ6cHdXYTlyZnhOVDZmOUlVT0dTbjN5Y29felBBU3ZWLS14TWFTdnl4eExTUUs1eTFrdkpaRWt4eUJ2MVZJNThyNGM?oc=5",
-          "date": "Tue, 29 Dec 2026 11:31:34 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fNHIxYUgtaldwZk80blNUQkpWVHVHOWNXTExIOHhibHhPdEhDWHpuaTVoSS1idld6S1FfUnNfUXY5N0JaMldqNTRpUFVvMk9jai12UnRpNUItdC1E?oc=5",
+          "date": "Tue, 29 Dec 2026 12:11:35 GMT"
         }
       ]
     },
