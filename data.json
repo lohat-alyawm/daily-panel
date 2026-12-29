@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:06:52+02:00",
+  "generatedAt": "2026-12-29T23:36:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غايم"
+          "value": "12° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "23:06",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
         {
@@ -111,10 +111,10 @@
           "date": "Tue, 29 Dec 2026 17:06:59 GMT"
         },
         {
-          "title": "حماية المستهلك تنتقد غرامات شركات الاتصالات وتطالب بتحرير السوق",
-          "src": "صراحة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcXRPV0VRSWFDWExyQjB4c09VSzlIMEVQVnowZG1RYUI5ejhZSkFfQmhyRHNsbWVhNHFad042ZEtzMnZzNS1yTzgwcmhRSTR3aWsxaTdZTm0tNWZWSVZQVjNhQjVYZjhoOHJSSEd1cnF2bjllM1huc0JUR2Rna0JQXy1xMmd4b3REWFFZMHVGV3hNdXhFV0Q0THBIcDJLbEE4UXRjNHFLOWJVWkRWOVZkY0loMDNqWkdob0ZpVFNMMmNjYmhHeTdQQTBCVHNaN3VZU2Nvb21zdk0tSmczMjhHMkVWV2pZLTRoZmZ1N1RUbHlxSFM0REhxS09yWEdYMWdqTnE3LUNfLVF2SU1GWm1fN0d2NnVmNVpSc1J1SHNiUWV0ZzljcjRGbHZZVDRBWDJ5dkZLWUZRNzctWk4xaVdjNlNQZTdic0lRUXlaam90RkZNejQ?oc=5",
-          "date": "Tue, 29 Dec 2026 15:59:15 GMT"
+          "title": "حماية المستهلك: غرامات شركات الاتصالات \"رمزية\" ولن تعيد الأموال للمشتركين دون إجراءات ملزمة",
+          "src": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQMWRlYVplWTlZNXoyOUtHM2VEazRyRG9LRWtFUDNHODVnaXBlTFNfNGEyX3JYbm5nY3FWVnZFcHhhenFwWURqTXhrUzlLbEpfeGxVcnE3Y1lMLXh2UjFiQ1VOQmxzZHAxU1VyWElDNmUyTmI4dVc4Z3pyTUpvOE5MOU4wTlAzcXVxQmV3bmRxc05paG9kalkzZXJPcjdscS1GS1kwcHF5T0VoVm1xa2hQalhnbVVSeEp5Mm1DSjJaSnl2X2xHNWY0Z0p1UFhETUhuY3RWdkZrMWxGTDBpNk1vajhJeGpDNllQd29YVlJPWXo2Z1Q0TWxiU19OcTZLREVXQXVWYjdNX0FvSmtnSVhnNlZGX2VmcXRTWUlfdWpIZWg0SXpGbW1pelJYckFJYnZRVFd0YWxuMEVMUHNWOTM3Y3pQcFJranVqcUxxc09ZOHBVZEU3RHhUc0tpUVVDTjRPbGF5cWFoM3VCQVpyN3h5bGZ3cGZja1N3TFZLYWF2WGJjTEhkM1N4NTBMZklJNGRGdkZpQ0k4VTNReVR3b0FSM1o5ODlGVWp2d1NZQlhtd0c0eTlsclVnakI2Uld1bW5XOTNPeTk0RDJjNzNocVFXYTFpR3dCOGJuOU5qc2FEMEZ6Vy1nTDFzcWREbllkQVd0enN1ejRIdGJfNFF6Ul9iampZZHU5UG9ZenZZUm5VaDU3S0ZSSHhjVmtYTDlvakpDVi1CdFgzMW5qOGNMdWNsVmxCT0hxUzY3LWlyYXBqTWdnaEQ1cWVvUlBoWTU5Y1JheVJhZGRvRnhkdXE0TUZaMHliUDVnM1dnRE9KaVlRelJtZldFbkQ4X2s2aDBkUVoxMUUwbHF2U3U4LTQ5TlJEUXIwWUo2T29JUnJCOGk3WGZSbGV3bDlUOGp0SjMxVzdPQnBQNUtwVQ?oc=5",
+          "date": "Tue, 29 Dec 2026 15:47:32 GMT"
         },
         {
           "title": "\"حماية المستهلك\" تقف على توافر السلع في سوق \"سلال\"",
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "23:06",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
         {
@@ -177,7 +177,7 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "23:07",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
         {
@@ -190,7 +190,7 @@
           "title": "«يوم في قريتنا».. رفع 60 طن مخلفات وزراعة 200 شجرة بالمنوفية",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XakhCSlF1SlZCblNPdHFob2xuZlpWNldWcWlaS0s0b3cwUzJaRndfMHQ1VHRMamJzRHdFSkJsSDZmTTB2REtNUDBzWHBkTlQ1Y2c?oc=5",
-          "date": "Tue, 29 Dec 2026 20:04:20 GMT"
+          "date": "Tue, 29 Dec 2026 20:09:51 GMT"
         },
         {
           "title": "إحالة أوراق عاطل قتل نجل عمه بسبب خلافات أسرية بالمنوفية إلى المفتى",
@@ -205,16 +205,16 @@
           "date": "Tue, 29 Dec 2026 18:24:12 GMT"
         },
         {
+          "title": "جولة مفاجئة لأوقاف المنوفية لمتابعة انضباط مساجد شبين الكوم",
+          "src": "جريدة النهار المصرية",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rUVFMN1NwNlBQMXZnUlV1UjhkV0ZvZTNpRS1oRFQyQXpUYnNYV0ZYY3ExYjd1N3R1bGt6dUlJelBpel9zakJEcUpacWU?oc=5",
+          "date": "Tue, 29 Dec 2026 18:17:55 GMT"
+        },
+        {
           "title": "إصابة شخصين إثر تصادم ميكروباص بدراجة نارية على طريق طوخ دلكة بالمنوفية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NDFOLVc3eU1uQWl6dEQ0eXByTDN1UjRPZTVuRVVfRWxvRm1fc0xHRjJnNHg3ajRZSnFUQ3c0UWROYXRocEJVZVB1di13UEZZSWdwNHI0bmxpeWNJM2xr?oc=5",
           "date": "Tue, 29 Dec 2026 17:51:00 GMT"
-        },
-        {
-          "title": "مصدر بـ\"تعليم المنوفية\" يكشف كواليس واقعة توقيع طالب عمره 7 سنوات على إقرار وفصله",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPeVVqM2JVQjA2emZyVTMyai1TNWg0dHEzY1p2Z1JCZEptNThHdVpYaURDNldBR3ZKRk92UnlNSjF4NzhnTUNCdkIxTEVwUnRFeXd4emhib0pBSndoYkFxb0FXU2VKSXFPcTNJdVREdE80LUtoa0JoaDcwdnZpd2RVd1JQYzktZF9hN21uS2RncFUtSi1yTndlSVoxWGRMcEg4MnNqSDlZdzI1RVR6LUNDWVcxZFREdUM4MHQwOWVSRklPUVNadWJGdUlGa0FnS0JlVmtOYWFwR0hXWXV6S1FPZVl6bzAwbmZjWGxaWlFBWThCSjdsaEgxVHFNVDljX3Q5bkhKS1JuMm9MdGt2Y0dkbVZHUm9oR1g4YjBYYWExR0lUalRjRlRrY1dZeXJFMEN5RWhDRG83QWJfQ2poSUhEZzN0VG1QN1RzRDA2ZVhmNjJiQTl2bG1aUkpUNUF3QnlWbk1La3hJb2V4MTlzeVFOVzR6M240S0pjN0RKWW41WDNOMm5Cd3NYQjYyNFJTLWxQTFFYa1g4WG5tUWtRWW51WmRXN01vYTRTWEU5NmhYZldLRHFpMTQ0ZEtSUDBhRW1BQ004Rkw0OUMxWjRzR1BvMzVNRTZLYzZBWHVZOUxZeTFsRk1DbXVLUVRBdVdSekczZ2J4bllWYzZsamExN2FLN3l6VDZqc2o5alVRRE43TDNDalVNaWRwWFJTSjdVSzNOR1lTa2hHVFJmbTdLR0xaNFBpLVk3cExGUUNBRHhhZWt1N0twRk4zblE1THJYbVhNMTVLelpaclhzeVA2T0VKZmk3ZTlMeUR1Uk44ZzVDQWVnLVY5Xzd6NW1oYS02M2F1dEZDdXQtU3N2YmpaYVU5c0pnR2rSAZoFQVVfeXFMT2lnUTBjbjJNV2RlVVNpd0g1VVgwR0l3cl9GeHo2Tmh5S0hmbnpTbmlPZ0JoVWdrVWV0Y1dlSl92WUJyRXB0d2ltZWIxZ3JsNnpXRDQwUmVvSDN6MEdoeWxMUzdOZUprTkx1dk44aUV4eFVpVjFhTTd3OFZOc3M1dzAxT2NDeTVYdUdIblJ0Ymt3azZxQmtLYlNLR2MwTFR0b3NzTklkeVo5MFR5NWFIcVFBNjhJY01GVnhOSVQ1SHoyM1lQWExjODF0YU9ZblRpcmtXVUpNUV9mVDJ5SlFVODNKQTctLWMtdndENjNoN3BfaXNFaUlVV1FyMnU0WU11dDJEdUZrTDRBY0FFUVgtTEMyc1FRZVBoRzJQV0s5b2phTkhhNTByYkVhVXZQdFUzQ0FTZE9VYjV2M2t5TnRNZVJPM1hNY19yM3pVV21tYWZfak8wTERWcjJYX2x6dWFLVnpkcmpDQVlkUFNLQUxzZEhvWDE3Tm5kNTNXSWFBTm10NDllRzlEbEJUejM1UjlCSDROaTdQdUZhSldkSWNPQ2Ywa3p0RDZnbnM5ZVhWTWZSX2FET2lkczkyTExsMi1rYlUxWlBkYlNobXhfWXFrSDVLUGgxb1A3dDVmbDNkQkFYZmlXemw5OGY3bjI3ZWxVUHpMbm9KT3FudndqVS11QXQ4VzNpM01mTXY0WFpCdVByQkkxZGJfTXNOVkRtSVdzNGNfQUNIdV82ZXVjcVBHdkx2VTA0d1hLbU5BekJ1Mkg1YnVMQlpSVHZoTlpPRjFoZWlwc1JrZVZXdUJjMEdNaHVoeXU1WENtd1NZUHZTOVkzSmZXRFlpSmlwUnRxbmsxeDVjUEVaU0tCWG9ERlN5am1FLUpRSEh4bm53?oc=5",
-          "date": "Tue, 29 Dec 2026 17:26:00 GMT"
         }
       ]
     },
