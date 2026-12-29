@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:46:14+02:00",
+  "generatedAt": "2026-12-29T17:05:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "16:45",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "16:46",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "اتصالات النواب تبحث إشراك جهاز حماية المستهلك في مواجهة مخاطر لعبة GTA",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNHQ5RWFKc0ROMUFVbGtHSkhia2llRXk3czd3Tzdzb3ZvSVdkc0RVUl9MYUkzcTZWV1hBZ3duN3Ryd3EtMHlwaFlYcmtrbEpzcXQ4YlFWMXVfQVNPRGREV0hJQ2tkVUJsT0VKbS1VTC1iMEJ0LWZ5aHY5b1kwVEM5RTFXdjltQ2ZHUjBUMVN1anFXWWFxV0dSVTFzN25mRzU3VXZEOWx0MHE5eEN2aEZDamVQWXc0RE9CeUNzR1RyZkRkUXJKZDNEQlR3NE5RLTRmRmF4RnF3T0hFQ2hja2F6VnZjV3ZZUGFza183NElneGE2d21TaW4yRnhScGNhbC05RTA0SEUwMG9XdmFQSVJXT0FPWFhNRzZUWW1fcGJCTVZ6QnJMZkhHeFpVNmtCSmtMajhLMXpQd3hiUW5jZExmQ0NNVzF1VXZEa1lhLWFyWVU2TDl1OGRPOElTeDlnYmZKVU9UVnFmeWxaSWZaT1llNEVqSnptMHRtSFBHVnMxTDJtWmRNdnA3RW8yY2VlRlFkaU1TNDg5NG8tZjlrZ2d1YzBsV3c5TlpiSmJLQldIYmprby1KZ3ZxS2gwSTNYampGaUhGSW1ndUQ3WmdnX3FCZmotR0dib1pmX3BHV2VQVW01QU16cmZLMWNGWmppaElWeXhvNTJWejRjTXp6dmtCQWN5ZGJPNDTSAYIEQVVfeXFMTkM4LVkwT3lXTjJMWEJpNnFweDdxUGdnUmR4MXY1QUphU3NCVGdubUVEbDdXb3NUTkdDdUg5blBVdVd5Mmk3U0laazAyVk9oNTJSSzZhSG5mM3VjOE5Ia0x2TlpMNnRfQVd1Y0JZVmRoVHIxZ2NUZTdKdVQ4LXpNV1E1SWNKWFJBOWhhcVlCdU9rTS1Da0tfYmRFbl9RVF9Ib3JxcEdfNkoyczY4YlA4T1dveWJfOFpyb1gxRVpZNGRCUHRGZmRPSU5BS3MzcFE2Q1hhU29EdGN4R213em9HVFNydUhBcERWWDFMZXhyQnpiSmhhYkM3Y2RBdFBlU0p0d2VndGZBX1Y0NmtnaS1LUHIxcFR2X25fRkotT0xGYWZ1MDVTTlpFSDJMSnRoLXJCR2E0aU5MMm8taDlnc1JaUWdkSUhLeUFMd0dvck5oajA0Y09DY0JUd2hJWjJHNFRPLURaOTBzczh3NzdoTjdDendKaWpHejZUcWx4eUUyelBPdmJjanE0X2EtX1NqSmtQRDFIc1lTZnpRQk9aaGI2WVpTYk16U0hrN0tzVFBMN1hxNXJUUU9DSGoyOHJVeFBmVTN0SFlGVUpPai1JREZ2dTQtc1pBWGNtMXUwbzRBQnlaZDFJQWN4VnNrNkdXWHJJeG9vYkNwNlMzQm4tUUs2ODdlUQ?oc=5",
+          "date": "Tue, 29 Dec 2026 14:42:00 GMT"
+        },
         {
           "title": "حماية المنافسة توافق على 4 صفقات استحواذ وشراكة تضم حسن علام وأمريكانا",
           "src": "أهل مصر",
@@ -121,20 +127,20 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2hUVWo4UEljRFNJRENlbVJ2eUZkM1ZIWEJrYzRuWXFmQUYtVkVoWmFaVlg0MWZ3R3gtYnR5NWtjRWMtZzk0cHBNVUo4RzNuQWhrZi1OTEhTNU1PbjBHMTBmZkxlUFlQc0JRLVdnMVNHSndkQWZQdGFWV0NZeTFHY1RyUGFiekFyaUx4RjE5VXJmS0V2ZU51RFRFZXNwSUNGRGk3SkI2RmtBZWE4cWFNTHZfWjg1RW9wbUJ1Vk01cmNNRUx4d3o2T01meFZ6M2EyRUh5RzNEMlo0eldIbUdEZnhSd1c5MHVwZ01wQWIyZi1tYVVmMTljdG1LNjdtQjFsV2YtS2hvY0d2cGEtbmtVM1pHOFA0VjlsYUI5Q0ZOZkFWRjUyRzQ1TGJwalJseGZ5MV9hXzVXRjNYdnd5emxWdlBLV3A1UDB4RmF0dkpKU2dxRFkzemMzU3ZmRXJiQQ?oc=5",
           "date": "Tue, 29 Dec 2026 08:44:18 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» في ألمانيا ينذر «ميتا» بسبب بنود «ميوز» القانونية",
-          "src": "البيان",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zMkV2a0hjNDFwLVRIU0w5d3FiSkQyMWtCLUlvLW9leHo5aXNZX2xWdGtmeEtSenptbzNNb181MndDdGxHRGQ2WlJTMVZpQlktOGh1LTNvcE5sT0lyNDA1bGdRRUpSWlBZMGJ5TXB3?oc=5",
-          "date": "Tue, 29 Dec 2026 08:29:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "16:46",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Tue, 29 Dec 2026 12:53:37 GMT"
+        },
         {
           "title": "رئيس هيئة جودة التعليم: إتاحة المؤهلات المصرية على المنصات تعزز الاعتراف بها",
           "src": "الهيئة الوطنية للإعلام",
@@ -167,18 +173,12 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
           "date": "Mon, 28 Dec 2026 22:02:20 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Mon, 28 Dec 2026 21:53:37 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "16:46",
+      "updated": "17:05",
       "source": "Google News",
       "items": [
         {
@@ -226,18 +226,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6360.0,
-          "bid": 6337.0
+          "ask": 6354.0,
+          "bid": 6331.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5558.0,
-          "bid": 5538.0
+          "ask": 5555.0,
+          "bid": 5535.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4758.0,
-          "bid": 4741.0
+          "ask": 4756.0,
+          "bid": 4739.0
         }
       ]
     },
