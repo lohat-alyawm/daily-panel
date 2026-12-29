@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:05:51+02:00",
+  "generatedAt": "2026-12-29T18:44:26+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,14 +89,14 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "18:05",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
         {
-          "title": "حماية المستهلك: غرامات شركات الاتصالات \"رمزية\" ولن تعيد الأموال للمشتركين دون إجراءات ملزمة",
-          "src": "قناة المملكة",
-          "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQMWRlYVplWTlZNXoyOUtHM2VEazRyRG9LRWtFUDNHODVnaXBlTFNfNGEyX3JYbm5nY3FWVnZFcHhhenFwWURqTXhrUzlLbEpfeGxVcnE3Y1lMLXh2UjFiQ1VOQmxzZHAxU1VyWElDNmUyTmI4dVc4Z3pyTUpvOE5MOU4wTlAzcXVxQmV3bmRxc05paG9kalkzZXJPcjdscS1GS1kwcHF5T0VoVm1xa2hQalhnbVVSeEp5Mm1DSjJaSnl2X2xHNWY0Z0p1UFhETUhuY3RWdkZrMWxGTDBpNk1vajhJeGpDNllQd29YVlJPWXo2Z1Q0TWxiU19OcTZLREVXQXVWYjdNX0FvSmtnSVhnNlZGX2VmcXRTWUlfdWpIZWg0SXpGbW1pelJYckFJYnZRVFd0YWxuMEVMUHNWOTM3Y3pQcFJranVqcUxxc09ZOHBVZEU3RHhUc0tpUVVDTjRPbGF5cWFoM3VCQVpyN3h5bGZ3cGZja1N3TFZLYWF2WGJjTEhkM1N4NTBMZklJNGRGdkZpQ0k4VTNReVR3b0FSM1o5ODlGVWp2d1NZQlhtd0c0eTlsclVnakI2Uld1bW5XOTNPeTk0RDJjNzNocVFXYTFpR3dCOGJuOU5qc2FEMEZ6Vy1nTDFzcWREbllkQVd0enN1ejRIdGJfNFF6Ul9iampZZHU5UG9ZenZZUm5VaDU3S0ZSSHhjVmtYTDlvakpDVi1CdFgzMW5qOGNMdWNsVmxCT0hxUzY3LWlyYXBqTWdnaEQ1cWVvUlBoWTU5Y1JheVJhZGRvRnhkdXE0TUZaMHliUDVnM1dnRE9KaVlRelJtZldFbkQ4X2s2aDBkUVoxMUUwbHF2U3U4LTQ5TlJEUXIwWUo2T29JUnJCOGk3WGZSbGV3bDlUOGp0SjMxVzdPQnBQNUtwVQ?oc=5",
-          "date": "Tue, 29 Dec 2026 15:46:22 GMT"
+          "title": "حماية المستهلك تنتقد غرامات شركات الاتصالات وتطالب بتحرير السوق",
+          "src": "صراحة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcXRPV0VRSWFDWExyQjB4c09VSzlIMEVQVnowZG1RYUI5ejhZSkFfQmhyRHNsbWVhNHFad042ZEtzMnZzNS1yTzgwcmhRSTR3aWsxaTdZTm0tNWZWSVZQVjNhQjVYZjhoOHJSSEd1cnF2bjllM1huc0JUR2Rna0JQXy1xMmd4b3REWFFZMHVGV3hNdXhFV0Q0THBIcDJLbEE4UXRjNHFLOWJVWkRWOVZkY0loMDNqWkdob0ZpVFNMMmNjYmhHeTdQQTBCVHNaN3VZU2Nvb21zdk0tSmczMjhHMkVWV2pZLTRoZmZ1N1RUbHlxSFM0REhxS09yWEdYMWdqTnE3LUNfLVF2SU1GWm1fN0d2NnVmNVpSc1J1SHNiUWV0ZzljcjRGbHZZVDRBWDJ5dkZLWUZRNzctWk4xaVdjNlNQZTdic0lRUXlaam90RkZNejQ?oc=5",
+          "date": "Tue, 29 Dec 2026 15:59:15 GMT"
         },
         {
           "title": "اتصالات النواب تبحث إشراك جهاز حماية المستهلك في مواجهة مخاطر لعبة GTA",
@@ -132,9 +132,16 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "18:05",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "من البكالوريا المصرية إلى إنهاء الفترات المسائية.. 10 محاور لتطوير التعليم في 2026",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRm85OWZjNGxWQVBJU29tZEZIQllqSDVNZUduVzd4RlJSYkJobVhrU3ZMdFdELVhfNGZxNm1qYmdyVzNxamxVVUctRDI3WVNrQ3ZtRDdfQzY1djNJZnJr?oc=5",
+          "date": "Tue, 29 Dec 2026 16:40:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "وزير الخارجية : التجربة المصرية اليابانية نموذج ناجح للشراكة التنموية لدعم تطوير التعليم",
           "src": "موقع مصر الإخباري",
@@ -166,20 +173,32 @@
           "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPSjJJVjZSWTNLOFZtVTR2MWJHX01rbWlGdUtTZ2hCV3RKSWJlZjlzNHFhc095WTJrUHQ1UHJOMjBuY0NmWDNPZVhwVDlodEs5aXlfd2xfZWRWTzRsVjNoclVQU3dSeklIaGVuME0xRUNRUVFzQkxnc0NITkNzX1pESzllY1JvOWljQ2ZGNjROVm9HcXNBemI5ZDdQS1JxMTFibFJONTY4YVVjdDhNT2RQMDFNak1lNDh1RGN2cjVNSUpqZF8zMU9mNUlmeGpLeUlzdWkyYWtfWk1MaXRraU12QmhqRlNJMlBCQ0xmbkZ6cUpNQ25Fd1hmX3diYzVucjZCazhnUU5NdENSUXQ0Ulp5SU50dkZ1aWNWN2pjU0YtZFFxdTgtVUpjQktScGVQek9zY1RMM3pINktCSUdNY29jdFh6aU95TThId0JoMWNpY1lVajFPd2xtRE9PLTc1VEYtbm5TVVQxakc5NW9tb3ZqNTZ2ZWllSTVXNmtOTE9pZThSX0h2WFpMNzJ5OHhxWXhld1pSQ0NGLURySWptWi1XNEhYTkVqelJoMURNaXJwUnlxTVVGb05HT3lOQllYWnQ5MnM2S216TmFQbUtpY3dwbnpadzNkMEtCYndLaXA3bWIydFdURzZucHZXRElWTEZER1ptWWdVS281OUo0NExucE1YUG5QdEFhX3BwUHNueEduRHhuVmJ0Qms2X1Yxa3E1cDltZ3FQV3AtX1h0bTgzcTFIVV9wejdvYzJ6LVFaeFF6SUhqX1R1M1FlMTJVWjFMdmJ2aF92QmVxeG8wcXBZaG1ueHcwQ3pQbVFxa0tuY3VMR2xKOE9PU3BDOFdzWnI2cUF2cmd0TDgtSVlHNmhEQVI2dHQ1QnZvZ0poQk9zb9IBmgVBVV95cUxQdkxETTdVOEpGajZSQWFVQUpBeWhUeXJ4NDZnZ1V1R0tQWldWN0I4aW96RDhieXF2Q0pMM2ZuWHAtWGVRdkdEZnp2bWJfWkYzdEM0MXdmUm4tbS16dXNNVjM3cDBBTnh0aXo3VUFrZDdyMjdvdGI0VFJXbzlZZjl2NHIzUmdvOFZVNGluZ2J2azdVZm5oR25BNUc0WjJibG1EdTRXUXpEOHNxTWluellsM2NKZjR4QlYxSG5Sdl80NkJjWjNsQkxVUDFCOGZ2ZTJjMTI4djdzTDNxMkRLTzRHRlMwOFNiLWZuVVdwdnJTOWY5OEI2ODJzaDlGckNUOG54VXBCSmloblVDRE9Lc1V2TUxXOTY0ajJsREZ1RVd4bk1lWWQ5YVdRYmV1UDdPak5FUHplS3hLN2piUG1MaGY1TnNQbUhQcVRDUWVtdF9ySjBmTHgtY2puNlpRd3oyWjRNT1Jid1BxRDZkRjNaTHk4bUFUNTBBYjZPcmdDdG4zRHoxZlF6WDRURkdwbWVncXhrdE9KVTktbFJKUkc1Tk9INnIzT0tGTHdMT3A5NlNYM0JoOE9YbUlKMDJCTndVQjFtam9DLTdub1F3Q29FRnExZjJTWVNYT1FlT3R5NDg0UzZmcmVZeElBOFRPT1RHY2plSG9uRWRYUTBMTUtzUzJpa0g4cmFkSmlGT1dRd1NKYlZRdmlPZk1zci1nUGtQeFNlQnZzU29lWEpCb3Utb01LS3VnMmVBVzRqS1hyTjAxbEF3b0pHZ2QzY3lxSENld21qN3pMem1OZjU3VVJzVksyQnVHTUh4T1VCYXZacjktUXA0d2E2aW1CRkZ0UmJ3c0xodE9vOF9rWDMtUWVHcEdRR1Joc0wtYUxUb1E?oc=5",
           "date": "Tue, 29 Dec 2026 06:00:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Mon, 28 Dec 2026 22:02:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "18:06",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QeFpRaEltYnpSYnJjZVptTWt2alJJci1nUUszNFpvd04tbi14akdIY0JJdXJtSEpFXzZKdW44NWpFWG5neUE?oc=5",
+          "date": "Tue, 29 Dec 2026 16:42:22 GMT"
+        },
+        {
+          "title": "مات كمدا.. وفاة أب بعد شهر من رحيل ابنته في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XZVJ2MjRfeDczekI0eFdOdzFQdEJrQzlNVkF5OXVIcjhrcEx0bkp0S2Z6NHQwUDhOWTZacDJlQnJkM2hMSDRHWGx3RVdBMFdGbDBnem40alZkbFFh?oc=5",
+          "date": "Tue, 29 Dec 2026 16:17:42 GMT"
+        },
+        {
+          "title": "إصابة شخصين في تصادم موتوسيكل وسيارة ملاكي بطريق عزبة العلامية بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pYW43WHo3X2JmRDZmdlM4UDA5cDNwU2hPQkJHamlpN3VvdXpxWE9zZHI0MEhiVE0wVmdUTEhQU0N6MUNQSXByV1BsX3JsM0dfNVVXS1AzTS1PYzZ5?oc=5",
+          "date": "Tue, 29 Dec 2026 16:08:11 GMT"
+        },
         {
           "title": "حصاد 2026| استثمارات تقارب 7 مليار جنيه وافتتاحات جديدة بالمنـوفـيـة",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -197,24 +216,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQWk4wQjduT1IwNDJqSmdNdzdvX3YxMFdyT3YzYTBpYXV1eFpNenhBZkpZNmlNMHRjTWhuQjlYVHJKNVlyd0ZoU001QkJRdXpnYkNFS1lNSzdIUkRaNVZKU3g5SVBCbkg3Rm1Ia0wzYjhEZW5GZnRCa1I5dUxpSW4xT2t6WU9XMlotV2s3SnVVVnBnR3Nia0o5V0tPaG96OG9Kank0anJUbE1HQ1d4Y2txS1RmOGpBRU9wT1JKUldabDkwZFlHQWdVNXZCU0sxTnMwLWx0VmVMUGQ2bGdsbWdubUJ6cWNmNTdiSjJ1VFBwbnQ5RGFmQkxhckFoYTlBeGFvRUxlMUV6MzZvdHE4UUdZcC10YnZmOUw5Rm8tS2xVdzlfMUFtbFBSVkZpVkxFVG5FQWlLc3BLNjFZSllNeXY0Q05Hb05jdnoyTEh3Rl96OG1jcjdhTjZHVVBTUnJRTHNYUW5aTkRYcEFDTW01Vm9Tb3FCTXJKYXlKT2trODdxV1c1MzRZN0hKN3N3S2d5Ynl0OUF1MzBBdHUxOVUxWk93dnZlUGVUeTFCQXRtbFlaSERRUXN3T0FVWNIBswNBVV95cUxQejhMOUpTNUliR3FyeG5QSjhtSkVzdkdBZEhOLXBiU3BUWUEzUUZTMGhLUWVtWUlFaVJXaXgyNThfMVVlNDg2UmRraC1TbktoYTRKR3FfS2VXWS0yNkwtV2NwMTU3Ukg1NkpqM3dLOVBteHYyU0E5RHFDTGRWQkotYXo2dTVlbXFXLXlRSFBHNXU5N2gyUS16eHpzeWVwUVg5SF8tREZPcTAxQnJYX0F0LWUtNGx1TnRGTy1DTjBnM0dkaVJWdS01UXlEUUFuU1A5OVNUaURkcmRQWHhaMUl0T3FUaGtha3FISEtUbng2V0FCUnF5akd6Z3BiMzlvOVlCQXp2R0FEc05OMVFBRnBWM3F0NVNoRXFfMHpZOEJYN3Z4VkliSEdyS2ZfVUtqeTd5NlhFN3czUTJwRnBrRlR6MTJuTkdhRXZvbVUyTGxueEppbF9LZWFxeEJqcTNBZldNQkJFelNkbTVHSzZ4OHRwOXZRbGZRakY5QmZJTkdubVFaYWxmandTcnQ1ZUlUc3dlSk5lLTBmLTVzS1RyaWVWalNLNmVOSDRTdFppcUcxLUhDUlE?oc=5",
           "date": "Tue, 29 Dec 2026 14:15:00 GMT"
-        },
-        {
-          "title": "\"أوقاف المنوفية\" تكرّس قيم التعايش في صالون الأطباء الثقافي",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZZFRzM2FaZHpoOTQwMlhlazByUVpuWkFiNzRLdS1FYk00VEdtZUlfaW1fR0VzRTBNMVdXcHhGRjJINFZ4V1BpcGVpWnI3dw?oc=5",
-          "date": "Tue, 29 Dec 2026 13:51:50 GMT"
-        },
-        {
-          "title": "محافظ المنوفية: تنفيذ مشروعات تنموية بمليارين و650 مليون جنيه خلال 2026.. ومشروعات بـ 3.92 مليار جنيه في 2027",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zeWhOUGpTSk1fNEExQ25hbGZhX2hkSlN5QmFKVk9GZWNHYi00QzVjX1BFRmhmSGpzVjR5VEdhOWtwME14TEJsVGhzdV9tWTZVX1E?oc=5",
-          "date": "Tue, 29 Dec 2026 13:34:05 GMT"
-        },
-        {
-          "title": "حملات تفتيشية على أسواق المواشي والدواجن بالشهداء والباجور في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ReG5NUXZYRnFscmpnRHVsbGFmMjF2WW1FQVZJYkVnUXYzbExjWDUwUjhqWjdSeDZrdWttcTdXVjBZTmhTakZuN2JILUVUa3luVlRoM2ZOOEJtSm1KaElN?oc=5",
-          "date": "Tue, 29 Dec 2026 13:33:00 GMT"
         }
       ]
     },
@@ -225,8 +226,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6347.0,
-          "bid": 6324.0
+          "ask": 6352.0,
+          "bid": 6329.0
         },
         {
           "k": "عيار ٢١",
@@ -235,8 +236,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4754.0,
-          "bid": 4737.0
+          "ask": 4749.0,
+          "bid": 4732.0
         }
       ]
     },
