@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:06:50+02:00",
+  "generatedAt": "2026-12-30T00:31:33+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "00:06",
+      "updated": "00:31",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "00:06",
+      "updated": "00:31",
       "source": "Google News",
       "items": [
         {
@@ -128,12 +128,6 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQbjdJcURuMTgyd2JoaTNKdFI5WDV4ZWg4SDNHQS05bDJ2ZjFHRmkxYUxYeWpzVzh3cTQtekVJVjZiZjBoX2g0Z0c3RnY?oc=5",
           "date": "Tue, 29 Dec 2026 18:27:00 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Tue, 29 Dec 2026 17:32:21 GMT"
         },
         {
           "title": "تأكيدًا لـ القاهرة 24.. قنوات مدرستنا تعلن الاستعداد لعرض النماذج الاسترشادية لطلاب البكالوريا والثانوية العامة قريبًا",
@@ -160,14 +154,26 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
           "date": "Tue, 29 Dec 2026 13:56:55 GMT"
+        },
+        {
+          "title": "أخبار مصر : جمال الدين يبحث مع قنصوة تطوير منظومة التعليم والتثقيف بحقوق الإنسان بالجامعات",
+          "src": "نافذة على العالم",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZFlpc28zV09VbUNPcGNydTRyRTVEQzF3LUNJVFBaeG9hUmxDQWo0WlphdUo4MWtlZG9sNjZZQkh2dElyN0lJTXlKd3R6MW03bUHSAVdBVV95cUxObGZDMi1UeEdoSWVxQ0h3NlpxV3RRdUdWQ2hZOERlMHJMa3FVTU5YVGVpNV9CN1NMTm5idU5qWTlFaGMteW9qbmxCZTU5VW9WY2t3WTQ1akU?oc=5",
+          "date": "Tue, 29 Dec 2026 13:40:23 GMT"
         }
       ]
     },
     "mn": {
-      "asOf": "2026-12-29",
-      "updated": "00:06",
+      "asOf": "2026-12-30",
+      "updated": "00:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "وفاة والد فتاة سقط عليها جدار منزل بالمنوفية بعد أقل من شهر على رحيل ابنته",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNSEJUNFlxRlhmYnBqVGpSWkR3c0FCV0JaTGJSOW1vb3hKWkQtV04zcjBaaEcxNk9Ncnl1YkpidVluX29oQ09aczNXVFgwVTRZdDJXSE5rRFFCWnYzVVUtZGpMS21Md2ZmNVc0cXF2ZnUyVHZ4bVdBSDRhNjJYd2cyOEFDTm53VlU4blhaNDdqd2EzYzB2OGdydjY0LU1MbEU5c1RhZFFJYkV4OG5peGFiQXVEeU1qZUtUQnJfMkRYX1htNVloRWR1M05iaGJVTVBJd191alNoQ2czUEFLNmRha3FndEdBRW92Z0M5V0dCZU5ibkFFaUNFaTNLeFBudmdWSkQzdjBhNjczS2RtTHpXaXhHVkNFUlB0TmlBVG8zQTk5cHFibGRTdVJoazA5NnhQYkVQWHVNc2JCVUc3SUFpaVJYNGJ1bURDZlFsVC1tdnNNMFBIRTJ6TUdrRHc4MEZ2S3R6UWtlUzgyV081eFZ5SnYzS0E1MDJfUEVUTFdhaEItazJ5RUZiOHFqOXBlS3h0d0kzYmxXSlFpR1I1MVY0QnBMZTNRTG43WDRRekI2TVR3al9rMWRjNlpCZlJ2UW_SAboDQVVfeXFMUHM2UmtvbUIxeVIzZlFIUzJqS0ZmQjI0MVBZbFVmMG5WMUdGZThOWDJJVGx5elUxWmVOY3RLWnhZMENQbmROajNRWHR2MDl3NldJMXlfZ2xyTjl1NzVxOXdJeEJkRjd2b0ZWd2FyQ0lKSWZRZGhabVhVcnJTc0liVUR5QWJ2OXBCV3c4ZkNQR3ZMeFpraVRPTVhrUEVkY0xDVGdMWEVkODJHZmZja3NoSnk4bDd3VkZsM3ZnTk5FbDVwTE9CYjE5QU5lSGZTYS1QYUZzRXRqckhwNGhTSDFUUE1CRGNCOHdvcHdlWDl3cTBRMkNsQ3RETHNiZGxzcHVuLVd6bGJBX0VBWWh3QjZ1WC1UVGY0b3ZudjhIQlFxX0pnbjR0MDRjWG1iX1hwWDFkN052YXVSVWdMRHp3SDNsSTRlVWZJZl9UcXJrajduaU05LXpqNUdab1FSWTJrU3hwM21uTzJaeGRrWm9YbFV5UUNSZEw3M0F2T3BybXN6VlRVZ0FFZ3RCYUFMTC1PSTdTUEVKYXNMNDRyNkVnMUFVNmw5ZGQtcDI5bG0tN2NmdUJGMmhRMzFwUUM3QQ?oc=5",
+          "date": "Tue, 29 Dec 2026 22:17:00 GMT"
+        },
         {
           "title": "بعد رحيلها بشهر.. رحيل والد فتاة توفيت تحت أنقاض عقار بالمنوفية",
           "src": "صدى البلد",
@@ -197,12 +203,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CNkJPSTY1WC02c3VycnowOHNhSnFMTlRLVVpSNUhDb3l6OElvRm1kb0lhSjFJWnE1a3lTN0h6Q1E0VGM4V3c?oc=5",
           "date": "Tue, 29 Dec 2026 18:24:12 GMT"
-        },
-        {
-          "title": "جولة مفاجئة لأوقاف المنوفية لمتابعة انضباط مساجد شبين الكوم",
-          "src": "جريدة النهار المصرية",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rUVFMN1NwNlBQMXZnUlV1UjhkV0ZvZTNpRS1oRFQyQXpUYnNYV0ZYY3ExYjd1N3R1bGt6dUlJelBpel9zakJEcUpacWU?oc=5",
-          "date": "Tue, 29 Dec 2026 18:17:55 GMT"
         }
       ]
     },
@@ -213,13 +213,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6335.0,
-          "bid": 6312.0
+          "ask": 6340.0,
+          "bid": 6317.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5537.0,
-          "bid": 5517.0
+          "ask": 5542.0,
+          "bid": 5522.0
         },
         {
           "k": "عيار ١٨",
