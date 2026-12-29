@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:06:51+02:00",
+  "generatedAt": "2026-12-29T05:57:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "05:00",
+      "updated": "05:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · غيوم متفرقة"
+          "value": "10° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "05:06",
+      "updated": "05:57",
       "source": "Google News",
       "items": [
         {
@@ -97,6 +97,12 @@
           "src": "جريدة الجزيرة",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRVF5MS04XzlWVkMzNnk5aGtPeDVUalo4d0dwUTBucnU5S1ZpS1dMVlBIX1c1c181c2kxWE1tME1Ed0pyYUtnVkRkMldWdllSX0htQURWMlp3T3ltd1E?oc=5",
           "date": "Mon, 28 Dec 2026 23:57:45 GMT"
+        },
+        {
+          "title": "السجيني: صحة المواطنين خط أحمر.. ولن نسمح باستغلال أصحاب الأمراض المزمنة في سوق الأدوية المغشوشة",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NUZDZms4bEdjMm9SU0lGbUJEd0NzQlVmenI3Rk0xc3pabzdSaUhfbjhjanYtel9aTDcyMzdRcVNUdFFlN25QeE9GdTllYXdfcEtfRW1B?oc=5",
+          "date": "Mon, 28 Dec 2026 21:32:00 GMT"
         },
         {
           "title": "مجموعة ألمانية لحماية المستهلكين تحذّر Meta من شروط وكيل Muse للذكاء الاصطناعي",
@@ -121,26 +127,14 @@
           "src": "جريدة الدستور",
           "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
           "date": "Mon, 28 Dec 2026 17:03:38 GMT"
-        },
-        {
-          "title": "مديرية حماية المستهلك: 3917 شكوى واردة خلال عام 2026 بنسبة إغلاق بلغت 87%",
-          "src": "صحيفة المقر",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GWHVIS0Rkc2w0QkQxdTFpR1dmcHg3OFAteHR4SzQ1cDNqVlFNc3ZXQzg1ano2Z1FGZnlYNkVUeVh0TVhUQXBjbA?oc=5",
-          "date": "Mon, 28 Dec 2026 14:50:37 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-28",
-      "updated": "05:07",
+      "updated": "05:57",
       "source": "Google News",
       "items": [
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Mon, 28 Dec 2026 20:36:31 GMT"
-        },
         {
           "title": "التعليم العالي: طالب بجامعة الجلالة يحقق المركز الأول على مستوى مصر والشرق الأوسط والسادس عالميًا في برنامج GCI World…",
           "src": "جريدة الأهالي المصرية",
@@ -171,12 +165,19 @@
           "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
           "date": "Mon, 28 Dec 2026 08:38:04 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPRlVZWTZmdWVhOHMwY1NVV0EtYUhIWGY5N1FDcGNrM013bDN0V1FEbjBxOFlhanpmQllYbmtoWjkxV0JtanpnRHVHOEdkcHFNUF9FbjE4NFRxS3loU3lSd2laWVBPYnhpU2NzdjhkTldqanZSSnIwZm5RMlN3Z1EwbjRnckhBbnpMVktCX2hxaWxkZ21kUEdVWGNLM3VkQS13VzJtcklLZDFybkh3R2ZmX1lXb2tpRHJYOTVlNUZnNVlZMGZ1ejhpenpWR0NIMkxqTHFPRWUxOEUxUHFzNS1aU0hyWGpta2x6TGJrNVhDVk1HeDF5U05wRGR1N3RJRGRfNlVpejN4cGhqR0dOY1VEdXJRMzFSUS1aaXVFdmJjaFNnb3NtZmM4NjZYRnJwT0dic1AzZDZFY2dqNHBfeTk0N2FGU3NrRHF6TVMw?oc=5",
+          "date": "Mon, 28 Dec 2026 03:06:01 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "05:07",
+      "updated": "05:57",
       "source": "Google News",
       "items": [
         {
@@ -224,8 +225,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6358.0,
-          "bid": 6335.0
+          "ask": 6361.0,
+          "bid": 6338.0
         },
         {
           "k": "عيار ٢١",
@@ -234,8 +235,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4757.0,
-          "bid": 4740.0
+          "ask": 4758.0,
+          "bid": 4741.0
         }
       ]
     },
