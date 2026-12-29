@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:44:57+02:00",
+  "generatedAt": "2026-12-29T18:05:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "17:45",
+      "updated": "18:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك: غرامات شركات الاتصالات \"رمزية\" ولن تعيد الأموال للمشتركين دون إجراءات ملزمة",
+          "src": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQMWRlYVplWTlZNXoyOUtHM2VEazRyRG9LRWtFUDNHODVnaXBlTFNfNGEyX3JYbm5nY3FWVnZFcHhhenFwWURqTXhrUzlLbEpfeGxVcnE3Y1lMLXh2UjFiQ1VOQmxzZHAxU1VyWElDNmUyTmI4dVc4Z3pyTUpvOE5MOU4wTlAzcXVxQmV3bmRxc05paG9kalkzZXJPcjdscS1GS1kwcHF5T0VoVm1xa2hQalhnbVVSeEp5Mm1DSjJaSnl2X2xHNWY0Z0p1UFhETUhuY3RWdkZrMWxGTDBpNk1vajhJeGpDNllQd29YVlJPWXo2Z1Q0TWxiU19OcTZLREVXQXVWYjdNX0FvSmtnSVhnNlZGX2VmcXRTWUlfdWpIZWg0SXpGbW1pelJYckFJYnZRVFd0YWxuMEVMUHNWOTM3Y3pQcFJranVqcUxxc09ZOHBVZEU3RHhUc0tpUVVDTjRPbGF5cWFoM3VCQVpyN3h5bGZ3cGZja1N3TFZLYWF2WGJjTEhkM1N4NTBMZklJNGRGdkZpQ0k4VTNReVR3b0FSM1o5ODlGVWp2d1NZQlhtd0c0eTlsclVnakI2Uld1bW5XOTNPeTk0RDJjNzNocVFXYTFpR3dCOGJuOU5qc2FEMEZ6Vy1nTDFzcWREbllkQVd0enN1ejRIdGJfNFF6Ul9iampZZHU5UG9ZenZZUm5VaDU3S0ZSSHhjVmtYTDlvakpDVi1CdFgzMW5qOGNMdWNsVmxCT0hxUzY3LWlyYXBqTWdnaEQ1cWVvUlBoWTU5Y1JheVJhZGRvRnhkdXE0TUZaMHliUDVnM1dnRE9KaVlRelJtZldFbkQ4X2s2aDBkUVoxMUUwbHF2U3U4LTQ5TlJEUXIwWUo2T29JUnJCOGk3WGZSbGV3bDlUOGp0SjMxVzdPQnBQNUtwVQ?oc=5",
+          "date": "Tue, 29 Dec 2026 15:46:22 GMT"
+        },
         {
           "title": "اتصالات النواب تبحث إشراك جهاز حماية المستهلك في مواجهة مخاطر لعبة GTA",
           "src": "اليوم السابع",
@@ -121,18 +127,12 @@
           "src": "https://emirates24.net/",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tVngzbFNOSUNDa2RhVEZSQS1mdUR4Rm1hNDZtRm5UandVcDZLbGJHbUdFMnp5V0huWjJSM0gzRldRRXgxYzRpcW15NnVHREpqSW0zdEZ5d1BodzRjVUE?oc=5",
           "date": "Tue, 29 Dec 2026 09:47:08 GMT"
-        },
-        {
-          "title": "حماية المستهلك تضبط 1321 كيس طحين في خانيونس",
-          "src": "وكالة الرأي الفلسطينية -",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2hUVWo4UEljRFNJRENlbVJ2eUZkM1ZIWEJrYzRuWXFmQUYtVkVoWmFaVlg0MWZ3R3gtYnR5NWtjRWMtZzk0cHBNVUo4RzNuQWhrZi1OTEhTNU1PbjBHMTBmZkxlUFlQc0JRLVdnMVNHSndkQWZQdGFWV0NZeTFHY1RyUGFiekFyaUx4RjE5VXJmS0V2ZU51RFRFZXNwSUNGRGk3SkI2RmtBZWE4cWFNTHZfWjg1RW9wbUJ1Vk01cmNNRUx4d3o2T01meFZ6M2EyRUh5RzNEMlo0eldIbUdEZnhSd1c5MHVwZ01wQWIyZi1tYVVmMTljdG1LNjdtQjFsV2YtS2hvY0d2cGEtbmtVM1pHOFA0VjlsYUI5Q0ZOZkFWRjUyRzQ1TGJwalJseGZ5MV9hXzVXRjNYdnd5emxWdlBLV3A1UDB4RmF0dkpKU2dxRFkzemMzU3ZmRXJiQQ?oc=5",
-          "date": "Tue, 29 Dec 2026 08:44:18 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "17:45",
+      "updated": "18:05",
       "source": "Google News",
       "items": [
         {
@@ -168,17 +168,16 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
-          "date": "Mon, 28 Dec 2026 22:13:11 GMT",
-          "tag": "بكالوريا"
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Mon, 28 Dec 2026 22:02:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "17:45",
+      "updated": "18:06",
       "source": "Google News",
       "items": [
         {
@@ -226,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6347.0,
+          "bid": 6324.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5555.0,
-          "bid": 5535.0
+          "ask": 5553.0,
+          "bid": 5533.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4756.0,
-          "bid": 4739.0
+          "ask": 4754.0,
+          "bid": 4737.0
         }
       ]
     },
