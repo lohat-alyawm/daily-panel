@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:48:12+02:00",
+  "generatedAt": "2026-12-29T13:01:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "12:45",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "12:48",
+      "updated": "13:01",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "12:48",
+      "updated": "13:02",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,15 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "12:48",
+      "updated": "13:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "القبض على سائق ميني باص بالمنوفية طلب أجرة أعلى من التعريفة الرسمية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaDR0SGFEZ3RwcHpBWXZIQ1cybTBDX0Z2a1Z2aXBqdGZ6ckx4cTc1M1JfOElJeXhZaDhBdGdGM1NwaHkxOTlnMS1JdDdPRHB6R0swRUlQY3d5VFJKRERlQlRjOUZWWnc2aFVTMWpVV0VySE94cERjVnI4X0JRZkZLTjVSNWtId1hCaEpPQWNmYnV6Q081aF96VzNwNTZvTURMZzB2akxGSF9TOTJ5YUQtbWJyR3BGX1VEUDVFR2ppS0RQcjlxZ0VwWGhub19KVjR4bERVNXNxQXJ3TnF0eGotekpiWkd0VGt0aFJKQ2lLdjZqdFF6MUhXRnRzdDZlVFFVTDlETWs3RVp3ZHZvUDFFRnpzbzRjdmI1TVlBcnIwRkpnczlwclJhZ1FBVTM3bEZhSld1cmxjS3VHU2ZEWFU3TVpwRkRCcjZxVll0Mk81VUNvRFRnVklYejVNaWFUb0hlYU12c095TmdCY1pnNHVrMw?oc=5",
+          "date": "Tue, 29 Dec 2026 10:50:32 GMT"
+        },
         {
           "title": "ضبط سائق ميني باص في شبين الكوم بالمنوفية لمخالفة التسعيرة",
           "src": "اليوم السابع",
@@ -196,7 +202,7 @@
           "title": "الطب البيطري بالمنوفية يشن حملات تفتيشية على أسواق المواشي والدواجن بالشهداء والباجور",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XLXdNaHBkeWxKLTN6M1pTSXFNRGU3dm53WGIzWTNlZ1ZRNWViY0FoUUdVYXJlaHpaeWdxNGZuaFhsZ3ZndGc?oc=5",
-          "date": "Tue, 29 Dec 2026 10:08:53 GMT"
+          "date": "Tue, 29 Dec 2026 10:11:01 GMT"
         },
         {
           "title": "أسعار الخضراوات والفاكهة اليوم الثلاثاء 29-12-2026 فى المنوفية",
@@ -209,12 +215,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYVc1TnQ0RUlST2FSV1BZcjBFMWdKbGJPOFphQk9FOUs3NDNNN2pvc1B4VXhzQWF2T19JcmtycF92VG5xRWh6bkFJVnY3VmEwSGZBMnZ4SU01UFd1aUIw?oc=5",
           "date": "Tue, 29 Dec 2026 09:54:00 GMT"
-        },
-        {
-          "title": "50 مليون جنيه لتطوير ورصف الطرق بحي شرق شبين الكوم خلال العام المالي الحالي",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQnh6d3dNZnE3WU5uUUxXN3JwS0NqLXVjU041alY3NDh2NGRiejlsYlotMFoyYWRFNVFncEdHWWVJVHRnSHc4STM1T3ZUUDJmcmI0S1QtbnBRem5I?oc=5",
-          "date": "Tue, 29 Dec 2026 09:38:11 GMT"
         }
       ]
     },
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6381.0,
-          "bid": 6358.0
+          "ask": 6364.0,
+          "bid": 6341.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5577.0,
-          "bid": 5557.0
+          "ask": 5565.0,
+          "bid": 5545.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4776.0,
-          "bid": 4759.0
+          "ask": 4766.0,
+          "bid": 4749.0
         }
       ]
     },
