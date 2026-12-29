@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:01:50+02:00",
+  "generatedAt": "2026-12-29T13:42:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "13:01",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 1222 منتجًا مخالفًا في منشأة تجارية بولاية السيب",
+          "src": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qR0N0TlVSWVItV0N5d2pPMmpHclBPR295LXlsWVdtMGgzODV6bDlia09COGZhNFJLZDNz?oc=5",
+          "date": "Tue, 29 Dec 2026 10:55:55 GMT"
+        },
         {
           "title": "حماية المستهلك تضبط 1321 كيس طحين في خانيونس",
           "src": "وكالة الرأي الفلسطينية -",
@@ -121,18 +127,12 @@
           "src": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWVRX01VaUFVR3haekt6YmYzWlBRQ2RTMWJ1aUZ5SHFaQUtiWmROdVRmT2FHMFRTQUtVSFdLaVJ4NFppUFlPdzVLQmlQRTZnN2FXMmdpa2pXZEhZajF3a2FHN1JuUm1zQ251bnowTG1FX0VDaFMwcF84QThvd2tDNW1ETXp3YnBvZGY0?oc=5",
           "date": "Mon, 28 Dec 2026 20:26:05 GMT"
-        },
-        {
-          "title": "حماية المستهلك: 4 آلاف شكوى خلال 2026 وإغلاق 87% منها",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLWpnRU1qdzdiX0lGWDFVWkM0d0pZYUNNM2xibDRGS1Rnejh5Wjdsb0tQeHpsVzFBLTN6aGMzWlNsdDlic2dfZ2phcw?oc=5",
-          "date": "Mon, 28 Dec 2026 18:53:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "13:02",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
         {
@@ -177,9 +177,33 @@
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "13:02",
+      "updated": "13:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط سائق ميني باص لمخالفته تعريفة الركوب بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GTFhDUk9uVWFHY3NHenFKZGNSZzB2cTZYRXpDV1lGTFBTelRzanRWTlFWb0NTd2RzZ0ZIRXo0U1VBRE1hUFBIWkpib283dXVPa19ub1NxX21xczA4TTNz?oc=5",
+          "date": "Tue, 29 Dec 2026 11:35:00 GMT"
+        },
+        {
+          "title": "مليون و400 ألف مستفيد من المرحلة الثانية لـ«حياة كريمة» في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZU2ttNHJ3bmVtVEs0UjNEWnBZdEZJTTIzYkNya3ZPNnVIRkpKSE5RN3ZheUV0akYwbzZIZ0t0MFAtbVRRLXFRa2ZySEhBQ25pT3VuTXFYS1RUTGZf?oc=5",
+          "date": "Tue, 29 Dec 2026 11:34:02 GMT"
+        },
+        {
+          "title": "الداخلية تضبط سائق ميكروباص الهرم وآخر رفع الأجرة بشبين الكوم",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPRS16VmRZU1pKemE0MktweUhHc0JKYzdJdmtNTWF3RTNQSndfbzJ2ZmFheUl3UXFXbTVtMFg5bUE1Wl9heDNXVEdWanhnck52d2ZLUWNoaE83LXVBZ0piSEs3SXo5Y280RC1pd184RU1WMkRhUWh0OTgtUUZjUnFzUmRTRlpBRTcyXzhLYTZ2QzRVTGFtcXJFeVlZWlJqR1lyVndYMU5wdnVqVlI1REFTR3JZcjVEdW5OclBFN05nZDNxVVFzQ1VRMUQxR2Q5LUZqdGxfZldUdW56OTZnTlRtM0JMRFlZZDQ2UllzODRtYkZ0a25KdVNGYnctZGJ6X0xUOXAxeTl2NnNnU2xLazBRRnBBeGJ4U2NMTTlhTjVuMC1qajNQdWMyUTN2dWFoY1F5UC1iUllKZDVnTkdtcWhpQjBLSHJJd3J6VVNwQTJPOVhVZU8tbGlwWHc1RVE5Wlp5TlBtTjU4VnhGTXpDQ0NnMU9YZXB6ZW9lV2llSHlneUVpODl6WmZxal85cThWbVU1S1E2Ym0xQ1BPY052YjM2UGFPTDE3NlVGbEtzdk9IdHBvT1E0emdOY2Y3Qlk0Z2pJVkZaNTlOeVdSVEhFeUxGOVBITjBzdUt5VTVDc0pLMDMxcWpQdkxSMDZQWXdzYU5aeUZQWk9Lcy16c3djYmxrU2tucjBsYURXUHI3bmdMdG12QThrOEVsSi1xMXJmTERiYVHSAacEQVVfeXFMTm9GbG5QVnJCYnhmb3poQUI0MC1tRlRiODQzVERsREg0bWtmQXBnTzZ6MWlDMjU3djhRY2VQZ1BlMU5aVUNyTnBSdDZtbng2RVBRbXp0allDVUk3YmM1ZHlreTEtbkp0b1ZSemFDVUxaUlFvOW11UWJlSFhDdkRLbFBmM0Y1Nkd3ajFrcm5lcFFiNkdNQnVOcnkzR29hV0FDa2lzMmlZVkhuRkhrd3FYYTVCQ3VkYTFsQzU2cW1GTU0yTUlfMEhKaDM2UVp4ZDJUM3FOVzlzT19qMUJEMDBhVzN3ODN6aF9YVjVDUDFUVjJwRnBVeXo5OEUyd196VFJjbWhyUVFGNFppTUc4Tm9wNGJNOGlaYnNteW5xc3R2bGdDaHQ2eXhjSjdGV1lZRDE2SWhEc2N1LW4wTzNlcUJrQUN3WjlVUjVScnBvNk1TNkFMa3pkeXZ1dDJHOFRWMk1ER1VwakVCY213cWJrX0dDdzRxNnJCWERDcjhTNnN4UEJqczRKZnlFd2dDdm95bUZOdXZPUkFqZVNVSXVUSjZkMWVlcjRVU0pGdHYtaV9MTGJtM0tUSFF0LUZ4alBmMlI1bjgxeDNrWG5qTXNwSVJEOFM5bUJnSUdGY0Ntd1FmOEJlVWZsNGZ6cHdXYTlyZnhOVDZmOUlVT0dTbjN5Y29felBBU3ZWLS14TWFTdnl4eExTUUs1eTFrdkpaRWt4eUJ2MVZJNThyNGM?oc=5",
+          "date": "Tue, 29 Dec 2026 11:31:34 GMT"
+        },
+        {
+          "title": "المنوفية ترسم خريطة تنموية جديدة بمشروعات الطرق والصحة والتعليم وحياة كريمة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOYmlaTEVNWWFqR3p2ckZGZ1oxSlZlemcwYnlDSlNhd1UzUkE0MnJjVzd4ZVJhV05JWFVNNm5CUXlRckhlMW51bEU4WjZPVzRuTU1YRGZxTGdPNXBQc3libm5odFp1Y2hIYXJDWko2d1F1SlloMEZhelV6bHRHUkpEMWFvZmZzeFk4THZUWWhQUnRPeURLVURBS0hMVzFuMmJPaVNMU0Z3N3V0c3FPZGlCSzJWMVROQ0ZEN1ZNYTlCMG5JWEd1MGxFaDNkUGVDc0FGaWlaa2dvSFhRTVJ0S2cxYm41TEVNOC0xM1hqaHZpT0FyclJSeFI3YnRwVjduaVNzcEFVa2phVVBvdDZhZFBzZ2xxd2cwazc5UHVCYnlVNU9tb1p0RE1XWlBvTDktSUxvbTBXYUZnS2RRcjZBa2ttd181QWJ0QkRxSm5SQWpYSnBWODNpME1rQVBaMURFdVRDdkgtS252eWRiYldCeDFrLUNyeXVPREx5bDVmakFQck50azE2Q0lacy1zc1JMVnk3UUpjRkpqa3JiaXVBRTh5azdqcC04SmtOZG1RSFZnZkxwclktMFdNMWRtd2t3QTRkZ1lQbVpWRUVmRjUzTVc3cGphSTkyeVBRS0xfc0JTbm5zMGVEem1rbHFRVnFTYkUzZXBYMXNodzl6QV9TNU44cXI4cTJsRW84cHdYcWoya3I3cjE4X3NwelV5VVdOY0t5elJLMFFtU1ZrXzdyYzV6QUY2T2dsZUlTeGhDd3lKODBfTlpQUDRz0gHCBEFVX3lxTE5XcnlGYjU5VjFlY1h6TzNVOVd4WXpwQnI5SERYX1FPZV80S056OW1lbVhqeVpxcXR4WFNKNXkwMFQtNDI1RWp2LWgzX1Y0d1RVUks3aXJLOFJBbXFuaVpCZllxbjhnOTBfVTBwRWVjVHZKdEY4eHp5bmRMN0twSDVObWJ6TzRaWGZseEZOU2RYUG1TV3ZsYno5cEVOZ01KbVJ1QXc4REstd3dSYmZPMWpvTjVnVEFKdkNqVDdFbGw4SWk2eGJHU2ZUMDhMVDl5WG9zVDZpcGZ5aFZaVEJ5aUdRd19mSE5ENGxUSjdScElBMURJLVg0TjJsNUphdFk1dEhXNFhlVFdoRWFJdEIzVHFtNWJEUktBMGM2MmtXZWRFbllYNDgwSFhVSHNvcnQ4dGpFOFQ4eHBTZEItaTZiM1VqbWZRVUgxYkEzbXM2eTZsYWpVWFg1VVJXd1daYV9pNFlvNkI1blh4eWlHNTdCVjR1cHVsVWJaU2RwX1hTZ3FUeFRoWWNFOXJlUFVidGlDejVDdkdJS1R2aUNNUFhNTDBJR1lIclFFeUV0OWNaWmNJZWFKWDFXMWQzMWNIc0xBdUI2eGt0OFk4ODlLZ2x2VTFKREVPdnd1bC03SFF6RWE2Zk9PNnNGUWozTW4zTWFKNWcwY0NCa0h0YjVnX25WajYwQjBaeFZKdG1kMkIyaVhDa3pwc1dISW84U0hHcmNoRGVRNEdwNVNzMmk2NmJRNVZLSUhYd3RkVmZoVW9NNDFGODB3?oc=5",
+          "date": "Tue, 29 Dec 2026 11:02:00 GMT"
+        },
         {
           "title": "القبض على سائق ميني باص بالمنوفية طلب أجرة أعلى من التعريفة الرسمية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -191,30 +215,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQRnVSMG9DN1ByY3BNMDZ6aG96N1NkRlFlc3hzSEZ2OHlyVlFTQkY3amRaaHdYRWVvRUU2YmZGSUVUWHY5OGlPeEhYbE5WNGdmd24xOHFnWkVSQ3lGSC1HS0hJRmh4V2ViaFgyMmpCbnR4cXV2Vy1sNzdscUp1d2pJSHNqVUFWQjExV2ROS0pBeE10cXdxY3VIRkxsTFB6RkJQVk1OUWpvX1FrMnhSVURSbTktTkROUWJnUXFVSE1pd0RMaUF2QUVXM0ZPOGtyMC1UcWhMNlZ3R0RoQ2VIQkJ1cFpEa09sTXYzNFNkOW9GY2FHVUhLRl9CemdzUW16OFJYV1FCcmRfR1EwZWVHZktjTGs1alhzOWltb2F6Y1dPLTNHUDdFeUZONmJ6dVRCUVhDeXUteFplWWptVnc4VkNCbUh1eEdQcjVURnExekJiM0hWYzdGVlNHak9lZTc0c2xqeFQ0OUdleFNVWGJmMjkxYV9SWVJ5MjMxaWdpV2w0MWN0OTVNV0xRYjVOblo4RVNYYTJFaWxmTlVLZG5COU1mVUQ3d1RXa2d5Q1cxMjFrUE01Yl9mNGcyby1CLVdSNExzS2g0ZDg2V0pyQjAzRE9ZUjloN0tRVlotd3lHUWpiMTllZXVmUDlsbEM1Q0tPNFnSAeoDQVVfeXFMUEFHb1FEMUNxT05JOVlMN1B2VlJaZWNlZGhpNHZFb2g3c2F2N2dFcUxUb1lnZFNxVW1JdVNmV09yOG43VVhnQTZZeE5JSDBvS2ctMU9RTXVnOWw1VjYyTGx1UXo0b3lRbjZPM1pBSlhGSW9TSS13R0pxYTBWVlhFNVJVbV9KMUMwbk9aQm5ub1ZPX0tnVXVQR2lnOXN0VlFSN1E4WnlGT0loTUhlVmxCRC03eWZ6a3FvX0ZLODV5bEt6MkNvbTR1amxHeFZseUJzcGRtRXhldnBnZlRkQXUycmt2UEVpRGkzajZDd0l2Vi1ONDFqVXd3VmxoQ0FKNmlWTWVZWmNKLTU2a3hnN2pabThJYm42WDN5REhKQTE1ME5rS3pSN0Nmc2Z3dGh2S0dDMmduS05WaDJOdlEzbmw1OE00NXBmQ0ZqSms5OUh1d21DeGxrNmJqMUhQYnNKV1JXRmlsSE1BM3VPd1VfWjQ0SUhOYU1fb19ndDJnenZKWGJ6UjJ3Qjk0QS1pdkpHbjVvazNiVW9XWmNhWlY5emVCcWppd0dWd0tXWVdiQ0xqSlo5NXFHc3pOR0tpdXEtSEtDZUluQ2dJMzh1NTFSQmtrNWJSMEM3T3pLYUw5OFlqVkFnRWd3dTVWTmd1Zw?oc=5",
           "date": "Tue, 29 Dec 2026 10:37:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يتفقد أعمال رصف طريق مصطفى كامل البحري بشبين الكوم ويوجه بإزالة الإشغالات من على الكبارى| صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPdTBDRVdCUjVEdHZpYTlNN2ptZy1zdkI4OTNBZWFxcEozWkdNVjBuVEwzZGdXaVVnV1hodlVpZUVNWmtvZUJyc0s2d196cjVCMTgxOExR?oc=5",
-          "date": "Tue, 29 Dec 2026 10:30:00 GMT"
-        },
-        {
-          "title": "الطب البيطري بالمنوفية يشن حملات تفتيشية على أسواق المواشي والدواجن بالشهداء والباجور",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XLXdNaHBkeWxKLTN6M1pTSXFNRGU3dm53WGIzWTNlZ1ZRNWViY0FoUUdVYXJlaHpaeWdxNGZuaFhsZ3ZndGc?oc=5",
-          "date": "Tue, 29 Dec 2026 10:11:01 GMT"
-        },
-        {
-          "title": "أسعار الخضراوات والفاكهة اليوم الثلاثاء 29-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNaHRPTUlpZ3JjTlVmQUxzYS15bFFLY2JhV2gyX21WNkxLX2lnVGJUTTNtOXg1OTZ3U3RHZ1JldGpyWHdRQW02TDBkc1FGbXI2TVdJbXJEQ0U0cC1uRkRCWGV2Vm9vbHBDWXU3bFdoVnBMT20tbEVGZ3NGcFdCNi1SdUE2UzZ5RklRNmJTU3pMckhSeWxPRmFNZThZN3dmbldlNEpfWHd1WkRZZUY3eGJZNV9EdkR5UVY5TXp6aW1aQ3Q2dW1IMzZxWDNLelVHRE5hSnhSQ2VVRDBVeHhRSjYtZFZWWU9xTlpjSXFLUF9xLTlyQk01NTdhNzFhcTViaFhCMGc1Qjl5eTJDNGMwQnV4bW5iVVUwRFdtaTBOWWFMME5aNnhueHotS1JyRVJWUUFjM1VOR19PZzROYXVyTFRMMTBtbEx6S3dBdzdVX0JfM3QzNkhvOXFYMFZBZU9XTlJzem9XTVY5S0Z5MElqZGxlX1BwREdkZ2NpNjJJYTZiamNnQU9aempMUmFMUFk4UThrbkFRWkJRWXhoS0VEdG4wNlczMXRlODVGeldndjNpZXZONnhmanlXdnRTcTFtUThWNDhBQS1obkZLNjl6LTlHaHpIUVdyc0RWZXfSAdQDQVVfeXFMTS0wX1pERlc5TkZWMXRDMHU5c0d4bVBWVFVnR254cHNQVnotbHJXVXBlUkNMaURPUlJwU0xGZGdSVzZHN1R1eC1JSENXSmt3M1pDZVhBT2dWdkVtVUxLZ2w0a2xGc1ZfUTlnTGlOemo3RzdhVlA2VTBiUlF5bW92MnBjejRCdC1BYVBhVW9rS2ppZmZEd09fN2VqQnVxME16bW5aUDZPMGNHbkp4cS1acEZDcUdFTTIwUGxnS3JOaS1jMjY2d1pyRGZLbG5NcENKODRvQ1VWckQ5NDBXa0JEa3RQdlY3TGZlaElBQkVXbHRXaEtaM1MyWk1Vb0gzY2RZcVAxYkd2S0xEVmNSUDAtcmNDTGEtQ0FiT2FlZVRWc1dQYkpFdGFuR2lidUpObHJ0bC12YlhvVkVqZVZEQmRZeUpIZGVOZTVZN3FjcWVMckNNa2NYcGp4a0kta0pudjlra3dHekN1Tzl6cWlLZ0xXSjJDNU9yYTY2dDZOblZWRHB1VVFfV0hFeXRDMW82SXB5bXNnRXJEd3Y5MGlHb2NfUkhjSXR6ay0tYlhyLVBoNDFmS04yVWN3YktnYVdFakpEZVBDd1lMNEFRd1hQR2JUZS1WY0pi?oc=5",
-          "date": "Tue, 29 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "لدعم البنية التحتية.. محافظ المنوفية: 50 مليون جنيه استثمارات لرصف الطرق بشرق شبين",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYVc1TnQ0RUlST2FSV1BZcjBFMWdKbGJPOFphQk9FOUs3NDNNN2pvc1B4VXhzQWF2T19JcmtycF92VG5xRWh6bkFJVnY3VmEwSGZBMnZ4SU01UFd1aUIw?oc=5",
-          "date": "Tue, 29 Dec 2026 09:54:00 GMT"
         }
       ]
     },
@@ -225,18 +225,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6364.0,
-          "bid": 6341.0
+          "ask": 6367.0,
+          "bid": 6344.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5565.0,
-          "bid": 5545.0
+          "ask": 5567.0,
+          "bid": 5547.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4766.0,
-          "bid": 4749.0
+          "ask": 4770.0,
+          "bid": 4753.0
         }
       ]
     },
