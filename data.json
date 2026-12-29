@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:03:49+02:00",
+  "generatedAt": "2026-12-29T07:06:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-29",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2026-12-29",
-      "updated": "06:00",
+      "updated": "07:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2026-12-29",
-      "updated": "06:03",
+      "updated": "07:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزارة الصناعة والتجارة تتخذ إجراءات حازمة بحق منشأة لبيع الأثاث وتغلقها إدارياً لمنعها من استلام طلبات جديدة إثر تكرا…",
+          "src": "جريدة البلاد",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yN05iVTcyOXJXVWNySzJOS2ZBRUI1WUh3VnVFM0NUckYzaDh6cHJSckNDSHdQbnlfdmNWTHdJa2VIWHJwajlsUFpMcFJ2WXQ2X3pMSTM1b3hSYWNrQnBRNmd3NHQxVnViQ0NQbjN2alVCdw?oc=5",
+          "date": "Tue, 29 Dec 2026 04:57:02 GMT"
+        },
         {
           "title": "نائب أمير منطقة نجران يطّلع على البرامج الرقابية لفرع التجارة",
           "src": "جريدة الجزيرة",
@@ -121,20 +127,21 @@
           "src": "كيفاش",
           "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUFg4RTRoZ29ENlZiUWNBODEycDdhdU1GdnhreEx0UFdBNnF6dmZ2ZVloTFF4dldMcFRtMHRtNkY1ZWtLbDFZaWYyN3RtbElTMVZyTzJ4ejFzdVllcmpQTTg1UDNUWVBTYmp5djB6TDFYeWxHbmR4eWl6bUZwY1VTaXNOTTdYQjhwM2YwRXItSGZHSE5scGpPNU5VV3hQOU11WUdOTnVSLUozUFBWUmhoREZYcWVPRFZ6YkRpaERyNU4tcFR3NHlWSWhSS2tvMEZnY3FWMTZkd3RUclBjZEdXTzBRQTBmUTIyMkNSQy0zRGtuclc3MWVhQTVfSFZLU2NHaVVTemNpZ283aENqd1JiMU9VMV9kLUlTVllrX0owTkw1MlpCeENaVFpLakVoTzhqUG5PcWctaU1rbE10cFNqOGctUENnNXZBUHc?oc=5",
           "date": "Mon, 28 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "title": "4 آلاف شكوى لحماية المستهلك في 2026.. و27 مليون دينار قيمة المطالبات المتعامل معها",
-          "src": "جريدة الدستور",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNUGx3YmJxTUNmUFdpRndUUFlZNEEySzE2WVFLWVRGazZhaGRqLUJfZVBES21OcVU2eXZTQlBUcTI1LTVXaHBBRTJRc1B5SFllVmZXZWFzQy1wYWllbUpRMkxtVTVoY0U1LWtScHV4QzRIZ0JFdTdQNnJJYVIxTTBndEk2ZzJTajg0TnozZGNKQ2VRYXpnV0ZHazhhRFJyTmF4MjBIaDU5ZzBWVkFyUUloNEFtWXktcENkc2RBNV9UcjA2SVRvMjZURmV3azcwVjJTNHJzNDNfUDRoeG9LUlRsNmM0c3F0d3JOeUp2SW9xVjgyZTFwQmtmLTBWWG91OEJkMDhfRTdVM3ktZkloQjAtZ0ZtcVh4VHhVX2ppMDBwSjdqWE9EWWlsa2NCb1dvUlJhdlowTWpUUEtLWXVpNTNkNTVRbDFnVDFGV00wR3dVbmpscWlKUHlIa3NmLTYwazhlWXlRVHBycGh1WjRBM2pvVkY2WUlMTTJOLTVZWlh6dGVMMy1WdEtYYmJucU9fcmszVUd1ZmNOMFpINGMyc1BMQ1hlRUVoaTZJQ3VIU2tpTDhZRlBJTXVGelJOUHZhbG9LMG9pbm1pbkJEcm5fS1ZDbUp0Z19mTlcwTHJVSlJjUGJVb0VwSTlVWFJDVFdYQ29tZXIwYWJxR1pDUUlhUTBqc25xN0tmOXlMcjdwV1NxZ1A1dUY4NHZlczZQcDcyMHJubkhIS21RSUVMTzdOTGw4T044bnBiUTRxd3hPaWNtQ0NWZFdOcV9WMU1PVTdVSE1W?oc=5",
-          "date": "Mon, 28 Dec 2026 17:03:38 GMT"
         }
       ]
     },
     "education": {
-      "asOf": "2026-12-28",
-      "updated": "06:03",
+      "asOf": "2026-12-29",
+      "updated": "07:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "السيسي يراجع ضوابط «البكالوريا» المصرية عقب شكوك بشأن «الجاهزية»",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVVEyNHpZbngzSTl1MUMzN1F4VG81cHhVbjkzQXg3YVFuZWYtLTZURkFyS0FsalMyNHhEb21MRTlOVElCTmRxdlNFMkVKTVJycS1jWW5NQnJla3RON1paZXB6cEFjV29sX3Byc25LYk1WVk1ubGdqUS1nN2ZCYVNXSEZvU3JlMUxBS3ZjLWpqLUR4TktpRXBfLXY5aUMxbzFaMXVNMXp4LU9Dbnl5aGZpcVpiSUtMRjlTeGpHSDhiZmZ2N2JDczBJWDVlaHBSOXFvcnQ4cF9lNHJqN3JhanRJc1p0OTZIclVDcEMxY0VESWlzM1R0a0JrWnhZaUtsQTBXS29WTWUweUZGdTREaGxZTXJTNU4ycjhtTnE0ZDJiSjdrVXBfTG85bndPcmRIaFN4Yy1rS0h3RnlCNFIwdWdyeWE0U0ZfczlnUDJsSU9GQjI3Vml0TXZjUDU2Y0NFN2RnbUN6eW9mam9BdmU0ZTFEVHdBSHo5SmJrVDF6T0tOX0FrVDA1Skw2c2d0UzVXWXY3cG1tWGJSbmlxSTd6QlZBN0JXM3JuT1lKNndvSGlqSFMxRjd1Qk9yYk5uLTBYZVVJNVhXMVBwYmMwdFd5TjAzeDVsU1I1TTNDLWhrQ2ZGZWNRYUZQdkNqWVl0NG1aeHRJQ0QyQmJVVGp4a1A3RGdGb1JINHBrYWQtelZ4eVdWSzM3d0d6Rjhsa2tkX1F3NFdFS1FyMkZZakxnM2FkQ3dVTFVUaklkaHhmODBsdFR5MkFsUlRONGw2ZFBzenpKeU1PdkZ4VEtFTVI2bXF0QjBobzJPMFMzNDhjODZzMy1ONGZVbW84MTRyQk9UQV9QQmtqSnJsVU5HZWdnMU94NWdwMUFIV2N3N0J2Z0hmVVo4UEUwajhpUkxQSQ?oc=5",
+          "date": "Mon, 28 Dec 2026 22:13:11 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
           "src": "الشرق الأوسط",
@@ -164,19 +171,12 @@
           "src": "الأخبار المسائى",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ0tXejdkdWVPeWxBNWYtMEMyNkJhRUthSjF3bzFqakoxc1VMcS1rNTI1WmF6bjhncmRJNlB1MmRwX3ZaSFllZnd2ejNyTkpNdFZVbHpQSFEzMEplbTA3RG9sSUtsN1FHMTlWdkhlbDVWZ3RTMkczOGkyRTl1M1dqZHUtamNaUUNwN2l1NnJyUFQ2TXA3Vks5TkNWNTZhX2R4Nko3NngxblFkakJnQmFwNWZLR2RBQ3VTeU9FY2xZZ29fV2FfMW1yemRWRVZud1pwcTFwXzFwYnMwWm0taE1OY0NFaWtYel9YdVBZdkd5OC1XRlgzRVJQRVp1b2tmX1JzSUc2LW5idVJaTjVoTmFMdmlubG5sMDQ0eTktMkVTby1xWElvWlJRSi1JNEJhQTBXSElKNHRXVXhiNGYzZWhkRlR3Zl9rdlBoTzNpZEpvdVg4OS1IS2M5dg?oc=5",
           "date": "Mon, 28 Dec 2026 10:41:36 GMT"
-        },
-        {
-          "title": "التعليم تبدأ تسجيل بيانات المرشحين لرئاسة لجان امتحانات الثانوية العامة والبكالوريا 2027",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxNb0xfWVNVSEdRbnB3R210QUQwUjRnUXRSOGVvaGx0aHZSbllkZXZaYXpFU25zWS0yTTVKTWNrZkVJSi1KMVZFZllndzJYUTJHamltLWR5bGx3andaTlVmVWkwNkZFbVhJd3U4aTRTNHBQQ01nWHljX2dHWGdUVFpWMEJ5dlVtUW5xUWd5QTJXUXdiT0J1UTlPT1VHd2RBajBkTzdoZ18wSWpZdFdjaG9OSjhUYXVIMXJoM1lHSnJWbG5iRktpOHlqZzVKbmNkbVFIREthNG1KWnRjdktON0xDNGNGTGp6dEhEN2hnWUVxbjk3eElhR2xBc1owdGRQR0t0d01Tc3ZneFpZQzBXU3BOOUFYRE5Mc0UzeE05SWtlcGMzdFhJZlNNdzFUSFoya1F4b3B3bXd1UmFDb0F3RHNCUUVLLVFCbkprNnRia0VrUWQ0Y1VxNGlGS1c5VlNNMkozbFMybUN3RFlYSjg1OXlrNDFmNlNST25lXzU5ZXJZcmxRMUloRGMtY29takNqU2txbnVZUEhTZ0xkSkZyTnFaT1VsejQyUXc0djFJU184NEM0QTlvcEplWWgtbmZkc05aWEVXZVBkZDB0ajY1WnpLWXd1bTQ0VVdUVG1HVXI5YXZLMzBwWXE2eFZKRndSdm9Kbk93RzFYdkU3bzNLMUVTNkszZHFhNG45UTVBUGlzQl81bThrMHUwaXlZa2kwTXpWQkRicFpGOEJ5NDI1anEtdjZaMkFncTRsdm45MFBoNFR2TXh0R3lJaklleVhLeFh3aF8tQTgyNl9DdmxRUlNUTjE4SWl6LWlicDBJM012RW5ZMk1XVDZWNjRIRHVqOHFhMzV3M3FNOEd5aEFWenRtQzhZdVFtV05CYVpBUzU1b1J2cGZXdHp2MnhwTXMwdEJTWjZHeFhBOGNsUnJyeTVabERiY3BndGdCZHVaSXdmMUhIQ05GZk9JUTRULXdIYnZxY2IyOEh30gHrBUFVX3lxTE9aT3J1bjhraGZWbFo2UzFFWWFkODdOdVJaRnNfYWVMRlREX3c0eTJleVhVQ05kSW5kZWlWaEZmREs1VlJGc2xkRXVJaHN5MExvRFBmN3BsV0JveWp0M2ZGeUtWc3hOSjNqeTJtYXVJR0ZGem1UYW9wWlIwM1FHV0FTWHNoMVp6N0x6RTVBN3NiUW5INkFBdEVjaXZLdy1FSHREWEVWRzVpTDdlbkU3LWJORVl3cm0tVHZPcFZnUWY0THdCYkRqdGdhdllaeEZxaVNSN2NNaUpHMlVtbVE2SnN0ODBkZ2xfeWlxNmhZZFdqelNEZHYyS0NsdUhfdTlzTzdBQnpQdUt6S0lXUnd5TzVGcW1Rckc1OHZUTWc4aUhtRUs0eVVFMDRUaDR2ZnlaMlVObnNoM0NVWkp3R1prY3lMNVVsY0oyTE1WSmhqSi16bllxcEdacXNTVGJ3WDh2Y2JFd2F3Vkx0aFFQYVpsRHZIOVNTdzBOWHV5RE9kYTNlLWRFUjA2Q0UzdDc2Yy11VHV3cjZPSmJpOEF5WDB2cUMzVm9BUGJ6VHJ1eDhCYUZVVlBGbmNBaUxreEczUUs3NjRiMFJxSXAzS2dnYmpNZERSd2g1M2JLZDY3Zk9fUmotSEpPaV83a3RhSTdFdmsxeG1XdWpZc3dkeC0ycjZub196OUUxMU9nZDJYVXZtVDJoMm1fNTRqb1hZVDJtbWhEZkE1M2s3YkxKSG5CVXpYZzJWNEpFa3ZWRUJQM3hMYVNFTVNpNmxtY2NtdEFQTW00ei1PSjRwcEVRYVdwMlZNWTlXNVpHVWFCalBfM1BSdFJiMU1za1JmNTMxOWU4WkFrRmFjMDNmZF9TU1pVMmxFT0dJM3F5eWZ3ckxab1FoOHo3X1IxenlCNmFUTzJUUHY3Nkl3NTdMYThVdElMeWtKb2lYOVVUS3pNQjdTLWpqWVVYZGVnV1ZYaUFyZjBfTExjYkZQbWFleWNzdDlIVQ?oc=5",
-          "date": "Mon, 28 Dec 2026 08:38:04 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-29",
-      "updated": "06:03",
+      "updated": "07:07",
       "source": "Google News",
       "items": [
         {
@@ -224,13 +224,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6361.0,
-          "bid": 6338.0
+          "ask": 6360.0,
+          "bid": 6337.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5561.0,
-          "bid": 5541.0
+          "ask": 5560.0,
+          "bid": 5540.0
         },
         {
           "k": "عيار ١٨",
