@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:06:54+02:00",
+  "generatedAt": "2026-12-31T01:32:12+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "01:00",
+      "updated": "01:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غيوم متفرقة"
+          "value": "10° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "01:06",
+      "updated": "01:32",
       "source": "Google News",
       "items": [
         {
@@ -69,12 +69,6 @@
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
         },
         {
-          "title": "ضبط نحو طنين من الأجبان والزبدة الفاسدة وتشميع وحدة تبريد بريف دمشق",
-          "src": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
-          "date": "Wed, 30 Dec 2026 17:19:50 GMT"
-        },
-        {
           "title": "البلديات والإسكان تؤكد أهمية تكامل الجهود الرقابية",
           "src": "صحيفة الوطن",
           "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPNEdwNmRxQlJkQjhXcU5zalRwWE1NQzBwRXJ2b0NXNVFJaFZVWk1MbThjNlVyTHhpNUlrNGNPd0VpWU85c3Q0UWZjVW9RWlRuWlkwcXMwcDAyX1pSUEtiQnNRWFd1Tms5X2o5RWNiWjhTS2RiQkpCRFRZTU5kZnpkTnhiZlM2dUpxanBIQmlnbVc5bHI3d1Foak1JaGJ2Zmx0eHFHSFlBNnE5NFYzdnkzMUZyUDFYOVVqZFFPS3pwX29scnhkRW9oTDBNbmZjM2x0WElyVURrZ0Q4OW5DTnJ5Z1BqX3Q0Q01HcUVJY2VaSGZfNmw4dEdhdGVWS0pDYlZ3U2IwbTRnVWNmdC1XdzdRbFpaVlJjUXpaV3UxZG40RnVVa2lZWENMTVlhWXJhYml0RG03UlNsbHhiZDhjTGlaRE1OTHpmTHJiVlRVMDN3VE9Sd3dKWlgzS192bEJXeWtSbDZkV0V5X3dUTVZuN18ySjJaTlR2di1EVEVOYWJWY1pDRDNnYWpTWk13?oc=5",
@@ -82,9 +76,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "دنيا الوطن",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
-          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
+          "src": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
+          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -97,12 +91,18 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
           "date": "Wed, 30 Dec 2026 09:44:50 GMT"
+        },
+        {
+          "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
+          "date": "Wed, 30 Dec 2026 09:32:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "01:07",
+      "updated": "01:32",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "01:07",
+      "updated": "01:32",
       "source": "Google News",
       "items": [
+        {
+          "title": "لتقديم الخدمات الحكومية المتنقلة.. محافظ المنوفية: انطلاق مبادرة «خدمتك أسرع» بقرى قويسنا",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNU29iQmotVHdEaXRVRmV3YzZULUxjZURtTVdXbkZfZUhHN18yVGwwVUdPUDByUHp2VnJGOFJUMmFSZTFkeVNPbGFnMmFVWkZsRVRDSkhHMkRCYXVZZV85a1oxaEhJdEVmLW9DeU00ekJ3OTRpVzVfSWlvN3NVOEtkSDMzUG10SU83eVFNR2tZcEZ1bGY0VWEzYlFZWktmclEyMmZTQmJJVDZaSXRyR04wa1ZhSkgycVNVUGxUeC0zYVZ1RzJQd3FENU5XZFE3RXBvcEt5eWR2a0NQWHRkM1daMGxJdGo2TFRITDQ5OXUxbUV0MjgzVFk3UVJKVGZ6alpOd2ZlRHpfRXlwUFREZmFmRFdMSEJsZWZGQ2FoaXlReEM5TmdqUHAtOXlEbTBqU0R3a2pQZE1hR2hySHh4UGViSkVHaXA5a3V4VF96LVI2cWs0cWlIWm50NDlPX3BuMWZtblFZRk1EVDhac20xWkRiZmFIMVRmNUtLQ2VZRWJR?oc=5",
+          "date": "Wed, 30 Dec 2026 23:21:40 GMT"
+        },
         {
           "title": "مصرع طالب إعدادي مختنقًا بحبل «مرجيحة» في منزله بالمنوفية",
           "src": "المصري اليوم",
@@ -178,24 +184,18 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6RWJSX04zUW5xeDZBNk5wMWF1MDdjZHFIdmdaa2dPRHNQQ3FBMTVRS0h5cWcxRDJ1ZjBTR0hrZTNJZnpPTUpmUDdZU1BEbk04MGc?oc=5",
           "date": "Wed, 30 Dec 2026 20:54:51 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بسرعة إزالة الإشغالات وتكثيف النظافة وتأمين اللوحات الكهربائية بالكباري العرضية",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTVWhjYUxNSFpkOEEzVkRmdUZVNXlGMjJUX2huOFVCR3BUemhGTkJTb2l1SHNQWGhkRkZUd04yYU84MWVtOVFQdE9fc3lOM1oyZlE?oc=5",
-          "date": "Wed, 30 Dec 2026 20:54:50 GMT"
         }
       ]
     },
     "gold": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "updated": null,
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6305.0,
-          "bid": 6282.0
+          "ask": 6302.0,
+          "bid": 6279.0
         },
         {
           "k": "عيار ٢١",
