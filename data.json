@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:49:05+02:00",
+  "generatedAt": "2026-12-30T06:02:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "05:45",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "05:49",
+      "updated": "06:02",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "05:49",
+      "updated": "06:03",
       "source": "Google News",
       "items": [
         {
@@ -128,6 +128,12 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQbjdJcURuMTgyd2JoaTNKdFI5WDV4ZWg4SDNHQS05bDJ2ZjFHRmkxYUxYeWpzVzh3cTQtekVJVjZiZjBoX2g0Z0c3RnY?oc=5",
           "date": "Tue, 29 Dec 2026 18:27:00 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Tue, 29 Dec 2026 17:32:21 GMT"
         },
         {
           "title": "تأكيدًا لـ القاهرة 24.. قنوات مدرستنا تعلن الاستعداد لعرض النماذج الاسترشادية لطلاب البكالوريا والثانوية العامة قريبًا",
@@ -154,20 +160,20 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
           "date": "Tue, 29 Dec 2026 13:56:55 GMT"
-        },
-        {
-          "title": "أخبار مصر : جمال الدين يبحث مع قنصوة تطوير منظومة التعليم والتثقيف بحقوق الإنسان بالجامعات",
-          "src": "نافذة على العالم",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZFlpc28zV09VbUNPcGNydTRyRTVEQzF3LUNJVFBaeG9hUmxDQWo0WlphdUo4MWtlZG9sNjZZQkh2dElyN0lJTXlKd3R6MW03bUHSAVdBVV95cUxObGZDMi1UeEdoSWVxQ0h3NlpxV3RRdUdWQ2hZOERlMHJMa3FVTU5YVGVpNV9CN1NMTm5idU5qWTlFaGMteW9qbmxCZTU5VW9WY2t3WTQ1akU?oc=5",
-          "date": "Tue, 29 Dec 2026 13:40:23 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "05:49",
+      "updated": "06:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "أمن المنوفية يفحص فيديو مشاجرة جديدة لسيدة متهمة بقطع أذن محام في قويسنا",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1feDMxMjB5YktvUF9JZ0pkUjFCd3pfeTR5VjJaN28zOFM4TXhNWkFqQnFSdFJtZkJidGprMDhQdVlfVHh3?oc=5",
+          "date": "Wed, 30 Dec 2026 02:52:44 GMT"
+        },
         {
           "title": "«الدنيا لسه بخير».. عامل بمجلس مدينة تلا في المنوفية يعيد هاتفًا مفقودًا لصاحبه",
           "src": "الوطن",
@@ -193,16 +199,10 @@
           "date": "Wed, 30 Dec 2026 01:40:00 GMT"
         },
         {
-          "title": "وصول أسئلة امتحانات الشهادة الإعدادية إلى تعليم المنوفية قبل انطلاقها في يناير 2027",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HekdXWnNaMjYwdXV0bjBINS1RcXJXVU9pSUlnVFljNlNDVy1lS3VoZ3NtVDNwOHZpWGlrMk5ka25MTGY5c2lN?oc=5",
-          "date": "Tue, 29 Dec 2026 23:26:00 GMT"
-        },
-        {
-          "title": "رحلة زراعة البصل في المنوفية.. 2500 فدان وأسرار جودة المحصول من الأرض للحصاد",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQT0tZTGFud0J1amJPUTdxS1FJQ3pxbmUzLXliR2NzTnY1UGtnQjVNOHlZdVJEdmUxaGZnMlAxaWFvSFhjUVh6cE9WM3NyUXVtYWR1OUphUFIyY2theEt1bE9QbUhOdmJpRE9SZFgyQWtMVktienNKcjRXVnNUTFNSV3A4NmE1QVFFWnVzX3dmaHNVenMzemdKU3VuQnJqV2sza1pYcGdJcU1IdkJhbUhYSndENFBmNEZCTVkxdUR3Ym1tOXQxb24wY1pIX0owY1NIaENsQnVUODZveDUwZ050enp0RUtFN3VLY0FFa3R3UjhOdE82RFpGeUZYUl83R2Vfa21ZRUhsWGljYVJfVFYwM25nb05Uc3hxMjFuUEo2cERZcXZxd3lnY25wYWQ5bm9kNC1kQVNVS3Y2YVNsZGhLSE9qZ0d0WWwxZjBTSkM3ejYtNG51NHZGeVlmbk12N0hvZGM2cWQ2UmZjMkRPZ0UzcURRbWVUREFZMEx1UjVZT1pCMTFKSWVOWTlOcGlrb2RXZ2hEc013TmtSRWRiYXNwWTZoWXZIbEpMdkl4aE5jRklfblptOVJ0Rl9idEFXZlc4dTVvZm11VWFZZHdiU1ZEaElzUTfSAc8DQVVfeXFMTTZKYzJBUzllVWk5eDc5QjRoQjFBTGY4U0ZVZlkyaXJ4QnRySlhrM3ppdVMxV0x1NFI4WVRwZUZMSGNhMVBEZWZFcWRhZVlOLWRQMnIyTy1LU0FYdGtVLVBCUllXNGNJTFBJSXdWUDM4TmFZTWZWLVRzVThlR1hoU0hTWFB3NEhERjV6ZVQ2WVd5SmdXSkdJSFlyU3EtakN5R09aRU0tQzkwUkNTUXRPSW5wXzd2b2hxVDZOMGZmaV8tbnFocmNRQjdwUnZvbkpWZlNSdmUzVmxzdVNsUm1CRWloNmpxblZJamxOR1ZJWmktZjFlZ2ltRkdXU0pGSzB5RW5tX3ZFNllJSHItYlU2eWk2cEI4WU53dF9HTGpFUjU5X2F2NGMxZzdpUHRwSXpWMVBNbEVoaVc5OWFzYjA0bjlERV9CVjdzbWhzUy1vcDc0dGJqMVpqVnBOWGZPU3kwWVlNcks5dUtWVVo3eUplU0N6QnpYNlJSZERwQWxfYjNrRERrblRhQjA4ZXdaVUhNVmNISUkzdGkyNldXNDRJck14bkx2Z2dkZFB4NUhyMEZudEhRS1NacFk5Uk1RYlpOM3ktMkxDUzE2Y3NRUmtwZw?oc=5",
-          "date": "Tue, 29 Dec 2026 23:00:00 GMT"
+          "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي.. وتحديد 2 فبراير للنطق بالحكم",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBHa2o4bmMzUExNYWF5dGdaemo4VXcyeU9qQ1EwSFpFSkNTbDVLYWMyakREQnpCdXpuaHJJeDVULW1jaldo?oc=5",
+          "date": "Wed, 30 Dec 2026 00:04:30 GMT"
         }
       ]
     },
