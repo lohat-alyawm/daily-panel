@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:42:55+02:00",
+  "generatedAt": "2026-12-30T13:03:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "12:30",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غيوم متفرقة"
+          "value": "19° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "12:42",
+      "updated": "13:03",
       "source": "Google News",
       "items": [
         {
@@ -91,6 +91,12 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNY0M1dnpzNVZtSG45ZVIwNjUxQ3dJcjd2cnFubzNDbXgxSlJhSk9aUGR3R01xX1dlemlxWlh5aWFEZTNweG5WdFZuNWNqOEhxSUJjaG9MTnZ2ZzJXT1U2Q2c0cmEtZEN3SGp5a0UzSjRNT1BIQjBoXzBwLXR0Z0dFOVFnanptTUFyTkxEY1dOY0puaGFlYkFpX2ZEby12bWtRSUJkZXJULThhM3lrbVUwczVTTEhRalZ2d2NkLWpheGpXdEYwM0RFYUhmazhpaHN0c2lCRUp4WU5nQjNIZm5NWXEtdlY4ZVEwcmtTT2xTNUJnNGpJVDdON2F3QzZBUzlJY1BrZnVDWm1SdnVuVk9wLTZWbkU3bXNhYWduV1FTY2N2ZjBXZkc5OVNjTEF1X2VDb202cTdvRW9OdXF1ekI2TlRHM2lBX0puVWthY3ZxV0pVYW44cHNYdzZMWmJVUzZLMU5QM2k3Y1c3VC1EbVg4TDluN3BmRDIzTmx0WEJtOHhQOC1rejhsenlXUmtUWG04T29RdUxJOEIzcWNXNG1JcVR4SHZRbUw5a296Y9IBpwNBVV95cUxPQTMya1B5aTRqWVFaZlRIOTlLX2liUDA0MHdnQjR4QllyXzNleFFDZUlEWnVsTGRaalctbkJhb3o1M2xPLUxYRlExQ2NnRXdMMDRJNXpCTEZlYml1a0V6R1NkU1hidHdHV3E5Tk9nc2hOZEYxQlJGTmlCUnViemhaWEltbEdOVENmbHROcGgycFlHQ2hHVndVT2dYemhURmtoazJMYnFpN3IzdXpvVUFXLTlrRElDMUlYTWZ4NEUtWm85OVV2OXNyYzNIUl9yZ19CSzFvb05zWWlReGdCcU5fTzRMZTJJNXZSVEdITldGbHE1c0Z6WVlfQktIQ1B4UjJRMndadTVTVzUwdlJTSGdlR3lqUW0wTjZBWWdNT2xxWVZqMUdYMWlwTXdnVk9jWWRIM3BUQ09Na1poTDBLck03eG0ySTMxNHRWYVFYbGNsRGdFNmhXMmJnS1QxRDRsSTBpR1BsZnFfRUN3eVdhY0RGWndFWUJucFNTRnJIRzFQV0dMamNKTTZLTXowZnV1NGtPYUtPSnllR2Nrc2ZNRkVwbjZrYTVRQUE?oc=5",
           "date": "Wed, 30 Dec 2026 09:09:00 GMT"
+        },
+        {
+          "title": "سلامة الغذاء: قطاع تجارة التجزئة شريكا رئيسيا في حماية صحة المستهلك",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOQXk3N01oRllDODdpcXUzRktPMUZfR092Y05mejA3d1luVTctc3NpYVJ1eXhYQ3VzdHRlX3hyZFUxNFp0RUJjd2IxWElQYXRwMkFYZ2w5STY3ZUpoSGMtQ1UtNmtBOGlfSE1NMVhPNWFpdnRUQzBzYXdrcTM2U1E1VHhkT1VUbEhzYk9UZWY0WG5FTHByaGZMZEJpaV9iY3VGQ3lFT2NFMDdCRGVicjVBd0lZeGpZRjdYWURIb19qWm9heE1seng0SjFpemI3QlJJMXAwcE5KRkhCU3NFZkl2U2R0SnU3T2VqczNkSlpyUXVqWGY0OXlQWkhKdU1SSEx6eUxuRUc5RnRlYWdiVk9DYm85d2JUcWZtbDF6ajJWSUFrNVl6MjEwQUlCWWxWLTdjbmx2eHRjeUVvMUJWWE04Wm04X0RnakNfRG5LaVZrYjc3NExGaHJkSHVLemdJaVN0UGpQemxhUEdfNVZFcGZmWXcwN1pERk1BSENLNmFvLVdDQjBLUzNMR1hpSGUzdFgyUWZmWm16cGJKZUtRc1lSeFZ4MHhxbVBUay12LWhNQzZTcUtSdkpQcEhhbkREQWJ1TVR3ODM3QWI5M01WVnBsZmp1R2tpZXRZdW9rQ2pDbTdQN3Vpby1r0gHiA0FVX3lxTE52bU5lckxlVDgtNzNfd3NTUjBCckdZSS1zelZhNF9ld1duME9oRVVZdmlpSXc4ZkFMbm5xUVhxVFJtMThrWVBFS0ZxSWxzaW04ei1GN1BmQWtfMjFaZk1lZWxQb0F1V1J3RjdrcWZxTTI3T3BvNTNSSHN0dGhhVnJpdHpacng3cU15ZFBEaHNab2Y1NlhhRE8zTXZMZzRWZGtaYkswbFAtNF9jbHpxS0pWdEtwbGpFUE93MmVIQ3lRcE1xSUFqRXJGZFFPUlM1N2FxWVlyZ09fV2pPaGFEWWlhOG53T1hlWmt6aFYwc2hnVVVkWTN3Nm84cFA0d1U1QnVPbXBIMTRCQnJqSmRic0tsaWJwdFNpMDlCUy1ZYVl1SkVvUm1FbmlSZFVDbDVXNEVCWTFuLU9wTkwzVFp6S0hnUTlncG0xalZncDVIY1JFZDhMNnNuc2NZaTNJclpUNnpFOW9Ob2ZPNmlzSW5FYzhSQmo1ZGJTbnBpeXEtYk9ObUxST3VYbEFXVGdqd25XUVRvdU9RVlI3WXJGVjlWQ011eXduVkxudFJFV2hraGVzNmh6aTRaaXhhbHpOd0NTQmZwd3RmT2l3UnFoZjg1X3F0OV9CMjEtQ3RjZ0ZPeWRKVTJR?oc=5",
+          "date": "Wed, 30 Dec 2026 08:38:00 GMT"
         },
         {
           "title": "تجارة التجزئة شريك رئيسي في تعزيز سلامة الغذاء وحماية المستهلك",
@@ -109,20 +115,20 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQWGZhbGJZU1F1ZTRSdDdHT2gzdllRSkl6UkNPcHc1QkIzSUlaeHN2R3d0b2JTRmRQc2JnXzQybVJCeEpqUUNTRmtQbndMNUNaS2czaVpwTjNGajJ4ODJwM1l3QlVGQUZUZmw4ME1Lcm5Vd25lVXVtRmFnaG53RUd6Uy1rS1l6SVl1eDd6Rm4xcFNMbzRPOGJLdTdNVDQ2RFZSdGRXZWNNZlZmT21XUW1fZjNkMEdnVVRrSU5oRWFSa1hjaVF5VmRzVlBCNTVuUVB6MGc5aUpHRXg3bVFpeWlxXzFHMUtkQzc4Tlo1Y2huTlI1Mk5KUVlMb3Jsa0NlZlFFbi1KUGR4QVFmeHU5cFJiYWZORlBWUzhUclBsZkc4Q1FGR21oMHJWWmkzLWZ0bHBnUVZJRmxtbW4xVVM1UVljeUJyTTdGZ0NaSzIxT1dDbVlqclhjd3Z2RDB3eXYxWkJOa253cjNIV2w4VGF1MXA5dXdMMVYtSU5Rd1B5dTJXZkdLZ2JYQ3kxelZmR1RzZGY5d0RVUUk0UmY1SExyZVdSRkw4S2hTX3o1bHVPazBtYWdXWDR6QmNxOW5maF9UNEN4S08yWVQ2UHFZbHlnYkdj0gHKA0FVX3lxTE5QVnJfdVFRNEZRZmQwQ2pSNWxxV2JaZHZmYjBPLXhhMjcwUXZxOVRMYVhlS1ZiWER4dkJ2SVhoN2pHNVdJOHh0UlBMdXJvVUJpT2YydllUaWVVUG5jbk4zVlJpUXlLSzYwVXhlbUZaZng1MkhfM3FhNXV0TGdjNl9HVWctOERvT29XaURjTWxMVmJ1SFdlYnQ5ZVN3X2FFck1ULWhXaDJBeWlzNnE4Q2ZtUTE0aWlSU2pabjYxZzlTOEJqMjUwd1FCSFg3V3hyMHo3UzZ0ZUZOejBYRWd0YVBlV043ZW9KN0lOcjVuM1JGcVVodERRNjJVbUlmNHN1eHpfZnpiYkd6NWw2UUcyUDdJRFpXOGEtR3p3cmR2NmNXVWtYcjNKVHdRWWd5dWp6eDQ1dWw5OFB3Mkd4Uy1HbUJlNEFNelc5cGN0cWtEVlpIT01fU0hfYUNIdnN6Q2VqM2wwMzhVMVJHaUxXSXpSc0VOcV80cUZacTJaaFVuX2NXRzRJNjFoaC1NMHFEaXVLdnZtUk9sTUZmNmlfaGNaZ2c3S2gtcFZUYk9mQlBfbXNGVk5NUEJnTmVocnhvMkxJb2lqa0xIWXlWVEZR?oc=5",
           "date": "Wed, 30 Dec 2026 01:34:08 GMT"
-        },
-        {
-          "title": "ضبط طنين من الأجبان والزبدة الفاسدة داخل منشأة في ريف دمشق",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNbzBJQkx6RTVQSnloVjBTZXVkeXctcDNVNzA0TkNxUDkyYmJkSGViQmtkVUxGb1BwN3lKX1VvR0VIZW92eEVUYk9pTG5mWGtGV3pkY0JtSDR2VE1oak9JaVRXdzJ3bU5uYVk1M0N4WHBZRlE5WUVhcF9GNmVrVnIyOTlDZkFaVU5PSGxES0Q3eFhsMHN3SjQ0TnIzSWE5SzVoaWV0UkJjcElUanZoZ2xhSlhFUGhTU0ZaYUk1SlFWNFItbDY0eFpDTXZrWmozQU5hRXNIVnI3NFZPVF9FUnhyQXA3OW9NbUZJRzF4dkcyTmxGUlh6djhrNUVPZGF4TmlmTWt5RlBMTU9LRWFkVzlRZXZzYlNsd1VGMU13SGRNN3YtUXBsOWtlTDdiUU9KZEYyUkp2SF9MSVd1a2wtTmRlTW5BLWpxUkJESEhlcl93S2dWN044Zzg4YWhYSHZjZkN0anoyeUM4MmZiSU1BUnlpUTF5X2t2bFdjOEtvTk11SnNJUlFzeDhRQmdWQ1o5Zm9OdE5SbWE5QTAweUtzSlVwdUtyX1ZLNzJMSWkxUlkxRGVZVjdsLW1ZNWMzNU5sV1RzYzMtRlBn0gHLA0FVX3lxTFBSSnlzZVJNanBrXzktMDdqcWVXSVJYVV9yYzgtaHJ1Sm4wX0pSbDdWcHJQOWRuMFdfUEJqSFRFczJhR3hsTnBEdnB0RHFvWkRqT2FERHpVWXNJTFdKYzhUUXl6bDlsQ3FOUTRLSDhLeUtwWFdXb0xIRzgwb2RBME1CeVUxM3RyUWJpa1lILS1HYmhIWTJYVWxQczF3MVNFQmdEbzdYdlZfV2dZTnNKLXlEdjlsT3pzYXZyMEZ2MVc3R0NQOUtYNlplTTZMb0JoVktzRm9DQ0RudElWbnBUMGxqT1duM29vdmNmYkNZc1NTRGZvcG5kUkdwWW8xM1pxZjNyai1yc0E2LWhodm1ZTXZ2YWJiWGNvOG9sYUU4YktSTi16U3dsb3JkRmtvSTBqVDFmYjF2NHM5VnF1WGg3b1N3Q01FeE9Od20yYkhUdGRyY3FaRjNxVVBUUXluT3l6YmpsMHpoZzlVRDRGcUh5SVg1OGdHaG5tdG9SNHlqa08tenBaR2NQb3RkVF9fOFNfVVMxWmtoaHdoMXlrRnBaQTFHY3ZGemRZQVp5YnlMbU5GRzFrQUdsYkNqa0VhV3l3MlMtTmRNQ05LYWozYw?oc=5",
-          "date": "Wed, 30 Dec 2026 01:17:35 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "12:43",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "32 جامعة أهلية في مصر.. ماذا قدمت لمنظومة التعليم الجامعي خلال 2026؟",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPM3lqcnk1M0tnTTh3UG95d0RIMnZzRlNKUFl1QTVBM2hfek16Y1dCN3NJY25MbG1mQ052bXhFS0l3bGZZa1VGSFM3Um5OZ0VaUjZ3NjJwX0k0SDd1Yy1BbTh2aGQ0QjNoNTFNNXdLSnpmSlc2dEl3U2hLc1JtcmRkQmF3NDBkekpyc1I1dkJjZUIwRlJ4dFBiVXFyWlVucEpmekp5LWowMmN3dzFaUzIzd3hfNF9ubUk3Y25xdkRBbWxDSkVQbGJqdktFWmpWV0N0VGUzSm9tSzZrZHlCd2pHZTdZbzdKMVI3b0htTGhodl9IYW1tcnI1aFIxa0ZwbWNLNDBTNWZWc0VTLVNkaHpZZlpDQzZQai1Zd1ZQSGhXSjNZeGtHbjd4enJXTnROU3hBLUp0ZHFweEVJX3ZuZUV2S0dpYzBIbkJYVmJtMEtVdTJiX1kzLTdtalhUTG9QR3h3SExYWXB1SWNpdDUzcHUxUEtLd283RUNtN2xIQzBwWWdNTnhNOXA3Q3Zxb1BXZ0xDbWJyd1l6bGtsMUR4MWJjemFEZmxNc2N4QkY4UmVhUmlHdFJLZHFRQWU2bmptazQ1cHhHTTBia3lPME1aNGdTUWItbWQ0S01BVDlEam1DR192ZW5FcHdKWnh6OFpBZDd6NVEtTjRhcEQwSVY1aEhJRDlfVmF3Ql9OOVFsbFE1U2ZwNGdERUVIRWY4Ny1RSmgyQVHSAacEQVVfeXFMT2VEcDdQT0ZPSGNJam4ycjZKTzlEcjB1NXNaYXBDTER5MmxzR0xPUmlPNGVndHNFaG9kbkVwYS0zMFFoVTJLRjJBcDF6UWRfYW1qQ3N3Y1NTQ0JYUW1QcE5YZFprbTB6MWVmNWRlN3Zjbnkzbkw3dW56M1FBei02bnoyd3g4YU5Pa0JkRE1yS2tfYTRsb3d5U3lnZ2FVZTAtLUV2b1RkRVdtZl84dUlEY1BNR19zZmRUc1d5X21Cc19WT0VhRU9OZGhGQjI5ckFJQUVfMFg5UndYVUdOd2tmbEt3YVc5TEpqYWdudlVBTEg3NzdpWWNvc2VyQ2x6UHhGdGRqQk0yR1JpMk5ta0Q0alQ2b095aFF3Ui1DajVZUzM2enBMVE9XV0ZzVGEtME4tbUpKUy00akJwVWRuRFEwdmoxZ2E3MUVqSGl4MV9CMUIydmpaYUtJQWZBblhWdUx5T0d6NDViU3RBRGhrU3A4ckl1enhQcGdMZk12VnNoQ3hyTDdXazhZcnpjMF9xblhaQ1JwUFo4VTN1SDkyYTUyWE5ocXI2QTJGeGxZRV9CazN2VzZrSUI2VDk0aVJxSW00MzlqdFlpblZ4bHJld1JkU0lBTDFqVG95cXNLOG9UaDBhYlhHZlBCaHpZM1pObXpGeE1iU3h2X2lqcDRVeUpaS1NMWHRHTlh4aEVRUVUyZ3g1QVpQZWF5UXkwMDNLM2dNb3dKZUo3bFU?oc=5",
+          "date": "Wed, 30 Dec 2026 10:38:00 GMT"
+        },
         {
           "title": "رابط تسجيل استمارة امتحانات الإعدادية والثانوية والدبلومات والبكالوريا 2027",
           "src": "اليوم السابع",
@@ -155,20 +161,26 @@
           "src": "البوابة نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQbjdJcURuMTgyd2JoaTNKdFI5WDV4ZWg4SDNHQS05bDJ2ZjFHRmkxYUxYeWpzVzh3cTQtekVJVjZiZjBoX2g0Z0c3RnY?oc=5",
           "date": "Tue, 29 Dec 2026 18:27:00 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Tue, 29 Dec 2026 17:32:21 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "12:43",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "محامي واقعة \"عض الأذن\" بالمنوفية يرفض الصلح ويطالب بلجنة ثلاثية من الطب الشرعي",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxNRFJ4cWluOFJNbkZpdmloZ3NrUEpZMjN3T2lkRF9paXhnQzFmeVVpUFl3UG14N3d6RDB0WUMwVlE4RlNYemNCVmRZUW5iX0tSQ3ZybXZDUEUyYUV3NjFLUTlucEtlNFNTcklXaHU4ZlRybUxRVmdKOFRzbkl0dUJxQzF1aUxLSUxjMlNsVW1tcXhiMEIwLUZ2OUpzcWN1NENBb2hEUlVUTzM1WEtkbnZQYlkyUmQyVld0Z19rZWpoSmFaTWo1czFHRDVSb1pnOXBCb0RlenBSV056WkxGdFpUSGF4WWU5NXZkS011NE16dXNIMkhjRnp0U09JZVJicTF4VHVkUjdNdnFBRFVGM0stMEhpUk5oUmlERGtlOHZuNWxVODU3NW94VzItTVBUeUNXaHpSMkVZOGxhVDIwd2JjemI4MFNrM1dGZkpHNVlRaGM2bUpsV1lYR1d0ZEhKdXNXckhLVEFVNzJiTFBpOE9KYXRhMnktQlJDZGZ6eFdfcW1qLVRtVmN0eno3NTlrdXhIOHBWanJvczQwUzVlMERYSktCMk5Uc0plWjRiVExjZzRBbnhOY0JUa3NJejUwUk93NUVkZXFONlN5cm9Ca2xtMjRNWWp6YzM0SmJBaEdJdEVOY25zWDVXbDdLc3VadzczX2Q1NEJ5STg4QjFqYnZwY2tHYUk1TW5kLXpXTjktZU5VZjlST282c1YyRVgxRy1HRVRSaU5VYWRmMVB6TTRoLWJWcUlKNURtSDluWV9FQjZXTnFBSWVXTkRGRnJwTkZrTTNuNlV1UdIBjgVBVV95cUxNT2pJM2VXQkd3cWkyZDFXdXA4NllVQU96c3Y4U0hJSkRxbFYxdzhaM2RSNFlfTlJpXzZqc3MxRmdBYU16SDFMQ2pxNGZ3UWhzaW1OcmU0QlFKQzkyTnplaVBwekRYQjFtR3VtSjhEWldjRXYyd3dwRHFMUWNkMmJDNEM2S2dSd25fbXdJYi0xZGx2Mlc5NE1fWklHbklKaXdhMVNSR3lZNmdrSnc1NWFpd3hvUVp5MXlhYk50aU1wQzktZlp5Vk5yTHhZM0wxcVJ3eW5mNkhueEpzcWlsNXRTSVlzbkRfVHU3UFVGSHN3NW1DUmN2VU1PRGtwd2hiY3U4bDFfY0UwQmpETTBONzZnX1Y4NTNkR2U1ejVVLWt5UDM2bDdoWFZvVExISGU2Zzc0ejVXcGRzZF82dlRXeUtVdHA0WERkNVc4Tkx0bkwzVjFENVdwWF9oUTJkMUpqZWNVZ2hHMHp4VjJpbmNrdzlwOHhZdXlBSFFmYTVTX0RhczVLY2w0enh5djh2ek5uX0tQd3VoczFVTU10b1U1ZXFGSFJ3cnJFTUhobFhJamhCUWM1LW5mM0ttSXpVOXlEZWZfbEtpU3cwRDVXQlZXV1FJLXg5Q1IyRFZHc0hWTlFnTjB5M3VNajVkSE00NmxhbkM3WUtqbWdhVjBBd1VNek1zbGtiak5DVklRUmtPQkJsS1lmTndnajVlSFhNRXpra1RMMWdaQ255MFVkeUxKNG5NSjI2Y2c3bUNIbmtoVnRNZXNQaTdDT3N0c1VEdnZubkhsTEM3RVpHeE9NRVBkREtjY3NBWUlFTnRFcVpfazVnRnoxRDdYbWxpME5VZmUtY3Q4aXJ1cjZBX1dfYTlLbVE?oc=5",
+          "date": "Wed, 30 Dec 2026 10:53:02 GMT"
+        },
+        {
+          "title": "مشروعات طبية تتجاوز 5 مليارات جنيه لرفع كفاءة المستشفيات بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPejZKaXZZd3dMS3JnZVVpZHRsay01NlQ5WnFOQ3NjNHNtUEhPaVI2TXdUdmhrbnFqTjNNQVpxUl9KS0xEbkl1QllSbS1pMHZkZ0trbnNMTVhuWVgwZkdRS3hRd1huSnc0RURteENhY3poSnVzWC0zYjMzajY5WHo5RVpIRlVfNTUtNDVVdURRZG5ZOWtqRUhtSURIZ3FUNWUzdTVtd0hVZnczYWdSak5CYzZpQmU4STBIVUd3Z2hmU3d0N25HeXhrb1ZWaWFwTlJkaXZ1Tmw5UWdKeU1QZzh0QlF1eV9oZHp1OXEwTVdZMWZVMHBHVVlXRUhBMU1OY3J5TzEzV1NOaTMwcE5ndTFYbVVBLXpKZ1plTmJvd1VfUE5Za2F6aVdtdEJVVjBjMDgtRFk2MnpOSlVLckhXUm1ORDZuZzdVZWNVQTVaVHVPOEJsX2RKbWJkb1h0aEc4TlNvOVVkLW1ScDIyNkRlR193MXpCcWlPeWxFYW54SEJGcWJhZGQtYXBEQjhnVmVFelJTRm5jbkZxaFFBMTE3OTJQSDA0N0hPY3FhbFo1Mk9wOElTWFViMjBWcjhsVE5WaWd2UzdXMU9jMUIwNjl2SjMzMlRUUS11NTVLdEJrUGI4emlneU1weXdqckJ0YVl4cWVnenUtQjlpeUR1bzJ2WTk3NzFoNmNaWTN5U2FGc1dLUy1qLWNKb3JDblhuSzhUblpJcm5kM25MdFdjcUZVeGRYb1gydjB0VVF1amVYVUs0ZGw5UVFkVnfSAcsEQVVfeXFMTXV1b09EczMtSW9aeGxkLUdnWGVCNTlQYnRydTNwWjVPRU9UV3NKV2RDUWR3cDVrQktha1hoVnVhR1pMb1ByQ3lKNjN4NkdJbWotRTVFOUllY2J6NnBvVGdhYWd0bWkwOVdrRFNZRGVJa0U1ME5jU21fN2VYY0pIMTZSTXNuUW03aUVKNVJGal9tNEE0eENQQ3lfN3VrSTBkanpRZVZxR3lOaWlDeFVwQ0VIdHNRSVh0TUJRazVKRmU0TXcydzhlNFRPN3BnZ1hmU2FYbjhGdXBLaWo1VDFsNGxNVnl0cjJwU0VPd3FVa0lhTWI5YVNueHN0MHBPNWcxZVZHdlNzN0l3aldTZ3pMM0pqNmpNSnVMQXRfaFZpb1ktbkV3dmZXdk4zcmdmQjB4U0tPaGY0eXVZaGh3cS1lYlNnMGZwamYwdjI1SHNJMXJwbmhLRmhtYjlxUldhYWZrTjNxRE5Ud2tONG9hZ2lwSF9WY2U0VUhWaC12MnhoQVZrOFJoU0psSXBzanQyOEJ5MVIzUzh2ZDBtakg3WkhMMjNyWDgyd1NObG94aWF6QUdydnlNUEJrM2JsUGRrM1VDal82aG56N2hXVjhhOUZEYzRnQ0hiTmE1V1gxRzBGMVFabGtLNHF4T0liR1VnWDVrNWJrZ1lWZHp4RnV4OC1qZ0V0NGt5eHR5NVJCQWpQNll0LUNZNDdkVU8tZVJEdlFuYm5ubDFJU3JTQU5BVDdiT3hTQUpHMGQ1Wk1SRWxlVlIxZmRNOFpMdDg1cWc?oc=5",
+          "date": "Wed, 30 Dec 2026 10:41:03 GMT"
+        },
         {
           "title": "5 مليارات جنيه لمشروعات الصحة بالمنوفية.. و323 مليونا استثمارات عام 2026",
           "src": "الوطن",
@@ -192,18 +204,6 @@
           "src": "كايرو لايف",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWHNYNFdkVUVhVnR1allkSks2T1RZLWZ6MTZ4TFdhQnd1Q1ZGdTZEVUZqTmhVVEVOaEFicWtyUVhTbWY5cS1Gd3U0WQ?oc=5",
           "date": "Wed, 30 Dec 2026 09:52:19 GMT"
-        },
-        {
-          "title": "«بحضور نقيب المحامين بالمنوفية».. وصول المجني عليه لمحكمة قويسنا وغياب المتهمة بثاني جلسات قضية «عضة الأذن»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLWE1R01lLXhqdFJQUEZUaXRZUjU4bWZHSXJEUHBGcW5mSjhWZHJYSy1uWm44ZXJ0WVZ1MHc3QlBmRE1udk42N1JIWDgxTGExTGdOQ0RsM2h0Z3VXOVhZ?oc=5",
-          "date": "Wed, 30 Dec 2026 09:49:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية تعيد صياغة مستقبلها الطبي.. بصروح علاجية تتجاوز 5 مليارات جنيه",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5TnY0Q0lodU1oSkpQOVJfM2tiSDJSRG1idExNMWFVLXJHcV9Yb1hzLTNfQWJFcGJqb3JZWWNZM0ItYm5zUjVVMXNubjZzZw?oc=5",
-          "date": "Wed, 30 Dec 2026 09:32:50 GMT"
         }
       ]
     },
