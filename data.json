@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:03:55+02:00",
+  "generatedAt": "2026-12-30T13:38:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,9 +77,15 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "13:03",
+      "updated": "13:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
+          "src": "جريدة القدس",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXRqck1mYlVGU1pqQjlCNzFjbjRraXJkaXBFZUlRTmN6SWQ4SVdyNmstT0lQbmhLal9ENm5TUmZqXzFnRUJNTXhRd0RPUW1hZndOR2dhZ01pQzg5RmNja2VCUHUwbXozZW9QdTVIZG10TU5iMFpWRDRnTmlPMG9ZQ1VTeFVqQQ?oc=5",
+          "date": "Wed, 30 Dec 2026 11:20:42 GMT"
+        },
         {
           "title": "مرصد حماية المستهلك يثمن رقمنة تجديد البطاقة الوطنية ويعتبرها تخفيفاً للأعباء عن الأسر",
           "src": "inews.ma",
@@ -105,24 +111,24 @@
           "date": "Wed, 30 Dec 2026 08:16:47 GMT"
         },
         {
-          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات – واتس المملكة",
-          "src": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Za3BNZjJiZlBQTTl5cmdJNFRMS0xCRTVOek9Cd1pTSGt0c2JfX1phOXU3M1AwX3BCcGlF?oc=5",
-          "date": "Wed, 30 Dec 2026 07:36:00 GMT"
-        },
-        {
-          "title": "فاتورة الشراء حق للمستهلك.. غرامة تصل إلى مليون جنيه على المورد المخالف",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQWGZhbGJZU1F1ZTRSdDdHT2gzdllRSkl6UkNPcHc1QkIzSUlaeHN2R3d0b2JTRmRQc2JnXzQybVJCeEpqUUNTRmtQbndMNUNaS2czaVpwTjNGajJ4ODJwM1l3QlVGQUZUZmw4ME1Lcm5Vd25lVXVtRmFnaG53RUd6Uy1rS1l6SVl1eDd6Rm4xcFNMbzRPOGJLdTdNVDQ2RFZSdGRXZWNNZlZmT21XUW1fZjNkMEdnVVRrSU5oRWFSa1hjaVF5VmRzVlBCNTVuUVB6MGc5aUpHRXg3bVFpeWlxXzFHMUtkQzc4Tlo1Y2huTlI1Mk5KUVlMb3Jsa0NlZlFFbi1KUGR4QVFmeHU5cFJiYWZORlBWUzhUclBsZkc4Q1FGR21oMHJWWmkzLWZ0bHBnUVZJRmxtbW4xVVM1UVljeUJyTTdGZ0NaSzIxT1dDbVlqclhjd3Z2RDB3eXYxWkJOa253cjNIV2w4VGF1MXA5dXdMMVYtSU5Rd1B5dTJXZkdLZ2JYQ3kxelZmR1RzZGY5d0RVUUk0UmY1SExyZVdSRkw4S2hTX3o1bHVPazBtYWdXWDR6QmNxOW5maF9UNEN4S08yWVQ2UHFZbHlnYkdj0gHKA0FVX3lxTE5QVnJfdVFRNEZRZmQwQ2pSNWxxV2JaZHZmYjBPLXhhMjcwUXZxOVRMYVhlS1ZiWER4dkJ2SVhoN2pHNVdJOHh0UlBMdXJvVUJpT2YydllUaWVVUG5jbk4zVlJpUXlLSzYwVXhlbUZaZng1MkhfM3FhNXV0TGdjNl9HVWctOERvT29XaURjTWxMVmJ1SFdlYnQ5ZVN3X2FFck1ULWhXaDJBeWlzNnE4Q2ZtUTE0aWlSU2pabjYxZzlTOEJqMjUwd1FCSFg3V3hyMHo3UzZ0ZUZOejBYRWd0YVBlV043ZW9KN0lOcjVuM1JGcVVodERRNjJVbUlmNHN1eHpfZnpiYkd6NWw2UUcyUDdJRFpXOGEtR3p3cmR2NmNXVWtYcjNKVHdRWWd5dWp6eDQ1dWw5OFB3Mkd4Uy1HbUJlNEFNelc5cGN0cWtEVlpIT01fU0hfYUNIdnN6Q2VqM2wwMzhVMVJHaUxXSXpSc0VOcV80cUZacTJaaFVuX2NXRzRJNjFoaC1NMHFEaXVLdnZtUk9sTUZmNmlfaGNaZ2c3S2gtcFZUYk9mQlBfbXNGVk5NUEJnTmVocnhvMkxJb2lqa0xIWXlWVEZR?oc=5",
-          "date": "Wed, 30 Dec 2026 01:34:08 GMT"
+          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aaGszWFp0aDU1bWF1NkJWQ3BaSGdJRzNEWW82WGN6UHBmM2xsaUFZTkNrekRYdmliQ1BCeF8yNjhkNmRWR2Rj?oc=5",
+          "date": "Wed, 30 Dec 2026 07:36:35 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "13:04",
+      "updated": "13:38",
       "source": "Google News",
       "items": [
+        {
+          "title": "32 جامعة أهلية في مصر.. حصاد 2026 يرصد توسع البرامج الدراسية وتطوير البنية التعليمية",
+          "src": "جريدة المال",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWJzdzFBU1htaHA2QWJsMFVlYXMzZWpiT25MT25DQzBPMnVwMVZBV2pPSUoyazBqYklrdUxQQVBJWFB1TlJlellyYjJZdm9CZkVsdHhBMGhzYlp2UHFOcGNfa1hLZW8yNE4yT2R6bkFFUWFFT2JWdTNQa0ZUcWFTalBIQ2FvMWFKWmh3UjRuZmpBakNDZFhSRkpTZ0x3OEI0V0IzbWI3VkNocWNLTmdXcTBKYThTUnJUNF9udHI0Z081MXpMeFlBN2RCLTF0SG5xU214dkRxcmsyUG5lbnc0Nk0tYjVFRDZIczVKWUNR?oc=5",
+          "date": "Wed, 30 Dec 2026 10:55:51 GMT"
+        },
         {
           "title": "32 جامعة أهلية في مصر.. ماذا قدمت لمنظومة التعليم الجامعي خلال 2026؟",
           "src": "Masrawy",
@@ -155,18 +161,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNcEFFZ19SLVhpc05xMDBucVppTXI1bmVNT3doV05lTEFyRVk2OVdEX000bUtTQXN3aDNPZm12Y2dtb2JhbUE?oc=5",
           "date": "Wed, 30 Dec 2026 07:18:24 GMT"
-        },
-        {
-          "title": "توسع في المناهج وتدريب المعلمين.. مصر واليابان تعززان شراكتهما في تطوير التعليم",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQbjdJcURuMTgyd2JoaTNKdFI5WDV4ZWg4SDNHQS05bDJ2ZjFHRmkxYUxYeWpzVzh3cTQtekVJVjZiZjBoX2g0Z0c3RnY?oc=5",
-          "date": "Tue, 29 Dec 2026 18:27:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "13:04",
+      "updated": "13:38",
       "source": "Google News",
       "items": [
         {
@@ -214,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6340.0,
-          "bid": 6306.0
+          "ask": 6335.0,
+          "bid": 6301.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5544.0,
-          "bid": 5514.0
+          "ask": 5539.0,
+          "bid": 5509.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4748.0,
-          "bid": 4722.0
+          "ask": 4743.0,
+          "bid": 4717.0
         }
       ]
     },
