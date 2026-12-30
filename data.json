@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:39:33+02:00",
+  "generatedAt": "2026-12-30T23:02:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "22:30",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "22:39",
+      "updated": "23:02",
       "source": "Google News",
       "items": [
         {
@@ -94,9 +94,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "22:39",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
         {
@@ -164,44 +164,44 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "22:39",
+      "updated": "23:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب محافظ المنوفية يعقد اجتماعاً موسعاً مع رؤساء الوحدات المحلية لتسريع معدلات الإنجاز بملفات التصالح",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6RWJSX04zUW5xeDZBNk5wMWF1MDdjZHFIdmdaa2dPRHNQQ3FBMTVRS0h5cWcxRDJ1ZjBTR0hrZTNJZnpPTUpmUDdZU1BEbk04MGc?oc=5",
+          "date": "Wed, 30 Dec 2026 20:54:51 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بسرعة إزالة الإشغالات وتكثيف النظافة وتأمين اللوحات الكهربائية بالكباري العرضية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTVWhjYUxNSFpkOEEzVkRmdUZVNXlGMjJUX2huOFVCR3BUemhGTkJTb2l1SHNQWGhkRkZUd04yYU84MWVtOVFQdE9fc3lOM1oyZlE?oc=5",
+          "date": "Wed, 30 Dec 2026 20:54:50 GMT"
+        },
+        {
+          "title": "نائب محافظ المنوفية يتابع الموقف النهائي لاستلام مشروعات المرحلة الأولى من «حياة كريمة»",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aQkcxQ3NpWEJyT0R5NU1tN3lkY0NnWjlxeklUMUQtQlRNcW5wRWFkUGJUS2NVckN3TFlodUJNWUtIZU5tRnpMdUpyMl95OEpwb0E?oc=5",
+          "date": "Wed, 30 Dec 2026 20:54:49 GMT"
+        },
+        {
+          "title": "مع بداية العام الجديد.. «خدمتك أسرع» تصل إلى 3 قرى بقويسنا لتقديم الخدمات الحكومية المتنقلة للمواطنين",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbi05ejlfZ3hFeUY5d2FJUUhSMmpVZVR1YmdoTFBwVnAyclE3bXFfUmUxMkctak9ERVVhV2tnQkVFZlpYbWxvVDNpcjZpRGdCcnc?oc=5",
+          "date": "Wed, 30 Dec 2026 20:46:51 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية ومستلزمات دراسية لعدد من الحالات الإنسانية وذوي الهمم",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3Z0lSQWhsbExsd2ZxckhMMkFIOTFobDg4c2tzeklMN0F0QndHRnZUb3Z4bnFGcElHQ19nQnpHY0p5N21UekJOZmF6NkdUQ3Vac3c?oc=5",
+          "date": "Wed, 30 Dec 2026 20:46:49 GMT"
+        },
         {
           "title": "مصرع طفل إثر التفاف حبل مرجيحة حول رقبته في المنوفية",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPSm05ek5lUjlSNm05M2JVeXcyM1JwaUQxR1VxWmlPT1hrVmVpNzlEWG5XcVczSzFKVWdlUTJjRWVjbm5EOUxiSXBPRHRKbTExVnRxU3N0VzdCZHlOaEs4V3dsazkwbzFnWGZfeG9lVjBnZ1F5eHo3RkpjQnhiQnZVRmdJd2ZSSl9meE9kMjhISzJsTFNlbHRPYjI4UlZKeWRKQXA1aDZTMnVUR0h2ZmNSWDZZQjRma0U0R0FoTF8zUDVITm5FUGU5TGRVLXVuM3Znd2lWd25UVk1Ib1Q3cW9oODcyV2tnZ0JITHBfaWtNOXV4azE4RF9XVHhvMUQ4bkpGcmFwXzZUaE1PLXo4TDRjNzhlOXhzXzYzckZEY3BqQjB0ZVQySElIanhLM1BTX0hrOGk1R3NtSlZVbzJGNzd1M2RjejU0bXYtTkJ4dEJ1T2k0Qzk5bnFISmxzOW0tLTFfY21tREVqbkFVaWZ1cVNrczVkNnJJSEVVRTF4MGpValZfenJWczV0X2dEN2tqSFpac0p6UmtQLWZmaGFMLVFybExSS0tBaWxzNFhBQl80Vy1zaUNnaXkzYkRyaDc4VkdyeW1fd0c3eXhESmlGekRVSnI4dUdQVXEwX2FOaNIB4gNBVV95cUxQZGl4dmlaNGttTE1La3l1dFdfM1FFbVBDcUtGYlRfMHdpeWMtWjdjc1RJSjZWTGxiM3p4MC05THZfOHFwdVJMcFRRanBFTmp6VjI2UmMyRUp0cUlnaGZrZnJuemVYLTl3RzdoUGVMLWVuSEU2UFU3bnVILUFvbEY0MDc3ZWxiZVg0QzRBdTlROU13OG5oYUJOT0dJYk16NjJ4b3NQQUo5RmZMc2tHa3l3dXZTMTBLN3ludjlDMU1Dc19UWG1WU2FyTU9pZE9peV9oRDk1enJDZE1QNWNod2Rxb21GTm0xSEtNMkxldmxZamhKZ1p4al8wanpYSy1hSmo5WC05bTdGT0ptTWVRcHFaZElFUDFSTzVORUNMNW16R3o3cHBYV2Z4T3RBdndTdmwxNjNydERvZzk2Qkc3bXFKaFNSV2tTSXJlSU9rVUIxZldZcnlPYkNUSWVwcXlaRVkxZHJpTUNCYVpSNE42ZG1XNXRQX1BMTE1QWXlEMURHZE1vUXNzdTFwS085VDRjZVBuREpuMGZ6YklCb3FSUXJSb0lqVFMwenJ2ZXdfaXYwblE1RmNMQVB6MjNibGpfVkx0X3l1UDhpRm5TdjNTY1dzVlhVRGVfb2t6VVB3TS1FMU1KZw?oc=5",
           "date": "Wed, 30 Dec 2026 20:10:35 GMT"
-        },
-        {
-          "title": "رفع تجمعات مياه الأمطار والتأكد من كفاءة غرف الصرف بشوارع منوف في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iclpua1Vnc0NUcGt3NzB4YWZxY3h6YWZkUks1X01PNmE3bGNLbllWX1QzRk0yNG9qN1BHajFiQ0NvMDFWOFE?oc=5",
-          "date": "Wed, 30 Dec 2026 18:30:49 GMT"
-        },
-        {
-          "title": "فلاشة وتعويض 100 ألف جنيه ولجنة ثلاثية.. تطورات جديدة في محاكمة المتهمة بـ«عضّ أذن محامٍ» بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53MXB1TTh3REFxWE1wTUJYMEduQVlLLWQ4dzEtSEFEV0JXSk4yY3NveHI1SDhJV3BRMUpFdGhYVFVBQm5DV3RLR2NMUkwxVmJEdGRnYjBhb2ZpM1hPX2hJ?oc=5",
-          "date": "Wed, 30 Dec 2026 18:22:00 GMT"
-        },
-        {
-          "title": "ضبط شخص بتهمة النصب على المواطنين وإيهامهم ببيعه لهم صواعق كهربائية في المنوفية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTcxZkVSU216RlFfZUFJTEhMNEJtXzBEdWRDLWd6VGEtcHVWbTc3WVF3Y20yRHBYbGt1QTVEd05nczJscDNOanZ4bjhpcm1mQTNpaGlHY2lTQUg3dmEzd055b0U0aVN3WGVFZmdUMlhzelY1b3lacmppWVFpR3BNb25YVzJmcWMtUDRDSWpvdGRlUkwtMUowUzBQVEtGYUJucmlfUzdLWQ?oc=5",
-          "date": "Wed, 30 Dec 2026 18:18:33 GMT"
-        },
-        {
-          "title": "اجتماع لمتابعة الاستعدادات النهائية لاستلام مشروعات «حياة كريمة» المتبقية بالمرحلة الأولى في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzeDBsME5xYnE0TUVuQzBtbHZGOGZXcEdFS1AyQl9aSjBtNkFCRmhTYlBYSF8tY2I1MFB5NVNPVTlsRW55MDZRR0lONmJUVUhuci1KcG16dGlZSExoYnJr?oc=5",
-          "date": "Wed, 30 Dec 2026 18:14:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يعلن انطلاق مبادرة «خدمتك أسرع» بقرى قويسنا لتقديم الخدمات الحكومية المتنقلة",
-          "src": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00U2lrTWgwTFY1ZzQydk1WLWl0MUFZMGV0bm1BZ00zaGRkWjQ3VXN3MWxENHNxeHJsa3JzeWE1M1RLY2xtd1NmNGZIOG8?oc=5",
-          "date": "Wed, 30 Dec 2026 18:14:00 GMT"
         }
       ]
     },
@@ -212,8 +212,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6306.0,
-          "bid": 6283.0
+          "ask": 6297.0,
+          "bid": 6274.0
         },
         {
           "k": "عيار ٢١",
@@ -222,8 +222,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4718.0,
-          "bid": 4701.0
+          "ask": 4711.0,
+          "bid": 4694.0
         }
       ]
     },
