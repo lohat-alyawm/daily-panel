@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:43:38+02:00",
+  "generatedAt": "2026-12-30T21:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "20:43",
+      "updated": "21:06",
       "source": "Google News",
       "items": [
         {
@@ -94,9 +94,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:43 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -120,14 +120,14 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "20:43",
+      "updated": "21:06",
       "source": "Google News",
       "items": [
         {
           "title": "الحكومة تطلق مسابقة \"جيل الجمهورية الجديدة\" لاكتشاف المواهب",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
-          "date": "Wed, 30 Dec 2026 17:48:42 GMT"
+          "date": "Wed, 30 Dec 2026 17:49:03 GMT"
         },
         {
           "title": "متحدث مجلس الوزراء: إطلاق مسابقة «جيل الجمهورية الجديدة» لاكتشاف المواهب في الثقافة المالية",
@@ -143,6 +143,12 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Wed, 30 Dec 2026 14:40:04 GMT"
+        },
+        {
           "title": "مجلس الوزراء يطلق مسابقة «جيل الجمهورية الجديدة» لتأهيل الطلاب للتداول بالبورصة المصرية",
           "src": "Pioneers Misr",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAza3hmendVN0VNZXNLelhPYU9HUk93ckpfc3o3SThTMHo0U0wwclo5SnZLeEU0QjlrMDFvVTVkLW14RTY5cnMw?oc=5",
@@ -153,20 +159,20 @@
           "src": "بوابة بلوم",
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQzR1cEF1c1Izby1zV2UwYUJNbHBtTG9rMmh2aDVOWXZ5UzBKX2xja1pycWtXQWhrZDRETkJpbkdRbGg4Um15UDBnOE1YVFJxbDZTMFJGbTJ1OEZSQWtSa0x3TXJhVWc1eENmUFNLb29Ka21JV1F2dnhkRXhQT0VBNEtyRlJ6S0NjZmY3eGlIc1VwdkZNdnlEUy04c2IyajVzOEFIck1CcVVOSXAxVkdJbGs4YVRxRXhZSXlvek1RQTk2b3pVQ2MwVVFsaEhyYW55cFlacS1OdC1xQVl0WWpFMlFwQ0tHcktfRTllVmJpREFzOUxOdTVzc1VJUmJXbWo5aGVIYlFjenhkYXVkTDRnY0t5T2NEeHc0THh1Vlg2NXVYeEtiaTJJSWR6MDRkRGI2aXA3UGRyQURIN2VsX0pXRmF5UUFoQTZmOUsxVWN6cEdBQ3VsZng5YUVoTnRWNy1ULXRnWVZpcjREMkgz?oc=5",
           "date": "Wed, 30 Dec 2026 13:42:36 GMT"
-        },
-        {
-          "title": "إطلاق مسابقة \"جيل الجمهورية الجديدة\" لاكتشاف مواهب الطلاب في الثقافة المالية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxObm5OaGxIdm5HLU90MXNneHg2Tms2N09weDJ0Zks2d2xEUkdxM2pUOXlqMnQwSmM0eU0wSHpBSEFtdGtWUmJ2ektuTmk3MmJCUHYxZC1Ha2ZVcWtTdlR3dTNPVE9XZXNzMlctMERFbVgxQ0pmdmJpWHh5UzBZM21hZ1lsWG9jaFZnVFpuTzBpek5fZDlleVlFUWh4WFJaaGhuWlRxWUZHRWlsbmtFQ1BVLUNKdmFnaGpaYllYRlQxSF9nVEZ3Z0k0dzZGN2N5VlYxbGFlV3l4d2V4WV9FbnVSTEFXVkswTEQ0ZW1FeDhfeDFwYnhqa0FCMEUxUFhzSHlyVHBtdzhVZ3NGRElZd21wU2pWM1I1bmhiYTdEX0t6YWRBMFIwNmdJdmtsdGhDYVhxRmdtRzNuUUtRVlVyQ2lSUmNjNmxWZzd2NkNJT3hQbk9pb21xNnp5cng2VnRJbktQWWhnX1I1TGhRVFVBX2FMS1QtNUxOdTJUdmRvQUFPWEJoR0xCeXl5SmdkZW1xcEE3akFoUkw3d0o3UVBLSXBTSkdlUUtGM2VQOHdXUE1oX1g4ZlROVFJqcHRiRHRESkhMcVZUYXVPNWxjNE14ajN6QjBHN1BBNzFYYjZxb2ZhQ2lvcDNRMlpWa2hyRUU2NmNCZlBSa29sTGFUbFR5OTRnM2tRME9jc0UtQ1F4d0dOVkNWMnA4aUk4cGppc1o4Qmx5Qy1OTkliaVJsUkJ3N3NFVmtvWE9nTEhub3FUdkQ0UmNSeEVfRVI5QjhXWmp2SElKOExkUnVXWWlEajVEZTJUVmhEbkdrRDE4Vk1zdWs3VmVaWnJ5aFN6aUloV3cxbW55d1Bj0gGIBUFVX3lxTE1uaU9pQXZNV1JOaXVQS3dqN01KTTJ0aGpER3VBbHdHcG5VblQ2YjdZdmZ1eE5BMjA3MUN2V1gzeDVUV3dTX0ZHaHI2TWVpTkJPZXIyWVBLTm9seUpGbi1HTlN4RTBjVWdvaFJlNWFIbUVRTXliVHZibnc5WlRuVndUbm1OQU9wTFlMYWJyaTdhXzQ1UWlBVlFrYmFNTFVESl96MWRQcG41dDA3OWR3Z2ktNmJKVmlOd0lnUHRDVENyem1BNzhSX2Zab0FBS2VEbzZjb19iX2pTUjcybmVwYmY4c1FRVWZvbkZGYnNqTTVlaENhVTZUZGUxMGlNMkk3TmVNX2NKQmRuR2pKTWRtRmhWUHdoNHo4anJ5bDN4TnMwVExFbkwzRE9nanluWW9heWdmWWRRdzNVSXBoWUVpcng0dmVJTzBtSkF5a3NocFI4cFExTlcwTThxbGVjYk1NZVA0UEpxd0tLemNOYUJtb0ZiSDBBa2ZrdmdlOTlxckU5bElaWGdNaDRfSlJxSmZFWU1sQXZ1TDZDSkkyVVhDNGd1RXljbEJuaExIMzBvWWxMbTdBaUhiY28yWjFERlUwd2hMOEQ2ekJBYkJYS3VxN2tqc01uZ2ZLWGY0MlNIOVNxOVNpQWljQ3BHS1JUU1ZOMmVQSmhvMmlMMWVJZlhSR3VUWUM4Sk1fR0pibTBFVWw1Nm4yczNKM2RzTHNhSnJvZUZvNXNQU1R2NkZJMDgzOEEtMXBYOGNTeWFpT2k3LW1zWmlFUl80bWszTkRPZUtHa0lwcEU1RkxOVmVLRS1FSkhkN2ZRMjRwdDJmS1RLSXE1WlVyVVlkOUNSWDlYeFFKSHo0ZHlNel80MA?oc=5",
-          "date": "Wed, 30 Dec 2026 13:00:53 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "20:43",
+      "updated": "21:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "رفع تجمعات مياه الأمطار والتأكد من كفاءة غرف الصرف بشوارع منوف في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iclpua1Vnc0NUcGt3NzB4YWZxY3h6YWZkUks1X01PNmE3bGNLbllWX1QzRk0yNG9qN1BHajFiQ0NvMDFWOFE?oc=5",
+          "date": "Wed, 30 Dec 2026 18:30:49 GMT"
+        },
         {
           "title": "فلاشة وتعويض 100 ألف جنيه ولجنة ثلاثية.. تطورات جديدة في محاكمة المتهمة بـ«عضّ أذن محامٍ» بالمنوفية",
           "src": "المصري اليوم",
@@ -196,12 +202,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oWm9ERldWRHNNMjA3enVGcjlLMTd0U2E3OUZGSDNNaVpBU1hITTJ6c1VmRGNIVE5YNy1UR2NiRkU3TkVKNEE?oc=5",
           "date": "Wed, 30 Dec 2026 17:39:16 GMT"
-        },
-        {
-          "title": "تأجيل محاكمة المتهمة بعض أذن محامٍ بالمنوفية إلى 20 يناير.. واستدعاء الطبيب الشرعي",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VVW1XRmJDMEFtT3RmUzdYYXVKTWNQVmM4SzhjV2tzLVFUWkk2X0NYYkxLandqU3BCRjBHdFY5M01lNnVtcktZM2d1SThQMzBHTGxSaVVfaDhXWEJSaElr?oc=5",
-          "date": "Wed, 30 Dec 2026 17:37:00 GMT"
         }
       ]
     },
@@ -217,13 +217,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5511.0,
-          "bid": 5491.0
+          "ask": 5496.0,
+          "bid": 5476.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4719.0,
-          "bid": 4702.0
+          "ask": 4704.0,
+          "bid": 4687.0
         }
       ]
     },
