@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:02:53+02:00",
+  "generatedAt": "2026-12-30T23:36:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "23:00",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "23:02",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "23:03",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
         {
@@ -164,9 +164,15 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "23:03",
+      "updated": "23:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "كان بيلعب بالمرجيحة.. مصرع طالب إعدادية داخل منزله بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OOGRvQ0VLeVRCUmh6bEZjcHhaNHd0ZU5OVTNwY1JUUFRSSkZlN3pZWGlQQXh3SjlUVjE3VWNVRlNwZmc4N1E?oc=5",
+          "date": "Wed, 30 Dec 2026 21:14:35 GMT"
+        },
         {
           "title": "نائب محافظ المنوفية يعقد اجتماعاً موسعاً مع رؤساء الوحدات المحلية لتسريع معدلات الإنجاز بملفات التصالح",
           "src": "بوابة دار الهلال",
@@ -196,12 +202,6 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3Z0lSQWhsbExsd2ZxckhMMkFIOTFobDg4c2tzeklMN0F0QndHRnZUb3Z4bnFGcElHQ19nQnpHY0p5N21UekJOZmF6NkdUQ3Vac3c?oc=5",
           "date": "Wed, 30 Dec 2026 20:46:49 GMT"
-        },
-        {
-          "title": "مصرع طفل إثر التفاف حبل مرجيحة حول رقبته في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPSm05ek5lUjlSNm05M2JVeXcyM1JwaUQxR1VxWmlPT1hrVmVpNzlEWG5XcVczSzFKVWdlUTJjRWVjbm5EOUxiSXBPRHRKbTExVnRxU3N0VzdCZHlOaEs4V3dsazkwbzFnWGZfeG9lVjBnZ1F5eHo3RkpjQnhiQnZVRmdJd2ZSSl9meE9kMjhISzJsTFNlbHRPYjI4UlZKeWRKQXA1aDZTMnVUR0h2ZmNSWDZZQjRma0U0R0FoTF8zUDVITm5FUGU5TGRVLXVuM3Znd2lWd25UVk1Ib1Q3cW9oODcyV2tnZ0JITHBfaWtNOXV4azE4RF9XVHhvMUQ4bkpGcmFwXzZUaE1PLXo4TDRjNzhlOXhzXzYzckZEY3BqQjB0ZVQySElIanhLM1BTX0hrOGk1R3NtSlZVbzJGNzd1M2RjejU0bXYtTkJ4dEJ1T2k0Qzk5bnFISmxzOW0tLTFfY21tREVqbkFVaWZ1cVNrczVkNnJJSEVVRTF4MGpValZfenJWczV0X2dEN2tqSFpac0p6UmtQLWZmaGFMLVFybExSS0tBaWxzNFhBQl80Vy1zaUNnaXkzYkRyaDc4VkdyeW1fd0c3eXhESmlGekRVSnI4dUdQVXEwX2FOaNIB4gNBVV95cUxQZGl4dmlaNGttTE1La3l1dFdfM1FFbVBDcUtGYlRfMHdpeWMtWjdjc1RJSjZWTGxiM3p4MC05THZfOHFwdVJMcFRRanBFTmp6VjI2UmMyRUp0cUlnaGZrZnJuemVYLTl3RzdoUGVMLWVuSEU2UFU3bnVILUFvbEY0MDc3ZWxiZVg0QzRBdTlROU13OG5oYUJOT0dJYk16NjJ4b3NQQUo5RmZMc2tHa3l3dXZTMTBLN3ludjlDMU1Dc19UWG1WU2FyTU9pZE9peV9oRDk1enJDZE1QNWNod2Rxb21GTm0xSEtNMkxldmxZamhKZ1p4al8wanpYSy1hSmo5WC05bTdGT0ptTWVRcHFaZElFUDFSTzVORUNMNW16R3o3cHBYV2Z4T3RBdndTdmwxNjNydERvZzk2Qkc3bXFKaFNSV2tTSXJlSU9rVUIxZldZcnlPYkNUSWVwcXlaRVkxZHJpTUNCYVpSNE42ZG1XNXRQX1BMTE1QWXlEMURHZE1vUXNzdTFwS085VDRjZVBuREpuMGZ6YklCb3FSUXJSb0lqVFMwenJ2ZXdfaXYwblE1RmNMQVB6MjNibGpfVkx0X3l1UDhpRm5TdjNTY1dzVlhVRGVfb2t6VVB3TS1FMU1KZw?oc=5",
-          "date": "Wed, 30 Dec 2026 20:10:35 GMT"
         }
       ]
     },
@@ -212,13 +212,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6297.0,
-          "bid": 6274.0
+          "ask": 6298.0,
+          "bid": 6275.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5504.0,
-          "bid": 5484.0
+          "ask": 5505.0,
+          "bid": 5485.0
         },
         {
           "k": "عيار ١٨",
