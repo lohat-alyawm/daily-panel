@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:38:24+02:00",
+  "generatedAt": "2026-12-30T14:04:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غيوم متفرقة"
+          "value": "20° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -71,13 +71,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "18° / 9° · غايم"
+          "value": "19° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "13:38",
+      "updated": "14:04",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "13:38",
+      "updated": "14:05",
       "source": "Google News",
       "items": [
         {
@@ -166,9 +166,15 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "13:38",
+      "updated": "14:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "جهود مكثفة لرؤساء أحياء شرق وغرب شبين الكوم لرفع الإشغالات بمحيط الكبارى",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KLVpvc0h2N2poLWZGSUtLYkd5NDFEM2x6SzRvR3dOSS1BbnRQRnppLTFhNWVZUTktTDBNRU5aY0FkNVE3ME4w?oc=5",
+          "date": "Wed, 30 Dec 2026 11:58:00 GMT"
+        },
         {
           "title": "محامي واقعة \"عض الأذن\" بالمنوفية يرفض الصلح ويطالب بلجنة ثلاثية من الطب الشرعي",
           "src": "Masrawy",
@@ -198,12 +204,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQVEpKWXM1UWYzSjB4OEZGV0FiczhrWngxb0t6bi1sWVhKbGhiZEp3YnRCbVFuQkhONDEwbHVLRDlyOTZSYUl0djR3bXFOLVpNd0NrUUl3d1BzR256VG1KZy1KaGdkQjBaQmtzaWVabFVHVnNSX1NKLU9kUC1wYjYyQm9QOW9wbUhfYjVIc2VhSHlpOTd0bUFsNXdLMmxza3NvV1N3YVltalBsNENvU2tKVlZoM2NmSWVXOWt5am9pUVhlR2c2RnFoaFRIT05fYTZRZ1hyZWdPa0lfcmE5a1hBam8tYjl3UWZKd0Z5cGgxenNWRGUxTnFuZktjQW43YURjUXI4TGUtMC1EWTQyX1RGd1lKcXlTYmZnZ0hmcWpwbU9rV1lWcnE3Wm1zX3NKT2p3LTF3YkMwMXdpU2Q2YW1PbWlqM0pVS0xOdVljampRXy1OdWUwa3gwaG9POGNqejRlTi1YMXVwLXh1aVozbllxb0FSODhudFNtM21tM0tn?oc=5",
           "date": "Wed, 30 Dec 2026 09:58:52 GMT"
-        },
-        {
-          "title": "أصابته بقطع في الأذن.. المحامي المعتدى عليه من سيدة بالمنوفية: رفضت أي مساعٍ للصلح | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWHNYNFdkVUVhVnR1allkSks2T1RZLWZ6MTZ4TFdhQnd1Q1ZGdTZEVUZqTmhVVEVOaEFicWtyUVhTbWY5cS1Gd3U0WQ?oc=5",
-          "date": "Wed, 30 Dec 2026 09:52:19 GMT"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6335.0,
-          "bid": 6301.0
+          "ask": 6307.0,
+          "bid": 6284.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5539.0,
-          "bid": 5509.0
+          "ask": 5518.0,
+          "bid": 5498.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4743.0,
-          "bid": 4717.0
+          "ask": 4723.0,
+          "bid": 4706.0
         }
       ]
     },
