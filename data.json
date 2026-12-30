@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:06:55+02:00",
+  "generatedAt": "2026-12-30T12:42:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -67,19 +67,25 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "19° / 10°"
+          "value": "20° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 9° · غايم"
+          "value": "18° / 9° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "12:06",
+      "updated": "12:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "مرصد حماية المستهلك يثمن رقمنة تجديد البطاقة الوطنية ويعتبرها تخفيفاً للأعباء عن الأسر",
+          "src": "inews.ma",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4NDl5cHMtNTl3bjJETXpYRm1QcllaS1E2NnY2dmh0eUFiQ1NZY0ZJVVl0U3RpeS13ZXBvYXRSSkN4Ymc?oc=5",
+          "date": "Wed, 30 Dec 2026 10:35:04 GMT"
+        },
         {
           "title": "تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا",
           "src": "اليوم السابع",
@@ -91,12 +97,6 @@
           "src": "الاقتصادي نيوز",
           "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcHktd2ZobU9qZ3BtVWxQbzdRb19iVndmNlZ0Y0RxQUMtQWpPUTJzLUZOdDIzeGQ5c1FKSmIyaFZRQkdDV0MwRURwWmxJZE1yU0JLbUZYRkx0QzNvMmh6ZkhfZXppZVMtR1ZrdXg2Z2lLTU1BOVg5R19OQjduM3RGVjQxWFJhQjRRaUFSbURhMGhsWTNTR3FmLWgyS25xblRielFGVUZFYkM4OVFFVGFtVngtYWR6Tk5pbVNvUk0tNXIxUDdJZDR4anRoUkRzUGxxZkxRUm5obTZfR19fNlNTTTd2V0J2QXNzWDBrYkVqS3VkRU5ySEwyTXdlSFJQQVRlQ0F1UEUyalBxRDZvRDdiRTFJNkhGYlo2N3dlSU1lSmlKTVdNcWREQmYzVjlYb3JqUUJxN3NtYVVLa1RWQ2o5NVM5OU95ajNLelE?oc=5",
           "date": "Wed, 30 Dec 2026 08:16:47 GMT"
-        },
-        {
-          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات",
-          "src": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aaGszWFp0aDU1bWF1NkJWQ3BaSGdJRzNEWW82WGN6UHBmM2xsaUFZTkNrekRYdmliQ1BCeF8yNjhkNmRWR2Rj?oc=5",
-          "date": "Wed, 30 Dec 2026 07:36:35 GMT"
         },
         {
           "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات – واتس المملكة",
@@ -120,9 +120,16 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "12:07",
+      "updated": "12:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "رابط تسجيل استمارة امتحانات الإعدادية والثانوية والدبلومات والبكالوريا 2027",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxOaWdNWU1KMW9EOW1fcFg2SXpDMVhjUkN5Z1F5R3dsbGFtYWY3RHFzT1dteF93QWhfMHFabms1S1VHZ2JXYjltTnhobjM3RC1NVGZSaVRUMExRc0c3cWkyY2h1SkNCTlhFU25Ya21sNjU1QWNVendGeDVpT2Nhb3JPaGR3THQtN0VwM3kyempZb1lOTjcwRmZ1M1lOR2xkRDJZV2FmMmpfV1hoQUxNWTBBNXhmQlV0UHdDNmIwY2sxYVhUcDV3TEdnZlY2OG9IbGkwYlJpRjl5c1FCRWJ0c2NfUEZJYkJNUGdDSUxlcHROQTBwNHUxd0h3QkE4bEw1Q243SzByZDFFdTE0NDdBWjB0NnBGSzNaVllpZWRCVHRWa0pKUG9GbjBkVEdSRzlDd3RkNHRlRzIxU2ZlcFlBbkdGYkc1UGM5OVhmc0NYVE5vcXNwQWprYUw1VWNZZkpYY1RQWElhcjZmc0JvYUpRcnI5NzhWdHJuOU00S0dOTy1reGlQeWpzQlhGUUljY1JjYmJpYlllRk1BUy1NQXF1cFdyZkJEdThsMVlCeEIyd3ZTMVJCWE9oMnhsc0VjY2tDUEt2RlRJaU9tTUJkRURsY09VdG9SRHhGdFI1YUY0MGZiMzFBZ1VCbEZHLVVkQS1ld2pXeU44X19fa1Q2azlFVmZUb2N4QzFSbkZlUVFqcHotMTVUVDVGXzJsOWI0STVGS3RtemNWUzh6VUw5WEZ1bXNqdHFOckV1eFZYZmtsaUF1VkRiZm8yQkl1LU9VYWJwcjlBdXQySVNjZ1VwN3ZoQWJWX1Yta9IB3gRBVV95cUxOZWg5NUZaaklsUlg5bEZNbUVkSTNwS1I4OXRNYUxKUUZLQWV6RnhDVmlpY2U5Y3BNUl82bXlwekNyOU5zMy0wZXp3cFJGU0ZkN0QzeVk3bHpCeU5nbEE3MGhsdEhKbXFmcy1uRFhjVUpyNEZNcWE1N1RFUzVrSUw5OTVndEZEZmk4b2ZWV0NZZWZiZUtnNzJwa0h0TUdSOGlDby1PTkVwRVhmXzg5RFloSktTb05xdnRhRlR5U3A4dzRwQ1g5aUVJRnZCaTZWTWpUUE9mZ3l3Qy0zMnFDTzRKeVRJQ09IRjRqb1pTV1BrVUVRT0lZOXFTMlFYVnBiNERoUlR5cTRzUmpOWEtDcGtjMVlOb2pzdTEybUxzZHFzbmRGTUl0b2hycVAtTW55N1dmYks4YmdhOEczQU9ZaEdfN0dRR2xkbHdnWU95LVRkX3h3UTJXcGNLdk1LT1Bwc0VzclRrZG41SVFfdUdQQk9xSU94SGtnTV9fa1EzNUtvS1AyckdHLXdENnNjUjFwVTd3Vm5fSUJjYzZoOFRnZVNjX3hYb2RqQ0NIRFBwMjZmVkZwUjRTdjZxSEhGSklhMVJvNnUwcEpSNjFNUHFUTjR0U3pwS0NBak5kRFN4SENUNmgzdWoycHlza2RtandXTHhtWU1rUjl2S19CaHd0WUh5cmtkeE1DWXNRamd4bS1xNGdRd1hUSTJEYzBrRVpGbkttWkFQek5XT2hMNzBiU2thZEs4R0hBLVo5dTFaYm5CQXlrT0R5MjJ0bF9UcVJoUlJQbHVBaUkxbS1oOGdiWEE?oc=5",
+          "date": "Wed, 30 Dec 2026 10:29:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "النماذج الاسترشادية 2027 في مصر.. مواصفة امتحانات الثانوية والبكالوريا",
           "src": "العين الإخبارية",
@@ -154,21 +161,26 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Tue, 29 Dec 2026 17:32:21 GMT"
-        },
-        {
-          "title": "تأكيدًا لـ القاهرة 24.. قنوات مدرستنا تعلن الاستعداد لعرض النماذج الاسترشادية لطلاب البكالوريا والثانوية العامة قريبًا",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQmx3ZGdBY0pwZzFjU0gtT2NGWU16bS1CM0ZtYUlmVWxfeFZCREQ1VUQ5ZUllRGJ1TzNDNEhOT2FTN2VudlE?oc=5",
-          "date": "Tue, 29 Dec 2026 16:58:12 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "12:07",
+      "updated": "12:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "5 مليارات جنيه لمشروعات الصحة بالمنوفية.. و323 مليونا استثمارات عام 2026",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WdEtwUHBSWGV1UEFkRzdVN3JLN1ZZUHBxME5YcDd4MDZndkVoczhpUkduNUhUTklKQnlPNnAzcExwWXVYaVJFdFIxSkhoQW9WQkxyMlNPV3lnWC02?oc=5",
+          "date": "Wed, 30 Dec 2026 10:30:31 GMT"
+        },
+        {
+          "title": "«تضامن المنوفية»: تسليم 620 رأس ماشية للأسر الأولى بالرعاية مع توفير الأعلاف والتأمين",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oVGRRZjdnVG9HZXBSYWJVVjFtNUtEQlpEaDN4T1JDYjlyX0xqOHZnS2p6MlZBV3dpS2hIMjNSdnpSQzFIOWpTR0lJaG1ram9oSndTOVJ2MmZUeHIw?oc=5",
+          "date": "Wed, 30 Dec 2026 10:14:03 GMT"
+        },
         {
           "title": "محافظ المنوفية:استمرار الجهود للارتقاء بالمنظومة الصحية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -192,18 +204,6 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5TnY0Q0lodU1oSkpQOVJfM2tiSDJSRG1idExNMWFVLXJHcV9Yb1hzLTNfQWJFcGJqb3JZWWNZM0ItYm5zUjVVMXNubjZzZw?oc=5",
           "date": "Wed, 30 Dec 2026 09:32:50 GMT"
-        },
-        {
-          "title": "صحة المنوفية تحصد المركز الثالث على الجمهورية في مسابقة الأمان الحيوي «حماة الحياة»",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxOXpqM252eUUxV0ZzaWpYUjZ6Rm8yU1g2RzE2dFlKU1ZSRmdWd0oxX1V6TmwtRTFkdTctcDczWjduZUVmVFE?oc=5",
-          "date": "Wed, 30 Dec 2026 09:28:49 GMT"
-        },
-        {
-          "title": "غياب المتهمة بعضّ أذن محامٍ عن ثاني جلسات محاكمتها في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQbzFvQ05JUHF5cE1DTFFtSHpJaklWeXc2RU03QlNaRktVMnEzTEprV3ZKZzlEaU9zSnBXd3Z2dk1jLVNJQkVHV0x2cWExMXlsYnlLTmV2N1N1UDJ6YVR4Vm5kbU8zNjZsTC1reGI4WWNXR3ZiczZaTGR5YVE5Z3oySVpuWE12NW1ZQ0NtUTlsNHllRVpOTUMxNzlDU2Z4NkxTd2xjd01iQ1N4ZWY4ZVRFdEJzTlQ5MHNmUG45R1dmU2xhMUpWd0ZMXzFhZTRKZnRXbW5BSjhHV3Frb2t4MmdRZ2R1cGRpQzR6b2hreWlpQVNvWmFLeFBJTHVndFdyRFdpZHBydW5WUU5weW1fSUg1cFlzOGx1ZkNvOEZNTWhDcGlBZVRvTDd3blJ2QkdOTHJSeWlhSXJGZEpPb0g0WkUzT1BkZEh4UTdTYk5QNGxmaXY0aThRS3hmaHhmeEx3aWplY2JBY0U1cDNSdENxbVc4RUozRDdiM1FySWhRckNUa0hKTm5PdGlrN2ZPVVNubWlWS0FLbVEzWHR2ei1BbjN0RkFxVFdyR2tkMFdnaVJyeWxnb0p4eWV1cjNIeUpFOTc5VGVCQ1k0QzVSVmRYZUtUUFRKRkJjQUZfa1dWcHEyS2ZwQnVrSWRlYmprQ2NOamVRcXVsLXoxWEFlM3M1cXRBOHpSOEJPa3lkeUd5N0hiUThna29GOHfSAZsEQVVfeXFMT3ZYUzBYMkdGMXNncjhsS1gzWGpBb2ZTdWNlS01WcGVWaFBoY1YwMzdvN2FMM01hYUJXTjd6dnVkUDBDVWZmbnVSczByLVFyZlBuX3RyTTl4cUcyZ0g5ZWVQZHlCNGNLMmFKeEM4d05NRTdUSzJSa0JyZjRfRzNqSWNteFhFZVltZS0wUzB4bk1MN0NRRWNaYTFyNnhBZXZ3b2xLc0Rna3JGOTJLT2FEbTNpTTdMNm5RRWJhQkRHR3dFWlU3LWlMbERjMjJwd3VwU1MxMHJIVjlnbkQxWUVLWXdmdVF2WEVZSE5NNm9tYWMyOThLVU5jMTBjQzIySjBjMWd3MmVGUXp0aHhWZHFONU1mc2pqR1BnLVFSaG9YSDZ4bGhYS3pDakVJQ1BJbFVKRDJmZy1wa2I4elVNenUxU2MzQjVJNVFkWmo0N2RwSk52WmRvbnBZRmhfbmhhcldUV3dLUmt1SVU0ai1WOXJ4X1ZiQktvX2xHd0ZxYWRQTElDOXlRYWN5VWdTTV9Vc0t5VGR2MElHVEFJa2hKeEZUSGozTnpabm83RHpLTUstckFORXlFcU1vN2xUZHVEN0VDUmdWMXBfZUwyb2lTUjhlcHJTZGNkMHZOaUsyclo3QWJIR1hsQWZiMDROcXozVkZNYy1VNDMzN3g2bmhNeDg5VmpEMlVmT1plektZbW5OR0hXU29CRUctdmNrMWs?oc=5",
-          "date": "Wed, 30 Dec 2026 09:18:50 GMT"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6347.0,
-          "bid": 6313.0
+          "ask": 6340.0,
+          "bid": 6306.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5550.0,
-          "bid": 5520.0
+          "ask": 5544.0,
+          "bid": 5514.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4753.0,
-          "bid": 4727.0
+          "ask": 4748.0,
+          "bid": 4722.0
         }
       ]
     },
