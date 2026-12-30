@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:05:53+02:00",
+  "generatedAt": "2026-12-30T19:39:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · صافي"
+          "value": "13° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,9 +77,15 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "19:05",
+      "updated": "19:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط نحو طنين من الأجبان والزبدة الفاسدة وتشميع وحدة تبريد بريف دمشق",
+          "src": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
+          "date": "Wed, 30 Dec 2026 17:19:50 GMT"
+        },
         {
           "title": "البلديات والإسكان تؤكد أهمية تكامل الجهود الرقابية",
           "src": "صحيفة الوطن",
@@ -109,18 +115,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
           "date": "Wed, 30 Dec 2026 09:44:50 GMT"
-        },
-        {
-          "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
-          "date": "Wed, 30 Dec 2026 09:32:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "19:06",
+      "updated": "19:39",
       "source": "Google News",
       "items": [
         {
@@ -166,20 +166,32 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "19:06",
+      "updated": "19:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "تأجيل محاكمة المتهمة بعض أذن محامٍ بالمنوفية إلى 20 يناير.. واستدعاء الطبيب الشرعي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VVW1XRmJDMEFtT3RmUzdYYXVKTWNQVmM4SzhjV2tzLVFUWkk2X0NYYkxLandqU3BCRjBHdFY5M01lNnVtcktZM2d1SThQMzBHTGxSaVVfaDhXWEJSaElr?oc=5",
+          "date": "Wed, 30 Dec 2026 17:37:00 GMT"
+        },
+        {
+          "title": "تحوّل لأسفلت بعد 12 عامًا دون صيانة.. شكوى من أهالي قرية أبنهس بالمنوفية لتأهيل أرضية ملعب مركز الشباب.. صور",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYVVwa1Uwd1lFcXpncjlRbUFUVWE0QURWQlNZUndSMUJDczZHcTlNN2h6MmJVbGc1bVBITEFLa2VneTBjREVj?oc=5",
+          "date": "Wed, 30 Dec 2026 17:28:00 GMT"
+        },
+        {
+          "title": "استعدادًا لرأس السنة.. رفع درجة الاستعداد ومراجعة جاهزية الطوارئ والرعايات المركزة بمستشفيات المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03WnRnQklubTRxZVluTVBaMldjbFlSNkVEZW1YWlpHcGx6cDRCR3hWS1pscEVSX191N1AxX29ab2xyLWF3NnFsS1BXNl9Nby1DRE5RVURMcXRlRWw3MVM4?oc=5",
+          "date": "Wed, 30 Dec 2026 17:13:00 GMT"
+        },
         {
           "title": "ضبط عاطل بالمنوفية روج لبيع صواعق كهربائية للنصب على المواطنين",
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JMDNNTnpURi05NkppVHI5X0RSNVFoQ1FVcWlWT3FLZ3ZoNGRPZ0gyZmRNRkVMOXBCYmEyaEZpZ2hrQzJ1NElV?oc=5",
           "date": "Wed, 30 Dec 2026 16:42:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية للحالات الإنسانية وذوي الهمم",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOT01LNWZWa1R2ejFud0JWeHhKUUdNSmxFXzlVNU0zRnZqcHZmNTVpUHR6QzV5YmJDVF9qWEpjUkMxNFJ4cGx0WVA2TVJUeEU4R1JQZDJwX1I1X0NrMVJMMXZYRFM2Y1Q3eXRhUDNaWjI5QS1BcGtRT0JwbEd1UmRmakpWX1hMSGhQUnNsajRBajNTcXpNVUp0YUF0cUZCbGlJOHJWeVQ5V3RMc01aYUtUeFBCMUxvSU13UDk0OHRFRVYyZ08wTUN2UE5TcGRIeU5pVWpOcnBBT3J3RjdFbUtwN1NNUGhpRmdoOFBpMFQtVnpqbkpUNjdFakV3Z3ZZd2dVQ19Sdy1yN0xvZlI1NC1QazBkWExoZEVmN0U0cEYyS0pPZWFRWmZ4ZmszeFhPOE5sSDRudl9VQkNDSFVzNUxkQ2tJR2pDS01BeUwyVUg3Y0Y0TjJHSEZ1dGVqc28wOFBlQnltRFVqZnV4TXNSclgyb1R3NXRaTFppTzB2b3RXbm5kM0ZuZXpFVEFFWW9jcGk1cUM4OWZsYW1aR29FNm50U3MyQlJMc3c4TWlvWGYzcTE4RGtjNEQ1RHRGU09wS2JEb19NWWtEb2JyUWpfZHVPRHVpZWl5ekhIblNPR0tHOE5Yc2Nwek9pRk5vcGVuU2JfTGhXWFRydWNmYmF3dnhZRWprcDVSQVRPLUNVMnRiaEpJTS1ucU1IY2lhMWtzNHJvMUVNZFliQWpvS2ZzVlRMR1BPOHJZVmNOOEJONVhjSdIBugRBVV95cUxNQjRNTzhRaU92dUM1clZuX0ZOcXZGZElnNTBORUVKb2JQXzE4Z2Q2VTNHNm1EZktDanMtUEoyVVo3YzhFOWp3WnY3eVZMVnpvVUYtcG9VT0ZYRmZVdDItQjZLdFNkYTk1Q3lVZ3R5YWtHNlZsN1o4TlVOTW9hRlFWcVZHMHdabU9lV0hQaWgzZDc3bkpfMjRQb19kaFAteG4wV2JsQjdSTVNWTHg2djlOTlc0TmdpTnJ5dUl4d1J4STVRbjRhdHZ4ZzZSaXFOUmR1ckFiczJGaHVZaUdPSXpxY2toYjZscENVQmh5Yy03a0Y5QklCZXYzRy13Uk00cTBsWGh4ekV1SlQ0Q1FHRV9TYkQ2SW1YRmgzWURsOUVuNVdsN0dBeWExS1I2NmgtN1JQNVRGRzM2NXZzUVZMT0VyTXFycmJPQUVfSkl5RWZNeDIwdk1vMTl5WktMcV9ERGhnUW5OUEJVVnprRTJScWJtb25GbWY4Q2NKT3YzYzZXcGs0R3pXeHFXcHhVLWthaHRHX25GeWkxZGN0ZDdmc2VORGFKZGZwUnBPUC1MV2F1cnQzeGtDcHMxZ1dvSWd5UVNrVHZydGdLc2FOclJ2LVZoOElxNzF6SWJZN2JEMnF4RzJocHJRVFBITi1DX3ZLS2xVd3NIQlgzVzBTYWFfeTI5d1M1Um1JenZJUG1nSWZJYVFDR2swTDR6OWhjbV9wbGhyaW5Wa0djVS00WEstY0c0RXhVemg5U0NMd1E?oc=5",
-          "date": "Wed, 30 Dec 2026 15:30:00 GMT"
         },
         {
           "title": "تأجيل جلسة محاكمة المتهمة بقطع أذن محامي بالمنوفية إلى 20 يناير",
@@ -192,18 +204,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOM1BuLTM0V0FSLUt1bHEtRmpFRktfQzBzNWUyZWNUdm53Ui1RWUJSYTg3WnhCa2tOYXBRQzBRai04SVF0MFNKSVN3a1J5eXRfLWNVc3ZhYTdVMFJ4MDhSX2xYTkFOeFVMbE1uYS1jOXlmTWJTNDE1cS1GM0kwQ0ZsdnhkSDJfWUtjOTVfQU9SOVF6b1VnMWEwZG5IdWRCVjg5dG96SkdlX0p5X0tHb3g2aEs1OTZOSTdtY01na2JSaXlHdGlfbU55Ymk0R0x0R1ViVXNZNGRac3BnbUk4NGNWZW5ndTl2OWo2YW5Tc2FIWVktaVJWWTdNV0t5UFp6aGFQd1BfaXFhTVJQdXVURHl4N1BidjB3R19mWExpamR3eks3eGtDcnZEVzhvcjlVc215WXRIWFlXSGNMeVNKbXc2SEd2YklGa3dmZDdxUDlwOF9iXzE4akhYTmVQZF9lb0MwbzBkYWdMTVdxU19tbl9SMnFaLWJyQ2FMeVh0bm5R?oc=5",
           "date": "Wed, 30 Dec 2026 15:06:28 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يأمر بصرف مساعدات مالية وعينية ومستلزمات دراسية لحالات الإنسانية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPcUhtN1FxcGEtbXpCaWVYT0RXVnAxaDM3ZlhYNDB0emlmU0VZdDRucDFtcVJKQ3NXTVNBTzRVajA3MzZ0ZS1ScmNpVEtmTUdIUVpEV3JiYVZySHNncmFybmxXOHNfbzlDTUxUTWR4cnhHNE5vbUNzY1hBdGtoZkFpazFvaldJSFI0LXBqYWVhQ3lnVl9sRHhvazhGeGtXaGh1Ulh6dkkxZ0tBT3dGN3J4cDBYRHlNZEdBNkV1RW81YnI1WTh0cjMycjZNbTZzal80bEl6ZmxwNXZ1NWQ1RXk5VDNiZEt0ajJkQ1V6dWNUbVhWUTZ5b3V3b2V3akF2LXZHT0dqTUxGZ1o5a0E3NkFzVjQyTXI3TGdWYVR5R1dGYmNzNkVQY3ZLUVIyZUZ1WkRIWG1QZ0EwOW1Nazdoc1dubHFTY3VSYnV3OG8zanNidl9ra0trcERBeWVEbFdUUFZkM2xvTklhbHU2RlN3Z2J1SWtBU2V1ZUk?oc=5",
-          "date": "Wed, 30 Dec 2026 15:06:28 GMT"
-        },
-        {
-          "title": "لـ 20 يناير.. تأجيل ثاني جلسات محاكمة المتهمة بالتعدي على محامٍ بالمنوفية | فيديو",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weUd0dHc0ZlVyZXVwQ05GM0JNdUxKY24zZFFMUlpXWmY4OVg2X0tNSmo5LWx1N09jMWpWMDNRWTZMWVZ0NWZxN0VJOA?oc=5",
-          "date": "Wed, 30 Dec 2026 14:52:52 GMT"
         }
       ]
     },
@@ -214,8 +214,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6308.0,
-          "bid": 6285.0
+          "ask": 6303.0,
+          "bid": 6280.0
         },
         {
           "k": "عيار ٢١",
