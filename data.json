@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:06:53+02:00",
+  "generatedAt": "2026-12-30T20:43:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "20:06",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -105,22 +105,22 @@
           "date": "Wed, 30 Dec 2026 11:20:42 GMT"
         },
         {
-          "title": "مرصد حماية المستهلك يثمن رقمنة تجديد البطاقة الوطنية ويعتبرها تخفيفاً للأعباء عن الأسر",
-          "src": "https://inews.ma/",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4NDl5cHMtNTl3bjJETXpYRm1QcllaS1E2NnY2dmh0eUFiQ1NZY0ZJVVl0U3RpeS13ZXBvYXRSSkN4Ymc?oc=5",
-          "date": "Wed, 30 Dec 2026 10:36:05 GMT"
-        },
-        {
           "title": "«القومي للاتصالات» يوضح المعايير التي يدرسها الجهاز للتعامل مع لعبة GTA 6",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
           "date": "Wed, 30 Dec 2026 09:44:50 GMT"
+        },
+        {
+          "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
+          "date": "Wed, 30 Dec 2026 09:32:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "20:06",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
         {
@@ -164,9 +164,33 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "20:07",
+      "updated": "20:43",
       "source": "Google News",
       "items": [
+        {
+          "title": "فلاشة وتعويض 100 ألف جنيه ولجنة ثلاثية.. تطورات جديدة في محاكمة المتهمة بـ«عضّ أذن محامٍ» بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53MXB1TTh3REFxWE1wTUJYMEduQVlLLWQ4dzEtSEFEV0JXSk4yY3NveHI1SDhJV3BRMUpFdGhYVFVBQm5DV3RLR2NMUkwxVmJEdGRnYjBhb2ZpM1hPX2hJ?oc=5",
+          "date": "Wed, 30 Dec 2026 18:22:00 GMT"
+        },
+        {
+          "title": "ضبط شخص بتهمة النصب على المواطنين وإيهامهم ببيعه لهم صواعق كهربائية في المنوفية",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTcxZkVSU216RlFfZUFJTEhMNEJtXzBEdWRDLWd6VGEtcHVWbTc3WVF3Y20yRHBYbGt1QTVEd05nczJscDNOanZ4bjhpcm1mQTNpaGlHY2lTQUg3dmEzd055b0U0aVN3WGVFZmdUMlhzelY1b3lacmppWVFpR3BNb25YVzJmcWMtUDRDSWpvdGRlUkwtMUowUzBQVEtGYUJucmlfUzdLWQ?oc=5",
+          "date": "Wed, 30 Dec 2026 18:18:33 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يعلن انطلاق مبادرة «خدمتك أسرع» بقرى قويسنا لتقديم الخدمات الحكومية المتنقلة",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00U2lrTWgwTFY1ZzQydk1WLWl0MUFZMGV0bm1BZ00zaGRkWjQ3VXN3MWxENHNxeHJsa3JzeWE1M1RLY2xtd1NmNGZIOG8?oc=5",
+          "date": "Wed, 30 Dec 2026 18:14:00 GMT"
+        },
+        {
+          "title": "اجتماع لمتابعة الاستعدادات النهائية لاستلام مشروعات «حياة كريمة» المتبقية بالمرحلة الأولى في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzeDBsME5xYnE0TUVuQzBtbHZGOGZXcEdFS1AyQl9aSjBtNkFCRmhTYlBYSF8tY2I1MFB5NVNPVTlsRW55MDZRR0lONmJUVUhuci1KcG16dGlZSExoYnJr?oc=5",
+          "date": "Wed, 30 Dec 2026 18:14:00 GMT"
+        },
         {
           "title": "مع بداية العام الجديد.. محافظ المنوفية يعلن انطلاق مبادرة «خدمتك أسرع» لتقديم الخدمات الحكومية المتنقلة بقرى قويسنا",
           "src": "القاهرة 24",
@@ -178,30 +202,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VVW1XRmJDMEFtT3RmUzdYYXVKTWNQVmM4SzhjV2tzLVFUWkk2X0NYYkxLandqU3BCRjBHdFY5M01lNnVtcktZM2d1SThQMzBHTGxSaVVfaDhXWEJSaElr?oc=5",
           "date": "Wed, 30 Dec 2026 17:37:00 GMT"
-        },
-        {
-          "title": "تحوّل لأسفلت بعد 12 عامًا دون صيانة.. شكوى من أهالي قرية أبنهس بالمنوفية لتأهيل أرضية ملعب مركز الشباب.. صور",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYVVwa1Uwd1lFcXpncjlRbUFUVWE0QURWQlNZUndSMUJDczZHcTlNN2h6MmJVbGc1bVBITEFLa2VneTBjREVj?oc=5",
-          "date": "Wed, 30 Dec 2026 17:28:00 GMT"
-        },
-        {
-          "title": "استعدادًا لرأس السنة.. رفع درجة الاستعداد ومراجعة جاهزية الطوارئ والرعايات المركزة بمستشفيات المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03WnRnQklubTRxZVluTVBaMldjbFlSNkVEZW1YWlpHcGx6cDRCR3hWS1pscEVSX191N1AxX29ab2xyLWF3NnFsS1BXNl9Nby1DRE5RVURMcXRlRWw3MVM4?oc=5",
-          "date": "Wed, 30 Dec 2026 17:13:00 GMT"
-        },
-        {
-          "title": "ضبط عاطل بالمنوفية روج لبيع صواعق كهربائية للنصب على المواطنين",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JMDNNTnpURi05NkppVHI5X0RSNVFoQ1FVcWlWT3FLZ3ZoNGRPZ0gyZmRNRkVMOXBCYmEyaEZpZ2hrQzJ1NElV?oc=5",
-          "date": "Wed, 30 Dec 2026 16:42:00 GMT"
-        },
-        {
-          "title": "تأجيل جلسة محاكمة المتهمة بقطع أذن محامي بالمنوفية إلى 20 يناير",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vQThVZFZfd1I1WXVZQk9ScGN4RXNqT0NtSldXbVVzNmM5NU01ZXppLXdDYUlMM29SbjlLRkNHc3hkOG9MLUZr?oc=5",
-          "date": "Wed, 30 Dec 2026 15:20:00 GMT"
         }
       ]
     },
@@ -212,8 +212,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6303.0,
-          "bid": 6280.0
+          "ask": 6288.0,
+          "bid": 6265.0
         },
         {
           "k": "عيار ٢١",
