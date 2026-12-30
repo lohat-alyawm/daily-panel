@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:47:20+02:00",
+  "generatedAt": "2026-12-30T15:05:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "14:47",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
         {
@@ -120,9 +120,16 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "14:47",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصادر: بدء تصوير النماذج الاسترشادية لطلاب البكالوريا.. وإتاحتها على «مدرستنا 3» خلال أيام",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HRTJ4ZnpHZmFZNU1rX1ZwVktMV005NUlYTmxNVkUyYk1HNnpuWUpTS3hNSmRqMEFPc2p0bmNUQ05YbDJBWFE?oc=5",
+          "date": "Wed, 30 Dec 2026 12:49:11 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم العالي تبحث في مصر التعاون مع الأكاديمية العربية للعلوم والتكنولوجيا",
           "src": "سانا",
@@ -154,21 +161,20 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CdmdzOGtUa3hMVl9sWlh2UmFTVDcydFVGd1BGXzR2NUR3WWxzSkt4bzloall1YVl3OWJKOVoySGZhQ28wak54dG9JQmkxcWFzcC1KNHBTLTFmNUpyaVE?oc=5",
           "date": "Wed, 30 Dec 2026 09:53:22 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "متى يمنح الطالب شهادة البكالوريا المصرية التكنولوجية؟.. قانون التعليم يجيب",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TQ1FpWkZWTElXb0JjNW1HR1B3blZvaG14dGo4bXRNVDZkRXlDSDd0VEtuYzFSUV9ac2tPUHJJaWYxUFRXcVRF?oc=5",
-          "date": "Wed, 30 Dec 2026 09:00:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "14:47",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب محافظ المنوفية يتابع الموقف النهائى لاستلام مشروعات حياة كريمة",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPWGVQRnZWOF9hNUN5dUI0dm5LaDhlOWJ6dkpxY054dmZJQ0pmY25OMURLRzBaLUtoY254LUtkRUhxUGFrSXoyT0liNFJQd1NDX1lYVDAwOUJrRmdIeGNtMkotTHBEYVR2dlBwWHhUa1h4a09rZUQ2aDZaOU5zemFLSHZRY05uYVpPU3VSSGpJWFAzcTJhVjRub3lDbkpJazQ3azJVbHQxZ0lHQmVoRDhJTEozODhtLUJteDdPdVg1UEppLW9hOEFwdzJ1QVV6OUVXeWdERDVsRUEyTURROExvNVg0UGI4aHFublZpc18tRi0yS2VrMEhRd2dvUTFOOGJzNXA5Wk1fcUF1b0hVXzhqQnhvek16TExjM280X3E0eHItZFJTcV9jN2V6UGVCa0xlWmJyeFhzMVR0OWZwUnZQTmdCay05SGFVeUhocjFJMzdZVDhWQzE2ZHlhd1N6WEdrdEtWbzlfWUtHQzYwOUdCRFRYVXByZWtHZHJZOFQtVlhsZ1FkZjdPbDlObDRyVjhIbHNwVUNsV3YybVI3bldCSWFudHVtR3lpMHE0UWhDZDczbUdQdk9tc1dxZVJibEV0d3JQMVlaNjcya3RQejFibEJwemc3ZEtQZnd6bThySTR3RUY3VDFkS0UyT0I0YWxLNmdGSzE1em42aEZPTHhqZnVRQ1Z2Wk5yQ0lCS1NfRWQwNUV6WjdJV0x1VmhnV2g3UDE1MUtUSkpRZ18zSTdYYkxIY2E4R3PSAbIEQVVfeXFMUGI3WXdTZ3R1YnY0UUZFVlU5NzM4Yml6SkQxTFc2MzBFNnpRemhxY2RJN3pOSi03LXJwUk52RzQ5Mi1VLVd6dnktSVVpVk1GaFp2RmJwRUlRMFVraFRsa1RkeEwwdnZkMHBPTkQtS0x5VTEycktHMFQxNXFQcVdtZU9DWU5QRHc4U2FuZ0FpODU1QVlrb2xtT3Vpa3BUNkpGaVE0aldCWFBZRDd3NExVQ3dqazhFeFY4bkd2TWFDTEpWY3VhNFhMeFFqZWRacHNsOFJWR1JSRXM4SGlTdDAtU1RqSlk1aE5UQWtDMmVoaEpBeG1BZHhPbGlpdzV4MVZ5WU9ueEVleTZnRy1zU1ZxcTZVOEJDbjQ3X0xIR1FacEVldEpSS2tQbnpLVkRHU0xFdkhCRlRfNVNBVUJfRGs4eDVELUwyaEJHdU42Z0VLd3hxOEJrYXhJdFJqQkRxRjB5aWFNZU84XzFwRnNHd0RkR2h3TG5mMXFpUDY3OS1rWmg5S2ZremJVUzg3M2FBUDRoRHBWM0xpYkdWNXVJZHpLbnY0NllhM0pQSmFzMG9PN2E2TWpSanphSmxFUDc1THJBU1BWclRSSlRFeFZBb1dsM0ZRdVFUSEVLaUIxYk5SM1RxT0EtU3ZqSU5qMzJQbktBQ21Zdk9tNTJudXRLRTNCMy1UVENDc3dEQ3BSSFBQbVNnS0tzQ1FHcDVtU0Z5OEtqVElwNWI2RjhEcGZfN1J5djlaUQ?oc=5",
+          "date": "Wed, 30 Dec 2026 12:50:00 GMT"
+        },
         {
           "title": "نائب محافظ المنوفية يتابع الموقف النهائي لاستلام المشروعات المتبقية ضمن حياة كريمة",
           "src": "الوطن",
@@ -198,12 +204,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KLVpvc0h2N2poLWZGSUtLYkd5NDFEM2x6SzRvR3dOSS1BbnRQRnppLTFhNWVZUTktTDBNRU5aY0FkNVE3ME4w?oc=5",
           "date": "Wed, 30 Dec 2026 11:58:00 GMT"
-        },
-        {
-          "title": "محامي واقعة \"عض الأذن\" بالمنوفية يرفض الصلح ويطالب بلجنة ثلاثية من الطب الشرعي",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxNRFJ4cWluOFJNbkZpdmloZ3NrUEpZMjN3T2lkRF9paXhnQzFmeVVpUFl3UG14N3d6RDB0WUMwVlE4RlNYemNCVmRZUW5iX0tSQ3ZybXZDUEUyYUV3NjFLUTlucEtlNFNTcklXaHU4ZlRybUxRVmdKOFRzbkl0dUJxQzF1aUxLSUxjMlNsVW1tcXhiMEIwLUZ2OUpzcWN1NENBb2hEUlVUTzM1WEtkbnZQYlkyUmQyVld0Z19rZWpoSmFaTWo1czFHRDVSb1pnOXBCb0RlenBSV056WkxGdFpUSGF4WWU5NXZkS011NE16dXNIMkhjRnp0U09JZVJicTF4VHVkUjdNdnFBRFVGM0stMEhpUk5oUmlERGtlOHZuNWxVODU3NW94VzItTVBUeUNXaHpSMkVZOGxhVDIwd2JjemI4MFNrM1dGZkpHNVlRaGM2bUpsV1lYR1d0ZEhKdXNXckhLVEFVNzJiTFBpOE9KYXRhMnktQlJDZGZ6eFdfcW1qLVRtVmN0eno3NTlrdXhIOHBWanJvczQwUzVlMERYSktCMk5Uc0plWjRiVExjZzRBbnhOY0JUa3NJejUwUk93NUVkZXFONlN5cm9Ca2xtMjRNWWp6YzM0SmJBaEdJdEVOY25zWDVXbDdLc3VadzczX2Q1NEJ5STg4QjFqYnZwY2tHYUk1TW5kLXpXTjktZU5VZjlST282c1YyRVgxRy1HRVRSaU5VYWRmMVB6TTRoLWJWcUlKNURtSDluWV9FQjZXTnFBSWVXTkRGRnJwTkZrTTNuNlV1UdIBjgVBVV95cUxNT2pJM2VXQkd3cWkyZDFXdXA4NllVQU96c3Y4U0hJSkRxbFYxdzhaM2RSNFlfTlJpXzZqc3MxRmdBYU16SDFMQ2pxNGZ3UWhzaW1OcmU0QlFKQzkyTnplaVBwekRYQjFtR3VtSjhEWldjRXYyd3dwRHFMUWNkMmJDNEM2S2dSd25fbXdJYi0xZGx2Mlc5NE1fWklHbklKaXdhMVNSR3lZNmdrSnc1NWFpd3hvUVp5MXlhYk50aU1wQzktZlp5Vk5yTHhZM0wxcVJ3eW5mNkhueEpzcWlsNXRTSVlzbkRfVHU3UFVGSHN3NW1DUmN2VU1PRGtwd2hiY3U4bDFfY0UwQmpETTBONzZnX1Y4NTNkR2U1ejVVLWt5UDM2bDdoWFZvVExISGU2Zzc0ejVXcGRzZF82dlRXeUtVdHA0WERkNVc4Tkx0bkwzVjFENVdwWF9oUTJkMUpqZWNVZ2hHMHp4VjJpbmNrdzlwOHhZdXlBSFFmYTVTX0RhczVLY2w0enh5djh2ek5uX0tQd3VoczFVTU10b1U1ZXFGSFJ3cnJFTUhobFhJamhCUWM1LW5mM0ttSXpVOXlEZWZfbEtpU3cwRDVXQlZXV1FJLXg5Q1IyRFZHc0hWTlFnTjB5M3VNajVkSE00NmxhbkM3WUtqbWdhVjBBd1VNek1zbGtiak5DVklRUmtPQkJsS1lmTndnajVlSFhNRXpra1RMMWdaQ255MFVkeUxKNG5NSjI2Y2c3bUNIbmtoVnRNZXNQaTdDT3N0c1VEdnZubkhsTEM3RVpHeE9NRVBkREtjY3NBWUlFTnRFcVpfazVnRnoxRDdYbWxpME5VZmUtY3Q4aXJ1cjZBX1dfYTlLbVE?oc=5",
-          "date": "Wed, 30 Dec 2026 10:53:02 GMT"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6307.0,
-          "bid": 6284.0
+          "ask": 6298.0,
+          "bid": 6275.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5513.0,
-          "bid": 5493.0
+          "ask": 5505.0,
+          "bid": 5485.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4719.0,
-          "bid": 4702.0
+          "ask": 4712.0,
+          "bid": 4695.0
         }
       ]
     },
