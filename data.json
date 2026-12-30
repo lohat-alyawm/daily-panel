@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:46:25+02:00",
+  "generatedAt": "2026-12-30T12:06:55+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "11:46",
+      "updated": "12:06",
       "source": "Google News",
       "items": [
         {
@@ -120,9 +120,16 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "11:46",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "النماذج الاسترشادية 2027 في مصر.. مواصفة امتحانات الثانوية والبكالوريا",
+          "src": "العين الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CdmdzOGtUa3hMVl9sWlh2UmFTVDcydFVGd1BGXzR2NUR3WWxzSkt4bzloall1YVl3OWJKOVoySGZhQ28wak54dG9JQmkxcWFzcC1KNHBTLTFmNUpyaVE?oc=5",
+          "date": "Wed, 30 Dec 2026 09:53:22 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "متى يمنح الطالب شهادة البكالوريا المصرية التكنولوجية؟.. قانون التعليم يجيب",
           "src": "صدى البلد",
@@ -154,21 +161,32 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQmx3ZGdBY0pwZzFjU0gtT2NGWU16bS1CM0ZtYUlmVWxfeFZCREQ1VUQ5ZUllRGJ1TzNDNEhOT2FTN2VudlE?oc=5",
           "date": "Tue, 29 Dec 2026 16:58:12 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "من البكالوريا المصرية إلى إنهاء الفترات المسائية.. 10 محاور لتطوير التعليم في 2026",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRm85OWZjNGxWQVBJU29tZEZIQllqSDVNZUduVzd4RlJSYkJobVhrU3ZMdFdELVhfNGZxNm1qYmdyVzNxamxVVUctRDI3WVNrQ3ZtRDdfQzY1djNJZnJr?oc=5",
-          "date": "Tue, 29 Dec 2026 16:40:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "11:46",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية:استمرار الجهود للارتقاء بالمنظومة الصحية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQVEpKWXM1UWYzSjB4OEZGV0FiczhrWngxb0t6bi1sWVhKbGhiZEp3YnRCbVFuQkhONDEwbHVLRDlyOTZSYUl0djR3bXFOLVpNd0NrUUl3d1BzR256VG1KZy1KaGdkQjBaQmtzaWVabFVHVnNSX1NKLU9kUC1wYjYyQm9QOW9wbUhfYjVIc2VhSHlpOTd0bUFsNXdLMmxza3NvV1N3YVltalBsNENvU2tKVlZoM2NmSWVXOWt5am9pUVhlR2c2RnFoaFRIT05fYTZRZ1hyZWdPa0lfcmE5a1hBam8tYjl3UWZKd0Z5cGgxenNWRGUxTnFuZktjQW43YURjUXI4TGUtMC1EWTQyX1RGd1lKcXlTYmZnZ0hmcWpwbU9rV1lWcnE3Wm1zX3NKT2p3LTF3YkMwMXdpU2Q2YW1PbWlqM0pVS0xOdVljampRXy1OdWUwa3gwaG9POGNqejRlTi1YMXVwLXh1aVozbllxb0FSODhudFNtM21tM0tn?oc=5",
+          "date": "Wed, 30 Dec 2026 09:58:52 GMT"
+        },
+        {
+          "title": "أصابته بقطع في الأذن.. المحامي المعتدى عليه من سيدة بالمنوفية: رفضت أي مساعٍ للصلح | بث مباشر",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWHNYNFdkVUVhVnR1allkSks2T1RZLWZ6MTZ4TFdhQnd1Q1ZGdTZEVUZqTmhVVEVOaEFicWtyUVhTbWY5cS1Gd3U0WQ?oc=5",
+          "date": "Wed, 30 Dec 2026 09:52:19 GMT"
+        },
+        {
+          "title": "«بحضور نقيب المحامين بالمنوفية».. وصول المجني عليه لمحكمة قويسنا وغياب المتهمة بثاني جلسات قضية «عضة الأذن»",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLWE1R01lLXhqdFJQUEZUaXRZUjU4bWZHSXJEUHBGcW5mSjhWZHJYSy1uWm44ZXJ0WVZ1MHc3QlBmRE1udk42N1JIWDgxTGExTGdOQ0RsM2h0Z3VXOVhZ?oc=5",
+          "date": "Wed, 30 Dec 2026 09:49:00 GMT"
+        },
         {
           "title": "صحة المنوفية تعيد صياغة مستقبلها الطبي.. بصروح علاجية تتجاوز 5 مليارات جنيه",
           "src": "بوابة روز اليوسف",
@@ -182,28 +200,10 @@
           "date": "Wed, 30 Dec 2026 09:28:49 GMT"
         },
         {
-          "title": "محافظ المنوفية: 323 مليون جنيه استثمارات بقطاع الصحة خلال 2026",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KUkk5Njkxdzg1LUg4U0ctNTBhb3NhUGlpOW5IbTE0N1lzQmdTX3ZObm9vT3RPdG8wRXFFLXFDOWNrTGZ0c1poaEZqaVNRS2Rra3c?oc=5",
-          "date": "Wed, 30 Dec 2026 09:23:31 GMT"
-        },
-        {
           "title": "غياب المتهمة بعضّ أذن محامٍ عن ثاني جلسات محاكمتها في المنوفية",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQbzFvQ05JUHF5cE1DTFFtSHpJaklWeXc2RU03QlNaRktVMnEzTEprV3ZKZzlEaU9zSnBXd3Z2dk1jLVNJQkVHV0x2cWExMXlsYnlLTmV2N1N1UDJ6YVR4Vm5kbU8zNjZsTC1reGI4WWNXR3ZiczZaTGR5YVE5Z3oySVpuWE12NW1ZQ0NtUTlsNHllRVpOTUMxNzlDU2Z4NkxTd2xjd01iQ1N4ZWY4ZVRFdEJzTlQ5MHNmUG45R1dmU2xhMUpWd0ZMXzFhZTRKZnRXbW5BSjhHV3Frb2t4MmdRZ2R1cGRpQzR6b2hreWlpQVNvWmFLeFBJTHVndFdyRFdpZHBydW5WUU5weW1fSUg1cFlzOGx1ZkNvOEZNTWhDcGlBZVRvTDd3blJ2QkdOTHJSeWlhSXJGZEpPb0g0WkUzT1BkZEh4UTdTYk5QNGxmaXY0aThRS3hmaHhmeEx3aWplY2JBY0U1cDNSdENxbVc4RUozRDdiM1FySWhRckNUa0hKTm5PdGlrN2ZPVVNubWlWS0FLbVEzWHR2ei1BbjN0RkFxVFdyR2tkMFdnaVJyeWxnb0p4eWV1cjNIeUpFOTc5VGVCQ1k0QzVSVmRYZUtUUFRKRkJjQUZfa1dWcHEyS2ZwQnVrSWRlYmprQ2NOamVRcXVsLXoxWEFlM3M1cXRBOHpSOEJPa3lkeUd5N0hiUThna29GOHfSAZsEQVVfeXFMT3ZYUzBYMkdGMXNncjhsS1gzWGpBb2ZTdWNlS01WcGVWaFBoY1YwMzdvN2FMM01hYUJXTjd6dnVkUDBDVWZmbnVSczByLVFyZlBuX3RyTTl4cUcyZ0g5ZWVQZHlCNGNLMmFKeEM4d05NRTdUSzJSa0JyZjRfRzNqSWNteFhFZVltZS0wUzB4bk1MN0NRRWNaYTFyNnhBZXZ3b2xLc0Rna3JGOTJLT2FEbTNpTTdMNm5RRWJhQkRHR3dFWlU3LWlMbERjMjJwd3VwU1MxMHJIVjlnbkQxWUVLWXdmdVF2WEVZSE5NNm9tYWMyOThLVU5jMTBjQzIySjBjMWd3MmVGUXp0aHhWZHFONU1mc2pqR1BnLVFSaG9YSDZ4bGhYS3pDakVJQ1BJbFVKRDJmZy1wa2I4elVNenUxU2MzQjVJNVFkWmo0N2RwSk52WmRvbnBZRmhfbmhhcldUV3dLUmt1SVU0ai1WOXJ4X1ZiQktvX2xHd0ZxYWRQTElDOXlRYWN5VWdTTV9Vc0t5VGR2MElHVEFJa2hKeEZUSGozTnpabm83RHpLTUstckFORXlFcU1vN2xUZHVEN0VDUmdWMXBfZUwyb2lTUjhlcHJTZGNkMHZOaUsyclo3QWJIR1hsQWZiMDROcXozVkZNYy1VNDMzN3g2bmhNeDg5VmpEMlVmT1plektZbW5OR0hXU29CRUctdmNrMWs?oc=5",
           "date": "Wed, 30 Dec 2026 09:18:50 GMT"
-        },
-        {
-          "title": "باستثمارات 686 مليون جنيه ومشروعات تتجاوز 5 مليارات جنيه.. المنوفية تستعرض حصاد تطوير القطاع الصحي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5nNmpEU3ByMVFON3luQ1k3UXFxUjVHRWwzYjhFVHE2SmVLakt3RWN3SWJPaHdyeWlwdk1YWmtHR1Y1WGxINWc?oc=5",
-          "date": "Wed, 30 Dec 2026 09:18:19 GMT"
-        },
-        {
-          "title": "323 مليون جنيه حجم الاستثمارات بقطاع الصحة ومشروعات طبية كبرى بالمنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxONVJXR1hzN3o5d3VWbkV4bTdlZlJDd3J3VHZPdjg5S01XSWg5UWRJUVd6RFgxSzVwQUt2NW5RZlpTNmZTbXdjd3hfaFRSMTZOdWZzZ2ppTVJUUVM0Y2YweWpDbTBldWNLR0hJdnluZUNKZ010eC1IWi15dVBwa1FvZGtWSk1lQzVTR0FIVUJ0WE9HanlUbjRVRjQyeVhlSHhwYU9XTGdzT0d2NUdZaVNQVEwwZjY5VUlDN3NycmM4cHpKZS1OdUlnU2YzNEdGa1pPRkZsbWp2a18zYVFrMnk4aDJGNTRtYlZpV3FjYThRNkFYblJVTC0ybGFFS3dDb21yNUwzM1RxWVhFWWN1OUNlZV8tdFlRLWRSd3hFUXVaOTRsMTRzWTVOaWpld3J2cGxHa3BlY3dFNEZZN3R0M1lmN2ttdXlTdVE1V2FhV1JXMXZiZm0teGRPWWd5N1VSM2d5MDM0dmRFNXcwdkZ4SE5veW11V3YtLVVXY1hMdzdYY1RqbEV2OTNaR3k4Wm1lWENjN3hZdjRJY0h4RFdqUUNyM3BxOElsUmRkN3VxekhiTklfVDFtX3pZSGRpRW1XUW1ycHFOWHR4TU90UW5XVWZJUHljck92cVpvbTZRRWlha1VJTnJob2RjMXFWNjlyRHlHb0Fj0gHuA0FVX3lxTE1DcWtvcUFCT3l4NUlTcnlvS2JzZnhyOE1IWEotdTk3ZWRXeDk3dS1RRV9manh4VzFxWFNWaFNkWHlicmRXUGxFZUlIQnhLeUt3MEJtckNkbzVhWk9JeHFMM01GV2tpVWg5ODdidUxKRVJMOV9sSzJVT1dvQk1YMnI3Wk5SMU85MjZGeEhBOTBISHlqckdsRHVnb3lxd0JEMzAxcjBTLTR0c3VyNWk3bVF4aDZBalVHMV9WenV6S1RRQlVEWVVKaDhaVXdIaXVjZWUxNzFOY0hHUTBhZW94Q1RSTFhUZFVHZE1SRE5vbE9jUVpmNU8xQk1sbVNvTFRZdWZ4N0hqOHkxMmQwWnh1dTNEYXRLVmNwdXNFY2EzUy1oTEJJT3BybTJLQjBJTko2T0laTjNjWDhfVG9nZGowODVUOUpYbnFoM0tKNTQzckU1amZKX1RTMGV4dXFWbWRkVTVrSWRTSUp1VklWU0dUa1FlN0x4OWxSUzhrZm9RNkxUZmRVWVNOd2NkSHdvS1hjaFBkNXdmc0hQVDcyYS1DX2RJUzhUMjJsbUdQYjI1Mlh3YUx5SnVVcGJlS3RkTHdFMmFncEJNWXhZSnluUW53V0ZleUtlMWRGdXVJc215X0RFXzBKSWxqdHJMMXdCcy1R?oc=5",
-          "date": "Wed, 30 Dec 2026 09:01:00 GMT"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6359.0,
-          "bid": 6325.0
+          "ask": 6347.0,
+          "bid": 6313.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5530.0
+          "ask": 5550.0,
+          "bid": 5520.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4756.0,
-          "bid": 4739.0
+          "ask": 4753.0,
+          "bid": 4727.0
         }
       ]
     },
