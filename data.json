@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:07:07+02:00",
+  "generatedAt": "2026-12-31T00:36:36+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -16,18 +16,36 @@
           "home": "بيراميدز",
           "away": "البنك الأهلي",
           "comp": "كأس مصر"
+        },
+        {
+          "t": "15:10",
+          "home": "الاتفاق",
+          "away": "الفيحاء",
+          "comp": "الدوري السعودي للمحترفين"
+        },
+        {
+          "t": "17:10",
+          "home": "الخلود",
+          "away": "الحزم",
+          "comp": "الدوري السعودي للمحترفين"
+        },
+        {
+          "t": "19:00",
+          "home": "الاتحاد",
+          "away": "التعاون",
+          "comp": "الدوري السعودي للمحترفين"
         }
       ]
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "00:00",
+      "updated": "00:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غايم"
+          "value": "10° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -41,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "00:07",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -84,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "00:07",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
         {
@@ -127,10 +145,22 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-30",
-      "updated": "00:07",
+      "asOf": "2026-12-31",
+      "updated": "00:36",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع طالب إعدادي مختنقًا بحبل «مرجيحة» في منزله بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSDZvZGZHcWo5RE1OZWtKSVRsV1c2WWhmNDl6UmxpOXhDYW15a2Qtd09kRGhHZy04ejRUdE1KT0VmNUpvcWY5QTlBWGx1Y2tkRm9kcVVVM2FLMHh3QzZ3?oc=5",
+          "date": "Wed, 30 Dec 2026 22:11:00 GMT"
+        },
+        {
+          "title": "مصرع شخص وإصابة آخر في انفجار تانك أثناء إصلاحه في مصنع بمدينة السادات",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yb1hNMDVQbDhxcl93V2lFSGtSMGppNzVxYzUwUVV0a0xkbTRfRWdKLU9tQjNyQlVTN200STZWaVVQejVLWlJGajNpbFA4NFNzNUliZTRhMktwM3BFTHlB?oc=5",
+          "date": "Wed, 30 Dec 2026 22:08:00 GMT"
+        },
         {
           "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
           "src": "القاهرة 24",
@@ -154,18 +184,6 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTVWhjYUxNSFpkOEEzVkRmdUZVNXlGMjJUX2huOFVCR3BUemhGTkJTb2l1SHNQWGhkRkZUd04yYU84MWVtOVFQdE9fc3lOM1oyZlE?oc=5",
           "date": "Wed, 30 Dec 2026 20:54:50 GMT"
-        },
-        {
-          "title": "نائب محافظ المنوفية يتابع الموقف النهائي لاستلام مشروعات المرحلة الأولى من «حياة كريمة»",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aQkcxQ3NpWEJyT0R5NU1tN3lkY0NnWjlxeklUMUQtQlRNcW5wRWFkUGJUS2NVckN3TFlodUJNWUtIZU5tRnpMdUpyMl95OEpwb0E?oc=5",
-          "date": "Wed, 30 Dec 2026 20:54:49 GMT"
-        },
-        {
-          "title": "مع بداية العام الجديد.. «خدمتك أسرع» تصل إلى 3 قرى بقويسنا لتقديم الخدمات الحكومية المتنقلة للمواطنين",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbi05ejlfZ3hFeUY5d2FJUUhSMmpVZVR1YmdoTFBwVnAyclE3bXFfUmUxMkctak9ERVVhV2tnQkVFZlpYbWxvVDNpcjZpRGdCcnc?oc=5",
-          "date": "Wed, 30 Dec 2026 20:46:51 GMT"
         }
       ]
     },
@@ -176,8 +194,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6298.0,
-          "bid": 6275.0
+          "ask": 6305.0,
+          "bid": 6282.0
         },
         {
           "k": "عيار ٢١",
