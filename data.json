@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:05:54+02:00",
+  "generatedAt": "2026-12-30T15:55:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "15:00",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · غايم"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,20 +77,20 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "15:05",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
+          "src": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
+          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+        },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
           "src": "جريدة القدس",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXRqck1mYlVGU1pqQjlCNzFjbjRraXJkaXBFZUlRTmN6SWQ4SVdyNmstT0lQbmhLal9ENm5TUmZqXzFnRUJNTXhRd0RPUW1hZndOR2dhZ01pQzg5RmNja2VCUHUwbXozZW9QdTVIZG10TU5iMFpWRDRnTmlPMG9ZQ1VTeFVqQQ?oc=5",
           "date": "Wed, 30 Dec 2026 11:20:42 GMT"
-        },
-        {
-          "title": "مرصد حماية المستهلك يثمن رقمنة تجديد البطاقة الوطنية ويعتبرها تخفيفاً للأعباء عن الأسر",
-          "src": "inews.ma",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4NDl5cHMtNTl3bjJETXpYRm1QcllaS1E2NnY2dmh0eUFiQ1NZY0ZJVVl0U3RpeS13ZXBvYXRSSkN4Ymc?oc=5",
-          "date": "Wed, 30 Dec 2026 10:35:04 GMT"
         },
         {
           "title": "تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا",
@@ -111,18 +111,43 @@
           "date": "Wed, 30 Dec 2026 08:16:47 GMT"
         },
         {
-          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات",
-          "src": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aaGszWFp0aDU1bWF1NkJWQ3BaSGdJRzNEWW82WGN6UHBmM2xsaUFZTkNrekRYdmliQ1BCeF8yNjhkNmRWR2Rj?oc=5",
-          "date": "Wed, 30 Dec 2026 07:36:35 GMT"
+          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات – واتس المملكة",
+          "src": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Za3BNZjJiZlBQTTl5cmdJNFRMS0xCRTVOek9Cd1pTSGt0c2JfX1phOXU3M1AwX3BCcGlF?oc=5",
+          "date": "Wed, 30 Dec 2026 07:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "15:06",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "الحكومة تطلق مسابقة لاكتشاف المواهب الطلابية في الثقافة المالية",
+          "src": "بوابة بلوم",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQzR1cEF1c1Izby1zV2UwYUJNbHBtTG9rMmh2aDVOWXZ5UzBKX2xja1pycWtXQWhrZDRETkJpbkdRbGg4Um15UDBnOE1YVFJxbDZTMFJGbTJ1OEZSQWtSa0x3TXJhVWc1eENmUFNLb29Ka21JV1F2dnhkRXhQT0VBNEtyRlJ6S0NjZmY3eGlIc1VwdkZNdnlEUy04c2IyajVzOEFIck1CcVVOSXAxVkdJbGs4YVRxRXhZSXlvek1RQTk2b3pVQ2MwVVFsaEhyYW55cFlacS1OdC1xQVl0WWpFMlFwQ0tHcktfRTllVmJpREFzOUxOdTVzc1VJUmJXbWo5aGVIYlFjenhkYXVkTDRnY0t5T2NEeHc0THh1Vlg2NXVYeEtiaTJJSWR6MDRkRGI2aXA3UGRyQURIN2VsX0pXRmF5UUFoQTZmOUsxVWN6cEdBQ3VsZng5YUVoTnRWNy1ULXRnWVZpcjREMkgz?oc=5",
+          "date": "Wed, 30 Dec 2026 13:42:36 GMT"
+        },
+        {
+          "title": "مجلس الوزراء يطلق مسابقة «جيل الجمهورية الجديدة» لتأهيل الطلاب للتداول بالبورصة المصرية",
+          "src": "Pioneers Misr",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAza3hmendVN0VNZXNLelhPYU9HUk93ckpfc3o3SThTMHo0U0wwclo5SnZLeEU0QjlrMDFvVTVkLW14RTY5cnMw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:41:24 GMT"
+        },
+        {
+          "title": "إطلاق مسابقة \"جيل الجمهورية الجديدة\" لاكتشاف مواهب الطلاب في الثقافة المالية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxObm5OaGxIdm5HLU90MXNneHg2Tms2N09weDJ0Zks2d2xEUkdxM2pUOXlqMnQwSmM0eU0wSHpBSEFtdGtWUmJ2ektuTmk3MmJCUHYxZC1Ha2ZVcWtTdlR3dTNPVE9XZXNzMlctMERFbVgxQ0pmdmJpWHh5UzBZM21hZ1lsWG9jaFZnVFpuTzBpek5fZDlleVlFUWh4WFJaaGhuWlRxWUZHRWlsbmtFQ1BVLUNKdmFnaGpaYllYRlQxSF9nVEZ3Z0k0dzZGN2N5VlYxbGFlV3l4d2V4WV9FbnVSTEFXVkswTEQ0ZW1FeDhfeDFwYnhqa0FCMEUxUFhzSHlyVHBtdzhVZ3NGRElZd21wU2pWM1I1bmhiYTdEX0t6YWRBMFIwNmdJdmtsdGhDYVhxRmdtRzNuUUtRVlVyQ2lSUmNjNmxWZzd2NkNJT3hQbk9pb21xNnp5cng2VnRJbktQWWhnX1I1TGhRVFVBX2FMS1QtNUxOdTJUdmRvQUFPWEJoR0xCeXl5SmdkZW1xcEE3akFoUkw3d0o3UVBLSXBTSkdlUUtGM2VQOHdXUE1oX1g4ZlROVFJqcHRiRHRESkhMcVZUYXVPNWxjNE14ajN6QjBHN1BBNzFYYjZxb2ZhQ2lvcDNRMlpWa2hyRUU2NmNCZlBSa29sTGFUbFR5OTRnM2tRME9jc0UtQ1F4d0dOVkNWMnA4aUk4cGppc1o4Qmx5Qy1OTkliaVJsUkJ3N3NFVmtvWE9nTEhub3FUdkQ0UmNSeEVfRVI5QjhXWmp2SElKOExkUnVXWWlEajVEZTJUVmhEbkdrRDE4Vk1zdWs3VmVaWnJ5aFN6aUloV3cxbW55d1Bj0gGIBUFVX3lxTE1uaU9pQXZNV1JOaXVQS3dqN01KTTJ0aGpER3VBbHdHcG5VblQ2YjdZdmZ1eE5BMjA3MUN2V1gzeDVUV3dTX0ZHaHI2TWVpTkJPZXIyWVBLTm9seUpGbi1HTlN4RTBjVWdvaFJlNWFIbUVRTXliVHZibnc5WlRuVndUbm1OQU9wTFlMYWJyaTdhXzQ1UWlBVlFrYmFNTFVESl96MWRQcG41dDA3OWR3Z2ktNmJKVmlOd0lnUHRDVENyem1BNzhSX2Zab0FBS2VEbzZjb19iX2pTUjcybmVwYmY4c1FRVWZvbkZGYnNqTTVlaENhVTZUZGUxMGlNMkk3TmVNX2NKQmRuR2pKTWRtRmhWUHdoNHo4anJ5bDN4TnMwVExFbkwzRE9nanluWW9heWdmWWRRdzNVSXBoWUVpcng0dmVJTzBtSkF5a3NocFI4cFExTlcwTThxbGVjYk1NZVA0UEpxd0tLemNOYUJtb0ZiSDBBa2ZrdmdlOTlxckU5bElaWGdNaDRfSlJxSmZFWU1sQXZ1TDZDSkkyVVhDNGd1RXljbEJuaExIMzBvWWxMbTdBaUhiY28yWjFERlUwd2hMOEQ2ekJBYkJYS3VxN2tqc01uZ2ZLWGY0MlNIOVNxOVNpQWljQ3BHS1JUU1ZOMmVQSmhvMmlMMWVJZlhSR3VUWUM4Sk1fR0pibTBFVWw1Nm4yczNKM2RzTHNhSnJvZUZvNXNQU1R2NkZJMDgzOEEtMXBYOGNTeWFpT2k3LW1zWmlFUl80bWszTkRPZUtHa0lwcEU1RkxOVmVLRS1FSkhkN2ZRMjRwdDJmS1RLSXE1WlVyVVlkOUNSWDlYeFFKSHo0ZHlNel80MA?oc=5",
+          "date": "Wed, 30 Dec 2026 13:00:53 GMT"
+        },
+        {
+          "title": "النماذج الاسترشادية 2027 في مصر.. موعد طرحها ومواصفات امتحانات الثانوية والبكالوريا",
+          "src": "شبكة رؤية الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY0N6TkhaN0pNRk9UelM3cTUyUGEwYXlBcF9qV0VkemFzUW9paG96bjhmb2dFM1R1N05vTzZ6V0ItZlJwbi1mZUZEWTVYM2ZRVV9CNzhEZDFPUjhNd3JKVHJPNVhnUWdnYlVqR0pBT0xWSFdnc3ZtODEzTlNRb09sdWNHWWJhVmhERUFoRElLZVpscmJiQ3lsTjZsenJJZUtGNzBGajc0c1VndFlQTk9SdmtySGkwakw2ODdWT3VXczZ4V1JxUHJCZUx6c1h3SUExaEtxVW9tbDhoLWxFbk5LWWtNV1YzczdPd21zWWlHUkpSUEVKdlJGLVhpdlNHM2hVTDcxb2lnME9Ua3dsOEpWbmxUUXRWdEJ6V3pTYUZHQ0dESmUwcFFRYm54VTNuY3lDYWJjbTM0azFLNnZWSzlLR3RB?oc=5",
+          "date": "Wed, 30 Dec 2026 12:54:55 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "مصادر: بدء تصوير النماذج الاسترشادية لطلاب البكالوريا.. وإتاحتها على «مدرستنا 3» خلال أيام",
           "src": "القاهرة 24",
@@ -135,40 +160,32 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SQjNhekN6TkFYcjBnZnREd0M3b0RvQ0lNSmZvZVVUalMtbUM5N3BWcWJqOVlmQUFFSmlGc0dtZExydkVjbU5LOHhBcFBnNHUzV2djVWxIVQ?oc=5",
           "date": "Wed, 30 Dec 2026 12:23:55 GMT"
-        },
-        {
-          "title": "32 جامعة أهلية في مصر.. حصاد 2026 يرصد توسع البرامج الدراسية وتطوير البنية التعليمية",
-          "src": "جريدة المال",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWJzdzFBU1htaHA2QWJsMFVlYXMzZWpiT25MT25DQzBPMnVwMVZBV2pPSUoyazBqYklrdUxQQVBJWFB1TlJlellyYjJZdm9CZkVsdHhBMGhzYlp2UHFOcGNfa1hLZW8yNE4yT2R6bkFFUWFFT2JWdTNQa0ZUcWFTalBIQ2FvMWFKWmh3UjRuZmpBakNDZFhSRkpTZ0x3OEI0V0IzbWI3VkNocWNLTmdXcTBKYThTUnJUNF9udHI0Z081MXpMeFlBN2RCLTF0SG5xU214dkRxcmsyUG5lbnc0Nk0tYjVFRDZIczVKWUNR?oc=5",
-          "date": "Wed, 30 Dec 2026 10:55:51 GMT"
-        },
-        {
-          "title": "32 جامعة أهلية في مصر.. ماذا قدمت لمنظومة التعليم الجامعي خلال 2026؟",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPM3lqcnk1M0tnTTh3UG95d0RIMnZzRlNKUFl1QTVBM2hfek16Y1dCN3NJY25MbG1mQ052bXhFS0l3bGZZa1VGSFM3Um5OZ0VaUjZ3NjJwX0k0SDd1Yy1BbTh2aGQ0QjNoNTFNNXdLSnpmSlc2dEl3U2hLc1JtcmRkQmF3NDBkekpyc1I1dkJjZUIwRlJ4dFBiVXFyWlVucEpmekp5LWowMmN3dzFaUzIzd3hfNF9ubUk3Y25xdkRBbWxDSkVQbGJqdktFWmpWV0N0VGUzSm9tSzZrZHlCd2pHZTdZbzdKMVI3b0htTGhodl9IYW1tcnI1aFIxa0ZwbWNLNDBTNWZWc0VTLVNkaHpZZlpDQzZQai1Zd1ZQSGhXSjNZeGtHbjd4enJXTnROU3hBLUp0ZHFweEVJX3ZuZUV2S0dpYzBIbkJYVmJtMEtVdTJiX1kzLTdtalhUTG9QR3h3SExYWXB1SWNpdDUzcHUxUEtLd283RUNtN2xIQzBwWWdNTnhNOXA3Q3Zxb1BXZ0xDbWJyd1l6bGtsMUR4MWJjemFEZmxNc2N4QkY4UmVhUmlHdFJLZHFRQWU2bmptazQ1cHhHTTBia3lPME1aNGdTUWItbWQ0S01BVDlEam1DR192ZW5FcHdKWnh6OFpBZDd6NVEtTjRhcEQwSVY1aEhJRDlfVmF3Ql9OOVFsbFE1U2ZwNGdERUVIRWY4Ny1RSmgyQVHSAacEQVVfeXFMT2VEcDdQT0ZPSGNJam4ycjZKTzlEcjB1NXNaYXBDTER5MmxzR0xPUmlPNGVndHNFaG9kbkVwYS0zMFFoVTJLRjJBcDF6UWRfYW1qQ3N3Y1NTQ0JYUW1QcE5YZFprbTB6MWVmNWRlN3Zjbnkzbkw3dW56M1FBei02bnoyd3g4YU5Pa0JkRE1yS2tfYTRsb3d5U3lnZ2FVZTAtLUV2b1RkRVdtZl84dUlEY1BNR19zZmRUc1d5X21Cc19WT0VhRU9OZGhGQjI5ckFJQUVfMFg5UndYVUdOd2tmbEt3YVc5TEpqYWdudlVBTEg3NzdpWWNvc2VyQ2x6UHhGdGRqQk0yR1JpMk5ta0Q0alQ2b095aFF3Ui1DajVZUzM2enBMVE9XV0ZzVGEtME4tbUpKUy00akJwVWRuRFEwdmoxZ2E3MUVqSGl4MV9CMUIydmpaYUtJQWZBblhWdUx5T0d6NDViU3RBRGhrU3A4ckl1enhQcGdMZk12VnNoQ3hyTDdXazhZcnpjMF9xblhaQ1JwUFo4VTN1SDkyYTUyWE5ocXI2QTJGeGxZRV9CazN2VzZrSUI2VDk0aVJxSW00MzlqdFlpblZ4bHJld1JkU0lBTDFqVG95cXNLOG9UaDBhYlhHZlBCaHpZM1pObXpGeE1iU3h2X2lqcDRVeUpaS1NMWHRHTlh4aEVRUVUyZ3g1QVpQZWF5UXkwMDNLM2dNb3dKZUo3bFU?oc=5",
-          "date": "Wed, 30 Dec 2026 10:38:00 GMT"
-        },
-        {
-          "title": "رابط تسجيل استمارة امتحانات الإعدادية والثانوية والدبلومات والبكالوريا 2027",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxOaWdNWU1KMW9EOW1fcFg2SXpDMVhjUkN5Z1F5R3dsbGFtYWY3RHFzT1dteF93QWhfMHFabms1S1VHZ2JXYjltTnhobjM3RC1NVGZSaVRUMExRc0c3cWkyY2h1SkNCTlhFU25Ya21sNjU1QWNVendGeDVpT2Nhb3JPaGR3THQtN0VwM3kyempZb1lOTjcwRmZ1M1lOR2xkRDJZV2FmMmpfV1hoQUxNWTBBNXhmQlV0UHdDNmIwY2sxYVhUcDV3TEdnZlY2OG9IbGkwYlJpRjl5c1FCRWJ0c2NfUEZJYkJNUGdDSUxlcHROQTBwNHUxd0h3QkE4bEw1Q243SzByZDFFdTE0NDdBWjB0NnBGSzNaVllpZWRCVHRWa0pKUG9GbjBkVEdSRzlDd3RkNHRlRzIxU2ZlcFlBbkdGYkc1UGM5OVhmc0NYVE5vcXNwQWprYUw1VWNZZkpYY1RQWElhcjZmc0JvYUpRcnI5NzhWdHJuOU00S0dOTy1reGlQeWpzQlhGUUljY1JjYmJpYlllRk1BUy1NQXF1cFdyZkJEdThsMVlCeEIyd3ZTMVJCWE9oMnhsc0VjY2tDUEt2RlRJaU9tTUJkRURsY09VdG9SRHhGdFI1YUY0MGZiMzFBZ1VCbEZHLVVkQS1ld2pXeU44X19fa1Q2azlFVmZUb2N4QzFSbkZlUVFqcHotMTVUVDVGXzJsOWI0STVGS3RtemNWUzh6VUw5WEZ1bXNqdHFOckV1eFZYZmtsaUF1VkRiZm8yQkl1LU9VYWJwcjlBdXQySVNjZ1VwN3ZoQWJWX1Yta9IB3gRBVV95cUxOZWg5NUZaaklsUlg5bEZNbUVkSTNwS1I4OXRNYUxKUUZLQWV6RnhDVmlpY2U5Y3BNUl82bXlwekNyOU5zMy0wZXp3cFJGU0ZkN0QzeVk3bHpCeU5nbEE3MGhsdEhKbXFmcy1uRFhjVUpyNEZNcWE1N1RFUzVrSUw5OTVndEZEZmk4b2ZWV0NZZWZiZUtnNzJwa0h0TUdSOGlDby1PTkVwRVhmXzg5RFloSktTb05xdnRhRlR5U3A4dzRwQ1g5aUVJRnZCaTZWTWpUUE9mZ3l3Qy0zMnFDTzRKeVRJQ09IRjRqb1pTV1BrVUVRT0lZOXFTMlFYVnBiNERoUlR5cTRzUmpOWEtDcGtjMVlOb2pzdTEybUxzZHFzbmRGTUl0b2hycVAtTW55N1dmYks4YmdhOEczQU9ZaEdfN0dRR2xkbHdnWU95LVRkX3h3UTJXcGNLdk1LT1Bwc0VzclRrZG41SVFfdUdQQk9xSU94SGtnTV9fa1EzNUtvS1AyckdHLXdENnNjUjFwVTd3Vm5fSUJjYzZoOFRnZVNjX3hYb2RqQ0NIRFBwMjZmVkZwUjRTdjZxSEhGSklhMVJvNnUwcEpSNjFNUHFUTjR0U3pwS0NBak5kRFN4SENUNmgzdWoycHlza2RtandXTHhtWU1rUjl2S19CaHd0WUh5cmtkeE1DWXNRamd4bS1xNGdRd1hUSTJEYzBrRVpGbkttWkFQek5XT2hMNzBiU2thZEs4R0hBLVo5dTFaYm5CQXlrT0R5MjJ0bF9UcVJoUlJQbHVBaUkxbS1oOGdiWEE?oc=5",
-          "date": "Wed, 30 Dec 2026 10:29:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "النماذج الاسترشادية 2027 في مصر.. مواصفة امتحانات الثانوية والبكالوريا",
-          "src": "العين الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CdmdzOGtUa3hMVl9sWlh2UmFTVDcydFVGd1BGXzR2NUR3WWxzSkt4bzloall1YVl3OWJKOVoySGZhQ28wak54dG9JQmkxcWFzcC1KNHBTLTFmNUpyaVE?oc=5",
-          "date": "Wed, 30 Dec 2026 09:53:22 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "15:06",
+      "updated": "15:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "نائب محافظ المنوفية يتابع مشروعات المرحلة الأولى من «حياة كريمة» | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEYUZZTUJEXzBDTlhmckR0eFN3WFBBeGZ6SUhTT01ONmIyRkUxQUszMnFOQWhpOEkxMVNmY1k5Q0dXcm1oNXpldFRjWDlQNW8ya2N6eVFn?oc=5",
+          "date": "Wed, 30 Dec 2026 13:45:00 GMT"
+        },
+        {
+          "title": "مصرع شخص وإصابة آخر في انفجار خزان داخل مصنع بالمنطقة الصناعية الثامنة بالسادات",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRbVJVU0s4Y3dDZDBnYkJUdlpqd21TbHZYTW1vMmtCRWJ0VFZVdlBydTZKWWtHVE5aOUJOR3c0eXZyWThCalgzZ1NmQ0hsRzdzbTVURlB3?oc=5",
+          "date": "Wed, 30 Dec 2026 13:43:00 GMT"
+        },
+        {
+          "title": "نائب محافظ المنوفية يجتمع برؤساء المدن لدفع معدلات الإنجاز بملفات التصالح",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQWTdtMUk2eUdPVnRib29SRVh0UkU1Nkh6NUwwSkNhek93cHBJVlhsZGhiaGhaVkFwSEtPNlFMOXVPcHRweGx4bW41S0lBT2R3UDdVb2o5Y1NaVllVX3hiRzRVYml0dGM3VU1HSkVUV2hmdlk5X183VHMxVmtOT3ZaT1Fwa2xUSUtiQmNEZEFhUzdmTzJjOGQyMk8zY0J2cU9icDJZYVVZaHZHZENTdHRQUWpBSWdBMnhva2o0eVdSUE1qYlhTR2tUYmlqZ3FTYnBaYXdYdnRMUXhTVmQyQm1oejU0alBJZlpRNDNJbk83SFp6c09XZGFTY3pwRXVXZW9OQVlnZ2NhUXQ2cDlycVQ2VGc3LXpwVzc3WTV2N2U1OFVfamt1ZHVxTUpyOWUwVDVNM3BrM2VHNC1FMjJIZ3Q5VmJLdUVpVklZMjd2OGRKMUVtX0lNRHlTOGpZMVZILUdDcWZ0RnVTNEdHV0gwcHhEVkhSbTJYVUo3Yi1heGdiUFdIOXhVWTk1cGFmRHJnSUNiYVJkaTA0czFZSXNiR2NucFFGTFpYY1oxcGVMbnVPSjMxNHI0NnFYLVoxa2ZDdVY0cEhQdjV2bXczaHZscG94NFlTZzV5dnhfUHdVUjFqa3d3SV9rMldyaVp4QUdvcVh1dE9haXk5Vk9Cd205X1c5aTluR2Yzcl81VmFRQml6bXJDOGZqUmNKdG95WFJpWW9qQXhNLXZlSdIBogRBVV95cUxNcEdodGRXQUhDTHQ0ME1DM1N5SzlMZ1cySlNQZjlGUGh6WEN4dnJhcFJIWUFPX2NtM05WOUY5LW0xS09nRVlBUjJUbUY2cGZpOFpPMEZQaGZBTzlpeUZReUYtUGpsSEw4NklMLXlCdTN2V0U2X2J2Q1RqeVlPb2NITDlZenJ0Vm5aOFluc2V2MGdoak84M1dPZGExWHBnT2ZRNHUzdUNPMTBMSHlydW42VFBIeXlNeDlPMjl1MG92Nnd6dHFKWTRXZGxHZkc1bmR6cUtVVXNRejNGTElPRnN0Ul8yZ2p4ell1azdiU0Vma2QyNVdXOTl4aFdGdnl1VHFRVVR6TklDYWZyTE1BS3c1RFdxT3R6SUhWRmtDdDNqc3pwT2tsbFBXVnVlOWZFZTZ6Q2Zwd2dINnM0VGhBajVsYTRFWVgtQi1lR1dMM1JGbWxjd3piVzRxWkJNNDFOdEdyWktnMHp2RjMwYVZTbG5tWVNOVXYyTlh4cGthWlhhRHBjYUROWDFEUHl5dFE2UE9INklqR3dqdy12R0tRSVc0V2xDbk1MLXhRbGFqWG1VYmt6d2F4QlhIQVZGc01YYjRhNlNEaEtJbkRQNV83MWtHWjZZXzVEN3NDVWVoQ0xwbkZuOFU4bzgyQ1Uwc3pnWHBob2h0UHhTbThqcmludDllU0h5dXpBTV9kazY3NEExOElfdkk1MDg3V3k4LW82TGhWN3c?oc=5",
+          "date": "Wed, 30 Dec 2026 13:33:00 GMT"
+        },
         {
           "title": "نائب محافظ المنوفية يتابع الموقف النهائى لاستلام مشروعات حياة كريمة",
           "src": "اليوم السابع",
@@ -182,28 +199,10 @@
           "date": "Wed, 30 Dec 2026 12:41:04 GMT"
         },
         {
-          "title": "مصرع شخص وإصابة آخر في انفجار \"تانك\" داخل مصنع بالسادات",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPUXh4YlMyX3VkVVY3Vk1BNkVyWjR1aFpwa0ZDbnRnR0ExZWJmQll6UldLM3daeDhMaDlhVDFNU05fUy05UmRtVTdpYl9kaV9MVjVIOXk1UUVKdW9SZnVYME1wdm9oNVNIMXd1LTN4ZzB5QzFWSlJ4M19OSmxxOTl2VWN0d2c2d0lScVVhSHJ4U2VydksyNVBFMzdYbXRBTmpSWlZiUWFrYlNIbWNJX010MVhlMWZPVTBfNnJRbUN4R0NjczQ4WDI4ZkJDYnZjUTBlRzV0OXM2Q3R0OXhiTkxvLV9MUHpMcFB4S09vRFZuVXhqaHN4clkzeWtwU0xDaEpiSTk5Nnp1MENlSTA4ZUJhQnI5YnJOdFZTaVRjNWpyT0NRTm5iUUJoTm5uekFuQjJnbTRUdE9PMXFEbkdtTUd6VWJrc1h4c1JDaUhBWWttVC1fb2ljbWhid010RkhlS2o3ZnVWWEJnNVFFNnBPRmlsakZLQ3g5cTVIcHJ3Nlh1ZXI5a1p6ZHhTbGs0Z3daUGVualRFNkVDQ3cwVU5EOUgyYkw4MDFvY0FPWlBJR0toX1ZNdWJiNVJHV2V5MXZ5cFRfc3kzUWR0aHRlTnUtbXJWU3ZYd1BIWkl3aTNyYlo1ZGNHQ2pm0gHqA0FVX3lxTE8zZ3owMFlnQkRNc29kNnJNVUx3ZDFWSUpQYllRVG1WbEpQQTJ1Vk9VMGxCb01sWFU0U1pxek93RUxGN3I2ajdaME1VVVJRZENjM050ZTQwZTF3LU9EMGc3aTVqRkhoMXpMLS0zcl96S1FHeFluOW1tYmdrdExlUDRUV1JpTF9zRDZpcFFXMmpyeTI3TkVNc3UzTjB0Nnl1NE91MzZldk1ILWVRTGpCT21wb3ViWWNLbEc3S25FY1BhY2huUTI1RTY3cWd4OU9MMExXSzhfRHRnanhDSksyMERJbVZ2SFBsWElzYjJQbklYa1lxY1ZpbHNab19rdkYzX3hYNnl5Ujd1OFJ6bUlGTDRHV01jUTVNOTd1WWowVVE0bkxWS1pPSTdFajY2QVFtcXBNb0FzMlVmb2VwRTNpaGxkc0M4ZVhlUUl3aXFxM3IxbVRidFE4V2gyYWg4YXRHMEphV1p1dURUalo0R3BWUFZFVmo3OUxGNTd2MVR3b2xDeEs4bFdQdk9nSHJUR1lzVlh0VWg5V3NHY0NaUlZrUWtKcTJGRzM0akRyNE9Kd2d2ajZzc1JDVi1PTTRaRUI3TUNkdnJET1ZocF9uOFdFc2hHaW1mZUZDdGhVd3lrUk1fbFo3VDk5WkotSnc?oc=5",
-          "date": "Wed, 30 Dec 2026 12:26:58 GMT"
-        },
-        {
           "title": "انتشار مروري مكثف بمحيط الكنائس والشوارع تزامنا مع احتفالات رأس السنة بالمنوفية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaEpZNDFyZkNMbGh1MThVb2NUQTRxdUZMLXlhSWhzcktkcF81dlJ0QWxqRExCWkRGS0xGU192emlLX0ZOSFFNMnBmdDdxRVp6RkdJWFpUdlUxcnNH?oc=5",
           "date": "Wed, 30 Dec 2026 12:26:48 GMT"
-        },
-        {
-          "title": "عضت أذنه.. محامي المنوفية خلال جلسة محاكمة المتهمة: تمسكت بتعويض 100 ألف جنيه وإعادة عرضي على الطب الشرعي",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IeDhpRElRTVBWMUZJT0d4aWlfQlJuQjJick5ETkJFZ1NaS1RmZjB4dWFXQWNOazNsNlIzNnlCajdLMzRUa1E?oc=5",
-          "date": "Wed, 30 Dec 2026 12:15:34 GMT"
-        },
-        {
-          "title": "جهود مكثفة لرؤساء أحياء شرق وغرب شبين الكوم لرفع الإشغالات بمحيط الكبارى",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KLVpvc0h2N2poLWZGSUtLYkd5NDFEM2x6SzRvR3dOSS1BbnRQRnppLTFhNWVZUTktTDBNRU5aY0FkNVE3ME4w?oc=5",
-          "date": "Wed, 30 Dec 2026 11:58:00 GMT"
         }
       ]
     },
@@ -214,13 +213,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6298.0,
-          "bid": 6275.0
+          "ask": 6295.0,
+          "bid": 6272.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5505.0,
-          "bid": 5485.0
+          "ask": 5503.0,
+          "bid": 5483.0
         },
         {
           "k": "عيار ١٨",
