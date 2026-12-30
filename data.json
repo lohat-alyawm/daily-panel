@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:06:53+02:00",
+  "generatedAt": "2026-12-30T03:56:19+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,7 +57,7 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -76,21 +76,27 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-29",
-      "updated": "03:06",
+      "asOf": "2026-12-30",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "فاتورة الشراء حق للمستهلك.. غرامة تصل إلى مليون جنيه على المورد المخالف",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQWGZhbGJZU1F1ZTRSdDdHT2gzdllRSkl6UkNPcHc1QkIzSUlaeHN2R3d0b2JTRmRQc2JnXzQybVJCeEpqUUNTRmtQbndMNUNaS2czaVpwTjNGajJ4ODJwM1l3QlVGQUZUZmw4ME1Lcm5Vd25lVXVtRmFnaG53RUd6Uy1rS1l6SVl1eDd6Rm4xcFNMbzRPOGJLdTdNVDQ2RFZSdGRXZWNNZlZmT21XUW1fZjNkMEdnVVRrSU5oRWFSa1hjaVF5VmRzVlBCNTVuUVB6MGc5aUpHRXg3bVFpeWlxXzFHMUtkQzc4Tlo1Y2huTlI1Mk5KUVlMb3Jsa0NlZlFFbi1KUGR4QVFmeHU5cFJiYWZORlBWUzhUclBsZkc4Q1FGR21oMHJWWmkzLWZ0bHBnUVZJRmxtbW4xVVM1UVljeUJyTTdGZ0NaSzIxT1dDbVlqclhjd3Z2RDB3eXYxWkJOa253cjNIV2w4VGF1MXA5dXdMMVYtSU5Rd1B5dTJXZkdLZ2JYQ3kxelZmR1RzZGY5d0RVUUk0UmY1SExyZVdSRkw4S2hTX3o1bHVPazBtYWdXWDR6QmNxOW5maF9UNEN4S08yWVQ2UHFZbHlnYkdj0gHKA0FVX3lxTE5QVnJfdVFRNEZRZmQwQ2pSNWxxV2JaZHZmYjBPLXhhMjcwUXZxOVRMYVhlS1ZiWER4dkJ2SVhoN2pHNVdJOHh0UlBMdXJvVUJpT2YydllUaWVVUG5jbk4zVlJpUXlLSzYwVXhlbUZaZng1MkhfM3FhNXV0TGdjNl9HVWctOERvT29XaURjTWxMVmJ1SFdlYnQ5ZVN3X2FFck1ULWhXaDJBeWlzNnE4Q2ZtUTE0aWlSU2pabjYxZzlTOEJqMjUwd1FCSFg3V3hyMHo3UzZ0ZUZOejBYRWd0YVBlV043ZW9KN0lOcjVuM1JGcVVodERRNjJVbUlmNHN1eHpfZnpiYkd6NWw2UUcyUDdJRFpXOGEtR3p3cmR2NmNXVWtYcjNKVHdRWWd5dWp6eDQ1dWw5OFB3Mkd4Uy1HbUJlNEFNelc5cGN0cWtEVlpIT01fU0hfYUNIdnN6Q2VqM2wwMzhVMVJHaUxXSXpSc0VOcV80cUZacTJaaFVuX2NXRzRJNjFoaC1NMHFEaXVLdnZtUk9sTUZmNmlfaGNaZ2c3S2gtcFZUYk9mQlBfbXNGVk5NUEJnTmVocnhvMkxJb2lqa0xIWXlWVEZR?oc=5",
+          "date": "Wed, 30 Dec 2026 01:34:08 GMT"
+        },
+        {
+          "title": "ضبط طنين من الأجبان والزبدة الفاسدة داخل منشأة في ريف دمشق",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNbzBJQkx6RTVQSnloVjBTZXVkeXctcDNVNzA0TkNxUDkyYmJkSGViQmtkVUxGb1BwN3lKX1VvR0VIZW92eEVUYk9pTG5mWGtGV3pkY0JtSDR2VE1oak9JaVRXdzJ3bU5uYVk1M0N4WHBZRlE5WUVhcF9GNmVrVnIyOTlDZkFaVU5PSGxES0Q3eFhsMHN3SjQ0TnIzSWE5SzVoaWV0UkJjcElUanZoZ2xhSlhFUGhTU0ZaYUk1SlFWNFItbDY0eFpDTXZrWmozQU5hRXNIVnI3NFZPVF9FUnhyQXA3OW9NbUZJRzF4dkcyTmxGUlh6djhrNUVPZGF4TmlmTWt5RlBMTU9LRWFkVzlRZXZzYlNsd1VGMU13SGRNN3YtUXBsOWtlTDdiUU9KZEYyUkp2SF9MSVd1a2wtTmRlTW5BLWpxUkJESEhlcl93S2dWN044Zzg4YWhYSHZjZkN0anoyeUM4MmZiSU1BUnlpUTF5X2t2bFdjOEtvTk11SnNJUlFzeDhRQmdWQ1o5Zm9OdE5SbWE5QTAweUtzSlVwdUtyX1ZLNzJMSWkxUlkxRGVZVjdsLW1ZNWMzNU5sV1RzYzMtRlBn0gHLA0FVX3lxTFBSSnlzZVJNanBrXzktMDdqcWVXSVJYVV9yYzgtaHJ1Sm4wX0pSbDdWcHJQOWRuMFdfUEJqSFRFczJhR3hsTnBEdnB0RHFvWkRqT2FERHpVWXNJTFdKYzhUUXl6bDlsQ3FOUTRLSDhLeUtwWFdXb0xIRzgwb2RBME1CeVUxM3RyUWJpa1lILS1HYmhIWTJYVWxQczF3MVNFQmdEbzdYdlZfV2dZTnNKLXlEdjlsT3pzYXZyMEZ2MVc3R0NQOUtYNlplTTZMb0JoVktzRm9DQ0RudElWbnBUMGxqT1duM29vdmNmYkNZc1NTRGZvcG5kUkdwWW8xM1pxZjNyai1yc0E2LWhodm1ZTXZ2YWJiWGNvOG9sYUU4YktSTi16U3dsb3JkRmtvSTBqVDFmYjF2NHM5VnF1WGg3b1N3Q01FeE9Od20yYkhUdGRyY3FaRjNxVVBUUXluT3l6YmpsMHpoZzlVRDRGcUh5SVg1OGdHaG5tdG9SNHlqa08tenBaR2NQb3RkVF9fOFNfVVMxWmtoaHdoMXlrRnBaQTFHY3ZGemRZQVp5YnlMbU5GRzFrQUdsYkNqa0VhV3l3MlMtTmRNQ05LYWozYw?oc=5",
+          "date": "Wed, 30 Dec 2026 01:17:35 GMT"
+        },
         {
           "title": "د. أحمد الجعفري يستعرض أبرز المستجدات النظامية وأثرها على حقوق الشركات والتزاماتها",
           "src": "صحيفة سويفت نيوز",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91TXdTdFVSME1HUTBZVW9lVmNnajItZHNmR0wzako2SEc3M3lYS0RtQ2VjVW1CdERQTlBjSTlIWEx0Yjd0SlhleHFrdEctZw?oc=5",
           "date": "Tue, 29 Dec 2026 17:57:24 GMT"
-        },
-        {
-          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
-          "date": "Tue, 29 Dec 2026 17:20:15 GMT"
         },
         {
           "title": "رئيس جهاز حماية المستهلك السابق: الوعي بقضايا الوطن ضرورة لمواجهة الأفكار المتطرفة",
@@ -99,28 +105,22 @@
           "date": "Tue, 29 Dec 2026 17:06:59 GMT"
         },
         {
+          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+          "src": "Shabiba",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
+          "date": "Tue, 29 Dec 2026 16:45:30 GMT"
+        },
+        {
           "title": "حماية المستهلك: غرامات شركات الاتصالات \"رمزية\" ولن تعيد الأموال للمشتركين دون إجراءات ملزمة",
           "src": "قناة المملكة",
           "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQMWRlYVplWTlZNXoyOUtHM2VEazRyRG9LRWtFUDNHODVnaXBlTFNfNGEyX3JYbm5nY3FWVnZFcHhhenFwWURqTXhrUzlLbEpfeGxVcnE3Y1lMLXh2UjFiQ1VOQmxzZHAxU1VyWElDNmUyTmI4dVc4Z3pyTUpvOE5MOU4wTlAzcXVxQmV3bmRxc05paG9kalkzZXJPcjdscS1GS1kwcHF5T0VoVm1xa2hQalhnbVVSeEp5Mm1DSjJaSnl2X2xHNWY0Z0p1UFhETUhuY3RWdkZrMWxGTDBpNk1vajhJeGpDNllQd29YVlJPWXo2Z1Q0TWxiU19OcTZLREVXQXVWYjdNX0FvSmtnSVhnNlZGX2VmcXRTWUlfdWpIZWg0SXpGbW1pelJYckFJYnZRVFd0YWxuMEVMUHNWOTM3Y3pQcFJranVqcUxxc09ZOHBVZEU3RHhUc0tpUVVDTjRPbGF5cWFoM3VCQVpyN3h5bGZ3cGZja1N3TFZLYWF2WGJjTEhkM1N4NTBMZklJNGRGdkZpQ0k4VTNReVR3b0FSM1o5ODlGVWp2d1NZQlhtd0c0eTlsclVnakI2Uld1bW5XOTNPeTk0RDJjNzNocVFXYTFpR3dCOGJuOU5qc2FEMEZ6Vy1nTDFzcWREbllkQVd0enN1ejRIdGJfNFF6Ul9iampZZHU5UG9ZenZZUm5VaDU3S0ZSSHhjVmtYTDlvakpDVi1CdFgzMW5qOGNMdWNsVmxCT0hxUzY3LWlyYXBqTWdnaEQ1cWVvUlBoWTU5Y1JheVJhZGRvRnhkdXE0TUZaMHliUDVnM1dnRE9KaVlRelJtZldFbkQ4X2s2aDBkUVoxMUUwbHF2U3U4LTQ5TlJEUXIwWUo2T29JUnJCOGk3WGZSbGV3bDlUOGp0SjMxVzdPQnBQNUtwVQ?oc=5",
           "date": "Tue, 29 Dec 2026 15:47:32 GMT"
-        },
-        {
-          "title": "\"حماية المستهلك\" تقف على توافر السلع في سوق \"سلال\"",
-          "src": "جريدة الرؤية العمانية",
-          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOaU56cHgtVUxncHlrQXoxcUVRcWxSTnN1ZG5xSG54N2lrRjhCS1hUVXpVTEZrWlpZbFpicDlBMXVTZ2FTMngzYXdfbjFGRVNVTk9RcV9vTC0xcEo5a2x5VGNacDVQTU51aVNxNGRscXhheDNQRlp5cVM2Rl9zaHFhQm5aXzc1dUV2enhwSjQwNktHV0w1eFVkQXBacVpiNlE5ekpNSnNPTEJhYzZLMnpBcUhnOU9DNVVmTjVQNHppdXJUMFJLSFV3c2ZpUWlVQ3BCR1M5YXRUUUhrOENpdVV6dGZHeTNCdkdLTmR4MXFzM3VfVUlBcThIdFJqcTVUNmdyUjVJMnRoTUoxMXBPMV9TcThxaGlVb1ByeHBVNlNHQ1hDbnl1MHpVYjFMQjl5MmlUV2FtR2tsYnpQalRUQTVmTDBDZlpLYmRIeVNVeFl6X043Rzd0TnczbTFFb1JWVzVQcEl2REZObXhaWjNvUjc1OHA5MDZvWllMcGVGQWxIdw?oc=5",
-          "date": "Tue, 29 Dec 2026 15:10:00 GMT"
-        },
-        {
-          "title": "اتصالات النواب تبحث إشراك جهاز حماية المستهلك في مواجهة مخاطر لعبة GTA",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNHQ5RWFKc0ROMUFVbGtHSkhia2llRXk3czd3Tzdzb3ZvSVdkc0RVUl9MYUkzcTZWV1hBZ3duN3Ryd3EtMHlwaFlYcmtrbEpzcXQ4YlFWMXVfQVNPRGREV0hJQ2tkVUJsT0VKbS1VTC1iMEJ0LWZ5aHY5b1kwVEM5RTFXdjltQ2ZHUjBUMVN1anFXWWFxV0dSVTFzN25mRzU3VXZEOWx0MHE5eEN2aEZDamVQWXc0RE9CeUNzR1RyZkRkUXJKZDNEQlR3NE5RLTRmRmF4RnF3T0hFQ2hja2F6VnZjV3ZZUGFza183NElneGE2d21TaW4yRnhScGNhbC05RTA0SEUwMG9XdmFQSVJXT0FPWFhNRzZUWW1fcGJCTVZ6QnJMZkhHeFpVNmtCSmtMajhLMXpQd3hiUW5jZExmQ0NNVzF1VXZEa1lhLWFyWVU2TDl1OGRPOElTeDlnYmZKVU9UVnFmeWxaSWZaT1llNEVqSnptMHRtSFBHVnMxTDJtWmRNdnA3RW8yY2VlRlFkaU1TNDg5NG8tZjlrZ2d1YzBsV3c5TlpiSmJLQldIYmprby1KZ3ZxS2gwSTNYampGaUhGSW1ndUQ3WmdnX3FCZmotR0dib1pmX3BHV2VQVW01QU16cmZLMWNGWmppaElWeXhvNTJWejRjTXp6dmtCQWN5ZGJPNDTSAYIEQVVfeXFMTkM4LVkwT3lXTjJMWEJpNnFweDdxUGdnUmR4MXY1QUphU3NCVGdubUVEbDdXb3NUTkdDdUg5blBVdVd5Mmk3U0laazAyVk9oNTJSSzZhSG5mM3VjOE5Ia0x2TlpMNnRfQVd1Y0JZVmRoVHIxZ2NUZTdKdVQ4LXpNV1E1SWNKWFJBOWhhcVlCdU9rTS1Da0tfYmRFbl9RVF9Ib3JxcEdfNkoyczY4YlA4T1dveWJfOFpyb1gxRVpZNGRCUHRGZmRPSU5BS3MzcFE2Q1hhU29EdGN4R213em9HVFNydUhBcERWWDFMZXhyQnpiSmhhYkM3Y2RBdFBlU0p0d2VndGZBX1Y0NmtnaS1LUHIxcFR2X25fRkotT0xGYWZ1MDVTTlpFSDJMSnRoLXJCR2E0aU5MMm8taDlnc1JaUWdkSUhLeUFMd0dvck5oajA0Y09DY0JUd2hJWjJHNFRPLURaOTBzczh3NzdoTjdDendKaWpHejZUcWx4eUUyelBPdmJjanE0X2EtX1NqSmtQRDFIc1lTZnpRQk9aaGI2WVpTYk16U0hrN0tzVFBMN1hxNXJUUU9DSGoyOHJVeFBmVTN0SFlGVUpPai1JREZ2dTQtc1pBWGNtMXUwbzRBQnlaZDFJQWN4VnNrNkdXWHJJeG9vYkNwNlMzQm4tUUs2ODdlUQ?oc=5",
-          "date": "Tue, 29 Dec 2026 14:42:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "03:06",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
         {
@@ -165,9 +165,15 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "03:07",
+      "updated": "03:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي وتحديد جلسة 2 فبراير للنطق بالحكم",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5aE96QTRJWmdoeVhHQjE2ZWdjRWZ0QUN6SS1jT0xzVjVCT29rZmRVVkhERE92cHY2aVZnUGFXWmJWLU95ZUJwcXk2OEN5bUloUVA4ZmN0X185cU9GVWJR?oc=5",
+          "date": "Wed, 30 Dec 2026 01:40:00 GMT"
+        },
         {
           "title": "وصول أسئلة امتحانات الشهادة الإعدادية إلى تعليم المنوفية قبل انطلاقها في يناير 2027",
           "src": "فيتو",
@@ -197,12 +203,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5WE9NNWFzSjN1UmhWb1ozZ3NINV9yR0tBWHY4czRDZlU0YkRNc2l1cGVHVzB1R0hfczktc0tOYjN3eXd3YWc?oc=5",
           "date": "Tue, 29 Dec 2026 20:14:11 GMT"
-        },
-        {
-          "title": "«يوم في قريتنا».. رفع 60 طن مخلفات وزراعة 200 شجرة بالمنوفية",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XakhCSlF1SlZCblNPdHFob2xuZlpWNldWcWlaS0s0b3cwUzJaRndfMHQ1VHRMamJzRHdFSkJsSDZmTTB2REtNUDBzWHBkTlQ1Y2c?oc=5",
-          "date": "Tue, 29 Dec 2026 20:09:51 GMT"
         }
       ]
     },
@@ -213,13 +213,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6349.0,
-          "bid": 6326.0
+          "ask": 6348.0,
+          "bid": 6325.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5551.0,
-          "bid": 5531.0
+          "ask": 5550.0,
+          "bid": 5530.0
         },
         {
           "k": "عيار ١٨",
