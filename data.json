@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:04:53+02:00",
+  "generatedAt": "2026-12-30T08:57:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,17 +57,17 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غايم"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 10°"
+          "value": "19° / 10°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "08:04",
+      "updated": "08:57",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "08:04",
+      "updated": "08:58",
       "source": "Google News",
       "items": [
         {
@@ -165,9 +165,15 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "08:05",
+      "updated": "08:58",
       "source": "Google News",
       "items": [
+        {
+          "title": "بعد قليل.. انطلاق ثاني جلسات محاكمة المتهمة بقطع أذن محامٍ في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1czl0cmVTMXdmSjN2RE5MWTRMWDZhdkNOd0w4cVZUNEhUb05qZTZ4Ylo2blV3ZTZUWEhBR1d3T0I4MUVBWXc?oc=5",
+          "date": "Wed, 30 Dec 2026 06:44:40 GMT"
+        },
         {
           "title": "تعليم المنوفية يناقش 5 مشروعات ابتكارية للمعلمين في مجالات البرمجة والذكاء الاصطناعي",
           "src": "القاهرة 24",
@@ -197,12 +203,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5aE96QTRJWmdoeVhHQjE2ZWdjRWZ0QUN6SS1jT0xzVjVCT29rZmRVVkhERE92cHY2aVZnUGFXWmJWLU95ZUJwcXk2OEN5bUloUVA4ZmN0X185cU9GVWJR?oc=5",
           "date": "Wed, 30 Dec 2026 01:40:00 GMT"
-        },
-        {
-          "title": "وصول أسئلة امتحانات الشهادة الإعدادية إلى تعليم المنوفية قبل انطلاقها في يناير 2027",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HekdXWnNaMjYwdXV0bjBINS1RcXJXVU9pSUlnVFljNlNDVy1lS3VoZ3NtVDNwOHZpWGlrMk5ka25MTGY5c2lN?oc=5",
-          "date": "Tue, 29 Dec 2026 23:26:00 GMT"
         }
       ]
     },
@@ -213,13 +213,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6333.0,
-          "bid": 6310.0
+          "ask": 6352.0,
+          "bid": 6329.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5535.0,
-          "bid": 5515.0
+          "ask": 5554.0,
+          "bid": 5534.0
         },
         {
           "k": "عيار ١٨",
