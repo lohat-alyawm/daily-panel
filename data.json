@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:01:51+02:00",
+  "generatedAt": "2026-12-30T04:48:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "04:00",
+      "updated": "04:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "11° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "04:01",
+      "updated": "04:48",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-29",
-      "updated": "04:02",
+      "updated": "04:48",
       "source": "Google News",
       "items": [
         {
@@ -144,12 +144,6 @@
           "tag": "بكالوريا"
         },
         {
-          "title": "وزير الخارجية : التجربة المصرية اليابانية نموذج ناجح للشراكة التنموية لدعم تطوير التعليم",
-          "src": "موقع مصر الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMXo4a0ZPa1h2MWl5b0NHVlBzbWhvdm9TU0VRSGVkTTZMYkdGaER1VmlvZDdTcng4UEpUNHVVRnphTnRfNFd4UW9fbmxVc0hEaHcyc25DVExDR0JNQi04T3lPSmhyM0tSamotd2FRSGFrLTZKOEFwRjBEUXduOXp1U1QxVXV2LU1wSXBZQnNsNHE4QXNoUWlYeC1WUGVTNExic19WNW4tenZoXzVfU0hGdGlTYThIUldZbEQxQU5BamhIZm1FMGdCLTVZTVZuWUEweXZUMkRPZWdqZTVsWW92SktZa19xRUxLMDB5aEtucEdJcE03M05QS1dZWmRrX3llcXhLVHBpdTZHbmFVUWN0MnNWZ1JIa19GQk1ndF80VjN4N00tZUZYRjRLdGVZMHVlWGRsLUxzaWphSjRJbkJn?oc=5",
-          "date": "Tue, 29 Dec 2026 14:34:31 GMT"
-        },
-        {
           "title": "هل تصب إطالة مدة «العام الدراسي» في مصلحة التعليم بمصر؟",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPRFVzRDdLLVRiWlNJMG91dkdTVWVwbzRFdFY0NzhPTm45SkpmV1oyNnZaTEZpRmMwUURSOWtQTGhiLXk3MFBQZlMtZ1BnMC1UY1k4S0xMUl9PNVlWRTRuX3JsdDZrc0tLOWNzX2dUMXBkOGdSa3BzaE9ZYXZNdWJaMFNVMGhfN2drTHhRb2g1UDVaNTZJNzgzdHc3WlRBb0NsVGplZWVBa3hMcVNibko1NEpOcl9tVDg1V1h4cEl4NWNpYWZOUmJ6bWlDZV9MTHd5S1c5Njh4REVCUVN3bzNjcVZuZ0hjQ1NMbzNPM29lblZVRVp6YWx0TzZtSnZ0TUZjMUYybXFfMEg5bW43ZXZzVVRRd1BYSDNxVHlZM1I3SV95MTMzdUdIb0FZNjJ4d200d0k3T1VCMHQtYnNEVXpLRXZiVU55N0Z6bk9PQThMMFY4VjZQemhISlJrYm9yOUZOYkEwTU1sWGVNYzdrUldtMmZUVGwzTU4zQ3NYanhxUmxWcm54MGxEeUx3SUZWaW1lc1BCZTdwVWloYnQtMGFhdlp4eEYxeUdMR1E2NG1uSDc5ZjBMZXlselc2cTdtbkxZeU8wclB3MkQ3OWpSZkYyS1R0RnYzZDctTWw0ZHltdlhqYmVBNzM3VzYtdU45cEkyM0JSTWx5YVhERjlwSlE3amxBQUhadE0?oc=5",
@@ -160,14 +154,38 @@
           "src": "نافذة على العالم",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZFlpc28zV09VbUNPcGNydTRyRTVEQzF3LUNJVFBaeG9hUmxDQWo0WlphdUo4MWtlZG9sNjZZQkh2dElyN0lJTXlKd3R6MW03bUHSAVdBVV95cUxObGZDMi1UeEdoSWVxQ0h3NlpxV3RRdUdWQ2hZOERlMHJMa3FVTU5YVGVpNV9CN1NMTm5idU5qWTlFaGMteW9qbmxCZTU5VW9WY2t3WTQ1akU?oc=5",
           "date": "Tue, 29 Dec 2026 13:40:23 GMT"
+        },
+        {
+          "title": "رئيس هيئة جودة التعليم: إتاحة المؤهلات المصرية على المنصات تعزز الاعتراف بها",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxNMTZSQXJhMnBaS19UUlhGZzdwaGZuWTRwbnFaLU5fMG1PcDdOYUJMUEp5N010UVlybmE4Zk51YUVBN2ZHbWZjU1NSMnZpV1o3NzZ4OC1EdzJ4V3FzNkRBbjFreGxKT1BtU0RYQ1VMTm5fMjdYX21qOVlCOWF4OUdVeWxOVU1menFtejRWa181bjlNTHh6dU9zZ2dMaWswckJ3dFBZTGs1Um9XRWdMWGJ5Y0ZJZlBzTC1NV1c2bUdram9KOG1kSmxSdFFEbTRjZjhWV1FDaXd0b1Rod0tBLWF4MGpIcW1DZlhOQlNyV0s3TUR2RFVqSFBlRHRXdENsamY5SHB1aGFMQVNzWEFiVDFTLVNQS0N0NzN3Ul9OcTRkS18zVEYybXAxZTNLaUlPVzZZZFlCR3BMOWxqMTBUMkV5SkpybmNTemZlVjRab1RQUkhqakNjTjlSNC1FcVBDY010dzFUbUFYdERMc0pYbEtVUFlvRGVnZTZuQmtuM1lSLUZBRGZfVUJlamdhMU5NNTVBdXVRTFZkeGFNWEozVjViUDhGRjVnRld4LUY4TUpQQ1dDRGwyQXJQZnNWM0pUWnFPZHlZc1lHS2VRMVdhdG5sNTB5LVJZaUVzUDd1YUl4V0k1VktUQ1p0U2dabmd6MWxnRHdWeXdNVllPODM3TlVKMFF3YjQzOFNRNDJOWmM1VjNBYk5wRWhXSDZ0ai1yUFF0a0ZFaElwMllKcHFZUl9OcTR0ZDUzT0R4VDg3NWljckFJUlE0anFwTTF6dkdjNXc5Y3VnWDMwYlY4UlQ2Zzdwc2QyTl83b2t3ZGFJ?oc=5",
+          "date": "Tue, 29 Dec 2026 11:56:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "04:02",
+      "updated": "04:49",
       "source": "Google News",
       "items": [
+        {
+          "title": "«الدنيا لسه بخير».. عامل بمجلس مدينة تلا في المنوفية يعيد هاتفًا مفقودًا لصاحبه",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT3NFOWpMSWc3eE5fRmsyR3V2dy1iSlh3al83cjA4NTdNT3AxeGkxQ01vRG1RWFYxRU1RcmFJRlFpYUltNDBVZTlmcWd6V2cwOG1EeGxFa3U2YWNz?oc=5",
+          "date": "Wed, 30 Dec 2026 02:35:39 GMT"
+        },
+        {
+          "title": "«ملوك الجدعنة».. أهالي قرية بالمنوفية يتكاتفون لإنقاذ جارهم من الديون",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xX0hPaFJkWTZ2S2VsY01kNEF5SVlfN2FwQVp5WDFzaF82d3I5b05JejJZNVJUZDJFeDRReTg1NEtJMTgtT0pMdnJJUjFjY1JWUWdUakw4NzY4c0dq?oc=5",
+          "date": "Wed, 30 Dec 2026 02:12:19 GMT"
+        },
+        {
+          "title": "خير أراضي المنوفية.. حصاد محصول الجزر يكشف إنتاجية تصل إلى 20 طنا للفدان",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPcmhUeWt3akpicWlaS01yNm5udVVxUUxfTDl3QlpOaHBHT1JmMmkxTmVKLUFYNmMwa1I4ZXBOVl85N3NRQTFITlVISjJXWUFHZ1IwVnZiaDRSdHN3N1pVU29nOFFmaXAySHhLYko4ZFdObXhtZ1pLeFg1Ni1DaU5POU1uTHd4QXQwWU1rbEloamhvYlc1bkwxd1R4YzBXcVlWUlFyMWVUalZfQkY5R2NsZTRNVGZZZXp6WER6WE95N3ljRXAtVWZMZjg3SjZ0OFFIVlJRcGllWmRLdEhCVXM5Qmx4X3dyaF9sUTZRTkdLM3NIU0NzWndtczVyQnM4eDk3aDdCQjg4YjdMQ2V1Si01a215Y2Z3bWdjcE5QUzBNOG5KcFRMTVJqMWtVZEd1TmFHNzg1endmM1daYVEtbk1kM2NzT2lHUGFrTDQxNEpiMlZVdWE0WHVrM01CY1ZFSDRXSFl2cVdYVlo4Z0plOHBNQzRTMXRaSHMwdlJZOGhTWVlMYW5pcENRTVQ1aHpZbFhjTlNzc182YngwVjdlanUtcUxlaW1ubXBNTjd5Ul96YnVZTjJjeVhUTldBWUFQaVczd3RkSTZ1YTZibGNrMUFXOVJvRk9GQUs2bmpLZnZFSdIB2gNBVV95cUxNNDFsQUd5NGpKQUxRNEg3UGgyVTJWQ0RjM3ppVUtUVTZRcnp2NGRiTmJBTVJGNmNuNk1uNlRrTXZxNmZqUnVRT0dicW9OWWZZd1ZwNDFFaTdEN200MEVjc2FEYkZmNXdIUHdKQmhWeG1QM1h6b2RoZGtvN1lYR1k2Q2trNzY0dDg0Y1ZlZGNseExvVUJIMUF2YnJBOGlrMW1nWC1FMVhlbnAxZ1VHa1hEdjZucEFGX1JxWEhMcDlTN0JQaGhpZ1JVRWVfR1FxQk1pNzVMbHp0T29uWXd5ckNGYVduWE4tTFd6NHZPS3pvWnE2Rm1SMm41X1E4NnlXandaVVhtdHlBV3YyY0M1c2E0SVFiUzVIMXEzZnUyV1NsQm8tdUVBcjNsZ2tndTdqQzBaT3ZEUlh1ZHdXU0tjelRiZmZtZVpsZXRnLVIzMF9vZVZXZ2JJWFpkNmQzcHM4N0hGVTU0S0NCM1BpUmNiUU5UUllIVXpHdGpaaEM4SWo1dFM2aTl6ZmJaOVZFdk9JZVkwX055ZmNsZ1h0TmpGTEZWVnZvakEtNU02SVd2SkktRzdIS2JYZTByME5xUnIzZ3N2VXB0akJocTBva0ZSRERadlVWZWNZblJLY3c?oc=5",
+          "date": "Wed, 30 Dec 2026 02:00:00 GMT"
+        },
         {
           "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي وتحديد جلسة 2 فبراير للنطق بالحكم",
           "src": "المصري اليوم",
@@ -185,24 +203,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQT0tZTGFud0J1amJPUTdxS1FJQ3pxbmUzLXliR2NzTnY1UGtnQjVNOHlZdVJEdmUxaGZnMlAxaWFvSFhjUVh6cE9WM3NyUXVtYWR1OUphUFIyY2theEt1bE9QbUhOdmJpRE9SZFgyQWtMVktienNKcjRXVnNUTFNSV3A4NmE1QVFFWnVzX3dmaHNVenMzemdKU3VuQnJqV2sza1pYcGdJcU1IdkJhbUhYSndENFBmNEZCTVkxdUR3Ym1tOXQxb24wY1pIX0owY1NIaENsQnVUODZveDUwZ050enp0RUtFN3VLY0FFa3R3UjhOdE82RFpGeUZYUl83R2Vfa21ZRUhsWGljYVJfVFYwM25nb05Uc3hxMjFuUEo2cERZcXZxd3lnY25wYWQ5bm9kNC1kQVNVS3Y2YVNsZGhLSE9qZ0d0WWwxZjBTSkM3ejYtNG51NHZGeVlmbk12N0hvZGM2cWQ2UmZjMkRPZ0UzcURRbWVUREFZMEx1UjVZT1pCMTFKSWVOWTlOcGlrb2RXZ2hEc013TmtSRWRiYXNwWTZoWXZIbEpMdkl4aE5jRklfblptOVJ0Rl9idEFXZlc4dTVvZm11VWFZZHdiU1ZEaElzUTfSAc8DQVVfeXFMTTZKYzJBUzllVWk5eDc5QjRoQjFBTGY4U0ZVZlkyaXJ4QnRySlhrM3ppdVMxV0x1NFI4WVRwZUZMSGNhMVBEZWZFcWRhZVlOLWRQMnIyTy1LU0FYdGtVLVBCUllXNGNJTFBJSXdWUDM4TmFZTWZWLVRzVThlR1hoU0hTWFB3NEhERjV6ZVQ2WVd5SmdXSkdJSFlyU3EtakN5R09aRU0tQzkwUkNTUXRPSW5wXzd2b2hxVDZOMGZmaV8tbnFocmNRQjdwUnZvbkpWZlNSdmUzVmxzdVNsUm1CRWloNmpxblZJamxOR1ZJWmktZjFlZ2ltRkdXU0pGSzB5RW5tX3ZFNllJSHItYlU2eWk2cEI4WU53dF9HTGpFUjU5X2F2NGMxZzdpUHRwSXpWMVBNbEVoaVc5OWFzYjA0bjlERV9CVjdzbWhzUy1vcDc0dGJqMVpqVnBOWGZPU3kwWVlNcks5dUtWVVo3eUplU0N6QnpYNlJSZERwQWxfYjNrRERrblRhQjA4ZXdaVUhNVmNISUkzdGkyNldXNDRJck14bkx2Z2dkZFB4NUhyMEZudEhRS1NacFk5Uk1RYlpOM3ktMkxDUzE2Y3NRUmtwZw?oc=5",
           "date": "Tue, 29 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "وفاة والد فتاة سقط عليها جدار منزل بالمنوفية بعد أقل من شهر على رحيل ابنته",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNSEJUNFlxRlhmYnBqVGpSWkR3c0FCV0JaTGJSOW1vb3hKWkQtV04zcjBaaEcxNk9Ncnl1YkpidVluX29oQ09aczNXVFgwVTRZdDJXSE5rRFFCWnYzVVUtZGpMS21Md2ZmNVc0cXF2ZnUyVHZ4bVdBSDRhNjJYd2cyOEFDTm53VlU4blhaNDdqd2EzYzB2OGdydjY0LU1MbEU5c1RhZFFJYkV4OG5peGFiQXVEeU1qZUtUQnJfMkRYX1htNVloRWR1M05iaGJVTVBJd191alNoQ2czUEFLNmRha3FndEdBRW92Z0M5V0dCZU5ibkFFaUNFaTNLeFBudmdWSkQzdjBhNjczS2RtTHpXaXhHVkNFUlB0TmlBVG8zQTk5cHFibGRTdVJoazA5NnhQYkVQWHVNc2JCVUc3SUFpaVJYNGJ1bURDZlFsVC1tdnNNMFBIRTJ6TUdrRHc4MEZ2S3R6UWtlUzgyV081eFZ5SnYzS0E1MDJfUEVUTFdhaEItazJ5RUZiOHFqOXBlS3h0d0kzYmxXSlFpR1I1MVY0QnBMZTNRTG43WDRRekI2TVR3al9rMWRjNlpCZlJ2UW_SAboDQVVfeXFMUHM2UmtvbUIxeVIzZlFIUzJqS0ZmQjI0MVBZbFVmMG5WMUdGZThOWDJJVGx5elUxWmVOY3RLWnhZMENQbmROajNRWHR2MDl3NldJMXlfZ2xyTjl1NzVxOXdJeEJkRjd2b0ZWd2FyQ0lKSWZRZGhabVhVcnJTc0liVUR5QWJ2OXBCV3c4ZkNQR3ZMeFpraVRPTVhrUEVkY0xDVGdMWEVkODJHZmZja3NoSnk4bDd3VkZsM3ZnTk5FbDVwTE9CYjE5QU5lSGZTYS1QYUZzRXRqckhwNGhTSDFUUE1CRGNCOHdvcHdlWDl3cTBRMkNsQ3RETHNiZGxzcHVuLVd6bGJBX0VBWWh3QjZ1WC1UVGY0b3ZudjhIQlFxX0pnbjR0MDRjWG1iX1hwWDFkN052YXVSVWdMRHp3SDNsSTRlVWZJZl9UcXJrajduaU05LXpqNUdab1FSWTJrU3hwM21uTzJaeGRrWm9YbFV5UUNSZEw3M0F2T3BybXN6VlRVZ0FFZ3RCYUFMTC1PSTdTUEVKYXNMNDRyNkVnMUFVNmw5ZGQtcDI5bG0tN2NmdUJGMmhRMzFwUUM3QQ?oc=5",
-          "date": "Tue, 29 Dec 2026 22:17:00 GMT"
-        },
-        {
-          "title": "بعد رحيلها بشهر.. رحيل والد فتاة توفيت تحت أنقاض عقار بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4xckVYT2plc2h5SjdIN3dtX0xRR0k4U3VoYkQzWnN5THo3THV6cjg1dTYwLW9DUm9UZjctcm56bXNFZlZUdTY0?oc=5",
-          "date": "Tue, 29 Dec 2026 21:24:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية تنعى مسؤولة مركز المعلومات بمستشفى رمد منوف",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5WE9NNWFzSjN1UmhWb1ozZ3NINV9yR0tBWHY4czRDZlU0YkRNc2l1cGVHVzB1R0hfczktc0tOYjN3eXd3YWc?oc=5",
-          "date": "Tue, 29 Dec 2026 20:14:11 GMT"
         }
       ]
     },
@@ -213,8 +213,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6348.0,
-          "bid": 6325.0
+          "ask": 6334.0,
+          "bid": 6311.0
         },
         {
           "k": "عيار ٢١",
