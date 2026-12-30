@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:05:02+02:00",
+  "generatedAt": "2026-12-30T10:05:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "09:00",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,9 +77,15 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "09:05",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات – واتس المملكة",
+          "src": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Za3BNZjJiZlBQTTl5cmdJNFRMS0xCRTVOek9Cd1pTSGt0c2JfX1phOXU3M1AwX3BCcGlF?oc=5",
+          "date": "Wed, 30 Dec 2026 07:36:00 GMT"
+        },
         {
           "title": "فاتورة الشراء حق للمستهلك.. غرامة تصل إلى مليون جنيه على المورد المخالف",
           "src": "اليوم السابع",
@@ -109,20 +115,26 @@
           "src": "Shabiba",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
           "date": "Tue, 29 Dec 2026 16:45:30 GMT"
-        },
-        {
-          "title": "حماية المستهلك: غرامات شركات الاتصالات \"رمزية\" ولن تعيد الأموال للمشتركين دون إجراءات ملزمة",
-          "src": "قناة المملكة",
-          "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxQMWRlYVplWTlZNXoyOUtHM2VEazRyRG9LRWtFUDNHODVnaXBlTFNfNGEyX3JYbm5nY3FWVnZFcHhhenFwWURqTXhrUzlLbEpfeGxVcnE3Y1lMLXh2UjFiQ1VOQmxzZHAxU1VyWElDNmUyTmI4dVc4Z3pyTUpvOE5MOU4wTlAzcXVxQmV3bmRxc05paG9kalkzZXJPcjdscS1GS1kwcHF5T0VoVm1xa2hQalhnbVVSeEp5Mm1DSjJaSnl2X2xHNWY0Z0p1UFhETUhuY3RWdkZrMWxGTDBpNk1vajhJeGpDNllQd29YVlJPWXo2Z1Q0TWxiU19OcTZLREVXQXVWYjdNX0FvSmtnSVhnNlZGX2VmcXRTWUlfdWpIZWg0SXpGbW1pelJYckFJYnZRVFd0YWxuMEVMUHNWOTM3Y3pQcFJranVqcUxxc09ZOHBVZEU3RHhUc0tpUVVDTjRPbGF5cWFoM3VCQVpyN3h5bGZ3cGZja1N3TFZLYWF2WGJjTEhkM1N4NTBMZklJNGRGdkZpQ0k4VTNReVR3b0FSM1o5ODlGVWp2d1NZQlhtd0c0eTlsclVnakI2Uld1bW5XOTNPeTk0RDJjNzNocVFXYTFpR3dCOGJuOU5qc2FEMEZ6Vy1nTDFzcWREbllkQVd0enN1ejRIdGJfNFF6Ul9iampZZHU5UG9ZenZZUm5VaDU3S0ZSSHhjVmtYTDlvakpDVi1CdFgzMW5qOGNMdWNsVmxCT0hxUzY3LWlyYXBqTWdnaEQ1cWVvUlBoWTU5Y1JheVJhZGRvRnhkdXE0TUZaMHliUDVnM1dnRE9KaVlRelJtZldFbkQ4X2s2aDBkUVoxMUUwbHF2U3U4LTQ5TlJEUXIwWUo2T29JUnJCOGk3WGZSbGV3bDlUOGp0SjMxVzdPQnBQNUtwVQ?oc=5",
-          "date": "Tue, 29 Dec 2026 15:47:32 GMT"
         }
       ]
     },
     "education": {
-      "asOf": "2026-12-29",
-      "updated": "09:05",
+      "asOf": "2026-12-30",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "هل يمكن أداء امتحانات \"أبناؤنا في الخارج\" من داخل مصر؟.. التعليم توضح الشروط والضوابط",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNcEFFZ19SLVhpc05xMDBucVppTXI1bmVNT3doV05lTEFyRVk2OVdEX000bUtTQXN3aDNPZm12Y2dtb2JhbUE?oc=5",
+          "date": "Wed, 30 Dec 2026 07:18:24 GMT"
+        },
+        {
+          "title": "التعليم تصدر قائمة الاعتراف الجديدة بالجامعات الأجنبية: 18 إيرانية و7 في مصر وثلاث بلبنان",
+          "src": "قناة الرشيد الفضائية",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UVlBNejljLWYtNnYzREUwZklHSUYyTzNnNy1jR3RJXzFxZGVzSFRxRjM1cTRrUXQtSlBOc1lucGFkcnV3ZHZEaVlfM1pGOTdzb21zY3ptN3l2enhYd0E?oc=5",
+          "date": "Wed, 30 Dec 2026 06:37:00 GMT"
+        },
         {
           "title": "توسع في المناهج وتدريب المعلمين.. مصر واليابان تعززان شراكتهما في تطوير التعليم",
           "src": "البوابة نيوز",
@@ -148,31 +160,25 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRm85OWZjNGxWQVBJU29tZEZIQllqSDVNZUduVzd4RlJSYkJobVhrU3ZMdFdELVhfNGZxNm1qYmdyVzNxamxVVUctRDI3WVNrQ3ZtRDdfQzY1djNJZnJr?oc=5",
           "date": "Tue, 29 Dec 2026 16:40:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "10 إنجازات في حصاد التعليم المصري 2026.. البكالوريا وخفض الكثافات وتطوير المناهج",
-          "src": "elnabaa elwatany newspaper",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOV3ZNaUdDQkgxT3BDQWZ5UC1kTTJrNFFUdUdvZEdqWHN1SVZhZjhtazByVXZLM2hoN005N2FMWjFmX0lwTllIRy0xcm92bl9oTGpYTmNpNVpOczliSGprQldxMVdjNjRjdjR1RVJEX3FjOTFRWmIzVGxPWWEwRF8zVk9XQll0Vnd3MERHQjNjY0t2ZkdyMDZ2YmVoQjdZLXRaZlFTZ0hQbFFSUnRnbmN4ako2aGFfQnBiQ1dHQk5idU9QZ1hfRkVPU1BXOU4taUI4LUdpVFJTYktJMmZFUlVIM2s1alBmR3lIaFNhMTFFVVBzUzlaQjVSR1JwU1BvWjlQNVBBRnNSQm1iS2gxbjdnWE8xaWM1QTg1Tl9KSTVCZ3RzZk94cmdXM1JwNFJVaTB0aW9sdy04WTUxS09CNXZUc29IVHV5WFlBanc4UEd5cDNTLWsxRDlGZC1EZWZUZ0VxMFdKbVJhMVFOc3Vsb202bUNNVWcxSzB5NHQwNkxTbEQyLVRjcDJoaEhicXJjRXMzYUlvSXpvdUNBOVhfZ3ZvdDNxMDhWWnBSLW9oX21qZm9Qa2xlaF9kUktBVnBFTFBHQUdfWHNXRkRTNUVnOHhvR1U4djRScldVbkE3dFB5bkQ0bnNNLUlsUlA0Q192Y2l3THlJUU9WcF9wVjN1b0dZcXFVcTZ0YzF5Z0RXczNyamlEbkxpZ1NfbXd3YUg4OWtEQm5FY1hsQlZCOVRzRWxIVzVPRnZtWGl1UEYtZS1fMGpDdmF0SlE?oc=5",
-          "date": "Tue, 29 Dec 2026 15:50:00 GMT"
-        },
-        {
-          "title": "وزير الخارجية: التعاون المصري الياباني في التعليم نموذج ناجح للشراكة الدولية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkR045aEZhazJoMGRiaVI0dGdHNEhOeTh2NXNJY01rbG96YU1kYWwyVE9tWVYwSS1YbEhBTnc0R0V2TnFicXc1MU5aTnZkVERDXzF1ZWlGNkhqblpJ?oc=5",
-          "date": "Tue, 29 Dec 2026 14:28:14 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "09:05",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
-          "title": "بعد قليل.. انطلاق ثاني جلسات محاكمة المتهمة بقطع أذن محامٍ في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1czl0cmVTMXdmSjN2RE5MWTRMWDZhdkNOd0w4cVZUNEhUb05qZTZ4Ylo2blV3ZTZUWEhBR1d3T0I4MUVBWXc?oc=5",
-          "date": "Wed, 30 Dec 2026 06:44:40 GMT"
+          "title": "بعد قليل.. ثاني جلسات محاكمة المتهة بقطع أذن محام بالمنوفية",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdVNkTEk1ZHVaTzFTNzI5bzJST0pscFJWckFOWXk4WTlXOUNaeGphU25ETVJsdkU1YVdmT0VQUlpoMXoxZnlJd0p0M0ZMbFU2N3BaQnVicHVHcW85bGhVa3JXLUMyQXB0em5XRmI4UUFpcmxtV2dKUjNEaDgzWkVJR0ZnRWl6Q3J6ZWdiLWVFVk1HYzJ1NlJOSDZrRlRkMU1yT1pRNlJjSnF3X1RReEpYanFNVjI1ZUZyMGhBTFU3UmNjend2U0FlczQ5VTRpXy1jZ2pSYk54cW9CeGx5d1RoLVA2Mm5KWFc3WjhZUF9WRnQ4T3NiM0dvVlhvbmFxQzJDWXc?oc=5",
+          "date": "Wed, 30 Dec 2026 07:32:03 GMT"
+        },
+        {
+          "title": "طقس المنوفية اليوم الأربعاء.. العظمى 20 درجة والصغرى 8 درجات",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETjEzNXZieXNqWDJHQUpZT2d4MzJzS2ZqWV9sOHdlMk5kemY1MU1Ybm1GMXFTSW03UHNybnpOV3YyTlJKQV9FOWhxSmk3OEtZclhjYktnTmdjYm1SZWVB?oc=5",
+          "date": "Wed, 30 Dec 2026 07:32:00 GMT"
         },
         {
           "title": "تعليم المنوفية يناقش 5 مشروعات ابتكارية للمعلمين في مجالات البرمجة والذكاء الاصطناعي",
@@ -197,12 +203,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPcmhUeWt3akpicWlaS01yNm5udVVxUUxfTDl3QlpOaHBHT1JmMmkxTmVKLUFYNmMwa1I4ZXBOVl85N3NRQTFITlVISjJXWUFHZ1IwVnZiaDRSdHN3N1pVU29nOFFmaXAySHhLYko4ZFdObXhtZ1pLeFg1Ni1DaU5POU1uTHd4QXQwWU1rbEloamhvYlc1bkwxd1R4YzBXcVlWUlFyMWVUalZfQkY5R2NsZTRNVGZZZXp6WER6WE95N3ljRXAtVWZMZjg3SjZ0OFFIVlJRcGllWmRLdEhCVXM5Qmx4X3dyaF9sUTZRTkdLM3NIU0NzWndtczVyQnM4eDk3aDdCQjg4YjdMQ2V1Si01a215Y2Z3bWdjcE5QUzBNOG5KcFRMTVJqMWtVZEd1TmFHNzg1endmM1daYVEtbk1kM2NzT2lHUGFrTDQxNEpiMlZVdWE0WHVrM01CY1ZFSDRXSFl2cVdYVlo4Z0plOHBNQzRTMXRaSHMwdlJZOGhTWVlMYW5pcENRTVQ1aHpZbFhjTlNzc182YngwVjdlanUtcUxlaW1ubXBNTjd5Ul96YnVZTjJjeVhUTldBWUFQaVczd3RkSTZ1YTZibGNrMUFXOVJvRk9GQUs2bmpLZnZFSdIB2gNBVV95cUxNNDFsQUd5NGpKQUxRNEg3UGgyVTJWQ0RjM3ppVUtUVTZRcnp2NGRiTmJBTVJGNmNuNk1uNlRrTXZxNmZqUnVRT0dicW9OWWZZd1ZwNDFFaTdEN200MEVjc2FEYkZmNXdIUHdKQmhWeG1QM1h6b2RoZGtvN1lYR1k2Q2trNzY0dDg0Y1ZlZGNseExvVUJIMUF2YnJBOGlrMW1nWC1FMVhlbnAxZ1VHa1hEdjZucEFGX1JxWEhMcDlTN0JQaGhpZ1JVRWVfR1FxQk1pNzVMbHp0T29uWXd5ckNGYVduWE4tTFd6NHZPS3pvWnE2Rm1SMm41X1E4NnlXandaVVhtdHlBV3YyY0M1c2E0SVFiUzVIMXEzZnUyV1NsQm8tdUVBcjNsZ2tndTdqQzBaT3ZEUlh1ZHdXU0tjelRiZmZtZVpsZXRnLVIzMF9vZVZXZ2JJWFpkNmQzcHM4N0hGVTU0S0NCM1BpUmNiUU5UUllIVXpHdGpaaEM4SWo1dFM2aTl6ZmJaOVZFdk9JZVkwX055ZmNsZ1h0TmpGTEZWVnZvakEtNU02SVd2SkktRzdIS2JYZTByME5xUnIzZ3N2VXB0akJocTBva0ZSRERadlVWZWNZblJLY3c?oc=5",
           "date": "Wed, 30 Dec 2026 02:00:00 GMT"
-        },
-        {
-          "title": "إحالة أوراق المتهم بقتل نجل عمه في المنوفية إلى المفتي وتحديد جلسة 2 فبراير للنطق بالحكم",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5aE96QTRJWmdoeVhHQjE2ZWdjRWZ0QUN6SS1jT0xzVjVCT29rZmRVVkhERE92cHY2aVZnUGFXWmJWLU95ZUJwcXk2OEN5bUloUVA4ZmN0X185cU9GVWJR?oc=5",
-          "date": "Wed, 30 Dec 2026 01:40:00 GMT"
         }
       ]
     },
@@ -213,13 +213,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6346.0,
+          "bid": 6323.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5554.0,
-          "bid": 5534.0
+          "ask": 5548.0,
+          "bid": 5528.0
         },
         {
           "k": "عيار ١٨",
