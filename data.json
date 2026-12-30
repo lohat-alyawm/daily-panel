@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:48:46+02:00",
+  "generatedAt": "2026-12-30T17:02:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "16:00",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غايم"
+          "value": "17° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -73,12 +73,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "19° / 9° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "16:48",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
         {
@@ -89,9 +88,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:43 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -121,7 +120,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "16:48",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
         {
@@ -166,9 +165,33 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "16:48",
+      "updated": "17:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "لـ 20 يناير.. تأجيل ثاني جلسات محاكمة المتهمة بالتعدي على محامٍ بالمنوفية | فيديو",
+          "src": "كايرو لايف",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weUd0dHc0ZlVyZXVwQ05GM0JNdUxKY24zZFFMUlpXWmY4OVg2X0tNSmo5LWx1N09jMWpWMDNRWTZMWVZ0NWZxN0VJOA?oc=5",
+          "date": "Wed, 30 Dec 2026 14:51:36 GMT"
+        },
+        {
+          "title": "منطقة المنوفية الأزهرية تنعى موظفًا بقسم الدفع الإلكتروني",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45YThGcUVQRjRtek5neTBPNjlzMXQtdHpWNU5HakNIZ25yaFd3S044VkdoX2Z3aHNKbW84T2V1bUctcTEzbmc?oc=5",
+          "date": "Wed, 30 Dec 2026 14:50:49 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UUk01UThQRGVwOXlQOXo5Q1EwWkpGdlFUNXQ4ZXlJbUxELW9KZVJNY2VpbEttSGwyV1hiRGhza3F4ZnBOLW5hNVNiMnJSYXRPenBYUHVXdlJNX05H?oc=5",
+          "date": "Wed, 30 Dec 2026 14:50:14 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية ومستلزمات دراسية لعدد من الحالات الإنسانية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kY0ladkNFOVJUcGV1WlpEcXRyQzJ3UllGbHVWeHZkUGtxWDBQZHAxbElHYmJZeC1FNmgwOXdTUkZ1S0J0bEE?oc=5",
+          "date": "Wed, 30 Dec 2026 14:49:12 GMT"
+        },
         {
           "title": "«صحة المنوفية» ترفع درجة الاستعداد القصوى بالمستشفيات خلال الاحتفالات برأس السنة",
           "src": "الوطن",
@@ -180,30 +203,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1VXg0YnRkUXpjT3NUdnU4MkRjNlFHb05SWE5sdnQ3WGdWQndjd1l4UWppTGh5dVdvby0ycnk4Q0ZPanJtZlE?oc=5",
           "date": "Wed, 30 Dec 2026 14:25:40 GMT"
-        },
-        {
-          "title": "صحة المنوفية ترفع درجة الاستعداد بالمستشفيات تزامنا مع احتفالات رأس السنة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6Mk9mMXczT0tTVW5wRmhGbkNBaVZYVUMwQncwcEVZNzFEdVdBLTZIbXVXWTVkX1QwRUFHV2xwbTZCNXU1Z2c?oc=5",
-          "date": "Wed, 30 Dec 2026 14:04:25 GMT"
-        },
-        {
-          "title": "نائب محافظ المنوفية يتابع مشروعات المرحلة الأولى من «حياة كريمة» | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEYUZZTUJEXzBDTlhmckR0eFN3WFBBeGZ6SUhTT01ONmIyRkUxQUszMnFOQWhpOEkxMVNmY1k5Q0dXcm1oNXpldFRjWDlQNW8ya2N6eVFn?oc=5",
-          "date": "Wed, 30 Dec 2026 13:45:00 GMT"
-        },
-        {
-          "title": "مصرع شخص وإصابة آخر في انفجار خزان داخل مصنع بالمنطقة الصناعية الثامنة بالسادات",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRbVJVU0s4Y3dDZDBnYkJUdlpqd21TbHZYTW1vMmtCRWJ0VFZVdlBydTZKWWtHVE5aOUJOR3c0eXZyWThCalgzZ1NmQ0hsRzdzbTVURlB3?oc=5",
-          "date": "Wed, 30 Dec 2026 13:43:00 GMT"
-        },
-        {
-          "title": "نائب محافظ المنوفية يجتمع برؤساء المدن لدفع معدلات الإنجاز بملفات التصالح",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQWTdtMUk2eUdPVnRib29SRVh0UkU1Nkh6NUwwSkNhek93cHBJVlhsZGhiaGhaVkFwSEtPNlFMOXVPcHRweGx4bW41S0lBT2R3UDdVb2o5Y1NaVllVX3hiRzRVYml0dGM3VU1HSkVUV2hmdlk5X183VHMxVmtOT3ZaT1Fwa2xUSUtiQmNEZEFhUzdmTzJjOGQyMk8zY0J2cU9icDJZYVVZaHZHZENTdHRQUWpBSWdBMnhva2o0eVdSUE1qYlhTR2tUYmlqZ3FTYnBaYXdYdnRMUXhTVmQyQm1oejU0alBJZlpRNDNJbk83SFp6c09XZGFTY3pwRXVXZW9OQVlnZ2NhUXQ2cDlycVQ2VGc3LXpwVzc3WTV2N2U1OFVfamt1ZHVxTUpyOWUwVDVNM3BrM2VHNC1FMjJIZ3Q5VmJLdUVpVklZMjd2OGRKMUVtX0lNRHlTOGpZMVZILUdDcWZ0RnVTNEdHV0gwcHhEVkhSbTJYVUo3Yi1heGdiUFdIOXhVWTk1cGFmRHJnSUNiYVJkaTA0czFZSXNiR2NucFFGTFpYY1oxcGVMbnVPSjMxNHI0NnFYLVoxa2ZDdVY0cEhQdjV2bXczaHZscG94NFlTZzV5dnhfUHdVUjFqa3d3SV9rMldyaVp4QUdvcVh1dE9haXk5Vk9Cd205X1c5aTluR2Yzcl81VmFRQml6bXJDOGZqUmNKdG95WFJpWW9qQXhNLXZlSdIBogRBVV95cUxNcEdodGRXQUhDTHQ0ME1DM1N5SzlMZ1cySlNQZjlGUGh6WEN4dnJhcFJIWUFPX2NtM05WOUY5LW0xS09nRVlBUjJUbUY2cGZpOFpPMEZQaGZBTzlpeUZReUYtUGpsSEw4NklMLXlCdTN2V0U2X2J2Q1RqeVlPb2NITDlZenJ0Vm5aOFluc2V2MGdoak84M1dPZGExWHBnT2ZRNHUzdUNPMTBMSHlydW42VFBIeXlNeDlPMjl1MG92Nnd6dHFKWTRXZGxHZkc1bmR6cUtVVXNRejNGTElPRnN0Ul8yZ2p4ell1azdiU0Vma2QyNVdXOTl4aFdGdnl1VHFRVVR6TklDYWZyTE1BS3c1RFdxT3R6SUhWRmtDdDNqc3pwT2tsbFBXVnVlOWZFZTZ6Q2Zwd2dINnM0VGhBajVsYTRFWVgtQi1lR1dMM1JGbWxjd3piVzRxWkJNNDFOdEdyWktnMHp2RjMwYVZTbG5tWVNOVXYyTlh4cGthWlhhRHBjYUROWDFEUHl5dFE2UE9INklqR3dqdy12R0tRSVc0V2xDbk1MLXhRbGFqWG1VYmt6d2F4QlhIQVZGc01YYjRhNlNEaEtJbkRQNV83MWtHWjZZXzVEN3NDVWVoQ0xwbkZuOFU4bzgyQ1Uwc3pnWHBob2h0UHhTbThqcmludDllU0h5dXpBTV9kazY3NEExOElfdkk1MDg3V3k4LW82TGhWN3c?oc=5",
-          "date": "Wed, 30 Dec 2026 13:33:00 GMT"
         }
       ]
     },
@@ -214,18 +213,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6317.0,
-          "bid": 6294.0
+          "ask": 6323.0,
+          "bid": 6300.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5508.0,
-          "bid": 5488.0
+          "ask": 5528.0,
+          "bid": 5508.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4715.0,
-          "bid": 4698.0
+          "ask": 4733.0,
+          "bid": 4716.0
         }
       ]
     },
