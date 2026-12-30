@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:07:12+02:00",
+  "generatedAt": "2026-12-30T11:46:25+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غايم"
+          "value": "18° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,9 +77,27 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "11:07",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNY0M1dnpzNVZtSG45ZVIwNjUxQ3dJcjd2cnFubzNDbXgxSlJhSk9aUGR3R01xX1dlemlxWlh5aWFEZTNweG5WdFZuNWNqOEhxSUJjaG9MTnZ2ZzJXT1U2Q2c0cmEtZEN3SGp5a0UzSjRNT1BIQjBoXzBwLXR0Z0dFOVFnanptTUFyTkxEY1dOY0puaGFlYkFpX2ZEby12bWtRSUJkZXJULThhM3lrbVUwczVTTEhRalZ2d2NkLWpheGpXdEYwM0RFYUhmazhpaHN0c2lCRUp4WU5nQjNIZm5NWXEtdlY4ZVEwcmtTT2xTNUJnNGpJVDdON2F3QzZBUzlJY1BrZnVDWm1SdnVuVk9wLTZWbkU3bXNhYWduV1FTY2N2ZjBXZkc5OVNjTEF1X2VDb202cTdvRW9OdXF1ekI2TlRHM2lBX0puVWthY3ZxV0pVYW44cHNYdzZMWmJVUzZLMU5QM2k3Y1c3VC1EbVg4TDluN3BmRDIzTmx0WEJtOHhQOC1rejhsenlXUmtUWG04T29RdUxJOEIzcWNXNG1JcVR4SHZRbUw5a296Y9IBpwNBVV95cUxPQTMya1B5aTRqWVFaZlRIOTlLX2liUDA0MHdnQjR4QllyXzNleFFDZUlEWnVsTGRaalctbkJhb3o1M2xPLUxYRlExQ2NnRXdMMDRJNXpCTEZlYml1a0V6R1NkU1hidHdHV3E5Tk9nc2hOZEYxQlJGTmlCUnViemhaWEltbEdOVENmbHROcGgycFlHQ2hHVndVT2dYemhURmtoazJMYnFpN3IzdXpvVUFXLTlrRElDMUlYTWZ4NEUtWm85OVV2OXNyYzNIUl9yZ19CSzFvb05zWWlReGdCcU5fTzRMZTJJNXZSVEdITldGbHE1c0Z6WVlfQktIQ1B4UjJRMndadTVTVzUwdlJTSGdlR3lqUW0wTjZBWWdNT2xxWVZqMUdYMWlwTXdnVk9jWWRIM3BUQ09Na1poTDBLck03eG0ySTMxNHRWYVFYbGNsRGdFNmhXMmJnS1QxRDRsSTBpR1BsZnFfRUN3eVdhY0RGWndFWUJucFNTRnJIRzFQV0dMamNKTTZLTXowZnV1NGtPYUtPSnllR2Nrc2ZNRkVwbjZrYTVRQUE?oc=5",
+          "date": "Wed, 30 Dec 2026 09:09:00 GMT"
+        },
+        {
+          "title": "تجارة التجزئة شريك رئيسي في تعزيز سلامة الغذاء وحماية المستهلك",
+          "src": "الاقتصادي نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcHktd2ZobU9qZ3BtVWxQbzdRb19iVndmNlZ0Y0RxQUMtQWpPUTJzLUZOdDIzeGQ5c1FKSmIyaFZRQkdDV0MwRURwWmxJZE1yU0JLbUZYRkx0QzNvMmh6ZkhfZXppZVMtR1ZrdXg2Z2lLTU1BOVg5R19OQjduM3RGVjQxWFJhQjRRaUFSbURhMGhsWTNTR3FmLWgyS25xblRielFGVUZFYkM4OVFFVGFtVngtYWR6Tk5pbVNvUk0tNXIxUDdJZDR4anRoUkRzUGxxZkxRUm5obTZfR19fNlNTTTd2V0J2QXNzWDBrYkVqS3VkRU5ySEwyTXdlSFJQQVRlQ0F1UEUyalBxRDZvRDdiRTFJNkhGYlo2N3dlSU1lSmlKTVdNcWREQmYzVjlYb3JqUUJxN3NtYVVLa1RWQ2o5NVM5OU95ajNLelE?oc=5",
+          "date": "Wed, 30 Dec 2026 08:16:47 GMT"
+        },
+        {
+          "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aaGszWFp0aDU1bWF1NkJWQ3BaSGdJRzNEWW82WGN6UHBmM2xsaUFZTkNrekRYdmliQ1BCeF8yNjhkNmRWR2Rj?oc=5",
+          "date": "Wed, 30 Dec 2026 07:36:35 GMT"
+        },
         {
           "title": "«البلديات والإسكان»: تكامل الرقابة يحمي المستهلك ويرفع جودة الخدمات – واتس المملكة",
           "src": "Howl.Link",
@@ -97,30 +115,12 @@
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNbzBJQkx6RTVQSnloVjBTZXVkeXctcDNVNzA0TkNxUDkyYmJkSGViQmtkVUxGb1BwN3lKX1VvR0VIZW92eEVUYk9pTG5mWGtGV3pkY0JtSDR2VE1oak9JaVRXdzJ3bU5uYVk1M0N4WHBZRlE5WUVhcF9GNmVrVnIyOTlDZkFaVU5PSGxES0Q3eFhsMHN3SjQ0TnIzSWE5SzVoaWV0UkJjcElUanZoZ2xhSlhFUGhTU0ZaYUk1SlFWNFItbDY0eFpDTXZrWmozQU5hRXNIVnI3NFZPVF9FUnhyQXA3OW9NbUZJRzF4dkcyTmxGUlh6djhrNUVPZGF4TmlmTWt5RlBMTU9LRWFkVzlRZXZzYlNsd1VGMU13SGRNN3YtUXBsOWtlTDdiUU9KZEYyUkp2SF9MSVd1a2wtTmRlTW5BLWpxUkJESEhlcl93S2dWN044Zzg4YWhYSHZjZkN0anoyeUM4MmZiSU1BUnlpUTF5X2t2bFdjOEtvTk11SnNJUlFzeDhRQmdWQ1o5Zm9OdE5SbWE5QTAweUtzSlVwdUtyX1ZLNzJMSWkxUlkxRGVZVjdsLW1ZNWMzNU5sV1RzYzMtRlBn0gHLA0FVX3lxTFBSSnlzZVJNanBrXzktMDdqcWVXSVJYVV9yYzgtaHJ1Sm4wX0pSbDdWcHJQOWRuMFdfUEJqSFRFczJhR3hsTnBEdnB0RHFvWkRqT2FERHpVWXNJTFdKYzhUUXl6bDlsQ3FOUTRLSDhLeUtwWFdXb0xIRzgwb2RBME1CeVUxM3RyUWJpa1lILS1HYmhIWTJYVWxQczF3MVNFQmdEbzdYdlZfV2dZTnNKLXlEdjlsT3pzYXZyMEZ2MVc3R0NQOUtYNlplTTZMb0JoVktzRm9DQ0RudElWbnBUMGxqT1duM29vdmNmYkNZc1NTRGZvcG5kUkdwWW8xM1pxZjNyai1yc0E2LWhodm1ZTXZ2YWJiWGNvOG9sYUU4YktSTi16U3dsb3JkRmtvSTBqVDFmYjF2NHM5VnF1WGg3b1N3Q01FeE9Od20yYkhUdGRyY3FaRjNxVVBUUXluT3l6YmpsMHpoZzlVRDRGcUh5SVg1OGdHaG5tdG9SNHlqa08tenBaR2NQb3RkVF9fOFNfVVMxWmtoaHdoMXlrRnBaQTFHY3ZGemRZQVp5YnlMbU5GRzFrQUdsYkNqa0VhV3l3MlMtTmRNQ05LYWozYw?oc=5",
           "date": "Wed, 30 Dec 2026 01:17:35 GMT"
-        },
-        {
-          "title": "د. أحمد الجعفري يستعرض أبرز المستجدات النظامية وأثرها على حقوق الشركات والتزاماتها",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91TXdTdFVSME1HUTBZVW9lVmNnajItZHNmR0wzako2SEc3M3lYS0RtQ2VjVW1CdERQTlBjSTlIWEx0Yjd0SlhleHFrdEctZw?oc=5",
-          "date": "Tue, 29 Dec 2026 17:57:24 GMT"
-        },
-        {
-          "title": "رئيس جهاز حماية المستهلك السابق: الوعي بقضايا الوطن ضرورة لمواجهة الأفكار المتطرفة",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWc25jRlZjU3NFNXhmMzNpRmU4SEhjbmR1N0d1bmZsRE1Bdl9RdFZScHFQamNaNmJ2clZNRGdZemdEaWVhUHVNMFlxU3Q3R21wTWo1dkFaeHdWVENu?oc=5",
-          "date": "Tue, 29 Dec 2026 17:06:59 GMT"
-        },
-        {
-          "title": "جولة رقابية بسوق سلال المركزي ببركاء لمتابعة الأسعار وتوافر السلع - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
-          "src": "Shabiba",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNbC1rNXpSVmhzSTNqbE9YSF9GVmVTXzNsZjZ3bmx3RDE1TVotUjBCenpna1ZrUDJkQ3k0R2U3aDJOTWRVQVU3SWhxRU1IenRuN0E0S0x5WEo3eFplSkhkNVp4V2J0NGlzdF9JaG5oYnRNUE83RzUtYUt6amQ3UDhmSU5YQy1mcXNlQnpMNVUxWE5nNWRrMVRVZGZlS2J3LXJzcFBLMHdya0FXMHlfaGZ1TWZwUzQ3aVdmQ0sxVElZaDRVYnZQamtIbWx4QTJVVjN6cEdrODBlajdEQmxIZ2QwcHZuZlZWenRMTy1MZV9wd1hjOHM5YXRGLUZrRDNQNE9ieHhULXg2anhSdm1SYjQyeWswTFR4LXpFRzVzNEpuZkU1Nk8wQ2dydjQ1TjN0Skx2OXlDTmJZSFJReFczR0dWMFo3QjNpaVRxVWpRTjEzUnBKZXJJQmFvdUhJN3pUazZuVnhka2w2TDZVSVA3RDFocExZcjhPQkRzamxneVNldG5NTFpZRUZHUHVQNUEtVk5aTmNRcmdnQ2dPODZUWDNoQTJRSEJfbXBjVG5oWGFMTG1WZkJUSV81WmJjWTFSajNfalNHSUZmWHZlYVF5VTZSRDYzamk4SlNsZjFQRWtVT19RY1JxWWoxTVN2akhEQlpRbkRSZ2hwMnZoTmhoaGNYUUgyQjF5UHpOZDZXMURpNA?oc=5",
-          "date": "Tue, 29 Dec 2026 16:45:30 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "11:07",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
@@ -135,12 +135,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNcEFFZ19SLVhpc05xMDBucVppTXI1bmVNT3doV05lTEFyRVk2OVdEX000bUtTQXN3aDNPZm12Y2dtb2JhbUE?oc=5",
           "date": "Wed, 30 Dec 2026 07:18:24 GMT"
-        },
-        {
-          "title": "التعليم تصدر قائمة الاعتراف الجديدة بالجامعات الأجنبية: 18 إيرانية و7 في مصر وثلاث بلبنان",
-          "src": "قناة الرشيد الفضائية",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UVlBNejljLWYtNnYzREUwZklHSUYyTzNnNy1jR3RJXzFxZGVzSFRxRjM1cTRrUXQtSlBOc1lucGFkcnV3ZHZEaVlfM1pGOTdzb21zY3ptN3l2enhYd0E?oc=5",
-          "date": "Wed, 30 Dec 2026 06:37:00 GMT"
         },
         {
           "title": "توسع في المناهج وتدريب المعلمين.. مصر واليابان تعززان شراكتهما في تطوير التعليم",
@@ -160,49 +154,56 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zQmx3ZGdBY0pwZzFjU0gtT2NGWU16bS1CM0ZtYUlmVWxfeFZCREQ1VUQ5ZUllRGJ1TzNDNEhOT2FTN2VudlE?oc=5",
           "date": "Tue, 29 Dec 2026 16:58:12 GMT",
           "tag": "بكالوريا"
+        },
+        {
+          "title": "من البكالوريا المصرية إلى إنهاء الفترات المسائية.. 10 محاور لتطوير التعليم في 2026",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRm85OWZjNGxWQVBJU29tZEZIQllqSDVNZUduVzd4RlJSYkJobVhrU3ZMdFdELVhfNGZxNm1qYmdyVzNxamxVVUctRDI3WVNrQ3ZtRDdfQzY1djNJZnJr?oc=5",
+          "date": "Tue, 29 Dec 2026 16:40:00 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "11:07",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
-          "title": "اليوم.. نظر ثاني جلسات محاكمة المتهمة بقطع أذن محامٍ في المنوفية | بث مباشر",
-          "src": "كايرو لايف",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TYXMyMk8xcklZb2QzNFl0enRPbHR1cmJYSzQtQUZGelo1cFdCUkU0T1V3QUdVc09iU19lZTVlc1E3UWZtaWM3OFVBSQ?oc=5",
-          "date": "Wed, 30 Dec 2026 08:37:19 GMT"
+          "title": "صحة المنوفية تعيد صياغة مستقبلها الطبي.. بصروح علاجية تتجاوز 5 مليارات جنيه",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5TnY0Q0lodU1oSkpQOVJfM2tiSDJSRG1idExNMWFVLXJHcV9Yb1hzLTNfQWJFcGJqb3JZWWNZM0ItYm5zUjVVMXNubjZzZw?oc=5",
+          "date": "Wed, 30 Dec 2026 09:32:50 GMT"
         },
         {
-          "title": "انطلاق ثاني جلسات محاكمة المتهمة بعضّ أذن محامي المنوفية",
+          "title": "صحة المنوفية تحصد المركز الثالث على الجمهورية في مسابقة الأمان الحيوي «حماة الحياة»",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxOXpqM252eUUxV0ZzaWpYUjZ6Rm8yU1g2RzE2dFlKU1ZSRmdWd0oxX1V6TmwtRTFkdTctcDczWjduZUVmVFE?oc=5",
+          "date": "Wed, 30 Dec 2026 09:28:49 GMT"
+        },
+        {
+          "title": "محافظ المنوفية: 323 مليون جنيه استثمارات بقطاع الصحة خلال 2026",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KUkk5Njkxdzg1LUg4U0ctNTBhb3NhUGlpOW5IbTE0N1lzQmdTX3ZObm9vT3RPdG8wRXFFLXFDOWNrTGZ0c1poaEZqaVNRS2Rra3c?oc=5",
+          "date": "Wed, 30 Dec 2026 09:23:31 GMT"
+        },
+        {
+          "title": "غياب المتهمة بعضّ أذن محامٍ عن ثاني جلسات محاكمتها في المنوفية",
           "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPb0VPYmlBNFdOZE96MFh6MWt5ZWN6ZnBQMzZCZmhVTUhoRFFaS2UzRlBMa3kxOHlpQTd4TERKRFpLdmFPdnJsdTJPaXZOM2l1VlJxN01Sa3lfbDB1RkV1MWZkTUpweGEzSWRjUUxVNTFLWnVtZnQzQXJFajdabWU4R1MzY21raXdSbzRGaC1VZTQ3eVcxNnN1VXNIMFFuTVRJX3BaZ1BZakstVG5PV0VEV2Zadm9mZmJGcVFJaXVqeEE2cHJ2UzNHUURTUjlGNEJ0ZFV2NmJoejV5X1lhOEcyeFpYOW1VMHZHd01sVGtaQUs2Wnp0N2V3MWhGaF9MUV9uQlB6RjFoSkl5THlPdEpqVUpiQldfckZmS295WE96NHcyWnpvOVBXMnpIRGJWRGtleGMxQnNCM25PSDRMMUFrUlo5NnhQOE5YQkdDbWtUZ1VoREJXRHFiTVI5VUpFem5KMFh6aExJYmh4Um5Va25mZW9SdVpzcWYyMG9KMW9Nb2xBQ19GNFNEU3hxaXhyT3l5YmNGRVlXY2hqQnJfcmMzcURNSk5KZEQwTFNHSlh3d21uMk9CQ0RReGRjbm5XQWNXLS1wZktldWNGVmlaYU9lOWU3UXR1NF9qOUpFZEpKRDA0QmlkZ0QxSFBwUTgybTVESE1jaENkM0NJYlHSAYAEQVVfeXFMTUczODZzLXFUY2ZueW81aGFjemVRbUV4LVVtVmVVanJDQzlvTUtMVENKMTJoMEFtTHF0VXFkaUVIVmY4V3o0SzEzM1QzUjh6V3JldVlxMVFoTUtQTmtOVWxUV1NWbzEzLWVuUDNVMjk3eDZqdkczNkNJM2V1Yy0yQnc3UjhaNTNDTk1CQ0dMLTJ2amo1Ym50OGUwaWYwRGZJZkpSbXhZTFg0MXFnd3EzelNWMW11RWRQLTlsOENZLUdub0pNMk9wNlRMYW5RRUdSOTdCbHdQSEw5d0l0YWp2dWJISXV2T0pQM05IalNCWHR4VGJEVk5jMm9XZEF3aF93T2dDdGlhbkxjNVpQbDBvNm9MMmtQT0Q1QS1qb3NnMDBON2RWc0ZadU00Z2dtZktudHlyajhpWW1EdGlVSnBjWTdkMHNhM1I4OTFqU2FOV1Voc3R1aXJkM05JNG1VWEVuR0M4YXdWeWNSYkU5cWM3ZXdkeURlbGVrMXZDN3plTWtsSE5yeDd1WVp2bjhOYnhXdjNxYkJOXy1ndkV1Rmw1TlQ0N0ZCUkRQSk5DNHdSYlphdEJRV0JpYUlZYklzbUYzMnRWQi1lWDIzY1R0cDhEV1h3NzREYU9vbXczM0FNbWs5LUIyX3kzTlB6bXJ6SzZpRlRPNVZVQ09lckxGOWptSW4?oc=5",
-          "date": "Wed, 30 Dec 2026 08:33:52 GMT"
+          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQbzFvQ05JUHF5cE1DTFFtSHpJaklWeXc2RU03QlNaRktVMnEzTEprV3ZKZzlEaU9zSnBXd3Z2dk1jLVNJQkVHV0x2cWExMXlsYnlLTmV2N1N1UDJ6YVR4Vm5kbU8zNjZsTC1reGI4WWNXR3ZiczZaTGR5YVE5Z3oySVpuWE12NW1ZQ0NtUTlsNHllRVpOTUMxNzlDU2Z4NkxTd2xjd01iQ1N4ZWY4ZVRFdEJzTlQ5MHNmUG45R1dmU2xhMUpWd0ZMXzFhZTRKZnRXbW5BSjhHV3Frb2t4MmdRZ2R1cGRpQzR6b2hreWlpQVNvWmFLeFBJTHVndFdyRFdpZHBydW5WUU5weW1fSUg1cFlzOGx1ZkNvOEZNTWhDcGlBZVRvTDd3blJ2QkdOTHJSeWlhSXJGZEpPb0g0WkUzT1BkZEh4UTdTYk5QNGxmaXY0aThRS3hmaHhmeEx3aWplY2JBY0U1cDNSdENxbVc4RUozRDdiM1FySWhRckNUa0hKTm5PdGlrN2ZPVVNubWlWS0FLbVEzWHR2ei1BbjN0RkFxVFdyR2tkMFdnaVJyeWxnb0p4eWV1cjNIeUpFOTc5VGVCQ1k0QzVSVmRYZUtUUFRKRkJjQUZfa1dWcHEyS2ZwQnVrSWRlYmprQ2NOamVRcXVsLXoxWEFlM3M1cXRBOHpSOEJPa3lkeUd5N0hiUThna29GOHfSAZsEQVVfeXFMT3ZYUzBYMkdGMXNncjhsS1gzWGpBb2ZTdWNlS01WcGVWaFBoY1YwMzdvN2FMM01hYUJXTjd6dnVkUDBDVWZmbnVSczByLVFyZlBuX3RyTTl4cUcyZ0g5ZWVQZHlCNGNLMmFKeEM4d05NRTdUSzJSa0JyZjRfRzNqSWNteFhFZVltZS0wUzB4bk1MN0NRRWNaYTFyNnhBZXZ3b2xLc0Rna3JGOTJLT2FEbTNpTTdMNm5RRWJhQkRHR3dFWlU3LWlMbERjMjJwd3VwU1MxMHJIVjlnbkQxWUVLWXdmdVF2WEVZSE5NNm9tYWMyOThLVU5jMTBjQzIySjBjMWd3MmVGUXp0aHhWZHFONU1mc2pqR1BnLVFSaG9YSDZ4bGhYS3pDakVJQ1BJbFVKRDJmZy1wa2I4elVNenUxU2MzQjVJNVFkWmo0N2RwSk52WmRvbnBZRmhfbmhhcldUV3dLUmt1SVU0ai1WOXJ4X1ZiQktvX2xHd0ZxYWRQTElDOXlRYWN5VWdTTV9Vc0t5VGR2MElHVEFJa2hKeEZUSGozTnpabm83RHpLTUstckFORXlFcU1vN2xUZHVEN0VDUmdWMXBfZUwyb2lTUjhlcHJTZGNkMHZOaUsyclo3QWJIR1hsQWZiMDROcXozVkZNYy1VNDMzN3g2bmhNeDg5VmpEMlVmT1plektZbW5OR0hXU29CRUctdmNrMWs?oc=5",
+          "date": "Wed, 30 Dec 2026 09:18:50 GMT"
         },
         {
-          "title": "بعد قليل.. محكمة قويسنا تنظر ثاني جلسات محاكمة المتهمة بقطع أذن محامٍ",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyd1dSeXNvMm12ZkMxS1pkbFpFaHYwNGNQMldHbHNmM3c2SnpJTjBwX2EzQm1OcTRxR2Q2amhva1QwdzBIUEpB?oc=5",
-          "date": "Wed, 30 Dec 2026 08:29:00 GMT"
+          "title": "باستثمارات 686 مليون جنيه ومشروعات تتجاوز 5 مليارات جنيه.. المنوفية تستعرض حصاد تطوير القطاع الصحي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5nNmpEU3ByMVFON3luQ1k3UXFxUjVHRWwzYjhFVHE2SmVLakt3RWN3SWJPaHdyeWlwdk1YWmtHR1Y1WGxINWc?oc=5",
+          "date": "Wed, 30 Dec 2026 09:18:19 GMT"
         },
         {
-          "title": "أسعار الخضراوات والفاكهة اليوم الأربعاء 30-12-2026 فى المنوفية",
+          "title": "323 مليون جنيه حجم الاستثمارات بقطاع الصحة ومشروعات طبية كبرى بالمنوفية",
           "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOOVpVRU8weGdVdThIZ19RdXpsd0lIazBQMnBfelVVYW9xYldPLVljN1U1R1haQmVwMkFWQXRTY1pnRU94TFh6eEpNdERwOHhYbnltUHhUUXhQVF9Bb0lPYVdYdWR5MGNJV1RyZVAzTmN4c0xpSjRrcGxDQWhQRmxNWnVJTEMtV1ZORHlaWVpsVHAxdlVaV1RNWTBLSWZ3aF9FVjJTcEJOT2JNU0dHeF9jU1V3bzI0Wm9PM3FROXAxMjU1TG5fTXdHbk85Mk9IU3dnZHN1VzBCTGFZbnQ1Q0FHV0hobUNWdDNhV0JxaDh2SVoxdk9MNnBxU1JyNDN6RFpyZ3ltZHJZaUlqY2RhRG02YkkzN1I5TjB1VXJwcW02dXBOZUV5cHcxTXVVRzV2bTI3NUhsNUtoTUYzRlZEak9mSFB2eXpmTWw3Z25xckY5R2tqOGlZVzljcS12OWJyUy03NkRGV0ZkRmFGRzZaREtMMktVazRCWDY4NnhwM04wRUtkMmpXaXYtb185aDBWZG1PMms0Zm9fYVBtNWZaNkRLYmRkc1ZIRzZyVUkzV1RBbjhSbUZtZFNXSWtlOEE5d3NqT25uQ3VsR2FrWHkwSVFUdEhtT1VidFA1cVHSAdQDQVVfeXFMTkJ1dk5LTndmU2dJdGZZVUhWUHQtYTlNWXZreWJJRXFwNjEtelYwWWdteEtWMkFObVM3bHNMR1NjNlJET3NrcXRfYkZQSG42VW0xU1J5YzdpR2t1amVUQ0VBbzFPQnpmeWFMWS1TaGxzOEpGQ0VYRU1GQ3BiZjBXSlFONVBINGtKVFRhX0J6c1ZyOVJWWWFsNjh3RWxnVVFfSG1ucGJhYnlMODFJcjYzbWc5RGNZa3Y3ZUpwMDZ0bW9tSGpSY1hVTXpHSWdod1NpMS1OZnFfUlU2M21rWGV2S2NjSXVHcWo0UEUyTXp6TFpZVDNVNWJvVUZ3MUJFVkhGSjlmRllobjdPNi1XeWZzSm9Sb09paS1ETUFrd2laQ25FeXU0ZmRFQUVleHF4dE5wT1ExakV0aEYySy1IZnQ3eGwzVUU5QjZLMjlRZmRKZmVfS3hXWXkzaU1ldTlHT2FWbkJIVERObjA1SlJoZV80RGZrb29walpubEZSd0FodjZkcmxja2VnOUtkY2ZwRFVlMUtNVW1LSnpZdXRRcjR3aEQ4Y2J5Wm9xQUlzcHY1OWpacUVtb0t5WVRDZmdlSk44ZTVkbUlURFpkWW52YlFGZ0ZsZ0pp?oc=5",
-          "date": "Wed, 30 Dec 2026 08:16:00 GMT"
-        },
-        {
-          "title": "بعد قليل.. ثاني جلسات محاكمة المتهة بقطع أذن محام بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdVNkTEk1ZHVaTzFTNzI5bzJST0pscFJWckFOWXk4WTlXOUNaeGphU25ETVJsdkU1YVdmT0VQUlpoMXoxZnlJd0p0M0ZMbFU2N3BaQnVicHVHcW85bGhVa3JXLUMyQXB0em5XRmI4UUFpcmxtV2dKUjNEaDgzWkVJR0ZnRWl6Q3J6ZWdiLWVFVk1HYzJ1NlJOSDZrRlRkMU1yT1pRNlJjSnF3X1RReEpYanFNVjI1ZUZyMGhBTFU3UmNjend2U0FlczQ5VTRpXy1jZ2pSYk54cW9CeGx5d1RoLVA2Mm5KWFc3WjhZUF9WRnQ4T3NiM0dvVlhvbmFxQzJDWXc?oc=5",
-          "date": "Wed, 30 Dec 2026 07:32:03 GMT"
-        },
-        {
-          "title": "طقس المنوفية اليوم الأربعاء.. العظمى 20 درجة والصغرى 8 درجات",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ETjEzNXZieXNqWDJHQUpZT2d4MzJzS2ZqWV9sOHdlMk5kemY1MU1Ybm1GMXFTSW03UHNybnpOV3YyTlJKQV9FOWhxSmk3OEtZclhjYktnTmdjYm1SZWVB?oc=5",
-          "date": "Wed, 30 Dec 2026 07:32:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxONVJXR1hzN3o5d3VWbkV4bTdlZlJDd3J3VHZPdjg5S01XSWg5UWRJUVd6RFgxSzVwQUt2NW5RZlpTNmZTbXdjd3hfaFRSMTZOdWZzZ2ppTVJUUVM0Y2YweWpDbTBldWNLR0hJdnluZUNKZ010eC1IWi15dVBwa1FvZGtWSk1lQzVTR0FIVUJ0WE9HanlUbjRVRjQyeVhlSHhwYU9XTGdzT0d2NUdZaVNQVEwwZjY5VUlDN3NycmM4cHpKZS1OdUlnU2YzNEdGa1pPRkZsbWp2a18zYVFrMnk4aDJGNTRtYlZpV3FjYThRNkFYblJVTC0ybGFFS3dDb21yNUwzM1RxWVhFWWN1OUNlZV8tdFlRLWRSd3hFUXVaOTRsMTRzWTVOaWpld3J2cGxHa3BlY3dFNEZZN3R0M1lmN2ttdXlTdVE1V2FhV1JXMXZiZm0teGRPWWd5N1VSM2d5MDM0dmRFNXcwdkZ4SE5veW11V3YtLVVXY1hMdzdYY1RqbEV2OTNaR3k4Wm1lWENjN3hZdjRJY0h4RFdqUUNyM3BxOElsUmRkN3VxekhiTklfVDFtX3pZSGRpRW1XUW1ycHFOWHR4TU90UW5XVWZJUHljck92cVpvbTZRRWlha1VJTnJob2RjMXFWNjlyRHlHb0Fj0gHuA0FVX3lxTE1DcWtvcUFCT3l4NUlTcnlvS2JzZnhyOE1IWEotdTk3ZWRXeDk3dS1RRV9manh4VzFxWFNWaFNkWHlicmRXUGxFZUlIQnhLeUt3MEJtckNkbzVhWk9JeHFMM01GV2tpVWg5ODdidUxKRVJMOV9sSzJVT1dvQk1YMnI3Wk5SMU85MjZGeEhBOTBISHlqckdsRHVnb3lxd0JEMzAxcjBTLTR0c3VyNWk3bVF4aDZBalVHMV9WenV6S1RRQlVEWVVKaDhaVXdIaXVjZWUxNzFOY0hHUTBhZW94Q1RSTFhUZFVHZE1SRE5vbE9jUVpmNU8xQk1sbVNvTFRZdWZ4N0hqOHkxMmQwWnh1dTNEYXRLVmNwdXNFY2EzUy1oTEJJT3BybTJLQjBJTko2T0laTjNjWDhfVG9nZGowODVUOUpYbnFoM0tKNTQzckU1amZKX1RTMGV4dXFWbWRkVTVrSWRTSUp1VklWU0dUa1FlN0x4OWxSUzhrZm9RNkxUZmRVWVNOd2NkSHdvS1hjaFBkNXdmc0hQVDcyYS1DX2RJUzhUMjJsbUdQYjI1Mlh3YUx5SnVVcGJlS3RkTHdFMmFncEJNWXhZSnluUW53V0ZleUtlMWRGdXVJc215X0RFXzBKSWxqdHJMMXdCcy1R?oc=5",
+          "date": "Wed, 30 Dec 2026 09:01:00 GMT"
         }
       ]
     },
@@ -213,18 +214,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6359.0,
+          "bid": 6325.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5554.0,
-          "bid": 5534.0
+          "ask": 5560.0,
+          "bid": 5530.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4750.0,
-          "bid": 4733.0
+          "ask": 4756.0,
+          "bid": 4739.0
         }
       ]
     },
