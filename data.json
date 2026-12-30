@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:39:51+02:00",
+  "generatedAt": "2026-12-30T20:06:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "13° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "19:39",
+      "updated": "20:06",
       "source": "Google News",
       "items": [
         {
@@ -120,9 +120,21 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "19:39",
+      "updated": "20:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "الحكومة تطلق مسابقة \"جيل الجمهورية الجديدة\" لاكتشاف المواهب",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
+          "date": "Wed, 30 Dec 2026 17:48:42 GMT"
+        },
+        {
+          "title": "متحدث مجلس الوزراء: إطلاق مسابقة «جيل الجمهورية الجديدة» لاكتشاف المواهب في الثقافة المالية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QU0tSYjFDRkhPcHFxVGtUbnZqY1FCYmJSTng1TmxRR2plM1pNcVpYTWRNUFZWT0hxLTNVbU42NlRUNERWWm5jUmFiTlBFM1BjZURCTjJCR013ak9DTlVv?oc=5",
+          "date": "Wed, 30 Dec 2026 17:41:00 GMT"
+        },
         {
           "title": "الحكومة تتيح لطلاب البكالوريا المصرية التداول الفعلي بالبورصة من خلال محافظ مالية",
           "src": "المصري اليوم",
@@ -147,28 +159,20 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxObm5OaGxIdm5HLU90MXNneHg2Tms2N09weDJ0Zks2d2xEUkdxM2pUOXlqMnQwSmM0eU0wSHpBSEFtdGtWUmJ2ektuTmk3MmJCUHYxZC1Ha2ZVcWtTdlR3dTNPVE9XZXNzMlctMERFbVgxQ0pmdmJpWHh5UzBZM21hZ1lsWG9jaFZnVFpuTzBpek5fZDlleVlFUWh4WFJaaGhuWlRxWUZHRWlsbmtFQ1BVLUNKdmFnaGpaYllYRlQxSF9nVEZ3Z0k0dzZGN2N5VlYxbGFlV3l4d2V4WV9FbnVSTEFXVkswTEQ0ZW1FeDhfeDFwYnhqa0FCMEUxUFhzSHlyVHBtdzhVZ3NGRElZd21wU2pWM1I1bmhiYTdEX0t6YWRBMFIwNmdJdmtsdGhDYVhxRmdtRzNuUUtRVlVyQ2lSUmNjNmxWZzd2NkNJT3hQbk9pb21xNnp5cng2VnRJbktQWWhnX1I1TGhRVFVBX2FMS1QtNUxOdTJUdmRvQUFPWEJoR0xCeXl5SmdkZW1xcEE3akFoUkw3d0o3UVBLSXBTSkdlUUtGM2VQOHdXUE1oX1g4ZlROVFJqcHRiRHRESkhMcVZUYXVPNWxjNE14ajN6QjBHN1BBNzFYYjZxb2ZhQ2lvcDNRMlpWa2hyRUU2NmNCZlBSa29sTGFUbFR5OTRnM2tRME9jc0UtQ1F4d0dOVkNWMnA4aUk4cGppc1o4Qmx5Qy1OTkliaVJsUkJ3N3NFVmtvWE9nTEhub3FUdkQ0UmNSeEVfRVI5QjhXWmp2SElKOExkUnVXWWlEajVEZTJUVmhEbkdrRDE4Vk1zdWs3VmVaWnJ5aFN6aUloV3cxbW55d1Bj0gGIBUFVX3lxTE1uaU9pQXZNV1JOaXVQS3dqN01KTTJ0aGpER3VBbHdHcG5VblQ2YjdZdmZ1eE5BMjA3MUN2V1gzeDVUV3dTX0ZHaHI2TWVpTkJPZXIyWVBLTm9seUpGbi1HTlN4RTBjVWdvaFJlNWFIbUVRTXliVHZibnc5WlRuVndUbm1OQU9wTFlMYWJyaTdhXzQ1UWlBVlFrYmFNTFVESl96MWRQcG41dDA3OWR3Z2ktNmJKVmlOd0lnUHRDVENyem1BNzhSX2Zab0FBS2VEbzZjb19iX2pTUjcybmVwYmY4c1FRVWZvbkZGYnNqTTVlaENhVTZUZGUxMGlNMkk3TmVNX2NKQmRuR2pKTWRtRmhWUHdoNHo4anJ5bDN4TnMwVExFbkwzRE9nanluWW9heWdmWWRRdzNVSXBoWUVpcng0dmVJTzBtSkF5a3NocFI4cFExTlcwTThxbGVjYk1NZVA0UEpxd0tLemNOYUJtb0ZiSDBBa2ZrdmdlOTlxckU5bElaWGdNaDRfSlJxSmZFWU1sQXZ1TDZDSkkyVVhDNGd1RXljbEJuaExIMzBvWWxMbTdBaUhiY28yWjFERlUwd2hMOEQ2ekJBYkJYS3VxN2tqc01uZ2ZLWGY0MlNIOVNxOVNpQWljQ3BHS1JUU1ZOMmVQSmhvMmlMMWVJZlhSR3VUWUM4Sk1fR0pibTBFVWw1Nm4yczNKM2RzTHNhSnJvZUZvNXNQU1R2NkZJMDgzOEEtMXBYOGNTeWFpT2k3LW1zWmlFUl80bWszTkRPZUtHa0lwcEU1RkxOVmVLRS1FSkhkN2ZRMjRwdDJmS1RLSXE1WlVyVVlkOUNSWDlYeFFKSHo0ZHlNel80MA?oc=5",
           "date": "Wed, 30 Dec 2026 13:00:53 GMT"
-        },
-        {
-          "title": "النماذج الاسترشادية 2027 في مصر.. موعد طرحها ومواصفات امتحانات الثانوية والبكالوريا",
-          "src": "شبكة رؤية الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY0N6TkhaN0pNRk9UelM3cTUyUGEwYXlBcF9qV0VkemFzUW9paG96bjhmb2dFM1R1N05vTzZ6V0ItZlJwbi1mZUZEWTVYM2ZRVV9CNzhEZDFPUjhNd3JKVHJPNVhnUWdnYlVqR0pBT0xWSFdnc3ZtODEzTlNRb09sdWNHWWJhVmhERUFoRElLZVpscmJiQ3lsTjZsenJJZUtGNzBGajc0c1VndFlQTk9SdmtySGkwakw2ODdWT3VXczZ4V1JxUHJCZUx6c1h3SUExaEtxVW9tbDhoLWxFbk5LWWtNV1YzczdPd21zWWlHUkpSUEVKdlJGLVhpdlNHM2hVTDcxb2lnME9Ua3dsOEpWbmxUUXRWdEJ6V3pTYUZHQ0dESmUwcFFRYm54VTNuY3lDYWJjbTM0azFLNnZWSzlLR3RB?oc=5",
-          "date": "Wed, 30 Dec 2026 12:54:55 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "مصادر: بدء تصوير النماذج الاسترشادية لطلاب البكالوريا.. وإتاحتها على «مدرستنا 3» خلال أيام",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HRTJ4ZnpHZmFZNU1rX1ZwVktMV005NUlYTmxNVkUyYk1HNnpuWUpTS3hNSmRqMEFPc2p0bmNUQ05YbDJBWFE?oc=5",
-          "date": "Wed, 30 Dec 2026 12:49:11 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "19:39",
+      "updated": "20:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "مع بداية العام الجديد.. محافظ المنوفية يعلن انطلاق مبادرة «خدمتك أسرع» لتقديم الخدمات الحكومية المتنقلة بقرى قويسنا",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oWm9ERldWRHNNMjA3enVGcjlLMTd0U2E3OUZGSDNNaVpBU1hITTJ6c1VmRGNIVE5YNy1UR2NiRkU3TkVKNEE?oc=5",
+          "date": "Wed, 30 Dec 2026 17:39:16 GMT"
+        },
         {
           "title": "تأجيل محاكمة المتهمة بعض أذن محامٍ بالمنوفية إلى 20 يناير.. واستدعاء الطبيب الشرعي",
           "src": "المصري اليوم",
@@ -198,12 +202,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vQThVZFZfd1I1WXVZQk9ScGN4RXNqT0NtSldXbVVzNmM5NU01ZXppLXdDYUlMM29SbjlLRkNHc3hkOG9MLUZr?oc=5",
           "date": "Wed, 30 Dec 2026 15:20:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية: تأهب ومراجعة الطوارئ والمستلزمات الطبية لاستقبال العام الجديد",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOM1BuLTM0V0FSLUt1bHEtRmpFRktfQzBzNWUyZWNUdm53Ui1RWUJSYTg3WnhCa2tOYXBRQzBRai04SVF0MFNKSVN3a1J5eXRfLWNVc3ZhYTdVMFJ4MDhSX2xYTkFOeFVMbE1uYS1jOXlmTWJTNDE1cS1GM0kwQ0ZsdnhkSDJfWUtjOTVfQU9SOVF6b1VnMWEwZG5IdWRCVjg5dG96SkdlX0p5X0tHb3g2aEs1OTZOSTdtY01na2JSaXlHdGlfbU55Ymk0R0x0R1ViVXNZNGRac3BnbUk4NGNWZW5ndTl2OWo2YW5Tc2FIWVktaVJWWTdNV0t5UFp6aGFQd1BfaXFhTVJQdXVURHl4N1BidjB3R19mWExpamR3eks3eGtDcnZEVzhvcjlVc215WXRIWFlXSGNMeVNKbXc2SEd2YklGa3dmZDdxUDlwOF9iXzE4akhYTmVQZF9lb0MwbzBkYWdMTVdxU19tbl9SMnFaLWJyQ2FMeVh0bm5R?oc=5",
-          "date": "Wed, 30 Dec 2026 15:06:28 GMT"
         }
       ]
     },
@@ -219,13 +217,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5515.0,
-          "bid": 5495.0
+          "ask": 5511.0,
+          "bid": 5491.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4722.0,
-          "bid": 4705.0
+          "ask": 4719.0,
+          "bid": 4702.0
         }
       ]
     },
