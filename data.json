@@ -1,63 +1,27 @@
 {
-  "generatedAt": "2026-12-30T23:36:00+02:00",
+  "generatedAt": "2026-12-31T00:07:07+02:00",
   "sections": {
     "matches": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "FilGoal",
       "items": [
         {
-          "t": "21:30",
-          "home": "فولام",
-          "away": "أرسنال",
-          "comp": "الدوري الإنجليزي الممتاز"
+          "t": "15:00",
+          "home": "الزمالك",
+          "away": "الشرقية إنبي",
+          "comp": "كأس مصر"
         },
         {
-          "t": "21:30",
-          "home": "كريستال بالاس",
-          "away": "بورنموث",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "21:30",
-          "home": "كوفنتري سيتي",
-          "away": "برينتفورد",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "21:30",
-          "home": "نيوكاسل يونايتد",
-          "away": "نوتنجهام فورست",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "21:30",
-          "home": "مانشستر يونايتد",
-          "away": "سندرلاند",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "22:15",
-          "home": "إشتوريل برايا",
-          "away": "ألفيركا",
-          "comp": "الدوري البرتغالي"
-        },
-        {
-          "t": "22:15",
-          "home": "إبسويتش تاون",
-          "away": "تشيلسي",
-          "comp": "الدوري الإنجليزي الممتاز"
-        },
-        {
-          "t": "22:15",
-          "home": "أستون فيلا",
-          "away": "ليفربول",
-          "comp": "الدوري الإنجليزي الممتاز"
+          "t": "15:00",
+          "home": "بيراميدز",
+          "away": "البنك الأهلي",
+          "comp": "كأس مصر"
         }
       ]
     },
     "weather": {
-      "asOf": "2026-12-30",
-      "updated": "23:30",
+      "asOf": "2026-12-31",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -67,17 +31,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 10°"
+          "value": "19° / 9°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "19° / 9° · غايم"
+          "value": "20° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "23:36",
+      "updated": "00:07",
       "source": "Google News",
       "items": [
         {
@@ -120,7 +84,7 @@
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "23:36",
+      "updated": "00:07",
       "source": "Google News",
       "items": [
         {
@@ -164,9 +128,15 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "23:36",
+      "updated": "00:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lc3RpZTd6OU5xRzNuckxPTzRsRVFMOWpjM2hiNzZCcVRJM04zWW1qNHFyWkR4MFNXNGxkSzFvdnFzQVFwOVE?oc=5",
+          "date": "Wed, 30 Dec 2026 21:59:17 GMT"
+        },
         {
           "title": "كان بيلعب بالمرجيحة.. مصرع طالب إعدادية داخل منزله بالمنوفية",
           "src": "القاهرة 24",
@@ -196,12 +166,6 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbi05ejlfZ3hFeUY5d2FJUUhSMmpVZVR1YmdoTFBwVnAyclE3bXFfUmUxMkctak9ERVVhV2tnQkVFZlpYbWxvVDNpcjZpRGdCcnc?oc=5",
           "date": "Wed, 30 Dec 2026 20:46:51 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية ومستلزمات دراسية لعدد من الحالات الإنسانية وذوي الهمم",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3Z0lSQWhsbExsd2ZxckhMMkFIOTFobDg4c2tzeklMN0F0QndHRnZUb3Z4bnFGcElHQ19nQnpHY0p5N21UekJOZmF6NkdUQ3Vac3c?oc=5",
-          "date": "Wed, 30 Dec 2026 20:46:49 GMT"
         }
       ]
     },
@@ -222,8 +186,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4711.0,
-          "bid": 4694.0
+          "ask": 4712.0,
+          "bid": 4695.0
         }
       ]
     },
