@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:04:51+02:00",
+  "generatedAt": "2026-12-30T18:42:35+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-30",
@@ -57,13 +57,13 @@
     },
     "weather": {
       "asOf": "2026-12-30",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -77,7 +77,7 @@
     },
     "cpa": {
       "asOf": "2026-12-30",
-      "updated": "18:04",
+      "updated": "18:42",
       "source": "Google News",
       "items": [
         {
@@ -100,27 +100,27 @@
         },
         {
           "title": "مرصد حماية المستهلك يثمن رقمنة تجديد البطاقة الوطنية ويعتبرها تخفيفاً للأعباء عن الأسر",
-          "src": "inews.ma",
+          "src": "https://inews.ma/",
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4NDl5cHMtNTl3bjJETXpYRm1QcllaS1E2NnY2dmh0eUFiQ1NZY0ZJVVl0U3RpeS13ZXBvYXRSSkN4Ymc?oc=5",
-          "date": "Wed, 30 Dec 2026 10:35:04 GMT"
+          "date": "Wed, 30 Dec 2026 10:36:05 GMT"
+        },
+        {
+          "title": "«القومي للاتصالات» يوضح المعايير التي يدرسها الجهاز للتعامل مع لعبة GTA 6",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
+          "date": "Wed, 30 Dec 2026 09:44:50 GMT"
         },
         {
           "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
           "date": "Wed, 30 Dec 2026 09:32:17 GMT"
-        },
-        {
-          "title": "تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNY0M1dnpzNVZtSG45ZVIwNjUxQ3dJcjd2cnFubzNDbXgxSlJhSk9aUGR3R01xX1dlemlxWlh5aWFEZTNweG5WdFZuNWNqOEhxSUJjaG9MTnZ2ZzJXT1U2Q2c0cmEtZEN3SGp5a0UzSjRNT1BIQjBoXzBwLXR0Z0dFOVFnanptTUFyTkxEY1dOY0puaGFlYkFpX2ZEby12bWtRSUJkZXJULThhM3lrbVUwczVTTEhRalZ2d2NkLWpheGpXdEYwM0RFYUhmazhpaHN0c2lCRUp4WU5nQjNIZm5NWXEtdlY4ZVEwcmtTT2xTNUJnNGpJVDdON2F3QzZBUzlJY1BrZnVDWm1SdnVuVk9wLTZWbkU3bXNhYWduV1FTY2N2ZjBXZkc5OVNjTEF1X2VDb202cTdvRW9OdXF1ekI2TlRHM2lBX0puVWthY3ZxV0pVYW44cHNYdzZMWmJVUzZLMU5QM2k3Y1c3VC1EbVg4TDluN3BmRDIzTmx0WEJtOHhQOC1rejhsenlXUmtUWG04T29RdUxJOEIzcWNXNG1JcVR4SHZRbUw5a296Y9IBpwNBVV95cUxPQTMya1B5aTRqWVFaZlRIOTlLX2liUDA0MHdnQjR4QllyXzNleFFDZUlEWnVsTGRaalctbkJhb3o1M2xPLUxYRlExQ2NnRXdMMDRJNXpCTEZlYml1a0V6R1NkU1hidHdHV3E5Tk9nc2hOZEYxQlJGTmlCUnViemhaWEltbEdOVENmbHROcGgycFlHQ2hHVndVT2dYemhURmtoazJMYnFpN3IzdXpvVUFXLTlrRElDMUlYTWZ4NEUtWm85OVV2OXNyYzNIUl9yZ19CSzFvb05zWWlReGdCcU5fTzRMZTJJNXZSVEdITldGbHE1c0Z6WVlfQktIQ1B4UjJRMndadTVTVzUwdlJTSGdlR3lqUW0wTjZBWWdNT2xxWVZqMUdYMWlwTXdnVk9jWWRIM3BUQ09Na1poTDBLck03eG0ySTMxNHRWYVFYbGNsRGdFNmhXMmJnS1QxRDRsSTBpR1BsZnFfRUN3eVdhY0RGWndFWUJucFNTRnJIRzFQV0dMamNKTTZLTXowZnV1NGtPYUtPSnllR2Nrc2ZNRkVwbjZrYTVRQUE?oc=5",
-          "date": "Wed, 30 Dec 2026 09:09:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "18:04",
+      "updated": "18:42",
       "source": "Google News",
       "items": [
         {
@@ -165,7 +165,7 @@
     },
     "mn": {
       "asOf": "2026-12-30",
-      "updated": "18:04",
+      "updated": "18:42",
       "source": "Google News",
       "items": [
         {
@@ -213,8 +213,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6315.0,
-          "bid": 6292.0
+          "ask": 6309.0,
+          "bid": 6286.0
         },
         {
           "k": "عيار ٢١",
@@ -223,8 +223,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4725.0,
-          "bid": 4708.0
+          "ask": 4721.0,
+          "bid": 4704.0
         }
       ]
     },
