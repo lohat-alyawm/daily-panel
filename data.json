@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:01:50+02:00",
+  "generatedAt": "2026-12-31T22:34:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "22:00",
+      "updated": "22:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي"
+          "value": "10° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "22:01",
+      "updated": "22:34",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "22:02",
+      "updated": "22:34",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "22:02",
+      "updated": "22:34",
       "source": "Google News",
       "items": [
         {
@@ -199,8 +199,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5563.0,
-          "bid": 5543.0
+          "ask": 5560.0,
+          "bid": 5540.0
         },
         {
           "k": "عيار ١٨",
