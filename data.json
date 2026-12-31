@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:04:59+02:00",
+  "generatedAt": "2026-12-31T14:48:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "19° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,9 +59,27 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "13:41",
+      "updated": "14:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "حماية المستهلك: 4 طرق لتقديم شكوى إلى الجهاز لسرعة التعامل معها",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUDIwMXFwNTRESWlFU1NnVEx1V2R2ZTRScG5YUUdKZWRMSnRYOGxDUS04V1FRb1FDenBhNTdqckdtYmRpZUIwanQwYzQzTW9PVHM0T2UzZGVsNkNXR0RKZ1NfbE50QXAtX2xCZlViQ20wcHNMa01RWklkaWt5ZGtkYTZwR2R1eFdnbkJZUjZCR1F1dlduYndEZGo5Z0FxZmpRdXFuYUJzWmNPMFF1bjUwMHRUbGZlT2VmT0pNV1Q2bU1PTkdIeDczcXZxb2RJYl9sV0R0cjdjMXR5bi1QQldPMW9pZWR3QmI5SzVvUndoUFJia2FQSndWNlFvaE1oVFZ6TFNDUGRkX1BZb2dCVy1aRWtuTC1oOGN6YkRvRjZJMFo5WFJZQnd5NFJhckFCMldqZjRqelY0NlJENy1pa3J4LUVNYXJmNVEzVDIwZkFXSXE2Q3JHZ2phY014S1pKaXU5VHZUTmtEU2h3QQ?oc=5",
+          "date": "Thu, 31 Dec 2026 12:01:20 GMT"
+        },
+        {
+          "title": "ضبط 22 طن مبيدات وخرشوف وفراولة منتهية الصلاحية بالبحيرة",
+          "src": "موقع الأهرام التعاوني والزراعي",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fWGY0dmwxR2N3d3FwNEJGSEdiVTNkeVhCcUJXaXVCOU1NNkFxTTBwT3dNRUtKMEcwV1pEUzZNN3licnVMdVIwYXh5R2VBMnJmcGF4Tw?oc=5",
+          "date": "Thu, 31 Dec 2026 11:46:27 GMT"
+        },
+        {
+          "title": "عضو غرفة المطاعم السياحية: لا عقوبة على المطاعم السياحية بسبب عدم إقامة احتفالات رأس السنة.. وإلغاء الحفلات يخضع لضوا…",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SZzlNeTRTM3otY3U3Wi1weHRXRzZZc2JpcExGMm1Ed2R6YkJ5VEhMLUIxeGw5eTQtcXltVEljcGVEUkxBdnc?oc=5",
+          "date": "Thu, 31 Dec 2026 11:41:49 GMT"
+        },
         {
           "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضراوات والفاكهة وتعزيز حماية المستهلك - صوت الأمة",
           "src": "اخبارك نت",
@@ -78,32 +96,13 @@
           "title": "الحبس وغرامة مليونى جنيه.. عقوبة بيع منتجات تعرض حياة المستهلك للخطر",
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQVUpWdTVHcGJEbWRFamkyUFRxVUFyaGJWckgyazFTeDZSOHU2X0MydFE0VkFOTWZrSHdldWZuaHF5X2cyc0pyT3ppdVEwc1Vqdk5mZTlQWEd5SHJsc1BLcVpNQ2VMamZOY3FVM1lfWXFaQ1VuME1XcHZPUnF1eTZqUmFfM19Oalo5NVBEcDBITTNNNllXb1Y3M2R0OFRBbk8zYzRubURXSzVER0Nhd244QUJ0SjFQWWo3aXIyRlBGbWdzOHpQd09hUDJPU1pNbUJGMy1ZN0o1VGdVT2dscjNZM3pDSGNseVJ5QmUtQ0d3R0E1SVR2MTd0SlM5N3dCcXpWbElmVXliWXBRVXVNZERxU0FmVDR6WWx1MkZEZ043eHVocGp3LVFiVDMxaGhsSVcwSmhjY3Z5SXVuYnQxcWUxWmpINXZhemNBR0tPSnpqQ0R5RGRlTmVtRlRsMmNGVDM1b2xzOFdTUGlSNUhfRVdyUXFfcmU4R1dndVIwTTdfTF9Od1k2QmprWTZfeGRrSXBNRWNTQjFYS0ROU09uMXpqXzVfQU0yOERiNEREVU9aT0FkcTFXUFMyZjZxbjNsVThNaTVNZTU3RWp1WG95LUpjOHR3bEF1RjBUczhGeDFsWTZ0TGRtaGhCcmhXeEpzVG5YZzVtYzBuOXQ1LVZjX01V0gH6A0FVX3lxTE1jQ2VGUDlsaTZ4dzlGN1hWYjdWZnJtSTN1eXRqYzdYeG1RRWg0NHFHZktDeTlPZEF4Y3RRa0pCdV9ieUtzbnVsSUVxTWhoSHNydnlCeXNZV2s1amFMbXhPaXM4WHpKSFJWOFVtMWs2YzVmeUM1UUlvWTM1aEhqRmJ5Z2E0TE1DQWI3ejR0OEp3d1d3YkQzcXdLOXJFQVp2MkdZdjNXQUVvOER3TVZNRVF4R1BIaUxiUnpMWWg1Y0UxYTdDY0Y0MjF2ek5EY25XU3ZzS1lHSVFPbXZIeERzYk12NVROR0R6S2Y0bTl6V2ticmREZ3NPVThnOVk0YV9kam0wdGZIWEUwZjAyemlQUl9jdDFXTkl1TGt5TWhCRUppLVdGdEI4NGotOHQzSlBqWjFiTExud0JMRGc1MC05UVBqUjZuSVRnM1NuRVluQU1xZC1qWk5OdllsYmJ2YUZjVUtTSkQxY2FzbFJPQWs3MUxNTFlqcUJBTzFTbHdyN01hTWZwWFZuNlRodlpzNi05Q2FESFpYTUVTWGlFM3hFTW4xd0k1ODU0RXdzeDAyVVB1OVNqSnA1d3ZXRlV4WEczd2JPZWg2XzczVXRjckdDUGZWODhrYnNPbW1fV3ZWRi01ZEE1MFA4dlFYZHlkc0dBR1NuNXFHOFRNbUZ3?oc=5",
-          "date": "Thu, 31 Dec 2026 02:34:09 GMT"
-        },
-        {
-          "title": "2026 عام التحول الذكي في حماية المستهلك بأسواق الإمارات",
-          "src": "الإمارات اليوم",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FUnZwRTlPVTJKbURST2VUSHZ6bGdTZG03blpqM3pVbDJVSkNCdkFPY01JWEozOTZkNDcyR2VDQ01IVW1RY3BqSzM1Y29LakVnSWVnU203MXNZbGxfa3BiTGhYMjZIQ0s4LTRzSmlBZ0NmTU1jQzBvYzU5QQ?oc=5",
-          "date": "Thu, 31 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "2026.. عام التنظيمات الكبرى",
-          "src": "جريدة الرياض",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
-          "date": "Wed, 30 Dec 2026 23:00:12 GMT"
-        },
-        {
-          "title": "ضبط نحو طنين من الأجبان والزبدة الفاسدة وتشميع وحدة تبريد بريف دمشق",
-          "src": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
-          "date": "Wed, 30 Dec 2026 17:19:50 GMT"
+          "date": "Thu, 31 Dec 2026 02:30:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "13:41",
+      "updated": "14:48",
       "source": "Google News",
       "items": [
         {
@@ -143,14 +142,37 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
           "date": "Wed, 30 Dec 2026 17:49:03 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "13:41",
+      "updated": "14:48",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط شخص بالمنوفية بعد تداول شكوى بشأن تنفيذ أحكام قضائية لصالح أحد المواطنين",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ONUVZcU40V3pXNWhiN2dzY2JMVXJscXd1d3pGZkJRbm9UZVlBRkEwSUthSHhETnpvSGhLRW9KbUVVZDVSc08zMkpBSFdXYlVBUkE?oc=5",
+          "date": "Thu, 31 Dec 2026 12:42:37 GMT"
+        },
+        {
+          "title": "الداخلية تكشف ملابسات منشور بشأن عدم تنفيذ أحكام قضائية لصالح مواطن بالمنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04R05pUS1aaVY2NDJOTG42NHFUOGVRRW5hWkxob3E1b2dzd2RKd1VOODFnN2U5ZFdQLVFGaTdtUFA2b2F0c1N4OE5Bb1N5LWU3by1iTUpMZU8wOGh6N3F3?oc=5",
+          "date": "Thu, 31 Dec 2026 12:28:00 GMT"
+        },
+        {
+          "title": "أمن المنوفية يضبط شخصا صدر ضده أحكام قضائية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQajhZM3NoVVlZbXo0V3ZKWGVPMkZWbE16VC1sVlo0ZFZ1b1ZnMTU3TUp3Z21UWnB1YXhtN3NFTlUyR1dudEM3RFhsdUVGZzJYbEZKN1ltZGg4VWgtaXYzN3ZzWFJLTkRmV05iWTJhVFpiZVh2TVBUQ251MnM0dkV5ZFN3bzJJS0dDajhoSGhzRC1ZckRwVVZYazZUcmg0ZVF5OHVSUktIUjFhX0lvRnpKRG5ySXEycmV2anh0alpNc3ZiVlcxU00yU1Rod1poWDN2U3pmV1R0QVBQcVBJT3d2OE1Bd0FabGZ0V2hhTWlmbVdBRXBqdjBlTXdESmgyZTlpbG1zUW5renVhbzIyR3dZY2JDTXV1WnVkZVJwQjFtM0tKd2ppSTQzRHYwS0J3VzVoUzE4MFNPUnRUZ3JBYmNEYmRmZVpKRHNoSnlRNlZYcTlyckl2NE52emswM0tDUm9zQ0pZLTllY3Z4RlNLN1RNbTZUZlNVZUJHRk9JVmw5M2tDQXlM0gH_AkFVX3lxTE9pZUNDVko3MEI1dG9wbWRpV0h4U1RERjJSYVBwTExGWkhReUxOUVNIMzBTNzFDRE9ZRERvMkhnSVp6a3FjeTNjR1lCNGNDZzdSOGhVYUNJdmY0RDR5dTZvdEhTWFFqRDBrcE1kNkJEWVVtZ0FDU0pRV19abGl0T19RN0Fqd2ZaN3JBZHpKMTktTWtrcTdUWExESGZsUUtzbUxSaWhCLWJaTnlkVEE3LUtrWkVYYlBjc1NkRUo4TnB3U3hPWWVUczBtd09OdHdtdnZSY1RNVW9KdjZzMGQ5aU5Da2VsWVAyM2FGNXpVZW5hanVNeWtJZ0NBUW5VTklySUtTYW41bFRJazJKRjhGRlFJU0t6X21hYU5pQ0lwc0g0X0RGTjFCVUE2amdDVTh5d3V0cVVRZFA1QmltYnA4aXNSYnYzY2dSeWY0RFlFWFJvYlBNV0dfVUxGTlF6ZmlCd2ljNlBPYnN0YmVNOFNZbHI1U253c1lMa3ZPTlBtQ1NR?oc=5",
+          "date": "Thu, 31 Dec 2026 12:19:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم خريجي مبادرة «1000 معلم» الحاصلين على دبلومة القيادة بالأكاديمية العسكرية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40Sk9uYm5tZzhZTmFZbnUwbFE1UDlaVzI2dDY3UzRSOGk2aVNnaGdqN1MyVFNHMnc2OU9rNVVpVGNLRDdwNGFKYkxoeko1Nk1raHRabHNKQTd0cEVu?oc=5",
+          "date": "Thu, 31 Dec 2026 12:17:55 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم الفائزين بالمراكز الأولى في المشروع الوطني للقراءة ومسابقة «فني مبتكر»",
           "src": "القاهرة 24",
@@ -158,37 +180,12 @@
           "date": "Thu, 31 Dec 2026 11:25:28 GMT"
         },
         {
-          "title": "إقالة مدير وحدة سنجلف في جولة مفاجئة لوكيل وزارة الصحة بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93OC1oTDU2cEFlb2VMMFVKdVNMRjZOVkZlWUxYaHhmM0psaWU1Ukx2Q2xfaWw2TWhqY1hwVGxHWFR2bEpWMHhoX2NjTnJXZlRoRXpvMlR3?oc=5",
-          "date": "Thu, 31 Dec 2026 11:09:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم الفائزين في مسابقه المشروع الوطني للقراءة الموسم الخامس",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxPTzlWN1g2UVhpamV6bEdYaHd5YXpIN2xlZWo1RVROS25FMlFmbWJ0NHZpMWlkSndkcjZBOWZzNGhLdklURkw3TmZyVTZNVGJwanU0UlFxQzllSU1sQ0VtX2l5OWVFNHpFUTlsNmltbm8yTGI4VGVyLXJhYTNEbnIxcTZ3SFNPN2VfWUExNVBlME90YUptY25RRGhpSHRTc2JjT1p5V2l6SU5KdUFRaUMxR1Y2dlh5cFJidzRndXB0bzVRSHQ4NDVjTzNLZ3I4eVpIZmx4UEhvYmxjajNJUmRhNzJSY3dfM2VFQ25hNVpTXzkxSXYzUTdGU2sxSkowWG1vVzNRcVBDOHgwWEFmWXVGSnYtdGd6RS1EbG1tbzVVMmo5V180ZzFHNURGOEFlUXRjbndzaWxuTVgtV2RBZHBsZVlOeGdDLTlkWGZIbHhsdWMteC14TVBGVVhiZzRTNGJzNmRLV0lSZG0xcl9mVzZMemUzVlBGeC1kNEhvTjJHZ01fbHBpTzVqWTZKUmdqd0Y0djFMYmo2ZElvZXFTdTRxV1lCSDR4czZOX1hIaU0weW82bGRTWVFVWFhscXJJMFlLaU1iUDNuTFY3T3YtUGxlMWVWSnNYY1FFRlVyV1lsNXVGNUxfZ0swcDlLc1R6X3pMZklNSDlGUkQ2cVVkdDdidkF6Y3FnVHQ4U1hqUldQdF84czNkLVNsZk5pR2ZSLXNZT18yOUozYXN6UFJ4WE84Y01SWjd1MmpKZko4bjJrbE85bzVHZmxyaUpQeUxyRnp6cFZxU3BLeUVPazY3X1VDWGlwcUdCMFJackVsV0Z1a05BR28?oc=5",
-          "date": "Thu, 31 Dec 2026 10:59:33 GMT"
-        },
-        {
-          "title": "توزيع اللحوم على الأسر الأولى بالرعاية بالمنوفية احتفالًا بالعام الجديد",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CMzJlZWFYU2Q3blgzb1RQVk5zVkxDUVhtY29qS3VEaklwZHdRNkJaVlBEdXB1emZobzA1b2VGeFZGdXJNYTRVLWpsN2FERmhGU09PV1h3?oc=5",
-          "date": "Thu, 31 Dec 2026 10:50:00 GMT"
-        },
-        {
-          "title": "وكيل صحة المنوفية يقرر إقالة مدير الوحدة بسنجلف بسبب ضعف الإشراف",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNVDRyNmJGbGhtLTJpLVhvbWtRWlZHaWxhUmcxWUZUWk5QcXVxbWRMYUQ1OTFPYk0tWWVZajFxdWp0ak5WT3ltVmdoNi1VRzExSkFLWTRSNEl6ZU1ncm5pbEtlZUs1ajhvYkRQS29VZ1dkcnNVZXlPSGhySmMwQmY3MFZRWE5jMXZQenpKOTlkYmpFcHVVWVB3VEMwVmZSaVlveVZsZGktamFMTDdBUUlvQ1ZRQ05tTTNUejZPQkd1ekItUVc3X1VhNk9oaF9DUVB5ODEyeEExWkFMd3JueEFhM1JzYklrSnJLVFg2eF9FUFhFQTFLWXc0VDVZZS1UNF82YmNvNmxCZDI2dldaNGwzNHFXVlpfeU4xM1VsdkRzRmJBSXpITjNJWGtBanN0WEhFSWZBYktWS0pwR1VjNWlmVE0zcmY2WGhHdk9Pc2dYemdxNUlaeUdWLUM2NmlaY2JOVThqc1djejVSSGhZVlVSdnJqMlRfSHEwbGVyd2xaRDJZVGtuRDFBM2V5LXppUjNEOUNiMUJkbUl3OEVxRTdWVGhiV1FTRnFHaENxb3lhRTd3MXpKMTY3aS02WGJuYUUycE9IdVZLOFZpcXRncmlMZjJPQ3M5SE9hQjl2eXRxNNIB2gNBVV95cUxOODgzdTl6VGpuX1ZyQW5SR3hEbVBYMU9oVzdZejRVU3pkb21BdFdIQy1idlU2ZEZIZDFQWFZOODJsSUdBV2did3pVODJIQjAtNkF4LVpDX2RHSFdKM3o3blY0eVI0dWtTM09xTWd4WjROQ0VCbEdnTnV1M3FfZ1U5Z01LemFEcklqNjlmTmRXUnVJQ2IzakRNeEladVlHR3lwSVEtdFNaV1dWLXkybDZFSURjU05zdjZyeW9Ray15a2VsdUctaU5fbUFrbXhhbmc3Ylc1VGR0eW9LSzB4NWhBWXRQZFJSeVp1TGFsMFlLblBoTy13alYzaWJwWURGUmNqVTZ4SVd5NTRNLVg5MlFON2JRaG1MVlI4MVg4eHE1cDFVZG9mOGc3M1NtTWxoaGx2SHhoVUtHUGd0eFFWN000SmZsVU1NOFB2MjVuc1pzWldORm05YmlPY0ZYd0ZXV2djQUdfdDZUU2RIalJ1Zzdab19PYUtUNG5KWHAzNkRzWURJc3I5REhXaGJVSXR0aDNqU2pmWTkyajVoU0FoMmFJZUtaXzlHWll1aWlCU3c2NUM5LWU1ZzJLUV9uTXJfZ2swSVVQUlc3WUNlQ0oxNng4ZmdodVhhR0NrWXc?oc=5",
-          "date": "Thu, 31 Dec 2026 10:43:00 GMT"
-        },
-        {
-          "title": "توزيع اللحوم على الأسر الأولى بالرعاية في 4 كنائس بالمنوفية احتفالا بالعام الجديد",
+          "title": "قراءة 533 كتابًا وابتكارات تقنية.. محافظ المنوفية يكرم أوائل «المشروع الوطني للقراءة» و«فني مبتكر»",
           "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DYjByLUNiTHVCQy1tdkVrM0FLdkJkWEVoZEFQenNXT1U0bEFPUTk4QlZzU3lvWmViSkQxMUtpRGJfWnhhdldtVnNkNlZ4Y09lODVxbVIxMkdJVTl0?oc=5",
-          "date": "Thu, 31 Dec 2026 10:36:06 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UYU5MQ2pfV0MxVEJ1TVFzUmJmZFBjTUNJTDZWVXhYX1plSkVXREotNHRNeEJPOUZXbkk5RGFvRmg1NEJTdVRBMGs3TDg0eU9nOG5tWlpMaHV2NjlY?oc=5",
+          "date": "Thu, 31 Dec 2026 11:12:47 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2026-12-31",
@@ -202,13 +199,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5524.0,
-          "bid": 5504.0
+          "ask": 5529.0,
+          "bid": 5509.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4730.0,
-          "bid": 4713.0
+          "ask": 4734.0,
+          "bid": 4717.0
         }
       ]
     },
