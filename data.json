@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:06:52+02:00",
+  "generatedAt": "2026-12-31T16:50:01+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · غايم"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "16:06",
+      "updated": "16:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
+          "src": "عدن الغد",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
+          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
+        },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك»",
           "src": "جريدة الرياض",
@@ -91,18 +97,12 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxOR2MyTDQ2OUN4MjN0QVlBNFREN1NpLXpPUWZ5d0plZkk2R1NoRkFUSGRoTVlENUVlWE91ZG85alprbER0RzdWeGk5Rmhvb3FJaGlNY2F3MkRyMEhha0U0bkM0THBfaHNXTmNoRlBNY2NGTHl3SmlZenMydG9RSzF4U0V6M0g4aTMxNXhwRHpEWjhBZWttMUVRUjBKb2VCTF9FWVBjSUtfTEJBR0pBOEpWS3AwUnJ0SEtEUFpmeUVNT1V3bDJ0dUtzd2hIVXRfeVhvV25la3RraHJpaU5OSlRGTjBGS0dKVjZFTmZiTDB2MWZoLWhPeU05aW1nQjFtR2E3TFp2TFh4RDJPWTgzV2J2cmpqNFZITF9zTV9EWkFmQU1ia2oyaUhQRVpMaHB2QW9MQ1RkSEdvSFMzdnBGQW5HV0c3WFNXR1M0RlNmVXUwUjNpX3pjZHRNTWI5MkVRREJZS0d1MjZ2ZmdqdHdOTGNyWl90RlF0TklXRUo5ODZ0blczUER6b2tkRFQyYTVONXdEZnMwdXFmcU5TXy1UWmpQaUd6WDREY0ludTNSZFkwSnk5R2s2LXhPUC1fTHBZMEhCZmVnOEtvOFViNFk2TXRiekFwSmg2M0pLR201OHhSR3lnUVJHY1RvVmVGU2hGX0QxUkhsTGY0ZjR1NDItU25XRmd5cWp5UzdJTnlSN1pEWWJwSHlSdkIyaTJfS0pqSjBYZmNMRFFfbTk1amRoV18zUXZMSjhyNTRTTGlrcVdrcHFfY3FUaVlfRU9LT1hGQ3I4SmdBZUF6WVZ4X1FDT1EzUUxmalVQYVVhNWY4QXJMM1oxVzFIUUZwWHg0Q0t4MEQxc0tIdDdkanN6cDVtRmRZbnhuWGJwcklEREdYb3lvbDRrcUNBQW0xZ21NMElhangxUG9BOTJhSVZLRHZmTk95SFg4RFFia2VsOHZNUnNOQkZ1T3hITzEzTloyNGxXVl9yc0dUMDFoRDF4ckYxaTFwaHlnd0RpOG15VFZpNjJpOVNzN01qZTVwNTN2cDBxMURDbEZ0TWZBTl9KSkw0TWJabHAyOHY1OUVL?oc=5",
           "date": "Thu, 31 Dec 2026 10:41:11 GMT"
-        },
-        {
-          "title": "جيا لاي: تعزيز حماية حقوق المستهلك في البيئة الرقمية بحلول عام 2027",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0RUYmMzeW1BYkJqSjlaY0JpNE9fZ2gwX3ZPM2ttVDg5MDhQSXc5cGlKeFRsanBCaFJ6cEpIWTgyTnNiWnpJeWFrZU1LOFZCN21VM1l0TldXTk5QZDU2Ym94VTlDb3pMQWhiRTVBeWJOVEZuNm13WmljOU1uT0s4WWhybHloTi1KZ3NZSWUxUzlIMXM5ZlliTF9QRmx1X1NQNHdjcURPUQ?oc=5",
-          "date": "Thu, 31 Dec 2026 09:49:29 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "16:07",
+      "updated": "16:50",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "16:07",
+      "updated": "16:50",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يكرم الحاصلين على دبلومة القيادة من الأكاديمية العسكرية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxNLWQ1U2FRQTR0Q1dGcEhMOUpKdGU2bE5peGg3THRHY1lRZ0lhSGxwWHdsNlFoTUdaaVRCall6UDAyU0NqMy1kdWc0eDkyVXl5M29wVi1ueG01cEEyTkVyTE1MaGYzTFhuTGJVVUFrMi1sWWw3Y0p3dEEtTGNzSklpNVZrWVllMl9ZRDhQbmVvLTNtekNpeXY1dHpsckM3bFl6U09vQW43ODNMNjZCUHhpOHBpSkpxeTJLRTl0cDFYU0hMbE83Y1VpdlRCQ2JjYWlaYjVGaktWbGRwMjVlR2pnTjN4ZjctTlZNbnpQcGNKS1hoNkJyU0lyVHFyaUF1V0J5Q0hOWkQwMjNiZTk2NUNYNmprUmduNE9BZXpQTTJuQnJ5SUdrWnpneEpvNnBTSmJZLVZTZ3ozNVE2MmNqSk9fb0pmeHFzWVpoT3JsVExuQUh3SkdnU3g3WlRMOVFmRzhJQkQzNkhRa1FVVXotaWU5NXhhb3haYVNrUEpwbHljNUZCNUNzTzQyTWdKa2w1RGVmTXlybmQwcjlRNG9CMXg2ZmxrTGJMY3p1RDF2SGRHbjJrYTQyeUdQU3RKVi1tN0dqNnRIanZySm9BR1Ezc285NElQc1FrdDhYVDc0NG4yVnFORXNKZFU0Zi1IdExWa193VERUY1d5elhSOUYxYnFubmVGWGpmeWtvWjVJc1FIZ0dLNWlUM2JZSkc5R3RDdUFWcWN0dWVMdzBqakhpdlA3Y21KcldPUmhMRnNMeHBhSzlrLTkxMk5jVVFlSFhyU2tDQVp2RS1CdmtwTzQ?oc=5",
+          "date": "Thu, 31 Dec 2026 14:40:00 GMT"
+        },
         {
           "title": "عبدالغني وأبو زيد وطلبة يعقدون لقاء مفتوحا مع مهندسي المنوفية",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -178,12 +184,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sT3hPbkEtZno0a21tbER6c0JFcVplM2ZvTVY5ME9ZZGlwTmYzcVZJc0swVE9TMmI0REVCckg5LXVCUmNJcVpqSWJMUjdCUDhLaDY0V3A1YkdwR2xB?oc=5",
           "date": "Thu, 31 Dec 2026 13:32:21 GMT"
-        },
-        {
-          "title": "ضبط شخص بالمنوفية بعد تداول استغاثة لتنفيذ أحكام قضائية لصالحه",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03akgyaGJQMzVsV2g5VHRzMEh3M2RJRTNrWVp6RTFQMHl3TnNhRG44SFVsM1Zzb29rQUxpSGU0YTdTQUJubm4wVDE0RC1XUWhLV1FzSC13?oc=5",
-          "date": "Thu, 31 Dec 2026 13:17:00 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6319.0,
-          "bid": 6296.0
+          "ask": 6351.0,
+          "bid": 6328.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5525.0,
-          "bid": 5505.0
+          "ask": 5553.0,
+          "bid": 5533.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4731.0,
-          "bid": 4714.0
+          "ask": 4755.0,
+          "bid": 4738.0
         }
       ]
     },
