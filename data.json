@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:05:51+02:00",
+  "generatedAt": "2026-12-31T05:47:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "05:00",
+      "updated": "05:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "05:05",
+      "updated": "05:47",
       "source": "Google News",
       "items": [
         {
@@ -67,12 +67,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQVUpWdTVHcGJEbWRFamkyUFRxVUFyaGJWckgyazFTeDZSOHU2X0MydFE0VkFOTWZrSHdldWZuaHF5X2cyc0pyT3ppdVEwc1Vqdk5mZTlQWEd5SHJsc1BLcVpNQ2VMamZOY3FVM1lfWXFaQ1VuME1XcHZPUnF1eTZqUmFfM19Oalo5NVBEcDBITTNNNllXb1Y3M2R0OFRBbk8zYzRubURXSzVER0Nhd244QUJ0SjFQWWo3aXIyRlBGbWdzOHpQd09hUDJPU1pNbUJGMy1ZN0o1VGdVT2dscjNZM3pDSGNseVJ5QmUtQ0d3R0E1SVR2MTd0SlM5N3dCcXpWbElmVXliWXBRVXVNZERxU0FmVDR6WWx1MkZEZ043eHVocGp3LVFiVDMxaGhsSVcwSmhjY3Z5SXVuYnQxcWUxWmpINXZhemNBR0tPSnpqQ0R5RGRlTmVtRlRsMmNGVDM1b2xzOFdTUGlSNUhfRVdyUXFfcmU4R1dndVIwTTdfTF9Od1k2QmprWTZfeGRrSXBNRWNTQjFYS0ROU09uMXpqXzVfQU0yOERiNEREVU9aT0FkcTFXUFMyZjZxbjNsVThNaTVNZTU3RWp1WG95LUpjOHR3bEF1RjBUczhGeDFsWTZ0TGRtaGhCcmhXeEpzVG5YZzVtYzBuOXQ1LVZjX01V0gH6A0FVX3lxTE1jQ2VGUDlsaTZ4dzlGN1hWYjdWZnJtSTN1eXRqYzdYeG1RRWg0NHFHZktDeTlPZEF4Y3RRa0pCdV9ieUtzbnVsSUVxTWhoSHNydnlCeXNZV2s1amFMbXhPaXM4WHpKSFJWOFVtMWs2YzVmeUM1UUlvWTM1aEhqRmJ5Z2E0TE1DQWI3ejR0OEp3d1d3YkQzcXdLOXJFQVp2MkdZdjNXQUVvOER3TVZNRVF4R1BIaUxiUnpMWWg1Y0UxYTdDY0Y0MjF2ek5EY25XU3ZzS1lHSVFPbXZIeERzYk12NVROR0R6S2Y0bTl6V2ticmREZ3NPVThnOVk0YV9kam0wdGZIWEUwZjAyemlQUl9jdDFXTkl1TGt5TWhCRUppLVdGdEI4NGotOHQzSlBqWjFiTExud0JMRGc1MC05UVBqUjZuSVRnM1NuRVluQU1xZC1qWk5OdllsYmJ2YUZjVUtTSkQxY2FzbFJPQWs3MUxNTFlqcUJBTzFTbHdyN01hTWZwWFZuNlRodlpzNi05Q2FESFpYTUVTWGlFM3hFTW4xd0k1ODU0RXdzeDAyVVB1OVNqSnA1d3ZXRlV4WEczd2JPZWg2XzczVXRjckdDUGZWODhrYnNPbW1fV3ZWRi01ZEE1MFA4dlFYZHlkc0dBR1NuNXFHOFRNbUZ3?oc=5",
           "date": "Thu, 31 Dec 2026 02:34:09 GMT"
-        },
-        {
-          "title": "2026 عام التحول الذكي في حماية المستهلك بأسواق الإمارات",
-          "src": "الإمارات اليوم",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FUnZwRTlPVTJKbURST2VUSHZ6bGdTZG03blpqM3pVbDJVSkNCdkFPY01JWEozOTZkNDcyR2VDQ01IVW1RY3BqSzM1Y29LakVnSWVnU203MXNZbGxfa3BiTGhYMjZIQ0s4LTRzSmlBZ0NmTU1jQzBvYzU5QQ?oc=5",
-          "date": "Thu, 31 Dec 2026 00:00:00 GMT"
         },
         {
           "title": "2026.. عام التنظيمات الكبرى",
@@ -87,10 +81,16 @@
           "date": "Wed, 30 Dec 2026 14:02:38 GMT"
         },
         {
+          "title": "البلديات والإسكان تؤكد أهمية تكامل الجهود الرقابية",
+          "src": "صحيفة الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPNEdwNmRxQlJkQjhXcU5zalRwWE1NQzBwRXJ2b0NXNVFJaFZVWk1MbThjNlVyTHhpNUlrNGNPd0VpWU85c3Q0UWZjVW9RWlRuWlkwcXMwcDAyX1pSUEtiQnNRWFd1Tms5X2o5RWNiWjhTS2RiQkpCRFRZTU5kZnpkTnhiZlM2dUpxanBIQmlnbVc5bHI3d1Foak1JaGJ2Zmx0eHFHSFlBNnE5NFYzdnkzMUZyUDFYOVVqZFFPS3pwX29scnhkRW9oTDBNbmZjM2x0WElyVURrZ0Q4OW5DTnJ5Z1BqX3Q0Q01HcUVJY2VaSGZfNmw4dEdhdGVWS0pDYlZ3U2IwbTRnVWNmdC1XdzdRbFpaVlJjUXpaV3UxZG40RnVVa2lZWENMTVlhWXJhYml0RG03UlNsbHhiZDhjTGlaRE1OTHpmTHJiVlRVMDN3VE9Sd3dKWlgzS192bEJXeWtSbDZkV0V5X3dUTVZuN18ySjJaTlR2di1EVEVOYWJWY1pDRDNnYWpTWk13?oc=5",
+          "date": "Wed, 30 Dec 2026 13:59:51 GMT"
+        },
+        {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "05:05",
+      "updated": "05:47",
       "source": "Google News",
       "items": [
         {
@@ -147,14 +147,14 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "05:05",
+      "updated": "05:47",
       "source": "Google News",
       "items": [
         {
           "title": "استعدادًا لرأس السنة.. انتشار أمني وحملات مرورية مكثفة بمحيط الكنائس وشوارع المنوفية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WalU4TzhUcThxS29BWmRSUWstcVFBX0pLbHZSYnVwd3lJdlVQZUpUak85VWRzNGREMnVPWVNuRzRJaGxtdnc?oc=5",
-          "date": "Thu, 31 Dec 2026 02:54:44 GMT"
+          "date": "Thu, 31 Dec 2026 02:55:38 GMT"
         },
         {
           "title": "نصب إلكتروني باسم الصواعق الكهربائية.. الإيقاع بعاطل في المنوفية",
@@ -184,7 +184,7 @@
           "title": "كان بيلعب بالمرجيحة.. مصرع طالب إعدادية داخل منزله بالمنوفية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OOGRvQ0VLeVRCUmh6bEZjcHhaNHd0ZU5OVTNwY1JUUFRSSkZlN3pZWGlQQXh3SjlUVjE3VWNVRlNwZmc4N1E?oc=5",
-          "date": "Wed, 30 Dec 2026 21:14:35 GMT"
+          "date": "Wed, 30 Dec 2026 21:14:57 GMT"
         }
       ]
     },
@@ -195,8 +195,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6296.0,
-          "bid": 6273.0
+          "ask": 6294.0,
+          "bid": 6271.0
         },
         {
           "k": "عيار ٢١",
