@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:59:20+02:00",
+  "generatedAt": "2026-12-31T09:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "08:45",
+      "updated": "09:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · غيوم متفرقة"
+          "value": "13° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "08:59",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -82,9 +82,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "دنيا الوطن",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
-          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
+          "src": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
+          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "08:59",
+      "updated": "09:05",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "08:59",
+      "updated": "09:06",
       "source": "Google News",
       "items": [
         {
@@ -199,13 +199,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5504.0,
-          "bid": 5484.0
+          "ask": 5518.0,
+          "bid": 5498.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4711.0,
-          "bid": 4694.0
+          "ask": 4725.0,
+          "bid": 4708.0
         }
       ]
     },
