@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:01:54+02:00",
+  "generatedAt": "2026-12-31T07:49:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غيوم متفرقة"
+          "value": "10° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "07:01",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
         {
@@ -82,9 +82,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "07:02",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
         {
@@ -147,7 +147,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "07:02",
+      "updated": "07:49",
       "source": "Google News",
       "items": [
         {
@@ -175,16 +175,16 @@
           "date": "Wed, 30 Dec 2026 22:11:00 GMT"
         },
         {
-          "title": "مصرع شخص وإصابة آخر في انفجار تانك أثناء إصلاحه في مصنع بمدينة السادات",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yb1hNMDVQbDhxcl93V2lFSGtSMGppNzVxYzUwUVV0a0xkbTRfRWdKLU9tQjNyQlVTN200STZWaVVQejVLWlJGajNpbFA4NFNzNUliZTRhMktwM3BFTHlB?oc=5",
-          "date": "Wed, 30 Dec 2026 22:08:00 GMT"
-        },
-        {
           "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lc3RpZTd6OU5xRzNuckxPTzRsRVFMOWpjM2hiNzZCcVRJM04zWW1qNHFyWkR4MFNXNGxkSzFvdnFzQVFwOVE?oc=5",
           "date": "Wed, 30 Dec 2026 21:59:17 GMT"
+        },
+        {
+          "title": "كان بيلعب بالمرجيحة.. مصرع طالب إعدادية داخل منزله بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OOGRvQ0VLeVRCUmh6bEZjcHhaNHd0ZU5OVTNwY1JUUFRSSkZlN3pZWGlQQXh3SjlUVjE3VWNVRlNwZmc4N1E?oc=5",
+          "date": "Wed, 30 Dec 2026 21:14:57 GMT"
         }
       ]
     },
@@ -195,8 +195,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6299.0,
-          "bid": 6276.0
+          "ask": 6297.0,
+          "bid": 6274.0
         },
         {
           "k": "عيار ٢١",
