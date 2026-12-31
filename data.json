@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:06:50+02:00",
+  "generatedAt": "2026-12-31T18:44:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -55,13 +55,20 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "18:06",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+        },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
           "src": "صحيفة أحوال الإلكترونية",
@@ -69,16 +76,16 @@
           "date": "Thu, 31 Dec 2026 15:47:29 GMT"
         },
         {
+          "title": "وزير الصناعة والتجارة يدعو إلى تفعيل دور جمعية حماية المستهلك في مراقبة الأسواق",
+          "src": "الصحوة نت",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
+          "date": "Thu, 31 Dec 2026 15:31:34 GMT"
+        },
+        {
           "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
           "src": "عدن الغد",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
           "date": "Thu, 31 Dec 2026 13:54:00 GMT"
-        },
-        {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك»",
-          "src": "جريدة الرياض",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KSVF0ZDJxWGlPakViQmZ2WEpnSElqdG5EVWtleXU4TVBXdF9odmNTVjZSU0V0LU41WG9XbzEzNzhFdXdmdkJB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:02:45 GMT"
         },
         {
           "title": "حماية المستهلك: 4 طرق لتقديم شكوى إلى الجهاز لسرعة التعامل معها",
@@ -91,18 +98,12 @@
           "src": "موقع الأهرام التعاوني والزراعي",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fWGY0dmwxR2N3d3FwNEJGSEdiVTNkeVhCcUJXaXVCOU1NNkFxTTBwT3dNRUtKMEcwV1pEUzZNN3licnVMdVIwYXh5R2VBMnJmcGF4Tw?oc=5",
           "date": "Thu, 31 Dec 2026 11:46:27 GMT"
-        },
-        {
-          "title": "عضو غرفة المطاعم السياحية: لا عقوبة على المطاعم السياحية بسبب عدم إقامة احتفالات رأس السنة.. وإلغاء الحفلات يخضع لضوا…",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SZzlNeTRTM3otY3U3Wi1weHRXRzZZc2JpcExGMm1Ed2R6YkJ5VEhMLUIxeGw5eTQtcXltVEljcGVEUkxBdnc?oc=5",
-          "date": "Thu, 31 Dec 2026 11:41:49 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "18:06",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
         {
@@ -146,44 +147,44 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "18:07",
+      "updated": "18:44",
       "source": "Google News",
       "items": [
         {
-          "title": "أسعار الفراخ البيضاء اليوم الخميس 31-12-2026 فى المنوفية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNcFlPNnVPOXFXQVFOZTNHWUhUT2FBS0Rwal9rQnNmN0dQVXpFd0hrNkhQNVhjMkxBX0p2ZWpYOHo1dk0xMENJckpidlA0Wm1wZS1wbnk5SkE1WFFQY2Z1TS04VHFpODJ1Y0VNdzY4Z3J5dU5ldTlQQmhENEdhUXhKR2lzTzVEZG1kOGlVSndrdXpYRW4wbFk4VDJaQWhjUTBmVy1fTzlncThHREJ1OUg0Q1JlZml6ZDdpN2lJVWYtOTdGVTNUbFNIOWRZVVZDSHBOaTlhVXdvMnJiYThod0xTSXVjQngwX2t3cF9rbjlMWU9uVlQwSW1jMXN4WEREYTZZTHB3VVVVREl1SlR3S253NFVwcWxnNE1waTR0c0VLZFluTXRxQjJWbjhzX0tJZ1JUU2NBLURLY0RweFB2NXBUTHdLX2NEU2xOUjZDVzByMUtGY09rWDdJWXRQMVd3cFNveEFxbkw1dTlxTkhKNl95aElTeEw4MWRrYnpBOE5oeU1KZFppUW9vNlg5c1A4aU5XeU9YQUVlRFFzVFF1aDhiUGY1YVZGZXVJUHfSAaQDQVVfeXFMTk5PM29PdHdDVVlfTGJBTEN4b2VjMlBtSURLRjN2ZlJGZmUtSU5FQU4tLXJhMlhKTzA0QzVMX1ozZTF5aDhCTEEwM0hvUW1fdWY0RmI3N09Yd0hIUnZJSDVSZ0h4eVhoWE0zOWpvdTBlcFpjbVdIMGFFV1paZmF1TzFlUnNGTWVSTlZYVTRJUWtPTjRON2cyRjJ6b2VSUzZ2ejVCMFBuTnl0RHVQZWdoeGxMRDlZcUtIRGdnX2gxS0hIaDN2UVhITmdPbzFPOGZHUzZVRjVxWnBvMnFKcnpxYTBwdUJMZEJJaVlyNHdmdnViNzU1dkh6eENkQktRVGZUS0VYblROQks0MUc0TzlhUzBDT0QyV1Vrb2p2NjgxYl80SGl4eVFCOV93NVdGazdJbDd5Zzl1ZkFJdjRWeTFxRUtvNVo0Q0h5MTFaOVREU2NiV01TS1pmUXlNZU5IeDNpRnhNdFVudjBTWGtKN0NVYzJsQnZuM2ZNRlpGVlBIMzAzUV9OQXVsckduaFk2WEtwRVNzcHUyTEp2MVV4WTk3X0k1LUZn?oc=5",
-          "date": "Thu, 31 Dec 2026 16:00:00 GMT"
+          "title": "الطب البيطري بالمنوفية تتابع لجان تحصين الماشية ضد الحمى القلاعية وحمى الوادي المتصدع في 3 مراكز",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyR1BxNGZzNjN3NlAxeWplTzQ0bUd2MFRSV2QtOVdZem9aR2o4NFZpRHR3TmhaLVB6Z011N2hBa0VmQXFod3c?oc=5",
+          "date": "Thu, 31 Dec 2026 16:42:51 GMT"
         },
         {
-          "title": "محافظ المنوفية يكرم الفائزين في مسابقه المشروع الوطني للقراءة الموسم الخامس",
-          "src": "القرار العربي",
-          "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxON3UtanhWOG41YkJUbU9GRXlEd0NkNVItbmFxdlRPNzlnNEhLUUhSZk5WQ2RTdzZ5djV3U3V3NWFtSFpaa2UwLTkxdHRRbmczYkZxVjE4eTdFSzVvbnVUWFRBd0JkOUhpeWdYTFM5ZllsSTZoYmpWR2Y2SXFYbnJPNmg1NlNXOHduZWxGRnVnZDJrN3d3TUVOQlY1N25fdGNOU1JFZ0ttOWx3QXVKVGlfTllvN3J1LVVldG5tTEszSjZBZldTV185Y3dXRnZBTVlySnFhTzNyeV9MMnAwSHpVWHQzcHg2UE9EcFhSaW5QMF9jbnNwZUdvU1R0WXFrVVh6SC1EOU9Ua25BTHd4STlTaGJjcjdwUGZqcm45VU1yd2MxYTQxMFl0V2ZjWk94eVdheGMxYy15cmRFOVRscnJGb3NLc0YwUEpSVVBNQXBjWEJETXM0Mkl1X09JWFJScHBaRUFqdk9VNnFiVGFOeFRINzJLWTZsQldIUnZ1SnhkaURvRm9hMVNUMkdNanB2QXRiRUlqMWFfZnh6NHNJUVhhMGZ4cTRITkcwQWdvMERBazZ4R18zaUswM1JjZlR5bWt2N0dqb21FR1B2SndUUkZNOGM4Q3hzNDZWYUQ4eU5samJybmUxUG1GX2FqeXhuTWdEMlNRdHgxZzlodGF3aUp0Zy0xUzVDYUtxdnRkMFkydHA1QnZsSDZ1VDdhMlJjcVdlalNCejUxQnoxSTY1Q2hnSUFMc3g1ZXoya1ozekMtTHg4NmRsWFY2SUlGWDd0S3RLN2xhMWNfeTkyV2xIOEZpMkJ4VlA?oc=5",
-          "date": "Thu, 31 Dec 2026 15:56:23 GMT"
+          "title": "«الجبهة الوطنية» بالمنوفية يطلق أولى قوافله الطبية المجانية ضمن مبادرة «رسالتنا صحتك»",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYkZNbmxJNF9XYTVEYVRaQXpTd3hLSjk1bFFsSndnSXNZSExETjg3WnFhTEt2amtOV0RPWFBOVUxkUFpWU3RxS2NOQ0dKQzFzTFNwV1YzNmhQQlcx?oc=5",
+          "date": "Thu, 31 Dec 2026 16:37:48 GMT"
         },
         {
-          "title": "ضبط طباخ فى المنوفية لإدارته صفحة للترويج لبيع الأسلحة البيضاء",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxQazhQaWt0ZngySC0zNGtFd19PN19yd0ZBR0pPSVljeVhBaXQwdzZ4ZmIzd2dYYXh2UGtpQnZiV0VtcEJESUVUYkk3a0ZNWmhHVURQWTJYVmQ0SGhRbDY5dzdGanVtRm9tUy1TYnlpTjBMR19Ld1JCQU4zdzBYS05FNlNsSGZFUEFtYXBFM3pqUUpPYllvS3JiU2xsYmtzNlBnSDdYeS1rRkxKR1Q1bEdIMG9LQ19FUS1DVUh5S2RVUFNHSHQ5N1k2RGo1UERTS21EcFZxZ25UYTdDZWRNMDl4ZUFvVjNoaDdNZkxiSVdyZ0ctQVJtdVpxWFdiQ2RvY1UwZTdDY3ZUNkFvandRM001Zi1HcWtRRVNQbFdiZ2tYTUVaS09XX04weTQ2MUNXS1VoVVBMOEl5eE1qYklIVUhGTjlETEw0WlphVmtsTmNZdXZUdHNCSEtXZ3Rhc1RvOTlSQnNSU0NFbFdiWGhzQ01QVHNUSE9TX2VTWnhPSmRtdjI4T2ltYVhtYThNV0I0UVRDdTJycUdmclV4emZjamt4RjhSNUxvc0h3eUwwLVdDa043MFF0UWJReEFjZlg3WFM2SUhFal9ENWpucWMtMHVXOUUzM0VHMW54RVBGODd3Z3RLenNPVDhPbHZIODhxaEdoZ2tDU3ZpcmxZa1N4T3A4UVJzTnN2NVRfZGZKZ0FOQdIBigRBVV95cUxOWDdQRVRFZXFlQ1paUFhKVGxGeDJTTHlVeTgwZFhnSmZjQUdoQ3dJWTJLdUhnd1gyWGY3SWNwMEJlcFRSQ0xZWTdhZEo4cjVIQTl1VUkwTTl6RFdZQzVtM3VTQ3JXeUdnOHRNOE5qZ0Y2bkFQQ3Y2MGNKTUdhMGF5QlE1NzRPOW0xcExURENHQ3U0Q2lJM1gzSlprOWlyb0ZsTGpiUGlmcDRpajZrZUozd25pUXU2Z2gtcDBWejVibUcybDlxTXNkTVczZ0lWZDhEdTFyQ2paLUJ3cm4ycXdSRFc4US01eFNHY2hwRlBxTjhMV2MwSWM4TlZjMDFuZVpWaUhPY3BodzVRaTczNy1Vc2Z0bVp1WXpaY3U5c0FFZndwMmFTRF9Ja2ZmZm13UzV2LVc2VVIwYVluVDZrWXJEZVFBcElmN1VmNXYxNk9odEtzTG1KcFZ6WEdtb3hyNGNvMTVqWE5SVWFrUlBBa2FObXI2UkQ0VTJ1bnU4UVh5cTdvNFpJV3NyVlBvNFhrdEVmNzR4WmZDeUtnQng0Z2xzcG5ESzdMdGxUQlMtWVBoV1IzdXFUM2NWZjJJYnFHelZqSnVRZ193cGI1eDJiMGdKakFadUlzemI5WGstM05DZFlleVdHbHJtTWpCMWNfeklkcmRCNWxSSEFaOFc3LUhfSzdJalRJd3ZLTHc?oc=5",
-          "date": "Thu, 31 Dec 2026 15:54:00 GMT"
+          "title": "ضبط طباخ بالمنوفية روّج لبيع الأسلحة البيضاء عبر مواقع التواصل",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54V1pKOUhLeXRMY3hTWEM3ejJWd2FCT3pZQ3daWjE3cWY5anRsVlRYRjg5LVRVLTFKZm9rVmVxZTBMV0ZsVVJtOUl0TTdaRVNncTBRdWtiWFA2azZaX2Q4?oc=5",
+          "date": "Thu, 31 Dec 2026 16:23:00 GMT"
         },
         {
-          "title": "محافظ المنوفية يكرم الحاصلين على دبلومة القيادة من الأكاديمية العسكرية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxNLWQ1U2FRQTR0Q1dGcEhMOUpKdGU2bE5peGg3THRHY1lRZ0lhSGxwWHdsNlFoTUdaaVRCall6UDAyU0NqMy1kdWc0eDkyVXl5M29wVi1ueG01cEEyTkVyTE1MaGYzTFhuTGJVVUFrMi1sWWw3Y0p3dEEtTGNzSklpNVZrWVllMl9ZRDhQbmVvLTNtekNpeXY1dHpsckM3bFl6U09vQW43ODNMNjZCUHhpOHBpSkpxeTJLRTl0cDFYU0hMbE83Y1VpdlRCQ2JjYWlaYjVGaktWbGRwMjVlR2pnTjN4ZjctTlZNbnpQcGNKS1hoNkJyU0lyVHFyaUF1V0J5Q0hOWkQwMjNiZTk2NUNYNmprUmduNE9BZXpQTTJuQnJ5SUdrWnpneEpvNnBTSmJZLVZTZ3ozNVE2MmNqSk9fb0pmeHFzWVpoT3JsVExuQUh3SkdnU3g3WlRMOVFmRzhJQkQzNkhRa1FVVXotaWU5NXhhb3haYVNrUEpwbHljNUZCNUNzTzQyTWdKa2w1RGVmTXlybmQwcjlRNG9CMXg2ZmxrTGJMY3p1RDF2SGRHbjJrYTQyeUdQU3RKVi1tN0dqNnRIanZySm9BR1Ezc285NElQc1FrdDhYVDc0NG4yVnFORXNKZFU0Zi1IdExWa193VERUY1d5elhSOUYxYnFubmVGWGpmeWtvWjVJc1FIZ0dLNWlUM2JZSkc5R3RDdUFWcWN0dWVMdzBqakhpdlA3Y21KcldPUmhMRnNMeHBhSzlrLTkxMk5jVVFlSFhyU2tDQVp2RS1CdmtwTzQ?oc=5",
-          "date": "Thu, 31 Dec 2026 14:40:00 GMT"
-        },
-        {
-          "title": "عبدالغني وأبو زيد وطلبة يعقدون لقاء مفتوحا مع مهندسي المنوفية",
+          "title": "محافظ المنوفية يكرم خريجي الدفعتين الأولى والثانية من المبادرة الرئاسية «1000 معلم»",
           "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQOWZOTDgtTkNOTXRtb2dOVE9MdnU2NlVQeDdoSXp1SmhEX3I3cFdmVlpUQWRjWnB2aWxGcldrSDJhd0NqSDRBWlRXcDdrVHNDWnhXZWhEYmFPQVA5UTcxUEk0TmlaN29INTlPZU1jbU5UcXBfRTY1eGZnVkxzWUExRTNSMzE0TE05UGtjZXQzX2ZyRTBhakpuTmlpRElHMlNXODU0Wi11Z1lLQTRBRzhwRUN4cHhKYmtUczYtWk1ycnZ3TzYxYUxkeFBfS25yb2VlQzlPRTZ0REVhM0ZNb1plZ0tzUnNBTlJmci0ySm5QcG5iV183eXNIQzdOZDdsWDBzTl9YTGFqcDZlMlZJYUVUbWp0VFBtNWl2YVB1T0N1S1pQREJDbFExM3F2UzVDanJuSklHb3BNampsWGVxY2NobEJicWllUkJFbG96Q3FEV2c5dFFsRDdaZTVwZFhPR1JZMy1pU20xZGVIMENp?oc=5",
-          "date": "Thu, 31 Dec 2026 14:01:43 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQNzhFaTloT0FYTERZdzBfNjFjYV83WHZUV2dIU0hQWlFHa0lnclB3YmtqbV9sQll2RUgzVjBVZDBsdWwyVVp6V2dJMk0zOW11MXhPeU5yN2w0bDd6WG5UYTNPX2JpVlRZcFJZN2VUSGIzX1pnNEVNVzZSRTlxV3dXd0REaEF5Unkzb1d6WVBTV0N4YnFGUll5UFg1XzV2MHlsMVJ0dlhlVFEwTFAtUTRxN2M1QWl3aTUyejU0M0JiLTBGX0NqWlNQOWZ3X3E2VnM5LUM0dEtYNU4ySFJYUzkyY0Q3WllrOFlNaWQzYTA4V2NicWxtSThRWVo0cjh5dXZrTjkwZ2Q5R2pxUkNucDhDeWczdExLYklEczRFSnN0SndWQko1RG5Jd2dwQ0F0Y2QtYnpJaVVCNVpyZnBWRGNUejh6QW1iVEhKekphTGt5bTFDTzl3WWNER3NWY0NlQkJOeURpazRueFdyWnFGOVoxdkJFcDYzS1F4S0tSOGhn?oc=5",
+          "date": "Thu, 31 Dec 2026 16:19:36 GMT"
         },
         {
-          "title": "​\"الفلاح والأرض\".. ركيزتا الاستقرار في حوار مفتوح لـ\"إعلام المنوفية\" مع مزارعي أشمون",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyY2pIRzhrbGZRVFkta2t5UlZoREhrNzc4NUtqdXV2dnp5ZHRlblRHbFZ6TThKc0IzYnFzNWZVNjduQWlBd2txejFhcWV2QQ?oc=5",
-          "date": "Thu, 31 Dec 2026 13:54:32 GMT"
+          "title": "محافظ المنوفية يكرم أبطال الوحدة للكرة الطائرة جلوس بعد الصعود للدوري الممتاز",
+          "src": "بوابة الغد",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBGVUw4OGFSeGhNXzVIZDdMeEY5SGxyU0R0bjFGSHRESXRMelZLSHNkWWdIU3lmOWM2T3ZMQkVRejc?oc=5",
+          "date": "Thu, 31 Dec 2026 16:17:01 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم أبطال نادي الوحدة لذوي الهمم في الكرة الطائرة جلوس",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4MDJ0V0tPV0E5ZElnd1N6bkdIWm9vdFBSaTJUbTYzREhvckF1eGcwUEJEbnpXTVBVRzh5MXpHV3JVUG1PMkFn?oc=5",
+          "date": "Thu, 31 Dec 2026 16:06:00 GMT"
         }
       ]
     },
