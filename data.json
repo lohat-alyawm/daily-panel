@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:04:53+02:00",
+  "generatedAt": "2026-12-31T13:41:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "13:04",
+      "updated": "13:41",
       "source": "Google News",
       "items": [
         {
@@ -73,12 +73,6 @@
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0RUYmMzeW1BYkJqSjlaY0JpNE9fZ2gwX3ZPM2ttVDg5MDhQSXc5cGlKeFRsanBCaFJ6cEpIWTgyTnNiWnpJeWFrZU1LOFZCN21VM1l0TldXTk5QZDU2Ym94VTlDb3pMQWhiRTVBeWJOVEZuNm13WmljOU1uT0s4WWhybHloTi1KZ3NZSWUxUzlIMXM5ZlliTF9QRmx1X1NQNHdjcURPUQ?oc=5",
           "date": "Thu, 31 Dec 2026 09:49:29 GMT"
-        },
-        {
-          "title": "فخاخ التخفيضات الملغومة قبل “البوناني”",
-          "src": "Assabah",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oelNnWDVBSld6dGc0clJuYjUwRTBfX2hiY0JZanhLRzN2NElraTZyNkxWY3hMV3FOZ2d0RV93cFczS3da?oc=5",
-          "date": "Thu, 31 Dec 2026 06:25:48 GMT"
         },
         {
           "title": "الحبس وغرامة مليونى جنيه.. عقوبة بيع منتجات تعرض حياة المستهلك للخطر",
@@ -97,12 +91,18 @@
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
+        },
+        {
+          "title": "ضبط نحو طنين من الأجبان والزبدة الفاسدة وتشميع وحدة تبريد بريف دمشق",
+          "src": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
+          "date": "Wed, 30 Dec 2026 17:19:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "13:05",
+      "updated": "13:41",
       "source": "Google News",
       "items": [
         {
@@ -125,6 +125,12 @@
           "tag": "بكالوريا"
         },
         {
+          "title": "«التعليم مش حفظ».. عشر سنوات تحتاج نقلة نوعية للطالب والمدرس والامتحان",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wc2NWTjF6bDVYblFNQmZXWFA0RVFLbGUxbmNzeXJwRDd4VmNDQ1NraU93WkhnZGFnMW1ZTFV6U0drZkdZaFNPTVBSVkN5UktmaEdKWG5CeXdYZGF0Qm1Z?oc=5",
+          "date": "Wed, 30 Dec 2026 22:00:00 GMT"
+        },
+        {
           "title": "32 جامعة أهلية تدعم تنوع منظومة التعليم العالي في مصر خلال 2026",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKTlJsbjUwTlhOOFhmekxOd0dOMS1RY19ucXJwaE4zR2F0UVZkdHlZSkQ3Umo4cVlJUGVHdEJtRFdMWDJHWFpDTGVvd1VJdnVHcWRDYUpEWktfeDRsSHV3?oc=5",
@@ -135,20 +141,26 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
           "date": "Wed, 30 Dec 2026 17:49:03 GMT"
-        },
-        {
-          "title": "متحدث مجلس الوزراء: إطلاق مسابقة «جيل الجمهورية الجديدة» لاكتشاف المواهب في الثقافة المالية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QU0tSYjFDRkhPcHFxVGtUbnZqY1FCYmJSTng1TmxRR2plM1pNcVpYTWRNUFZWT0hxLTNVbU42NlRUNERWWm5jUmFiTlBFM1BjZURCTjJCR013ak9DTlVv?oc=5",
-          "date": "Wed, 30 Dec 2026 17:41:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "13:05",
+      "updated": "13:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يكرم الفائزين بالمراكز الأولى في المشروع الوطني للقراءة ومسابقة «فني مبتكر»",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6bDVaWW5QZzJDUTMtU0Nvb3lKWDRRQUdka1lkcG1DRkJSczNleDllOVpfOUROMjlFdmJ2c2RJclphbEd2T2c?oc=5",
+          "date": "Thu, 31 Dec 2026 11:25:28 GMT"
+        },
+        {
+          "title": "إقالة مدير وحدة سنجلف في جولة مفاجئة لوكيل وزارة الصحة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93OC1oTDU2cEFlb2VMMFVKdVNMRjZOVkZlWUxYaHhmM0psaWU1Ukx2Q2xfaWw2TWhqY1hwVGxHWFR2bEpWMHhoX2NjTnJXZlRoRXpvMlR3?oc=5",
+          "date": "Thu, 31 Dec 2026 11:09:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم الفائزين في مسابقه المشروع الوطني للقراءة الموسم الخامس",
           "src": "أهل مصر",
@@ -172,18 +184,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DYjByLUNiTHVCQy1tdkVrM0FLdkJkWEVoZEFQenNXT1U0bEFPUTk4QlZzU3lvWmViSkQxMUtpRGJfWnhhdldtVnNkNlZ4Y09lODVxbVIxMkdJVTl0?oc=5",
           "date": "Thu, 31 Dec 2026 10:36:06 GMT"
-        },
-        {
-          "title": "«حبل المرجيحة لف حوالين رقبته».. تفاصيل مصرع طالب أثناء اللعب في المنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KYWJGQXV0bEtOWWdUZU5yaGthRlVIQTNCYnBYRU82Vm9sUzBUOU52OVZQQ0R5Y3VVSEtJSTM1YTlUQ1hfTGdvd2dDdWdvWmtpS0tlbzhwaUJCVGUy?oc=5",
-          "date": "Thu, 31 Dec 2026 10:19:16 GMT"
-        },
-        {
-          "title": "استعدادًا لاحتفالات رأس السنة.. تكثيف الحملات المرورية والانتشار الأمني بمحيط كنائس المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FbG5DRHdRLVlUdndqanhKdF8tUUE4Z0JLN2phYzNyalFUUkZSU3NvQUpZUDJ4UFZpMk9GTkxtRkZIdHhrMWlmSUlCRDRlcHExcGcxQURnTkdfUktMWDlJ?oc=5",
-          "date": "Thu, 31 Dec 2026 10:16:00 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6305.0,
-          "bid": 6282.0
+          "ask": 6318.0,
+          "bid": 6295.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5511.0,
-          "bid": 5491.0
+          "ask": 5524.0,
+          "bid": 5504.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4717.0,
-          "bid": 4700.0
+          "ask": 4730.0,
+          "bid": 4713.0
         }
       ]
     },
