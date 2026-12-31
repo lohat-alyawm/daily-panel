@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:56:02+02:00",
+  "generatedAt": "2026-12-31T16:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "15:45",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "15:56",
+      "updated": "16:06",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "15:56",
+      "updated": "16:07",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,27 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "15:56",
+      "updated": "16:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "عبدالغني وأبو زيد وطلبة يعقدون لقاء مفتوحا مع مهندسي المنوفية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQOWZOTDgtTkNOTXRtb2dOVE9MdnU2NlVQeDdoSXp1SmhEX3I3cFdmVlpUQWRjWnB2aWxGcldrSDJhd0NqSDRBWlRXcDdrVHNDWnhXZWhEYmFPQVA5UTcxUEk0TmlaN29INTlPZU1jbU5UcXBfRTY1eGZnVkxzWUExRTNSMzE0TE05UGtjZXQzX2ZyRTBhakpuTmlpRElHMlNXODU0Wi11Z1lLQTRBRzhwRUN4cHhKYmtUczYtWk1ycnZ3TzYxYUxkeFBfS25yb2VlQzlPRTZ0REVhM0ZNb1plZ0tzUnNBTlJmci0ySm5QcG5iV183eXNIQzdOZDdsWDBzTl9YTGFqcDZlMlZJYUVUbWp0VFBtNWl2YVB1T0N1S1pQREJDbFExM3F2UzVDanJuSklHb3BNampsWGVxY2NobEJicWllUkJFbG96Q3FEV2c5dFFsRDdaZTVwZFhPR1JZMy1pU20xZGVIMENp?oc=5",
+          "date": "Thu, 31 Dec 2026 14:01:43 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم الفائزين في مسابقة المشروع الوطني للقراءة",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOSjZlZXJyOGtfRXBnZ2RoMVM0NDkybjVteW9EVDh0VW92N3h2cVhadFd3cjc3ZGhuWTJiVXBSM3FZNFRIbEhmYXJfcjVWNmM3ZTRoNzREeGw3aUhpZlVHeWZSNDBaQ051R28td0tRSUszNGRndXJhV0p3eW5oNk9yZmlXaWhzT1VhMUgzZ2o5ZXZwakJNQ2M5UFV3NjBPbVpFbW1XNktlenVyeXJmakxmUWsyT2d5ZmRfcFk2MmRKa1FKN1hXTzYzYW1sT09vRU1DOU4tVVNoeEFvM2xIb1FpMjV1U1NRdEdCa08wV2ZRY2hjXzU0WDhFZ0UySzlSbzBvMkhvQV9aUllaT3VUUHcxV3lMd2NCd1JYUjd0SnJwQU5XSThvWjd6a2hvNnczX2JjemFpSFlJLUN5eHAzbk1NcVpsNjhQeGFLaW50MFJ4ak5qMWt1UFZtTFFvYm1VME5sVm5TeFNZVHZNVUV6QktQSkhHWS1xTTRXbjdGcUswN1o5YndoOGljT1NTYWc1TmZIOEpPSEM1QmczdFlNbF8zTVBHdlNvVkdhTXN5dUtqNlVtaVlHUFRVOGxzQUtLbnFjTl8xdU5OX05kWnJlemJnQWx6bUYwNjFLSmc4ODlKamRPdlFsOWFHNDB1d0NxeHZId3hhbkRzZGNNV0l2QmlBdVB6YlBWaHpOLXlyaTZhVy1hMXpnRE1LU01R?oc=5",
+          "date": "Thu, 31 Dec 2026 13:57:00 GMT"
+        },
+        {
+          "title": "​\"الفلاح والأرض\".. ركيزتا الاستقرار في حوار مفتوح لـ\"إعلام المنوفية\" مع مزارعي أشمون",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyY2pIRzhrbGZRVFkta2t5UlZoREhrNzc4NUtqdXV2dnp5ZHRlblRHbFZ6TThKc0IzYnFzNWZVNjduQWlBd2txejFhcWV2QQ?oc=5",
+          "date": "Thu, 31 Dec 2026 13:54:32 GMT"
+        },
         {
           "title": "محافظ المنوفية يلتقي أبطال نادي الوحدة لذوي الهمم \"في الكرة الطائرة جلوس\" ويهديهم درع المحافظة عقب صعودهم",
           "src": "بوابة دار الهلال",
@@ -166,24 +184,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03akgyaGJQMzVsV2g5VHRzMEh3M2RJRTNrWVp6RTFQMHl3TnNhRG44SFVsM1Zzb29rQUxpSGU0YTdTQUJubm4wVDE0RC1XUWhLV1FzSC13?oc=5",
           "date": "Thu, 31 Dec 2026 13:17:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم أبطال نادي الوحدة بعد صعودهم للدوري الممتاز للكرة الطائرة جلوس",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xMlRreHZMbEhZeWlBOGRWR1RDSlIybzRHZnpLS0NGa2xqbVlfQ1FzdTdUbXRTQmVtSVBQcGFWS1hIYjFOS0E?oc=5",
-          "date": "Thu, 31 Dec 2026 13:10:28 GMT"
-        },
-        {
-          "title": "“إعلام المنوفية” يناقش مع مزارعي أشمون دعم الفلاح وتعظيم الاستفادة من الرقعة الزراعية",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOeE5VT05ydmY5MU5yUkQ4YTYzX1JmN0ZQVU1pTmhOVElnbHdrbENUSDNxbmlmbGVwOUwzakdCenVWUFZpX3BZZlNZQlVCbHdtUHhseEEtTUlCSi12OXBzMWstZktKQms5NjlvZ3JPWThmTks5VE9ZRUR0cjRfNUg4UHFCc3cwbUZOVnR6MWhZd1VFOVhLbWtnVklPWUE5ZVk2WjVXOXFqTzRLaXFOZVZVV3ZTMnN0ckFFNWhGV2hnUmtwVHdvZUIyeXFTQ2t6M0JLbWpkTWxxLXZxM3RmOWhaQ25pdFVqejh4M1k1OXVOOXpzeWJHUWFnUWlIQktIMk9MSEEzb3BjZGJjY1ZNcXN3TzdSeFNaQVhZRF9HcldGR0U5dTh4VFhpYWd4UWJkU052d2JzcnJFS1pSdGxuVExqOEpTTzNhWXVNM1E?oc=5",
-          "date": "Thu, 31 Dec 2026 13:10:21 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم أبطال «المشروع الوطني للقراءة» و«فني مبتكر» وخريجي المبادرة الرئاسية «1000 معلم»",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tbU1XOTZ6cXhncWl0MVZ1S3BfZ0pCYmwxRUZfbUlaYURiNC0zWGpZaDhoLU1nRFZsU2NhcC01VmNzcEg5bzVUaTBaUlc5UQ?oc=5",
-          "date": "Thu, 31 Dec 2026 12:50:27 GMT"
         }
       ]
     },
