@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:41:24+02:00",
+  "generatedAt": "2026-12-31T14:04:59+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -98,7 +98,8 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
           "date": "Wed, 30 Dec 2026 17:19:50 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "education": {
       "asOf": "2026-12-31",
@@ -142,7 +143,8 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
           "date": "Wed, 30 Dec 2026 17:49:03 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "mn": {
       "asOf": "2026-12-31",
@@ -185,7 +187,8 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DYjByLUNiTHVCQy1tdkVrM0FLdkJkWEVoZEFQenNXT1U0bEFPUTk4QlZzU3lvWmViSkQxMUtpRGJfWnhhdldtVnNkNlZ4Y09lODVxbVIxMkdJVTl0?oc=5",
           "date": "Thu, 31 Dec 2026 10:36:06 GMT"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "gold": {
       "asOf": "2026-12-31",
@@ -194,8 +197,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6318.0,
-          "bid": 6295.0
+          "ask": 6324.0,
+          "bid": 6301.0
         },
         {
           "k": "عيار ٢١",
