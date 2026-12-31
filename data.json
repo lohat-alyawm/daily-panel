@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:02:53+02:00",
+  "generatedAt": "2026-12-31T12:46:08+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "12:00",
+      "updated": "12:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,26 +59,20 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "12:02",
+      "updated": "12:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضروات والفاكهة وتعزيز حماية المستهلك",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13NndpenZvbFBtcU9BQmJ4aXVGWGZZb2RnWDhtaTdiVTd1cklRZktpV01BZGVtY21CdkF1WUhUaVh3MlQ5cmw4LWJ4WGFjRXZPSmtGSFVqOWFUd1RKZTBr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:05:00 GMT"
+        },
         {
           "title": "جيا لاي: تعزيز حماية حقوق المستهلك في البيئة الرقمية بحلول عام 2027",
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0RUYmMzeW1BYkJqSjlaY0JpNE9fZ2gwX3ZPM2ttVDg5MDhQSXc5cGlKeFRsanBCaFJ6cEpIWTgyTnNiWnpJeWFrZU1LOFZCN21VM1l0TldXTk5QZDU2Ym94VTlDb3pMQWhiRTVBeWJOVEZuNm13WmljOU1uT0s4WWhybHloTi1KZ3NZSWUxUzlIMXM5ZlliTF9QRmx1X1NQNHdjcURPUQ?oc=5",
           "date": "Thu, 31 Dec 2026 09:49:29 GMT"
-        },
-        {
-          "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضراوات والفاكهة وتعزيز حماية المستهلك",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOdzBZcFR5OHR6SlJ1Y29POFZfVkdudWlNcEtvNHZJTmEyZ1Voeml2cHlGeTF3Nmp1WkNMQmZfNTF4YTg4eGt0M1FhaXFyNzFFT0ZHWVFZMWpKY1B0bVQySVg4TzMtQjQxejlYbzh2bldFZWt4YVZyQ3dPWno5ak9TWHFtM1pXSGk1bko3ZzVGQUNUVlhjc0VLa3Q1QVFXNnd6RXF6RVN2ZkpMTmVDeG5zQVJsN2VUMnVMc1gyZTFjaGpZVjc5R0xKSUt3b29DcEpaaTJGVzBHMWFGMy1mMjRhU0pVdUhLeTByUTR6RWFaZVNXZ0paRHNDZHpTeURjU2hrcUpyUFhwWTdJWUlreDZRbTRRT0VySTc3Qk9BMVpreUI0VVpONzhLemdOT1NMbGpoRDhiQS1yM0pmTU1xZzJKdFQ1bWlBM01aRTRVU3lSQ3hWRGJ4bkdkcXQ3aUtRSU5WY1RFdGtKTS15bXdReG40VjMySUxMY2hYLUQ1T1M5bXFLZmY5VUdueFVmSE5PTzJhbjRUMDZHbFFuSUxHVDBUcDdvektGVHI3ZFprbFdhX0cwdElHLUw2ZVh3THA5MHVxNTZCSHhJTlFMeWp0cENJd0xVYXpWMC0ybXlhZndUcldjX0tRNThBSExja2s1UVJjeW8tLW1SLWNFQmFCM2toQmdTdDQ0N013MjhibmZ5WFJCQ3dNbzN6N3VZOW9VejRUVTZnTlhqanFXb2NOZEJQd1l3b0F1NWJLTDhxRV9TNnFrUQ?oc=5",
-          "date": "Thu, 31 Dec 2026 09:09:00 GMT"
-        },
-        {
-          "title": "فخاخ التخفيضات الملغومة قبل “البوناني”",
-          "src": "Assabah",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oelNnWDVBSld6dGc0clJuYjUwRTBfX2hiY0JZanhLRzN2NElraTZyNkxWY3hMV3FOZ2d0RV93cFczS3da?oc=5",
-          "date": "Thu, 31 Dec 2026 06:25:48 GMT"
         },
         {
           "title": "الحبس وغرامة مليونى جنيه.. عقوبة بيع منتجات تعرض حياة المستهلك للخطر",
@@ -97,14 +91,26 @@
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
+        },
+        {
+          "title": "البلديات والإسكان تؤكد أهمية تكامل الجهود الرقابية",
+          "src": "صحيفة الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPNEdwNmRxQlJkQjhXcU5zalRwWE1NQzBwRXJ2b0NXNVFJaFZVWk1MbThjNlVyTHhpNUlrNGNPd0VpWU85c3Q0UWZjVW9RWlRuWlkwcXMwcDAyX1pSUEtiQnNRWFd1Tms5X2o5RWNiWjhTS2RiQkpCRFRZTU5kZnpkTnhiZlM2dUpxanBIQmlnbVc5bHI3d1Foak1JaGJ2Zmx0eHFHSFlBNnE5NFYzdnkzMUZyUDFYOVVqZFFPS3pwX29scnhkRW9oTDBNbmZjM2x0WElyVURrZ0Q4OW5DTnJ5Z1BqX3Q0Q01HcUVJY2VaSGZfNmw4dEdhdGVWS0pDYlZ3U2IwbTRnVWNmdC1XdzdRbFpaVlJjUXpaV3UxZG40RnVVa2lZWENMTVlhWXJhYml0RG03UlNsbHhiZDhjTGlaRE1OTHpmTHJiVlRVMDN3VE9Sd3dKWlgzS192bEJXeWtSbDZkV0V5X3dUTVZuN18ySjJaTlR2di1EVEVOYWJWY1pDRDNnYWpTWk13?oc=5",
+          "date": "Wed, 30 Dec 2026 13:59:51 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "12:03",
+      "updated": "12:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNV2VBZEpXaHRPVFFpV2o4V3V2M2NLQVF2U3BZQVlMbGxMU1M0S0J0UHZIYVkzVDZwOF9ra2RRd1NDcmRZNnB5N2J1aXVILWZQWWYzQVZteWFfYV90NXZoQng1YlpFVXFSajRYRF9oUU13Wm4wMXBiRV81bWlTeENYbTlOdUlPMHVtVnV1c0lMZUluMXZQbTNXSTlNaW4zTjUwOXFfcU5pMV85andiZGlyTmROdGtsR2hpUWJtYXBjdEUyaVd5c2xuWEtCTWc3LW5HdFBTNDNWdnE4RGJQSjN4S3MwRG1xaDNnVGZENDJmYWlHMGVmRGg2SEpOb1lyQkdMMEVPaDFXQ3ZPdjFaOVZqLVhPNW9GYnBCZ0poazlpZjd1MjE1SzFucVUxLUtGMndmVlo5ZlBSMlBwZVBtMVdiX3d2aVZCS1VJUTBwOG9NRVZmT01JU0JPMkg0cjRtcEhBVzFienFxc0xBNjFNa3NwSkhhQ2FWQ3FPdW1NTUhYVEdxQWNjbURPZXJEMDZyUmR2RTFiOFNnMkYtUVlNU3NuX1QwREVDM1htRmxtWUpTVFBWWVRnRTIxZGktSmh0MmFhdExFbVp5QndmV2VCY0ozbWpMa0xqUTE3OTRQcXRzdUVQTEhjd2dSMEozcGFVazByODdBWTlfdkFnNFduN1paSEl4dkJNanNSeHd3clZMazlLNl9mLTE0clJLOUJhWjdpczdKcXRWNkFDZFBiSF9qblF6WExOZGp4UW1jM1VMdTMza1oxTXVlMTVsay1Gem56eHo3Zzd1WDhxa0Fjc1BaQXAzeDQ?oc=5",
+          "date": "Thu, 31 Dec 2026 08:45:06 GMT"
+        },
         {
           "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
           "src": "Masrawy",
@@ -135,20 +141,32 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QU0tSYjFDRkhPcHFxVGtUbnZqY1FCYmJSTng1TmxRR2plM1pNcVpYTWRNUFZWT0hxLTNVbU42NlRUNERWWm5jUmFiTlBFM1BjZURCTjJCR013ak9DTlVv?oc=5",
           "date": "Wed, 30 Dec 2026 17:41:00 GMT"
-        },
-        {
-          "title": "وزير التعليم العالي السوري يصل مصر لبحث تعزيز التعاون الأكاديمي والبحثي بين البلدين",
-          "src": "elmaser.com",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iQXQwcHpuQnVRQ0VLeVJKWGt5TzlaSXBqdGFaZXh6akFjV3JWSkVLRmozSHg1T2kxMEdhOXpkMzRoTXFMUUtpb1B3?oc=5",
-          "date": "Wed, 30 Dec 2026 17:29:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "12:03",
+      "updated": "12:46",
       "source": "Google News",
       "items": [
+        {
+          "title": "«حبل المرجيحة لف حوالين رقبته».. تفاصيل مصرع طالب أثناء اللعب في المنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KYWJGQXV0bEtOWWdUZU5yaGthRlVIQTNCYnBYRU82Vm9sUzBUOU52OVZQQ0R5Y3VVSEtJSTM1YTlUQ1hfTGdvd2dDdWdvWmtpS0tlbzhwaUJCVGUy?oc=5",
+          "date": "Thu, 31 Dec 2026 10:19:16 GMT"
+        },
+        {
+          "title": "استعدادًا لاحتفالات رأس السنة.. تكثيف الحملات المرورية والانتشار الأمني بمحيط كنائس المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FbG5DRHdRLVlUdndqanhKdF8tUUE4Z0JLN2phYzNyalFUUkZSU3NvQUpZUDJ4UFZpMk9GTkxtRkZIdHhrMWlmSUlCRDRlcHExcGcxQURnTkdfUktMWDlJ?oc=5",
+          "date": "Thu, 31 Dec 2026 10:16:00 GMT"
+        },
+        {
+          "title": "أسعار الخضراوات والفاكهة اليوم الخميس 31-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOZFRIenI5eWgzVXJCYktjSHZtYmdET1JSY2QxZVJiaHY4Q3Fka3NrRVNMNEtGVVFTcTJMMjZHZFRvWnZPMGo5TlloQnp1dmYtQXhCZGhuTmRtcWZMUk9DUHFYT1Ffd1VpZ1NFanBwUTNVdEhoejZQckh1RjRCZF83WVdFYWRCc18tMTNkQ2hyRTNPZE5OWkZyMEI0eWtma1JqZm1Ld1NjTF81YUFPQm5zOF81WHo1ZU4yZDNwX0lacDUySC1BQVdCZ0NHek1udl9vUmFRQ01XeWtHdGxrYWRFV0YtOXE3RkJ1Y3A1Tlc5b05xeURNRmk3am9GSHFmMnpuRTRyOEs1M0lSVXhfcUtlc09ma1B1OVpjTExVR1RHajNGcnZ0YS1wV0NnY2s2aFhBQUZpN3RMcng2clluTFozMnFZMl9NZWViMGtqaFA3dnBmVklVcWg4c1g5ZDRydk1HU3NVamE1TjFZeVpCMWJSU2tQVnFUM0hYSC1PUGZrWWREYjV0bzVrQzZjU1dKLUxuR2tlb21RXzgyRklSN05UZk9ldk5VLTdCbk12RGZsdWxNeE9ubVFEaFVMX1lpZmNzQm5lTU1zZFI0Z9IBxANBVV95cUxQZUhsLU54RTAzd3ZvelFMc0VKbDEwTExyd2JsRUxicVVtTzhqUjI5bkpGdXZ6UFVQM3cxN0xZLVpfUGN3WU9MN045MzNVWEtaMURFblJ1S3c0NnVWRXpScUc5ZEU4RWRwV3A0Wkh0aENDMER2Q19ueWpfVjk5V0RGMl9LcUIzYnRHWW5OZmlmcjYtcHo3MmNCNW1XdnkzQWQ5eGdKb2RzYl8yZk4taERBeXVmOHRJOVRrdjhQSi1yZkhiQ0ZQMl9hS1lNODZCNFZjd2dqNHFXalI5WHdFSXIwYkI3TGtRYmdlaV9KYUxTQ013d0xBLWtYcHkybnMtY3N3Y0xydGhkbmJpX2d5dmYydmNXaWFEcTNnZjc2dmJOdDVwNW9VZTFJTlo1S2pxY0N3LXAtSGlyeE9sMVZ2TWFwejVWTnA2X1dqcTU3ZEJVM0tFaFRZanZlejhDOGpicGNHYnJGeEstUi15ZXdzNnVZQ1RJRC04d2ppR2YzY1ZXVGZxSVR6VnVQMmVnc3pPVE50ZjdwdVl5NjZ3Q010cERyVXNIbzZDdHhveWUxVXRETHBGM2xHQnlQZzVSb1RnWG4tcTJ6Ng?oc=5",
+          "date": "Thu, 31 Dec 2026 10:00:00 GMT"
+        },
         {
           "title": "إنهاء تصاريح دفن الطفل عمر مهند ضحية \"المرجيحة\" في قويسنا بالمنوفية",
           "src": "Masrawy",
@@ -166,24 +184,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtU0ZacDZpVF9fSzdyUXEwYzBGbnVEZW16WHp4UU8wT0t3OFZGeUh6V1ZVVDBMMHZSdmVTeXhSZlhVMERlRFE?oc=5",
           "date": "Thu, 31 Dec 2026 09:35:28 GMT"
-        },
-        {
-          "title": "«مدبولي» يصدر قرارًا بنزع ملكية عقارات وأراضٍ في القاهرة والمنوفية والقليوبية (تفاصيل)",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92bGQ3QzlqOWF4elUwVnl0SC05cVFsOXdwMXZSZDRpbk1lRTZ5T3lVbTlOUHUta0NuV1NRNEsxNHgzeVd0YXVtZmRfUjdTU2FpaDUtRldFSDFac1hkWG9v?oc=5",
-          "date": "Thu, 31 Dec 2026 09:32:00 GMT"
-        },
-        {
-          "title": "الجريدة الرسمية تنشر قرارا عاجلا بشأن مشروع توسعة محطة معالجة مياه الصرف الصحى بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Gd1RIc2I4QmQwdDlydW9EN0RtUndNWHNVbjVYVU5aaDYyTmVLM2xLUHd1YnpOTkx5UVN2SlZUcW82UkpVQjd3?oc=5",
-          "date": "Thu, 31 Dec 2026 07:05:00 GMT"
-        },
-        {
-          "title": "مصرع طالب بالصف الثاني الإعدادي إثر حادث منزلي بقرية طه شبرا بالمنوفية",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04LXZLMXpsbEV2bTRwRVpBeWhob1EzVEswX1RMb1JXTGR5RVpVTG5rVEdtWFphWkpGRVZNQzlZakk5MXdQdTBF?oc=5",
-          "date": "Thu, 31 Dec 2026 06:46:00 GMT"
         }
       ]
     },
@@ -194,8 +194,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6335.0,
-          "bid": 6312.0
+          "ask": 6311.0,
+          "bid": 6288.0
         },
         {
           "k": "عيار ٢١",
