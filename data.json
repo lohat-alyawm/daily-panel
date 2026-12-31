@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:02:06+02:00",
+  "generatedAt": "2026-12-31T11:47:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي تقريبًا"
+          "value": "18° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "11:02",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضراوات والفاكهة وتعزيز حماية المستهلك",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOdzBZcFR5OHR6SlJ1Y29POFZfVkdudWlNcEtvNHZJTmEyZ1Voeml2cHlGeTF3Nmp1WkNMQmZfNTF4YTg4eGt0M1FhaXFyNzFFT0ZHWVFZMWpKY1B0bVQySVg4TzMtQjQxejlYbzh2bldFZWt4YVZyQ3dPWno5ak9TWHFtM1pXSGk1bko3ZzVGQUNUVlhjc0VLa3Q1QVFXNnd6RXF6RVN2ZkpMTmVDeG5zQVJsN2VUMnVMc1gyZTFjaGpZVjc5R0xKSUt3b29DcEpaaTJGVzBHMWFGMy1mMjRhU0pVdUhLeTByUTR6RWFaZVNXZ0paRHNDZHpTeURjU2hrcUpyUFhwWTdJWUlreDZRbTRRT0VySTc3Qk9BMVpreUI0VVpONzhLemdOT1NMbGpoRDhiQS1yM0pmTU1xZzJKdFQ1bWlBM01aRTRVU3lSQ3hWRGJ4bkdkcXQ3aUtRSU5WY1RFdGtKTS15bXdReG40VjMySUxMY2hYLUQ1T1M5bXFLZmY5VUdueFVmSE5PTzJhbjRUMDZHbFFuSUxHVDBUcDdvektGVHI3ZFprbFdhX0cwdElHLUw2ZVh3THA5MHVxNTZCSHhJTlFMeWp0cENJd0xVYXpWMC0ybXlhZndUcldjX0tRNThBSExja2s1UVJjeW8tLW1SLWNFQmFCM2toQmdTdDQ0N013MjhibmZ5WFJCQ3dNbzN6N3VZOW9VejRUVTZnTlhqanFXb2NOZEJQd1l3b0F1NWJLTDhxRV9TNnFrUQ?oc=5",
+          "date": "Thu, 31 Dec 2026 09:09:00 GMT"
+        },
         {
           "title": "فخاخ التخفيضات الملغومة قبل “البوناني”",
           "src": "Assabah",
@@ -91,18 +97,12 @@
           "src": "سانا",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
           "date": "Wed, 30 Dec 2026 17:19:50 GMT"
-        },
-        {
-          "title": "ملتقى حماية المستهلك بالداخلية يخرج بعدد من المبادرات في ختام أعماله",
-          "src": "وكالة الأنباء العمانية (العمانية)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX3l3Q2ZBeERCSFlUT0FWLTQtMWEyVDJtU3RCUlhpZFVTZkZUODR3VlV2SHE0RFVaV2E4clRwMkczTk9uQ3FINUc0UEFRb1VOcjVRSHN5QnhPTFFuRVE?oc=5",
-          "date": "Wed, 30 Dec 2026 14:02:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "11:02",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,27 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "11:02",
+      "updated": "11:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "إقالة مدير وحدة سنجلف الصحية وإحالة المتغيبين للتحقيق بسبب ضعف الإشراف بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fZEZNMGdwaVNOT1BfZXp0UGhMMjVsZlNlTmtHelNYanNfRG1pV2lvQUFkLUhMQWtfUVZqa2pNaVkxSkNEenBVSkdaenNjYVEtOExSeUszMU9sTXJ5?oc=5",
+          "date": "Thu, 31 Dec 2026 09:39:47 GMT"
+        },
+        {
+          "title": "في جولة مفاجئة.. وكيل صحة المنوفية يقيل مدير وحدة سنجلف ويحيل المتغيبين للتحقيق",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtU0ZacDZpVF9fSzdyUXEwYzBGbnVEZW16WHp4UU8wT0t3OFZGeUh6V1ZVVDBMMHZSdmVTeXhSZlhVMERlRFE?oc=5",
+          "date": "Thu, 31 Dec 2026 09:35:28 GMT"
+        },
+        {
+          "title": "«مدبولي» يصدر قرارًا بنزع ملكية عقارات وأراضٍ في القاهرة والمنوفية والقليوبية (تفاصيل)",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92bGQ3QzlqOWF4elUwVnl0SC05cVFsOXdwMXZSZDRpbk1lRTZ5T3lVbTlOUHUta0NuV1NRNEsxNHgzeVd0YXVtZmRfUjdTU2FpaDUtRldFSDFac1hkWG9v?oc=5",
+          "date": "Thu, 31 Dec 2026 09:32:00 GMT"
+        },
         {
           "title": "الجريدة الرسمية تنشر قرارا عاجلا بشأن مشروع توسعة محطة معالجة مياه الصرف الصحى بالمنوفية",
           "src": "صدى البلد",
@@ -166,24 +184,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WalU4TzhUcThxS29BWmRSUWstcVFBX0pLbHZSYnVwd3lJdlVQZUpUak85VWRzNGREMnVPWVNuRzRJaGxtdnc?oc=5",
           "date": "Thu, 31 Dec 2026 02:55:38 GMT"
-        },
-        {
-          "title": "نصب إلكتروني باسم الصواعق الكهربائية.. الإيقاع بعاطل في المنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSejNaODBTbWZpVWliQVdyTkNIZGFPdVNGbmNzSldYTUhsdEZQSzlmR3FkTVgxT1FQMEJ4YjV0bVJKZlpaRGNFbzNZR1RmVGlNenhfMzRR?oc=5",
-          "date": "Thu, 31 Dec 2026 00:10:00 GMT"
-        },
-        {
-          "title": "لتقديم الخدمات الحكومية المتنقلة.. محافظ المنوفية: انطلاق مبادرة «خدمتك أسرع» بقرى قويسنا",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNU29iQmotVHdEaXRVRmV3YzZULUxjZURtTVdXbkZfZUhHN18yVGwwVUdPUDByUHp2VnJGOFJUMmFSZTFkeVNPbGFnMmFVWkZsRVRDSkhHMkRCYXVZZV85a1oxaEhJdEVmLW9DeU00ekJ3OTRpVzVfSWlvN3NVOEtkSDMzUG10SU83eVFNR2tZcEZ1bGY0VWEzYlFZWktmclEyMmZTQmJJVDZaSXRyR04wa1ZhSkgycVNVUGxUeC0zYVZ1RzJQd3FENU5XZFE3RXBvcEt5eWR2a0NQWHRkM1daMGxJdGo2TFRITDQ5OXUxbUV0MjgzVFk3UVJKVGZ6alpOd2ZlRHpfRXlwUFREZmFmRFdMSEJsZWZGQ2FoaXlReEM5TmdqUHAtOXlEbTBqU0R3a2pQZE1hR2hySHh4UGViSkVHaXA5a3V4VF96LVI2cWs0cWlIWm50NDlPX3BuMWZtblFZRk1EVDhac20xWkRiZmFIMVRmNUtLQ2VZRWJR?oc=5",
-          "date": "Wed, 30 Dec 2026 23:21:40 GMT"
-        },
-        {
-          "title": "مصرع طالب إعدادي مختنقًا بحبل «مرجيحة» في منزله بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSDZvZGZHcWo5RE1OZWtKSVRsV1c2WWhmNDl6UmxpOXhDYW15a2Qtd09kRGhHZy04ejRUdE1KT0VmNUpvcWY5QTlBWGx1Y2tkRm9kcVVVM2FLMHh3QzZ3?oc=5",
-          "date": "Wed, 30 Dec 2026 22:11:00 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6299.0,
-          "bid": 6276.0
+          "ask": 6335.0,
+          "bid": 6312.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5513.0,
-          "bid": 5493.0
+          "ask": 5539.0,
+          "bid": 5519.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4720.0,
-          "bid": 4703.0
+          "ask": 4713.0,
+          "bid": 4696.0
         }
       ]
     },
