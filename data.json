@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:06:51+02:00",
+  "generatedAt": "2026-12-31T19:41:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "19:06",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:01 GMT"
+        },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
           "src": "صحيفة سويفت نيوز",
@@ -91,18 +97,12 @@
           "src": "عدن الغد",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
           "date": "Thu, 31 Dec 2026 13:54:00 GMT"
-        },
-        {
-          "title": "حماية المستهلك: 4 طرق لتقديم شكوى إلى الجهاز لسرعة التعامل معها",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUDIwMXFwNTRESWlFU1NnVEx1V2R2ZTRScG5YUUdKZWRMSnRYOGxDUS04V1FRb1FDenBhNTdqckdtYmRpZUIwanQwYzQzTW9PVHM0T2UzZGVsNkNXR0RKZ1NfbE50QXAtX2xCZlViQ20wcHNMa01RWklkaWt5ZGtkYTZwR2R1eFdnbkJZUjZCR1F1dlduYndEZGo5Z0FxZmpRdXFuYUJzWmNPMFF1bjUwMHRUbGZlT2VmT0pNV1Q2bU1PTkdIeDczcXZxb2RJYl9sV0R0cjdjMXR5bi1QQldPMW9pZWR3QmI5SzVvUndoUFJia2FQSndWNlFvaE1oVFZ6TFNDUGRkX1BZb2dCVy1aRWtuTC1oOGN6YkRvRjZJMFo5WFJZQnd5NFJhckFCMldqZjRqelY0NlJENy1pa3J4LUVNYXJmNVEzVDIwZkFXSXE2Q3JHZ2phY014S1pKaXU5VHZUTmtEU2h3QQ?oc=5",
-          "date": "Thu, 31 Dec 2026 12:01:20 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "19:06",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "19:07",
+      "updated": "19:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "القائم بعمل رئيس جامعة المنوفية يهنئ رئيس الجمهورية والشعب المصري بالعام الميلادي الجديد 2027",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORnFlT0JKM2w2OUpKcUM3dVVnLXJad25ZazUzMDJRMjBkRnVqTm51bTdlY3o2ZkJJUTZWcEZyRlNJTU9Rc3pibV9MX0FqWVBGeHZJWXpPbjJJLXNRLVBVYlQxdzRSek9kakxVcENDMGVUX1dlTHlEVlY0Wnc5MmZsWmVmWkt5eW0tOElEV3dWRG9EWWVWMHF5U2VCaEpLTmd0Wk5aSkE2SjdqVzczekNoYlJ4QWc2Tll6emR3TEdUTGVrM0tPMjZEa3g3RzI3REtfTmRheGFtR1VyNHVfS29XQnlrYjYxejc3R2hIcVF6TXJJQVFkSGJUVmRUTW5QdkF5VFBYNDU0MGc4NWFuTDNhOHNzMU5vczlPYXotYU9SYVNwazJBMVN6bThuYVVQSS1IQ0dLai1JcWZyMjdwWll5dW5UNEJaR3pyNGdUSWRqZ2V4azQ?oc=5",
+          "date": "Thu, 31 Dec 2026 17:02:59 GMT"
+        },
         {
           "title": "براءة الزوج ووالدته وحبس 3 من أسرة الزوجة في \"قضية الشباك\" بالمنوفية",
           "src": "Masrawy",
@@ -178,12 +184,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54V1pKOUhLeXRMY3hTWEM3ejJWd2FCT3pZQ3daWjE3cWY5anRsVlRYRjg5LVRVLTFKZm9rVmVxZTBMV0ZsVVJtOUl0TTdaRVNncTBRdWtiWFA2azZaX2Q4?oc=5",
           "date": "Thu, 31 Dec 2026 16:23:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم خريجي الدفعتين الأولى والثانية من المبادرة الرئاسية «1000 معلم»",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQNzhFaTloT0FYTERZdzBfNjFjYV83WHZUV2dIU0hQWlFHa0lnclB3YmtqbV9sQll2RUgzVjBVZDBsdWwyVVp6V2dJMk0zOW11MXhPeU5yN2w0bDd6WG5UYTNPX2JpVlRZcFJZN2VUSGIzX1pnNEVNVzZSRTlxV3dXd0REaEF5Unkzb1d6WVBTV0N4YnFGUll5UFg1XzV2MHlsMVJ0dlhlVFEwTFAtUTRxN2M1QWl3aTUyejU0M0JiLTBGX0NqWlNQOWZ3X3E2VnM5LUM0dEtYNU4ySFJYUzkyY0Q3WllrOFlNaWQzYTA4V2NicWxtSThRWVo0cjh5dXZrTjkwZ2Q5R2pxUkNucDhDeWczdExLYklEczRFSnN0SndWQko1RG5Jd2dwQ0F0Y2QtYnpJaVVCNVpyZnBWRGNUejh6QW1iVEhKekphTGt5bTFDTzl3WWNER3NWY0NlQkJOeURpazRueFdyWnFGOVoxdkJFcDYzS1F4S0tSOGhn?oc=5",
-          "date": "Thu, 31 Dec 2026 16:19:36 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6348.0,
-          "bid": 6325.0
+          "ask": 6357.0,
+          "bid": 6334.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5555.0,
-          "bid": 5535.0
+          "ask": 5558.0,
+          "bid": 5538.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4752.0,
-          "bid": 4735.0
+          "ask": 4759.0,
+          "bid": 4742.0
         }
       ]
     },
