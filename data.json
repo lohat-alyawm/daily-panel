@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:04:54+02:00",
+  "generatedAt": "2026-12-31T08:59:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "08:00",
+      "updated": "08:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · غيوم متفرقة"
+          "value": "12° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -53,13 +53,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · غايم"
+          "value": "20° / 8° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "08:04",
+      "updated": "08:59",
       "source": "Google News",
       "items": [
         {
@@ -81,30 +81,36 @@
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
         },
         {
-          "title": "ملتقى حماية المستهلك بالداخلية يخرج بعدد من المبادرات في ختام أعماله",
-          "src": "وكالة الأنباء العمانية (العمانية)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX3l3Q2ZBeERCSFlUT0FWLTQtMWEyVDJtU3RCUlhpZFVTZkZUODR3VlV2SHE0RFVaV2E4clRwMkczTk9uQ3FINUc0UEFRb1VOcjVRSHN5QnhPTFFuRVE?oc=5",
-          "date": "Wed, 30 Dec 2026 14:02:38 GMT"
-        },
-        {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
           "src": "جريدة القدس",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXRqck1mYlVGU1pqQjlCNzFjbjRraXJkaXBFZUlRTmN6SWQ4SVdyNmstT0lQbmhLal9ENm5TUmZqXzFnRUJNTXhRd0RPUW1hZndOR2dhZ01pQzg5RmNja2VCUHUwbXozZW9QdTVIZG10TU5iMFpWRDRnTmlPMG9ZQ1VTeFVqQQ?oc=5",
           "date": "Wed, 30 Dec 2026 11:20:42 GMT"
+        },
+        {
+          "title": "«القومي للاتصالات» يوضح المعايير التي يدرسها الجهاز للتعامل مع لعبة GTA 6",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
+          "date": "Wed, 30 Dec 2026 09:44:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "08:05",
+      "updated": "08:59",
       "source": "Google News",
       "items": [
+        {
+          "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMjF0bGlpb2l5Umt6UkdmMk1TeHN0U2V4WnBtYnpZZFVvUml6VF8wb2MydjRsaVRNRmF3SG1Hb2dUNjU4V2g1R2kzcExXVjZ2cEhjdHd6dzJ4MzZxQzUycDQydHh4ZU1JR1hoejRGNUhzWEc0LTVjRG45Qk5LZ0NWdENwQTdhblZ5OW1XYVZuNWJkdVlQTTY1VlpBNHFVUEw2T3BMbjRGeTlTVnRhSmVQUzZiZHB6RDJXZkRXYWNMMU83MlVNNmdtWnVWWl9LVTZIMktOQXgzUzl3bTFQY0hWWmw1REFTcmUwRXRMN0pfVHpJd09TaWVOZE5JdFZ1a0lWVFBoTllCM2E5TmhEYWczZ2lULUlLMm1uY20xQlBnRmJJZy1jQlFvN0hQYzNpNEtpbjlzenNkRmQxTkx2VkdvaEhDQ0hlckY0bVpkbkZGR25fSE5iR1JWT0pTRklkZy0zUFF0eW50UG9WV0xsV2ZVSjVIcm1MbnFEOU11b29FNXRYeW9iOXVZMjJjc3lEa0xmNHIyTFpRMmJkTUlvRVc2R25rR0RVN05OM21BWkJfUDItSGoxaG5aSTh0RVVHdFd4OTB6N3NkQTJxTnZyTjdZOGRWdzhRN29Ta2xMb9IB4gNBVV95cUxPbk4zdzZid2U4a3lMMTl1QktNUVNNN1g4XzhKSGQ1dGFBZlhoUlN1VUFPQlhYRi1PdUJFeW5va25UMHNST00wbV9zUlBHZXhwN0VrWUVRNS1iUDlFQmRSZUtrdjJjYnYyQ2JoUVhVSkoxMktQMFNXaUp2ZERaQlVURmhOQUdEaWlGVFFnYnJIbm01cmxRVXMxZWxSaTZJenRqb3hHcFpHOExEOS1YRVE3MmNENGFIVkZYVUgwNXU1MU4wY1c0ajRHeURPcmdkYzFxRW12UlJyY0phRUpSUWh3QkIxVGRTbWNFQ29FTXZIcjdWVDVZM2U5NndSckJKbnhZNjFIRkVmWVFoOEIxT2IzY2pOTHIwNU1adV9iTHN0QVBfMWE1UUZocGpBSUplTF84NHdDWlVoeW5HMHlCQ0dnRXJMMFg4M2xlWmNmRjVaRkhFMmVBU2hncnlCTUxCbTZPNUdSOExteW1XVkpnLUxSd3RuN1FMa0E0ZTNRSkpzMUVKSHdyQUJZWEJ1TExUQVdnOFZRUk5vdlZ1Tk1uaXAwT0p5VXNoLXdpTWhqdU51aHpjN0lNVXM2NUkxREVUWnluanoteU5weDA3XzJhWnlQeF9BUkliS1IyOWJlWFVOT1c1Zw?oc=5",
+          "date": "Thu, 31 Dec 2026 06:30:00 GMT"
+        },
         {
           "title": "استمارة البكالوريا المصرية 2027",
           "src": "صوت الأمة",
@@ -135,21 +141,20 @@
           "src": "elmaser.com",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iQXQwcHpuQnVRQ0VLeVJKWGt5TzlaSXBqdGFaZXh6akFjV3JWSkVLRmozSHg1T2kxMEdhOXpkMzRoTXFMUUtpb1B3?oc=5",
           "date": "Wed, 30 Dec 2026 17:29:13 GMT"
-        },
-        {
-          "title": "الحكومة تتيح لطلاب البكالوريا المصرية التداول الفعلي بالبورصة من خلال محافظ مالية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ieDhxTUxteXpZWGF2N3VIM0NkM2FtejJVRF8xbzJKVGo3U3J2MmFmVlBaYkRyZkY2X095Z3lLZTAzQ1djdEdzRGdMYzdqUEk4NFJNRFJZeUZOZjJ2WnE4?oc=5",
-          "date": "Wed, 30 Dec 2026 16:58:00 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "08:05",
+      "updated": "08:59",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع طالب بالصف الثاني الإعدادي إثر حادث منزلي بقرية طه شبرا بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04LXZLMXpsbEV2bTRwRVpBeWhob1EzVEswX1RMb1JXTGR5RVpVTG5rVEdtWFphWkpGRVZNQzlZakk5MXdQdTBF?oc=5",
+          "date": "Thu, 31 Dec 2026 06:46:00 GMT"
+        },
         {
           "title": "استعدادًا لرأس السنة.. انتشار أمني وحملات مرورية مكثفة بمحيط الكنائس وشوارع المنوفية",
           "src": "القاهرة 24",
@@ -179,12 +184,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lc3RpZTd6OU5xRzNuckxPTzRsRVFMOWpjM2hiNzZCcVRJM04zWW1qNHFyWkR4MFNXNGxkSzFvdnFzQVFwOVE?oc=5",
           "date": "Wed, 30 Dec 2026 21:59:17 GMT"
-        },
-        {
-          "title": "كان بيلعب بالمرجيحة.. مصرع طالب إعدادية داخل منزله بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OOGRvQ0VLeVRCUmh6bEZjcHhaNHd0ZU5OVTNwY1JUUFRSSkZlN3pZWGlQQXh3SjlUVjE3VWNVRlNwZmc4N1E?oc=5",
-          "date": "Wed, 30 Dec 2026 21:14:57 GMT"
         }
       ]
     },
@@ -195,8 +194,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6297.0,
-          "bid": 6274.0
+          "ask": 6311.0,
+          "bid": 6288.0
         },
         {
           "k": "عيار ٢١",
