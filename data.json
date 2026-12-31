@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:03:52+02:00",
+  "generatedAt": "2026-12-31T20:41:22+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -53,15 +53,21 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · غايم"
+          "value": "19° / 7° · غيوم متفرقة"
         }
       ]
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "20:03",
+      "updated": "20:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
+          "src": "https://www.sabanew.net/",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlVKelVTU0hfUjZJSk54aDN0OFJJYXRLakpORFAxUkRfLTEtUXQtNXBXbHJRT0M1WnlIeUk3bF9UQ2x4aWVhRlV2WUhQSU1v?oc=5",
+          "date": "Thu, 31 Dec 2026 17:53:21 GMT"
+        },
         {
           "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
           "src": "تلفزيون سوريا",
@@ -87,12 +93,6 @@
           "date": "Thu, 31 Dec 2026 15:31:34 GMT"
         },
         {
-          "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
-          "src": "https://www.sabanew.net/",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14QXBnU2ZZWDVqWHVOaC1VV0V1R0p2b0JIWk1VLV83T0hTQTVSM2xzM0xwWF96OWs1Q0t3cHdsX2FMYnZ0Mjc5V2xrWUpScUts?oc=5",
-          "date": "Thu, 31 Dec 2026 15:10:36 GMT"
-        },
-        {
           "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
           "src": "عدن الغد",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
@@ -102,9 +102,15 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "20:03",
+      "updated": "20:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "وزير التعليم يهنئ الطلاب والمعلمين والشعب المصرى بالعام الميلادى الجديد",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVmtjVnFGTUc0UUVIamN6NVV3bE9QT0g1MHVwVVFrTElVTk9vSmhsTUlFUzhfRFB6YXBrZDBLc0Uyd3F1R01Xd2pmbFREaVA3Rzk0RGExZHQ5V2M3R3FmU3FjX0thaWNXU0ZqNEl1Skg1Y3hCLWF2YWVySU5uMXBUM3BBLXptTGdqT1p0U2JfZ0RENTBSRjN6NFpNSlJ0X2luUzJDdElGNHlJaVVMZVFNT01IQjJiaDFNbUU2V2NVRnpkUzEzTHFvbi1EWjhRZ1dIMDEtWUNVbWRpbTVCNTZPSElDVGZSOGw4d2NiQXBhSVdYWDgxVzQwVjJNZzN3ZHFGWU1GM2xpTlBXdHBQX2RwdXhwZjlzczJWdWIydURiMUVPNUlBcmJ4X3pGSFFQSTZOQUdOaWtYV3RfY1l0eUNOWmtMYmlLYzBBTHFpVTNIQVJwN1VUNnBtVXZGQ1ZHSkZCMHowd2g1OG5MdEFneU5scHprWjlBS2RwbEctRmNYMXVseDR5YVRLcnRuZi1qaXc3Vmw1VHc0VlVIWWp4VlVVM2NyaVozWDd5LUxMblM2MUhnTW0tVGxfYUtpNVl6ckFwMlFaS0sxV2kwdFFtWlJaVTFVUWhJLTBhOE1XejdwWUtKRFhydXVabFkyNE5tYzE4SDlYaXUzNVpROWkwWGZzYU1xRVU3empxZkVSVjRyLXJQX0diN3pVNV80ei1fMzk5SXVtcFNvZVdnbno4X2xMRkY5UmJBRlRLNDlBTUt3MkNQeFR0OEtzWS1n?oc=5",
+          "date": "Thu, 31 Dec 2026 17:58:21 GMT"
+        },
         {
           "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
           "src": "بوابة دار المعارف",
@@ -135,20 +141,20 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wc2NWTjF6bDVYblFNQmZXWFA0RVFLbGUxbmNzeXJwRDd4VmNDQ1NraU93WkhnZGFnMW1ZTFV6U0drZkdZaFNPTVBSVkN5UktmaEdKWG5CeXdYZGF0Qm1Z?oc=5",
           "date": "Wed, 30 Dec 2026 22:00:00 GMT"
-        },
-        {
-          "title": "32 جامعة أهلية تدعم تنوع منظومة التعليم العالي في مصر خلال 2026",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKTlJsbjUwTlhOOFhmekxOd0dOMS1RY19ucXJwaE4zR2F0UVZkdHlZSkQ3Umo4cVlJUGVHdEJtRFdMWDJHWFpDTGVvd1VJdnVHcWRDYUpEWktfeDRsSHV3?oc=5",
-          "date": "Wed, 30 Dec 2026 19:36:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "20:04",
+      "updated": "20:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط طباخ بالمنوفية روّج لبيع الأسلحة البيضاء عبر مواقع التواصل الاجتماعي",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTy1tNnVfWmZnQUpETlZpSDROZGtDdThjdnFhZHlDQnViRFpaRTVXejh3VFFDRDBWUkJQR1F5TFEwVHhTOWR0c3Q3Zk1xR1dJZUs2LVlKS2FXc0hURVZLTzVkbVVQczYtWWxzRzFyUGI3engyeUpHWWVOaUtDRnFEUHB0STNTWHhzTTBaNnhZMkpLckZ0cTZ5emJNSWgwUlNyMHJIdm02eVkxYnI4dUE1UlFjZU96ZWc1elpmMzlGM1huc3pIRWJrQmVXaHVmYmJYTi1rT0NoamxRN1JPbGxJb0tGbzFWUE4wQXVDdC1EQzg4aTljUlI2b3lEaC1DWDRFX29TQ0YwZTFTQ1VVb0NhVGFkU1QxZTVKOFNFUnRoeFF4MFJETi1TcmozWmdxLUR0TlhweDhoSF85UjdONVd4UkpGZ0JRMzdrRTU0enlQTlEtZXFSdkRHZzdoSDVYQjBTaU9NendCX3FEeXF1MGF3ZjBFT25OY1E?oc=5",
+          "date": "Thu, 31 Dec 2026 18:26:12 GMT"
+        },
         {
           "title": "القائم بعمل رئيس جامعة المنوفية يهنئ رئيس الجمهورية والشعب المصري بالعام الميلادي الجديد 2027",
           "src": "وطنى",
@@ -178,12 +184,6 @@
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYkZNbmxJNF9XYTVEYVRaQXpTd3hLSjk1bFFsSndnSXNZSExETjg3WnFhTEt2amtOV0RPWFBOVUxkUFpWU3RxS2NOQ0dKQzFzTFNwV1YzNmhQQlcx?oc=5",
           "date": "Thu, 31 Dec 2026 16:37:48 GMT"
-        },
-        {
-          "title": "ضبط طباخ بالمنوفية روّج لبيع الأسلحة البيضاء عبر مواقع التواصل",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54V1pKOUhLeXRMY3hTWEM3ejJWd2FCT3pZQ3daWjE3cWY5anRsVlRYRjg5LVRVLTFKZm9rVmVxZTBMV0ZsVVJtOUl0TTdaRVNncTBRdWtiWFA2azZaX2Q4?oc=5",
-          "date": "Thu, 31 Dec 2026 16:23:00 GMT"
         }
       ]
     },
@@ -194,8 +194,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6352.0,
-          "bid": 6329.0
+          "ask": 6344.0,
+          "bid": 6321.0
         },
         {
           "k": "عيار ٢١",
