@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:40:02+02:00",
+  "generatedAt": "2026-12-31T22:01:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "21:40",
+      "updated": "22:01",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "21:40",
+      "updated": "22:02",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "21:40",
+      "updated": "22:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تكرم خريجي المبادرة الرئاسية «1000 معلم ليصبحوا مديري مدارس»",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdzJ2VC1DOFR6TU5DY0doeEJnTy1QZWI2VF9JYnE4TXN1SnR3alVXUmZhbGhBZW4tUjAtN29obHE4LWI2aEVmRGp3QlQ1MURtSVNMdUhvNlp5LXZSdExJ?oc=5",
+          "date": "Thu, 31 Dec 2026 19:55:00 GMT"
+        },
         {
           "title": "المنوفية تكرم أبطال «الوحدة» للكرة الطائرة جلوس بعد صعودهم للدوري الممتاز",
           "src": "المصري اليوم",
@@ -178,12 +184,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWWVWbWJhcEVPRFAtcDJ1a3hSajJCWGdJMHBnV0tSNFpoWjRCakhaWE5WQ29uQURjeG9BUkJWcldpUGhkYWdpUF9TRzIxQzZVbXk5ck13?oc=5",
           "date": "Thu, 31 Dec 2026 16:47:00 GMT"
-        },
-        {
-          "title": "الطب البيطري بالمنوفية تتابع لجان تحصين الماشية ضد الحمى القلاعية وحمى الوادي المتصدع في 3 مراكز",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyR1BxNGZzNjN3NlAxeWplTzQ0bUd2MFRSV2QtOVdZem9aR2o4NFZpRHR3TmhaLVB6Z011N2hBa0VmQXFod3c?oc=5",
-          "date": "Thu, 31 Dec 2026 16:43:30 GMT"
         }
       ]
     },
@@ -199,13 +199,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5550.0,
-          "bid": 5530.0
+          "ask": 5563.0,
+          "bid": 5543.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4751.0,
-          "bid": 4734.0
+          "ask": 4764.0,
+          "bid": 4747.0
         }
       ]
     },
