@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:32:12+02:00",
+  "generatedAt": "2026-12-31T02:02:05+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "01:32",
+      "updated": "02:02",
       "source": "Google News",
       "items": [
         {
@@ -67,6 +67,12 @@
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
+        },
+        {
+          "title": "ملتقى حماية المستهلك بالداخلية يخرج بعدد من المبادرات في ختام أعماله",
+          "src": "وكالة الأنباء العمانية (العمانية)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX3l3Q2ZBeERCSFlUT0FWLTQtMWEyVDJtU3RCUlhpZFVTZkZUODR3VlV2SHE0RFVaV2E4clRwMkczTk9uQ3FINUc0UEFRb1VOcjVRSHN5QnhPTFFuRVE?oc=5",
+          "date": "Wed, 30 Dec 2026 14:02:38 GMT"
         },
         {
           "title": "البلديات والإسكان تؤكد أهمية تكامل الجهود الرقابية",
@@ -91,18 +97,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
           "date": "Wed, 30 Dec 2026 09:44:50 GMT"
-        },
-        {
-          "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
-          "date": "Wed, 30 Dec 2026 09:32:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-30",
-      "updated": "01:32",
+      "updated": "02:02",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "01:32",
+      "updated": "02:02",
       "source": "Google News",
       "items": [
         {
@@ -160,12 +160,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSDZvZGZHcWo5RE1OZWtKSVRsV1c2WWhmNDl6UmxpOXhDYW15a2Qtd09kRGhHZy04ejRUdE1KT0VmNUpvcWY5QTlBWGx1Y2tkRm9kcVVVM2FLMHh3QzZ3?oc=5",
           "date": "Wed, 30 Dec 2026 22:11:00 GMT"
-        },
-        {
-          "title": "مصرع شخص وإصابة آخر في انفجار تانك أثناء إصلاحه في مصنع بمدينة السادات",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yb1hNMDVQbDhxcl93V2lFSGtSMGppNzVxYzUwUVV0a0xkbTRfRWdKLU9tQjNyQlVTN200STZWaVVQejVLWlJGajNpbFA4NFNzNUliZTRhMktwM3BFTHlB?oc=5",
-          "date": "Wed, 30 Dec 2026 22:08:00 GMT"
         },
         {
           "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
@@ -184,6 +178,12 @@
           "src": "بوابة دار الهلال",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6RWJSX04zUW5xeDZBNk5wMWF1MDdjZHFIdmdaa2dPRHNQQ3FBMTVRS0h5cWcxRDJ1ZjBTR0hrZTNJZnpPTUpmUDdZU1BEbk04MGc?oc=5",
           "date": "Wed, 30 Dec 2026 20:54:51 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بسرعة إزالة الإشغالات وتكثيف النظافة وتأمين اللوحات الكهربائية بالكباري العرضية",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTVWhjYUxNSFpkOEEzVkRmdUZVNXlGMjJUX2huOFVCR3BUemhGTkJTb2l1SHNQWGhkRkZUd04yYU84MWVtOVFQdE9fc3lOM1oyZlE?oc=5",
+          "date": "Wed, 30 Dec 2026 20:54:50 GMT"
         }
       ]
     },
@@ -199,13 +199,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5512.0,
-          "bid": 5492.0
+          "ask": 5509.0,
+          "bid": 5489.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4719.0,
-          "bid": 4702.0
+          "ask": 4716.0,
+          "bid": 4699.0
         }
       ]
     },
