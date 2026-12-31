@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:51:57+02:00",
+  "generatedAt": "2026-12-31T07:01:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "06:45",
+      "updated": "07:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "06:52",
+      "updated": "07:01",
       "source": "Google News",
       "items": [
         {
@@ -81,28 +81,28 @@
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
         },
         {
-          "title": "ملتقى حماية المستهلك بالداخلية يخرج بعدد من المبادرات في ختام أعماله",
-          "src": "وكالة الأنباء العمانية (العمانية)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRX3l3Q2ZBeERCSFlUT0FWLTQtMWEyVDJtU3RCUlhpZFVTZkZUODR3VlV2SHE0RFVaV2E4clRwMkczTk9uQ3FINUc0UEFRb1VOcjVRSHN5QnhPTFFuRVE?oc=5",
-          "date": "Wed, 30 Dec 2026 14:02:38 GMT"
-        },
-        {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "دنيا الوطن",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
-          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
+          "src": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
+          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
           "src": "جريدة القدس",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXRqck1mYlVGU1pqQjlCNzFjbjRraXJkaXBFZUlRTmN6SWQ4SVdyNmstT0lQbmhLal9ENm5TUmZqXzFnRUJNTXhRd0RPUW1hZndOR2dhZ01pQzg5RmNja2VCUHUwbXozZW9QdTVIZG10TU5iMFpWRDRnTmlPMG9ZQ1VTeFVqQQ?oc=5",
           "date": "Wed, 30 Dec 2026 11:20:42 GMT"
+        },
+        {
+          "title": "«القومي للاتصالات» يوضح المعايير التي يدرسها الجهاز للتعامل مع لعبة GTA 6",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
+          "date": "Wed, 30 Dec 2026 09:44:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "06:52",
+      "updated": "07:02",
       "source": "Google News",
       "items": [
         {
@@ -147,7 +147,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "06:52",
+      "updated": "07:02",
       "source": "Google News",
       "items": [
         {
@@ -205,8 +205,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4708.0,
-          "bid": 4691.0
+          "ask": 4713.0,
+          "bid": 4696.0
         }
       ]
     },
