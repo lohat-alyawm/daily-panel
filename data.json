@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:44:07+02:00",
+  "generatedAt": "2026-12-31T19:06:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "18:00",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -55,12 +55,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "18:44",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -82,6 +81,12 @@
           "date": "Thu, 31 Dec 2026 15:31:34 GMT"
         },
         {
+          "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
+          "src": "https://www.sabanew.net/",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14QXBnU2ZZWDVqWHVOaC1VV0V1R0p2b0JIWk1VLV83T0hTQTVSM2xzM0xwWF96OWs1Q0t3cHdsX2FMYnZ0Mjc5V2xrWUpScUts?oc=5",
+          "date": "Thu, 31 Dec 2026 15:10:36 GMT"
+        },
+        {
           "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
           "src": "عدن الغد",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
@@ -92,18 +97,12 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUDIwMXFwNTRESWlFU1NnVEx1V2R2ZTRScG5YUUdKZWRMSnRYOGxDUS04V1FRb1FDenBhNTdqckdtYmRpZUIwanQwYzQzTW9PVHM0T2UzZGVsNkNXR0RKZ1NfbE50QXAtX2xCZlViQ20wcHNMa01RWklkaWt5ZGtkYTZwR2R1eFdnbkJZUjZCR1F1dlduYndEZGo5Z0FxZmpRdXFuYUJzWmNPMFF1bjUwMHRUbGZlT2VmT0pNV1Q2bU1PTkdIeDczcXZxb2RJYl9sV0R0cjdjMXR5bi1QQldPMW9pZWR3QmI5SzVvUndoUFJia2FQSndWNlFvaE1oVFZ6TFNDUGRkX1BZb2dCVy1aRWtuTC1oOGN6YkRvRjZJMFo5WFJZQnd5NFJhckFCMldqZjRqelY0NlJENy1pa3J4LUVNYXJmNVEzVDIwZkFXSXE2Q3JHZ2phY014S1pKaXU5VHZUTmtEU2h3QQ?oc=5",
           "date": "Thu, 31 Dec 2026 12:01:20 GMT"
-        },
-        {
-          "title": "ضبط 22 طن مبيدات وخرشوف وفراولة منتهية الصلاحية بالبحيرة",
-          "src": "موقع الأهرام التعاوني والزراعي",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fWGY0dmwxR2N3d3FwNEJGSEdiVTNkeVhCcUJXaXVCOU1NNkFxTTBwT3dNRUtKMEcwV1pEUzZNN3licnVMdVIwYXh5R2VBMnJmcGF4Tw?oc=5",
-          "date": "Thu, 31 Dec 2026 11:46:27 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "18:44",
+      "updated": "19:06",
       "source": "Google News",
       "items": [
         {
@@ -116,7 +115,7 @@
           "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
-          "date": "Thu, 31 Dec 2026 10:44:10 GMT"
+          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         },
         {
           "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
@@ -147,14 +146,26 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "18:44",
+      "updated": "19:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "براءة الزوج ووالدته وحبس 3 من أسرة الزوجة في \"قضية الشباك\" بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPN1pGbHVEcHpQWHZ5dGZaLXlVdDcwUjQyUEZTVUNNeWd3S2FXQllkZDhNUEJjZ25ySDNkYjNWTUt4OTBDWU5LaDFqR3A4VF9ISU83WUtfTUdVY01MTl83Y0toa3Y1RnRCMlpseHJ2TldGMGhsRl94U1ZoSDQzTlRGanhNU0k1RXgzU3BsbjVXS2owNmZBYzVaX1d2WDFsaENFZ0ZzbVlCSDFOZGVmeU00YVJQMjF0c2tZTm9KWXM3RktuaDRheUtxMGNHcDd4Q0J2Yjk2SFlnMDFrNExSNV9iUzZaX3pONXRxalN4UENRRG5TWF9pVkQwa29wa2Jic056TUQ1dnJyelRaUXVISWtpNW5WY2RtY0FzcDB2dVhTeUU5R2MyanJhTlFJa0hIREJrendPb21FMW1iYXBBTVBzel95aTM1VWNvaDg0XzhpTnJRLXYwOHVjZTRfNVdCckp3M2d5Y29FTHFPRGRBYmZZRkppcWZvT0thWDJqVGN2RlhvTW1ZLUZJbVJBUHNhOFJUWDZlRzJzbmd0NWZsaHhHOTZEM1dvLU9HQWlpMlVkay1ySUNPMWVwdGtfbnA5ZlphdE5iY3pnaGZaWHpLOWQzZkRjUkhDWDJPRE1sMnJUYTVqUmR5Q2pjb3puUnlwaEI0NjMwZ1hGc3gwV0VSRHM0aHhxeG5pN29pVjJlZ1dqamNtazJJMlotdldyOUJFMF9DQWFIak5zMmtqRWJaeGdFX0dNOXl3Rlp20gG-BEFVX3lxTE5xU05yNHhTaXhuTmVaS0NKMjRfZU1jaHgxRWxhREhFOFRHaVJCM0x5NGZraE1zbFlmRnlWaXJIUVlpYUpuNEg2UC0tb2gwWk5tX1lUajFRZ0FLNVI5T3NfbzhDRGFOeDE2Z0gzLVVzd2VLMjdaS2Fzam12UDhJNEhOUlRmUUoxZU5KeXItZ2ZGQ3cxRHpPc05ZVUtRam42TkhOdkowNG42MXJ1blhLNUN4S05kaHNmMHVlTHpXdEZlUVJHWlk1QmJBU2RYdFlnd0ZtdVdYaW9DWDdVZjN4MU9LekFsekFQU3pITTdhQzBhRVdld1E2ejc4R0I2ZnRGOEhYOEZDV041LV9UenM4NVlmSTdVRVpmQW1wTHFkbFRaQlFPZW5lakltalgwbjNaYW00S3hnVG12Q1QxcU5ZWE1TLWNPQ2wzTm5RTjFScGoxZ1c2YjdVa0FSdXRkUE82N3d0YmVEVmZJVEtiYnYtZ1daZkZRcHZtcGlCeEhpLUFybHRTaGdlMC1tQkFJTXpmTEFhdVhPdlhDM25JNk9nZlFYNVZ6aXdfUzdFdjhMbnVoUHdTeDRZY240MzlROWY3aFg2Q3pnaFFHSTRNUWc0Y2pvaWVVcHJwR0pjM0VfeW5wREYtYWdsUDNhVmgyUmNKV2VNdmNVc0dIS3NGWnVHZWctX2kxeHhKNm5yUzRwUzk1Z0ZhbTVvZXpaSmhyODR4ZVdEc3U2WGhMNlFHM2hrRGZTLUpRekMtMUNFZ2xoTEE?oc=5",
+          "date": "Thu, 31 Dec 2026 16:57:09 GMT"
+        },
+        {
+          "title": "ضبط طباخ بالمنوفية لإدارته صفحة إلكترونية لترويج بيع الأسلحة البيضاء",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWWVWbWJhcEVPRFAtcDJ1a3hSajJCWGdJMHBnV0tSNFpoWjRCakhaWE5WQ29uQURjeG9BUkJWcldpUGhkYWdpUF9TRzIxQzZVbXk5ck13?oc=5",
+          "date": "Thu, 31 Dec 2026 16:47:00 GMT"
+        },
         {
           "title": "الطب البيطري بالمنوفية تتابع لجان تحصين الماشية ضد الحمى القلاعية وحمى الوادي المتصدع في 3 مراكز",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyR1BxNGZzNjN3NlAxeWplTzQ0bUd2MFRSV2QtOVdZem9aR2o4NFZpRHR3TmhaLVB6Z011N2hBa0VmQXFod3c?oc=5",
-          "date": "Thu, 31 Dec 2026 16:42:51 GMT"
+          "date": "Thu, 31 Dec 2026 16:43:30 GMT"
         },
         {
           "title": "«الجبهة الوطنية» بالمنوفية يطلق أولى قوافله الطبية المجانية ضمن مبادرة «رسالتنا صحتك»",
@@ -173,18 +184,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQNzhFaTloT0FYTERZdzBfNjFjYV83WHZUV2dIU0hQWlFHa0lnclB3YmtqbV9sQll2RUgzVjBVZDBsdWwyVVp6V2dJMk0zOW11MXhPeU5yN2w0bDd6WG5UYTNPX2JpVlRZcFJZN2VUSGIzX1pnNEVNVzZSRTlxV3dXd0REaEF5Unkzb1d6WVBTV0N4YnFGUll5UFg1XzV2MHlsMVJ0dlhlVFEwTFAtUTRxN2M1QWl3aTUyejU0M0JiLTBGX0NqWlNQOWZ3X3E2VnM5LUM0dEtYNU4ySFJYUzkyY0Q3WllrOFlNaWQzYTA4V2NicWxtSThRWVo0cjh5dXZrTjkwZ2Q5R2pxUkNucDhDeWczdExLYklEczRFSnN0SndWQko1RG5Jd2dwQ0F0Y2QtYnpJaVVCNVpyZnBWRGNUejh6QW1iVEhKekphTGt5bTFDTzl3WWNER3NWY0NlQkJOeURpazRueFdyWnFGOVoxdkJFcDYzS1F4S0tSOGhn?oc=5",
           "date": "Thu, 31 Dec 2026 16:19:36 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم أبطال الوحدة للكرة الطائرة جلوس بعد الصعود للدوري الممتاز",
-          "src": "بوابة الغد",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBGVUw4OGFSeGhNXzVIZDdMeEY5SGxyU0R0bjFGSHRESXRMelZLSHNkWWdIU3lmOWM2T3ZMQkVRejc?oc=5",
-          "date": "Thu, 31 Dec 2026 16:17:01 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم أبطال نادي الوحدة لذوي الهمم في الكرة الطائرة جلوس",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4MDJ0V0tPV0E5ZElnd1N6bkdIWm9vdFBSaTJUbTYzREhvckF1eGcwUEJEbnpXTVBVRzh5MXpHV3JVUG1PMkFn?oc=5",
-          "date": "Thu, 31 Dec 2026 16:06:00 GMT"
         }
       ]
     },
@@ -195,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6342.0,
-          "bid": 6319.0
+          "ask": 6348.0,
+          "bid": 6325.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5543.0,
-          "bid": 5523.0
+          "ask": 5555.0,
+          "bid": 5535.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4744.0,
-          "bid": 4727.0
+          "ask": 4752.0,
+          "bid": 4735.0
         }
       ]
     },
