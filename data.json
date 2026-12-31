@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:04:51+02:00",
+  "generatedAt": "2026-12-31T15:56:02+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "14:45",
+      "updated": "15:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · غايم"
+          "value": "18° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -55,12 +55,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ],
-      "carried": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      ]
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "15:05",
+      "updated": "15:56",
       "source": "Google News",
       "items": [
         {
@@ -103,9 +102,15 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "15:05",
+      "updated": "15:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
+          "date": "Thu, 31 Dec 2026 12:40:51 GMT"
+        },
         {
           "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
           "src": "Copts United",
@@ -136,56 +141,49 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKTlJsbjUwTlhOOFhmekxOd0dOMS1RY19ucXJwaE4zR2F0UVZkdHlZSkQ3Umo4cVlJUGVHdEJtRFdMWDJHWFpDTGVvd1VJdnVHcWRDYUpEWktfeDRsSHV3?oc=5",
           "date": "Wed, 30 Dec 2026 19:36:00 GMT"
-        },
-        {
-          "title": "التعليم: محافظ مالية بـ500 جنيه لطلاب البكالوريا الناجحين في الثقافة المالية",
-          "src": "https://www.youlyou.com/",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iU3NEOXdEUjhhcFVSLW94bVBQMFVscVlPU1k4amNRa0FxbUNTYzN1NWdYQUNyVVFicG5NUS1GcHlfWndC?oc=5",
-          "date": "Wed, 30 Dec 2026 18:21:44 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "15:05",
+      "updated": "15:56",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يلتقي أبطال نادي الوحدة لذوي الهمم \"في الكرة الطائرة جلوس\" ويهديهم درع المحافظة عقب صعودهم",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBucXFNd0M3VWpPNE9hQndrUFlrT3Q0cEJxcGZuaUxKRzFzUFhHNUNRR0VYd0czN1M4clVqOVZvZ2lMR2dzN28tUHRzWFJUMXBFaXc?oc=5",
+          "date": "Thu, 31 Dec 2026 13:34:37 GMT"
+        },
+        {
+          "title": "«إعلام المنوفية» يناقش دعم الفلاح وتعظيم الاستفادة من الرقعة الزراعية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sT3hPbkEtZno0a21tbER6c0JFcVplM2ZvTVY5ME9ZZGlwTmYzcVZJc0swVE9TMmI0REVCckg5LXVCUmNJcVpqSWJMUjdCUDhLaDY0V3A1YkdwR2xB?oc=5",
+          "date": "Thu, 31 Dec 2026 13:32:21 GMT"
+        },
+        {
+          "title": "ضبط شخص بالمنوفية بعد تداول استغاثة لتنفيذ أحكام قضائية لصالحه",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03akgyaGJQMzVsV2g5VHRzMEh3M2RJRTNrWVp6RTFQMHl3TnNhRG44SFVsM1Zzb29rQUxpSGU0YTdTQUJubm4wVDE0RC1XUWhLV1FzSC13?oc=5",
+          "date": "Thu, 31 Dec 2026 13:17:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم أبطال نادي الوحدة بعد صعودهم للدوري الممتاز للكرة الطائرة جلوس",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xMlRreHZMbEhZeWlBOGRWR1RDSlIybzRHZnpLS0NGa2xqbVlfQ1FzdTdUbXRTQmVtSVBQcGFWS1hIYjFOS0E?oc=5",
+          "date": "Thu, 31 Dec 2026 13:10:28 GMT"
+        },
+        {
+          "title": "“إعلام المنوفية” يناقش مع مزارعي أشمون دعم الفلاح وتعظيم الاستفادة من الرقعة الزراعية",
+          "src": "وطنى",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOeE5VT05ydmY5MU5yUkQ4YTYzX1JmN0ZQVU1pTmhOVElnbHdrbENUSDNxbmlmbGVwOUwzakdCenVWUFZpX3BZZlNZQlVCbHdtUHhseEEtTUlCSi12OXBzMWstZktKQms5NjlvZ3JPWThmTks5VE9ZRUR0cjRfNUg4UHFCc3cwbUZOVnR6MWhZd1VFOVhLbWtnVklPWUE5ZVk2WjVXOXFqTzRLaXFOZVZVV3ZTMnN0ckFFNWhGV2hnUmtwVHdvZUIyeXFTQ2t6M0JLbWpkTWxxLXZxM3RmOWhaQ25pdFVqejh4M1k1OXVOOXpzeWJHUWFnUWlIQktIMk9MSEEzb3BjZGJjY1ZNcXN3TzdSeFNaQVhZRF9HcldGR0U5dTh4VFhpYWd4UWJkU052d2JzcnJFS1pSdGxuVExqOEpTTzNhWXVNM1E?oc=5",
+          "date": "Thu, 31 Dec 2026 13:10:21 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم أبطال «المشروع الوطني للقراءة» و«فني مبتكر» وخريجي المبادرة الرئاسية «1000 معلم»",
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tbU1XOTZ6cXhncWl0MVZ1S3BfZ0pCYmwxRUZfbUlaYURiNC0zWGpZaDhoLU1nRFZsU2NhcC01VmNzcEg5bzVUaTBaUlc5UQ?oc=5",
           "date": "Thu, 31 Dec 2026 12:50:27 GMT"
-        },
-        {
-          "title": "ضبط شخص بالمنوفية بعد تداول شكوى بشأن تنفيذ أحكام قضائية لصالح أحد المواطنين",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ONUVZcU40V3pXNWhiN2dzY2JMVXJscXd1d3pGZkJRbm9UZVlBRkEwSUthSHhETnpvSGhLRW9KbUVVZDVSc08zMkpBSFdXYlVBUkE?oc=5",
-          "date": "Thu, 31 Dec 2026 12:42:37 GMT"
-        },
-        {
-          "title": "الداخلية تكشف ملابسات منشور بشأن عدم تنفيذ أحكام قضائية لصالح مواطن بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04R05pUS1aaVY2NDJOTG42NHFUOGVRRW5hWkxob3E1b2dzd2RKd1VOODFnN2U5ZFdQLVFGaTdtUFA2b2F0c1N4OE5Bb1N5LWU3by1iTUpMZU8wOGh6N3F3?oc=5",
-          "date": "Thu, 31 Dec 2026 12:28:00 GMT"
-        },
-        {
-          "title": "أمن المنوفية يضبط شخصا صدر ضده أحكام قضائية",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQajhZM3NoVVlZbXo0V3ZKWGVPMkZWbE16VC1sVlo0ZFZ1b1ZnMTU3TUp3Z21UWnB1YXhtN3NFTlUyR1dudEM3RFhsdUVGZzJYbEZKN1ltZGg4VWgtaXYzN3ZzWFJLTkRmV05iWTJhVFpiZVh2TVBUQ251MnM0dkV5ZFN3bzJJS0dDajhoSGhzRC1ZckRwVVZYazZUcmg0ZVF5OHVSUktIUjFhX0lvRnpKRG5ySXEycmV2anh0alpNc3ZiVlcxU00yU1Rod1poWDN2U3pmV1R0QVBQcVBJT3d2OE1Bd0FabGZ0V2hhTWlmbVdBRXBqdjBlTXdESmgyZTlpbG1zUW5renVhbzIyR3dZY2JDTXV1WnVkZVJwQjFtM0tKd2ppSTQzRHYwS0J3VzVoUzE4MFNPUnRUZ3JBYmNEYmRmZVpKRHNoSnlRNlZYcTlyckl2NE52emswM0tDUm9zQ0pZLTllY3Z4RlNLN1RNbTZUZlNVZUJHRk9JVmw5M2tDQXlM0gH_AkFVX3lxTE9pZUNDVko3MEI1dG9wbWRpV0h4U1RERjJSYVBwTExGWkhReUxOUVNIMzBTNzFDRE9ZRERvMkhnSVp6a3FjeTNjR1lCNGNDZzdSOGhVYUNJdmY0RDR5dTZvdEhTWFFqRDBrcE1kNkJEWVVtZ0FDU0pRV19abGl0T19RN0Fqd2ZaN3JBZHpKMTktTWtrcTdUWExESGZsUUtzbUxSaWhCLWJaTnlkVEE3LUtrWkVYYlBjc1NkRUo4TnB3U3hPWWVUczBtd09OdHdtdnZSY1RNVW9KdjZzMGQ5aU5Da2VsWVAyM2FGNXpVZW5hanVNeWtJZ0NBUW5VTklySUtTYW41bFRJazJKRjhGRlFJU0t6X21hYU5pQ0lwc0g0X0RGTjFCVUE2amdDVTh5d3V0cVVRZFA1QmltYnA4aXNSYnYzY2dSeWY0RFlFWFJvYlBNV0dfVUxGTlF6ZmlCd2ljNlBPYnN0YmVNOFNZbHI1U253c1lMa3ZPTlBtQ1NR?oc=5",
-          "date": "Thu, 31 Dec 2026 12:19:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم خريجي مبادرة «1000 معلم» الحاصلين على دبلومة القيادة بالأكاديمية العسكرية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40Sk9uYm5tZzhZTmFZbnUwbFE1UDlaVzI2dDY3UzRSOGk2aVNnaGdqN1MyVFNHMnc2OU9rNVVpVGNLRDdwNGFKYkxoeko1Nk1raHRabHNKQTd0cEVu?oc=5",
-          "date": "Thu, 31 Dec 2026 12:17:55 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم الفائزين بالمراكز الأولى في المشروع الوطني للقراءة ومسابقة «فني مبتكر»",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6bDVaWW5QZzJDUTMtU0Nvb3lKWDRRQUdka1lkcG1DRkJSczNleDllOVpfOUROMjlFdmJ2c2RJclphbEd2T2c?oc=5",
-          "date": "Thu, 31 Dec 2026 11:25:28 GMT"
         }
       ]
     },
