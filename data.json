@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:43:28+02:00",
+  "generatedAt": "2026-12-31T18:06:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "17:43",
+      "updated": "18:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
+          "src": "صحيفة أحوال الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMVEJ1eFVIY0dqZzExQ2lWa3JCX3lWMWVqUFJ6T3paZFBrNHpTbVZKcmNlUlE5OHZOaWlSNkROSldKR25iLXZ3?oc=5",
+          "date": "Thu, 31 Dec 2026 15:47:29 GMT"
+        },
         {
           "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
           "src": "عدن الغد",
@@ -91,18 +97,12 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SZzlNeTRTM3otY3U3Wi1weHRXRzZZc2JpcExGMm1Ed2R6YkJ5VEhMLUIxeGw5eTQtcXltVEljcGVEUkxBdnc?oc=5",
           "date": "Thu, 31 Dec 2026 11:41:49 GMT"
-        },
-        {
-          "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضراوات والفاكهة وتعزيز حماية المستهلك - صوت الأمة",
-          "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxOR2MyTDQ2OUN4MjN0QVlBNFREN1NpLXpPUWZ5d0plZkk2R1NoRkFUSGRoTVlENUVlWE91ZG85alprbER0RzdWeGk5Rmhvb3FJaGlNY2F3MkRyMEhha0U0bkM0THBfaHNXTmNoRlBNY2NGTHl3SmlZenMydG9RSzF4U0V6M0g4aTMxNXhwRHpEWjhBZWttMUVRUjBKb2VCTF9FWVBjSUtfTEJBR0pBOEpWS3AwUnJ0SEtEUFpmeUVNT1V3bDJ0dUtzd2hIVXRfeVhvV25la3RraHJpaU5OSlRGTjBGS0dKVjZFTmZiTDB2MWZoLWhPeU05aW1nQjFtR2E3TFp2TFh4RDJPWTgzV2J2cmpqNFZITF9zTV9EWkFmQU1ia2oyaUhQRVpMaHB2QW9MQ1RkSEdvSFMzdnBGQW5HV0c3WFNXR1M0RlNmVXUwUjNpX3pjZHRNTWI5MkVRREJZS0d1MjZ2ZmdqdHdOTGNyWl90RlF0TklXRUo5ODZ0blczUER6b2tkRFQyYTVONXdEZnMwdXFmcU5TXy1UWmpQaUd6WDREY0ludTNSZFkwSnk5R2s2LXhPUC1fTHBZMEhCZmVnOEtvOFViNFk2TXRiekFwSmg2M0pLR201OHhSR3lnUVJHY1RvVmVGU2hGX0QxUkhsTGY0ZjR1NDItU25XRmd5cWp5UzdJTnlSN1pEWWJwSHlSdkIyaTJfS0pqSjBYZmNMRFFfbTk1amRoV18zUXZMSjhyNTRTTGlrcVdrcHFfY3FUaVlfRU9LT1hGQ3I4SmdBZUF6WVZ4X1FDT1EzUUxmalVQYVVhNWY4QXJMM1oxVzFIUUZwWHg0Q0t4MEQxc0tIdDdkanN6cDVtRmRZbnhuWGJwcklEREdYb3lvbDRrcUNBQW0xZ21NMElhangxUG9BOTJhSVZLRHZmTk95SFg4RFFia2VsOHZNUnNOQkZ1T3hITzEzTloyNGxXVl9yc0dUMDFoRDF4ckYxaTFwaHlnd0RpOG15VFZpNjJpOVNzN01qZTVwNTN2cDBxMURDbEZ0TWZBTl9KSkw0TWJabHAyOHY1OUVL?oc=5",
-          "date": "Thu, 31 Dec 2026 10:41:11 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "17:43",
+      "updated": "18:06",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,27 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "17:43",
+      "updated": "18:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "أسعار الفراخ البيضاء اليوم الخميس 31-12-2026 فى المنوفية",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNcFlPNnVPOXFXQVFOZTNHWUhUT2FBS0Rwal9rQnNmN0dQVXpFd0hrNkhQNVhjMkxBX0p2ZWpYOHo1dk0xMENJckpidlA0Wm1wZS1wbnk5SkE1WFFQY2Z1TS04VHFpODJ1Y0VNdzY4Z3J5dU5ldTlQQmhENEdhUXhKR2lzTzVEZG1kOGlVSndrdXpYRW4wbFk4VDJaQWhjUTBmVy1fTzlncThHREJ1OUg0Q1JlZml6ZDdpN2lJVWYtOTdGVTNUbFNIOWRZVVZDSHBOaTlhVXdvMnJiYThod0xTSXVjQngwX2t3cF9rbjlMWU9uVlQwSW1jMXN4WEREYTZZTHB3VVVVREl1SlR3S253NFVwcWxnNE1waTR0c0VLZFluTXRxQjJWbjhzX0tJZ1JUU2NBLURLY0RweFB2NXBUTHdLX2NEU2xOUjZDVzByMUtGY09rWDdJWXRQMVd3cFNveEFxbkw1dTlxTkhKNl95aElTeEw4MWRrYnpBOE5oeU1KZFppUW9vNlg5c1A4aU5XeU9YQUVlRFFzVFF1aDhiUGY1YVZGZXVJUHfSAaQDQVVfeXFMTk5PM29PdHdDVVlfTGJBTEN4b2VjMlBtSURLRjN2ZlJGZmUtSU5FQU4tLXJhMlhKTzA0QzVMX1ozZTF5aDhCTEEwM0hvUW1fdWY0RmI3N09Yd0hIUnZJSDVSZ0h4eVhoWE0zOWpvdTBlcFpjbVdIMGFFV1paZmF1TzFlUnNGTWVSTlZYVTRJUWtPTjRON2cyRjJ6b2VSUzZ2ejVCMFBuTnl0RHVQZWdoeGxMRDlZcUtIRGdnX2gxS0hIaDN2UVhITmdPbzFPOGZHUzZVRjVxWnBvMnFKcnpxYTBwdUJMZEJJaVlyNHdmdnViNzU1dkh6eENkQktRVGZUS0VYblROQks0MUc0TzlhUzBDT0QyV1Vrb2p2NjgxYl80SGl4eVFCOV93NVdGazdJbDd5Zzl1ZkFJdjRWeTFxRUtvNVo0Q0h5MTFaOVREU2NiV01TS1pmUXlNZU5IeDNpRnhNdFVudjBTWGtKN0NVYzJsQnZuM2ZNRlpGVlBIMzAzUV9OQXVsckduaFk2WEtwRVNzcHUyTEp2MVV4WTk3X0k1LUZn?oc=5",
+          "date": "Thu, 31 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يكرم الفائزين في مسابقه المشروع الوطني للقراءة الموسم الخامس",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxON3UtanhWOG41YkJUbU9GRXlEd0NkNVItbmFxdlRPNzlnNEhLUUhSZk5WQ2RTdzZ5djV3U3V3NWFtSFpaa2UwLTkxdHRRbmczYkZxVjE4eTdFSzVvbnVUWFRBd0JkOUhpeWdYTFM5ZllsSTZoYmpWR2Y2SXFYbnJPNmg1NlNXOHduZWxGRnVnZDJrN3d3TUVOQlY1N25fdGNOU1JFZ0ttOWx3QXVKVGlfTllvN3J1LVVldG5tTEszSjZBZldTV185Y3dXRnZBTVlySnFhTzNyeV9MMnAwSHpVWHQzcHg2UE9EcFhSaW5QMF9jbnNwZUdvU1R0WXFrVVh6SC1EOU9Ua25BTHd4STlTaGJjcjdwUGZqcm45VU1yd2MxYTQxMFl0V2ZjWk94eVdheGMxYy15cmRFOVRscnJGb3NLc0YwUEpSVVBNQXBjWEJETXM0Mkl1X09JWFJScHBaRUFqdk9VNnFiVGFOeFRINzJLWTZsQldIUnZ1SnhkaURvRm9hMVNUMkdNanB2QXRiRUlqMWFfZnh6NHNJUVhhMGZ4cTRITkcwQWdvMERBazZ4R18zaUswM1JjZlR5bWt2N0dqb21FR1B2SndUUkZNOGM4Q3hzNDZWYUQ4eU5samJybmUxUG1GX2FqeXhuTWdEMlNRdHgxZzlodGF3aUp0Zy0xUzVDYUtxdnRkMFkydHA1QnZsSDZ1VDdhMlJjcVdlalNCejUxQnoxSTY1Q2hnSUFMc3g1ZXoya1ozekMtTHg4NmRsWFY2SUlGWDd0S3RLN2xhMWNfeTkyV2xIOEZpMkJ4VlA?oc=5",
+          "date": "Thu, 31 Dec 2026 15:56:23 GMT"
+        },
+        {
+          "title": "ضبط طباخ فى المنوفية لإدارته صفحة للترويج لبيع الأسلحة البيضاء",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxQazhQaWt0ZngySC0zNGtFd19PN19yd0ZBR0pPSVljeVhBaXQwdzZ4ZmIzd2dYYXh2UGtpQnZiV0VtcEJESUVUYkk3a0ZNWmhHVURQWTJYVmQ0SGhRbDY5dzdGanVtRm9tUy1TYnlpTjBMR19Ld1JCQU4zdzBYS05FNlNsSGZFUEFtYXBFM3pqUUpPYllvS3JiU2xsYmtzNlBnSDdYeS1rRkxKR1Q1bEdIMG9LQ19FUS1DVUh5S2RVUFNHSHQ5N1k2RGo1UERTS21EcFZxZ25UYTdDZWRNMDl4ZUFvVjNoaDdNZkxiSVdyZ0ctQVJtdVpxWFdiQ2RvY1UwZTdDY3ZUNkFvandRM001Zi1HcWtRRVNQbFdiZ2tYTUVaS09XX04weTQ2MUNXS1VoVVBMOEl5eE1qYklIVUhGTjlETEw0WlphVmtsTmNZdXZUdHNCSEtXZ3Rhc1RvOTlSQnNSU0NFbFdiWGhzQ01QVHNUSE9TX2VTWnhPSmRtdjI4T2ltYVhtYThNV0I0UVRDdTJycUdmclV4emZjamt4RjhSNUxvc0h3eUwwLVdDa043MFF0UWJReEFjZlg3WFM2SUhFal9ENWpucWMtMHVXOUUzM0VHMW54RVBGODd3Z3RLenNPVDhPbHZIODhxaEdoZ2tDU3ZpcmxZa1N4T3A4UVJzTnN2NVRfZGZKZ0FOQdIBigRBVV95cUxOWDdQRVRFZXFlQ1paUFhKVGxGeDJTTHlVeTgwZFhnSmZjQUdoQ3dJWTJLdUhnd1gyWGY3SWNwMEJlcFRSQ0xZWTdhZEo4cjVIQTl1VUkwTTl6RFdZQzVtM3VTQ3JXeUdnOHRNOE5qZ0Y2bkFQQ3Y2MGNKTUdhMGF5QlE1NzRPOW0xcExURENHQ3U0Q2lJM1gzSlprOWlyb0ZsTGpiUGlmcDRpajZrZUozd25pUXU2Z2gtcDBWejVibUcybDlxTXNkTVczZ0lWZDhEdTFyQ2paLUJ3cm4ycXdSRFc4US01eFNHY2hwRlBxTjhMV2MwSWM4TlZjMDFuZVpWaUhPY3BodzVRaTczNy1Vc2Z0bVp1WXpaY3U5c0FFZndwMmFTRF9Ja2ZmZm13UzV2LVc2VVIwYVluVDZrWXJEZVFBcElmN1VmNXYxNk9odEtzTG1KcFZ6WEdtb3hyNGNvMTVqWE5SVWFrUlBBa2FObXI2UkQ0VTJ1bnU4UVh5cTdvNFpJV3NyVlBvNFhrdEVmNzR4WmZDeUtnQng0Z2xzcG5ESzdMdGxUQlMtWVBoV1IzdXFUM2NWZjJJYnFHelZqSnVRZ193cGI1eDJiMGdKakFadUlzemI5WGstM05DZFlleVdHbHJtTWpCMWNfeklkcmRCNWxSSEFaOFc3LUhfSzdJalRJd3ZLTHc?oc=5",
+          "date": "Thu, 31 Dec 2026 15:54:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يكرم الحاصلين على دبلومة القيادة من الأكاديمية العسكرية",
           "src": "الهيئة الوطنية للإعلام",
@@ -162,28 +180,10 @@
           "date": "Thu, 31 Dec 2026 14:01:43 GMT"
         },
         {
-          "title": "محافظ المنوفية يكرم الفائزين في مسابقة المشروع الوطني للقراءة",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOSjZlZXJyOGtfRXBnZ2RoMVM0NDkybjVteW9EVDh0VW92N3h2cVhadFd3cjc3ZGhuWTJiVXBSM3FZNFRIbEhmYXJfcjVWNmM3ZTRoNzREeGw3aUhpZlVHeWZSNDBaQ051R28td0tRSUszNGRndXJhV0p3eW5oNk9yZmlXaWhzT1VhMUgzZ2o5ZXZwakJNQ2M5UFV3NjBPbVpFbW1XNktlenVyeXJmakxmUWsyT2d5ZmRfcFk2MmRKa1FKN1hXTzYzYW1sT09vRU1DOU4tVVNoeEFvM2xIb1FpMjV1U1NRdEdCa08wV2ZRY2hjXzU0WDhFZ0UySzlSbzBvMkhvQV9aUllaT3VUUHcxV3lMd2NCd1JYUjd0SnJwQU5XSThvWjd6a2hvNnczX2JjemFpSFlJLUN5eHAzbk1NcVpsNjhQeGFLaW50MFJ4ak5qMWt1UFZtTFFvYm1VME5sVm5TeFNZVHZNVUV6QktQSkhHWS1xTTRXbjdGcUswN1o5YndoOGljT1NTYWc1TmZIOEpPSEM1QmczdFlNbF8zTVBHdlNvVkdhTXN5dUtqNlVtaVlHUFRVOGxzQUtLbnFjTl8xdU5OX05kWnJlemJnQWx6bUYwNjFLSmc4ODlKamRPdlFsOWFHNDB1d0NxeHZId3hhbkRzZGNNV0l2QmlBdVB6YlBWaHpOLXlyaTZhVy1hMXpnRE1LU01R?oc=5",
-          "date": "Thu, 31 Dec 2026 13:57:00 GMT"
-        },
-        {
           "title": "​\"الفلاح والأرض\".. ركيزتا الاستقرار في حوار مفتوح لـ\"إعلام المنوفية\" مع مزارعي أشمون",
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyY2pIRzhrbGZRVFkta2t5UlZoREhrNzc4NUtqdXV2dnp5ZHRlblRHbFZ6TThKc0IzYnFzNWZVNjduQWlBd2txejFhcWV2QQ?oc=5",
           "date": "Thu, 31 Dec 2026 13:54:32 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي أبطال نادي الوحدة لذوي الهمم \"في الكرة الطائرة جلوس\" ويهديهم درع المحافظة عقب صعودهم",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBucXFNd0M3VWpPNE9hQndrUFlrT3Q0cEJxcGZuaUxKRzFzUFhHNUNRR0VYd0czN1M4clVqOVZvZ2lMR2dzN28tUHRzWFJUMXBFaXc?oc=5",
-          "date": "Thu, 31 Dec 2026 13:34:37 GMT"
-        },
-        {
-          "title": "«إعلام المنوفية» يناقش دعم الفلاح وتعظيم الاستفادة من الرقعة الزراعية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sT3hPbkEtZno0a21tbER6c0JFcVplM2ZvTVY5ME9ZZGlwTmYzcVZJc0swVE9TMmI0REVCckg5LXVCUmNJcVpqSWJMUjdCUDhLaDY0V3A1YkdwR2xB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:32:21 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6351.0,
-          "bid": 6328.0
+          "ask": 6342.0,
+          "bid": 6319.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5553.0,
-          "bid": 5533.0
+          "ask": 5543.0,
+          "bid": 5523.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4755.0,
-          "bid": 4738.0
+          "ask": 4744.0,
+          "bid": 4727.0
         }
       ]
     },
