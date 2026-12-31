@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:02:53+02:00",
+  "generatedAt": "2026-12-31T03:54:24+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "03:02",
+      "updated": "03:54",
       "source": "Google News",
       "items": [
         {
@@ -82,9 +82,9 @@
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
-          "src": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fU3VQbG9GN2Q3ejVlaDZiQzUyVmMweXdweFduVUdpa2hySjMyMnNBX2xJc1FNd0pRT3FONGhLcE1UZkNYUkZHWXUzSWQ1S19RcW9LdnlWeGZ6dmNpLUlCVTRqUm0?oc=5",
-          "date": "Wed, 30 Dec 2026 13:07:15 GMT"
+          "src": "دنيا الوطن",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa2w2WXd4MnF2TlBXdWpRSEkwekJ5aWVTNnVKa2JYclQ2NzdNUkhCZ3I2aGdKMlMwdmlOMmszaUZKNEtfd3JteXlBTEhaUzVTT2ptTFlLWHpoZnAtVU1DRy1HQkxBLUZoRHRxVmZ4ajFSZw?oc=5",
+          "date": "Wed, 30 Dec 2026 13:25:59 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -101,10 +101,17 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-30",
-      "updated": "03:02",
+      "asOf": "2026-12-31",
+      "updated": "03:54",
       "source": "Google News",
       "items": [
+        {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbVR3MHM3WXV1UHIyTnQwMXF0eVZMVFhLV3JFMWF0bUVvMUgySzZBenJXZ3JhSy1xRGw0UG1kN2lyUkx5NXktYnp5cnJOeVdRbHlqV040WFJlWmV4MWZNT2gxVGtqcmFtdFg0N09ySkpnbzVoR3l2cW9YQjBwci1GenA4YWJoekhTaFdxcXV0U3dZeUoweU54RmFLd2ZnLXM3d0VHMTYyT3ZCNDNuZWtWUS1TRVlwQ0hxRlBzNUVNVHRaNFc2aVpha3FqX0xOcTl0Ums4N2I0T3BGc2NCaUZDSlUtUmVPT1p4UERTaVFGT0FWejdQQUlUVVlqVDNZX1gwT243MDRCcVhpY0x6Nl9ISlhCR0lzaGdHMkE?oc=5",
+          "date": "Wed, 30 Dec 2026 23:33:35 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "32 جامعة أهلية تدعم تنوع منظومة التعليم العالي في مصر خلال 2026",
           "src": "المصري اليوم",
@@ -124,29 +131,23 @@
           "date": "Wed, 30 Dec 2026 17:41:00 GMT"
         },
         {
+          "title": "وزير التعليم العالي السوري يصل مصر لبحث تعزيز التعاون الأكاديمي والبحثي بين البلدين",
+          "src": "elmaser.com",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iQXQwcHpuQnVRQ0VLeVJKWGt5TzlaSXBqdGFaZXh6akFjV3JWSkVLRmozSHg1T2kxMEdhOXpkMzRoTXFMUUtpb1B3?oc=5",
+          "date": "Wed, 30 Dec 2026 17:29:13 GMT"
+        },
+        {
           "title": "الحكومة تتيح لطلاب البكالوريا المصرية التداول الفعلي بالبورصة من خلال محافظ مالية",
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ieDhxTUxteXpZWGF2N3VIM0NkM2FtejJVRF8xbzJKVGo3U3J2MmFmVlBaYkRyZkY2X095Z3lLZTAzQ1djdEdzRGdMYzdqUEk4NFJNRFJZeUZOZjJ2WnE4?oc=5",
           "date": "Wed, 30 Dec 2026 16:58:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Wed, 30 Dec 2026 14:40:04 GMT"
-        },
-        {
-          "title": "مجلس الوزراء يطلق مسابقة «جيل الجمهورية الجديدة» لتأهيل الطلاب للتداول بالبورصة المصرية",
-          "src": "Pioneers Misr",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAza3hmendVN0VNZXNLelhPYU9HUk93ckpfc3o3SThTMHo0U0wwclo5SnZLeEU0QjlrMDFvVTVkLW14RTY5cnMw?oc=5",
-          "date": "Wed, 30 Dec 2026 13:59:01 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "03:03",
+      "updated": "03:54",
       "source": "Google News",
       "items": [
         {
@@ -168,6 +169,12 @@
           "date": "Wed, 30 Dec 2026 22:11:00 GMT"
         },
         {
+          "title": "مصرع شخص وإصابة آخر في انفجار تانك أثناء إصلاحه في مصنع بمدينة السادات",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yb1hNMDVQbDhxcl93V2lFSGtSMGppNzVxYzUwUVV0a0xkbTRfRWdKLU9tQjNyQlVTN200STZWaVVQejVLWlJGajNpbFA4NFNzNUliZTRhMktwM3BFTHlB?oc=5",
+          "date": "Wed, 30 Dec 2026 22:08:00 GMT"
+        },
+        {
           "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lc3RpZTd6OU5xRzNuckxPTzRsRVFMOWpjM2hiNzZCcVRJM04zWW1qNHFyWkR4MFNXNGxkSzFvdnFzQVFwOVE?oc=5",
@@ -178,12 +185,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OOGRvQ0VLeVRCUmh6bEZjcHhaNHd0ZU5OVTNwY1JUUFRSSkZlN3pZWGlQQXh3SjlUVjE3VWNVRlNwZmc4N1E?oc=5",
           "date": "Wed, 30 Dec 2026 21:14:35 GMT"
-        },
-        {
-          "title": "نائب محافظ المنوفية يعقد اجتماعاً موسعاً مع رؤساء الوحدات المحلية لتسريع معدلات الإنجاز بملفات التصالح",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6RWJSX04zUW5xeDZBNk5wMWF1MDdjZHFIdmdaa2dPRHNQQ3FBMTVRS0h5cWcxRDJ1ZjBTR0hrZTNJZnpPTUpmUDdZU1BEbk04MGc?oc=5",
-          "date": "Wed, 30 Dec 2026 20:54:51 GMT"
         }
       ]
     },
