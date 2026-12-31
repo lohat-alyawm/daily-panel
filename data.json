@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:48:04+02:00",
+  "generatedAt": "2026-12-31T15:04:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -55,13 +55,20 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ]
+      ],
+      "carried": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "14:48",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك»",
+          "src": "جريدة الرياض",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KSVF0ZDJxWGlPakViQmZ2WEpnSElqdG5EVWtleXU4TVBXdF9odmNTVjZSU0V0LU41WG9XbzEzNzhFdXdmdkJB?oc=5",
+          "date": "Thu, 31 Dec 2026 13:02:45 GMT"
+        },
         {
           "title": "حماية المستهلك: 4 طرق لتقديم شكوى إلى الجهاز لسرعة التعامل معها",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -91,18 +98,12 @@
           "src": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0RUYmMzeW1BYkJqSjlaY0JpNE9fZ2gwX3ZPM2ttVDg5MDhQSXc5cGlKeFRsanBCaFJ6cEpIWTgyTnNiWnpJeWFrZU1LOFZCN21VM1l0TldXTk5QZDU2Ym94VTlDb3pMQWhiRTVBeWJOVEZuNm13WmljOU1uT0s4WWhybHloTi1KZ3NZSWUxUzlIMXM5ZlliTF9QRmx1X1NQNHdjcURPUQ?oc=5",
           "date": "Thu, 31 Dec 2026 09:49:29 GMT"
-        },
-        {
-          "title": "الحبس وغرامة مليونى جنيه.. عقوبة بيع منتجات تعرض حياة المستهلك للخطر",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQVUpWdTVHcGJEbWRFamkyUFRxVUFyaGJWckgyazFTeDZSOHU2X0MydFE0VkFOTWZrSHdldWZuaHF5X2cyc0pyT3ppdVEwc1Vqdk5mZTlQWEd5SHJsc1BLcVpNQ2VMamZOY3FVM1lfWXFaQ1VuME1XcHZPUnF1eTZqUmFfM19Oalo5NVBEcDBITTNNNllXb1Y3M2R0OFRBbk8zYzRubURXSzVER0Nhd244QUJ0SjFQWWo3aXIyRlBGbWdzOHpQd09hUDJPU1pNbUJGMy1ZN0o1VGdVT2dscjNZM3pDSGNseVJ5QmUtQ0d3R0E1SVR2MTd0SlM5N3dCcXpWbElmVXliWXBRVXVNZERxU0FmVDR6WWx1MkZEZ043eHVocGp3LVFiVDMxaGhsSVcwSmhjY3Z5SXVuYnQxcWUxWmpINXZhemNBR0tPSnpqQ0R5RGRlTmVtRlRsMmNGVDM1b2xzOFdTUGlSNUhfRVdyUXFfcmU4R1dndVIwTTdfTF9Od1k2QmprWTZfeGRrSXBNRWNTQjFYS0ROU09uMXpqXzVfQU0yOERiNEREVU9aT0FkcTFXUFMyZjZxbjNsVThNaTVNZTU3RWp1WG95LUpjOHR3bEF1RjBUczhGeDFsWTZ0TGRtaGhCcmhXeEpzVG5YZzVtYzBuOXQ1LVZjX01V0gH6A0FVX3lxTE1jQ2VGUDlsaTZ4dzlGN1hWYjdWZnJtSTN1eXRqYzdYeG1RRWg0NHFHZktDeTlPZEF4Y3RRa0pCdV9ieUtzbnVsSUVxTWhoSHNydnlCeXNZV2s1amFMbXhPaXM4WHpKSFJWOFVtMWs2YzVmeUM1UUlvWTM1aEhqRmJ5Z2E0TE1DQWI3ejR0OEp3d1d3YkQzcXdLOXJFQVp2MkdZdjNXQUVvOER3TVZNRVF4R1BIaUxiUnpMWWg1Y0UxYTdDY0Y0MjF2ek5EY25XU3ZzS1lHSVFPbXZIeERzYk12NVROR0R6S2Y0bTl6V2ticmREZ3NPVThnOVk0YV9kam0wdGZIWEUwZjAyemlQUl9jdDFXTkl1TGt5TWhCRUppLVdGdEI4NGotOHQzSlBqWjFiTExud0JMRGc1MC05UVBqUjZuSVRnM1NuRVluQU1xZC1qWk5OdllsYmJ2YUZjVUtTSkQxY2FzbFJPQWs3MUxNTFlqcUJBTzFTbHdyN01hTWZwWFZuNlRodlpzNi05Q2FESFpYTUVTWGlFM3hFTW4xd0k1ODU0RXdzeDAyVVB1OVNqSnA1d3ZXRlV4WEczd2JPZWg2XzczVXRjckdDUGZWODhrYnNPbW1fV3ZWRi01ZEE1MFA4dlFYZHlkc0dBR1NuNXFHOFRNbUZ3?oc=5",
-          "date": "Thu, 31 Dec 2026 02:30:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "14:48",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
         {
@@ -137,18 +138,25 @@
           "date": "Wed, 30 Dec 2026 19:36:00 GMT"
         },
         {
-          "title": "الحكومة تطلق مسابقة \"جيل الجمهورية الجديدة\" لاكتشاف المواهب",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVa21VZVJNb1VpdXFoX21wQm1RekNnR0NLVnBPc052MGRZeGNETjdHWHhjNW53bG5MbnM2REVVaUNXU1FfaVZsV05jbVdFbWpqX0E?oc=5",
-          "date": "Wed, 30 Dec 2026 17:49:03 GMT"
+          "title": "التعليم: محافظ مالية بـ500 جنيه لطلاب البكالوريا الناجحين في الثقافة المالية",
+          "src": "https://www.youlyou.com/",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iU3NEOXdEUjhhcFVSLW94bVBQMFVscVlPU1k4amNRa0FxbUNTYzN1NWdYQUNyVVFicG5NUS1GcHlfWndC?oc=5",
+          "date": "Wed, 30 Dec 2026 18:21:44 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "14:48",
+      "updated": "15:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يكرم أبطال «المشروع الوطني للقراءة» و«فني مبتكر» وخريجي المبادرة الرئاسية «1000 معلم»",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tbU1XOTZ6cXhncWl0MVZ1S3BfZ0pCYmwxRUZfbUlaYURiNC0zWGpZaDhoLU1nRFZsU2NhcC01VmNzcEg5bzVUaTBaUlc5UQ?oc=5",
+          "date": "Thu, 31 Dec 2026 12:50:27 GMT"
+        },
         {
           "title": "ضبط شخص بالمنوفية بعد تداول شكوى بشأن تنفيذ أحكام قضائية لصالح أحد المواطنين",
           "src": "بوابة دار المعارف",
@@ -178,12 +186,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6bDVaWW5QZzJDUTMtU0Nvb3lKWDRRQUdka1lkcG1DRkJSczNleDllOVpfOUROMjlFdmJ2c2RJclphbEd2T2c?oc=5",
           "date": "Thu, 31 Dec 2026 11:25:28 GMT"
-        },
-        {
-          "title": "قراءة 533 كتابًا وابتكارات تقنية.. محافظ المنوفية يكرم أوائل «المشروع الوطني للقراءة» و«فني مبتكر»",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UYU5MQ2pfV0MxVEJ1TVFzUmJmZFBjTUNJTDZWVXhYX1plSkVXREotNHRNeEJPOUZXbkk5RGFvRmg1NEJTdVRBMGs3TDg0eU9nOG5tWlpMaHV2NjlY?oc=5",
-          "date": "Thu, 31 Dec 2026 11:12:47 GMT"
         }
       ]
     },
@@ -194,18 +196,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6324.0,
-          "bid": 6301.0
+          "ask": 6319.0,
+          "bid": 6296.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5529.0,
-          "bid": 5509.0
+          "ask": 5525.0,
+          "bid": 5505.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4734.0,
-          "bid": 4717.0
+          "ask": 4731.0,
+          "bid": 4714.0
         }
       ]
     },
