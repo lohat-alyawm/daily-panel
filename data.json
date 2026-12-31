@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:54:24+02:00",
+  "generatedAt": "2026-12-31T04:05:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "03:54",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "2026 عام التحول الذكي في حماية المستهلك بأسواق الإمارات",
+          "src": "الإمارات اليوم",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FUnZwRTlPVTJKbURST2VUSHZ6bGdTZG03blpqM3pVbDJVSkNCdkFPY01JWEozOTZkNDcyR2VDQ01IVW1RY3BqSzM1Y29LakVnSWVnU203MXNZbGxfa3BiTGhYMjZIQ0s4LTRzSmlBZ0NmTU1jQzBvYzU5QQ?oc=5",
+          "date": "Thu, 31 Dec 2026 00:00:00 GMT"
+        },
         {
           "title": "2026.. عام التنظيمات الكبرى",
           "src": "جريدة الرياض",
@@ -91,18 +97,12 @@
           "src": "جريدة القدس",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXRqck1mYlVGU1pqQjlCNzFjbjRraXJkaXBFZUlRTmN6SWQ4SVdyNmstT0lQbmhLal9ENm5TUmZqXzFnRUJNTXhRd0RPUW1hZndOR2dhZ01pQzg5RmNja2VCUHUwbXozZW9QdTVIZG10TU5iMFpWRDRnTmlPMG9ZQ1VTeFVqQQ?oc=5",
           "date": "Wed, 30 Dec 2026 11:20:42 GMT"
-        },
-        {
-          "title": "«القومي للاتصالات» يوضح المعايير التي يدرسها الجهاز للتعامل مع لعبة GTA 6",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
-          "date": "Wed, 30 Dec 2026 09:44:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "03:54",
+      "updated": "04:05",
       "source": "Google News",
       "items": [
         {
@@ -147,7 +147,7 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "03:54",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
