@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:47:40+02:00",
+  "generatedAt": "2026-12-31T12:02:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "11:47",
+      "updated": "12:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "جيا لاي: تعزيز حماية حقوق المستهلك في البيئة الرقمية بحلول عام 2027",
+          "src": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0RUYmMzeW1BYkJqSjlaY0JpNE9fZ2gwX3ZPM2ttVDg5MDhQSXc5cGlKeFRsanBCaFJ6cEpIWTgyTnNiWnpJeWFrZU1LOFZCN21VM1l0TldXTk5QZDU2Ym94VTlDb3pMQWhiRTVBeWJOVEZuNm13WmljOU1uT0s4WWhybHloTi1KZ3NZSWUxUzlIMXM5ZlliTF9QRmx1X1NQNHdjcURPUQ?oc=5",
+          "date": "Thu, 31 Dec 2026 09:49:29 GMT"
+        },
         {
           "title": "هيئة سلامة الغذاء تكثف جهودها الرقابية لضمان سلامة الخضراوات والفاكهة وتعزيز حماية المستهلك",
           "src": "صوت الأمة",
@@ -91,18 +97,12 @@
           "src": "جريدة الرياض",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
           "date": "Wed, 30 Dec 2026 23:00:12 GMT"
-        },
-        {
-          "title": "ضبط نحو طنين من الأجبان والزبدة الفاسدة وتشميع وحدة تبريد بريف دمشق",
-          "src": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTMGpGenhUSkNQMHZVWnNfZ1Y5ZFYyLVhBdlFvbERNRTdodDFIVDg0dGg2U05jZUpoOVVvVXhwNGtmSWVCdUdVVWRWQ25UZw?oc=5",
-          "date": "Wed, 30 Dec 2026 17:19:50 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "11:47",
+      "updated": "12:03",
       "source": "Google News",
       "items": [
         {
@@ -117,12 +117,6 @@
           "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbVR3MHM3WXV1UHIyTnQwMXF0eVZMVFhLV3JFMWF0bUVvMUgySzZBenJXZ3JhSy1xRGw0UG1kN2lyUkx5NXktYnp5cnJOeVdRbHlqV040WFJlWmV4MWZNT2gxVGtqcmFtdFg0N09ySkpnbzVoR3l2cW9YQjBwci1GenA4YWJoekhTaFdxcXV0U3dZeUoweU54RmFLd2ZnLXM3d0VHMTYyT3ZCNDNuZWtWUS1TRVlwQ0hxRlBzNUVNVHRaNFc2aVpha3FqX0xOcTl0Ums4N2I0T3BGc2NCaUZDSlUtUmVPT1p4UERTaVFGT0FWejdQQUlUVVlqVDNZX1gwT243MDRCcVhpY0x6Nl9ISlhCR0lzaGdHMkE?oc=5",
           "date": "Wed, 30 Dec 2026 23:33:35 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "«التعليم مش حفظ».. عشر سنوات تحتاج نقلة نوعية للطالب والمدرس والامتحان",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wc2NWTjF6bDVYblFNQmZXWFA0RVFLbGUxbmNzeXJwRDd4VmNDQ1NraU93WkhnZGFnMW1ZTFV6U0drZkdZaFNPTVBSVkN5UktmaEdKWG5CeXdYZGF0Qm1Z?oc=5",
-          "date": "Wed, 30 Dec 2026 22:00:00 GMT"
         },
         {
           "title": "32 جامعة أهلية تدعم تنوع منظومة التعليم العالي في مصر خلال 2026",
@@ -141,14 +135,26 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QU0tSYjFDRkhPcHFxVGtUbnZqY1FCYmJSTng1TmxRR2plM1pNcVpYTWRNUFZWT0hxLTNVbU42NlRUNERWWm5jUmFiTlBFM1BjZURCTjJCR013ak9DTlVv?oc=5",
           "date": "Wed, 30 Dec 2026 17:41:00 GMT"
+        },
+        {
+          "title": "وزير التعليم العالي السوري يصل مصر لبحث تعزيز التعاون الأكاديمي والبحثي بين البلدين",
+          "src": "elmaser.com",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iQXQwcHpuQnVRQ0VLeVJKWGt5TzlaSXBqdGFaZXh6akFjV3JWSkVLRmozSHg1T2kxMEdhOXpkMzRoTXFMUUtpb1B3?oc=5",
+          "date": "Wed, 30 Dec 2026 17:29:13 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "11:47",
+      "updated": "12:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "إنهاء تصاريح دفن الطفل عمر مهند ضحية \"المرجيحة\" في قويسنا بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQRUxsV3lyNnN1aF8yTGhaRFFUVWV6ZGdDT0lsU3ljT1VJNTlDRUpBOFR5MVM3R2l0cTVWN2QwbUU4UXhqN193aGNOMkp3d0MwWDlzMC1iUHZtd3U2UGNPQmZxTEg1SHJKNGc4YlJSUGttbjFQVTBEQnZXYkx0NGpsdEhLZEhOLVZad3NtSGxadVF4NVBMYU9zbFN1NmtkckUwV3dLX2kyVUhxVERzejdLS3MzOEdXZndySmdfckZTQkpkU21rQ0ZoaGZTWHhtWG10bW1fTlhWeEpiSThDdFd1N3lHQUJ6VWVITWNpaXVkZFNnUXZKRVQycG14NW5HNE83SkZ6SFpLUDRMbUg4N0tpUUZNWXZUSi1oMXFoWDZBNl9JSUpYMXhiaEdIOE1ibmVBbHU0cURmTlFISFdMUnp0WlBGTndadVl6Wl9VdVpfWFd4dEVxenFUSDZSbFdPQmVaWjYyUTg0WGt1dmxmVFliNkVqbnVyZFVjVkl6b2xITndvSTd1VUVVY0tkZHZjQVJHZEpXN1VUMXdjT2tEZVQzVUdQUjlDM0I1VFdoWUtqNnk4NGZMSktFLVVuaElKeGpRakY4a1JkOWFkTW12N0Uzd2s5YXhkeHZBNE9nc2hadGdXV0dHaFlXbVR1enpjeEQ0dTdZRnRITmFLc241RGJuV05BNGZwdVpVeGR0czZDNEFVc3pVcVZUOFo3bExlYjloSmVyendhVE1EN3BzREpKeHdrSFJtMTZQdFVIZDVR0gHDBEFVX3lxTE1ZY1ZBcUxNNks5WVRLZTJRTnNoZ2pITzNVQUxrUTl5TXV5TXBnSTBzRmo4OVdxMUZjc0dESFQ4VzFyeXZlWjNPRklZdy1HbUJQR3MwbUQxNTkzTE1BMWp1c2lJU2pjSU8zLXRRUU9NdFUxd2JHU1hYR2dHU3A3V1IzWjluci1QbThGeHJUR3JkZHJCRm5MUFRMR3h0X3RvUnZKSlByb2R2VlJrUjdLc291YllReHhEbmFYaEdFVUZaYlpZWk1oWDdkeFdyelJXV2lwWHZwRnc4UXRzVU9YWlRTX1ltenpzMnIwS2I0aTNNeEMza25qM0Z0anJFZnhGRmx4T3FKVV9jQjFUMjJ1bW1uaExpV2FRaXo0MmtMN2YtdmM3ZUxoSkdjNVFTY2NWZnJHX0dsWk9VOEtYenJTNnhjSS0xYjRuTlVVTWU5dlhETkVzWmZFLUZ1bk5NeXpSQ2E1NzBaZ1Zhb3lNUi1pOFBCQ0lfdFlpbWstWVBfaVFEaVRBYk9Qblk4QVoweXVlU0xyUEtQc081QWR6bGlKMGVSNlpiZnJ3VWlxR1lRNjJWOUV0U1FiQUhpNzZ3Ujg5N1VISy1rY0Q5dThGU2ZrMjlmSXI3YktQRkY5YVBSQTV1VG5rZm1Sb3V6Q1I3R0JUdF9Xa3l3LXNycmJwUTFBZWhfOFlBcWlsTUFETkVmYkt6VmUxbE45UHhXcWJpaDgwNUlsUnFWZ3VPVlBWeEtDTWQ1UE1IbGdReHhieTlVZnI3S3lQZw?oc=5",
+          "date": "Thu, 31 Dec 2026 09:53:28 GMT"
+        },
         {
           "title": "إقالة مدير وحدة سنجلف الصحية وإحالة المتغيبين للتحقيق بسبب ضعف الإشراف بالمنوفية",
           "src": "الوطن",
@@ -178,12 +184,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04LXZLMXpsbEV2bTRwRVpBeWhob1EzVEswX1RMb1JXTGR5RVpVTG5rVEdtWFphWkpGRVZNQzlZakk5MXdQdTBF?oc=5",
           "date": "Thu, 31 Dec 2026 06:46:00 GMT"
-        },
-        {
-          "title": "استعدادًا لرأس السنة.. انتشار أمني وحملات مرورية مكثفة بمحيط الكنائس وشوارع المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WalU4TzhUcThxS29BWmRSUWstcVFBX0pLbHZSYnVwd3lJdlVQZUpUak85VWRzNGREMnVPWVNuRzRJaGxtdnc?oc=5",
-          "date": "Thu, 31 Dec 2026 02:55:38 GMT"
         }
       ]
     },
@@ -204,8 +204,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4713.0,
-          "bid": 4696.0
+          "ask": 4743.0,
+          "bid": 4726.0
         }
       ]
     },
