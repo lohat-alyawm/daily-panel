@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:05:53+02:00",
+  "generatedAt": "2026-12-31T10:06:52+02:00",
   "sections": {
     "matches": {
       "asOf": "2026-12-31",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2026-12-31",
-      "updated": "09:00",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "09:05",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -73,12 +73,6 @@
           "src": "الإمارات اليوم",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FUnZwRTlPVTJKbURST2VUSHZ6bGdTZG03blpqM3pVbDJVSkNCdkFPY01JWEozOTZkNDcyR2VDQ01IVW1RY3BqSzM1Y29LakVnSWVnU203MXNZbGxfa3BiTGhYMjZIQ0s4LTRzSmlBZ0NmTU1jQzBvYzU5QQ?oc=5",
           "date": "Thu, 31 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "2026.. عام التنظيمات الكبرى",
-          "src": "جريدة الرياض",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jY1JOTmstMTFmSktfQzVKcmFOWjVMNGQ1YmpjQjFleHNZdUVSQUFfcjctQVBwTzB4Vjh4LWtuenE2UExqQWNF?oc=5",
-          "date": "Wed, 30 Dec 2026 23:00:12 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تدعو المواطنين إلى تسديد التزاماتهم للبلديات وفق قدراتهم",
@@ -97,12 +91,18 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVlcyU2dSMmtxWDVwNG9POWlJZXd4TUpDeFl2RjI4ZGd0VE5TOG1fZVNiS1VYZUdCY2lvUnltaUdlWFYtbEtfX0lFN2R2M0pocTRWaUZYV3Z3TV80ZW9wZlpWV2NGQ20xektaN3lnbXl6R2tjUE5ZY2dJVWNhay1OUTlzVzc4TnVFNFdXbWxIeTE2cENlaTNiNEpPNnV0UVhHeDRmSGtLc0wyN3Y3OGNub2p4NDV0djdKY0FjdDVMSjkxeV81Znc4WkNZTS1DUU55dVFkMS1hbTZCT19yV2lvUnVLREtfNWxPcTlLYlhsa3VTV29CR2tTd3VCdHpFWXBwcDBPSE5BeDRPZUFidTJRaUItSU1MeXpqQXFmeEljVUZ4NS1HUWRpSldubUh3M0Y0b3NyUUV4TnAxYjN5akgwNmlZYjl6NjJMRnJXWHY5SFZmSWRFZVZTdXR5dmZ0VWxpcEpOT19HVWpjbDZwakNpdUUtbnNpQ2s?oc=5",
           "date": "Wed, 30 Dec 2026 09:44:50 GMT"
+        },
+        {
+          "title": "«تنظيم الاتصالات» يدرس التعامل الفني مع لعبة GTA 6 وكشف المخاطر المرتبطة بها",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZkxtbWRnTHVBekxBRnlRelZHeExLWEdCamlZVlFGU3pqdkFkZHhYTzZSeE9QM3BRaXR0QjFGeXJEdFpJTmxxRUxfSzRwR1NpRS1MRG1hNWRvazJX?oc=5",
+          "date": "Wed, 30 Dec 2026 09:32:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "09:05",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2026-12-31",
-      "updated": "09:06",
+      "updated": "10:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "الجريدة الرسمية تنشر قرارا عاجلا بشأن مشروع توسعة محطة معالجة مياه الصرف الصحى بالمنوفية",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Gd1RIc2I4QmQwdDlydW9EN0RtUndNWHNVbjVYVU5aaDYyTmVLM2xLUHd1YnpOTkx5UVN2SlZUcW82UkpVQjd3?oc=5",
+          "date": "Thu, 31 Dec 2026 07:05:00 GMT"
+        },
         {
           "title": "مصرع طالب بالصف الثاني الإعدادي إثر حادث منزلي بقرية طه شبرا بالمنوفية",
           "src": "صدى البلد",
@@ -174,12 +180,6 @@
           "date": "Wed, 30 Dec 2026 23:21:40 GMT"
         },
         {
-          "title": "مصرع طالب إعدادي مختنقًا بحبل «مرجيحة» في منزله بالمنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSDZvZGZHcWo5RE1OZWtKSVRsV1c2WWhmNDl6UmxpOXhDYW15a2Qtd09kRGhHZy04ejRUdE1KT0VmNUpvcWY5QTlBWGx1Y2tkRm9kcVVVM2FLMHh3QzZ3?oc=5",
-          "date": "Wed, 30 Dec 2026 22:11:00 GMT"
-        },
-        {
           "title": "تموين المنوفية تحرر 866 محضرًا لمخالفات بالمخابز والأسواق والأنشطة التجارية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lc3RpZTd6OU5xRzNuckxPTzRsRVFMOWpjM2hiNzZCcVRJM04zWW1qNHFyWkR4MFNXNGxkSzFvdnFzQVFwOVE?oc=5",
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6311.0,
-          "bid": 6288.0
+          "ask": 6306.0,
+          "bid": 6283.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5518.0,
-          "bid": 5498.0
+          "ask": 5513.0,
+          "bid": 5493.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4725.0,
-          "bid": 4708.0
+          "ask": 4720.0,
+          "bid": 4703.0
         }
       ]
     },
