@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:04:49+02:00",
+  "generatedAt": "2027-01-01T03:59:30+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "03:00",
+      "updated": "03:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "03:04",
+      "updated": "03:59",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "03:04",
+      "updated": "03:59",
       "source": "Google News",
       "items": [
         {
@@ -130,27 +130,33 @@
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         },
         {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "tag": "بكالوريا"
+        },
+        {
           "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMjF0bGlpb2l5Umt6UkdmMk1TeHN0U2V4WnBtYnpZZFVvUml6VF8wb2MydjRsaVRNRmF3SG1Hb2dUNjU4V2g1R2kzcExXVjZ2cEhjdHd6dzJ4MzZxQzUycDQydHh4ZU1JR1hoejRGNUhzWEc0LTVjRG45Qk5LZ0NWdENwQTdhblZ5OW1XYVZuNWJkdVlQTTY1VlpBNHFVUEw2T3BMbjRGeTlTVnRhSmVQUzZiZHB6RDJXZkRXYWNMMU83MlVNNmdtWnVWWl9LVTZIMktOQXgzUzl3bTFQY0hWWmw1REFTcmUwRXRMN0pfVHpJd09TaWVOZE5JdFZ1a0lWVFBoTllCM2E5TmhEYWczZ2lULUlLMm1uY20xQlBnRmJJZy1jQlFvN0hQYzNpNEtpbjlzenNkRmQxTkx2VkdvaEhDQ0hlckY0bVpkbkZGR25fSE5iR1JWT0pTRklkZy0zUFF0eW50UG9WV0xsV2ZVSjVIcm1MbnFEOU11b29FNXRYeW9iOXVZMjJjc3lEa0xmNHIyTFpRMmJkTUlvRVc2R25rR0RVN05OM21BWkJfUDItSGoxaG5aSTh0RVVHdFd4OTB6N3NkQTJxTnZyTjdZOGRWdzhRN29Ta2xMb9IB4gNBVV95cUxPbk4zdzZid2U4a3lMMTl1QktNUVNNN1g4XzhKSGQ1dGFBZlhoUlN1VUFPQlhYRi1PdUJFeW5va25UMHNST00wbV9zUlBHZXhwN0VrWUVRNS1iUDlFQmRSZUtrdjJjYnYyQ2JoUVhVSkoxMktQMFNXaUp2ZERaQlVURmhOQUdEaWlGVFFnYnJIbm01cmxRVXMxZWxSaTZJenRqb3hHcFpHOExEOS1YRVE3MmNENGFIVkZYVUgwNXU1MU4wY1c0ajRHeURPcmdkYzFxRW12UlJyY0phRUpSUWh3QkIxVGRTbWNFQ29FTXZIcjdWVDVZM2U5NndSckJKbnhZNjFIRkVmWVFoOEIxT2IzY2pOTHIwNU1adV9iTHN0QVBfMWE1UUZocGpBSUplTF84NHdDWlVoeW5HMHlCQ0dnRXJMMFg4M2xlWmNmRjVaRkhFMmVBU2hncnlCTUxCbTZPNUdSOExteW1XVkpnLUxSd3RuN1FMa0E0ZTNRSkpzMUVKSHdyQUJZWEJ1TExUQVdnOFZRUk5vdlZ1Tk1uaXAwT0p5VXNoLXdpTWhqdU51aHpjN0lNVXM2NUkxREVUWnluanoteU5weDA3XzJhWnlQeF9BUkliS1IyOWJlWFVOT1c1Zw?oc=5",
           "date": "Thu, 31 Dec 2026 06:30:00 GMT"
-        },
-        {
-          "title": "استمارة البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbVR3MHM3WXV1UHIyTnQwMXF0eVZMVFhLV3JFMWF0bUVvMUgySzZBenJXZ3JhSy1xRGw0UG1kN2lyUkx5NXktYnp5cnJOeVdRbHlqV040WFJlWmV4MWZNT2gxVGtqcmFtdFg0N09ySkpnbzVoR3l2cW9YQjBwci1GenA4YWJoekhTaFdxcXV0U3dZeUoweU54RmFLd2ZnLXM3d0VHMTYyT3ZCNDNuZWtWUS1TRVlwQ0hxRlBzNUVNVHRaNFc2aVpha3FqX0xOcTl0Ums4N2I0T3BGc2NCaUZDSlUtUmVPT1p4UERTaVFGT0FWejdQQUlUVVlqVDNZX1gwT243MDRCcVhpY0x6Nl9ISlhCR0lzaGdHMkE?oc=5",
-          "date": "Wed, 30 Dec 2026 23:33:35 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "03:04",
+      "updated": "03:59",
       "source": "Google News",
       "items": [
         {
-          "title": "مبتدا | ضبط سيدة صفعت طفلا أثناء استقلاله دراجة هوائية في هذه المنطقة بـ المنوفية",
+          "title": "نزع ملكية أراضٍ لتوسعة محطة معالجة الصرف الصحي بالمنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPdGR2bDBTR1l0MkNham9CRnl1MzJFYXVZUFdvLXZhYUs0RlJVRlIyenNlUzQ2SU1zRGVoR0pjSTdyR0NZUFZvazZPREo4eU9xeFltcU9aNjJmbHVtUkJNTzcwX3VCaWdqYmpSMDJ6N0R1Vi1tV3ZNeXpsb3V0M01RQzN5ZXFnaDdhaS0xRDQzZExnRnlidGZxZU1xY05IZTBWRjYwN2QyY2tXYjJrV2JJa01LbERPMi1Wd0EyT2oyb3NhNGlnUkRUbjA4ZGR3U0NySWk2VG01QnBDczdsSHAzWXUwNFhUeEpUYXhZRkVVdFl1SUhCUWc5a2lkVnlsWnRHV29tbWQ0YlNNSTRGZlQwRVQ5S3pYZmZrV1B0QTFldVhaNXMwZFZvd2tSbVZvSzR4THk5VmFlTnk5N2NqcjRMSkQwVWZVVzNjWkNzWWdILWhjRHQtVG5xY2tkTjFuZXpDbnhWVG43M1JYbUlMMTQ1d2NEcUNLREJJTWpJRlpGdkdSUUZheUJIU0g5NW1aeHpMdjRBcEtWdE1UVEd5WjhHSVctenc4dkd1ZGo0b2Z0VG9GZ2U1anpwQ21WYnN1d2hteDdMczhDc29lNXgwMHp0UjZwYkpWUFhycmpzeHV2VHdLcmhjbC03NUlGdXU2QjZpdWpKaFVB0gH7A0FVX3lxTE9LajhlNWx5Z0xGLVB4N0ljSl81QjIwd0d1dHdpVVpzRXd4czNxeDRoNnoyeDNYcWNkOElTNnl1bnJKbVZJeTMweDJfakdzdHExNXI4WjRUWERlVmt1RUNONzZxRnBVNjBMSzUxWlhYSkJVQkx5S0hLUy1oUmdLQXlLTlhxbUhWOWVfOFR5b1hmdEROaWh2YTYtYUFhUjVtMXdUMkdQQkJnVGVvcG1CYkhlRVR2SnVCUXV3a3owNmZkNGNRenBEc3JtWjYzdHJ1Z1lNc0pmWFJpcVR4Mkx1dmc5b0NFemZ2OEoxcmFfNkxZZGs3Y090SGRscjg1LTlvcU9kLURIZjRmdGg5eVNxRmNlQ1BCRDlUNE5ucHExXzZHaDBHeWFXQUxadEVaTG9pR0UxRTJ6SUVrZmNRd05kck5LMzFsWEdpVGZaZDItOE54ek0yUVRob0pwUkE3SWtpOTBpMUxsWE9xMnRLdDBNSHpjMkw2cDZYbGxtbTNSNG9MZk90ZDJ0Rl94eXFlaVRXdDFHaW80VXZpblhhY3U5MzE4cHh0U1ZJYThiRmh2aWNmX0hDOW85OGM1Y3NDT3E0aVdPT0RjTm1JdVUxUUpNMjB2VWh6anRKQnltVVZzSF9DOU9LZFFkc2tJWkVKUFJUSmVUZ2llOGxjUEw3bw?oc=5",
+          "date": "Fri, 01 Jan 2027 01:30:00 GMT"
+        },
+        {
+          "title": "ضبط سيدة صفعت طفلا أثناء استقلاله دراجة هوائية في هذه المنطقة بـ المنوفية",
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNbldlQXZibnU1OVZzTnZMWDZlMU9QMkNhUlAwQ2RjOHFWZVE0c2ZLSE51NUoxQ2syU2NzaXdCa2NpUnJPMXNacWpiV0lZMWtOaGJzckhNOWwwZkQ3YWlDTktIOWRtNHk3R21Rcl96OU5UY25VSkNDRW0yN1Bqdy1wOUdWY0puZnN3bDZ1S2RwUWEyN2ZhdmRGeTA0T1U3UFF1bFQ5MnplT2ZJeUlrdWFVU2FKMWl5Mk8zQzA2eXp5eXJ3N24xWVBQVXoycGtKNDZCaW9obkFzSWFVdkNTckd4SEZ1MzN5YV9WUlRvM2dKRGlrbUEyeXRjbl9WMmtDQTB0N0xDQlJVZE82LWIwZ1pVLXpkS0dPRlEzMWNNX2RrNlVXRDZuZXRhWkhzektVRElNaVZVSjNiMlA2RmpraTFFRE96RXRYZmFvencwN24taVpaVldJU2I4THhkRjZfcWlWRTNxOUhuWXYzLXJ0SXdQWW5WcG42ZnJEMzFPZXEtb1ZoRkFUcXcwc1lQZW5QV3BITV82UXpKLUdUa3NnWVAzWHNxVXpTY1EtMXdvSmZLQm85VDBUczdXVGp5TkpUOWtjaldaZ3lkckpTSzMxTnFJTWxoTFRsQktjdjd6WTcxMDE4VFdlbk9kMElpcU5NeV82N1JVbl9aZWdNVUM2WkpPSkZoYjJ3NTRzRXhmdG82VkluUTlrWjFoemVuRDg3YTJWSTRrYkpkTG5fWG45YnduazV4cFpaTjJZTFgxMV94QThTZG03R0Iw?oc=5",
           "date": "Fri, 01 Jan 2027 00:26:26 GMT"
@@ -178,12 +184,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdzJ2VC1DOFR6TU5DY0doeEJnTy1QZWI2VF9JYnE4TXN1SnR3alVXUmZhbGhBZW4tUjAtN29obHE4LWI2aEVmRGp3QlQ1MURtSVNMdUhvNlp5LXZSdExJ?oc=5",
           "date": "Thu, 31 Dec 2026 19:55:00 GMT"
-        },
-        {
-          "title": "المنوفية تكرم أبطال «الوحدة» للكرة الطائرة جلوس بعد صعودهم للدوري الممتاز",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDWlcxdGNKaGZzX1Y1YnROVkJnSHU4MFo1WHd6VVRVMXNfRTFoRkZqSHdzN1ROVHpHM2dyc0k5aG5HbkF1T0dfVTh0OU1KSk11ZWRyUTgtX0RCX3cxVlkw?oc=5",
-          "date": "Thu, 31 Dec 2026 19:26:00 GMT"
         }
       ]
     },
@@ -194,13 +194,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6348.0,
-          "bid": 6325.0
+          "ask": 6351.0,
+          "bid": 6328.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5549.0,
-          "bid": 5529.0
+          "ask": 5552.0,
+          "bid": 5532.0
         },
         {
           "k": "عيار ١٨",
