@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:01:51+02:00",
+  "generatedAt": "2027-01-01T18:41:51+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "18:01",
+      "updated": "18:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "علان: تنظيم التجارة الإلكترونية ضرورة لحماية المستهلك والتاجر",
+          "src": "صراحة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPdVhvZlhKY2poZHRseWpfNklKYXFHNWYxQ0NJcUMzOGlzSGlRcjRDY3ZzTGE3NVJCc3hlaVRLTW9FbFNJM0Y2NHU4RlVfMWNDMzB0Mzl6ZjlPMlphT2puaC1RdzU5c05YNEFqRjUyYWQ3bFlEUmp5RTJOQi1EQlA1QnVEY0hPMlBvam1JUlJSV3ZhQVdXYmRXd2NMTG1MMUttMTZWc09GUVgycTZ0aG5jd0NQQ01aV0ViRVgyWnRxV2NScjYzY3ZENTlxdUx4SkJsbmxwMF9PUmJZc3pkbjg0b3pBYUFPM1RqTlJUdHF0ME9kZmw5dFFRU25qM2FBeUVZUDBkSEhMbTdaWGl0VDFLLWZxbWFIcEw5VHNCaUdpd19UUUJPVjItdFh0RDEwTmRpOFcydWExZjlLWHNvM2tUMzNDejJ3aUhEVTNZRkM0VE15dw?oc=5",
+          "date": "Fri, 01 Jan 2027 16:18:35 GMT"
+        },
         {
           "title": "الدكتور الصيدلاني ياسر ميرغني عبد الرحمن: من أخلاقيات المهنة إلى ثقافة حماية المستهلك في السودان",
           "src": "سودانايل",
@@ -117,22 +123,16 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
-        },
-        {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
-          "src": "صحيفة أحوال الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMVEJ1eFVIY0dqZzExQ2lWa3JCX3lWMWVqUFJ6T3paZFBrNHpTbVZKcmNlUlE5OHZOaWlSNkROSldKR25iLXZ3?oc=5",
-          "date": "Thu, 31 Dec 2026 15:47:29 GMT"
+          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "18:02",
+      "updated": "18:41",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "18:02",
+      "updated": "18:41",
       "source": "Google News",
       "items": [
         {
@@ -224,13 +224,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6366.0,
-          "bid": 6338.0
+          "ask": 6355.0,
+          "bid": 6327.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5566.0,
-          "bid": 5541.0
+          "ask": 5555.0,
+          "bid": 5530.0
         },
         {
           "k": "عيار ١٨",
