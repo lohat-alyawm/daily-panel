@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:46:27+02:00",
+  "generatedAt": "2027-01-01T12:07:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "11:45",
+      "updated": "12:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -49,25 +49,19 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "19° / 8°"
+          "value": "20° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · غايم"
+          "value": "21° / 8° · غايم"
         }
       ]
     },
     "cpa": {
-      "asOf": "2027-01-01",
-      "updated": "11:46",
+      "asOf": "2026-12-31",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
-        {
-          "title": "التصالح في مخالفات حماية المستهلك.. القانون يحدد الشروط والمبالغ",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNWnduQ1pWc2dkMXM4X0Fta2J2Q05XMHBKQktFaU05SmxnNjRaQjI3SUtVc1EtQl8xSWt0TjgtSEpGZ05wR3R2MUwxRXBqZFZibFVCdFVlZGZoME8tZWNUVFgzYS1GVnBiRHZBVmRlWHBhNTdJT1hrblRzNmM3NmM4YVg4M2NxQ1h3bmQ5ZmYxRGxoc25FUGpPWTdEeUk0MGJjNkZhZThsb0VTYmRWMFV3RzdVeE1ZbFFOWUVtVW83ZXVWTVVtVzlyeW9uWjdGNXZQRzdiYU5HalF0bDYwOUlNd18xS0NMTGJMdG10MVVDTjJ5V0Y5V0dYRk42Ml9aRVM4dC1uUXRUbmVZWHRqQ21sMWtsN09LdGlTM3kyN2ZyTnRCdnIyV0tJYi1zbndET2tTQWNMNWdxSDExNUJqSk5TRURYWDdmTWxyQS00ckdDYl85Tk1HcXRzeGtKN3FKR2UxWnA2RDR4bnN0NGJ4M2V5YkJUZEFucjRGUzlMQ1dEMGNhckVRNGNTLTJ5MXhsYTdOLWpreTBTNHVFUGhrcmZYZ3lrd2F2SUNNWWpzb3l2UkV5aERudE94bGJpX0RrS0Q1MHhteUdVZmdmcHhFYU9Yb3o1WktSdGR3czhrZmtKek01b0hINy1penZNdjdDQzVsZGhvM3lWT1BsSWxEYmpTbmRhR3RQbEUtbS0tcXcxMXM1cjDSAY4EQVVfeXFMTkVaMnAwbGhTdjVYLU5tMjNyLW0taVJMN0NuZlh1aWV0Rmd1dkpDeWpQTHRCTDFsYkxpaWJKQ0hiRFcybjQxSXJfcktMZ0pRMG1GTzRneFl4YTFmX0tpLWFNZmU3dEYzTVd2enc3cy1pLWxYSFMtZnljLWxqWjBUODQ2U2VtcHNzeVhOaEJTSkRWeGJKYWgyM2RpVkNiYWdiSU9ObnpibWU1ZkdEWFY2ejFyV18xaENSN0MwNU91R05UNVV5Qjk3cTladnV1ckE3UUJ3cDdfYks4cW5hZFFEbXozYXFYUWZaSy0tLTBOd0lEeEo2dkF2LTBTZnFDc3NldG5uLW9sZkFwSldmZXZVVHNmME5wSC1NRHJVLUgtZ0dEdHhGNTNkbGYyb01yUFZEMldwX2hXWEt3aUU2a2hnQWUzQ1JnNU9JTGNOTllnQWdONkMxRVJiT19xVmpkdzBGNTFqRElCYm5kVmw4SENHZ2k4NTBKVlF4YzNJTVlFaW5yak1RN0l5NGRGVC1ZYmh3U3UyMEYwd0x2U1U3cFFyZ3BVeGNRNlY0TVEtX0swZTlRc2xFamRPZk9Iak5lMWM4SmNmaFFJZVJzbEwtRV9fM05xT3l0RUpHQnUzREh0Y2l3OHJ4aGxUMWJDS0drMVI5Z0piSDQyUmQ1czlBT0psWTRUQ3Zua3JMcWtGeHd6dw?oc=5",
-          "date": "Fri, 01 Jan 2027 07:00:00 GMT"
-        },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
           "src": "https://www.sabanew.net/",
@@ -97,12 +91,18 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
+        },
+        {
+          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
+          "src": "عدن الغد",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
+          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "11:46",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
         {
@@ -146,20 +146,26 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "11:46",
+      "updated": "12:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يوجه برفع درجة الاستعداد القصوى تزامنا مع احتفالات رأس السنة وأعياد الميلاد المجيد",
+          "src": "بوابة دار الهلال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42aHpsdDdfbU93US1mbjJ6S1N3S0dGNVM2NGRrYmtKVEpLQnhDM1BNamRESmFlbk15X2puSUM0a3ZxU2JNYnIzbHFFLW5ka0tXalE?oc=5",
+          "date": "Fri, 01 Jan 2027 09:46:34 GMT"
+        },
+        {
+          "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
+          "src": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVV1RnRfRXl6eUswdHpNV2FNNld2VTBGZ0hndEIyY2JaQzNJdGFBd0VEOFptZktrUExOWWN4NjVPaFpMTjNvWnpJZGxjX2xPZEdJZUlTRkVRYTFYRmlhVDZLMDVvU0hHUmNRRWdaSzZucnNFSU0xRDFleDR5WXJNU2JlcThEUTFEeDR1MDVrVXlYenpUMXBLVFRodWpRQ0EyS1hqVUQ3cw?oc=5",
+          "date": "Fri, 01 Jan 2027 09:46:11 GMT"
+        },
         {
           "title": "محافظ المنوفية يستعرض إنجازات مكتبة مصر العامة بدنشواي",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMVZCSlpaQ1MxLXVIS2NnTUowTG95c3hrUGl2dHpfSTltai1rXzFrYklrVTUxTk9nZWtHYzd1R0tEQm05N2NtNmRqRktwaDVUTVE?oc=5",
-          "date": "Fri, 01 Jan 2027 09:44:28 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
-          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
+          "date": "Fri, 01 Jan 2027 09:45:00 GMT"
         },
         {
           "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
@@ -178,12 +184,6 @@
           "src": "Masrawy",
           "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPdGR2bDBTR1l0MkNham9CRnl1MzJFYXVZUFdvLXZhYUs0RlJVRlIyenNlUzQ2SU1zRGVoR0pjSTdyR0NZUFZvazZPREo4eU9xeFltcU9aNjJmbHVtUkJNTzcwX3VCaWdqYmpSMDJ6N0R1Vi1tV3ZNeXpsb3V0M01RQzN5ZXFnaDdhaS0xRDQzZExnRnlidGZxZU1xY05IZTBWRjYwN2QyY2tXYjJrV2JJa01LbERPMi1Wd0EyT2oyb3NhNGlnUkRUbjA4ZGR3U0NySWk2VG01QnBDczdsSHAzWXUwNFhUeEpUYXhZRkVVdFl1SUhCUWc5a2lkVnlsWnRHV29tbWQ0YlNNSTRGZlQwRVQ5S3pYZmZrV1B0QTFldVhaNXMwZFZvd2tSbVZvSzR4THk5VmFlTnk5N2NqcjRMSkQwVWZVVzNjWkNzWWdILWhjRHQtVG5xY2tkTjFuZXpDbnhWVG43M1JYbUlMMTQ1d2NEcUNLREJJTWpJRlpGdkdSUUZheUJIU0g5NW1aeHpMdjRBcEtWdE1UVEd5WjhHSVctenc4dkd1ZGo0b2Z0VG9GZ2U1anpwQ21WYnN1d2hteDdMczhDc29lNXgwMHp0UjZwYkpWUFhycmpzeHV2VHdLcmhjbC03NUlGdXU2QjZpdWpKaFVB0gH7A0FVX3lxTE9LajhlNWx5Z0xGLVB4N0ljSl81QjIwd0d1dHdpVVpzRXd4czNxeDRoNnoyeDNYcWNkOElTNnl1bnJKbVZJeTMweDJfakdzdHExNXI4WjRUWERlVmt1RUNONzZxRnBVNjBMSzUxWlhYSkJVQkx5S0hLUy1oUmdLQXlLTlhxbUhWOWVfOFR5b1hmdEROaWh2YTYtYUFhUjVtMXdUMkdQQkJnVGVvcG1CYkhlRVR2SnVCUXV3a3owNmZkNGNRenBEc3JtWjYzdHJ1Z1lNc0pmWFJpcVR4Mkx1dmc5b0NFemZ2OEoxcmFfNkxZZGs3Y090SGRscjg1LTlvcU9kLURIZjRmdGg5eVNxRmNlQ1BCRDlUNE5ucHExXzZHaDBHeWFXQUxadEVaTG9pR0UxRTJ6SUVrZmNRd05kck5LMzFsWEdpVGZaZDItOE54ek0yUVRob0pwUkE3SWtpOTBpMUxsWE9xMnRLdDBNSHpjMkw2cDZYbGxtbTNSNG9MZk90ZDJ0Rl94eXFlaVRXdDFHaW80VXZpblhhY3U5MzE4cHh0U1ZJYThiRmh2aWNmX0hDOW85OGM1Y3NDT3E0aVdPT0RjTm1JdVUxUUpNMjB2VWh6anRKQnltVVZzSF9DOU9LZFFkc2tJWkVKUFJUSmVUZ2llOGxjUEw3bw?oc=5",
           "date": "Fri, 01 Jan 2027 01:30:00 GMT"
-        },
-        {
-          "title": "ضبط سيدة صفعت طفلا أثناء استقلاله دراجة هوائية في هذه المنطقة بـ المنوفية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNbldlQXZibnU1OVZzTnZMWDZlMU9QMkNhUlAwQ2RjOHFWZVE0c2ZLSE51NUoxQ2syU2NzaXdCa2NpUnJPMXNacWpiV0lZMWtOaGJzckhNOWwwZkQ3YWlDTktIOWRtNHk3R21Rcl96OU5UY25VSkNDRW0yN1Bqdy1wOUdWY0puZnN3bDZ1S2RwUWEyN2ZhdmRGeTA0T1U3UFF1bFQ5MnplT2ZJeUlrdWFVU2FKMWl5Mk8zQzA2eXp5eXJ3N24xWVBQVXoycGtKNDZCaW9obkFzSWFVdkNTckd4SEZ1MzN5YV9WUlRvM2dKRGlrbUEyeXRjbl9WMmtDQTB0N0xDQlJVZE82LWIwZ1pVLXpkS0dPRlEzMWNNX2RrNlVXRDZuZXRhWkhzektVRElNaVZVSjNiMlA2RmpraTFFRE96RXRYZmFvencwN24taVpaVldJU2I4THhkRjZfcWlWRTNxOUhuWXYzLXJ0SXdQWW5WcG42ZnJEMzFPZXEtb1ZoRkFUcXcwc1lQZW5QV3BITV82UXpKLUdUa3NnWVAzWHNxVXpTY1EtMXdvSmZLQm85VDBUczdXVGp5TkpUOWtjaldaZ3lkckpTSzMxTnFJTWxoTFRsQktjdjd6WTcxMDE4VFdlbk9kMElpcU5NeV82N1JVbl9aZWdNVUM2WkpPSkZoYjJ3NTRzRXhmdG82VkluUTlrWjFoemVuRDg3YTJWSTRrYkpkTG5fWG45YnduazV4cFpaTjJZTFgxMV94QThTZG03R0Iw?oc=5",
-          "date": "Fri, 01 Jan 2027 00:26:26 GMT"
         }
       ]
     },
@@ -194,23 +194,23 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6350.0,
-          "bid": 6327.0
+          "ask": 6349.0,
+          "bid": 6326.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5551.0,
-          "bid": 5531.0
+          "ask": 5550.0,
+          "bid": 5530.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4752.0,
-          "bid": 4735.0
+          "ask": 4751.0,
+          "bid": 4734.0
         }
       ]
     },
     "goods": {
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-31",
       "source": "بيانات حكومية (IDSC) عبر إيجي برايسي",
       "scope": "متوسط وطني — مش سعر شبين الكوم",
       "items": [
