@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:05:45+02:00",
+  "generatedAt": "2027-01-01T16:46:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "16:00",
+      "updated": "16:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "17° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "16:05",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
         {
@@ -97,12 +97,6 @@
           "src": "سودانايل",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
           "date": "Fri, 01 Jan 2027 12:49:42 GMT"
-        },
-        {
-          "title": "التصالح في مخالفات حماية المستهلك.. القانون يحدد الشروط والمبالغ",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNWnduQ1pWc2dkMXM4X0Fta2J2Q05XMHBKQktFaU05SmxnNjRaQjI3SUtVc1EtQl8xSWt0TjgtSEpGZ05wR3R2MUwxRXBqZFZibFVCdFVlZGZoME8tZWNUVFgzYS1GVnBiRHZBVmRlWHBhNTdJT1hrblRzNmM3NmM4YVg4M2NxQ1h3bmQ5ZmYxRGxoc25FUGpPWTdEeUk0MGJjNkZhZThsb0VTYmRWMFV3RzdVeE1ZbFFOWUVtVW83ZXVWTVVtVzlyeW9uWjdGNXZQRzdiYU5HalF0bDYwOUlNd18xS0NMTGJMdG10MVVDTjJ5V0Y5V0dYRk42Ml9aRVM4dC1uUXRUbmVZWHRqQ21sMWtsN09LdGlTM3kyN2ZyTnRCdnIyV0tJYi1zbndET2tTQWNMNWdxSDExNUJqSk5TRURYWDdmTWxyQS00ckdDYl85Tk1HcXRzeGtKN3FKR2UxWnA2RDR4bnN0NGJ4M2V5YkJUZEFucjRGUzlMQ1dEMGNhckVRNGNTLTJ5MXhsYTdOLWpreTBTNHVFUGhrcmZYZ3lrd2F2SUNNWWpzb3l2UkV5aERudE94bGJpX0RrS0Q1MHhteUdVZmdmcHhFYU9Yb3o1WktSdGR3czhrZmtKek01b0hINy1penZNdjdDQzVsZGhvM3lWT1BsSWxEYmpTbmRhR3RQbEUtbS0tcXcxMXM1cjDSAY4EQVVfeXFMTkVaMnAwbGhTdjVYLU5tMjNyLW0taVJMN0NuZlh1aWV0Rmd1dkpDeWpQTHRCTDFsYkxpaWJKQ0hiRFcybjQxSXJfcktMZ0pRMG1GTzRneFl4YTFmX0tpLWFNZmU3dEYzTVd2enc3cy1pLWxYSFMtZnljLWxqWjBUODQ2U2VtcHNzeVhOaEJTSkRWeGJKYWgyM2RpVkNiYWdiSU9ObnpibWU1ZkdEWFY2ejFyV18xaENSN0MwNU91R05UNVV5Qjk3cTladnV1ckE3UUJ3cDdfYks4cW5hZFFEbXozYXFYUWZaSy0tLTBOd0lEeEo2dkF2LTBTZnFDc3NldG5uLW9sZkFwSldmZXZVVHNmME5wSC1NRHJVLUgtZ0dEdHhGNTNkbGYyb01yUFZEMldwX2hXWEt3aUU2a2hnQWUzQ1JnNU9JTGNOTllnQWdONkMxRVJiT19xVmpkdzBGNTFqRElCYm5kVmw4SENHZ2k4NTBKVlF4YzNJTVlFaW5yak1RN0l5NGRGVC1ZYmh3U3UyMEYwd0x2U1U3cFFyZ3BVeGNRNlY0TVEtX0swZTlRc2xFamRPZk9Iak5lMWM4SmNmaFFJZVJzbEwtRV9fM05xT3l0RUpHQnUzREh0Y2l3OHJ4aGxUMWJDS0drMVI5Z0piSDQyUmQ1czlBT0psWTRUQ3Zua3JMcWtGeHd6dw?oc=5",
-          "date": "Fri, 01 Jan 2027 07:00:00 GMT"
         },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
@@ -117,22 +111,28 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
           "src": "صحيفة أحوال الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMVEJ1eFVIY0dqZzExQ2lWa3JCX3lWMWVqUFJ6T3paZFBrNHpTbVZKcmNlUlE5OHZOaWlSNkROSldKR25iLXZ3?oc=5",
           "date": "Thu, 31 Dec 2026 15:47:29 GMT"
+        },
+        {
+          "title": "وزير الصناعة والتجارة يدعو إلى تفعيل دور جمعية حماية المستهلك في مراقبة الأسواق",
+          "src": "الصحوة نت",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
+          "date": "Thu, 31 Dec 2026 15:33:52 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "16:05",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
         {
@@ -176,14 +176,14 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "16:05",
+      "updated": "16:46",
       "source": "Google News",
       "items": [
         {
-          "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة ومطورة تدخل الخدمة بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPVERCUXMxX2ktbTRFX2xjc0prVExwWHo0bzVNWHRaTnNHN3ItOEtKM1JlTm40UFhhSjlqM09LdUViZ3hEU1MtdzA0dDFzT0U4TVdGMHNGYW9Md2U4VTNOZDZnd1ZOaXhHYmJlaXUzcml6Um0ySVhRUjV6d2FWLU5tZ0hrRE1KX01WSDlqQU84WDR0VEVWWEtNY3pVTDhacUw4RmIyTlZhZ0ZGd1BGQzRuYlk0ZkVsRXJON0NEdUNNWEgyaVNpN0xVeTZ4UVEwRDFzaFg0NkdTNjlQTGg5dzFpelBsWHJDcjVfZnNWcTZCYU0ydWZMeDdleWdSODJlbC04RkgtYm5VQTVLR3htdGJnRTY4ZzFfalZta24yUjk3YmlpcW5CVzNsbjFCb2hxcHByMDlfdllyV3hCRUptaHdza3JOMk0zb3M4aU9ldlFTOFJZLUFRTUxFZlZXZTFpZExSLW5UTEMwMnZ4VkZqWkY1c2pOQVNKUG85X0JmMGhyUzNSVjdDeHFQcWlCcTZOT3pxWEs4RU5uc3NSTi1fTnh5OXlxU3VNcFFKY1BuWnkyWlJZLXdmTWg2UTV6ZVlVTEtPWVY3M3hMOW0xZV9GU1NGNFBhb3hXblVvRnJWSkpaa3d1cHZjby03NlpLZE5KSTRhaUY3YnRPanBnNTR0UWRNcTY3a29MYmZvOV9PVS02OVdCWHNYM3Z5cW5vYzJvY0ltdWNZU1hHcmlZR1RYdTVmaHFZZ0Z6ckZHTjJVdG1CRlRxeHp3OS1rYlVEWQ?oc=5",
-          "date": "Fri, 01 Jan 2027 13:48:13 GMT"
+          "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة تدخل الخدمة بالمنوفية",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOOUpCdHJXakVJZzZTY0t5WTg3ZUR5b3M4TVRXVVlNNVpqMXV0NFhvU2tFdkQzeS1UTlpUX0lkQ3VMbERQM3B0UUh1SGJYTHFxQk9uOTNuV045VHl0M213NXB0UnRIdHR0SDZxV29MSVJtZ09UaFY0MUVFWGNuMm1sTVFRWC1udW9xblNkeGI2MXg3QnhhUThzamc1UnJnc3E1LWxyYlJmTEY0dWJJRnVYVXY3ZHQ1QWtXY3F5bkFnYXU2NXowMVV2WmFVMFdaOVNoOUVBdFE5OEE3dUJyX21VMVZkdmY1dzJkX0RnYzl4Vm5Rclh1bU5qSnQ3U2dTZE9fNEczX1lZSmdfS0s0dmREUWxkSl9RUDU4ZEFSM2REcjFmcXp1Skhtd0lEdm01dkdNUjNHaFAzU0JjT0tzRGtUSmlJOTVSbncwZUJJMnFGc2tNRm93ZkE?oc=5",
+          "date": "Fri, 01 Jan 2027 14:41:46 GMT"
         },
         {
           "title": "العثور على جثمان رضيع مجهول الهوية بجوار صندوق قمامة بالمنوفية",
@@ -229,8 +229,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5557.0,
-          "bid": 5537.0
+          "ask": 5554.0,
+          "bid": 5534.0
         },
         {
           "k": "عيار ١٨",
