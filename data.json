@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:06:47+02:00",
+  "generatedAt": "2027-01-01T20:40:41+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "20:00",
+      "updated": "20:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "20:06",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "20:06",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "20:06",
+      "updated": "20:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "أمن المنوفية يحقق في مصرع شخص بقرية الماي بشبين الكوم",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94UVN2Z0FGZXBpbnJDMnlRYXFFbjQyOWFacmZvdW14MmlHUFdvTlM5LS13NS1XVzFseXVoZFgwbWRNMldPTkE?oc=5",
+          "date": "Fri, 01 Jan 2027 18:20:31 GMT"
+        },
         {
           "title": "تنفيذاً لتوجيهات محافظ المنوفية السكرتير العام يتابع سير العمل بملفات التقنين والتصالح واعمال النظافة العامة بأحياء ش…",
           "src": "القرار العربي",
@@ -192,6 +198,12 @@
           "date": "Fri, 01 Jan 2027 17:48:41 GMT"
         },
         {
+          "title": "حقيقة اتهام مباحث كهرباء المنوفية بتحرير محضر سرقة تيار لصاحب ورشة دون وجه حق",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQWhqZUVnSDY2a2JEUm1abXV4QVI3a3lkemJsMzBSd25vc3RLR2dfLVB1MjB2M2JEQW9iRGpjcHdkUG1jaDlr?oc=5",
+          "date": "Fri, 01 Jan 2027 17:39:00 GMT"
+        },
+        {
           "title": "ضبط صاحب ورشة بتهمة سرقة التيار الكهربائي من أحد أعمدة الإنارة في المنوفية",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1XzdvcHB2QkxGWE1LNXAwYkplZW51QlFEZktkRGo0Wk9TUnYyNHdpUzRGRHdNOE1qMXR2U1dnd0ZxWTJSZHc?oc=5",
@@ -202,18 +214,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mLUpxZEplckk0aE1RUXp2VTF0TFU3LXpvYkNkZExxOHhjLTNiX0JtcHZiQU90emFrdGg0NnMtNFdkMFJ0a3c?oc=5",
           "date": "Fri, 01 Jan 2027 17:17:55 GMT"
-        },
-        {
-          "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة تدخل الخدمة بالمنوفية",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOOUpCdHJXakVJZzZTY0t5WTg3ZUR5b3M4TVRXVVlNNVpqMXV0NFhvU2tFdkQzeS1UTlpUX0lkQ3VMbERQM3B0UUh1SGJYTHFxQk9uOTNuV045VHl0M213NXB0UnRIdHR0SDZxV29MSVJtZ09UaFY0MUVFWGNuMm1sTVFRWC1udW9xblNkeGI2MXg3QnhhUThzamc1UnJnc3E1LWxyYlJmTEY0dWJJRnVYVXY3ZHQ1QWtXY3F5bkFnYXU2NXowMVV2WmFVMFdaOVNoOUVBdFE5OEE3dUJyX21VMVZkdmY1dzJkX0RnYzl4Vm5Rclh1bU5qSnQ3U2dTZE9fNEczX1lZSmdfS0s0dmREUWxkSl9RUDU4ZEFSM2REcjFmcXp1Skhtd0lEdm01dkdNUjNHaFAzU0JjT0tzRGtUSmlJOTVSbncwZUJJMnFGc2tNRm93ZkE?oc=5",
-          "date": "Fri, 01 Jan 2027 14:41:46 GMT"
-        },
-        {
-          "title": "العثور على جثمان رضيع مجهول الهوية بجوار صندوق قمامة بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OanRWTl9lSjhxaDVfRVBNRElpVW9EZndsYmhvMm9kMGhrTXpMWGVPLXJUeTVKd3QzSktEVy16d19xY0RtSGc?oc=5",
-          "date": "Fri, 01 Jan 2027 13:15:31 GMT"
         }
       ]
     },
@@ -225,17 +225,17 @@
         {
           "k": "عيار ٢٤",
           "ask": 6361.0,
-          "bid": 6333.0
+          "bid": 6338.0
         },
         {
           "k": "عيار ٢١",
           "ask": 5561.0,
-          "bid": 5536.0
+          "bid": 5541.0
         },
         {
           "k": "عيار ١٨",
           "ask": 4761.0,
-          "bid": 4741.0
+          "bid": 4744.0
         }
       ]
     },
