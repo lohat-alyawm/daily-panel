@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:40:41+02:00",
+  "generatedAt": "2027-01-01T21:01:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي"
+          "value": "11° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "20:40",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
@@ -103,12 +103,6 @@
           "src": "صراحة نيوز",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPdVhvZlhKY2poZHRseWpfNklKYXFHNWYxQ0NJcUMzOGlzSGlRcjRDY3ZzTGE3NVJCc3hlaVRLTW9FbFNJM0Y2NHU4RlVfMWNDMzB0Mzl6ZjlPMlphT2puaC1RdzU5c05YNEFqRjUyYWQ3bFlEUmp5RTJOQi1EQlA1QnVEY0hPMlBvam1JUlJSV3ZhQVdXYmRXd2NMTG1MMUttMTZWc09GUVgycTZ0aG5jd0NQQ01aV0ViRVgyWnRxV2NScjYzY3ZENTlxdUx4SkJsbmxwMF9PUmJZc3pkbjg0b3pBYUFPM1RqTlJUdHF0ME9kZmw5dFFRU25qM2FBeUVZUDBkSEhMbTdaWGl0VDFLLWZxbWFIcEw5VHNCaUdpd19UUUJPVjItdFh0RDEwTmRpOFcydWExZjlLWHNvM2tUMzNDejJ3aUhEVTNZRkM0VE15dw?oc=5",
           "date": "Fri, 01 Jan 2027 16:18:35 GMT"
-        },
-        {
-          "title": "الدكتور الصيدلاني ياسر ميرغني عبد الرحمن: من أخلاقيات المهنة إلى ثقافة حماية المستهلك في السودان",
-          "src": "سودانايل",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
-          "date": "Fri, 01 Jan 2027 12:49:42 GMT"
         },
         {
           "title": "وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
@@ -127,12 +121,18 @@
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
+        },
+        {
+          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "20:40",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "20:40",
+      "updated": "21:01",
       "source": "Google News",
       "items": [
+        {
+          "title": "اتهم مباحث الكهرباء بالظلم.. مفاجأة وراء محضر سرقة التيار لصاحب ورشة بالمنوفية",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nV1hza2VVM0J4SGRtU1hJaE8zR1VORUNKUFdXR2JiQjljOUJkTF9KSUN6STAydGZseHdNUEFNZUJOY0lHakd1dFlaX1VxMWh3cHdwR3pn?oc=5",
+          "date": "Fri, 01 Jan 2027 18:51:00 GMT"
+        },
         {
           "title": "أمن المنوفية يحقق في مصرع شخص بقرية الماي بشبين الكوم",
           "src": "القاهرة 24",
@@ -208,12 +214,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1XzdvcHB2QkxGWE1LNXAwYkplZW51QlFEZktkRGo0Wk9TUnYyNHdpUzRGRHdNOE1qMXR2U1dnd0ZxWTJSZHc?oc=5",
           "date": "Fri, 01 Jan 2027 17:22:07 GMT"
-        },
-        {
-          "title": "أهالي المنوفية يشيعون جثمان شاب توفي صعقًا بالكهرباء خلال عمله داخل مطعم",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mLUpxZEplckk0aE1RUXp2VTF0TFU3LXpvYkNkZExxOHhjLTNiX0JtcHZiQU90emFrdGg0NnMtNFdkMFJ0a3c?oc=5",
-          "date": "Fri, 01 Jan 2027 17:17:55 GMT"
         }
       ]
     },
@@ -224,18 +224,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6361.0,
-          "bid": 6338.0
+          "ask": 6368.0,
+          "bid": 6345.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5561.0,
-          "bid": 5541.0
+          "ask": 5568.0,
+          "bid": 5548.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4761.0,
-          "bid": 4744.0
+          "ask": 4768.0,
+          "bid": 4751.0
         }
       ]
     },
