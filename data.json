@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:47:28+02:00",
+  "generatedAt": "2027-01-01T15:03:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "14:45",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,9 +59,15 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "14:47",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "الدكتور الصيدلاني ياسر ميرغني عبد الرحمن: من أخلاقيات المهنة إلى ثقافة حماية المستهلك في السودان",
+          "src": "سودانايل",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
+          "date": "Fri, 01 Jan 2027 12:49:42 GMT"
+        },
         {
           "title": "التصالح في مخالفات حماية المستهلك.. القانون يحدد الشروط والمبالغ",
           "src": "اليوم السابع",
@@ -81,28 +87,22 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
           "src": "صحيفة أحوال الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMVEJ1eFVIY0dqZzExQ2lWa3JCX3lWMWVqUFJ6T3paZFBrNHpTbVZKcmNlUlE5OHZOaWlSNkROSldKR25iLXZ3?oc=5",
           "date": "Thu, 31 Dec 2026 15:47:29 GMT"
-        },
-        {
-          "title": "وزير الصناعة والتجارة يدعو إلى تفعيل دور جمعية حماية المستهلك في مراقبة الأسواق",
-          "src": "الصحوة نت",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
-          "date": "Thu, 31 Dec 2026 15:33:52 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "14:47",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
         {
@@ -124,12 +124,6 @@
           "date": "Thu, 31 Dec 2026 17:58:21 GMT"
         },
         {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Thu, 31 Dec 2026 16:05:36 GMT"
-        },
-        {
           "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
@@ -140,14 +134,33 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
+        },
+        {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "14:47",
+      "updated": "15:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة ومطورة تدخل الخدمة بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EWFgxVFVCSnNxQzhVZ3RXd29qVGZybWdzTktuV1ZZSDlJYTJOLTAyM2hzNEJCRHhLSW9mcjZSazlVYzh1NFE?oc=5",
+          "date": "Fri, 01 Jan 2027 12:55:13 GMT"
+        },
+        {
+          "title": "محافظ المنوفية: تطوير ورفع كفاءة 55 مدرسة بنسبة تنفيذ 100% خلال العام المالي 2026/2027",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DN1Y5eDRNLXFPbGF6aGZMOGRFZFJjcm9YNDZzdG8wMTdoeHdRb1N0eW15a0lMTU9PeTdIbFc5QU93ZGJWZTRHTkdvZG9nTDN3Tk9DRkM2NWhkZVR5?oc=5",
+          "date": "Fri, 01 Jan 2027 12:47:36 GMT"
+        },
         {
           "title": "مليار جنيه استثمارات تعليمية بالمنوفية.. تنفيذ وتطوير 55 مدرسة",
           "src": "بوابة دار المعارف",
@@ -171,18 +184,6 @@
           "src": "اخبارك نت",
           "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxQMDhITUxGSWhRU1A0V1pWX2lMTFloa1ItaEV5ODhGbVIzcExXWk12RW5GVC1SZ2pYdzFIbjZremZkUFM1cDdqNGR0c0s5YXhfWmVWX0N4ZmI5bVVMS1VfaWFlcmQ0Qkk5dUpsWkZ6aGpEN1NTRndCV0tUREQtWWpRMjhJQUNZVmY4dy1YMXdHcjEtQ18wYTZabllCdi1HZVdJeF9jaWYtaERMSmNEMnVRRnBNSlJqODBXU0dYd1p5eExJb21qOVdkMzBwa0dEVmJremlySWdocW9GY242Q1BHVkxXWEhjZ3l4bmtvRngzbzF5bXF4dEpwRlN4OXdlZE1FbnpZWjBhUmNxcUo2OXo2R0s2X3ViSk1BcmNTblp3U3p4WW5fbUlBT1R5QnZxWEUxWXJ2ZkRUX19DSjhWNHFNTkRZcTRlenhhb01WRFZvWkZMR3ZGMHhTUEM3T2JmajZOUTdsaTFkOThuaEtrczZoeXBFdERlSmVMdF9DSUFncVdFNmJJbWd0X1lSVG0xUUdXMVZFSGtWZ1pQeEkwa05ON1ZyTXJiWC1GOE5odFVVbXZoTl9HX0FSbDB2NVc4bk81WGVVWE5DTmdpb3ZKT241TnpDNTJuSDVIaW02ekJCeEdQZGh4MllMLU1jelFvbjNvMXdsVHJpT1RpNjRJX1p2QzJYcy1mUzhiVWNmSDhzU0lYd1JvQzVWdjJjdjk4TmRMYWxMd0p0OGhiM2dVRzZuaE1NUlFBUk9iTWtBVldvWjNPa1pwZEZUVGtpLWpWbUstVnduNGZXQmN1LVlHV19icjhXc3E4RVoxZG1fRy1sdjQ4YUtrUkpJUFYwdldVbUJHeW9MZnR0bXdpWW1kTlZVdUlzY0VONWFWWEFjZzBaR3RoOGhZTXVEaFlWcWEyOEMyVUxUVnd3dEpDd0Z6NktQTkhlcDdYeGd1Wjd6LVBHdmdpV3ZMckIwcjdhN3lmVUVxcWxlYVBpWnNxWWRvZ3p4Mk1kdThsRjNGdGc?oc=5",
           "date": "Fri, 01 Jan 2027 10:48:04 GMT"
-        },
-        {
-          "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVV1RnRfRXl6eUswdHpNV2FNNld2VTBGZ0hndEIyY2JaQzNJdGFBd0VEOFptZktrUExOWWN4NjVPaFpMTjNvWnpJZGxjX2xPZEdJZUlTRkVRYTFYRmlhVDZLMDVvU0hHUmNRRWdaSzZucnNFSU0xRDFleDR5WXJNU2JlcThEUTFEeDR1MDVrVXlYenpUMXBLVFRodWpRQ0EyS1hqVUQ3cw?oc=5",
-          "date": "Fri, 01 Jan 2027 09:46:11 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يرفع الطوارئ تزامنا مع احتفالات رأس السنة وأعياد الميلاد",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQdlFhU3ctX1BzU25CZU9qSWN3MU1UV19CN2E0QlkzSU5ac0draUlpLVFDcHI2QWh5TUo3UlJ0VDY5Rzl0LWYyd1l2UVZLbnIyWFhMSTIxdzk5TWR2YzcxWUFXcGd3N1g4bmpINk5YUDl6Sy15V0ppa2gzdGRDOWtGSG1qcWlZQnVXajd5QlJDdGw4QVVrMmx5b1JhWVFtUUtHWGZ1SDY1TzNOcm41SDl0OEcyODh1QUt6Z2NsczVNNUJLWnRYVHNpSWt1SHEtbktSbmluaWc4cVNOak5VdzZqZGtaajFzNGl4eDdFMk9YOG1EdmtUSWdGd3Vnd3dkaVpfM05iZ2kzaWlHM0NIem9JNUdzVGxVWnBLOGxNVk5zVHFxS0o4cnItVHUtaHVsLXNDaHNoTzd2dnpLZHVaT0s1Q2VlemdReGtFbWtCNFBTLXZxTndNU0V5QmVZLWk5U1l6cGJEeEQxbEFJZHZySURJTTMxaGFnWk5fZFVJZGFGWTRPcWR3d0F1ajAzRjBEUXVwTjNHWndueDlhUG10aGs1cm5YVFVVVWxQN2s5SFd1QTZZanJySHNWdjNqOGlySEF4Vmhfd3kybGVNSzd0a1F3V0NjUG1DM1NPOHJZUHBGUnV3a00wX0Nfc2RRQUNwSjg5NjJ1aUNPNGl6NzJMNE90YkRveGZPbGR0M1NzZE1tOXVqZzhY0gGPBEFVX3lxTFB4ck15MGZJM1YzZnhJQ2xsY1ZUbmZpZGxCNVdtUF95dDFtN05ZdURTWGl3SkJYY2ExRm1HLXFDZFBPeVhoRU5qSXI4QmtsN0RtbzgwMXY3TVhYQ0tuTTAwNFBTTjVSaHZ0dWxCWXVURnJvcHo1QlRtQnJ4YjBFSURXNlRkcDVWRTFQQWlLZTh0d014d2lkcEdSTnNJX0ozQXotY2hmeWJhVmFIRzEwRGJucEJMQWEzazdoMlA1TWFyd2NmOHVMYzgxLV9zSGhwT1ZHZDdpdTZtQjZ5U0V2V1NyUTRHT2kwWE1GdWNWQlVuSG9WelhBMGpfZEpPdFZLcUpVSjJLM2Q5dTRNLTVhVk9SeUUxRmhyUko0X2YzZnFwcUY1WGdicmJteWljVm9zcVFINHpwbVN5OFFEcC1uQ3VuUlVVTlZRU0xVY1g3RVBFQUI4TU50bUZ4ZTVURHBES1RxaXF3ZXJxZDgtT1lUVlJSZTZyZEJucE8zdzBYSEgxeHB1dVhuNjR6V2tBX2FIWGVLOHQyNkNMZTBSM1ZBZUpkZjBlbUZ2a3Z4UThPNmpZQV9UV2ZheXRrNWxwclhZSVUtckFpdmZiMlJSRWNMYVNTY0tsTVYwdy1WNXpCV0VCMjlISkpQcWF4Um5TOFNiRGRzcktJWk5zRkNNekxXU0ZyVERBeGEweGFrZWJ0aFVr?oc=5",
-          "date": "Fri, 01 Jan 2027 08:08:00 GMT"
         }
       ]
     },
