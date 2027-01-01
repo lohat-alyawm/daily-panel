@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:05:47+02:00",
+  "generatedAt": "2027-01-01T11:46:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "11:00",
+      "updated": "11:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي تقريبًا"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
@@ -81,10 +81,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
@@ -146,14 +146,20 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "11:05",
+      "updated": "11:46",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يرفع الطوارئ تزامنا مع احتفالات رأس السنة وأعياد الميلاد",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQdlFhU3ctX1BzU25CZU9qSWN3MU1UV19CN2E0QlkzSU5ac0draUlpLVFDcHI2QWh5TUo3UlJ0VDY5Rzl0LWYyd1l2UVZLbnIyWFhMSTIxdzk5TWR2YzcxWUFXcGd3N1g4bmpINk5YUDl6Sy15V0ppa2gzdGRDOWtGSG1qcWlZQnVXajd5QlJDdGw4QVVrMmx5b1JhWVFtUUtHWGZ1SDY1TzNOcm41SDl0OEcyODh1QUt6Z2NsczVNNUJLWnRYVHNpSWt1SHEtbktSbmluaWc4cVNOak5VdzZqZGtaajFzNGl4eDdFMk9YOG1EdmtUSWdGd3Vnd3dkaVpfM05iZ2kzaWlHM0NIem9JNUdzVGxVWnBLOGxNVk5zVHFxS0o4cnItVHUtaHVsLXNDaHNoTzd2dnpLZHVaT0s1Q2VlemdReGtFbWtCNFBTLXZxTndNU0V5QmVZLWk5U1l6cGJEeEQxbEFJZHZySURJTTMxaGFnWk5fZFVJZGFGWTRPcWR3d0F1ajAzRjBEUXVwTjNHWndueDlhUG10aGs1cm5YVFVVVWxQN2s5SFd1QTZZanJySHNWdjNqOGlySEF4Vmhfd3kybGVNSzd0a1F3V0NjUG1DM1NPOHJZUHBGUnV3a00wX0Nfc2RRQUNwSjg5NjJ1aUNPNGl6NzJMNE90YkRveGZPbGR0M1NzZE1tOXVqZzhY0gGPBEFVX3lxTFB4ck15MGZJM1YzZnhJQ2xsY1ZUbmZpZGxCNVdtUF95dDFtN05ZdURTWGl3SkJYY2ExRm1HLXFDZFBPeVhoRU5qSXI4QmtsN0RtbzgwMXY3TVhYQ0tuTTAwNFBTTjVSaHZ0dWxCWXVURnJvcHo1QlRtQnJ4YjBFSURXNlRkcDVWRTFQQWlLZTh0d014d2lkcEdSTnNJX0ozQXotY2hmeWJhVmFIRzEwRGJucEJMQWEzazdoMlA1TWFyd2NmOHVMYzgxLV9zSGhwT1ZHZDdpdTZtQjZ5U0V2V1NyUTRHT2kwWE1GdWNWQlVuSG9WelhBMGpfZEpPdFZLcUpVSjJLM2Q5dTRNLTVhVk9SeUUxRmhyUko0X2YzZnFwcUY1WGdicmJteWljVm9zcVFINHpwbVN5OFFEcC1uQ3VuUlVVTlZRU0xVY1g3RVBFQUI4TU50bUZ4ZTVURHBES1RxaXF3ZXJxZDgtT1lUVlJSZTZyZEJucE8zdzBYSEgxeHB1dVhuNjR6V2tBX2FIWGVLOHQyNkNMZTBSM1ZBZUpkZjBlbUZ2a3Z4UThPNmpZQV9UV2ZheXRrNWxwclhZSVUtckFpdmZiMlJSRWNMYVNTY0tsTVYwdy1WNXpCV0VCMjlISkpQcWF4Um5TOFNiRGRzcktJWk5zRkNNekxXU0ZyVERBeGEweGFrZWJ0aFVr?oc=5",
-          "date": "Fri, 01 Jan 2027 08:08:00 GMT"
+          "title": "محافظ المنوفية يستعرض إنجازات مكتبة مصر العامة بدنشواي",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMVZCSlpaQ1MxLXVIS2NnTUowTG95c3hrUGl2dHpfSTltai1rXzFrYklrVTUxTk9nZWtHYzd1R0tEQm05N2NtNmRqRktwaDVUTVE?oc=5",
+          "date": "Fri, 01 Jan 2027 09:44:28 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
+          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
         },
         {
           "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
@@ -178,12 +184,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNbldlQXZibnU1OVZzTnZMWDZlMU9QMkNhUlAwQ2RjOHFWZVE0c2ZLSE51NUoxQ2syU2NzaXdCa2NpUnJPMXNacWpiV0lZMWtOaGJzckhNOWwwZkQ3YWlDTktIOWRtNHk3R21Rcl96OU5UY25VSkNDRW0yN1Bqdy1wOUdWY0puZnN3bDZ1S2RwUWEyN2ZhdmRGeTA0T1U3UFF1bFQ5MnplT2ZJeUlrdWFVU2FKMWl5Mk8zQzA2eXp5eXJ3N24xWVBQVXoycGtKNDZCaW9obkFzSWFVdkNTckd4SEZ1MzN5YV9WUlRvM2dKRGlrbUEyeXRjbl9WMmtDQTB0N0xDQlJVZE82LWIwZ1pVLXpkS0dPRlEzMWNNX2RrNlVXRDZuZXRhWkhzektVRElNaVZVSjNiMlA2RmpraTFFRE96RXRYZmFvencwN24taVpaVldJU2I4THhkRjZfcWlWRTNxOUhuWXYzLXJ0SXdQWW5WcG42ZnJEMzFPZXEtb1ZoRkFUcXcwc1lQZW5QV3BITV82UXpKLUdUa3NnWVAzWHNxVXpTY1EtMXdvSmZLQm85VDBUczdXVGp5TkpUOWtjaldaZ3lkckpTSzMxTnFJTWxoTFRsQktjdjd6WTcxMDE4VFdlbk9kMElpcU5NeV82N1JVbl9aZWdNVUM2WkpPSkZoYjJ3NTRzRXhmdG82VkluUTlrWjFoemVuRDg3YTJWSTRrYkpkTG5fWG45YnduazV4cFpaTjJZTFgxMV94QThTZG03R0Iw?oc=5",
           "date": "Fri, 01 Jan 2027 00:26:26 GMT"
-        },
-        {
-          "title": "بالألعاب النارية وبابا نويل، المنوفية تستقبل 2027 بأجواء احتفالية في شوارع شبين الكوم (فيديو)",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50TVo3OFFITzNQTDBOcG5uLWg1NWNtYTY0VXhxbGIzZUstVTdPYzFBdGFITk5mWXRSZjZBcUU1XzdxSll3Mjlv?oc=5",
-          "date": "Thu, 31 Dec 2026 23:49:00 GMT"
         }
       ]
     },
@@ -216,74 +216,74 @@
       "items": [
         {
           "name": "الأرز",
-          "price": 34.48,
-          "chg": -1.4,
+          "price": 35.05,
+          "chg": 0.06,
           "unit": "كجم"
         },
         {
           "name": "الزيت",
-          "price": 109.7,
-          "chg": 0.86,
+          "price": 110.93,
+          "chg": -1.07,
           "unit": "لتر"
         },
         {
           "name": "السكر",
-          "price": 33.49,
-          "chg": -5.13,
+          "price": 35.56,
+          "chg": 0.03,
           "unit": "كجم"
         },
         {
           "name": "الفراخ",
-          "price": 97.54,
-          "chg": -2.22,
+          "price": 101.79,
+          "chg": 2.97,
           "unit": "كجم"
         },
         {
           "name": "اللحمة",
-          "price": 439.91,
-          "chg": 0.07,
+          "price": 442.45,
+          "chg": 1.73,
           "unit": "كجم"
         },
         {
           "name": "البيض",
-          "price": 124.42,
-          "chg": 2.65,
+          "price": 121.59,
+          "chg": -1.58,
           "unit": "كرتونة"
         },
         {
           "name": "الطماطم",
-          "price": 23.92,
-          "chg": 3.06,
+          "price": 24.09,
+          "chg": -2.43,
           "unit": "كجم"
         },
         {
           "name": "البطاطس",
-          "price": 26.18,
-          "chg": -4.03,
+          "price": 25.22,
+          "chg": -4.11,
           "unit": "كجم"
         },
         {
           "name": "البصل",
-          "price": 23.68,
-          "chg": 1.72,
+          "price": 22.84,
+          "chg": -4.36,
           "unit": "كجم"
         },
         {
           "name": "الملوخية",
-          "price": 19.33,
-          "chg": -2.67,
+          "price": 20.12,
+          "chg": -5.72,
           "unit": "كجم"
         },
         {
           "name": "الخيار",
-          "price": 22.88,
-          "chg": -3.99,
+          "price": 22.97,
+          "chg": -0.73,
           "unit": "كجم"
         },
         {
           "name": "الليمون",
-          "price": 33.1,
-          "chg": -0.21,
+          "price": 32.68,
+          "chg": -2.65,
           "unit": "كجم"
         }
       ]
