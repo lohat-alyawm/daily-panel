@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:32:09+02:00",
+  "generatedAt": "2027-01-02T01:06:48+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "00:30",
+      "updated": "01:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "00:32",
+      "updated": "01:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
+          "src": "Hespress",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTkNsdVNYWllIOWtKZ2JPM0xDTlFSb3B0Z2JfM1JRZE5hMENSTjhQSERDd1g1Vy01cW1JWV8xdlpvNVJVeUlUb2F2cXhoZWRZXzNpTWUycHRDdG5HUFo1T0gwZ0RqWVdwRHRLemtyTzMyVDdUY0JnSnBscENQTk9mcW5PZjNIeVdwMF8tY1lHQ2VMeHV5WFN4SFFvelhBbFliSmlKVGo0T1RrWXlUOFRuNnVacnQtS212WkJMaTA3dE15bmxZTlk1UlVSbkxKdE1sQjRjZnNQZ0hSLVZCMXZKQW1aMjhoWjk4M1hidzBxNUh0NHBfcFd5Z2IwNno4eU1rb2JkZ3ExNmtiYy1tUFZDY05xMjl1R1FybnBfZUx3dHVTR3hJOE5wdTZPTm4tck1mZ21NTDVfUzFhZzd3Z0M3NU9GeDdjRFFWVmNES193?oc=5",
+          "date": "Fri, 01 Jan 2027 20:10:04 GMT"
+        },
         {
           "title": "علّان: تنظيم التجارة الإلكترونية وإلزام المنصات الخارجية بوكيل محلي ضرورة لحماية المستهلك والتاجر الأردني",
           "src": "الوقائع الإخبارية",
@@ -106,7 +112,7 @@
         },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
-          "src": "https://www.sabanew.net/",
+          "src": "sabanew.net",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlVKelVTU0hfUjZJSk54aDN0OFJJYXRLakpORFAxUkRfLTEtUXQtNXBXbHJRT0M1WnlIeUk3bF9UQ2x4aWVhRlV2WUhQSU1v?oc=5",
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
         },
@@ -121,18 +127,12 @@
           "src": "صحيفة سبق الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
           "date": "Thu, 31 Dec 2026 17:36:00 GMT"
-        },
-        {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "00:32",
+      "updated": "01:06",
       "source": "Google News",
       "items": [
         {
@@ -174,10 +174,16 @@
       ]
     },
     "mn": {
-      "asOf": "2027-01-01",
-      "updated": "00:32",
+      "asOf": "2027-01-02",
+      "updated": "01:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "لم يتحمل فراقها.. وفاة مسن بعد رحيل زوجته بأيام في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEUDYtbnRod2JSalNNbXdtbkNnSGI2RGZnZU9TOG41MFlTbzd4bzAydWFtbENGbW14b1RpcmRFOFhseDZrSHc?oc=5",
+          "date": "Fri, 01 Jan 2027 22:57:32 GMT"
+        },
         {
           "title": "مقتل شخص طعنًا إثر خلاف على إيجار قطعة أرض بقرية الماي في المنوفية",
           "src": "Masrawy",
@@ -207,12 +213,6 @@
           "src": "القرار العربي",
           "url": "https://news.google.com/rss/articles/CBMi6ghBVV95cUxObzM2Vm85Z2J6RXJQTk5Wd1c0NTJTRTQ3c1BZT2R3akJlMU40QXBlZVBFbWNjSUo4LXRoVld6NnUwbzlMUkhIN0E5dmV3bkt5djZFNmU3Y0dVdG5Eb2hrTnJYcTBWX0NqRU10UWNYRDdwSGZfSXBLckpkemk3VWk1bDV1bkpiaUpMa1pWRkZRVFRUdUpWcmt2dlBROWhQMnkzakxDM3RMRzJMMlAtMlF5OTRpeWFNSFpNOHoyOENYTFIyeU5WdHA5N2xuTFRxdG9XZGwwQ1YtZWpkUGVpUTJCei1LWmM3MDRKRmd4SzQzZGozblJQYllmWTU0RnpDdExzTllYbjhYT09MTnk0Q2FfelEyQmZYcURmbkRUN01SNVR2SEQxYWpYV2xJVlJnZ24ycmlsZ2phT28tM0JLTmZsd21xWF9zOEE0bU00bENsQ0hPODZkXzN3VHhmQ2xsZElvYWFxVlM3MUZHQUhoNU5PeUxrRkE1RUFzQ1R1UHhZQXZIdzZiaERFYXFpU3VGZnNlTVVibWhtQ0doZFdhM0l6LUVfc2ZmaERlblpya0pHcko2QWVrR3YwdExoMXhYUHlzbC14MWlBZmhOVHJIMDdPVGlMQnYyV2RzX3ZVM0FIczM0OTI5amstNWVzSUVNbnZGVmdCWW53ZzdQQ0phYUVJTUEwYTBNMDF1Qmd3enNKV21selhtaWItNk91d2tueVlycWY3WllKdkMwcUwyZW11VDV6d1NrV1lyLVppQ2ZQVk5QOFdWTm1kU1BoMk9IYWhpQ3I3a29PZmRaRUZ3ODdKaEpCVFBmaDh3OXVvSy1GVGgzSEpoci00ZUM5WHZmWC15b0U5bVM2WWVYMEJVQnR0ZFAzR1JzMk1fVS1kNHZUdmxKdEp5SGhHZ3NoSm5KdTNGRXFkd080TzE2a25hUWNmVEd6TXNWaHJBbXR1YmJxSXNEaHZwQkxodWdXLWNRZVpZWlZqb0FhMU1TNmtaTEtxVC1KVHhaeWNmQXpJZk9XU3MyeWJpYWJ4UXk1aTlnbXJVd0c3WF9adkFZdGowSzFfeG5rRmx3NUcyenFuQm0ybmtLN3N6Q3Fvb05vNzBaaGVvYy1LcGFsRU9rbEI5TVV2SkJBTVd6STVHbXM4STFtQkJ4cmFzSDZPQ3l2a0tsUnNZWlI3T0h1NjdsdzNPT0VsWkFMdU1ZSmQ1R0xnMkdaSnp0R0IyLVhGVXU1YjVvSTQ5blVUUlpYS3hGaEVBck1idlcweHFTS1J0em1HdU4ySGFaLWc5UDRsXy1jamxjM3R1djJPX3Nnb3FhT2cyQmMxeWVKVjVWb0lscjVNdDFaR0hWaGEwVkZscDR5Y0pBUXAwY1hrQnZUT0Y5aFgwZVU0NFdINkZ1djJOclNrRTZlT3h1b1dyMFZ1TzVlalpxQW5lRGxHUldvOE0wNDhGU1NjbGdxUGJuY2c1WHBXc2VJMzVOTjRwYi1Mc0Fkc29ocGZVakxCUFhvWkxxQQ?oc=5",
           "date": "Fri, 01 Jan 2027 17:53:08 GMT"
-        },
-        {
-          "title": "صحة المنوفية تنعى ممرضة بوحدة دراجيل الصحية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QN2JDTWpNQnJMSG9Nenc3Z1M3TEVMaTFUY3BjSTZtRHFrQlRzSTBLQjRjZGxzWV9qaGtQUnFsYm9HN05WM1E?oc=5",
-          "date": "Fri, 01 Jan 2027 17:48:41 GMT"
         }
       ]
     },
@@ -223,18 +223,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6361.0,
-          "bid": 6338.0
+          "ask": 6371.0,
+          "bid": 6348.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5540.0
+          "ask": 5570.0,
+          "bid": 5550.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4759.0,
-          "bid": 4742.0
+          "ask": 4769.0,
+          "bid": 4752.0
         }
       ]
     },
