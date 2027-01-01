@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:48:29+02:00",
+  "generatedAt": "2027-01-01T11:05:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "10:45",
+      "updated": "11:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "10:48",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "10:48",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
         {
@@ -116,6 +116,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVmtjVnFGTUc0UUVIamN6NVV3bE9QT0g1MHVwVVFrTElVTk9vSmhsTUlFUzhfRFB6YXBrZDBLc0Uyd3F1R01Xd2pmbFREaVA3Rzk0RGExZHQ5V2M3R3FmU3FjX0thaWNXU0ZqNEl1Skg1Y3hCLWF2YWVySU5uMXBUM3BBLXptTGdqT1p0U2JfZ0RENTBSRjN6NFpNSlJ0X2luUzJDdElGNHlJaVVMZVFNT01IQjJiaDFNbUU2V2NVRnpkUzEzTHFvbi1EWjhRZ1dIMDEtWUNVbWRpbTVCNTZPSElDVGZSOGw4d2NiQXBhSVdYWDgxVzQwVjJNZzN3ZHFGWU1GM2xpTlBXdHBQX2RwdXhwZjlzczJWdWIydURiMUVPNUlBcmJ4X3pGSFFQSTZOQUdOaWtYV3RfY1l0eUNOWmtMYmlLYzBBTHFpVTNIQVJwN1VUNnBtVXZGQ1ZHSkZCMHowd2g1OG5MdEFneU5scHprWjlBS2RwbEctRmNYMXVseDR5YVRLcnRuZi1qaXc3Vmw1VHc0VlVIWWp4VlVVM2NyaVozWDd5LUxMblM2MUhnTW0tVGxfYUtpNVl6ckFwMlFaS0sxV2kwdFFtWlJaVTFVUWhJLTBhOE1XejdwWUtKRFhydXVabFkyNE5tYzE4SDlYaXUzNVpROWkwWGZzYU1xRVU3empxZkVSVjRyLXJQX0diN3pVNV80ei1fMzk5SXVtcFNvZVdnbno4X2xMRkY5UmJBRlRLNDlBTUt3MkNQeFR0OEtzWS1n?oc=5",
           "date": "Thu, 31 Dec 2026 17:58:21 GMT"
+        },
+        {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Thu, 31 Dec 2026 16:05:36 GMT"
         },
         {
           "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
@@ -135,18 +141,12 @@
           "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
           "date": "Thu, 31 Dec 2026 10:01:29 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMjF0bGlpb2l5Umt6UkdmMk1TeHN0U2V4WnBtYnpZZFVvUml6VF8wb2MydjRsaVRNRmF3SG1Hb2dUNjU4V2g1R2kzcExXVjZ2cEhjdHd6dzJ4MzZxQzUycDQydHh4ZU1JR1hoejRGNUhzWEc0LTVjRG45Qk5LZ0NWdENwQTdhblZ5OW1XYVZuNWJkdVlQTTY1VlpBNHFVUEw2T3BMbjRGeTlTVnRhSmVQUzZiZHB6RDJXZkRXYWNMMU83MlVNNmdtWnVWWl9LVTZIMktOQXgzUzl3bTFQY0hWWmw1REFTcmUwRXRMN0pfVHpJd09TaWVOZE5JdFZ1a0lWVFBoTllCM2E5TmhEYWczZ2lULUlLMm1uY20xQlBnRmJJZy1jQlFvN0hQYzNpNEtpbjlzenNkRmQxTkx2VkdvaEhDQ0hlckY0bVpkbkZGR25fSE5iR1JWT0pTRklkZy0zUFF0eW50UG9WV0xsV2ZVSjVIcm1MbnFEOU11b29FNXRYeW9iOXVZMjJjc3lEa0xmNHIyTFpRMmJkTUlvRVc2R25rR0RVN05OM21BWkJfUDItSGoxaG5aSTh0RVVHdFd4OTB6N3NkQTJxTnZyTjdZOGRWdzhRN29Ta2xMb9IB4gNBVV95cUxPbk4zdzZid2U4a3lMMTl1QktNUVNNN1g4XzhKSGQ1dGFBZlhoUlN1VUFPQlhYRi1PdUJFeW5va25UMHNST00wbV9zUlBHZXhwN0VrWUVRNS1iUDlFQmRSZUtrdjJjYnYyQ2JoUVhVSkoxMktQMFNXaUp2ZERaQlVURmhOQUdEaWlGVFFnYnJIbm01cmxRVXMxZWxSaTZJenRqb3hHcFpHOExEOS1YRVE3MmNENGFIVkZYVUgwNXU1MU4wY1c0ajRHeURPcmdkYzFxRW12UlJyY0phRUpSUWh3QkIxVGRTbWNFQ29FTXZIcjdWVDVZM2U5NndSckJKbnhZNjFIRkVmWVFoOEIxT2IzY2pOTHIwNU1adV9iTHN0QVBfMWE1UUZocGpBSUplTF84NHdDWlVoeW5HMHlCQ0dnRXJMMFg4M2xlWmNmRjVaRkhFMmVBU2hncnlCTUxCbTZPNUdSOExteW1XVkpnLUxSd3RuN1FMa0E0ZTNRSkpzMUVKSHdyQUJZWEJ1TExUQVdnOFZRUk5vdlZ1Tk1uaXAwT0p5VXNoLXdpTWhqdU51aHpjN0lNVXM2NUkxREVUWnluanoteU5weDA3XzJhWnlQeF9BUkliS1IyOWJlWFVOT1c1Zw?oc=5",
-          "date": "Thu, 31 Dec 2026 06:30:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "10:48",
+      "updated": "11:05",
       "source": "Google News",
       "items": [
         {
