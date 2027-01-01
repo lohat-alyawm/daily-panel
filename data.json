@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:05:10+02:00",
+  "generatedAt": "2027-01-01T23:31:20+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "22:30",
+      "updated": "23:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "10° · صافي تقريبًا"
+          "value": "10° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -85,12 +85,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غايم"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "23:05",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
         {
@@ -133,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "23:05",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +175,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "23:05",
+      "updated": "23:31",
       "source": "Google News",
       "items": [
         {
@@ -234,8 +233,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4770.0,
-          "bid": 4753.0
+          "ask": 4759.0,
+          "bid": 4742.0
         }
       ]
     },
