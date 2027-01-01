@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:03:46+02:00",
+  "generatedAt": "2027-01-01T19:33:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "19:00",
+      "updated": "19:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "13° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "19:03",
+      "updated": "19:33",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "19:03",
+      "updated": "19:33",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "19:03",
+      "updated": "19:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط صاحب ورشة بتهمة سرقة التيار الكهربائي من أحد أعمدة الإنارة في المنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1XzdvcHB2QkxGWE1LNXAwYkplZW51QlFEZktkRGo0Wk9TUnYyNHdpUzRGRHdNOE1qMXR2U1dnd0ZxWTJSZHc?oc=5",
+          "date": "Fri, 01 Jan 2027 17:22:07 GMT"
+        },
+        {
+          "title": "أهالي المنوفية يشيعون جثمان شاب توفي صعقًا بالكهرباء خلال عمله داخل مطعم",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mLUpxZEplckk0aE1RUXp2VTF0TFU3LXpvYkNkZExxOHhjLTNiX0JtcHZiQU90emFrdGg0NnMtNFdkMFJ0a3c?oc=5",
+          "date": "Fri, 01 Jan 2027 17:17:55 GMT"
+        },
         {
           "title": "27 مرشحا لمنصب رئيس جامعة مدينة السادات الأهلية",
           "src": "بوابة الشروق",
@@ -202,18 +214,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EWFgxVFVCSnNxQzhVZ3RXd29qVGZybWdzTktuV1ZZSDlJYTJOLTAyM2hzNEJCRHhLSW9mcjZSazlVYzh1NFE?oc=5",
           "date": "Fri, 01 Jan 2027 12:55:13 GMT"
-        },
-        {
-          "title": "محافظ المنوفية: تطوير ورفع كفاءة 55 مدرسة بنسبة تنفيذ 100% خلال العام المالي 2026/2027",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DN1Y5eDRNLXFPbGF6aGZMOGRFZFJjcm9YNDZzdG8wMTdoeHdRb1N0eW15a0lMTU9PeTdIbFc5QU93ZGJWZTRHTkdvZG9nTDN3Tk9DRkM2NWhkZVR5?oc=5",
-          "date": "Fri, 01 Jan 2027 12:47:36 GMT"
-        },
-        {
-          "title": "مليار جنيه استثمارات تعليمية بالمنوفية.. تنفيذ وتطوير 55 مدرسة",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82Q2J4aUpoWGRIZnVxbXgtOHVBWTl5TGZOTkJUZHNFOWJOcTBSNXEyOWd5d1hfVENNZThuQTNXV29SZkpjX0FRRTlLQkVDY0kzV1E?oc=5",
-          "date": "Fri, 01 Jan 2027 12:36:38 GMT"
         }
       ]
     },
@@ -224,18 +224,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6355.0,
-          "bid": 6327.0
+          "ask": 6361.0,
+          "bid": 6333.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5555.0,
-          "bid": 5530.0
+          "ask": 5561.0,
+          "bid": 5536.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4755.0,
-          "bid": 4735.0
+          "ask": 4761.0,
+          "bid": 4741.0
         }
       ]
     },
