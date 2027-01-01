@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:05:48+02:00",
+  "generatedAt": "2027-01-01T07:54:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "07:00",
+      "updated": "07:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "07:05",
+      "updated": "07:54",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,16 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
+        },
+        {
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -91,18 +97,12 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
-        },
-        {
-          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
-          "src": "عدن الغد",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "07:05",
+      "updated": "07:54",
       "source": "Google News",
       "items": [
         {
@@ -145,7 +145,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "07:05",
+      "updated": "07:54",
       "source": "Google News",
       "items": [
         {
@@ -193,18 +193,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6356.0,
-          "bid": 6333.0
+          "ask": 6344.0,
+          "bid": 6321.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5557.0,
-          "bid": 5537.0
+          "ask": 5545.0,
+          "bid": 5525.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4758.0,
-          "bid": 4741.0
+          "ask": 4746.0,
+          "bid": 4729.0
         }
       ]
     },
