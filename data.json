@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:33:38+02:00",
+  "generatedAt": "2027-01-01T20:06:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "19:30",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي"
+          "value": "12° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "19:33",
+      "updated": "20:06",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "19:33",
+      "updated": "20:06",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,21 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "19:33",
+      "updated": "20:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "تنفيذاً لتوجيهات محافظ المنوفية السكرتير العام يتابع سير العمل بملفات التقنين والتصالح واعمال النظافة العامة بأحياء ش…",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMi6ghBVV95cUxObzM2Vm85Z2J6RXJQTk5Wd1c0NTJTRTQ3c1BZT2R3akJlMU40QXBlZVBFbWNjSUo4LXRoVld6NnUwbzlMUkhIN0E5dmV3bkt5djZFNmU3Y0dVdG5Eb2hrTnJYcTBWX0NqRU10UWNYRDdwSGZfSXBLckpkemk3VWk1bDV1bkpiaUpMa1pWRkZRVFRUdUpWcmt2dlBROWhQMnkzakxDM3RMRzJMMlAtMlF5OTRpeWFNSFpNOHoyOENYTFIyeU5WdHA5N2xuTFRxdG9XZGwwQ1YtZWpkUGVpUTJCei1LWmM3MDRKRmd4SzQzZGozblJQYllmWTU0RnpDdExzTllYbjhYT09MTnk0Q2FfelEyQmZYcURmbkRUN01SNVR2SEQxYWpYV2xJVlJnZ24ycmlsZ2phT28tM0JLTmZsd21xWF9zOEE0bU00bENsQ0hPODZkXzN3VHhmQ2xsZElvYWFxVlM3MUZHQUhoNU5PeUxrRkE1RUFzQ1R1UHhZQXZIdzZiaERFYXFpU3VGZnNlTVVibWhtQ0doZFdhM0l6LUVfc2ZmaERlblpya0pHcko2QWVrR3YwdExoMXhYUHlzbC14MWlBZmhOVHJIMDdPVGlMQnYyV2RzX3ZVM0FIczM0OTI5amstNWVzSUVNbnZGVmdCWW53ZzdQQ0phYUVJTUEwYTBNMDF1Qmd3enNKV21selhtaWItNk91d2tueVlycWY3WllKdkMwcUwyZW11VDV6d1NrV1lyLVppQ2ZQVk5QOFdWTm1kU1BoMk9IYWhpQ3I3a29PZmRaRUZ3ODdKaEpCVFBmaDh3OXVvSy1GVGgzSEpoci00ZUM5WHZmWC15b0U5bVM2WWVYMEJVQnR0ZFAzR1JzMk1fVS1kNHZUdmxKdEp5SGhHZ3NoSm5KdTNGRXFkd080TzE2a25hUWNmVEd6TXNWaHJBbXR1YmJxSXNEaHZwQkxodWdXLWNRZVpZWlZqb0FhMU1TNmtaTEtxVC1KVHhaeWNmQXpJZk9XU3MyeWJpYWJ4UXk1aTlnbXJVd0c3WF9adkFZdGowSzFfeG5rRmx3NUcyenFuQm0ybmtLN3N6Q3Fvb05vNzBaaGVvYy1LcGFsRU9rbEI5TVV2SkJBTVd6STVHbXM4STFtQkJ4cmFzSDZPQ3l2a0tsUnNZWlI3T0h1NjdsdzNPT0VsWkFMdU1ZSmQ1R0xnMkdaSnp0R0IyLVhGVXU1YjVvSTQ5blVUUlpYS3hGaEVBck1idlcweHFTS1J0em1HdU4ySGFaLWc5UDRsXy1jamxjM3R1djJPX3Nnb3FhT2cyQmMxeWVKVjVWb0lscjVNdDFaR0hWaGEwVkZscDR5Y0pBUXAwY1hrQnZUT0Y5aFgwZVU0NFdINkZ1djJOclNrRTZlT3h1b1dyMFZ1TzVlalpxQW5lRGxHUldvOE0wNDhGU1NjbGdxUGJuY2c1WHBXc2VJMzVOTjRwYi1Mc0Fkc29ocGZVakxCUFhvWkxxQQ?oc=5",
+          "date": "Fri, 01 Jan 2027 17:53:08 GMT"
+        },
+        {
+          "title": "صحة المنوفية تنعى ممرضة بوحدة دراجيل الصحية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QN2JDTWpNQnJMSG9Nenc3Z1M3TEVMaTFUY3BjSTZtRHFrQlRzSTBLQjRjZGxzWV9qaGtQUnFsYm9HN05WM1E?oc=5",
+          "date": "Fri, 01 Jan 2027 17:48:41 GMT"
+        },
         {
           "title": "ضبط صاحب ورشة بتهمة سرقة التيار الكهربائي من أحد أعمدة الإنارة في المنوفية",
           "src": "القاهرة 24",
@@ -192,12 +204,6 @@
           "date": "Fri, 01 Jan 2027 17:17:55 GMT"
         },
         {
-          "title": "27 مرشحا لمنصب رئيس جامعة مدينة السادات الأهلية",
-          "src": "بوابة الشروق",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzVzRTduVmVqbF9VUm53T0dNN3BZWlUyUlE1NzdTZzcyc0EyMmhGeVZmSWNWV185cVYzZTM4V3hnLXVhT0k0VlpUMXg5SzNOa201X2R0Wlp5c0NXQUJ4T0Y1bndPZUt5Wm1HVG52dVZqa3k0aVB5RmpEdEZ3UVNyRWpEUXFnX0FsN0Rlc29FOGxoOThscl9fRkZlakVmSUx1NkdmTGZuUQ?oc=5",
-          "date": "Fri, 01 Jan 2027 16:57:56 GMT"
-        },
-        {
           "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة تدخل الخدمة بالمنوفية",
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOOUpCdHJXakVJZzZTY0t5WTg3ZUR5b3M4TVRXVVlNNVpqMXV0NFhvU2tFdkQzeS1UTlpUX0lkQ3VMbERQM3B0UUh1SGJYTHFxQk9uOTNuV045VHl0M213NXB0UnRIdHR0SDZxV29MSVJtZ09UaFY0MUVFWGNuMm1sTVFRWC1udW9xblNkeGI2MXg3QnhhUThzamc1UnJnc3E1LWxyYlJmTEY0dWJJRnVYVXY3ZHQ1QWtXY3F5bkFnYXU2NXowMVV2WmFVMFdaOVNoOUVBdFE5OEE3dUJyX21VMVZkdmY1dzJkX0RnYzl4Vm5Rclh1bU5qSnQ3U2dTZE9fNEczX1lZSmdfS0s0dmREUWxkSl9RUDU4ZEFSM2REcjFmcXp1Skhtd0lEdm01dkdNUjNHaFAzU0JjT0tzRGtUSmlJOTVSbncwZUJJMnFGc2tNRm93ZkE?oc=5",
@@ -208,12 +214,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OanRWTl9lSjhxaDVfRVBNRElpVW9EZndsYmhvMm9kMGhrTXpMWGVPLXJUeTVKd3QzSktEVy16d19xY0RtSGc?oc=5",
           "date": "Fri, 01 Jan 2027 13:15:31 GMT"
-        },
-        {
-          "title": "استثمارات تتجاوز 831 مليون جنيه.. 55 مدرسة جديدة ومطورة تدخل الخدمة بالمنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EWFgxVFVCSnNxQzhVZ3RXd29qVGZybWdzTktuV1ZZSDlJYTJOLTAyM2hzNEJCRHhLSW9mcjZSazlVYzh1NFE?oc=5",
-          "date": "Fri, 01 Jan 2027 12:55:13 GMT"
         }
       ]
     },
