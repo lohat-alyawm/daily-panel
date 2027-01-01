@@ -1,75 +1,75 @@
 {
-  "generatedAt": "2027-01-01T23:31:20+02:00",
+  "generatedAt": "2027-01-02T00:05:48+02:00",
   "sections": {
     "matches": {
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "source": "FilGoal",
       "items": [
         {
-          "t": "14:30",
-          "home": "ميلوول",
-          "away": "ولفرهامبتون",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "t": "13:30",
+          "home": "كالياري",
+          "away": "جنوى",
+          "comp": "الدوري الإيطالي"
         },
         {
-          "t": "14:50",
-          "home": "أبها",
-          "away": "الفتح",
+          "t": "14:30",
+          "home": "برايتون",
+          "away": "مانشستر يونايتد",
+          "comp": "الدوري الإنجليزي الممتاز"
+        },
+        {
+          "t": "15:00",
+          "home": "رايو فايكانو",
+          "away": "أتلتيكو مدريد",
+          "comp": "الدوري الإسباني"
+        },
+        {
+          "t": "15:30",
+          "home": "الفيصلي",
+          "away": "الرياض",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "16:00",
-          "home": "نيوم",
-          "away": "الأهلي",
+          "home": "تورينو",
+          "away": "فينيسيا",
+          "comp": "الدوري الإيطالي"
+        },
+        {
+          "t": "16:00",
+          "home": "فيورنتينا",
+          "away": "لاتسيو",
+          "comp": "الدوري الإيطالي"
+        },
+        {
+          "t": "16:55",
+          "home": "الدرعية",
+          "away": "الشباب",
           "comp": "الدوري السعودي للمحترفين"
         },
         {
           "t": "17:00",
-          "home": "ريكسهام",
-          "away": "بولتون واندررز",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "home": "سندرلاند",
+          "away": "هال سيتي",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "17:00",
-          "home": "وست بروميتش ألبيون",
-          "away": "ستوك سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "home": "نوتنجهام فورست",
+          "away": "فولام",
+          "comp": "الدوري الإنجليزي الممتاز"
         },
         {
           "t": "17:00",
-          "home": "واتفورد",
-          "away": "كوينز بارك رينجرز",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "سوانزي سيتي",
-          "away": "تشارلتون أتليتك",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "ساوثامبتون",
-          "away": "كارديف سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "نورويتش سيتي",
-          "away": "لينكولن سيتي",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
-        },
-        {
-          "t": "17:00",
-          "home": "ميدلسبره",
-          "away": "بريستون",
-          "comp": "الدوري الإنجليزي | الدرجة الأولى"
+          "home": "ليفربول",
+          "away": "كوفنتري سيتي",
+          "comp": "الدوري الإنجليزي الممتاز"
         }
       ]
     },
     "weather": {
-      "asOf": "2027-01-01",
-      "updated": "23:30",
+      "asOf": "2027-01-02",
+      "updated": "00:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · غايم"
+          "value": "20° / 8° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "23:31",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "23:31",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
         {
@@ -142,10 +142,22 @@
           "date": "Fri, 01 Jan 2027 14:07:57 GMT"
         },
         {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Fri, 01 Jan 2027 10:29:45 GMT"
+        },
+        {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
           "date": "Fri, 01 Jan 2027 10:18:55 GMT"
+        },
+        {
+          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
+          "date": "Fri, 01 Jan 2027 09:50:55 GMT"
         },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
@@ -158,24 +170,12 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVmtjVnFGTUc0UUVIamN6NVV3bE9QT0g1MHVwVVFrTElVTk9vSmhsTUlFUzhfRFB6YXBrZDBLc0Uyd3F1R01Xd2pmbFREaVA3Rzk0RGExZHQ5V2M3R3FmU3FjX0thaWNXU0ZqNEl1Skg1Y3hCLWF2YWVySU5uMXBUM3BBLXptTGdqT1p0U2JfZ0RENTBSRjN6NFpNSlJ0X2luUzJDdElGNHlJaVVMZVFNT01IQjJiaDFNbUU2V2NVRnpkUzEzTHFvbi1EWjhRZ1dIMDEtWUNVbWRpbTVCNTZPSElDVGZSOGw4d2NiQXBhSVdYWDgxVzQwVjJNZzN3ZHFGWU1GM2xpTlBXdHBQX2RwdXhwZjlzczJWdWIydURiMUVPNUlBcmJ4X3pGSFFQSTZOQUdOaWtYV3RfY1l0eUNOWmtMYmlLYzBBTHFpVTNIQVJwN1VUNnBtVXZGQ1ZHSkZCMHowd2g1OG5MdEFneU5scHprWjlBS2RwbEctRmNYMXVseDR5YVRLcnRuZi1qaXc3Vmw1VHc0VlVIWWp4VlVVM2NyaVozWDd5LUxMblM2MUhnTW0tVGxfYUtpNVl6ckFwMlFaS0sxV2kwdFFtWlJaVTFVUWhJLTBhOE1XejdwWUtKRFhydXVabFkyNE5tYzE4SDlYaXUzNVpROWkwWGZzYU1xRVU3empxZkVSVjRyLXJQX0diN3pVNV80ei1fMzk5SXVtcFNvZVdnbno4X2xMRkY5UmJBRlRLNDlBTUt3MkNQeFR0OEtzWS1n?oc=5",
           "date": "Thu, 31 Dec 2026 17:58:21 GMT"
-        },
-        {
-          "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
-          "date": "Thu, 31 Dec 2026 12:40:51 GMT"
-        },
-        {
-          "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
-          "src": "Copts United",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
-          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "23:31",
+      "updated": "00:05",
       "source": "Google News",
       "items": [
         {
@@ -223,13 +223,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6372.0,
-          "bid": 6349.0
+          "ask": 6361.0,
+          "bid": 6338.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5571.0,
-          "bid": 5551.0
+          "ask": 5560.0,
+          "bid": 5540.0
         },
         {
           "k": "عيار ١٨",
