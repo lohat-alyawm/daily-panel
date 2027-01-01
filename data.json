@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:01:47+02:00",
+  "generatedAt": "2027-01-01T21:40:25+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -79,17 +79,17 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "19° / 8°"
+          "value": "20° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "21° / 8° · غايم"
+          "value": "20° / 8° · غايم"
         }
       ]
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "21:01",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "21:01",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "21:01",
+      "updated": "21:40",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصدر بتعليم المنوفية: إلغاء عقد لجان امتحانات الشهادة الإعدادية بالمدارس الخاصة",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzb3VtOTdMdVhwZzE3Vy1oYThFRnZYcXlGaUxUWktqVkRER1ZkU1BHVVBuWmQ1bVlab1BDQjYxWHZ6RVRSU0RJ?oc=5",
+          "date": "Fri, 01 Jan 2027 19:18:00 GMT"
+        },
         {
           "title": "اتهم مباحث الكهرباء بالظلم.. مفاجأة وراء محضر سرقة التيار لصاحب ورشة بالمنوفية",
           "src": "بوابة الأهرام",
@@ -208,12 +214,6 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQWhqZUVnSDY2a2JEUm1abXV4QVI3a3lkemJsMzBSd25vc3RLR2dfLVB1MjB2M2JEQW9iRGpjcHdkUG1jaDlr?oc=5",
           "date": "Fri, 01 Jan 2027 17:39:00 GMT"
-        },
-        {
-          "title": "ضبط صاحب ورشة بتهمة سرقة التيار الكهربائي من أحد أعمدة الإنارة في المنوفية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1XzdvcHB2QkxGWE1LNXAwYkplZW51QlFEZktkRGo0Wk9TUnYyNHdpUzRGRHdNOE1qMXR2U1dnd0ZxWTJSZHc?oc=5",
-          "date": "Fri, 01 Jan 2027 17:22:07 GMT"
         }
       ]
     },
