@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:39:44+02:00",
+  "generatedAt": "2027-01-01T14:06:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "13:30",
+      "updated": "14:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -49,7 +49,7 @@
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 8°"
+          "value": "19° / 8°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -58,10 +58,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-31",
-      "updated": "13:39",
+      "asOf": "2027-01-01",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "التصالح في مخالفات حماية المستهلك.. القانون يحدد الشروط والمبالغ",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNWnduQ1pWc2dkMXM4X0Fta2J2Q05XMHBKQktFaU05SmxnNjRaQjI3SUtVc1EtQl8xSWt0TjgtSEpGZ05wR3R2MUwxRXBqZFZibFVCdFVlZGZoME8tZWNUVFgzYS1GVnBiRHZBVmRlWHBhNTdJT1hrblRzNmM3NmM4YVg4M2NxQ1h3bmQ5ZmYxRGxoc25FUGpPWTdEeUk0MGJjNkZhZThsb0VTYmRWMFV3RzdVeE1ZbFFOWUVtVW83ZXVWTVVtVzlyeW9uWjdGNXZQRzdiYU5HalF0bDYwOUlNd18xS0NMTGJMdG10MVVDTjJ5V0Y5V0dYRk42Ml9aRVM4dC1uUXRUbmVZWHRqQ21sMWtsN09LdGlTM3kyN2ZyTnRCdnIyV0tJYi1zbndET2tTQWNMNWdxSDExNUJqSk5TRURYWDdmTWxyQS00ckdDYl85Tk1HcXRzeGtKN3FKR2UxWnA2RDR4bnN0NGJ4M2V5YkJUZEFucjRGUzlMQ1dEMGNhckVRNGNTLTJ5MXhsYTdOLWpreTBTNHVFUGhrcmZYZ3lrd2F2SUNNWWpzb3l2UkV5aERudE94bGJpX0RrS0Q1MHhteUdVZmdmcHhFYU9Yb3o1WktSdGR3czhrZmtKek01b0hINy1penZNdjdDQzVsZGhvM3lWT1BsSWxEYmpTbmRhR3RQbEUtbS0tcXcxMXM1cjDSAY4EQVVfeXFMTkVaMnAwbGhTdjVYLU5tMjNyLW0taVJMN0NuZlh1aWV0Rmd1dkpDeWpQTHRCTDFsYkxpaWJKQ0hiRFcybjQxSXJfcktMZ0pRMG1GTzRneFl4YTFmX0tpLWFNZmU3dEYzTVd2enc3cy1pLWxYSFMtZnljLWxqWjBUODQ2U2VtcHNzeVhOaEJTSkRWeGJKYWgyM2RpVkNiYWdiSU9ObnpibWU1ZkdEWFY2ejFyV18xaENSN0MwNU91R05UNVV5Qjk3cTladnV1ckE3UUJ3cDdfYks4cW5hZFFEbXozYXFYUWZaSy0tLTBOd0lEeEo2dkF2LTBTZnFDc3NldG5uLW9sZkFwSldmZXZVVHNmME5wSC1NRHJVLUgtZ0dEdHhGNTNkbGYyb01yUFZEMldwX2hXWEt3aUU2a2hnQWUzQ1JnNU9JTGNOTllnQWdONkMxRVJiT19xVmpkdzBGNTFqRElCYm5kVmw4SENHZ2k4NTBKVlF4YzNJTVlFaW5yak1RN0l5NGRGVC1ZYmh3U3UyMEYwd0x2U1U3cFFyZ3BVeGNRNlY0TVEtX0swZTlRc2xFamRPZk9Iak5lMWM4SmNmaFFJZVJzbEwtRV9fM05xT3l0RUpHQnUzREh0Y2l3OHJ4aGxUMWJDS0drMVI5Z0piSDQyUmQ1czlBT0psWTRUQ3Zua3JMcWtGeHd6dw?oc=5",
+          "date": "Fri, 01 Jan 2027 07:00:00 GMT"
+        },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
           "src": "https://www.sabanew.net/",
@@ -91,18 +97,12 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
-        },
-        {
-          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
-          "src": "عدن الغد",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "13:39",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "13:39",
+      "updated": "14:06",
       "source": "Google News",
       "items": [
         {
@@ -164,14 +164,8 @@
         {
           "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
           "src": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMi_wVBVV95cUxNVHZ2bTFqdERwNWxfRDRsamYzaG1PNjJxT1d3azM3emROcnhSYWUwOHBvM1pxQkFVT0xLVFBKUFhWdnM5X1ZDOG83THJsckxBWjBlY3RxYmZYRHJKb3V3VkRCWUN3aTJuNU04UHlZWUtGYlNCaWU3WHZWRzh1SnZnTldkbWJWU0hoU0FBSUJ6Vkg3VzdhRjhrUk5abVpGbFhhdnFUZkFPSkJpS3BCZGJ4SGc0OGh2OEZkWDdXQUJVUkhOOTNxcDAyaUZQOE9QQkJ0Y1FJbXY1TVlVS0FjSkNfWlJ4X3dQOE41Wlhob1FSeThfWkdJOFJKazlJckhlbjFINk9reGk3Y29RdWFNU0ZtMmpjUTdydTB5aEZDNlE2ZkhKZkZqbzNYUkpwdHJDVkFTU25JVjZ6bHlUVTRGakRTZVhNSndUQ1JmMGxEcUlKN2x3MzdrdG9hbmlLY0ZkVG1uMzNadFBNX19TQ3dfV1pfbHA3S1JHU2N6WGZmWElmWi1xdkkxUVZqM1BjVVMzcWZnT2k2cjVNUWszLTVudnpzeTdCYlRTcTBvMGs2Nk9IcWdfVFFhdTg4b3YxRGhianNMVWtXQTF1eFd6d0xCQTZzZ21QX0NZWktDZXZuODFBNzNzV29LUlJNcENmZ0dfUTlKNE1nY01GRGs0UGJHYmp2bHpURldnMlhYMWxDV0JYMVZZMGhNaXJoQ0Q2SHRUOVdKeF9rcmMxanZDNVg0Z3piejZiTTE2bFlvOUJ0QW45MS04SzJtRUNMbFVWTXpPV0ZxeFhZaXVUM29xOHl3UWNmQWZlZlRMcTNnSnZNdXNTQk9mVVh5NTh5T25uWG82NkJJRFFmaGhUWkNOX2FHT0RmNjVlZk1ENWNCdXBydkhMZTVWSm5CTmtNS1B0OXBydlVSTW9YcHFtZC04TUhqNHlxUS0zVlNpQTJ6LVVSOEFKS1ZLM19FT1VyVklKS1dQa2JBTlBkanFPc3ViaERpbWxLS3ZraHRtV0gtbDBsT1M5RQ?oc=5",
-          "date": "Fri, 01 Jan 2027 10:41:56 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه برفع درجة الاستعداد القصوى تزامنا مع احتفالات رأس السنة وأعياد الميلاد المجيد",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTjdDZWNMZzZMWnAxZmUyb2E3TW45M3dGR1BjZ3pSbG9ZTS1VTmdkd0R0ODN4RVo5S1E1VGJHNHc1NzVHcjJJ?oc=5",
-          "date": "Fri, 01 Jan 2027 10:10:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxQMDhITUxGSWhRU1A0V1pWX2lMTFloa1ItaEV5ODhGbVIzcExXWk12RW5GVC1SZ2pYdzFIbjZremZkUFM1cDdqNGR0c0s5YXhfWmVWX0N4ZmI5bVVMS1VfaWFlcmQ0Qkk5dUpsWkZ6aGpEN1NTRndCV0tUREQtWWpRMjhJQUNZVmY4dy1YMXdHcjEtQ18wYTZabllCdi1HZVdJeF9jaWYtaERMSmNEMnVRRnBNSlJqODBXU0dYd1p5eExJb21qOVdkMzBwa0dEVmJremlySWdocW9GY242Q1BHVkxXWEhjZ3l4bmtvRngzbzF5bXF4dEpwRlN4OXdlZE1FbnpZWjBhUmNxcUo2OXo2R0s2X3ViSk1BcmNTblp3U3p4WW5fbUlBT1R5QnZxWEUxWXJ2ZkRUX19DSjhWNHFNTkRZcTRlenhhb01WRFZvWkZMR3ZGMHhTUEM3T2JmajZOUTdsaTFkOThuaEtrczZoeXBFdERlSmVMdF9DSUFncVdFNmJJbWd0X1lSVG0xUUdXMVZFSGtWZ1pQeEkwa05ON1ZyTXJiWC1GOE5odFVVbXZoTl9HX0FSbDB2NVc4bk81WGVVWE5DTmdpb3ZKT241TnpDNTJuSDVIaW02ekJCeEdQZGh4MllMLU1jelFvbjNvMXdsVHJpT1RpNjRJX1p2QzJYcy1mUzhiVWNmSDhzU0lYd1JvQzVWdjJjdjk4TmRMYWxMd0p0OGhiM2dVRzZuaE1NUlFBUk9iTWtBVldvWjNPa1pwZEZUVGtpLWpWbUstVnduNGZXQmN1LVlHV19icjhXc3E4RVoxZG1fRy1sdjQ4YUtrUkpJUFYwdldVbUJHeW9MZnR0bXdpWW1kTlZVdUlzY0VONWFWWEFjZzBaR3RoOGhZTXVEaFlWcWEyOEMyVUxUVnd3dEpDd0Z6NktQTkhlcDdYeGd1Wjd6LVBHdmdpV3ZMckIwcjdhN3lmVUVxcWxlYVBpWnNxWWRvZ3p4Mk1kdThsRjNGdGc?oc=5",
+          "date": "Fri, 01 Jan 2027 10:48:04 GMT"
         },
         {
           "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
@@ -180,10 +174,16 @@
           "date": "Fri, 01 Jan 2027 09:46:11 GMT"
         },
         {
-          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
-          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
+          "title": "محافظ المنوفية يرفع الطوارئ تزامنا مع احتفالات رأس السنة وأعياد الميلاد",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQdlFhU3ctX1BzU25CZU9qSWN3MU1UV19CN2E0QlkzSU5ac0draUlpLVFDcHI2QWh5TUo3UlJ0VDY5Rzl0LWYyd1l2UVZLbnIyWFhMSTIxdzk5TWR2YzcxWUFXcGd3N1g4bmpINk5YUDl6Sy15V0ppa2gzdGRDOWtGSG1qcWlZQnVXajd5QlJDdGw4QVVrMmx5b1JhWVFtUUtHWGZ1SDY1TzNOcm41SDl0OEcyODh1QUt6Z2NsczVNNUJLWnRYVHNpSWt1SHEtbktSbmluaWc4cVNOak5VdzZqZGtaajFzNGl4eDdFMk9YOG1EdmtUSWdGd3Vnd3dkaVpfM05iZ2kzaWlHM0NIem9JNUdzVGxVWnBLOGxNVk5zVHFxS0o4cnItVHUtaHVsLXNDaHNoTzd2dnpLZHVaT0s1Q2VlemdReGtFbWtCNFBTLXZxTndNU0V5QmVZLWk5U1l6cGJEeEQxbEFJZHZySURJTTMxaGFnWk5fZFVJZGFGWTRPcWR3d0F1ajAzRjBEUXVwTjNHWndueDlhUG10aGs1cm5YVFVVVWxQN2s5SFd1QTZZanJySHNWdjNqOGlySEF4Vmhfd3kybGVNSzd0a1F3V0NjUG1DM1NPOHJZUHBGUnV3a00wX0Nfc2RRQUNwSjg5NjJ1aUNPNGl6NzJMNE90YkRveGZPbGR0M1NzZE1tOXVqZzhY0gGPBEFVX3lxTFB4ck15MGZJM1YzZnhJQ2xsY1ZUbmZpZGxCNVdtUF95dDFtN05ZdURTWGl3SkJYY2ExRm1HLXFDZFBPeVhoRU5qSXI4QmtsN0RtbzgwMXY3TVhYQ0tuTTAwNFBTTjVSaHZ0dWxCWXVURnJvcHo1QlRtQnJ4YjBFSURXNlRkcDVWRTFQQWlLZTh0d014d2lkcEdSTnNJX0ozQXotY2hmeWJhVmFIRzEwRGJucEJMQWEzazdoMlA1TWFyd2NmOHVMYzgxLV9zSGhwT1ZHZDdpdTZtQjZ5U0V2V1NyUTRHT2kwWE1GdWNWQlVuSG9WelhBMGpfZEpPdFZLcUpVSjJLM2Q5dTRNLTVhVk9SeUUxRmhyUko0X2YzZnFwcUY1WGdicmJteWljVm9zcVFINHpwbVN5OFFEcC1uQ3VuUlVVTlZRU0xVY1g3RVBFQUI4TU50bUZ4ZTVURHBES1RxaXF3ZXJxZDgtT1lUVlJSZTZyZEJucE8zdzBYSEgxeHB1dVhuNjR6V2tBX2FIWGVLOHQyNkNMZTBSM1ZBZUpkZjBlbUZ2a3Z4UThPNmpZQV9UV2ZheXRrNWxwclhZSVUtckFpdmZiMlJSRWNMYVNTY0tsTVYwdy1WNXpCV0VCMjlISkpQcWF4Um5TOFNiRGRzcktJWk5zRkNNekxXU0ZyVERBeGEweGFrZWJ0aFVr?oc=5",
+          "date": "Fri, 01 Jan 2027 08:08:00 GMT"
+        },
+        {
+          "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HbmdsOEhaNl9QUDVjZVpGVGVROVVPVVE0TDYzZ1V0dlVHcjJUVmN6aVhzZ2pZWlgtX2tKaVg1OWVYdlhDN0E?oc=5",
+          "date": "Fri, 01 Jan 2027 04:01:56 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6358.0,
-          "bid": 6335.0
+          "ask": 6374.0,
+          "bid": 6351.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5563.0,
-          "bid": 5543.0
+          "ask": 5568.0,
+          "bid": 5548.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4760.0,
-          "bid": 4743.0
+          "ask": 4763.0,
+          "bid": 4746.0
         }
       ]
     },
