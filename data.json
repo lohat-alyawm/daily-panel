@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:03:45+02:00",
+  "generatedAt": "2027-01-01T10:05:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "09:00",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "11° · صافي تقريبًا"
+          "value": "14° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -58,10 +58,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2026-12-31",
-      "updated": "09:03",
+      "asOf": "2027-01-01",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "التصالح في مخالفات حماية المستهلك.. القانون يحدد الشروط والمبالغ",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNWnduQ1pWc2dkMXM4X0Fta2J2Q05XMHBKQktFaU05SmxnNjRaQjI3SUtVc1EtQl8xSWt0TjgtSEpGZ05wR3R2MUwxRXBqZFZibFVCdFVlZGZoME8tZWNUVFgzYS1GVnBiRHZBVmRlWHBhNTdJT1hrblRzNmM3NmM4YVg4M2NxQ1h3bmQ5ZmYxRGxoc25FUGpPWTdEeUk0MGJjNkZhZThsb0VTYmRWMFV3RzdVeE1ZbFFOWUVtVW83ZXVWTVVtVzlyeW9uWjdGNXZQRzdiYU5HalF0bDYwOUlNd18xS0NMTGJMdG10MVVDTjJ5V0Y5V0dYRk42Ml9aRVM4dC1uUXRUbmVZWHRqQ21sMWtsN09LdGlTM3kyN2ZyTnRCdnIyV0tJYi1zbndET2tTQWNMNWdxSDExNUJqSk5TRURYWDdmTWxyQS00ckdDYl85Tk1HcXRzeGtKN3FKR2UxWnA2RDR4bnN0NGJ4M2V5YkJUZEFucjRGUzlMQ1dEMGNhckVRNGNTLTJ5MXhsYTdOLWpreTBTNHVFUGhrcmZYZ3lrd2F2SUNNWWpzb3l2UkV5aERudE94bGJpX0RrS0Q1MHhteUdVZmdmcHhFYU9Yb3o1WktSdGR3czhrZmtKek01b0hINy1penZNdjdDQzVsZGhvM3lWT1BsSWxEYmpTbmRhR3RQbEUtbS0tcXcxMXM1cjDSAY4EQVVfeXFMTkVaMnAwbGhTdjVYLU5tMjNyLW0taVJMN0NuZlh1aWV0Rmd1dkpDeWpQTHRCTDFsYkxpaWJKQ0hiRFcybjQxSXJfcktMZ0pRMG1GTzRneFl4YTFmX0tpLWFNZmU3dEYzTVd2enc3cy1pLWxYSFMtZnljLWxqWjBUODQ2U2VtcHNzeVhOaEJTSkRWeGJKYWgyM2RpVkNiYWdiSU9ObnpibWU1ZkdEWFY2ejFyV18xaENSN0MwNU91R05UNVV5Qjk3cTladnV1ckE3UUJ3cDdfYks4cW5hZFFEbXozYXFYUWZaSy0tLTBOd0lEeEo2dkF2LTBTZnFDc3NldG5uLW9sZkFwSldmZXZVVHNmME5wSC1NRHJVLUgtZ0dEdHhGNTNkbGYyb01yUFZEMldwX2hXWEt3aUU2a2hnQWUzQ1JnNU9JTGNOTllnQWdONkMxRVJiT19xVmpkdzBGNTFqRElCYm5kVmw4SENHZ2k4NTBKVlF4YzNJTVlFaW5yak1RN0l5NGRGVC1ZYmh3U3UyMEYwd0x2U1U3cFFyZ3BVeGNRNlY0TVEtX0swZTlRc2xFamRPZk9Iak5lMWM4SmNmaFFJZVJzbEwtRV9fM05xT3l0RUpHQnUzREh0Y2l3OHJ4aGxUMWJDS0drMVI5Z0piSDQyUmQ1czlBT0psWTRUQ3Zua3JMcWtGeHd6dw?oc=5",
+          "date": "Fri, 01 Jan 2027 07:00:00 GMT"
+        },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
           "src": "https://www.sabanew.net/",
@@ -75,10 +81,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -91,18 +97,12 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
-        },
-        {
-          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
-          "src": "عدن الغد",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "09:03",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
         {
@@ -145,9 +145,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "09:03",
+      "updated": "10:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
+          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
+        },
         {
           "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
           "src": "القاهرة 24",
@@ -177,12 +183,6 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50TVo3OFFITzNQTDBOcG5uLWg1NWNtYTY0VXhxbGIzZUstVTdPYzFBdGFITk5mWXRSZjZBcUU1XzdxSll3Mjlv?oc=5",
           "date": "Thu, 31 Dec 2026 23:49:00 GMT"
-        },
-        {
-          "title": "كشف ملابسات تداول فيديو لسيدة تصفع طفل على وجهه في المنوفية",
-          "src": "بوابة روز اليوسف",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pY2lfVmlOQTI4MnpxaEZsUExoQWxkbDFzaHlDSWFXMFNXcFpZeDZ2OEdqZ1pEOUd4VlJkaGVwa3djeVhseXlpcEhyVV9KUQ?oc=5",
-          "date": "Thu, 31 Dec 2026 21:56:52 GMT"
         }
       ]
     },
@@ -193,18 +193,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6364.0,
-          "bid": 6341.0
+          "ask": 6354.0,
+          "bid": 6331.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5565.0,
-          "bid": 5545.0
+          "ask": 5555.0,
+          "bid": 5535.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4766.0,
-          "bid": 4749.0
+          "ask": 4756.0,
+          "bid": 4739.0
         }
       ]
     },
