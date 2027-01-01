@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:02:46+02:00",
+  "generatedAt": "2027-01-01T13:39:44+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "13:00",
+      "updated": "13:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "19° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "13:02",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "13:02",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,21 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "13:02",
+      "updated": "13:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "المعرفة للجميع.. 23 ألف مواطن يستفيدون من \"المكتبة المتنقلة\" في قرى المنوفية",
+          "src": "بوابة روز اليوسف",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CVUxtUWNkUDV3LWNFS3dkeGxVY3VtUU5mZzlsRFpjQTIwQVM1X1FMdUhRdVdzZ1M3d2FGZVRRbzlTQlJ6WXloZ3JfaFZhZw?oc=5",
+          "date": "Fri, 01 Jan 2027 11:36:38 GMT"
+        },
+        {
+          "title": "استفاد منها آلاف المواطنين.. مكتبة مصر العامة بدنشواي بالمنوفية تقدم 40 دورة تدريبية مجانية خلال 2026",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UUTFKZDU3RThwRkVDUzZXUGVVT2k5R0RpcHJ5VnhqNURpZk9adkY1dnptWkdySE9IZGNyVnZEcTRnMUJxZUE?oc=5",
+          "date": "Fri, 01 Jan 2027 11:09:52 GMT"
+        },
         {
           "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
           "src": "اخبارك نت",
@@ -168,22 +180,10 @@
           "date": "Fri, 01 Jan 2027 09:46:11 GMT"
         },
         {
-          "title": "محافظ المنوفية يستعرض إنجازات مكتبة مصر العامة بدنشواي",
+          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
           "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMVZCSlpaQ1MxLXVIS2NnTUowTG95c3hrUGl2dHpfSTltai1rXzFrYklrVTUxTk9nZWtHYzd1R0tEQm05N2NtNmRqRktwaDVUTVE?oc=5",
-          "date": "Fri, 01 Jan 2027 09:45:00 GMT"
-        },
-        {
-          "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HbmdsOEhaNl9QUDVjZVpGVGVROVVPVVE0TDYzZ1V0dlVHcjJUVmN6aVhzZ2pZWlgtX2tKaVg1OWVYdlhDN0E?oc=5",
-          "date": "Fri, 01 Jan 2027 04:01:56 GMT"
-        },
-        {
-          "title": "مصرع طالب إعدادى مختنقًا بحبل «أرجوحة منزله»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMHZlVmc0SXV4c0hhM2NRVG9iQnhidUtWa0pOMzhCeDJwYjZDOEVObHo4V0RPWFRHMmI4YjlmN0gtbHY1X09oYlJXNlpJbFVzWFJneGNqZGJJajJzV3BB?oc=5",
-          "date": "Fri, 01 Jan 2027 03:25:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
+          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
         }
       ]
     },
@@ -199,8 +199,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5559.0,
-          "bid": 5539.0
+          "ask": 5563.0,
+          "bid": 5543.0
         },
         {
           "k": "عيار ١٨",
