@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:30:22+02:00",
+  "generatedAt": "2027-01-01T02:04:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "01:30",
+      "updated": "02:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · صافي تقريبًا"
+          "value": "8° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "01:30",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "01:30",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
         {
@@ -145,10 +145,16 @@
       ]
     },
     "mn": {
-      "asOf": "2026-12-31",
-      "updated": "01:30",
+      "asOf": "2027-01-01",
+      "updated": "02:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "بالألعاب النارية وبابا نويل، المنوفية تستقبل 2027 بأجواء احتفالية في شوارع شبين الكوم (فيديو)",
+          "src": "فيتو",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50TVo3OFFITzNQTDBOcG5uLWg1NWNtYTY0VXhxbGIzZUstVTdPYzFBdGFITk5mWXRSZjZBcUU1XzdxSll3Mjlv?oc=5",
+          "date": "Thu, 31 Dec 2026 23:49:00 GMT"
+        },
         {
           "title": "كشف ملابسات تداول فيديو لسيدة تصفع طفل على وجهه في المنوفية",
           "src": "بوابة روز اليوسف",
@@ -178,34 +184,28 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTy1tNnVfWmZnQUpETlZpSDROZGtDdThjdnFhZHlDQnViRFpaRTVXejh3VFFDRDBWUkJQR1F5TFEwVHhTOWR0c3Q3Zk1xR1dJZUs2LVlKS2FXc0hURVZLTzVkbVVQczYtWWxzRzFyUGI3engyeUpHWWVOaUtDRnFEUHB0STNTWHhzTTBaNnhZMkpLckZ0cTZ5emJNSWgwUlNyMHJIdm02eVkxYnI4dUE1UlFjZU96ZWc1elpmMzlGM1huc3pIRWJrQmVXaHVmYmJYTi1rT0NoamxRN1JPbGxJb0tGbzFWUE4wQXVDdC1EQzg4aTljUlI2b3lEaC1DWDRFX29TQ0YwZTFTQ1VVb0NhVGFkU1QxZTVKOFNFUnRoeFF4MFJETi1TcmozWmdxLUR0TlhweDhoSF85UjdONVd4UkpGZ0JRMzdrRTU0enlQTlEtZXFSdkRHZzdoSDVYQjBTaU9NendCX3FEeXF1MGF3ZjBFT25OY1E?oc=5",
           "date": "Thu, 31 Dec 2026 18:26:12 GMT"
-        },
-        {
-          "title": "القائم بعمل رئيس جامعة المنوفية يهنئ رئيس الجمهورية والشعب المصري بالعام الميلادي الجديد 2027",
-          "src": "وطنى",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORnFlT0JKM2w2OUpKcUM3dVVnLXJad25ZazUzMDJRMjBkRnVqTm51bTdlY3o2ZkJJUTZWcEZyRlNJTU9Rc3pibV9MX0FqWVBGeHZJWXpPbjJJLXNRLVBVYlQxdzRSek9kakxVcENDMGVUX1dlTHlEVlY0Wnc5MmZsWmVmWkt5eW0tOElEV3dWRG9EWWVWMHF5U2VCaEpLTmd0Wk5aSkE2SjdqVzczekNoYlJ4QWc2Tll6emR3TEdUTGVrM0tPMjZEa3g3RzI3REtfTmRheGFtR1VyNHVfS29XQnlrYjYxejc3R2hIcVF6TXJJQVFkSGJUVmRUTW5QdkF5VFBYNDU0MGc4NWFuTDNhOHNzMU5vczlPYXotYU9SYVNwazJBMVN6bThuYVVQSS1IQ0dLai1JcWZyMjdwWll5dW5UNEJaR3pyNGdUSWRqZ2V4azQ?oc=5",
-          "date": "Thu, 31 Dec 2026 17:02:59 GMT"
         }
       ]
     },
     "gold": {
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "updated": null,
       "source": "iSagha والبنوك المصرية",
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6358.0,
-          "bid": 6335.0
+          "ask": 6350.0,
+          "bid": 6327.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5559.0,
-          "bid": 5539.0
+          "ask": 5551.0,
+          "bid": 5531.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4760.0,
-          "bid": 4743.0
+          "ask": 4752.0,
+          "bid": 4735.0
         }
       ]
     },
