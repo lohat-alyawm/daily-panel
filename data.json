@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:06:46+02:00",
+  "generatedAt": "2027-01-01T14:47:28+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "14:00",
+      "updated": "14:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "14:06",
+      "updated": "14:47",
       "source": "Google News",
       "items": [
         {
@@ -81,10 +81,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -101,10 +101,16 @@
       ]
     },
     "education": {
-      "asOf": "2026-12-31",
-      "updated": "14:06",
+      "asOf": "2027-01-01",
+      "updated": "14:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "حصاد 2026: التعليم العالي تعزز تنافسية الجامعات المصرية ببرنامج وطني لبناء القدرات البحثية والتصنيفات الدولية",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMiuAZBVV95cUxPZlE1QUd3MmpQX0dzVUo4REJQXzZlaW5ScXlXdElJR21SY3hQVXBBM0xISEpPWXZpb3RkcU9ubWxReFpicll4bFpZcnRIOGViSFFnVFBPREhFSld3bktLYnVIN1NCdGtLN095NXQ1bkRrV2stUExnaTZKSUU3b3dta1J2dE5vcXFob1BSUXRmYXRZTkNKbDZlT2ZCUWY3T0hPM0hzck5MYzhPeW5sdmZDblo4Q1lFa1lWd2JibGVEVGhHRVBSbHFncGczUDR1ZTRtT0JhbExMeEgtOE5CNG92VVRfa0NSZm9iVVZ1MllIRV9uYmw2ZElNcW84OEJFdmZVU2xqU1F0X3lieFQ2YUt4OUF0SGR6Q3ZWZldReXkySWVJRzJESk15dUxDVncyV2tTMUtCelozOUxieS1UekpoZmZxVXFWdEVTc1pXSmlKdW5wTi14ZDEyQXBIOEtLTkxuNXZkWHpwUjRsVjRhZ2xWQUk2ZFdvZmdWYUxoOWdsZ1A3ODZFV25UQk1Lci1HZmV6U1JvNUNwSUNvQm9CTlNUUzRjRFBvNEJmZll6QUtrcUhyR2hBZmlHRWRwTzdUOHdIRm1lQl9qNjM2d1dudUNsYktCNjVtUVNQc3JRcEFJSV9ha0JINkp5akJaR0F4cU1xRHhuOVc0RV96dW9NZDZGUDhjbFE2RldLckFNc0pzT0QwUGItTmxIUTEyNjhXTVZfeWtDdy1Gb2hsX0dpeVE1ajZrNi1QS1dhLVo1bmtYYm4wSUJmNmxDektUelBZeGVOSmhHWWI3VnRpZTR2T3ZSZTRpZ2N2Z0dtRXlTZ3RreDduYjYxLTdjaUNXRjZQTUVjY3I1eDJoQ3R0em10bDNmSDZ1dE1lNkE3QTd3czBUUHRua21rbjkwcUU3aFREaVpaY0xkaEhwdUJDWWlUa0JsNHJkTnZpX2VKY2dTYmFoSndjV0hJMTVKaFRLZDhFNFNJeUpZV1UtcXVYWHBNQTg4WjdabHExOXAweWxabFNYVV80N19raGlxelNSRW1Ta3VZY1VDS3NTbVlmRXNYUUVlYkRxOFlZcEpQVXowTFM5ck4xLXpPbVpGUA?oc=5",
+          "date": "Fri, 01 Jan 2027 09:39:45 GMT"
+        },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
           "src": "بوابة دار المعارف",
@@ -134,21 +140,20 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
-        },
-        {
-          "title": "استمارة البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
-          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "14:06",
+      "updated": "14:47",
       "source": "Google News",
       "items": [
+        {
+          "title": "مليار جنيه استثمارات تعليمية بالمنوفية.. تنفيذ وتطوير 55 مدرسة",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82Q2J4aUpoWGRIZnVxbXgtOHVBWTl5TGZOTkJUZHNFOWJOcTBSNXEyOWd5d1hfVENNZThuQTNXV29SZkpjX0FRRTlLQkVDY0kzV1E?oc=5",
+          "date": "Fri, 01 Jan 2027 12:36:38 GMT"
+        },
         {
           "title": "المعرفة للجميع.. 23 ألف مواطن يستفيدون من \"المكتبة المتنقلة\" في قرى المنوفية",
           "src": "بوابة روز اليوسف",
@@ -178,12 +183,6 @@
           "src": "اليوم السابع",
           "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQdlFhU3ctX1BzU25CZU9qSWN3MU1UV19CN2E0QlkzSU5ac0draUlpLVFDcHI2QWh5TUo3UlJ0VDY5Rzl0LWYyd1l2UVZLbnIyWFhMSTIxdzk5TWR2YzcxWUFXcGd3N1g4bmpINk5YUDl6Sy15V0ppa2gzdGRDOWtGSG1qcWlZQnVXajd5QlJDdGw4QVVrMmx5b1JhWVFtUUtHWGZ1SDY1TzNOcm41SDl0OEcyODh1QUt6Z2NsczVNNUJLWnRYVHNpSWt1SHEtbktSbmluaWc4cVNOak5VdzZqZGtaajFzNGl4eDdFMk9YOG1EdmtUSWdGd3Vnd3dkaVpfM05iZ2kzaWlHM0NIem9JNUdzVGxVWnBLOGxNVk5zVHFxS0o4cnItVHUtaHVsLXNDaHNoTzd2dnpLZHVaT0s1Q2VlemdReGtFbWtCNFBTLXZxTndNU0V5QmVZLWk5U1l6cGJEeEQxbEFJZHZySURJTTMxaGFnWk5fZFVJZGFGWTRPcWR3d0F1ajAzRjBEUXVwTjNHWndueDlhUG10aGs1cm5YVFVVVWxQN2s5SFd1QTZZanJySHNWdjNqOGlySEF4Vmhfd3kybGVNSzd0a1F3V0NjUG1DM1NPOHJZUHBGUnV3a00wX0Nfc2RRQUNwSjg5NjJ1aUNPNGl6NzJMNE90YkRveGZPbGR0M1NzZE1tOXVqZzhY0gGPBEFVX3lxTFB4ck15MGZJM1YzZnhJQ2xsY1ZUbmZpZGxCNVdtUF95dDFtN05ZdURTWGl3SkJYY2ExRm1HLXFDZFBPeVhoRU5qSXI4QmtsN0RtbzgwMXY3TVhYQ0tuTTAwNFBTTjVSaHZ0dWxCWXVURnJvcHo1QlRtQnJ4YjBFSURXNlRkcDVWRTFQQWlLZTh0d014d2lkcEdSTnNJX0ozQXotY2hmeWJhVmFIRzEwRGJucEJMQWEzazdoMlA1TWFyd2NmOHVMYzgxLV9zSGhwT1ZHZDdpdTZtQjZ5U0V2V1NyUTRHT2kwWE1GdWNWQlVuSG9WelhBMGpfZEpPdFZLcUpVSjJLM2Q5dTRNLTVhVk9SeUUxRmhyUko0X2YzZnFwcUY1WGdicmJteWljVm9zcVFINHpwbVN5OFFEcC1uQ3VuUlVVTlZRU0xVY1g3RVBFQUI4TU50bUZ4ZTVURHBES1RxaXF3ZXJxZDgtT1lUVlJSZTZyZEJucE8zdzBYSEgxeHB1dVhuNjR6V2tBX2FIWGVLOHQyNkNMZTBSM1ZBZUpkZjBlbUZ2a3Z4UThPNmpZQV9UV2ZheXRrNWxwclhZSVUtckFpdmZiMlJSRWNMYVNTY0tsTVYwdy1WNXpCV0VCMjlISkpQcWF4Um5TOFNiRGRzcktJWk5zRkNNekxXU0ZyVERBeGEweGFrZWJ0aFVr?oc=5",
           "date": "Fri, 01 Jan 2027 08:08:00 GMT"
-        },
-        {
-          "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HbmdsOEhaNl9QUDVjZVpGVGVROVVPVVE0TDYzZ1V0dlVHcjJUVmN6aVhzZ2pZWlgtX2tKaVg1OWVYdlhDN0E?oc=5",
-          "date": "Fri, 01 Jan 2027 04:01:56 GMT"
         }
       ]
     },
@@ -194,18 +193,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6374.0,
-          "bid": 6351.0
+          "ask": 6357.0,
+          "bid": 6334.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5568.0,
-          "bid": 5548.0
+          "ask": 5556.0,
+          "bid": 5536.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4763.0,
-          "bid": 4746.0
+          "ask": 4755.0,
+          "bid": 4738.0
         }
       ]
     },
