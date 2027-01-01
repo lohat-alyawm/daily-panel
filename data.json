@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:07:00+02:00",
+  "generatedAt": "2027-01-01T12:44:17+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "19° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "12:07",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "12:07",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
         {
@@ -146,14 +146,14 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "12:07",
+      "updated": "12:44",
       "source": "Google News",
       "items": [
         {
           "title": "محافظ المنوفية يوجه برفع درجة الاستعداد القصوى تزامنا مع احتفالات رأس السنة وأعياد الميلاد المجيد",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42aHpsdDdfbU93US1mbjJ6S1N3S0dGNVM2NGRrYmtKVEpLQnhDM1BNamRESmFlbk15X2puSUM0a3ZxU2JNYnIzbHFFLW5ka0tXalE?oc=5",
-          "date": "Fri, 01 Jan 2027 09:46:34 GMT"
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTjdDZWNMZzZMWnAxZmUyb2E3TW45M3dGR1BjZ3pSbG9ZTS1VTmdkd0R0ODN4RVo5S1E1VGJHNHc1NzVHcjJJ?oc=5",
+          "date": "Fri, 01 Jan 2027 10:10:00 GMT"
         },
         {
           "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
