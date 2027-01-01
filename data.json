@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:06:53+02:00",
+  "generatedAt": "2027-01-01T05:51:32+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "05:00",
+      "updated": "05:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · صافي تقريبًا"
+          "value": "8° · صافي"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "05:06",
+      "updated": "05:51",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,16 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
+          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
+        },
+        {
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -91,18 +97,12 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
-        },
-        {
-          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
-          "src": "عدن الغد",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
-          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "05:06",
+      "updated": "05:51",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "05:07",
+      "updated": "05:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصرع طالب إعدادى مختنقًا بحبل «أرجوحة منزله»",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMHZlVmc0SXV4c0hhM2NRVG9iQnhidUtWa0pOMzhCeDJwYjZDOEVObHo4V0RPWFRHMmI4YjlmN0gtbHY1X09oYlJXNlpJbFVzWFJneGNqZGJJajJzV3BB?oc=5",
+          "date": "Fri, 01 Jan 2027 03:25:00 GMT"
+        },
         {
           "title": "نزع ملكية أراضٍ لتوسعة محطة معالجة الصرف الصحي بالمنوفية",
           "src": "Masrawy",
@@ -178,12 +184,6 @@
           "src": "بوابة الغد",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBGVUw4OGFSeGhNXzVIZDdMeEY5SGxyU0R0bjFGSHRESXRMelZLSHNkWWdIU3lmOWM2T3ZMQkVRejc?oc=5",
           "date": "Thu, 31 Dec 2026 21:12:59 GMT"
-        },
-        {
-          "title": "المنوفية تكرم خريجي المبادرة الرئاسية «1000 معلم ليصبحوا مديري مدارس»",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdzJ2VC1DOFR6TU5DY0doeEJnTy1QZWI2VF9JYnE4TXN1SnR3alVXUmZhbGhBZW4tUjAtN29obHE4LWI2aEVmRGp3QlQ1MURtSVNMdUhvNlp5LXZSdExJ?oc=5",
-          "date": "Thu, 31 Dec 2026 19:55:00 GMT"
         }
       ]
     },
@@ -194,8 +194,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6353.0,
-          "bid": 6330.0
+          "ask": 6362.0,
+          "bid": 6339.0
         },
         {
           "k": "عيار ٢١",
