@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:59:30+02:00",
+  "generatedAt": "2027-01-01T04:04:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "03:59",
+      "updated": "04:04",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "صحيفة سويفت نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
-          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
+          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
+          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "03:59",
+      "updated": "04:04",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "03:59",
+      "updated": "04:04",
       "source": "Google News",
       "items": [
         {
@@ -204,8 +204,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4750.0,
-          "bid": 4733.0
+          "ask": 4753.0,
+          "bid": 4736.0
         }
       ]
     },
