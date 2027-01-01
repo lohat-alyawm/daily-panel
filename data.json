@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:05:46+02:00",
+  "generatedAt": "2027-01-01T10:48:29+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,13 +39,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "10:00",
+      "updated": "10:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "10:05",
+      "updated": "10:48",
       "source": "Google News",
       "items": [
         {
@@ -101,16 +101,10 @@
       ]
     },
     "education": {
-      "asOf": "2027-01-01",
-      "updated": "10:05",
+      "asOf": "2026-12-31",
+      "updated": "10:48",
       "source": "Google News",
       "items": [
-        {
-          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
-          "date": "Thu, 31 Dec 2026 22:00:59 GMT"
-        },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
           "src": "بوابة دار المعارف",
@@ -124,12 +118,6 @@
           "date": "Thu, 31 Dec 2026 17:58:21 GMT"
         },
         {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Thu, 31 Dec 2026 16:05:36 GMT"
-        },
-        {
           "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
@@ -140,19 +128,32 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
+        },
+        {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMjF0bGlpb2l5Umt6UkdmMk1TeHN0U2V4WnBtYnpZZFVvUml6VF8wb2MydjRsaVRNRmF3SG1Hb2dUNjU4V2g1R2kzcExXVjZ2cEhjdHd6dzJ4MzZxQzUycDQydHh4ZU1JR1hoejRGNUhzWEc0LTVjRG45Qk5LZ0NWdENwQTdhblZ5OW1XYVZuNWJkdVlQTTY1VlpBNHFVUEw2T3BMbjRGeTlTVnRhSmVQUzZiZHB6RDJXZkRXYWNMMU83MlVNNmdtWnVWWl9LVTZIMktOQXgzUzl3bTFQY0hWWmw1REFTcmUwRXRMN0pfVHpJd09TaWVOZE5JdFZ1a0lWVFBoTllCM2E5TmhEYWczZ2lULUlLMm1uY20xQlBnRmJJZy1jQlFvN0hQYzNpNEtpbjlzenNkRmQxTkx2VkdvaEhDQ0hlckY0bVpkbkZGR25fSE5iR1JWT0pTRklkZy0zUFF0eW50UG9WV0xsV2ZVSjVIcm1MbnFEOU11b29FNXRYeW9iOXVZMjJjc3lEa0xmNHIyTFpRMmJkTUlvRVc2R25rR0RVN05OM21BWkJfUDItSGoxaG5aSTh0RVVHdFd4OTB6N3NkQTJxTnZyTjdZOGRWdzhRN29Ta2xMb9IB4gNBVV95cUxPbk4zdzZid2U4a3lMMTl1QktNUVNNN1g4XzhKSGQ1dGFBZlhoUlN1VUFPQlhYRi1PdUJFeW5va25UMHNST00wbV9zUlBHZXhwN0VrWUVRNS1iUDlFQmRSZUtrdjJjYnYyQ2JoUVhVSkoxMktQMFNXaUp2ZERaQlVURmhOQUdEaWlGVFFnYnJIbm01cmxRVXMxZWxSaTZJenRqb3hHcFpHOExEOS1YRVE3MmNENGFIVkZYVUgwNXU1MU4wY1c0ajRHeURPcmdkYzFxRW12UlJyY0phRUpSUWh3QkIxVGRTbWNFQ29FTXZIcjdWVDVZM2U5NndSckJKbnhZNjFIRkVmWVFoOEIxT2IzY2pOTHIwNU1adV9iTHN0QVBfMWE1UUZocGpBSUplTF84NHdDWlVoeW5HMHlCQ0dnRXJMMFg4M2xlWmNmRjVaRkhFMmVBU2hncnlCTUxCbTZPNUdSOExteW1XVkpnLUxSd3RuN1FMa0E0ZTNRSkpzMUVKSHdyQUJZWEJ1TExUQVdnOFZRUk5vdlZ1Tk1uaXAwT0p5VXNoLXdpTWhqdU51aHpjN0lNVXM2NUkxREVUWnluanoteU5weDA3XzJhWnlQeF9BUkliS1IyOWJlWFVOT1c1Zw?oc=5",
+          "date": "Thu, 31 Dec 2026 06:30:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "10:05",
+      "updated": "10:48",
       "source": "Google News",
       "items": [
         {
-          "title": "محافظ المنوفية يرفع الاستعداد القصوى لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waGRkelp0V0xWSFR0cFc0QnN4aC1Hc3I4cVFuNC1QNjdPaVBuX0FGOF90bVdoNUtWX01PeWFONlNyd0gwa0NtdkdFNlpYcHlXQ0E?oc=5",
-          "date": "Fri, 01 Jan 2027 07:57:43 GMT"
+          "title": "محافظ المنوفية يرفع الطوارئ تزامنا مع احتفالات رأس السنة وأعياد الميلاد",
+          "src": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQdlFhU3ctX1BzU25CZU9qSWN3MU1UV19CN2E0QlkzSU5ac0draUlpLVFDcHI2QWh5TUo3UlJ0VDY5Rzl0LWYyd1l2UVZLbnIyWFhMSTIxdzk5TWR2YzcxWUFXcGd3N1g4bmpINk5YUDl6Sy15V0ppa2gzdGRDOWtGSG1qcWlZQnVXajd5QlJDdGw4QVVrMmx5b1JhWVFtUUtHWGZ1SDY1TzNOcm41SDl0OEcyODh1QUt6Z2NsczVNNUJLWnRYVHNpSWt1SHEtbktSbmluaWc4cVNOak5VdzZqZGtaajFzNGl4eDdFMk9YOG1EdmtUSWdGd3Vnd3dkaVpfM05iZ2kzaWlHM0NIem9JNUdzVGxVWnBLOGxNVk5zVHFxS0o4cnItVHUtaHVsLXNDaHNoTzd2dnpLZHVaT0s1Q2VlemdReGtFbWtCNFBTLXZxTndNU0V5QmVZLWk5U1l6cGJEeEQxbEFJZHZySURJTTMxaGFnWk5fZFVJZGFGWTRPcWR3d0F1ajAzRjBEUXVwTjNHWndueDlhUG10aGs1cm5YVFVVVWxQN2s5SFd1QTZZanJySHNWdjNqOGlySEF4Vmhfd3kybGVNSzd0a1F3V0NjUG1DM1NPOHJZUHBGUnV3a00wX0Nfc2RRQUNwSjg5NjJ1aUNPNGl6NzJMNE90YkRveGZPbGR0M1NzZE1tOXVqZzhY0gGPBEFVX3lxTFB4ck15MGZJM1YzZnhJQ2xsY1ZUbmZpZGxCNVdtUF95dDFtN05ZdURTWGl3SkJYY2ExRm1HLXFDZFBPeVhoRU5qSXI4QmtsN0RtbzgwMXY3TVhYQ0tuTTAwNFBTTjVSaHZ0dWxCWXVURnJvcHo1QlRtQnJ4YjBFSURXNlRkcDVWRTFQQWlLZTh0d014d2lkcEdSTnNJX0ozQXotY2hmeWJhVmFIRzEwRGJucEJMQWEzazdoMlA1TWFyd2NmOHVMYzgxLV9zSGhwT1ZHZDdpdTZtQjZ5U0V2V1NyUTRHT2kwWE1GdWNWQlVuSG9WelhBMGpfZEpPdFZLcUpVSjJLM2Q5dTRNLTVhVk9SeUUxRmhyUko0X2YzZnFwcUY1WGdicmJteWljVm9zcVFINHpwbVN5OFFEcC1uQ3VuUlVVTlZRU0xVY1g3RVBFQUI4TU50bUZ4ZTVURHBES1RxaXF3ZXJxZDgtT1lUVlJSZTZyZEJucE8zdzBYSEgxeHB1dVhuNjR6V2tBX2FIWGVLOHQyNkNMZTBSM1ZBZUpkZjBlbUZ2a3Z4UThPNmpZQV9UV2ZheXRrNWxwclhZSVUtckFpdmZiMlJSRWNMYVNTY0tsTVYwdy1WNXpCV0VCMjlISkpQcWF4Um5TOFNiRGRzcktJWk5zRkNNekxXU0ZyVERBeGEweGFrZWJ0aFVr?oc=5",
+          "date": "Fri, 01 Jan 2027 08:08:00 GMT"
         },
         {
           "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
@@ -193,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6354.0,
-          "bid": 6331.0
+          "ask": 6350.0,
+          "bid": 6327.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5555.0,
-          "bid": 5535.0
+          "ask": 5551.0,
+          "bid": 5531.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4756.0,
-          "bid": 4739.0
+          "ask": 4752.0,
+          "bid": 4735.0
         }
       ]
     },
