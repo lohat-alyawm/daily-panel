@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:52:44+02:00",
+  "generatedAt": "2027-01-01T05:06:53+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "04:45",
+      "updated": "05:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "04:52",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "04:52",
+      "updated": "05:06",
       "source": "Google News",
       "items": [
         {
@@ -146,7 +146,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "04:52",
+      "updated": "05:07",
       "source": "Google News",
       "items": [
         {
@@ -204,8 +204,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4753.0,
-          "bid": 4736.0
+          "ask": 4755.0,
+          "bid": 4738.0
         }
       ]
     },
