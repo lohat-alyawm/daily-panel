@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:40:25+02:00",
+  "generatedAt": "2027-01-01T22:05:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "21:40",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "21:40",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "21:40",
+      "updated": "22:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "مقتل شخص طعنًا إثر خلاف على إيجار قطعة أرض بقرية الماي في المنوفية",
+          "src": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPbnBQVkdYWWVxRVNQMTdKd2RQZ2QzSHlUQTNrcGdZZWZmZW5LM2lLcFppQ3p6OVlWZHEyeTYyOC1TLWlJUUVEZEdwMERaT2JGZHBkdF9NNDJ1LXZqNWpxZ2ZTNTJONHdhTjB4NGVIa3RpUFE1dVpfUDM3alZnc3VGMTlLSzBWcHZlZWNOYmlTbTdRNnZrQ0hxbUpiZkxxai0xM0FZamQ3TUkxdEUtRkZXZmdvd243eWplTDdCRktPaVNEWXk3Nmd1SjhTb015ZkJNZkJTbGFyTXZzV21hSGliVWRTakhKUUg4em5iMTVVUlNWTHVOaW56d3hCQndjRkxSVFJLbnpNMUprTW9WTXdpQlBzSkcxcHJWU0xOQkxnRVB5VkZHMk5HdGx3WkxFcm14YzQtaWRuUkNCVENNZWU4UUtxUW5jRGpmREN6WG9aV1lud1hCV19VNzNmQ1dFeDlOLTJtbThndGxrT3ZvV3hXeTJTRDFrdGI3UUhBTE56d29VdW42U0FRWm43a0Z4QmpucTV2R0FRNUV2OUJjd2poT1VsaE96Ym9jakZFd2ZRWTZaZTFqMC1jcUFQWnRUQTNkeXVVeW10TXhZZnVWNFRSbWVqWkpuS1VaQTRlMmhhRzM3MlpOSElDUURFQk5NS1lZRE9JNjJkcmRsYmplOEQtSlZ5VzJRRnlvMFlaSG4xS1BuemVnTHJvQnE5bUp2OXMwTklXLW5WOFhHdm5yM0NV0gG0BEFVX3lxTE16WDZkSlVueWdoODRxakdKYnc0MFQxemJtbXZrdE91NmxEaDRRS3pfU0l4eHF5cmRvckNoT1FpRFNPSHU0by1KRDkwU0FKaXExcTFnRzZlSTFKdlIycWdmTGY5TS1LX3hjemVUMlY1UVFpUEJPRE4xc2N2NHNJWlQySWM3ajVGVU5EWFNUOHVURHVJLWtGMF9nYjNzODBuSEQxeTdzYXZVMExHSXRCZzJKeGRjOXI0RWNBek90RzRndlJaTGw0MFB2d1dubEloUUlwZzFYY25DLXU4dk5WZUNfa1NzOHppbmxKN0pub3pNeXFWSTFTY3ZrclppS2c4aTEzeHZkRWRCWXRldF9XZ3hrOE5ZNUkyblZmX3BDVkphNUJ3NlhvRWRZcWIwMFl5NDFEMWo1d0Vrc2h6UmxuR3B6Y3BEUlRKeWhzc1gyaU5JekhXemVLVFFQVzE4RFRXQ0hjNzk2NnpvWEl6cVRCOXFNbkxnbnB4Y3lFQTNhYkN0Y21FV3dGaWRvdnp3Zmo0dVpadFRXM29XS0FiMmhZNU1PUEFxaGRGNU9oUGNmancwTzlieWtEeDFxS3FGejV0cDZTY1J2ekpnRUNKRUxkeGJxZkxHMjB6ZjFaOEZjZ1NUNklpbzBnYnlycTU1UmN0YThMRE9vZVZHbGpINjJ3dk5ySk1Nb2NoMlItNWg5TDBjWG5fNTgyWmNhaVRCbDdpTUxxQnNmWlJYSHRVQl9BZzVubmxwVQ?oc=5",
+          "date": "Fri, 01 Jan 2027 19:33:47 GMT"
+        },
         {
           "title": "مصدر بتعليم المنوفية: إلغاء عقد لجان امتحانات الشهادة الإعدادية بالمدارس الخاصة",
           "src": "فيتو",
@@ -208,12 +214,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QN2JDTWpNQnJMSG9Nenc3Z1M3TEVMaTFUY3BjSTZtRHFrQlRzSTBLQjRjZGxzWV9qaGtQUnFsYm9HN05WM1E?oc=5",
           "date": "Fri, 01 Jan 2027 17:48:41 GMT"
-        },
-        {
-          "title": "حقيقة اتهام مباحث كهرباء المنوفية بتحرير محضر سرقة تيار لصاحب ورشة دون وجه حق",
-          "src": "فيتو",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQWhqZUVnSDY2a2JEUm1abXV4QVI3a3lkemJsMzBSd25vc3RLR2dfLVB1MjB2M2JEQW9iRGpjcHdkUG1jaDlr?oc=5",
-          "date": "Fri, 01 Jan 2027 17:39:00 GMT"
         }
       ]
     },
@@ -224,18 +224,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6368.0,
-          "bid": 6345.0
+          "ask": 6371.0,
+          "bid": 6348.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5568.0,
-          "bid": 5548.0
+          "ask": 5570.0,
+          "bid": 5550.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4768.0,
-          "bid": 4751.0
+          "ask": 4769.0,
+          "bid": 4752.0
         }
       ]
     },
