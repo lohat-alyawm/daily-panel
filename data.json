@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:04:47+02:00",
+  "generatedAt": "2027-01-01T02:51:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "02:00",
+      "updated": "02:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
         {
@@ -75,10 +75,10 @@
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         },
         {
-          "title": "اجتماعي / جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
-          "src": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxdnBRaVpTOTl2OXpiaTNzcEdETjM2NzJlVU1ONk1fa0JLVWlaTWFQa29nbE90UXhRUHV1LWlCbVR0TGJpajFqNDdB?oc=5",
-          "date": "Thu, 31 Dec 2026 16:11:17 GMT"
+          "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
+          "src": "صحيفة سويفت نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNnJmS2VlQVBWNlF3akdhOFlGRHFUU1IwZTdFMXBUdmQzblJVVTQtNWpRMEYwaEtCR1BodDdEc09YYVRNMFR1Y2lHT2NVdw?oc=5",
+          "date": "Thu, 31 Dec 2026 16:40:40 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بأكثر من 300 مشارك و1000 متقدم",
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "02:04",
+      "updated": "02:51",
       "source": "Google News",
       "items": [
+        {
+          "title": "مبتدا | ضبط سيدة صفعت طفلا أثناء استقلاله دراجة هوائية في هذه المنطقة بـ المنوفية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNbldlQXZibnU1OVZzTnZMWDZlMU9QMkNhUlAwQ2RjOHFWZVE0c2ZLSE51NUoxQ2syU2NzaXdCa2NpUnJPMXNacWpiV0lZMWtOaGJzckhNOWwwZkQ3YWlDTktIOWRtNHk3R21Rcl96OU5UY25VSkNDRW0yN1Bqdy1wOUdWY0puZnN3bDZ1S2RwUWEyN2ZhdmRGeTA0T1U3UFF1bFQ5MnplT2ZJeUlrdWFVU2FKMWl5Mk8zQzA2eXp5eXJ3N24xWVBQVXoycGtKNDZCaW9obkFzSWFVdkNTckd4SEZ1MzN5YV9WUlRvM2dKRGlrbUEyeXRjbl9WMmtDQTB0N0xDQlJVZE82LWIwZ1pVLXpkS0dPRlEzMWNNX2RrNlVXRDZuZXRhWkhzektVRElNaVZVSjNiMlA2RmpraTFFRE96RXRYZmFvencwN24taVpaVldJU2I4THhkRjZfcWlWRTNxOUhuWXYzLXJ0SXdQWW5WcG42ZnJEMzFPZXEtb1ZoRkFUcXcwc1lQZW5QV3BITV82UXpKLUdUa3NnWVAzWHNxVXpTY1EtMXdvSmZLQm85VDBUczdXVGp5TkpUOWtjaldaZ3lkckpTSzMxTnFJTWxoTFRsQktjdjd6WTcxMDE4VFdlbk9kMElpcU5NeV82N1JVbl9aZWdNVUM2WkpPSkZoYjJ3NTRzRXhmdG82VkluUTlrWjFoemVuRDg3YTJWSTRrYkpkTG5fWG45YnduazV4cFpaTjJZTFgxMV94QThTZG03R0Iw?oc=5",
+          "date": "Fri, 01 Jan 2027 00:26:26 GMT"
+        },
         {
           "title": "بالألعاب النارية وبابا نويل، المنوفية تستقبل 2027 بأجواء احتفالية في شوارع شبين الكوم (فيديو)",
           "src": "فيتو",
@@ -178,12 +184,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDWlcxdGNKaGZzX1Y1YnROVkJnSHU4MFo1WHd6VVRVMXNfRTFoRkZqSHdzN1ROVHpHM2dyc0k5aG5HbkF1T0dfVTh0OU1KSk11ZWRyUTgtX0RCX3cxVlkw?oc=5",
           "date": "Thu, 31 Dec 2026 19:26:00 GMT"
-        },
-        {
-          "title": "ضبط طباخ بالمنوفية روّج لبيع الأسلحة البيضاء عبر مواقع التواصل الاجتماعي",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTy1tNnVfWmZnQUpETlZpSDROZGtDdThjdnFhZHlDQnViRFpaRTVXejh3VFFDRDBWUkJQR1F5TFEwVHhTOWR0c3Q3Zk1xR1dJZUs2LVlKS2FXc0hURVZLTzVkbVVQczYtWWxzRzFyUGI3engyeUpHWWVOaUtDRnFEUHB0STNTWHhzTTBaNnhZMkpLckZ0cTZ5emJNSWgwUlNyMHJIdm02eVkxYnI4dUE1UlFjZU96ZWc1elpmMzlGM1huc3pIRWJrQmVXaHVmYmJYTi1rT0NoamxRN1JPbGxJb0tGbzFWUE4wQXVDdC1EQzg4aTljUlI2b3lEaC1DWDRFX29TQ0YwZTFTQ1VVb0NhVGFkU1QxZTVKOFNFUnRoeFF4MFJETi1TcmozWmdxLUR0TlhweDhoSF85UjdONVd4UkpGZ0JRMzdrRTU0enlQTlEtZXFSdkRHZzdoSDVYQjBTaU9NendCX3FEeXF1MGF3ZjBFT25OY1E?oc=5",
-          "date": "Thu, 31 Dec 2026 18:26:12 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6350.0,
-          "bid": 6327.0
+          "ask": 6348.0,
+          "bid": 6325.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5551.0,
-          "bid": 5531.0
+          "ask": 5549.0,
+          "bid": 5529.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4752.0,
-          "bid": 4735.0
+          "ask": 4750.0,
+          "bid": 4733.0
         }
       ]
     },
