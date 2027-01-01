@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:06:46+02:00",
+  "generatedAt": "2027-01-01T17:43:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · صافي تقريبًا"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "17:06",
+      "updated": "17:43",
       "source": "Google News",
       "items": [
         {
@@ -97,6 +97,12 @@
           "src": "سودانايل",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
           "date": "Fri, 01 Jan 2027 12:49:42 GMT"
+        },
+        {
+          "title": "وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
+          "src": "صحيفة الأيام عدن",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5QS14TlJLcGhJNWZ3QWZxaUlmM0tyRThOZjhNYjNqVmZPaktvNDJEdUM5VEpKSXhnbEs1NkJ5SHZCNlBWc0Q4TEZMNW9VRll3R0NlZGhNZ2RENHNnSzVF?oc=5",
+          "date": "Thu, 31 Dec 2026 18:10:28 GMT"
         },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
@@ -121,18 +127,12 @@
           "src": "صحيفة أحوال الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMVEJ1eFVIY0dqZzExQ2lWa3JCX3lWMWVqUFJ6T3paZFBrNHpTbVZKcmNlUlE5OHZOaWlSNkROSldKR25iLXZ3?oc=5",
           "date": "Thu, 31 Dec 2026 15:47:29 GMT"
-        },
-        {
-          "title": "وزير الصناعة والتجارة يدعو إلى تفعيل دور جمعية حماية المستهلك في مراقبة الأسواق",
-          "src": "الصحوة نت",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
-          "date": "Thu, 31 Dec 2026 15:33:52 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "17:06",
+      "updated": "17:44",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "17:06",
+      "updated": "17:44",
       "source": "Google News",
       "items": [
         {
@@ -229,8 +229,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5554.0,
-          "bid": 5529.0
+          "ask": 5566.0,
+          "bid": 5541.0
         },
         {
           "k": "عيار ١٨",
