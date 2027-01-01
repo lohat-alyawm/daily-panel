@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:44:17+02:00",
+  "generatedAt": "2027-01-01T13:02:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "12:30",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "12:44",
+      "updated": "13:02",
       "source": "Google News",
       "items": [
         {
@@ -102,7 +102,7 @@
     },
     "education": {
       "asOf": "2026-12-31",
-      "updated": "12:44",
+      "updated": "13:02",
       "source": "Google News",
       "items": [
         {
@@ -146,9 +146,15 @@
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "12:44",
+      "updated": "13:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية: رفع درجة الاستعداد القصوى بجميع القطاعات لاحتفالات رأس السنة وعيد الميلاد المجيد",
+          "src": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi_wVBVV95cUxNVHZ2bTFqdERwNWxfRDRsamYzaG1PNjJxT1d3azM3emROcnhSYWUwOHBvM1pxQkFVT0xLVFBKUFhWdnM5X1ZDOG83THJsckxBWjBlY3RxYmZYRHJKb3V3VkRCWUN3aTJuNU04UHlZWUtGYlNCaWU3WHZWRzh1SnZnTldkbWJWU0hoU0FBSUJ6Vkg3VzdhRjhrUk5abVpGbFhhdnFUZkFPSkJpS3BCZGJ4SGc0OGh2OEZkWDdXQUJVUkhOOTNxcDAyaUZQOE9QQkJ0Y1FJbXY1TVlVS0FjSkNfWlJ4X3dQOE41Wlhob1FSeThfWkdJOFJKazlJckhlbjFINk9reGk3Y29RdWFNU0ZtMmpjUTdydTB5aEZDNlE2ZkhKZkZqbzNYUkpwdHJDVkFTU25JVjZ6bHlUVTRGakRTZVhNSndUQ1JmMGxEcUlKN2x3MzdrdG9hbmlLY0ZkVG1uMzNadFBNX19TQ3dfV1pfbHA3S1JHU2N6WGZmWElmWi1xdkkxUVZqM1BjVVMzcWZnT2k2cjVNUWszLTVudnpzeTdCYlRTcTBvMGs2Nk9IcWdfVFFhdTg4b3YxRGhianNMVWtXQTF1eFd6d0xCQTZzZ21QX0NZWktDZXZuODFBNzNzV29LUlJNcENmZ0dfUTlKNE1nY01GRGs0UGJHYmp2bHpURldnMlhYMWxDV0JYMVZZMGhNaXJoQ0Q2SHRUOVdKeF9rcmMxanZDNVg0Z3piejZiTTE2bFlvOUJ0QW45MS04SzJtRUNMbFVWTXpPV0ZxeFhZaXVUM29xOHl3UWNmQWZlZlRMcTNnSnZNdXNTQk9mVVh5NTh5T25uWG82NkJJRFFmaGhUWkNOX2FHT0RmNjVlZk1ENWNCdXBydkhMZTVWSm5CTmtNS1B0OXBydlVSTW9YcHFtZC04TUhqNHlxUS0zVlNpQTJ6LVVSOEFKS1ZLM19FT1VyVklKS1dQa2JBTlBkanFPc3ViaERpbWxLS3ZraHRtV0gtbDBsT1M5RQ?oc=5",
+          "date": "Fri, 01 Jan 2027 10:41:56 GMT"
+        },
         {
           "title": "محافظ المنوفية يوجه برفع درجة الاستعداد القصوى تزامنا مع احتفالات رأس السنة وأعياد الميلاد المجيد",
           "src": "صدى البلد",
@@ -178,12 +184,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMHZlVmc0SXV4c0hhM2NRVG9iQnhidUtWa0pOMzhCeDJwYjZDOEVObHo4V0RPWFRHMmI4YjlmN0gtbHY1X09oYlJXNlpJbFVzWFJneGNqZGJJajJzV3BB?oc=5",
           "date": "Fri, 01 Jan 2027 03:25:00 GMT"
-        },
-        {
-          "title": "نزع ملكية أراضٍ لتوسعة محطة معالجة الصرف الصحي بالمنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPdGR2bDBTR1l0MkNham9CRnl1MzJFYXVZUFdvLXZhYUs0RlJVRlIyenNlUzQ2SU1zRGVoR0pjSTdyR0NZUFZvazZPREo4eU9xeFltcU9aNjJmbHVtUkJNTzcwX3VCaWdqYmpSMDJ6N0R1Vi1tV3ZNeXpsb3V0M01RQzN5ZXFnaDdhaS0xRDQzZExnRnlidGZxZU1xY05IZTBWRjYwN2QyY2tXYjJrV2JJa01LbERPMi1Wd0EyT2oyb3NhNGlnUkRUbjA4ZGR3U0NySWk2VG01QnBDczdsSHAzWXUwNFhUeEpUYXhZRkVVdFl1SUhCUWc5a2lkVnlsWnRHV29tbWQ0YlNNSTRGZlQwRVQ5S3pYZmZrV1B0QTFldVhaNXMwZFZvd2tSbVZvSzR4THk5VmFlTnk5N2NqcjRMSkQwVWZVVzNjWkNzWWdILWhjRHQtVG5xY2tkTjFuZXpDbnhWVG43M1JYbUlMMTQ1d2NEcUNLREJJTWpJRlpGdkdSUUZheUJIU0g5NW1aeHpMdjRBcEtWdE1UVEd5WjhHSVctenc4dkd1ZGo0b2Z0VG9GZ2U1anpwQ21WYnN1d2hteDdMczhDc29lNXgwMHp0UjZwYkpWUFhycmpzeHV2VHdLcmhjbC03NUlGdXU2QjZpdWpKaFVB0gH7A0FVX3lxTE9LajhlNWx5Z0xGLVB4N0ljSl81QjIwd0d1dHdpVVpzRXd4czNxeDRoNnoyeDNYcWNkOElTNnl1bnJKbVZJeTMweDJfakdzdHExNXI4WjRUWERlVmt1RUNONzZxRnBVNjBMSzUxWlhYSkJVQkx5S0hLUy1oUmdLQXlLTlhxbUhWOWVfOFR5b1hmdEROaWh2YTYtYUFhUjVtMXdUMkdQQkJnVGVvcG1CYkhlRVR2SnVCUXV3a3owNmZkNGNRenBEc3JtWjYzdHJ1Z1lNc0pmWFJpcVR4Mkx1dmc5b0NFemZ2OEoxcmFfNkxZZGs3Y090SGRscjg1LTlvcU9kLURIZjRmdGg5eVNxRmNlQ1BCRDlUNE5ucHExXzZHaDBHeWFXQUxadEVaTG9pR0UxRTJ6SUVrZmNRd05kck5LMzFsWEdpVGZaZDItOE54ek0yUVRob0pwUkE3SWtpOTBpMUxsWE9xMnRLdDBNSHpjMkw2cDZYbGxtbTNSNG9MZk90ZDJ0Rl94eXFlaVRXdDFHaW80VXZpblhhY3U5MzE4cHh0U1ZJYThiRmh2aWNmX0hDOW85OGM1Y3NDT3E0aVdPT0RjTm1JdVUxUUpNMjB2VWh6anRKQnltVVZzSF9DOU9LZFFkc2tJWkVKUFJUSmVUZ2llOGxjUEw3bw?oc=5",
-          "date": "Fri, 01 Jan 2027 01:30:00 GMT"
         }
       ]
     },
@@ -194,18 +194,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6349.0,
-          "bid": 6326.0
+          "ask": 6358.0,
+          "bid": 6335.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5550.0,
-          "bid": 5530.0
+          "ask": 5559.0,
+          "bid": 5539.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4751.0,
-          "bid": 4734.0
+          "ask": 4760.0,
+          "bid": 4743.0
         }
       ]
     },
