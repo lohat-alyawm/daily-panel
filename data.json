@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:04:10+02:00",
+  "generatedAt": "2027-01-01T06:55:07+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-01",
@@ -39,7 +39,7 @@
     },
     "weather": {
       "asOf": "2027-01-01",
-      "updated": "06:00",
+      "updated": "06:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -59,7 +59,7 @@
     },
     "cpa": {
       "asOf": "2026-12-31",
-      "updated": "05:51",
+      "updated": "06:55",
       "source": "Google News",
       "items": [
         {
@@ -73,12 +73,6 @@
           "src": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
           "date": "Thu, 31 Dec 2026 17:36:01 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
-          "src": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         },
         {
           "title": "جمعية حماية المستهلك تطلق برنامج «سفراء المستهلك» بمشاركة أكثر من 300 شخص واستقطاب أكثر من 1000 متقدم ومتقدمة",
@@ -97,15 +91,26 @@
           "src": "الصحوة نت",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRVMtYlhCYTlKU241RERkYjBLeVZSbzJaaC00SktXbnFyVTc2c2h4UUJlTHZzanVkUHpPdG5qdVhNNTMzdndGNDRn?oc=5",
           "date": "Thu, 31 Dec 2026 15:33:52 GMT"
+        },
+        {
+          "title": "أخبار وتقارير - وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
+          "src": "عدن الغد",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsX0RLSk03UjRXcko0cjZrTHFLT29MeDZsOFNqLUNaQzRGcW5GbUJjQmI5aExWWEEyWFVwd0YzTXBVZ2owRl9WVDFB?oc=5",
+          "date": "Thu, 31 Dec 2026 13:54:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "education": {
-      "asOf": "2026-12-31",
-      "updated": "05:51",
+      "asOf": "2027-01-01",
+      "updated": "06:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Thu, 31 Dec 2026 22:00:59 GMT"
+        },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
           "src": "بوابة دار المعارف",
@@ -119,6 +124,12 @@
           "date": "Thu, 31 Dec 2026 17:58:21 GMT"
         },
         {
+          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
+          "date": "Thu, 31 Dec 2026 16:05:36 GMT"
+        },
+        {
           "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
@@ -129,28 +140,20 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
-        },
-        {
-          "title": "استمارة البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
-          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "خبير يرصد 9 تحديات أمام وزارة التربية والتعليم في 2027",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMjF0bGlpb2l5Umt6UkdmMk1TeHN0U2V4WnBtYnpZZFVvUml6VF8wb2MydjRsaVRNRmF3SG1Hb2dUNjU4V2g1R2kzcExXVjZ2cEhjdHd6dzJ4MzZxQzUycDQydHh4ZU1JR1hoejRGNUhzWEc0LTVjRG45Qk5LZ0NWdENwQTdhblZ5OW1XYVZuNWJkdVlQTTY1VlpBNHFVUEw2T3BMbjRGeTlTVnRhSmVQUzZiZHB6RDJXZkRXYWNMMU83MlVNNmdtWnVWWl9LVTZIMktOQXgzUzl3bTFQY0hWWmw1REFTcmUwRXRMN0pfVHpJd09TaWVOZE5JdFZ1a0lWVFBoTllCM2E5TmhEYWczZ2lULUlLMm1uY20xQlBnRmJJZy1jQlFvN0hQYzNpNEtpbjlzenNkRmQxTkx2VkdvaEhDQ0hlckY0bVpkbkZGR25fSE5iR1JWT0pTRklkZy0zUFF0eW50UG9WV0xsV2ZVSjVIcm1MbnFEOU11b29FNXRYeW9iOXVZMjJjc3lEa0xmNHIyTFpRMmJkTUlvRVc2R25rR0RVN05OM21BWkJfUDItSGoxaG5aSTh0RVVHdFd4OTB6N3NkQTJxTnZyTjdZOGRWdzhRN29Ta2xMb9IB4gNBVV95cUxPbk4zdzZid2U4a3lMMTl1QktNUVNNN1g4XzhKSGQ1dGFBZlhoUlN1VUFPQlhYRi1PdUJFeW5va25UMHNST00wbV9zUlBHZXhwN0VrWUVRNS1iUDlFQmRSZUtrdjJjYnYyQ2JoUVhVSkoxMktQMFNXaUp2ZERaQlVURmhOQUdEaWlGVFFnYnJIbm01cmxRVXMxZWxSaTZJenRqb3hHcFpHOExEOS1YRVE3MmNENGFIVkZYVUgwNXU1MU4wY1c0ajRHeURPcmdkYzFxRW12UlJyY0phRUpSUWh3QkIxVGRTbWNFQ29FTXZIcjdWVDVZM2U5NndSckJKbnhZNjFIRkVmWVFoOEIxT2IzY2pOTHIwNU1adV9iTHN0QVBfMWE1UUZocGpBSUplTF84NHdDWlVoeW5HMHlCQ0dnRXJMMFg4M2xlWmNmRjVaRkhFMmVBU2hncnlCTUxCbTZPNUdSOExteW1XVkpnLUxSd3RuN1FMa0E0ZTNRSkpzMUVKSHdyQUJZWEJ1TExUQVdnOFZRUk5vdlZ1Tk1uaXAwT0p5VXNoLXdpTWhqdU51aHpjN0lNVXM2NUkxREVUWnluanoteU5weDA3XzJhWnlQeF9BUkliS1IyOWJlWFVOT1c1Zw?oc=5",
-          "date": "Thu, 31 Dec 2026 06:30:00 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "mn": {
       "asOf": "2027-01-01",
-      "updated": "05:51",
+      "updated": "06:55",
       "source": "Google News",
       "items": [
+        {
+          "title": "بالبلالين وشجر الكريسماس.. شوارع المنوفية تتزين لاستقبال العام الجديد",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HbmdsOEhaNl9QUDVjZVpGVGVROVVPVVE0TDYzZ1V0dlVHcjJUVmN6aVhzZ2pZWlgtX2tKaVg1OWVYdlhDN0E?oc=5",
+          "date": "Fri, 01 Jan 2027 04:01:56 GMT"
+        },
         {
           "title": "مصرع طالب إعدادى مختنقًا بحبل «أرجوحة منزله»",
           "src": "المصري اليوم",
@@ -180,15 +183,8 @@
           "src": "بوابة روز اليوسف",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pY2lfVmlOQTI4MnpxaEZsUExoQWxkbDFzaHlDSWFXMFNXcFpZeDZ2OEdqZ1pEOUd4VlJkaGVwa3djeVhseXlpcEhyVV9KUQ?oc=5",
           "date": "Thu, 31 Dec 2026 21:56:52 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يكرم أبطال الوحدة للكرة الطائرة جلوس بعد الصعود للدوري الممتاز",
-          "src": "بوابة الغد",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBGVUw4OGFSeGhNXzVIZDdMeEY5SGxyU0R0bjFGSHRESXRMelZLSHNkWWdIU3lmOWM2T3ZMQkVRejc?oc=5",
-          "date": "Thu, 31 Dec 2026 21:12:59 GMT"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 503: Service Unavailable"
+      ]
     },
     "gold": {
       "asOf": "2027-01-01",
@@ -202,8 +198,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5563.0,
-          "bid": 5543.0
+          "ask": 5557.0,
+          "bid": 5537.0
         },
         {
           "k": "عيار ١٨",
