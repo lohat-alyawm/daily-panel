@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:30:04+02:00",
+  "generatedAt": "2027-01-02T18:02:56+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "17:30",
+      "updated": "18:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "17:30",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
         {
@@ -132,14 +132,14 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "17:30",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
         {
           "title": "الأوراق المطلوبة لتسجيل استمارة البكالوريا المصرية 2027.. جهزها قبل التسجيل",
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aOE5hdHZSMzdOVUFTSkMxemNpNWU4am1VeDdmbE5WTWN2aUg5MUlnV2lKSVpOOVZVRXJhUk84V3ptb3hvOGc?oc=5",
-          "date": "Sat, 02 Jan 2027 15:16:01 GMT",
+          "date": "Sat, 02 Jan 2027 15:18:24 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -181,9 +181,21 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "17:30",
+      "updated": "18:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "الانتهاء من رصف طريق 98 الحربي بقطاع (طهواي - دلهمو) بالمنوفية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSDJ0NXdyT2dMMGF0SjhXU0k4OTc3YnF1WEJQbGdzQ0dkNUw5dHlWdzQ0SVBVN1lnYkJ6OHZzM2Q3Tl9MaGFLcmpUWlNPVUFybmllY3UwRldSNHlwbGhWZkF1UVltQ3NMRU4tUmFkbkRMQW9TZDFpdHhZOGtvZERSckMyQy1GeGhsb1FrRFM1NTAtMXlBVnd1YThPbkNJTmJOci1Vd0ZVT0FEVTd1VHJlOElaRlBJcl9GY0ZjYVY5UldIa2tiSzRxUnJndjZiTHF0aGppd3I2TGgydWRydGxtWnZVQXNYTGxhSnFNZ2VzUzJEci0xaE5JNFBTbU1mVkhFbV9CdDRWY2ZmSHlYRm5zUFpMQWthYVp4M1RqYTdxLTVpc3QzaXVDQWNSX2hjaEJYUzBJU05ha09xQlFaTTREVm9adThxNm5WdE5YS2RUOWwteTJPQTV4b1lxQ19KQVlDcXZ5T0VvWUxfeGxaMDY4RGt0dEQtR2k0akVZeTJPQm5wUDBKblUtbUFKcTlTcVZlUDBPZlh5U1h6NElSSlNFMHE2SFFtRThXWXdFT1FROUlwU1ptRlVQZTF5aERMTlVoYjlLaVpDVXI5dmFMRHVpOFVETFhxVTJmTzhfWElBU1QtakNTZVJfOWpPaUdCNWEzQ0dQRDV0LUQ4R1E?oc=5",
+          "date": "Sat, 02 Jan 2027 15:36:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة للأسر الأولى بالرعاية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNb2RDUHdhc05qcENwWVFyaXNlamNoaG5HVE1keGZNMmxycUdIZncxbVkzak9hem1SS0c0Skw5b1U2Zm9DT0Uxby15Q0h2dUlPZHVoUDZhZkZFN2hKdnhIOFNoZDlzUHFRa2RXa1g5UzlOdlZtS2ZobFBYNWtzY2FWX3huVEx1alBZWnJ1bUIwWlNNQldFdmYtUExSZl9iMDRrYy1abEFqcG95UDZkbEZQTzduTzZSUFhOUDVWUGZJaEh4MUZjX0JrdEtIZmdzcHRWVHpHMVNvVEVGdFJERjV4OEFsTW9CMUtfaXl4cXhjdFhkeFM2MHcxTEVUNTlpSGI4Z1djQ2F1cXhrMEo5a1BmZFJyckxnMVdvTTdCRGR4SThVOHRkZjNYM19NZEl4TXktUnVQbWI2NnFVQmtjeE5wd3dyckRfTV9SWWdYVG45SEZQaGh0U3ZwdTI1c3lzamNxUFlIamtxQmZCX09fcEQ0ejFkcnZjNFdPSXN1Y0hqN0RMNDN5STJ3N1BNU1BIUF85SDZENzZPcDF5ZERrdmxwdmdfcXlBTzdRVUxKSXJLdmtyblpnQzhkenBfUkFrdGppYWFNVS1LVzBLZG9nUmNWYUhQTUNxa1VtWEQ2MjVoNUxKbDVYZWJreHJzV2xzb1VVeTVsQnQxcFMzNTZLVkdHV3U0Q0lKWnl2cXNoNzZVNklvVURQM29TWWdscFVmUnctcVdsTUlvbVRsVzdnY3dySkZxTzR1STJBMHg4?oc=5",
+          "date": "Sat, 02 Jan 2027 15:32:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
           "src": "الوطن",
@@ -207,18 +219,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PSmx6cjhxQ2dBYlh3ZVVsVTAxM2J4TG5STFJ6SUNvQTBQcHloS1VTc1VCSWpFcnBRbWZ2Y3pnUzAwaEhsVlpOOWdvYno2TTctMHp2TjNTbWtqT1JFLXcw?oc=5",
           "date": "Sat, 02 Jan 2027 13:42:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى.. صور",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOTnpUWXlNMzRGWDRoRjFXbTlwN0s1OUJEUmFXbFZoeHl6WExsajJXZDEySkRrMzhtYnl1dXNTWm1FcWtRYWNlWDd0OS1oa3NFclA5ODNvRW5qQWhtWnBPYmYtUFVjc1Zhb2VTbnlqU2t4RkJsWmpjLXUxaU5LR1FGdTdlZkRIQzVQUHNxb2U2akN0Qmx2QzBFX3BXV3ptZnE1WG9IZzZVYnFOV2FlSlJfb2Vfa3VsSi05TXlSTWdIZnYxSEh5Q2dFX1p2a1Y1dEhMVTJ3WEZ5ZkdORTN5blpCeU9mMEJBV2ZXNTZROXd3S2tSMmFmWWVJN1dxX1JBX2JOemliRk5hTGY4UzlWMlR2QXVFdDU4Q1dnTkNfUDRid3FLWmxBd1dYQXRaaExFM0k5UXdCWXFjNzBTa1RPUEFmdkFYVEV4c2hnakJaZnBoOEVNOEhVeFN1UlNHNHRpc2RUSGdObHR0N0hhbm9iakktX0t1a2hxUjdrUms1Y2hB?oc=5",
-          "date": "Sat, 02 Jan 2027 13:33:32 GMT"
-        },
-        {
-          "title": "إزالات فورية لحالات التعدي على الأراضي الزراعية والمتغيرات المكانية بالمنوفية.. صور",
-          "src": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMFppaUU1TjRqNkpXaXlkcVpscnRsV0VtcDZTNldLZ3NaRFU5N09lalBLUnEteGtqVmp1cDliOUhCRFduQWxiLUhxcW5KbmctZjZSLWdrTEJhU2E4Ty03c0hHRGRQaklZWjBDeWlHcGpFaU0wZUpubUdMZDltXzlVRHpiZUtadnNrRUFULVVFUTJ3ZnR5OGxwblB3Q3RmampDb3lIYTc5RGJLSEM2bkhXTXduTFMtbk1lLWdHT2lrYXU0SG1OSGRoc19NU2dCTW92dzJSaTNtb2YxU0l0LXJuTDhtS252UzFYWDlVTU56OUl1ZzAySVRoeHR2VmFWUEJQcFhlWjVUYWRmclVHRU9YcFVBS05sVXNvWkhRNnhRZzRXZ0tpLTlWUldmRU5HR3M4dGZrN0RxaHUzRHZfakFjbUZBck1OcTZBT2VIWkI3TGVGdkl4SHBqS3JNV3NRMVktQ3hzT0s5blVIZVp0RXRkREVJUkNwaHRNQ25JMlRn?oc=5",
-          "date": "Sat, 02 Jan 2027 13:15:32 GMT"
         }
       ]
     },
@@ -229,18 +229,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6381.0,
-          "bid": 6353.0
+          "ask": 6390.0,
+          "bid": 6362.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5577.0,
-          "bid": 5552.0
+          "ask": 5586.0,
+          "bid": 5561.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4773.0,
-          "bid": 4753.0
+          "ask": 4782.0,
+          "bid": 4762.0
         }
       ]
     },
