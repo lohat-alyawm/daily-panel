@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T21:06:46+02:00",
+  "generatedAt": "2027-01-02T21:34:10+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "21:00",
+      "updated": "21:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,14 +89,14 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "21:06",
+      "updated": "21:34",
       "source": "Google News",
       "items": [
         {
           "title": "السيارات المستعملة تتصدر شكاوى المستهلكين في Quebec خلال 2026",
           "src": "arabcanadanews.ca",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXZUUndfQTRXT0c0RkNHd0h5emYwOEtSY25BUExlQVZZYXdTNkVITlJBaTBtLWk0Nl9hTDJJdUNZeVRYRWtFdTB1TmhETy1TeUo1YU1taEM5QXFqMjg1SmlBZmxXaWFQYWZDYkU1cGoxQkRHMDBqQnhHMGxVNkV2MS0xRW9VZjRIclp2N2FwaHIzWU9sX0RDeTBxeWM?oc=5",
-          "date": "Sat, 02 Jan 2027 18:48:03 GMT"
+          "date": "Sat, 02 Jan 2027 18:47:39 GMT"
         },
         {
           "title": "تنظيم سوق المكملات الغذائية.. شهادة تصنيف إجبارية وتوزيع حصري",
@@ -117,22 +117,22 @@
           "date": "Sat, 02 Jan 2027 08:48:33 GMT"
         },
         {
-          "title": "مفهومان لحماية المستهلك",
-          "src": "صحيفة مال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnUE9sSV9Xb0E3WjgxR21ZMEo1OW9HV2twRXdlMXREM0JUaURfVDVFYmt1X1pUdzhJRE80c1NpODZuS1hueHFGVzVtSm5oTFNUYXc?oc=5",
-          "date": "Sat, 02 Jan 2027 07:39:12 GMT"
-        },
-        {
           "title": "جمعية حماية المستهلك تؤكد تمسكها بانشاء مرجعية حكومية مستقلة",
           "src": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOWjAxcGt0UHlTRFBWZUo3SGh2TGpHZHV1UW12RUFqNHFNYkJXR3NuZlM2WDhybG9PczdacDFGeUw0RGdBS05lWXlwWURzbHgyYkFHdkNwRFAxSXlTLTJ4Y3FnZVl5NktKMjdCbS1tMnRqdHVYblJ0bmx0dW1PS3hOV2J1R2x1MUVBNEhLWWRCa1lvYmFHOHhYY3RZdlFpdEs1aUVQcy1NMHJVVDBELTYwMnFwdjNuYnVPazl1MDFyVVI0SzBVN3QxdzFpcXNpQk9RaVRyWFNvNERuQ1Z5QS1RSjdQT1diYk4xRUdKWS1OeDdLZndiY2Jxa2RTRDQyczVxVWRwUkc4UDRxa3FWR3YtRFpzY213OFFVUDVNVzNPdXZTY2E4MXNLVS1vX3FqLWpaWFVaTUs1MmU1dndFeHJwbGc0TFBIVm0tX2VwcDQ4V0xkdXBVMkV1M011djVqN2FKWUdqODdRRE80b1pMLUxUNnVrN2JTbUVxMzVrT3E2UF81M2VLeUFVSDE0bVdkVWhkQjM0RDVtZDhvcGFFVU9SVGdBeW4zUWxIWlNVSEhtUms5OGJhQjM4UzJwSDBudHNVZkNPeFo4RUNwV1EyUFBFT0JfeHZuejFZcWVWMk11TDVLNTFEOU1qX0dPblZZQ1VEWTliREo1YWU1YUdzWHdRV2drNzM?oc=5",
           "date": "Fri, 01 Jan 2027 23:02:56 GMT"
+        },
+        {
+          "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
+          "src": "Hespress",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTkNsdVNYWllIOWtKZ2JPM0xDTlFSb3B0Z2JfM1JRZE5hMENSTjhQSERDd1g1Vy01cW1JWV8xdlpvNVJVeUlUb2F2cXhoZWRZXzNpTWUycHRDdG5HUFo1T0gwZ0RqWVdwRHRLemtyTzMyVDdUY0JnSnBscENQTk9mcW5PZjNIeVdwMF8tY1lHQ2VMeHV5WFN4SFFvelhBbFliSmlKVGo0T1RrWXlUOFRuNnVacnQtS212WkJMaTA3dE15bmxZTlk1UlVSbkxKdE1sQjRjZnNQZ0hSLVZCMXZKQW1aMjhoWjk4M1hidzBxNUh0NHBfcFd5Z2IwNno4eU1rb2JkZ3ExNmtiYy1tUFZDY05xMjl1R1FybnBfZUx3dHVTR3hJOE5wdTZPTm4tck1mZ21NTDVfUzFhZzd3Z0M3NU9GeDdjRFFWVmNES193?oc=5",
+          "date": "Fri, 01 Jan 2027 20:10:04 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "21:06",
+      "updated": "21:34",
       "source": "Google News",
       "items": [
         {
@@ -181,7 +181,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "21:06",
+      "updated": "21:34",
       "source": "Google News",
       "items": [
         {
@@ -229,18 +229,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6422.0,
-          "bid": 6388.0
+          "ask": 6431.0,
+          "bid": 6397.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5620.0,
-          "bid": 5590.0
+          "ask": 5622.0,
+          "bid": 5592.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4808.0,
-          "bid": 4782.0
+          "ask": 4812.0,
+          "bid": 4786.0
         }
       ]
     },
