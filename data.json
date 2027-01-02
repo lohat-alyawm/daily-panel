@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:48:49+02:00",
+  "generatedAt": "2027-01-02T10:06:00+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "09:45",
+      "updated": "10:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "14° · غيوم متفرقة"
+          "value": "15° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "09:48",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,16 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "09:48",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2ZYN3V6T0lvRTYydXZGZWhiT3Q0MTNSejc0V1liUmUydkZDaEdWU0xJVEthTE1wS09GVlVodlk5SEpwVTBpOTAzcUE2NkRaWGFHWTlIaDNHQ2Y1Vll2d2hhNW9VYzVjc1E0eEliSnVvMmpqQ2kza3pnbWRXd0R1NGp4ZjE5TFd1Y05jNW9Ub3ZSQlprZHF3ZTJGT2xKQ0ZYSHVpTHRSb3F0akV5NEc3YkhaUVNRelEwSzZqNjBBbnkxQzkwXzE5dWYwSVU4UE1OYUtHOHA1TVk3azVCV0h1bnY4QlVaTkhTVzVmN1Z6cmdSX3czaDVEYkU1RDFTVkhyOER4RWl3bGJuTkdsQS12OG8zWUNxVVFKQWdxbDctbnc1bmtaVGRxbFFHbTY2TzJ3UHNCZThTRUY2d01lZzlCVGdoSXlRSE5jLThFcQ?oc=5",
+          "date": "Fri, 01 Jan 2027 12:40:09 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
           "src": "الشرق الأوسط",
@@ -164,19 +171,12 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
-        },
-        {
-          "title": "استمارة البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
-          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "09:48",
+      "updated": "10:06",
       "source": "Google News",
       "items": [
         {
@@ -234,8 +234,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4772.0,
-          "bid": 4755.0
+          "ask": 4759.0,
+          "bid": 4742.0
         }
       ]
     },
