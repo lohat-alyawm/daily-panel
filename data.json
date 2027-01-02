@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:02:46+02:00",
+  "generatedAt": "2027-01-02T02:47:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "02:00",
+      "updated": "02:45",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "9° · غايم"
+          "value": "8° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · شبورة"
+          "value": "20° / 7° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "02:02",
+      "updated": "02:47",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "02:02",
+      "updated": "02:47",
       "source": "Google News",
       "items": [
         {
@@ -140,13 +140,6 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
           "date": "Fri, 01 Jan 2027 14:07:57 GMT"
-        },
-        {
-          "title": "نماذج امتحانات البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2ZYN3V6T0lvRTYydXZGZWhiT3Q0MTNSejc0V1liUmUydkZDaEdWU0xJVEthTE1wS09GVlVodlk5SEpwVTBpOTAzcUE2NkRaWGFHWTlIaDNHQ2Y1Vll2d2hhNW9VYzVjc1E0eEliSnVvMmpqQ2kza3pnbWRXd0R1NGp4ZjE5TFd1Y05jNW9Ub3ZSQlprZHF3ZTJGT2xKQ0ZYSHVpTHRSb3F0akV5NEc3YkhaUVNRelEwSzZqNjBBbnkxQzkwXzE5dWYwSVU4UE1OYUtHOHA1TVk3azVCV0h1bnY4QlVaTkhTVzVmN1Z6cmdSX3czaDVEYkU1RDFTVkhyOER4RWl3bGJuTkdsQS12OG8zWUNxVVFKQWdxbDctbnc1bmtaVGRxbFFHbTY2TzJ3UHNCZThTRUY2d01lZzlCVGdoSXlRSE5jLThFcQ?oc=5",
-          "date": "Fri, 01 Jan 2027 12:40:09 GMT",
-          "tag": "بكالوريا"
         },
         {
           "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
@@ -171,12 +164,18 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
           "date": "Thu, 31 Dec 2026 12:40:51 GMT"
+        },
+        {
+          "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
+          "src": "Copts United",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
+          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "02:02",
+      "updated": "02:47",
       "source": "Google News",
       "items": [
         {
@@ -224,8 +223,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6361.0,
-          "bid": 6338.0
+          "ask": 6369.0,
+          "bid": 6346.0
         },
         {
           "k": "عيار ٢١",
