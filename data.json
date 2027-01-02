@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:42:19+02:00",
+  "generatedAt": "2027-01-02T16:02:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "15:30",
+      "updated": "16:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "15:42",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "15:42",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
         {
@@ -179,9 +179,27 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "15:42",
+      "updated": "16:02",
       "source": "Google News",
       "items": [
+        {
+          "title": "إزالة 1200 متر من التعديات على الأراضي الزراعية في المنوفية (تفاصيل)",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90RkVhbGwzTFFhMmdrd01Pb2VQQ1NiUktrb3ROZnVmZXFEdF9DWnY5dmo5V3ZsN3ZhdGhQWDlsRkhndVltTVl5d0YtLUViS3M5UGdxaFdFQlQxc3FWNk5v?oc=5",
+          "date": "Sat, 02 Jan 2027 13:58:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن «إقراض الأسر» | صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlM3ZqRnY2cjk0Skg4d254MGpRbjAyMEZXakFtQmVMZkR5Q2JkWWVfcFZ2TU1GZE9lWWZLSFY4bmRTSXN3VUx1Mll0amNVa3RFUlRsX193?oc=5",
+          "date": "Sat, 02 Jan 2027 13:45:00 GMT"
+        },
+        {
+          "title": "حتى 50 ألف جنيه.. تسليم عقود تمويل مشروعات صغيرة للأسر بالقرى في المنوفية",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PSmx6cjhxQ2dBYlh3ZVVsVTAxM2J4TG5STFJ6SUNvQTBQcHloS1VTc1VCSWpFcnBRbWZ2Y3pnUzAwaEhsVlpOOWdvYno2TTctMHp2TjNTbWtqT1JFLXcw?oc=5",
+          "date": "Sat, 02 Jan 2027 13:42:00 GMT"
+        },
         {
           "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى.. صور",
           "src": "بوابة أخبار اليوم الإلكترونية",
@@ -199,24 +217,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVWNZZFQzVDBlb1BSSmU3aGZWUFVnRFlNdDdJMUstd2NHcDc2ZGZKY0NaYVJYZ3lJS3NrOC03Zjg1aWZSMlE?oc=5",
           "date": "Sat, 02 Jan 2027 12:33:38 GMT"
-        },
-        {
-          "title": "نقل جثمان شاب إلى مشرحة مستشفى شبين الكوم التعليمي تحت تصرف النيابة العامة",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zZWRCMElwVHhpMVpWTGt5MFZRZ0pfcG41Y0hjYXZxUVpueVlPSzFPWUdqNGFvTl8xaFg5S0ZfaTlJVTdaUHZn?oc=5",
-          "date": "Sat, 02 Jan 2027 11:57:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية تنفذ 49 مشروعًا لتحسين الأداء وسلامة المرضى خلال 2026",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91QUJZM185a2RSZlJIRGFYWWphZ0dLTkpZN3ZjNlY3ZUdhdjFtZXp2SWV6emZxZmhJQ2hLZ0tGeTI4d09ZQ0E?oc=5",
-          "date": "Sat, 02 Jan 2027 11:35:32 GMT"
-        },
-        {
-          "title": "شاكر السيد يشارك في مبادرة «دراجتك دخلك» ويستعد لتوسيعها بمحافظة المنوفية",
-          "src": "الاقتصادي نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObWtOSTRyc0tjOHRPUEk2ZzAxV2gzY2lSSmx5dWZLTWFmOU8wTlNiTkVUY3ZIZ0RESVJxT0FnSGhOc0paUGlrMGtRWklhb2lwWHBjN093aVdOY3pmRFROLXMzSk5kZWxfSy03aUlBZEZCVE9BQ2t3Wmx3SEk1SEppVnJzRW55VURfQUh1ZEEyZ0VTWGtubTRSdndnRW16anE3WFlfdXA4b1cwYkYwRk5PUkRFc2szME16dmZlQ01Jcndwbk9aTzZ3LWQzLTJCQWRUMFRUWnlKSXhZMTgtcWRfUGFCUmRrVFgyRF9VQ3hGRzczWl9NT19TcEJhV2duRlFENWZpQnplalJoa2NSUF8yVGFmX2lwdHFTZ0lFMEtYUXdZa0x4cVpXOGd3bko5eERMWGxBTThPNHdiTDdSQThPakNB?oc=5",
-          "date": "Sat, 02 Jan 2027 11:23:04 GMT"
         }
       ]
     },
@@ -227,18 +227,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6385.0,
-          "bid": 6357.0
+          "ask": 6391.0,
+          "bid": 6363.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5582.0,
-          "bid": 5557.0
+          "ask": 5587.0,
+          "bid": 5562.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4787.0,
-          "bid": 4767.0
+          "ask": 4783.0,
+          "bid": 4763.0
         }
       ]
     },
