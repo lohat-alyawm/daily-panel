@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:51:42+02:00",
+  "generatedAt": "2027-01-02T04:06:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "03:45",
+      "updated": "04:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "03:51",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -132,27 +132,14 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "03:51",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
-          "title": "نماذج امتحانات البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2ZYN3V6T0lvRTYydXZGZWhiT3Q0MTNSejc0V1liUmUydkZDaEdWU0xJVEthTE1wS09GVlVodlk5SEpwVTBpOTAzcUE2NkRaWGFHWTlIaDNHQ2Y1Vll2d2hhNW9VYzVjc1E0eEliSnVvMmpqQ2kza3pnbWRXd0R1NGp4ZjE5TFd1Y05jNW9Ub3ZSQlprZHF3ZTJGT2xKQ0ZYSHVpTHRSb3F0akV5NEc3YkhaUVNRelEwSzZqNjBBbnkxQzkwXzE5dWYwSVU4UE1OYUtHOHA1TVk3azVCV0h1bnY4QlVaTkhTVzVmN1Z6cmdSX3czaDVEYkU1RDFTVkhyOER4RWl3bGJuTkdsQS12OG8zWUNxVVFKQWdxbDctbnc1bmtaVGRxbFFHbTY2TzJ3UHNCZThTRUY2d01lZzlCVGdoSXlRSE5jLThFcQ?oc=5",
-          "date": "Fri, 01 Jan 2027 12:40:09 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "title": "صالحة أبو الفضل... مديرة مدرسة تتحول إلى «أيقونة» للتعليم في مصر",
           "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
-          "date": "Fri, 01 Jan 2027 10:29:45 GMT"
-        },
-        {
-          "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
-          "date": "Fri, 01 Jan 2027 09:50:55 GMT"
+          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
+          "date": "Fri, 01 Jan 2027 14:07:57 GMT"
         },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
@@ -171,12 +158,25 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
           "date": "Thu, 31 Dec 2026 12:40:51 GMT"
+        },
+        {
+          "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
+          "src": "Copts United",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
+          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
+        },
+        {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "03:51",
+      "updated": "04:06",
       "source": "Google News",
       "items": [
         {
@@ -224,18 +224,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6369.0,
-          "bid": 6346.0
+          "ask": 6358.0,
+          "bid": 6335.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5568.0,
-          "bid": 5548.0
+          "ask": 5557.0,
+          "bid": 5537.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4767.0,
-          "bid": 4750.0
+          "ask": 4756.0,
+          "bid": 4739.0
         }
       ]
     },
