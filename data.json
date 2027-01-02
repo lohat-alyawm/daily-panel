@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:06:50+02:00",
+  "generatedAt": "2027-01-02T15:42:19+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "15:00",
+      "updated": "15:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "15:06",
+      "updated": "15:42",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "15:07",
+      "updated": "15:42",
       "source": "Google News",
       "items": [
         {
@@ -179,9 +179,21 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "15:07",
+      "updated": "15:42",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى.. صور",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOTnpUWXlNMzRGWDRoRjFXbTlwN0s1OUJEUmFXbFZoeHl6WExsajJXZDEySkRrMzhtYnl1dXNTWm1FcWtRYWNlWDd0OS1oa3NFclA5ODNvRW5qQWhtWnBPYmYtUFVjc1Zhb2VTbnlqU2t4RkJsWmpjLXUxaU5LR1FGdTdlZkRIQzVQUHNxb2U2akN0Qmx2QzBFX3BXV3ptZnE1WG9IZzZVYnFOV2FlSlJfb2Vfa3VsSi05TXlSTWdIZnYxSEh5Q2dFX1p2a1Y1dEhMVTJ3WEZ5ZkdORTN5blpCeU9mMEJBV2ZXNTZROXd3S2tSMmFmWWVJN1dxX1JBX2JOemliRk5hTGY4UzlWMlR2QXVFdDU4Q1dnTkNfUDRid3FLWmxBd1dYQXRaaExFM0k5UXdCWXFjNzBTa1RPUEFmdkFYVEV4c2hnakJaZnBoOEVNOEhVeFN1UlNHNHRpc2RUSGdObHR0N0hhbm9iakktX0t1a2hxUjdrUms1Y2hB?oc=5",
+          "date": "Sat, 02 Jan 2027 13:33:32 GMT"
+        },
+        {
+          "title": "إزالات فورية لحالات التعدي على الأراضي الزراعية والمتغيرات المكانية بالمنوفية.. صور",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMFppaUU1TjRqNkpXaXlkcVpscnRsV0VtcDZTNldLZ3NaRFU5N09lalBLUnEteGtqVmp1cDliOUhCRFduQWxiLUhxcW5KbmctZjZSLWdrTEJhU2E4Ty03c0hHRGRQaklZWjBDeWlHcGpFaU0wZUpubUdMZDltXzlVRHpiZUtadnNrRUFULVVFUTJ3ZnR5OGxwblB3Q3RmampDb3lIYTc5RGJLSEM2bkhXTXduTFMtbk1lLWdHT2lrYXU0SG1OSGRoc19NU2dCTW92dzJSaTNtb2YxU0l0LXJuTDhtS252UzFYWDlVTU56OUl1ZzAySVRoeHR2VmFWUEJQcFhlWjVUYWRmclVHRU9YcFVBS05sVXNvWkhRNnhRZzRXZ0tpLTlWUldmRU5HR3M4dGZrN0RxaHUzRHZfakFjbUZBck1OcTZBT2VIWkI3TGVGdkl4SHBqS3JNV3NRMVktQ3hzT0s5blVIZVp0RXRkREVJUkNwaHRNQ25JMlRn?oc=5",
+          "date": "Sat, 02 Jan 2027 13:15:32 GMT"
+        },
         {
           "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى",
           "src": "القاهرة 24",
@@ -205,18 +217,6 @@
           "src": "الاقتصادي نيوز",
           "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObWtOSTRyc0tjOHRPUEk2ZzAxV2gzY2lSSmx5dWZLTWFmOU8wTlNiTkVUY3ZIZ0RESVJxT0FnSGhOc0paUGlrMGtRWklhb2lwWHBjN093aVdOY3pmRFROLXMzSk5kZWxfSy03aUlBZEZCVE9BQ2t3Wmx3SEk1SEppVnJzRW55VURfQUh1ZEEyZ0VTWGtubTRSdndnRW16anE3WFlfdXA4b1cwYkYwRk5PUkRFc2szME16dmZlQ01Jcndwbk9aTzZ3LWQzLTJCQWRUMFRUWnlKSXhZMTgtcWRfUGFCUmRrVFgyRF9VQ3hGRzczWl9NT19TcEJhV2duRlFENWZpQnplalJoa2NSUF8yVGFmX2lwdHFTZ0lFMEtYUXdZa0x4cVpXOGd3bko5eERMWGxBTThPNHdiTDdSQThPakNB?oc=5",
           "date": "Sat, 02 Jan 2027 11:23:04 GMT"
-        },
-        {
-          "title": "يوم ميلاده انتهى بمأساة.. تفاصيل مقتل شاب داخل أرضه أمام عيني طفله بالمنوفية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVjdvdUdPa3lYMnBRQWdweThCelNYVWZlRVpqN2hNRzd6ZHRVR1J5Uzg4TUpvNHowX2xoVkdTWUhKbXJwQjByTzlXb2I2Z2R6YVIxdmgtOG5MaUdT?oc=5",
-          "date": "Sat, 02 Jan 2027 10:58:24 GMT"
-        },
-        {
-          "title": "تنفيذ إزالات فورية لتعديات على الأراضي الزراعية والمتغيرات المكانية بأربعة مراكز في المنوفية|صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pb3dXZUxsTEQ3WWpqRDgtbW5CaXltc0d5S2xVNzRzQ1U4ZGdZNmFrV1N1VEdWX3NKTzRyOW9sRjIyMjFmLV9MeU1aclRnbkxycXRTdzFn?oc=5",
-          "date": "Sat, 02 Jan 2027 10:40:00 GMT"
         }
       ]
     },
@@ -227,18 +227,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6381.0,
-          "bid": 6353.0
+          "ask": 6385.0,
+          "bid": 6357.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5580.0,
-          "bid": 5555.0
+          "ask": 5582.0,
+          "bid": 5557.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4779.0,
-          "bid": 4759.0
+          "ask": 4787.0,
+          "bid": 4767.0
         }
       ]
     },
