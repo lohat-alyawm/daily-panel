@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:31:16+02:00",
+  "generatedAt": "2027-01-02T19:03:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "18:30",
+      "updated": "19:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · صافي تقريبًا"
+          "value": "15° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -83,13 +83,13 @@
         },
         {
           "label": "بكرة (عظمى / صغرى)",
-          "value": "20° / 8° · غيوم متفرقة"
+          "value": "20° / 8° · شبورة"
         }
       ]
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "18:31",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
         {
@@ -123,16 +123,16 @@
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
         },
         {
-          "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:01 GMT"
+          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
+          "src": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "18:31",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
         {
@@ -181,9 +181,33 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "18:31",
+      "updated": "19:03",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية تسلم عقود تمويل جديدة للمشروعات الصغيرة بالقرى",
+          "src": "يلا بيزنس",
+          "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPWXQ2bFhjOWpxaTF2T1NjdFFuS0R2LUpHZmVjY1BtX054MkwweGhzYWhqX3hlRzAxLWJyalJITWZPeVlvMmFqSXg5aHBhZGZYOERsSldTZTR1VmhwaVRIZENFSDU0bUlZbG90UXZVaVpCMWR6cDE0YlY3TE5aODk1bEhEbGNWMGRjZ2pLZDdRcWZPWElZTEM4ODdZTXRsXzRSR1Jyc2E1ZDlJZWhTU0dEU1Q0U2dBendDUlZIU2J4OW1uNVMwcnZRMkQ3MmtFMHhvUDF6X3ZEU09sdUNyTVZNTlRLNHFrYTlxdDd0R3h5SEdSN0RLMGdFMnBPNkhUWDBhNDNyaHlTMHJBOGxOU3ZBaWdIMlphYkJZMlUxQ0pMY2w3cUpGUEZBUW9uZWNYcHpaR2xCeVlYMUp1WVZLN2VqX1VxZTVveW84d1NHZ01GODFjaHU3N2c2Tk5obFZ6d0MwV21kVUI0MzRyUnY2WUJqTGJSUlYxMW1oR0tqOExIa1VKOV9wbDNaNDMwcWk0clctcmZpUnZNalZkSWpwV3dlWlRDZk9TbzQ?oc=5",
+          "date": "Sat, 02 Jan 2027 17:02:16 GMT"
+        },
+        {
+          "title": "جامعة المنوفية الأهلية وجامعة المنوفية تنظمان لقاءً مشتركًا للتعريف بفرص التعاون الدولي مع جامعة لويفيل الأمريكية",
+          "src": "القرار العربي",
+          "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxQWkdaaWdzaTF0eHNhcmdBalo3bjBFcFY5a3RacWxFRTJZV0VHcjNHSTA5SFZrWkVMTmJmdGNfU3Q0NUdYanAxWkhpaXRiZlNVYk1lck9JTkdzRXZCS2cyUHNGRWp4bE1xa2p1ZHpoV1NDVzRneWk1YWdaWERWZ3FrOEptQ1N2cjVfaDF4b0EtRHFnYTN5aW5vSWhvT3l3RWR0Q2s3R1dRQUlGMFFUeWtFNzF6c0piRGszUm1QWGZyTF9tVDVGSFNtRzVjNVh4TmVJM2hPUDBNWGZCUUhqZHpTaDNrNTAzTTJrY1FGb28tWUJyWE95eUxfYllldEwtR2hadlZMc2h1V1pvWF9KaXBaWVdBSHVZYUpNQUVheHZOdE9yMklTSmxTZURnQWtVUnpjVnJiWnVpdzhDbVNmN2VEY3BZc2lYOHdmbUJ0NzJrZnRpQjdEbC1QYlVZckJuX3NlTmNxZ0N5dHBXSXRCcTM1aXFYN1N1RmRjYzVrTDRneVJ5aWstSE56MGYxWk92N0o5aVhmS0duVF9CNUZnLV9HVkhoUXpHeDcyREdXSUtGZWZxMlVGMjI1Z2k5YnVsSWdzZHMzVV8xSmZ6UE5hcGNsVUFZeHNITzNlVk53T1N6aTlhRXZDWER0all3OWRnc3V4SU40Y2p3TTlLdFd6UU5Objlvd2JJVmw0SFZMU1NJNTl0OTlSTS1iRGlISGZxZjVFbGhHbVA3WlEzdXhucVdDak40R0owU011UXoxOWl4MXNQMTd0cFg1VHpEOW5LSmhLRGN2THF0aFVDUk14ZnFZVFV1THNoVG5yTl9yWGdnVzR6TlZUT1F2TFYybFVqVU95alYzR1YzTW5lNzdFU2xoZmRaVGx0WC1DRmNuWTgzUjR4UlZYVExrZVF6TjY5WEFocklMRkM0TlFoNzR1aXBRR3RrV3lHaC14M0hBaWdQblk3elp2OG1LNFhUN1BZLXpJRDQ3X2VqWmVqSTdqSk85b2IxZ2pPN2FBcmk1ZHBDdmRfNDZybmY3WUVJbkdEdlVfMW5qb3JuVzI5UEVKd1JTUDQxeWY1N0hXTFRFbEYtYUVpRFVfYjhGYXIzOE95QjdjOWp4dWpzek9QM0dsZWNqRkZzMmpyMXU1XzRaX3N4Ykx0OWhVRDM4QVpzSkt1aHlJUWIw?oc=5",
+          "date": "Sat, 02 Jan 2027 17:01:13 GMT"
+        },
+        {
+          "title": "جامعة الغردقة تبدأ الكشف الطبي لباحثي الدكتوراه المهنية في المحاسبة بالتعاون مع المنوفية",
+          "src": "elghad.news",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9tQThMaEptbzdvc1VGdEJkTllFS2tiaE9FcGxpaHNweUo2cGJjWDJ5anp5dWJseFQxVFJyc1M4elc?oc=5",
+          "date": "Sat, 02 Jan 2027 16:54:21 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية لحالات إنسانية| صور",
+          "src": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPc0J2ZkNHcnJldkxjRVc3MDdIdHZvVFQ2ZGRNSmJkUUdMd1FDekxiSk9PVjQ2VTBIRUlNMkdPaEM0VFo4aFpKSUxlZjMxb3hIVzN0REpCWmxXWUpfWXpqTDUzczRuVDYyamYwM2xNZmgyQUp2aWZWeUVaMjViMk0wYWN0M01hZjMyUDNWUkdmMXFwZDRGTzJad3Q2cUQwa0NibzZ2N241a2JfZGpqNHdPUk50RUgyMGpUamNNdUxXaExyYWl5ZFg2SEwxLXo1Snp0b2hna1hQSHl2OS0zUU5mN3BlZDVZUGJ2Q3NCUVhheENLQk4ybG54NkpGZ2xoc0g3SjhPS0poVUtPaEZGMU94Rmw5ZmFpSlp1X0NBUUVFUlUtaGpGQkkyQXFJMEhxeG4yLW1nMzVVSDlEdER0VlBnRmRXbzhJTlRpZG9taUxkSkhONGVGckg2a0tTY01pNFktemJUZ0N1TDJoNWJoVjBuOG9pUHlnSk0?oc=5",
+          "date": "Sat, 02 Jan 2027 16:32:00 GMT"
+        },
         {
           "title": "صحة المنوفية تنفذ 49 مشروعًا لتحسين الأداء وسلامة المرضى خلال 2026",
           "src": "صدى البلد",
@@ -195,30 +219,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mZ3pGTkx1cnVTbXJaTFlfWGo3VW5SQkFOMUxBbDZnaktJQTVvcXhWRHpYVDcxbGdObi1iR1RDYVFZbWJ1TGc?oc=5",
           "date": "Sat, 02 Jan 2027 16:11:45 GMT"
-        },
-        {
-          "title": "الانتهاء من رصف طريق 98 الحربي بقطاع (طهواي - دلهمو) بالمنوفية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSDJ0NXdyT2dMMGF0SjhXU0k4OTc3YnF1WEJQbGdzQ0dkNUw5dHlWdzQ0SVBVN1lnYkJ6OHZzM2Q3Tl9MaGFLcmpUWlNPVUFybmllY3UwRldSNHlwbGhWZkF1UVltQ3NMRU4tUmFkbkRMQW9TZDFpdHhZOGtvZERSckMyQy1GeGhsb1FrRFM1NTAtMXlBVnd1YThPbkNJTmJOci1Vd0ZVT0FEVTd1VHJlOElaRlBJcl9GY0ZjYVY5UldIa2tiSzRxUnJndjZiTHF0aGppd3I2TGgydWRydGxtWnZVQXNYTGxhSnFNZ2VzUzJEci0xaE5JNFBTbU1mVkhFbV9CdDRWY2ZmSHlYRm5zUFpMQWthYVp4M1RqYTdxLTVpc3QzaXVDQWNSX2hjaEJYUzBJU05ha09xQlFaTTREVm9adThxNm5WdE5YS2RUOWwteTJPQTV4b1lxQ19KQVlDcXZ5T0VvWUxfeGxaMDY4RGt0dEQtR2k0akVZeTJPQm5wUDBKblUtbUFKcTlTcVZlUDBPZlh5U1h6NElSSlNFMHE2SFFtRThXWXdFT1FROUlwU1ptRlVQZTF5aERMTlVoYjlLaVpDVXI5dmFMRHVpOFVETFhxVTJmTzhfWElBU1QtakNTZVJfOWpPaUdCNWEzQ0dQRDV0LUQ4R1E?oc=5",
-          "date": "Sat, 02 Jan 2027 15:36:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة للأسر الأولى بالرعاية",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNb2RDUHdhc05qcENwWVFyaXNlamNoaG5HVE1keGZNMmxycUdIZncxbVkzak9hem1SS0c0Skw5b1U2Zm9DT0Uxby15Q0h2dUlPZHVoUDZhZkZFN2hKdnhIOFNoZDlzUHFRa2RXa1g5UzlOdlZtS2ZobFBYNWtzY2FWX3huVEx1alBZWnJ1bUIwWlNNQldFdmYtUExSZl9iMDRrYy1abEFqcG95UDZkbEZQTzduTzZSUFhOUDVWUGZJaEh4MUZjX0JrdEtIZmdzcHRWVHpHMVNvVEVGdFJERjV4OEFsTW9CMUtfaXl4cXhjdFhkeFM2MHcxTEVUNTlpSGI4Z1djQ2F1cXhrMEo5a1BmZFJyckxnMVdvTTdCRGR4SThVOHRkZjNYM19NZEl4TXktUnVQbWI2NnFVQmtjeE5wd3dyckRfTV9SWWdYVG45SEZQaGh0U3ZwdTI1c3lzamNxUFlIamtxQmZCX09fcEQ0ejFkcnZjNFdPSXN1Y0hqN0RMNDN5STJ3N1BNU1BIUF85SDZENzZPcDF5ZERrdmxwdmdfcXlBTzdRVUxKSXJLdmtyblpnQzhkenBfUkFrdGppYWFNVS1LVzBLZG9nUmNWYUhQTUNxa1VtWEQ2MjVoNUxKbDVYZWJreHJzV2xzb1VVeTVsQnQxcFMzNTZLVkdHV3U0Q0lKWnl2cXNoNzZVNklvVURQM29TWWdscFVmUnctcVdsTUlvbVRsVzdnY3dySkZxTzR1STJBMHg4?oc=5",
-          "date": "Sat, 02 Jan 2027 15:32:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJdjhDS0EwLXR2WFA0RzVSSnZxakhWOEdBbk1LQVdJUXQzMHJxdmducVdmQmkwRThTdU12Uk0zVkd2MDgza3A2ZTZIVzJFTFJ1WFl1WjIzQWR2WHUx?oc=5",
-          "date": "Sat, 02 Jan 2027 14:54:41 GMT"
-        },
-        {
-          "title": "إزالة 1200 متر من التعديات على الأراضي الزراعية في المنوفية (تفاصيل)",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90RkVhbGwzTFFhMmdrd01Pb2VQQ1NiUktrb3ROZnVmZXFEdF9DWnY5dmo5V3ZsN3ZhdGhQWDlsRkhndVltTVl5d0YtLUViS3M5UGdxaFdFQlQxc3FWNk5v?oc=5",
-          "date": "Sat, 02 Jan 2027 13:58:00 GMT"
         }
       ]
     },
@@ -229,18 +229,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6390.0,
-          "bid": 6362.0
+          "ask": 6423.0,
+          "bid": 6389.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5586.0,
-          "bid": 5561.0
+          "ask": 5616.0,
+          "bid": 5586.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4782.0,
-          "bid": 4762.0
+          "ask": 4800.0,
+          "bid": 4780.0
         }
       ]
     },
