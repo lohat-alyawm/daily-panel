@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:06:00+02:00",
+  "generatedAt": "2027-01-02T10:39:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "10:00",
+      "updated": "10:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · غيوم متفرقة"
+          "value": "16° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "10:06",
+      "updated": "10:39",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "10:06",
+      "updated": "10:39",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "10:06",
+      "updated": "10:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "نقل جثمان المزارع المقتول بالمنوفية إلى المشرحة لعرضه على الطب الشرعي",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nUi1rN3RYZEZVTUZoNGtTNFN3eFAxdDlxNXhkekZYdzhMUHJhUDBXY1ltRGJmWTdTMEQ5SWxWZFBONkRFU3c?oc=5",
+          "date": "Sat, 02 Jan 2027 08:23:24 GMT"
+        },
         {
           "title": "مش بيكمل خط سيره.. مواطن يوثق لحظة إجبار الركاب على النزول من سيارة أجرة في منتصف الطريق بالمنوفية",
           "src": "القاهرة 24",
@@ -208,12 +214,6 @@
           "src": "فيتو",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzb3VtOTdMdVhwZzE3Vy1oYThFRnZYcXlGaUxUWktqVkRER1ZkU1BHVVBuWmQ1bVlab1BDQjYxWHZ6RVRSU0RJ?oc=5",
           "date": "Fri, 01 Jan 2027 19:18:00 GMT"
-        },
-        {
-          "title": "اتهم مباحث الكهرباء بالظلم.. مفاجأة وراء محضر سرقة التيار لصاحب ورشة بالمنوفية",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nV1hza2VVM0J4SGRtU1hJaE8zR1VORUNKUFdXR2JiQjljOUJkTF9KSUN6STAydGZseHdNUEFNZUJOY0lHakd1dFlaX1VxMWh3cHdwR3pn?oc=5",
-          "date": "Fri, 01 Jan 2027 18:51:00 GMT"
         }
       ]
     },
@@ -224,13 +224,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6361.0,
-          "bid": 6338.0
+          "ask": 6358.0,
+          "bid": 6335.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5540.0
+          "ask": 5557.0,
+          "bid": 5537.0
         },
         {
           "k": "عيار ١٨",
