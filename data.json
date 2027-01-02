@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:39:09+02:00",
+  "generatedAt": "2027-01-02T15:06:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "14:30",
+      "updated": "15:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "14:39",
+      "updated": "15:06",
       "source": "Google News",
       "items": [
         {
@@ -97,12 +97,6 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcHRYNlJMWG8tdmpJLUxkSFp5Y3dKeEtqLTJiVF85dUc3bVBUTEVMckVZZV9TYkNCT3dBektWalFic0VpenMtbE9vYW1DR1ExcGRmN3R2SjdBZDgyUXRwdzF4RDZQMlpELXQwc2Z3dUJ6MTdCRWJIaGktUl9TbTVjU0tsVWljNk9ZQ0NPbzJhalY2UWNEZzZ5NUNPQlhYeGRFZUZRUDZDYkFJTVE2X3l1QWM2akJXb0ZzYmlCNVJySDVCZ2k2TUFKSTZmYnpjenZzYmgtSldOQXVBcUR1Z3VndkRWSEpZT2FIb1NSNFBIc0VtRTZNZzRDX2htdG5Yc3VzTWxDMnBrS3BoUVF5dDVmaDVyZUNfQlY5eUEwb3ZPZEc5b3RYZEd1LVhSSUFYbnRJLTNmd0wzb0FJNThaWWJQR3NzUUR1d1RjSEE?oc=5",
           "date": "Sat, 02 Jan 2027 08:48:33 GMT"
-        },
-        {
-          "title": "جمعية حماية المستهلك تؤكد تمسكها بانشاء مرجعية حكومية مستقلة",
-          "src": "وكالة الانباء الاردنية",
-          "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOWjAxcGt0UHlTRFBWZUo3SGh2TGpHZHV1UW12RUFqNHFNYkJXR3NuZlM2WDhybG9PczdacDFGeUw0RGdBS05lWXlwWURzbHgyYkFHdkNwRFAxSXlTLTJ4Y3FnZVl5NktKMjdCbS1tMnRqdHVYblJ0bmx0dW1PS3hOV2J1R2x1MUVBNEhLWWRCa1lvYmFHOHhYY3RZdlFpdEs1aUVQcy1NMHJVVDBELTYwMnFwdjNuYnVPazl1MDFyVVI0SzBVN3QxdzFpcXNpQk9RaVRyWFNvNERuQ1Z5QS1RSjdQT1diYk4xRUdKWS1OeDdLZndiY2Jxa2RTRDQyczVxVWRwUkc4UDRxa3FWR3YtRFpzY213OFFVUDVNVzNPdXZTY2E4MXNLVS1vX3FqLWpaWFVaTUs1MmU1dndFeHJwbGc0TFBIVm0tX2VwcDQ4V0xkdXBVMkV1M011djVqN2FKWUdqODdRRE80b1pMLUxUNnVrN2JTbUVxMzVrT3E2UF81M2VLeUFVSDE0bVdkVWhkQjM0RDVtZDhvcGFFVU9SVGdBeW4zUWxIWlNVSEhtUms5OGJhQjM4UzJwSDBudHNVZkNPeFo4RUNwV1EyUFBFT0JfeHZuejFZcWVWMk11TDVLNTFEOU1qX0dPblZZQ1VEWTliREo1YWU1YUdzWHdRV2drNzM?oc=5",
-          "date": "Fri, 01 Jan 2027 23:02:56 GMT"
         },
         {
           "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
@@ -127,14 +121,27 @@
           "src": "https://www.sabanew.net/",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14QXBnU2ZZWDVqWHVOaC1VV0V1R0p2b0JIWk1VLV83T0hTQTVSM2xzM0xwWF96OWs1Q0t3cHdsX2FMYnZ0Mjc5V2xrWUpScUts?oc=5",
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
+        },
+        {
+          "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
+          "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "14:39",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
+        {
+          "title": "غدًا.. بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا المصرية إلكترونيًا",
+          "src": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SSlYxWDhMQS1zSUh2UGNwTUV6MVp1QV9sTzMxaDJkX1VZSXI3VDdWSEdXRFprdVZNX2RFY0RHOWUwbHgtcVJFaWtUY2o?oc=5",
+          "date": "Sat, 02 Jan 2027 12:59:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم تنفي حذف مقررات البكالوريا المصرية",
           "src": "الهيئة الوطنية للإعلام",
@@ -167,19 +174,12 @@
           "src": "شبكة رؤية الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNcmdDWUNGU2hTV0xBX3R1b3ZadVM3MEdJSWQ3TTNVTzVvN0h0OTJUY0lRRHJxc3dBSWM0X25HOU9meTZJUEgzTWw1TTVMcmFpOHM3Z1lUSzk0OUFueVg5Z21iWGxmbVdDZzVhdE8zQUI0NU5Bc2ZaWkU2eWYxVTRjdlBBdWdQcXMyekxtY1NIVnc1MzFrWFZFWnlqMlp5ejhjak9ucDlqMlI2WXd1Zl9YQjJkNHpfdHhDVmdCSWlSYlBUVnItUnFNemJIaDloR0pEbm82LXZZXzdGUndBcndPdjVlTmptV2hUQUF5MVBLTDgyclZUdjVnaFFwMVpRSWJpTXdVeDBBa01YbmRkMWxKdXZDQ29lRGlpSHBHT05PRXppLTctZDhrdUFYYUhYTnZWWE5zdTFHQ3ZtZm1xdnM3NFlacw?oc=5",
           "date": "Sat, 02 Jan 2027 10:33:42 GMT"
-        },
-        {
-          "title": "التعليم تعلن موعد تسجيل استمارة الصف الثاني الثانوي بالبكالوريا المصرية 2027.. الرابط وآخر موعد للتقديم",
-          "src": "www.elzmannews.com",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0VF9oaE1EZVRVWFM1RUV2OWFSdFdWazBYbHZ5dDIybzRRbkJ2Y19GMVBHeHRpdUVZb0dCMWNoN25EUFlidU01Mw?oc=5",
-          "date": "Sat, 02 Jan 2027 09:50:43 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "14:39",
+      "updated": "15:07",
       "source": "Google News",
       "items": [
         {
@@ -237,8 +237,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4754.0,
-          "bid": 4734.0
+          "ask": 4779.0,
+          "bid": 4759.0
         }
       ]
     },
