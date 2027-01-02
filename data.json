@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:06:46+02:00",
+  "generatedAt": "2027-01-02T04:42:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "04:00",
+      "updated": "04:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · غيوم متفرقة"
+          "value": "8° · غايم"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "04:06",
+      "updated": "04:42",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "04:06",
+      "updated": "04:43",
       "source": "Google News",
       "items": [
         {
@@ -176,7 +176,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "04:06",
+      "updated": "04:43",
       "source": "Google News",
       "items": [
         {
@@ -224,13 +224,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6358.0,
-          "bid": 6335.0
+          "ask": 6371.0,
+          "bid": 6348.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5557.0,
-          "bid": 5537.0
+          "ask": 5570.0,
+          "bid": 5550.0
         },
         {
           "k": "عيار ١٨",
