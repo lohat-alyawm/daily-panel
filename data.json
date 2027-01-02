@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:04:50+02:00",
+  "generatedAt": "2027-01-02T13:27:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "13:00",
+      "updated": "13:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "13:04",
+      "updated": "13:27",
       "source": "Google News",
       "items": [
         {
@@ -118,8 +118,8 @@
         },
         {
           "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
-          "src": "sabanew.net",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlVKelVTU0hfUjZJSk54aDN0OFJJYXRLakpORFAxUkRfLTEtUXQtNXBXbHJRT0M1WnlIeUk3bF9UQ2x4aWVhRlV2WUhQSU1v?oc=5",
+          "src": "https://www.sabanew.net/",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14QXBnU2ZZWDVqWHVOaC1VV0V1R0p2b0JIWk1VLV83T0hTQTVSM2xzM0xwWF96OWs1Q0t3cHdsX2FMYnZ0Mjc5V2xrWUpScUts?oc=5",
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
         },
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "13:04",
+      "updated": "13:28",
       "source": "Google News",
       "items": [
         {
@@ -178,7 +178,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "13:04",
+      "updated": "13:28",
       "source": "Google News",
       "items": [
         {
@@ -226,18 +226,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6364.0,
-          "bid": 6341.0
+          "ask": 6370.0,
+          "bid": 6347.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5564.0,
-          "bid": 5544.0
+          "ask": 5555.0,
+          "bid": 5535.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4764.0,
-          "bid": 4747.0
+          "ask": 4768.0,
+          "bid": 4751.0
         }
       ]
     },
