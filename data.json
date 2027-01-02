@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:01:48+02:00",
+  "generatedAt": "2027-01-02T05:41:38+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "05:00",
+      "updated": "05:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · غايم"
+          "value": "8° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "05:01",
+      "updated": "05:41",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,15 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "05:01",
+      "updated": "05:41",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV2JxWmxQUUY4VE1jczN4Y0RQRi11OXhpMnBKOXkyTEtvVzNMUGRmVnprdXVDSlFJMWhRNFZpYjhqaFlwQml4WkZfRTgtLXVrTjhGVHdkMWU1S0VGQkE3TjdvSmF6NEZWOTBieWJkLVJrYnVxM1JQaF9uM2RuRFFIc085MWlVU29aem9GUml0YVBPM1cwRjYxbWIydEh6TEVVY2VpdFNfUEo1b0ZGMFV2eHpfRUFvYXVOS1RyOGxTWnBtNnhvZXdwM2VsZzE5Smg1WjdrYVk1Tmp3TEdJZXEyQnNTLUE1cXBnRkhfemNjMWl5SWlfRFhJbTRESk5mZkRpRk4xcVpnaDZsc3V6RUVZS0QzYmJtdngzOU5VejJneFRvMlFETTFtRlFrem5uaVRhNlZHWFRxenNuZzRVRUVDTEoyQTZsQXRjS0V5RlpLTUhna2tsT2o4eVJSTE1TbFdCUDZWX1FNdk9jSlE2d3ZuSUNXV0dZQXMyRVF0VjVhR3lWUTVZOEQxXzhNU3ZncTBtREF6SzVNeHBwVHBBdWMzRW5UX1ZUWnJNS2tyUFMtOXM4eFQ0X0dCbmpvbGFmd1ZTNXBUbjFpbFdaSE0xZlhUX25haDkwRXpzV2NqdnJNcEh6ak1XYWpCVGxLdXJwZzM5VXBFWmVHLWpCS3lWRjdZVldCZ3lsOXBzRzFYLUxvaTZwLXlfWWxnWWx3Q2oteWxSTGNsbFMyaXgwd041Sk9XQzFncmJ6XzNXUnA2WTg2WjUtQjhHQ1NIZlhwbTFNVm8?oc=5",
+          "date": "Fri, 01 Jan 2027 10:29:45 GMT"
+        },
         {
           "title": "مصريون يعوّلون على «المنح الجامعية» لتخفيف أعباء التعليم",
           "src": "الشرق الأوسط",
@@ -164,19 +170,12 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
-        },
-        {
-          "title": "استمارة البكالوريا المصرية 2027",
-          "src": "صوت الأمة",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
-          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "05:01",
+      "updated": "05:41",
       "source": "Google News",
       "items": [
         {
@@ -229,8 +228,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5570.0,
-          "bid": 5550.0
+          "ask": 5564.0,
+          "bid": 5544.0
         },
         {
           "k": "عيار ١٨",
