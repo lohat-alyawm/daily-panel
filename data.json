@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:03:47+02:00",
+  "generatedAt": "2027-01-02T19:28:27+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "19:00",
+      "updated": "19:15",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "19:03",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "19:03",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
         {
@@ -181,9 +181,15 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "19:03",
+      "updated": "19:28",
       "source": "Google News",
       "items": [
+        {
+          "title": "ضبط 117 كيلو لحوم فاسدة في أشمون بالمنوفية",
+          "src": "بوابة دار المعارف",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDX1EyMXpEYTRVY0tKZVk1RGhROUVXWmk4WTdZbUpMZ2ZZV3o0VHkyem80UkY0a3dyLUZ0RGNfdGV0RjRncU14U04xQVYydDhZVUE?oc=5",
+          "date": "Sat, 02 Jan 2027 17:17:29 GMT"
+        },
         {
           "title": "المنوفية تسلم عقود تمويل جديدة للمشروعات الصغيرة بالقرى",
           "src": "يلا بيزنس",
@@ -213,12 +219,6 @@
           "src": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PUjJhYWxwYWRKeHdRTUg3OHhQWnBTdnZnUUlMMk5lb2pralV5QjRZSy1qVWhSdW9jVHo4THdMcUxkQmVkcW9N?oc=5",
           "date": "Sat, 02 Jan 2027 16:27:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يلتقي المواطنين ويوجه بصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mZ3pGTkx1cnVTbXJaTFlfWGo3VW5SQkFOMUxBbDZnaktJQTVvcXhWRHpYVDcxbGdObi1iR1RDYVFZbWJ1TGc?oc=5",
-          "date": "Sat, 02 Jan 2027 16:11:45 GMT"
         }
       ]
     },
@@ -229,8 +229,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6423.0,
-          "bid": 6389.0
+          "ask": 6422.0,
+          "bid": 6388.0
         },
         {
           "k": "عيار ٢١",
@@ -239,8 +239,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4800.0,
-          "bid": 4780.0
+          "ask": 4809.0,
+          "bid": 4783.0
         }
       ]
     },
