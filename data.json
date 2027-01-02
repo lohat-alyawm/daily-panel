@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:31:54+02:00",
+  "generatedAt": "2027-01-02T17:06:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "16:00",
+      "updated": "17:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "20° · صافي تقريبًا"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -85,12 +85,11 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ],
-      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "16:31",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
         {
@@ -133,9 +132,16 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "16:32",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تعلن بدء تسجيل الاستمارة الإلكترونية لطلاب الصف الثاني الثانوي بنظام البكالوريا 2027",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi0wVBVV95cUxPaWtCQWwtS0YxUnlYeXRkcGNRSUpqcDJlVk5tNTNDclR0RmprU01XX0JfMHU5MXFRUzdCRWxkbURjUEpDTjZ5czdlM1Q1UXhNVHF5dUp5U1l0dmotWmVvckI3amxSZ203WHBJQzZYd0Zjak9NNk96MktBZnBab0Z1SWJ5ZVIzdXBxWnZNcXVCeVN2S0wydWdaZ0h6czhjV2V5V3JmeGNIemVIZTdIdkRaeEdNMER6cUZ5bkdmSVVPampxN1UzTU5wek5Ed3VqcFlObWl2TF9abVhYdGwtWUVsRUZjSHN6dncwNWgtNVlrbVpDWVFGa1V3T0cxQ2xQWFd0ZzZPMGtTY1VkdWJwZzB0TURucjQ1eFhxZzhTV2RQblgtNzE4dWNGM1NGellicEVDS2FpZ0xUNFFlT2xfS29xM04wWmNtSWc4X1ZNTEJmMi02TXgxUnFfZi04T0FZRW43d2dhOXExSXRmbjlyRDNGNjVzdG5CQjNRbE50M3ZPWFNkdC13VGhkU21kMDQzb1V5STZYckRFeWlMUTFlZjBTMWlJSjBkOGRILUZyMVE1M09IQ0pESGxBcXAyZWQ5NFNacVhkWENWc1VLWk9yR2tQYWNWYy1abVAwMk1USWF3M3hBZWJmV0l1dDBZZFQzUEVVUkQ4Z1B2bzdHbXoyVHZZc2hFbW5BM2FUU1JHMU1vX043NFMyeXBGZXFnNkpOa1NZdmhfRzgzcS1VM0U0Wi1rY01IdExGd3VnVVJnajN0UXIzaGFYWDVsTHVGQ3o1ODhTWlY3RmhrT1NIUk5VOHZJNWpEcnl5R0dFbk9YMXEzc2Q4VEhqRFppeDFtTGI1M3BhTFhXQ1JWRlFFLVpyQ2p3WnFodW9NSV9tTy0tMnE0eGF5MVJUM1g1elJ6ZDZQZ3dQZG84YmY4Q3E0WUFVOGxMYUJFd0xnQTlOZm5VdWVHZG9zNjQ?oc=5",
+          "date": "Sat, 02 Jan 2027 15:05:40 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "غدًا.. بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا المصرية إلكترونيًا",
           "src": "البوابة نيوز",
@@ -169,20 +175,20 @@
           "src": "الهيئة الوطنية للإعلام",
           "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOUXc1WnZUMVFZN3B6OG82dGlUdlRpYTk0bzZtMTZFZ3ZqNUhGbWpOUWxaWUNZNTF4WEwzM1J3cEZSM1hBUzR4LVRWY01WRjVGemNNVzFVR05lNGUxbjhXZGVwUlF4c1g0WXNmbU9IVmxVWVlZMFZDQTd1ZzZYbXYyOVFFS2ZoVndiVE1xV2pGazNYOHdXWlgwb1ZMdnJUUS1qcjFMbkI4S19odTdUcmxOTXZndEwzeFo2YmJqM0d0aXJ0OXlodXFOU3ZLbXdRanFXUXFTVmhTWldSZ2RyQWlhU2l1MDRZZW0ycTNfQUJ3Y1k4amdTN19LbkpuMzFrN2hyX05ialNQVmY5TTVLWUxNZmpDYzFTZ21uVTdIWm44Z0FXS3lSTXBJS0U3LUU0OXpBM3Vtb29YVkI3WHdCblVfY190QnA4SDdRY2FiTWVYWFFZeVdRNlFMTmJmM0pFdzNjYk01bHRZLUVON1JpdnRCVEpQS3ZwcG9EaWNCQXZRcGFQMjJuOVdnSGx2MV9pM2I0N0lVTjJuZzdxSEphVHcwSEhKN1p4dXdtaDN5WDF6cWNhdEN3Z3RnQnRNSGc1cU41RGVWbzZycFlkdU5IY1ZYcDZyWXQwWVk2TEtTNFh1RWZHakJoWlA1emo0dlM2TjhrRGpSQ2RFOXBBVXU4czZHYU1rMnhybGJMWE9udmtaOA?oc=5",
           "date": "Sat, 02 Jan 2027 10:50:00 GMT"
-        },
-        {
-          "title": "تسجيل استمارة الصف الثاني الثانوي بكالوريا 2027 في مصر.. رابط مباشر",
-          "src": "شبكة رؤية الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNcmdDWUNGU2hTV0xBX3R1b3ZadVM3MEdJSWQ3TTNVTzVvN0h0OTJUY0lRRHJxc3dBSWM0X25HOU9meTZJUEgzTWw1TTVMcmFpOHM3Z1lUSzk0OUFueVg5Z21iWGxmbVdDZzVhdE8zQUI0NU5Bc2ZaWkU2eWYxVTRjdlBBdWdQcXMyekxtY1NIVnc1MzFrWFZFWnlqMlp5ejhjak9ucDlqMlI2WXd1Zl9YQjJkNHpfdHhDVmdCSWlSYlBUVnItUnFNemJIaDloR0pEbm82LXZZXzdGUndBcndPdjVlTmptV2hUQUF5MVBLTDgyclZUdjVnaFFwMVpRSWJpTXdVeDBBa01YbmRkMWxKdXZDQ29lRGlpSHBHT05PRXppLTctZDhrdUFYYUhYTnZWWE5zdTFHQ3ZtZm1xdnM3NFlacw?oc=5",
-          "date": "Sat, 02 Jan 2027 10:33:42 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "16:32",
+      "updated": "17:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يوجه بصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJdjhDS0EwLXR2WFA0RzVSSnZxakhWOEdBbk1LQVdJUXQzMHJxdmducVdmQmkwRThTdU12Uk0zVkd2MDgza3A2ZTZIVzJFTFJ1WFl1WjIzQWR2WHUx?oc=5",
+          "date": "Sat, 02 Jan 2027 14:54:41 GMT"
+        },
         {
           "title": "إزالة 1200 متر من التعديات على الأراضي الزراعية في المنوفية (تفاصيل)",
           "src": "المصري اليوم",
@@ -212,12 +218,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMFppaUU1TjRqNkpXaXlkcVpscnRsV0VtcDZTNldLZ3NaRFU5N09lalBLUnEteGtqVmp1cDliOUhCRFduQWxiLUhxcW5KbmctZjZSLWdrTEJhU2E4Ty03c0hHRGRQaklZWjBDeWlHcGpFaU0wZUpubUdMZDltXzlVRHpiZUtadnNrRUFULVVFUTJ3ZnR5OGxwblB3Q3RmampDb3lIYTc5RGJLSEM2bkhXTXduTFMtbk1lLWdHT2lrYXU0SG1OSGRoc19NU2dCTW92dzJSaTNtb2YxU0l0LXJuTDhtS252UzFYWDlVTU56OUl1ZzAySVRoeHR2VmFWUEJQcFhlWjVUYWRmclVHRU9YcFVBS05sVXNvWkhRNnhRZzRXZ0tpLTlWUldmRU5HR3M4dGZrN0RxaHUzRHZfakFjbUZBck1OcTZBT2VIWkI3TGVGdkl4SHBqS3JNV3NRMVktQ3hzT0s5blVIZVp0RXRkREVJUkNwaHRNQ25JMlRn?oc=5",
           "date": "Sat, 02 Jan 2027 13:15:32 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVWNZZFQzVDBlb1BSSmU3aGZWUFVnRFlNdDdJMUstd2NHcDc2ZGZKY0NaYVJYZ3lJS3NrOC03Zjg1aWZSMlE?oc=5",
-          "date": "Sat, 02 Jan 2027 12:33:38 GMT"
         }
       ]
     },
@@ -228,18 +228,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6391.0,
-          "bid": 6363.0
+          "ask": 6381.0,
+          "bid": 6353.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5587.0,
-          "bid": 5562.0
+          "ask": 5577.0,
+          "bid": 5552.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4783.0,
-          "bid": 4763.0
+          "ask": 4773.0,
+          "bid": 4753.0
         }
       ]
     },
