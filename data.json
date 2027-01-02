@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:04:46+02:00",
+  "generatedAt": "2027-01-02T12:30:03+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "12:00",
+      "updated": "12:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "12:04",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "12:04",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
         {
@@ -179,9 +179,21 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "12:04",
+      "updated": "12:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "انهيار زوجة محمد سلامة المقتول بسبب خلافات على أرض زراعية بالمنوفية: ابني الصغير شاف أبوه وهو بيموت",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNbUloY2ZZYlRPdUNFbGVyalNkUGQ3S2xpZGlmSHRFdGdqSUxwbFFYdHJMcHVkTDJtSExjUFZvM1doUVNlclE?oc=5",
+          "date": "Sat, 02 Jan 2027 10:25:48 GMT"
+        },
+        {
+          "title": "49 مشروعًا لتطوير المستشفيات.. حصاد الجودة وسلامة المرضى في «صحة المنوفية» خلال 2026",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ad3RoZ1A4eGlHZV9VbW8tSGhXNDZrLUEtZXIwM1VLd0M3S0JxWGlrb05QRUVoUko0SnNnS2Z6SVFjZmh1bHpTQWxYX2xBblF5bTY5SnlhZEFwOVR6?oc=5",
+          "date": "Sat, 02 Jan 2027 10:14:49 GMT"
+        },
         {
           "title": "لقاء بجامعة المنوفية الأهلية لتعريف الطلاب بفرص الدراسة بجامعة لويفيل الأمريكية",
           "src": "بوابة الشروق",
@@ -195,12 +207,6 @@
           "date": "Sat, 02 Jan 2027 09:40:54 GMT"
         },
         {
-          "title": "محافظ المنوفية يؤكد ضرورة استمرار رصد أية مخالفات أو تعديات على الأراضي الزراعية وأملاك الدولة",
-          "src": "بوابة دار الهلال",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SdEo3YjlBWHpONFRKT1RoRXBUb3FaZDJFUGtHMmpiX0pvTThKSXZXRXZheElmUllZRHR0QXhGYjVjQ2RRaXNiMUhBUjl6TzhETnc?oc=5",
-          "date": "Sat, 02 Jan 2027 09:40:16 GMT"
-        },
-        {
           "title": "مات قدام ابنه.. القصة الكاملة لوفاة مزارع على يد صاحب الأرض بالمنوفية",
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSUN0UGJmLXhLT2JvVlMwRTFTd3BRbGtyMld3VzFmVmdkM1pUckQwejFxWEVrdk5sb1Z6Sk9FMW5IVWlZVWp3NUhVY2VRYWh5LW16YUtRQ1prTDRFV3JkVzFnTGItVWlQTTZOb2FKNnNrbUpFeC1YTmh5SjZDSzh3cmtGOWlBMl9yNXNXQTlwWlRRQmN6a3ZmOHo4Rzl3dUZ5aXc0RlI1RElCTXcxTVB0S09qcUljZkp1UXNUcFRmNEVUblkxbUdfOVNXcjUzZ1VsajMxQ1NtRkNSTTUybFk2UENILXVRMkRQRlp4VnpjcWVvcHZCRHFTVV9OWC1fWWpTS00wcGI4S0xGMlh3RUZqd25lOG8zVzBGVTRKZngzaWV3YU05Qms4dU1sVXc0MTVHTVJPeU9fY1QtUlljbjdmU2lfSnE0S2U2bXpPV1U0RlBzWkNsVUtYUjBETlBBOW4tOEZjUk5USQ?oc=5",
@@ -211,12 +217,6 @@
           "src": "مبتدا",
           "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNa0VOYW1UZGpWN3VOT25faXlmZ0hpWHFxSGZpbmNqY3lSOUFJOF9LakJ2elhwN2VJZEJSNmZva2ZjcnZSTVNOSXhNZnc2c3JLQVp5cW1OSW1RbGpHSy0zb185RlkwVnZjdWtidGYzNmpBcFAxUmZYdkFsbG1aMm5QOUE5ZnlBTWZxa2JKdFBrOHhrOEZ5OGg0WllJSGYyXzVtWTc4aWF5d1Z6MUJTMjBHaVVrbUYyNHlzVHRUNGJWc0dQVEVTcjh0RzZ0dm5CS1dzbGZlSzJFR3pIVXJ6Rk1ZdTNhNTYxY1ZzVkdKZUdzT3JtdERmTTFHeFJrdE1DMS1uUXJ3bWw1MGU4RDlLRjlFeFQzbEZyWUlnV1l2Nm9IOXl6MU9qVk9LN1dFbllhNEliZXU2dzY2MXBYN0JYYW04U2x0Tm1ZRUJPbDJGbmFCbzdRRU94dm5HVFBGOEdmR29NejVFaFV3d0Z6elhWamJVSHVEQUd4UTAxaWFIeDFFWHh3VExCckJ5d0JSd1FsV0lKM0NxeU1UNkdiT0ZKQkFjTkFHaUh4Y2dtVHJmNERxNA?oc=5",
           "date": "Sat, 02 Jan 2027 09:05:18 GMT"
-        },
-        {
-          "title": "أمن المنوفية يكثف جهوده لكشف ملابسات مصرع شاب بقرية الماي",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9keXhSeWVSYkY0UDZYbS0wdWZvYXFoX0EyRnRXQi1Jclc2Nzk5M1JBLW02SXlyblZSZXR5ZGxZckg0NGxkeWJJ?oc=5",
-          "date": "Sat, 02 Jan 2027 09:00:00 GMT"
         }
       ]
     },
@@ -227,13 +227,13 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6360.0,
-          "bid": 6337.0
+          "ask": 6364.0,
+          "bid": 6341.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5540.0
+          "ask": 5564.0,
+          "bid": 5544.0
         },
         {
           "k": "عيار ١٨",
