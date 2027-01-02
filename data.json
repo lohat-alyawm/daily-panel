@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:02:50+02:00",
+  "generatedAt": "2027-01-02T16:31:54+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -85,11 +85,12 @@
           "label": "بكرة (عظمى / صغرى)",
           "value": "20° / 8° · غيوم متفرقة"
         }
-      ]
+      ],
+      "carried": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "16:02",
+      "updated": "16:31",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +133,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "16:02",
+      "updated": "16:32",
       "source": "Google News",
       "items": [
         {
@@ -179,7 +180,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "16:02",
+      "updated": "16:32",
       "source": "Google News",
       "items": [
         {
