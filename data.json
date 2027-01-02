@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:41:38+02:00",
+  "generatedAt": "2027-01-02T06:06:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "05:30",
+      "updated": "06:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "05:41",
+      "updated": "06:06",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,16 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "05:41",
+      "updated": "06:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2ZYN3V6T0lvRTYydXZGZWhiT3Q0MTNSejc0V1liUmUydkZDaEdWU0xJVEthTE1wS09GVlVodlk5SEpwVTBpOTAzcUE2NkRaWGFHWTlIaDNHQ2Y1Vll2d2hhNW9VYzVjc1E0eEliSnVvMmpqQ2kza3pnbWRXd0R1NGp4ZjE5TFd1Y05jNW9Ub3ZSQlprZHF3ZTJGT2xKQ0ZYSHVpTHRSb3F0akV5NEc3YkhaUVNRelEwSzZqNjBBbnkxQzkwXzE5dWYwSVU4UE1OYUtHOHA1TVk3azVCV0h1bnY4QlVaTkhTVzVmN1Z6cmdSX3czaDVEYkU1RDFTVkhyOER4RWl3bGJuTkdsQS12OG8zWUNxVVFKQWdxbDctbnc1bmtaVGRxbFFHbTY2TzJ3UHNCZThTRUY2d01lZzlCVGdoSXlRSE5jLThFcQ?oc=5",
+          "date": "Fri, 01 Jan 2027 12:40:09 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
           "src": "الشرق الأوسط",
@@ -164,18 +171,12 @@
           "src": "بوابة دار المعارف",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
           "date": "Thu, 31 Dec 2026 12:40:51 GMT"
-        },
-        {
-          "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
-          "src": "Copts United",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
-          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "05:41",
+      "updated": "06:06",
       "source": "Google News",
       "items": [
         {
@@ -223,8 +224,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6371.0,
-          "bid": 6348.0
+          "ask": 6365.0,
+          "bid": 6342.0
         },
         {
           "k": "عيار ٢١",
@@ -233,8 +234,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4769.0,
-          "bid": 4752.0
+          "ask": 4763.0,
+          "bid": 4746.0
         }
       ]
     },
