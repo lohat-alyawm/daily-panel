@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:47:50+02:00",
+  "generatedAt": "2027-01-02T03:04:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "02:45",
+      "updated": "03:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -88,10 +88,16 @@
       ]
     },
     "cpa": {
-      "asOf": "2027-01-01",
-      "updated": "02:47",
+      "asOf": "2027-01-02",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "جمعية حماية المستهلك تؤكد تمسكها بانشاء مرجعية حكومية مستقلة",
+          "src": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOWjAxcGt0UHlTRFBWZUo3SGh2TGpHZHV1UW12RUFqNHFNYkJXR3NuZlM2WDhybG9PczdacDFGeUw0RGdBS05lWXlwWURzbHgyYkFHdkNwRFAxSXlTLTJ4Y3FnZVl5NktKMjdCbS1tMnRqdHVYblJ0bmx0dW1PS3hOV2J1R2x1MUVBNEhLWWRCa1lvYmFHOHhYY3RZdlFpdEs1aUVQcy1NMHJVVDBELTYwMnFwdjNuYnVPazl1MDFyVVI0SzBVN3QxdzFpcXNpQk9RaVRyWFNvNERuQ1Z5QS1RSjdQT1diYk4xRUdKWS1OeDdLZndiY2Jxa2RTRDQyczVxVWRwUkc4UDRxa3FWR3YtRFpzY213OFFVUDVNVzNPdXZTY2E4MXNLVS1vX3FqLWpaWFVaTUs1MmU1dndFeHJwbGc0TFBIVm0tX2VwcDQ4V0xkdXBVMkV1M011djVqN2FKWUdqODdRRE80b1pMLUxUNnVrN2JTbUVxMzVrT3E2UF81M2VLeUFVSDE0bVdkVWhkQjM0RDVtZDhvcGFFVU9SVGdBeW4zUWxIWlNVSEhtUms5OGJhQjM4UzJwSDBudHNVZkNPeFo4RUNwV1EyUFBFT0JfeHZuejFZcWVWMk11TDVLNTFEOU1qX0dPblZZQ1VEWTliREo1YWU1YUdzWHdRV2drNzM?oc=5",
+          "date": "Fri, 01 Jan 2027 23:02:56 GMT"
+        },
         {
           "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
           "src": "Hespress",
@@ -105,6 +111,12 @@
           "date": "Fri, 01 Jan 2027 16:52:38 GMT"
         },
         {
+          "title": "الدكتور الصيدلاني ياسر ميرغني عبد الرحمن: من أخلاقيات المهنة إلى ثقافة حماية المستهلك في السودان",
+          "src": "سودانايل",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
+          "date": "Fri, 01 Jan 2027 12:49:42 GMT"
+        },
+        {
           "title": "وزير الصناعة يبحث مع جمعية حماية المستهلك تطوير آليات العمل وتوسيع نطاق الرقابة على الأسواق",
           "src": "صحيفة الأيام عدن",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5QS14TlJLcGhJNWZ3QWZxaUlmM0tyRThOZjhNYjNqVmZPaktvNDJEdUM5VEpKSXhnbEs1NkJ5SHZCNlBWc0Q4TEZMNW9VRll3R0NlZGhNZ2RENHNnSzVF?oc=5",
@@ -115,24 +127,12 @@
           "src": "sabanew.net",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlVKelVTU0hfUjZJSk54aDN0OFJJYXRLakpORFAxUkRfLTEtUXQtNXBXbHJRT0M1WnlIeUk3bF9UQ2x4aWVhRlV2WUhQSU1v?oc=5",
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
-        },
-        {
-          "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:01 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
-          "src": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "02:47",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
         {
@@ -140,12 +140,6 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDZFU21ra3RHZmQ2Q29uSnRrQ3NhMnhRTzJ1c0FwaHpQandycnBlZmloX050Q05EUXpSRWRhLWxrRG15Z1FyYld1dk1xaWZSTldRVDJJdkN2ZHNGUTg4ZVItTXRiOERuaUhFWGxTN1RYamcwem0xcHRld0liYzJrczllTnFJMU9NTmhVc0pqNkxfZVhlNHh3S2N5LXNDRzZDXy1zWnpQNVhDcmZTbGR2U0dwN0QybmFRWFRrT21ZSnVEUnRtZlpUaDVSVWZtc2ZmbjIxRE1ENVVMRTYzbTVXQ0h2WlFCeVVHZ3lGX1JfZnpPc09lMGhmVVRHakhMU2trQmN3VGQ5T2tTdnlCREQ2V3liUEtYcXNhZTJ6V1N5SWZobzJXNGdUVU5LZU1zOVNaVWZ5TGFKUDNjQmR2WW80cUdWZDhwRFlrd1lVLThUMF9fT3BVSmN2Z214S0pNTjRnTVlQZXpLUjdGNVp0QklmMWdjSTlhOS1NR3lKWGVvdGl4WTJ0SGstOEcwTTdSR1RacTlFbzdwTkxLNFl1TGc0cGdWWVBqUDllZnBtTXc4a2NqbTg0cnRPQkUzWE40ZEFmMlJmM0xBeHRjUGF2WEhOcE12SmZ0Tllvb2VoUWpVTFI1Z0xicnpscEE5U1gxRHJ6TENGdW1sci05RTdNeTM1S1M4SkU0Uy1iVl94WU9YaVktR3l2Zjc4UWQ4SEdScU1RQzBKWGVIV0pQcDFLY1psZA?oc=5",
           "date": "Fri, 01 Jan 2027 14:07:57 GMT"
-        },
-        {
-          "title": "الجامعات الأهلية تُغيّر خريطة التعليم العالي في مصر",
-          "src": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPUmx6MGwwQ3VQYjBCckY4bEJVYldEZVNsdmlvcF9lUjIzS2JVSEpnS0JzLWNTUWlGM0hVdGZ2NXdSOVJiNzVUTjZVODd6S1YtUDVzYWJzazlib2VvN3JrQ2loZ29EbDVHVlluSVdnM1ltckIzb1o4eVJ5dkpYQ3pKdzA1clpZQ2gtdnRLOTFndUhwbW1WWEtMWjhVekRuWTI1ZWFHQU5TWGt2eXpuSktreXJTSkN0aXhaQzFFXzNVVjJDVkNRZDJxRWJkM2swdDItWC1IbEhxMEtzeG9zVWx5enJEeTg2TmZ4NUxlb3JXcFFaMzN4UFNSUktKM1RqYmRiazRWbXRxX0cwWkdaWldobmFHRUdEcldHZVJZVWFxTUMtTXA3akdPWWxVZEFTLXdaTGxKcFdsRGhKUWxjNlNyV2VObjVTWlNSVTF2eVZCN3VvRUl2N0xUcFYyMXFwM1ZpaHNqUGpjd3FoU3dxN2ZrdExWQTA0TDI2OHJXOHF2Qi1FWFlLMHoxSjJDZE5GdlpBVnVadG1vTnh2ZlRRQ2FqYi1uRzBUdTFIMjI0UUhLVm5Ca1NVYXhhR2RrTmhSZVZSN0xVc2xIR2lNSkdRN2FKdGw3dG1PbEZ5S3BUY0ltUlVTS3RnTjhVaHdUeV9zNkhrZVE5MW5XN0kyWTNHZ1llcU9FMklWNXAxUVlNSUZNdGJGb01PRk5FaEVZcnRYd1FobFYwNkl1dDRPRnRnTjMwNUwycXpwS21qQnBOdnJMTWVSU1EtUjh2MWdybE8yUFVIaHk1dG1LdVFVVlI2b3Y0dEFBVnJwMHM?oc=5",
-          "date": "Fri, 01 Jan 2027 10:18:55 GMT"
         },
         {
           "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
@@ -170,12 +164,19 @@
           "src": "Copts United",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
           "date": "Thu, 31 Dec 2026 10:45:20 GMT"
+        },
+        {
+          "title": "استمارة البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMW1DZjB3N0wyMGh4ci1sMjlUQk5SZmxMZzh3cDMzTzdqX25iM3NGNllzakZwM3V3bVMwNUlZLXFaNEJzMDJSZ1puN01Sa2UxSE02NWlUVWRkQXZoQ0ZhS0lDZzVQNk5Wa05NSDZvQ05HRWZFSi1udk1sSWlrTHpVbXpDN2FLZzdscjJFenNraEhaenh5UTlEWVJSbHR4Vk9yU2JNTUNXWmdNcmk1bUJvX3RaS0FIdXc0S2hEa3NZQ2x6OGNuVjN6bzh3UWFUQkR2RWg1UTJZX1NuakFZOGtHcmd4V25Ca055cXdfQUotZGpKc1Z5clBnenF0UkQ5S1ZnS3NZV2xUWWZkYUN1dmoxbXNvaDhWbkQta2lr?oc=5",
+          "date": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "02:47",
+      "updated": "03:04",
       "source": "Google News",
       "items": [
         {
@@ -228,13 +229,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5560.0,
-          "bid": 5540.0
+          "ask": 5568.0,
+          "bid": 5548.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4759.0,
-          "bid": 4742.0
+          "ask": 4767.0,
+          "bid": 4750.0
         }
       ]
     },
