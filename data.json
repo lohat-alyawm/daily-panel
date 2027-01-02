@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:06:06+02:00",
+  "generatedAt": "2027-01-02T14:39:09+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "14:00",
+      "updated": "14:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "14:06",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,16 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "14:06",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تنفي حذف مقررات البكالوريا المصرية",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPMl8xVTl4TGZQWV8ta0RRYmY0cTc4bVRmX3JDWmhjaW5QY2RLN1I2NnEwaUM1RGV4RWJGeXVaalBpQUFpUm5fRTNQTDBMcWhOSC1TdnVDMW5EcUhYSzZfSjl4V1hUc2dlSE9ENDlkSHZ2X08wbjJTWjZ4b0lLVWY1cDRRUVVxTXgtVEUyU3VTWVJCR2c5Q1ZCb0tPS3MtMlBxdzFWdFFzdFJjSUk0ZnZHa0Q1b0lyQnMxT19RejZDYU9QbjA1VkJpLUFBS2JRT1h4X3k1VHZBaDc5azFZam5ST09EcGFlR0c0eWJQYVNLazZ2WWlxMzM0YXhaRFE4N0RjS1lwN3o1TTV1Y2NTRi0yVWRUU1BtYVhCZXQ3cUx3Vk11N0NxQzctTWNYZ3dxemk0N0U0UkNPa0ZnMDQ1Zm5NMnQzWjdTamppR2hYUEJ0bW9qLW5SSUpPbzlmYlY0bS1LSlRFczhpblZDTjdicm00V3c5X2FNUU9OOUQweUgxY0ktb29oZDY4Nk5qUQ?oc=5",
+          "date": "Sat, 02 Jan 2027 12:28:00 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "بداية من غدٍ.. رابط تسجيل استمارة الصف الثاني الثانوي البكالوريا 2027 والأوراق المطلوبة",
           "src": "القاهرة 24",
@@ -167,21 +174,20 @@
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0VF9oaE1EZVRVWFM1RUV2OWFSdFdWazBYbHZ5dDIybzRRbkJ2Y19GMVBHeHRpdUVZb0dCMWNoN25EUFlidU01Mw?oc=5",
           "date": "Sat, 02 Jan 2027 09:50:43 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا 2027",
-          "src": "يلا بيزنس",
-          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPTjM4cUZqamFERHJRX1U5aDEweVJXQkdMd0RreUhvVWVoaTdDTmt4WlRIU3phS1dVVlZXQUlBZmI5NFNYYkNIdFU1UFp3VzJRUVdaNnhlZEN0d0xFZzFPdmh1Q21iWFhYSERMQWNhbnptWnV1Ui1FZm5WSm9GZGZiVzZyRFBXSmc2R2FFd0xMNl9uLVAzdGFYNUxRd2REcFdPQ2w4OTJ1YjVkUlZSeFpvMkxZdzNMMmxlOWN4WEg3aWRXYlY3VmltNXNRRXpROE1UbU5rS0FMWjZqdzhNaVBLeDBuZFY4aGRPY3c2d0ZIWmZCQ1JITzVxWlVfVXo2d25Tdm5pZHBLSFYtV2hCRy1NUmpSREpOSmtZMGNrZXIwMXFEUFFuOXlGbm1tc0s4V0pQWUxwSVlYOFpUYmlZM0ZydlluU0JteVBrSUhqbkxVbjRTenpELVoyOEktb0dOR2FJVGwwR1ctVlFQT3MzSExEZkVySzc2NThCQlpmcm13bw?oc=5",
-          "date": "Sat, 02 Jan 2027 09:38:59 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "14:06",
+      "updated": "14:39",
       "source": "Google News",
       "items": [
+        {
+          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن مشروع إقراض الأسر بالقرى",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVWNZZFQzVDBlb1BSSmU3aGZWUFVnRFlNdDdJMUstd2NHcDc2ZGZKY0NaYVJYZ3lJS3NrOC03Zjg1aWZSMlE?oc=5",
+          "date": "Sat, 02 Jan 2027 12:33:38 GMT"
+        },
         {
           "title": "نقل جثمان شاب إلى مشرحة مستشفى شبين الكوم التعليمي تحت تصرف النيابة العامة",
           "src": "صدى البلد",
@@ -195,6 +201,12 @@
           "date": "Sat, 02 Jan 2027 11:35:32 GMT"
         },
         {
+          "title": "شاكر السيد يشارك في مبادرة «دراجتك دخلك» ويستعد لتوسيعها بمحافظة المنوفية",
+          "src": "الاقتصادي نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObWtOSTRyc0tjOHRPUEk2ZzAxV2gzY2lSSmx5dWZLTWFmOU8wTlNiTkVUY3ZIZ0RESVJxT0FnSGhOc0paUGlrMGtRWklhb2lwWHBjN093aVdOY3pmRFROLXMzSk5kZWxfSy03aUlBZEZCVE9BQ2t3Wmx3SEk1SEppVnJzRW55VURfQUh1ZEEyZ0VTWGtubTRSdndnRW16anE3WFlfdXA4b1cwYkYwRk5PUkRFc2szME16dmZlQ01Jcndwbk9aTzZ3LWQzLTJCQWRUMFRUWnlKSXhZMTgtcWRfUGFCUmRrVFgyRF9VQ3hGRzczWl9NT19TcEJhV2duRlFENWZpQnplalJoa2NSUF8yVGFmX2lwdHFTZ0lFMEtYUXdZa0x4cVpXOGd3bko5eERMWGxBTThPNHdiTDdSQThPakNB?oc=5",
+          "date": "Sat, 02 Jan 2027 11:23:04 GMT"
+        },
+        {
           "title": "يوم ميلاده انتهى بمأساة.. تفاصيل مقتل شاب داخل أرضه أمام عيني طفله بالمنوفية",
           "src": "الوطن",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVjdvdUdPa3lYMnBRQWdweThCelNYVWZlRVpqN2hNRzd6ZHRVR1J5Uzg4TUpvNHowX2xoVkdTWUhKbXJwQjByTzlXb2I2Z2R6YVIxdmgtOG5MaUdT?oc=5",
@@ -205,18 +217,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pb3dXZUxsTEQ3WWpqRDgtbW5CaXltc0d5S2xVNzRzQ1U4ZGdZNmFrV1N1VEdWX3NKTzRyOW9sRjIyMjFmLV9MeU1aclRnbkxycXRTdzFn?oc=5",
           "date": "Sat, 02 Jan 2027 10:40:00 GMT"
-        },
-        {
-          "title": "انهيار زوجة محمد سلامة المقتول بسبب خلافات على أرض زراعية بالمنوفية: ابني الصغير شاف أبوه وهو بيموت",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNbUloY2ZZYlRPdUNFbGVyalNkUGQ3S2xpZGlmSHRFdGdqSUxwbFFYdHJMcHVkTDJtSExjUFZvM1doUVNlclE?oc=5",
-          "date": "Sat, 02 Jan 2027 10:25:48 GMT"
-        },
-        {
-          "title": "49 مشروعًا لتطوير المستشفيات.. حصاد الجودة وسلامة المرضى في «صحة المنوفية» خلال 2026",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ad3RoZ1A4eGlHZV9VbW8tSGhXNDZrLUEtZXIwM1VLd0M3S0JxWGlrb05QRUVoUko0SnNnS2Z6SVFjZmh1bHpTQWxYX2xBblF5bTY5SnlhZEFwOVR6?oc=5",
-          "date": "Sat, 02 Jan 2027 10:14:49 GMT"
         }
       ]
     },
@@ -227,18 +227,18 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6356.0,
-          "bid": 6333.0
+          "ask": 6381.0,
+          "bid": 6353.0
         },
         {
           "k": "عيار ٢١",
-          "ask": 5555.0,
-          "bid": 5530.0
+          "ask": 5580.0,
+          "bid": 5555.0
         },
         {
           "k": "عيار ١٨",
           "ask": 4754.0,
-          "bid": 4737.0
+          "bid": 4734.0
         }
       ]
     },
