@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:02:56+02:00",
+  "generatedAt": "2027-01-02T18:31:16+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,17 +69,17 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "18:00",
+      "updated": "18:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "16° · غيوم متفرقة"
+          "value": "16° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
-          "value": "20° / 7°"
+          "value": "21° / 7°"
         },
         {
           "label": "بكرة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "18:03",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "18:03",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
         {
@@ -181,9 +181,21 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "18:03",
+      "updated": "18:31",
       "source": "Google News",
       "items": [
+        {
+          "title": "صحة المنوفية تنفذ 49 مشروعًا لتحسين الأداء وسلامة المرضى خلال 2026",
+          "src": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PUjJhYWxwYWRKeHdRTUg3OHhQWnBTdnZnUUlMMk5lb2pralV5QjRZSy1qVWhSdW9jVHo4THdMcUxkQmVkcW9N?oc=5",
+          "date": "Sat, 02 Jan 2027 16:27:00 GMT"
+        },
+        {
+          "title": "محافظ المنوفية يلتقي المواطنين ويوجه بصرف مساعدات مالية وعينية لعدد من الحالات الإنسانية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mZ3pGTkx1cnVTbXJaTFlfWGo3VW5SQkFOMUxBbDZnaktJQTVvcXhWRHpYVDcxbGdObi1iR1RDYVFZbWJ1TGc?oc=5",
+          "date": "Sat, 02 Jan 2027 16:11:45 GMT"
+        },
         {
           "title": "الانتهاء من رصف طريق 98 الحربي بقطاع (طهواي - دلهمو) بالمنوفية",
           "src": "الهيئة الوطنية للإعلام",
@@ -207,18 +219,6 @@
           "src": "المصري اليوم",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90RkVhbGwzTFFhMmdrd01Pb2VQQ1NiUktrb3ROZnVmZXFEdF9DWnY5dmo5V3ZsN3ZhdGhQWDlsRkhndVltTVl5d0YtLUViS3M5UGdxaFdFQlQxc3FWNk5v?oc=5",
           "date": "Sat, 02 Jan 2027 13:58:00 GMT"
-        },
-        {
-          "title": "محافظ المنوفية يسلم عقود تمويل مشروعات صغيرة ضمن «إقراض الأسر» | صور",
-          "src": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlM3ZqRnY2cjk0Skg4d254MGpRbjAyMEZXakFtQmVMZkR5Q2JkWWVfcFZ2TU1GZE9lWWZLSFY4bmRTSXN3VUx1Mll0amNVa3RFUlRsX193?oc=5",
-          "date": "Sat, 02 Jan 2027 13:45:00 GMT"
-        },
-        {
-          "title": "حتى 50 ألف جنيه.. تسليم عقود تمويل مشروعات صغيرة للأسر بالقرى في المنوفية",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PSmx6cjhxQ2dBYlh3ZVVsVTAxM2J4TG5STFJ6SUNvQTBQcHloS1VTc1VCSWpFcnBRbWZ2Y3pnUzAwaEhsVlpOOWdvYno2TTctMHp2TjNTbWtqT1JFLXcw?oc=5",
-          "date": "Sat, 02 Jan 2027 13:42:00 GMT"
         }
       ]
     },
