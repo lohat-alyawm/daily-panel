@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:28:27+02:00",
+  "generatedAt": "2027-01-02T20:05:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "19:15",
+      "updated": "20:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "15° · صافي تقريبًا"
+          "value": "14° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,21 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "19:28",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
+        {
+          "title": "تنظيم سوق المكملات الغذائية.. شهادة تصنيف إجبارية وتوزيع حصري",
+          "src": "الموعد اليومي",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbFN6NzdhX3EyN3BITEFnYV9Gem1UZE9ZamEwcEMyUkM0OUQ0aVduUUVOUVpUbUx5UzhSd0pMdzRFT2tLRXBubEs1dzRmM2xMU0tqWURlVXUtZWVPSkJPdjZZeV9GQ2pqenFBTlNaWFhoMlNJT1B6ZDhGU1VlUFEtQ1RydTI2ZEpjMDVxbmJ0Y2Fwa2JqY2h0VkRnVjk1X3BMMGZEVkhtTHlZSk5abkhaWXNSZ0JDcjNNUEZSVUZxOHFZQ1BIbXZNQm16TWlhcGJ5WUdORFp1N05QS2tqZnRUNWVGLXFRQzYydno3WE1LQ3FRamw1MExwYlRxTkY3RVZuNWxTNlNpdGJiWWIwa0xsRjRvNUlZYVZndmpQZA?oc=5",
+          "date": "Sat, 02 Jan 2027 18:00:48 GMT"
+        },
+        {
+          "title": "ضبط طن من الفروج غير الصالح للاستهلاك البشري في ريف حماة",
+          "src": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNUHVFTUVIWm5wSE5ZZWo3LWN6UHQ4bTVxMWJTOW1pbXFlZlFENklvLUNvVjg2ODliUUFLdUxJc0l3M1dhVl92ZlBKY0ctWlE1aVRTbTRaV3I5dF9kZmh0c2NqNTRFXzJCeUJQUV96OVFnRHZubzdtOTNkVkVSb0N5U3FZSzBzdXd6bGswc19ncmFVaXJfb1NvSWFhNW9KWk1DYmRzTnRVWWRxSDVDV0EwZG1VWGRjb2pYS2JndnN1T084OVF1ZlVsRjFSSk5iaEZ4ekdvY1Q1Z2drR1NtbndNLTFFWmJ0VGhWY3JCNUlpTHV0aWJFOTJGMGo1cS01RHFVOGZGSzRkcnl3VHRja0RTdmt0ZVkwV3FKSXRVNDJvZG1uZ0RoNl9CN0hETEtYMG03cFNGdVNIWTVSTkstR2NhUTVqRjFNbVd0VWRLMHN3ckg3cFdZWnA2eVYwak9XV3BRZ084Q1hVazFmdEVYSDdQWmFHb041UFNVZ0xyc3JTRDY0c3FlWjJfaWNiT29YWXNYSGRBYmFrNmRUZ1J3RDd6WDVUNWIwX3JHcmNiUHZyRzJPYkNYcGfSAbsDQVVfeXFMTWxFbGFJMjNKdnBRdjNyMlpMUHNyYmRzNng1TmU0cVZfYnE0REtfckpyd1NqYUlPdzcyeDRublFueHlpUVhPQUlRZEZUT3B0T3ZvYXY3SHFhbTR6Nmx2Rk1XQTVvcUllc2JHOXl3aTZyczRwLTZycjhZZC1ZZjBKeThjR0Nxa08ydTVaMC1uejVMUWpsaXhzYjNycWVINkR6RjhvYV9WYk5YNDdnV2U3MTQ3ODJsWVFXd0IwaEdZWEVld1o1dXFyWWYzN1R2elQzOFc1a2xNU3JvcEhWdlRXaTZkQTNxd3V4ZHRmVE4zclRsbENwZnF5anhTRlI4TDFMRzN0aG1oODVpTVBUa09mV3JmWGRJSnRtOHpMaHVsanE1S0hHYkJGVll2SXRxYm50TXd3elg0OUN5WDFpVmtHUElZRjZLY055QUlZWmVqZUx3QUcycVQ5TmNxSm1aM0lLSGs3aWxhVWpOYVJvTHpfSUYxekQxLWZPTWE0clNwRVJieGE0UzZ0NXpYMDhpUHlfNnBhRVlCMVhnZjJPR2ZBT09QZnNaV0tocU43aVlhZWxhZUVDaGRWSGlXTGM?oc=5",
+          "date": "Sat, 02 Jan 2027 17:53:14 GMT"
+        },
         {
           "title": "حماية المستهلك تنفذ 105 آلاف زيارة خلال 2026",
           "src": "وكالة الرأي الفلسطينية -",
@@ -115,24 +127,12 @@
           "src": "سودانايل",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
           "date": "Fri, 01 Jan 2027 12:49:42 GMT"
-        },
-        {
-          "title": "وزير الصناعة يؤكد على اهمية اضطلاع جمعية حماية المستهلك بدورها في رصد حركة الأسواق وكشف الاختلالات السعرية",
-          "src": "https://www.sabanew.net/",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14QXBnU2ZZWDVqWHVOaC1VV0V1R0p2b0JIWk1VLV83T0hTQTVSM2xzM0xwWF96OWs1Q0t3cHdsX2FMYnZ0Mjc5V2xrWUpScUts?oc=5",
-          "date": "Thu, 31 Dec 2026 17:53:21 GMT"
-        },
-        {
-          "title": "«حماية المستهلك» تطلق برنامج «سفراء المستهلك» بمشاركة تتجاوز 300 شخص",
-          "src": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GY2dPbHVvVXZJMjlsVXhIRFVUSjQtTFI1djhLRlhJMU9lUmRicDFFWjF1YUw2c0ExS3FTdWlQLXJQSDg3UXlN?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:00 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "19:28",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
         {
@@ -181,7 +181,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "19:28",
+      "updated": "20:05",
       "source": "Google News",
       "items": [
         {
@@ -234,13 +234,13 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5616.0,
-          "bid": 5586.0
+          "ask": 5615.0,
+          "bid": 5585.0
         },
         {
           "k": "عيار ١٨",
-          "ask": 4809.0,
-          "bid": 4783.0
+          "ask": 4808.0,
+          "bid": 4782.0
         }
       ]
     },
