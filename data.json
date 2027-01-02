@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:38:21+02:00",
+  "generatedAt": "2027-01-02T08:04:45+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "07:30",
+      "updated": "08:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "8° · صافي تقريبًا"
+          "value": "9° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-01",
-      "updated": "07:38",
+      "updated": "08:04",
       "source": "Google News",
       "items": [
         {
@@ -132,7 +132,7 @@
     },
     "education": {
       "asOf": "2027-01-01",
-      "updated": "07:38",
+      "updated": "08:04",
       "source": "Google News",
       "items": [
         {
@@ -176,9 +176,15 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "07:38",
+      "updated": "08:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "مش بيكمل خط سيره.. مواطن يوثق لحظة إجبار الركاب على النزول من سيارة أجرة في منتصف الطريق بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCTldmd0hYQW0zY2RFM1dLeHlQVnlLTlZRSFJjNGdGYjdGTmdXVlZVT2hSLUFTM1ZEX2Znbll0OTByMzNvWkE?oc=5",
+          "date": "Sat, 02 Jan 2027 05:58:22 GMT"
+        },
         {
           "title": "لم يتحمل فراقها.. وفاة مسن بعد رحيل زوجته بأيام في المنوفية",
           "src": "القاهرة 24",
@@ -208,12 +214,6 @@
           "src": "بوابة الأهرام",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nV1hza2VVM0J4SGRtU1hJaE8zR1VORUNKUFdXR2JiQjljOUJkTF9KSUN6STAydGZseHdNUEFNZUJOY0lHakd1dFlaX1VxMWh3cHdwR3pn?oc=5",
           "date": "Fri, 01 Jan 2027 18:51:00 GMT"
-        },
-        {
-          "title": "أمن المنوفية يحقق في مصرع شخص بقرية الماي بشبين الكوم",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94UVN2Z0FGZXBpbnJDMnlRYXFFbjQyOWFacmZvdW14MmlHUFdvTlM5LS13NS1XVzFseXVoZFgwbWRNMldPTkE?oc=5",
-          "date": "Fri, 01 Jan 2027 18:20:31 GMT"
         }
       ]
     },
