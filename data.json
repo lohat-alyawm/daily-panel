@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:01:46+02:00",
+  "generatedAt": "2027-01-02T11:33:40+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "11:00",
+      "updated": "11:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "17° · غيوم متفرقة"
+          "value": "18° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "11:02",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
         {
@@ -97,6 +97,12 @@
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcHRYNlJMWG8tdmpJLUxkSFp5Y3dKeEtqLTJiVF85dUc3bVBUTEVMckVZZV9TYkNCT3dBektWalFic0VpenMtbE9vYW1DR1ExcGRmN3R2SjdBZDgyUXRwdzF4RDZQMlpELXQwc2Z3dUJ6MTdCRWJIaGktUl9TbTVjU0tsVWljNk9ZQ0NPbzJhalY2UWNEZzZ5NUNPQlhYeGRFZUZRUDZDYkFJTVE2X3l1QWM2akJXb0ZzYmlCNVJySDVCZ2k2TUFKSTZmYnpjenZzYmgtSldOQXVBcUR1Z3VndkRWSEpZT2FIb1NSNFBIc0VtRTZNZzRDX2htdG5Yc3VzTWxDMnBrS3BoUVF5dDVmaDVyZUNfQlY5eUEwb3ZPZEc5b3RYZEd1LVhSSUFYbnRJLTNmd0wzb0FJNThaWWJQR3NzUUR1d1RjSEE?oc=5",
           "date": "Sat, 02 Jan 2027 08:41:31 GMT"
+        },
+        {
+          "title": "جمعية حماية المستهلك تؤكد تمسكها بانشاء مرجعية حكومية مستقلة",
+          "src": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOWjAxcGt0UHlTRFBWZUo3SGh2TGpHZHV1UW12RUFqNHFNYkJXR3NuZlM2WDhybG9PczdacDFGeUw0RGdBS05lWXlwWURzbHgyYkFHdkNwRFAxSXlTLTJ4Y3FnZVl5NktKMjdCbS1tMnRqdHVYblJ0bmx0dW1PS3hOV2J1R2x1MUVBNEhLWWRCa1lvYmFHOHhYY3RZdlFpdEs1aUVQcy1NMHJVVDBELTYwMnFwdjNuYnVPazl1MDFyVVI0SzBVN3QxdzFpcXNpQk9RaVRyWFNvNERuQ1Z5QS1RSjdQT1diYk4xRUdKWS1OeDdLZndiY2Jxa2RTRDQyczVxVWRwUkc4UDRxa3FWR3YtRFpzY213OFFVUDVNVzNPdXZTY2E4MXNLVS1vX3FqLWpaWFVaTUs1MmU1dndFeHJwbGc0TFBIVm0tX2VwcDQ4V0xkdXBVMkV1M011djVqN2FKWUdqODdRRE80b1pMLUxUNnVrN2JTbUVxMzVrT3E2UF81M2VLeUFVSDE0bVdkVWhkQjM0RDVtZDhvcGFFVU9SVGdBeW4zUWxIWlNVSEhtUms5OGJhQjM4UzJwSDBudHNVZkNPeFo4RUNwV1EyUFBFT0JfeHZuejFZcWVWMk11TDVLNTFEOU1qX0dPblZZQ1VEWTliREo1YWU1YUdzWHdRV2drNzM?oc=5",
+          "date": "Fri, 01 Jan 2027 23:02:56 GMT"
         },
         {
           "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
@@ -121,20 +127,42 @@
           "src": "sabanew.net",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WlVKelVTU0hfUjZJSk54aDN0OFJJYXRLakpORFAxUkRfLTEtUXQtNXBXbHJRT0M1WnlIeUk3bF9UQ2x4aWVhRlV2WUhQSU1v?oc=5",
           "date": "Thu, 31 Dec 2026 17:53:21 GMT"
-        },
-        {
-          "title": "بالأرقام.. ماذا كشفت الرقابة التموينية في أسواق سوريا خلال 2026؟ | تقرير تفاعلي",
-          "src": "تلفزيون سوريا",
-          "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPbjd6bFVDS0U3T2JINWVpNDlwcWc3U3FSODZjZWVxY1V5STRMcHg5VGJfLU9EWmtUck5oRFRxbjBtSkxrX0Jya1FWdnZVRGxWN1NlNDh2ZHd6SnJfM2hzRVF4bXJBdHlNVmZLWHpnNW5rMHdzZmdkbW12QmdPMl84T0VULUg4aWFiX1FlX1owa3p1N3lidm1CczBlTDBpZWV5Y1FjMjR5d0xvWjZBcFBwTndJLWtiRlFoTXpHTWZqSE5RaVJ2ZjljSzYxeDY3VlFBVEowelgwcmNwMkJIdG9LeGdJSEJMSU1tbExOV25YZWZydGxQZ2oxQTZDZk56TGhlZzJXQUp2NnQ5OHZjUENLdmJyV3dZWGQzSmhpMV96OVRtZ3VjcV9QODVKdThrQWJhaGtmMW9iMjFJTEc1R25CUWZyS1k5b0dxY29mRml2dnhKLVBwaXVpaFl1M1B3VkkycEs1WHJjWmd3S2x1NFQwZ1NCR1NLUElPNTM2aXJwMVpUMklWenNsVUhEMWJVNFlfQnVGZXk4Y2lVRU5RdFZfU3pyRzg3LVhBV0ZUaklpd2VkUEV3ZjVocUVSOUh2QlFHWFZna0tzSGNIdDU2NnBZcU93bExNVnlyNXB3emZOWV9YU0M5SmM1MkNJeUVrdmpIOXRYZzN6dU5iM2xyNmVZNGdyTGN6TGhldXBRaDV1MGJXaWtLYXN2ZnFlM2tFcjhFOWVwMzBqZlhxaTBS0gGyBEFVX3lxTFBIYWctdko3Z1hYN0Q2MTh6Ym9YWW5fbzRVc21uQTh3Q3ZzSmhGdUxicVdrNjY0ZnpPZjltYUJwMlV3R1ZvTG1WWTlGc05mQ25HblhaTkh4SlNJYlFGTE93OV9sNDIxUXRWTnhtckVTbnNmTVRhNmV6bmtvbFFMeElBWlZ0SW00WjVPNkVOLTkyZnNxQU1KLS1BUTNJYkRZdGpNTWljYllCMlR2RWtzWGx1RVZkRkt5bXU3S2lueVlZNnZPak5nZVNhTFAwS2MyNGp2Z21QRWhZb1N2dlZaZy1EWndkbU10Q1h5T2syeWhmWTZOYnByRjgxMmZlVDZyMHdGUzlkYktkbWhQa0FPaFRIZlVVWXM5M1U3ZC03SjZ6UWl5UVRBMnQ4cDFOeDQ4XzA1bXVxU3R0MkxVTzNwUlYzNnJfd19TdVBVX283WlBHRXFBVmpJOERVTEliMFQtTGRWbEpwcVMtR1JxQWdJWXY0THh6MEdhS2l3c1RKM2Nua0FmdXFRZnFPMVlMU3dFekRjcllZcU85NnZKSnc5Mm5EV0FCdjZqSHU3d0V2bXU5cllXSmpSWGt4bXFpZWFCT1lYWDRsc2pmYWtIQ0JkRzZDTUZLemxiSXlFMmNiLWcwSDEzSFlBakg5UWZnVkV2Q1U0WVRDUFdYQ2xaU0pfWmRZQVl6bm50UEowRzdlTWNKOUFGaThLNnhsVVpTRTlwNlRFT05majdfX0pBS2xQZ2RRVUE?oc=5",
-          "date": "Thu, 31 Dec 2026 17:36:01 GMT"
         }
       ]
     },
     "education": {
-      "asOf": "2027-01-01",
-      "updated": "11:02",
+      "asOf": "2027-01-02",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "رابط تسجيل استمارة الصف الثاني الثانوي بالبكالوريا 2027.. التعليم تحدد الموعد النهائي",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbTVkOFlnbWZLaGMxNUxkQVFOM3dwSVJ6UU9sZ1dSbVNuZ1pfVUJmR1A4bHFGOG8tbmhUYkRCMEVfR0paM3Rkakk2Z3dvSDNnRWZDYWVaV25wZzUtLWdz?oc=5",
+          "date": "Sat, 02 Jan 2027 09:12:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "بدء تسجيل استمارة امتحانات البكالوريا للصف الثاني الثانوي 3 يناير.. آخر موعد 31 يناير",
+          "src": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rdW1QZ05yU3JkTGxLSno3dFI2cmFTancyYjdtUEhxUElVZVpMRl93aWY0dEVPTzhsczZFZzdoQVNybGtmTzI4bmpuY2JJS2xiaWlTd1N4UXNmM1gzU1BV?oc=5",
+          "date": "Sat, 02 Jan 2027 09:10:00 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا 2026/2027 غدا",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPY3Z4azRjZVVMY3B6VVlvT1NuUWQ5Vld1SFJ0UGhZcjU4bWNjNEl3c3YzX2Jlako4MnkyX0RNUUcwaFp6bW1hR1l0ZzRfU0FpQVI5TE9UYTRBYldxenYtRGpLdm1kR2VaaEpvV2FzRmI1RUhmeFRiY2NsV3dYWHhRc0tKeUlUMDRTeEpSNl9RTmREa3ZBd0tUeUpnUmZXOEc0TV9IdkQ5N2wyYkVNck9qSEo3LW9DRjZOeWxTWWE1YzlJdFFmNldKV3ZJTjc2MTVQWUJwRUpQdVZrWU52c001bGRucjJIR2hZakFPeGdyaDFGNzhqREkzZi0yUHhzSnRQWDFoN0dfd1BIcU5MX25SUW02MUMwcjVYNnBYSUtuRS1mR0kxbWV5ZTA4Z1B5bDRJQ04tWDJyZFdYSVo3ZWdtZFJYLTJlYUQ2enBRLWxyb0VfR3J3ZzJCcl9mQTVjVEdSV3laRXdnMXd1WUhDc1lsMjJ3M001Zl9iZWV3TVdoalJ1aThsSHpjNU1LNnljSFhPalhzMEZlZlNHcVp4R0NZWkZ0U0xvYjZTQ04xd3A0akRwMWIyaVEtQk45UGRBa0V4LU1Ld3ptSWRSSHF3M1BCbVNMNWhONEdFWnYzZHFoTzZKN3h0SzlBdTVqVjI5Rm16d0hZVlQ5TQ?oc=5",
+          "date": "Sat, 02 Jan 2027 09:01:09 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "نماذج امتحانات البكالوريا المصرية 2027",
+          "src": "صوت الأمة",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPb2ZYN3V6T0lvRTYydXZGZWhiT3Q0MTNSejc0V1liUmUydkZDaEdWU0xJVEthTE1wS09GVlVodlk5SEpwVTBpOTAzcUE2NkRaWGFHWTlIaDNHQ2Y1Vll2d2hhNW9VYzVjc1E0eEliSnVvMmpqQ2kza3pnbWRXd0R1NGp4ZjE5TFd1Y05jNW9Ub3ZSQlprZHF3ZTJGT2xKQ0ZYSHVpTHRSb3F0akV5NEc3YkhaUVNRelEwSzZqNjBBbnkxQzkwXzE5dWYwSVU4UE1OYUtHOHA1TVk3azVCV0h1bnY4QlVaTkhTVzVmN1Z6cmdSX3czaDVEYkU1RDFTVkhyOER4RWl3bGJuTkdsQS12OG8zWUNxVVFKQWdxbDctbnc1bmtaVGRxbFFHbTY2TzJ3UHNCZThTRUY2d01lZzlCVGdoSXlRSE5jLThFcQ?oc=5",
+          "date": "Fri, 01 Jan 2027 12:40:09 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "مصر: شكاوى متصاعدة من صعوبة مناهج التعليم الأساسي",
           "src": "الشرق الأوسط",
@@ -146,38 +174,20 @@
           "src": "الشرق الأوسط",
           "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPa2VYdjZRWVNXenVEb0JQdzJtTVJHZEdsYW5adjlVSEhxdGd5UDRobFFKekpMN1ktSHlJRGhrSmJZVkMwbDBkVU1OM2lRck4yT2o4cHZfZlhnVFJnbHdKNGtpOTM0M2wzcV9jUzJoVWdnVWJFVXhkTzhsZDNlRkExZmY0WUlfMW1uS2I4a29xNnBKczdNQ3Z5aHZjeDZMUWRPaXZNS21FYk1Ia3h3MVZxSjlLWUdteWpZTkp1Yk1Xb0x4cG83ZHU4Y3p4a0daa1lKU3lXd0E3V0hSelB4ZDNfN1BtYlhZbXNKN2pSMEdrUzlJcFNPUFV3WUt1QWVyRWdJaTlCREF0ZnduY2pHTzRGa09WQzB0MkpxOFRCQTlmTENkb1podGhPb0RuR1FSZ01YN1dUazRlVUFWNmtUSnVFZndwRjhjQnduWkc4QktqNnBEWU5VekRzZk00d2ppbldQb2lrU3lCWFNLOTNNVHpMWm02S3pFVkRaYWJGYzRNWTZibWg4Z1R5UldubFBqbDJkV3BGNDIxb3JaeTUxallFWnU5VENSa0JMa09CWVRfMDZJTVJlZ1FSdEJRdHdzR3hBWm4xMkJuY0gxRTRKYnUwWnRNaVBDdTRQZVNJVzJoa2xOMVR6M2Uzb2FEZEtCWl8wNlI4dVhnby05MFJRd0tWYU1kdno2MWl0MHlWa1FQa1czWXg1QkwzQzNiMjJudG9uajB1ZjI5eWs0Nk8xNHpNUzVlNExSUWQ3MHlydFhFZ0dOQjFQU0ZEMENvcVVZNkpGZDdCc2V4MkhlWUMxNnFtX2E0WXNGLWVYOVVHcmNqRE9INThOSjdKdUxXdk9pQmM?oc=5",
           "date": "Fri, 01 Jan 2027 09:50:55 GMT"
-        },
-        {
-          "title": "وزير التعليم يهنئ المعلمين والطلاب والشعب المصري بالعام الجديد 2027",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3UFRZemtCd0ZNS09hWWtpeUNsWEFUVExNQy10T280TTFNZXVrS3cxMzVTVlhtM3BsRjd2UnBIQlQ5QXVsNmdPeWsyZzZLbThIcmc?oc=5",
-          "date": "Thu, 31 Dec 2026 19:26:43 GMT"
-        },
-        {
-          "title": "وزير التعليم يهنئ الطلاب والمعلمين والشعب المصرى بالعام الميلادى الجديد",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVmtjVnFGTUc0UUVIamN6NVV3bE9QT0g1MHVwVVFrTElVTk9vSmhsTUlFUzhfRFB6YXBrZDBLc0Uyd3F1R01Xd2pmbFREaVA3Rzk0RGExZHQ5V2M3R3FmU3FjX0thaWNXU0ZqNEl1Skg1Y3hCLWF2YWVySU5uMXBUM3BBLXptTGdqT1p0U2JfZ0RENTBSRjN6NFpNSlJ0X2luUzJDdElGNHlJaVVMZVFNT01IQjJiaDFNbUU2V2NVRnpkUzEzTHFvbi1EWjhRZ1dIMDEtWUNVbWRpbTVCNTZPSElDVGZSOGw4d2NiQXBhSVdYWDgxVzQwVjJNZzN3ZHFGWU1GM2xpTlBXdHBQX2RwdXhwZjlzczJWdWIydURiMUVPNUlBcmJ4X3pGSFFQSTZOQUdOaWtYV3RfY1l0eUNOWmtMYmlLYzBBTHFpVTNIQVJwN1VUNnBtVXZGQ1ZHSkZCMHowd2g1OG5MdEFneU5scHprWjlBS2RwbEctRmNYMXVseDR5YVRLcnRuZi1qaXc3Vmw1VHc0VlVIWWp4VlVVM2NyaVozWDd5LUxMblM2MUhnTW0tVGxfYUtpNVl6ckFwMlFaS0sxV2kwdFFtWlJaVTFVUWhJLTBhOE1XejdwWUtKRFhydXVabFkyNE5tYzE4SDlYaXUzNVpROWkwWGZzYU1xRVU3empxZkVSVjRyLXJQX0diN3pVNV80ei1fMzk5SXVtcFNvZVdnbno4X2xMRkY5UmJBRlRLNDlBTUt3MkNQeFR0OEtzWS1n?oc=5",
-          "date": "Thu, 31 Dec 2026 17:58:21 GMT"
-        },
-        {
-          "title": "من الغذاء والدواء إلى التعليم.. حصاد الدعم المصري لقطاع غزة في 2026",
-          "src": "بوابة دار المعارف",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlMSXhSSW1WcG51OGhfTTVXY09CeE1pWFZtOUpnSnhJQUREOHc4bHNpNnMycWRTUG0tRkZtdkxiMDBDSHVOeEFOdEoxMDQ1YkE?oc=5",
-          "date": "Thu, 31 Dec 2026 12:40:51 GMT"
-        },
-        {
-          "title": "الأقباط متحدون - وزير التعليم العالى يترأس اجتماع مجلس إدارة الاتحاد الرياضي المصري للجامعات",
-          "src": "Copts United",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWWYtX1JTMTE0UFN6dmZCZTZZS0JxOEo4TndSQ3BvTTA2YXdnNjZvYjM5TUJHWExzb0FpVlNod1dkNzZrUk1aN05vazExUTM2S2MzczBTUEk0TFV3VGM5cXdfOXBGVkk?oc=5",
-          "date": "Thu, 31 Dec 2026 10:45:20 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "11:02",
+      "updated": "11:33",
       "source": "Google News",
       "items": [
+        {
+          "title": "المنوفية.. إزالة تعديات على 1200 متر من الأراضي الزراعية",
+          "src": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNa0VOYW1UZGpWN3VOT25faXlmZ0hpWHFxSGZpbmNqY3lSOUFJOF9LakJ2elhwN2VJZEJSNmZva2ZjcnZSTVNOSXhNZnc2c3JLQVp5cW1OSW1RbGpHSy0zb185RlkwVnZjdWtidGYzNmpBcFAxUmZYdkFsbG1aMm5QOUE5ZnlBTWZxa2JKdFBrOHhrOEZ5OGg0WllJSGYyXzVtWTc4aWF5d1Z6MUJTMjBHaVVrbUYyNHlzVHRUNGJWc0dQVEVTcjh0RzZ0dm5CS1dzbGZlSzJFR3pIVXJ6Rk1ZdTNhNTYxY1ZzVkdKZUdzT3JtdERmTTFHeFJrdE1DMS1uUXJ3bWw1MGU4RDlLRjlFeFQzbEZyWUlnV1l2Nm9IOXl6MU9qVk9LN1dFbllhNEliZXU2dzY2MXBYN0JYYW04U2x0Tm1ZRUJPbDJGbmFCbzdRRU94dm5HVFBGOEdmR29NejVFaFV3d0Z6elhWamJVSHVEQUd4UTAxaWFIeDFFWHh3VExCckJ5d0JSd1FsV0lKM0NxeU1UNkdiT0ZKQkFjTkFHaUh4Y2dtVHJmNERxNA?oc=5",
+          "date": "Sat, 02 Jan 2027 09:05:18 GMT"
+        },
         {
           "title": "أمن المنوفية يكثف جهوده لكشف ملابسات مصرع شاب بقرية الماي",
           "src": "صدى البلد",
@@ -207,12 +217,6 @@
           "src": "القاهرة 24",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tU1VKQXZpbkllRGVBSHF3Ym1sMDZKZVBlMUVPVUpvRF9mQXRuTE83NUJzZVZfUG5scV82OXQxRktFSGFXWnc?oc=5",
           "date": "Fri, 01 Jan 2027 21:25:24 GMT"
-        },
-        {
-          "title": "مقتل شخص طعنًا إثر خلاف على إيجار قطعة أرض بقرية الماي في المنوفية",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPbnBQVkdYWWVxRVNQMTdKd2RQZ2QzSHlUQTNrcGdZZWZmZW5LM2lLcFppQ3p6OVlWZHEyeTYyOC1TLWlJUUVEZEdwMERaT2JGZHBkdF9NNDJ1LXZqNWpxZ2ZTNTJONHdhTjB4NGVIa3RpUFE1dVpfUDM3alZnc3VGMTlLSzBWcHZlZWNOYmlTbTdRNnZrQ0hxbUpiZkxxai0xM0FZamQ3TUkxdEUtRkZXZmdvd243eWplTDdCRktPaVNEWXk3Nmd1SjhTb015ZkJNZkJTbGFyTXZzV21hSGliVWRTakhKUUg4em5iMTVVUlNWTHVOaW56d3hCQndjRkxSVFJLbnpNMUprTW9WTXdpQlBzSkcxcHJWU0xOQkxnRVB5VkZHMk5HdGx3WkxFcm14YzQtaWRuUkNCVENNZWU4UUtxUW5jRGpmREN6WG9aV1lud1hCV19VNzNmQ1dFeDlOLTJtbThndGxrT3ZvV3hXeTJTRDFrdGI3UUhBTE56d29VdW42U0FRWm43a0Z4QmpucTV2R0FRNUV2OUJjd2poT1VsaE96Ym9jakZFd2ZRWTZaZTFqMC1jcUFQWnRUQTNkeXVVeW10TXhZZnVWNFRSbWVqWkpuS1VaQTRlMmhhRzM3MlpOSElDUURFQk5NS1lZRE9JNjJkcmRsYmplOEQtSlZ5VzJRRnlvMFlaSG4xS1BuemVnTHJvQnE5bUp2OXMwTklXLW5WOFhHdm5yM0NV0gG0BEFVX3lxTE16WDZkSlVueWdoODRxakdKYnc0MFQxemJtbXZrdE91NmxEaDRRS3pfU0l4eHF5cmRvckNoT1FpRFNPSHU0by1KRDkwU0FKaXExcTFnRzZlSTFKdlIycWdmTGY5TS1LX3hjemVUMlY1UVFpUEJPRE4xc2N2NHNJWlQySWM3ajVGVU5EWFNUOHVURHVJLWtGMF9nYjNzODBuSEQxeTdzYXZVMExHSXRCZzJKeGRjOXI0RWNBek90RzRndlJaTGw0MFB2d1dubEloUUlwZzFYY25DLXU4dk5WZUNfa1NzOHppbmxKN0pub3pNeXFWSTFTY3ZrclppS2c4aTEzeHZkRWRCWXRldF9XZ3hrOE5ZNUkyblZmX3BDVkphNUJ3NlhvRWRZcWIwMFl5NDFEMWo1d0Vrc2h6UmxuR3B6Y3BEUlRKeWhzc1gyaU5JekhXemVLVFFQVzE4RFRXQ0hjNzk2NnpvWEl6cVRCOXFNbkxnbnB4Y3lFQTNhYkN0Y21FV3dGaWRvdnp3Zmo0dVpadFRXM29XS0FiMmhZNU1PUEFxaGRGNU9oUGNmancwTzlieWtEeDFxS3FGejV0cDZTY1J2ekpnRUNKRUxkeGJxZkxHMjB6ZjFaOEZjZ1NUNklpbzBnYnlycTU1UmN0YThMRE9vZVZHbGpINjJ3dk5ySk1Nb2NoMlItNWg5TDBjWG5fNTgyWmNhaVRCbDdpTUxxQnNmWlJYSHRVQl9BZzVubmxwVQ?oc=5",
-          "date": "Fri, 01 Jan 2027 19:33:47 GMT"
         }
       ]
     },
@@ -223,8 +227,8 @@
       "items": [
         {
           "k": "عيار ٢٤",
-          "ask": 6358.0,
-          "bid": 6335.0
+          "ask": 6366.0,
+          "bid": 6343.0
         },
         {
           "k": "عيار ٢١",
