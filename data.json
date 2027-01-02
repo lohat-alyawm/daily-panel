@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:30:03+02:00",
+  "generatedAt": "2027-01-02T13:04:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "12:30",
+      "updated": "13:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "19° · صافي تقريبًا"
+          "value": "20° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,14 +89,14 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "12:30",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
         {
           "title": "حماية المستهلك تنفذ 105 آلاف زيارة خلال 2026",
           "src": "وكالة الرأي الفلسطينية -",
           "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcHRYNlJMWG8tdmpJLUxkSFp5Y3dKeEtqLTJiVF85dUc3bVBUTEVMckVZZV9TYkNCT3dBektWalFic0VpenMtbE9vYW1DR1ExcGRmN3R2SjdBZDgyUXRwdzF4RDZQMlpELXQwc2Z3dUJ6MTdCRWJIaGktUl9TbTVjU0tsVWljNk9ZQ0NPbzJhalY2UWNEZzZ5NUNPQlhYeGRFZUZRUDZDYkFJTVE2X3l1QWM2akJXb0ZzYmlCNVJySDVCZ2k2TUFKSTZmYnpjenZzYmgtSldOQXVBcUR1Z3VndkRWSEpZT2FIb1NSNFBIc0VtRTZNZzRDX2htdG5Yc3VzTWxDMnBrS3BoUVF5dDVmaDVyZUNfQlY5eUEwb3ZPZEc5b3RYZEd1LVhSSUFYbnRJLTNmd0wzb0FJNThaWWJQR3NzUUR1d1RjSEE?oc=5",
-          "date": "Sat, 02 Jan 2027 08:41:31 GMT"
+          "date": "Sat, 02 Jan 2027 08:48:33 GMT"
         },
         {
           "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
@@ -132,14 +132,33 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "12:30",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "مصر تتوسع عالميًا في التعليم الجامعي لاستقطاب الطلاب الوافدين",
+          "src": "الهيئة الوطنية للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOUXc1WnZUMVFZN3B6OG82dGlUdlRpYTk0bzZtMTZFZ3ZqNUhGbWpOUWxaWUNZNTF4WEwzM1J3cEZSM1hBUzR4LVRWY01WRjVGemNNVzFVR05lNGUxbjhXZGVwUlF4c1g0WXNmbU9IVmxVWVlZMFZDQTd1ZzZYbXYyOVFFS2ZoVndiVE1xV2pGazNYOHdXWlgwb1ZMdnJUUS1qcjFMbkI4S19odTdUcmxOTXZndEwzeFo2YmJqM0d0aXJ0OXlodXFOU3ZLbXdRanFXUXFTVmhTWldSZ2RyQWlhU2l1MDRZZW0ycTNfQUJ3Y1k4amdTN19LbkpuMzFrN2hyX05ialNQVmY5TTVLWUxNZmpDYzFTZ21uVTdIWm44Z0FXS3lSTXBJS0U3LUU0OXpBM3Vtb29YVkI3WHdCblVfY190QnA4SDdRY2FiTWVYWFFZeVdRNlFMTmJmM0pFdzNjYk01bHRZLUVON1JpdnRCVEpQS3ZwcG9EaWNCQXZRcGFQMjJuOVdnSGx2MV9pM2I0N0lVTjJuZzdxSEphVHcwSEhKN1p4dXdtaDN5WDF6cWNhdEN3Z3RnQnRNSGc1cU41RGVWbzZycFlkdU5IY1ZYcDZyWXQwWVk2TEtTNFh1RWZHakJoWlA1emo0dlM2TjhrRGpSQ2RFOXBBVXU4czZHYU1rMnhybGJMWE9udmtaOA?oc=5",
+          "date": "Sat, 02 Jan 2027 10:50:00 GMT"
+        },
+        {
+          "title": "تسجيل استمارة الصف الثاني الثانوي بكالوريا 2027 في مصر.. رابط مباشر",
+          "src": "شبكة رؤية الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNcmdDWUNGU2hTV0xBX3R1b3ZadVM3MEdJSWQ3TTNVTzVvN0h0OTJUY0lRRHJxc3dBSWM0X25HOU9meTZJUEgzTWw1TTVMcmFpOHM3Z1lUSzk0OUFueVg5Z21iWGxmbVdDZzVhdE8zQUI0NU5Bc2ZaWkU2eWYxVTRjdlBBdWdQcXMyekxtY1NIVnc1MzFrWFZFWnlqMlp5ejhjak9ucDlqMlI2WXd1Zl9YQjJkNHpfdHhDVmdCSWlSYlBUVnItUnFNemJIaDloR0pEbm82LXZZXzdGUndBcndPdjVlTmptV2hUQUF5MVBLTDgyclZUdjVnaFFwMVpRSWJpTXdVeDBBa01YbmRkMWxKdXZDQ29lRGlpSHBHT05PRXppLTctZDhrdUFYYUhYTnZWWE5zdTFHQ3ZtZm1xdnM3NFlacw?oc=5",
+          "date": "Sat, 02 Jan 2027 10:33:42 GMT"
+        },
         {
           "title": "بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا 2027",
           "src": "يلا بيزنس",
           "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPTjM4cUZqamFERHJRX1U5aDEweVJXQkdMd0RreUhvVWVoaTdDTmt4WlRIU3phS1dVVlZXQUlBZmI5NFNYYkNIdFU1UFp3VzJRUVdaNnhlZEN0d0xFZzFPdmh1Q21iWFhYSERMQWNhbnptWnV1Ui1FZm5WSm9GZGZiVzZyRFBXSmc2R2FFd0xMNl9uLVAzdGFYNUxRd2REcFdPQ2w4OTJ1YjVkUlZSeFpvMkxZdzNMMmxlOWN4WEg3aWRXYlY3VmltNXNRRXpROE1UbU5rS0FMWjZqdzhNaVBLeDBuZFY4aGRPY3c2d0ZIWmZCQ1JITzVxWlVfVXo2d25Tdm5pZHBLSFYtV2hCRy1NUmpSREpOSmtZMGNrZXIwMXFEUFFuOXlGbm1tc0s4V0pQWUxwSVlYOFpUYmlZM0ZydlluU0JteVBrSUhqbkxVbjRTenpELVoyOEktb0dOR2FJVGwwR1ctVlFQT3MzSExEZkVySzc2NThCQlpmcm13bw?oc=5",
           "date": "Sat, 02 Jan 2027 09:38:59 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "التعليم تعلن بدء تسجيل استمارة الصف الثاني الثانوي بنظام البكالوريا غدا",
+          "src": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPbmFJcS1YcG43TGxLV212YkpoSzdhMmFOSllIQ3p4Ty05NFRJVDN0cVNkSm04X211Q2hXUDZXd1g0WUctU3ZHaUptRmRRUGppbTc0MGJQSXVwelRGZVVWV2xGQVVwenhmRGEzSi1fZ0s4OUpndW42Q1pUVnoyVTkxUnNja3lkdldpLUhKUEZ6RGxVRzNsd3c4cGVkVEIwbHZCU3IxY3J0eFdQcmpETm5wNll3ekJFTVRHUjhJbDFKMWpCSF9GNDhTeUhaaTRMc3JEeU9tQTVzbU90OWxLY1duLVJTUFNGREJwNS1VLW5fZ1MzM2dJdVF4SlU0OTJnUTBwSldVNmRHSm1zeUNZclZiSWtTLXdWWHFHYUdtdnJpWHdEQ2JUTk9zS0YwTUwwcmo1Zmlra2pDVzZQRE9ncVBla1J5RF91SDJDdVREamVtWmQ4WHpTN0ZLZ3VRVkh6LUxKaHR4Y3JMQldORzR1MWhMN0tadTJqU3BoeHlyUk1pY2dJQ3FtaXcyQmhXMjdNaWpIOEJwdnk5ODI5N2VkRDVMWlFjTEtDZU14RnFNZjhpbV82aVltenFTUVNPbERWR2dwdFV3M014dXBTcFg1MU84LW9tSG9sakJVZU9aRk05ZWlHY0MwM0Jzc20xbjR0VUFiLWM4dVM0dUdLd1BuNDJKUXpYaW9oWlQtNF9RRjdwRFNqZW5NM1NrdkIyWWlEVThKVjVqWXBHaWxjRFVveFdlZFhkOUxxVXpGSmgwYWpwOVgydjM4WmlvZlJDRG5femJvejNJ?oc=5",
+          "date": "Sat, 02 Jan 2027 09:36:12 GMT",
           "tag": "بكالوريا"
         },
         {
@@ -154,34 +173,26 @@
           "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxNX2NLYmt1dVFsakZRaFdMM3RvcFJPWktWTGFCbmRXUnM3M1R5VVBIVzZsbkNFdGpRS3plckJ6Y1M0V0d2STNldVVIcDZJV05LbmtEVTNIZjJ1WHpLWFVnLUtBNkhoWkJGVm1jdnFkbEluZ3NTVjNLUjQzbFdXdnRNQi1zWGlkbzF1eG9JMkgzLWxrQ29hbFhBak9EOUI4RWZBWVl0M19lcDJMVmpmalRpVlFFbnRrQXZIQjhmbkNXcm04VWN5RHhTOHAzdlpQdDl0WXFVQzlWX0JyWFJYTC05ZVE1YUlLaHlVa1NfNW9wTWN2ZFpVdm55NEhCUkRkNjVoeEpORHU3SThBOVZSVXVJaXRmOU9YcDgxbmNvbG9rVE91Z212c1lKWGZCZndQSmpCV1p5NFA1WEdJR29WVW1KaUVHUGVsNWdpUXNONmxNYzhXbER3MTN4elNwQ29seEcyOWp2Q1NnZGs2S0VoRUVFTHAxOWR6a19KOHZrOTJ3ZXFjd0dPWjZtVndwREJsOXBTVGZ2T1lHM0F2T0NaMWd6aFN5cVd3d2tyV3Q4aWJ2dFc1YkVaa3g4OHIxX2llWDN4Q0IyRVFMcFc1TTNZMm5sVUJJUWR0TTl6U2tCNDNBOEoyR1UzcHRITUNHTHVIeUNIaldxVXA4MEY1S0hDc0ZJdHJVa0dlYV9xZEludmpiU01EbzNuaUs1Y3JxWmlMVkhoQk1lQXIxS19pUERvZjNhN1hnbXl3X2Q1dWc?oc=5",
           "date": "Sat, 02 Jan 2027 09:30:15 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "رابط تسجيل استمارة الصف الثاني الثانوي بالبكالوريا 2027.. التعليم تحدد الموعد النهائي",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbTVkOFlnbWZLaGMxNUxkQVFOM3dwSVJ6UU9sZ1dSbVNuZ1pfVUJmR1A4bHFGOG8tbmhUYkRCMEVfR0paM3Rkakk2Z3dvSDNnRWZDYWVaV25wZzUtLWdz?oc=5",
-          "date": "Sat, 02 Jan 2027 09:12:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "بدء تسجيل استمارة امتحانات البكالوريا للصف الثاني الثانوي 3 يناير.. آخر موعد 31 يناير",
-          "src": "المصري اليوم",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rdW1QZ05yU3JkTGxLSno3dFI2cmFTancyYjdtUEhxUElVZVpMRl93aWY0dEVPTzhsczZFZzdoQVNybGtmTzI4bmpuY2JJS2xiaWlTd1N4UXNmM1gzU1BV?oc=5",
-          "date": "Sat, 02 Jan 2027 09:10:00 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "«التعليم» تعلن بدء تسجيل الاستمارة الإلكترونية لطلاب الصف الثاني بكالوريا غدا | عاجل",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5USkRxdjZFU0tsZDRROWluX2dITDJIU1BsRElQeS0tZ1pWamNQQ25pZGtoMjNabWExS3MyN0otUUdpVnNIWmMyT0FONlFiLXBhTWdKOV83b29ibVF5?oc=5",
-          "date": "Sat, 02 Jan 2027 08:58:05 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "12:30",
+      "updated": "13:04",
       "source": "Google News",
       "items": [
+        {
+          "title": "يوم ميلاده انتهى بمأساة.. تفاصيل مقتل شاب داخل أرضه أمام عيني طفله بالمنوفية",
+          "src": "الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVjdvdUdPa3lYMnBRQWdweThCelNYVWZlRVpqN2hNRzd6ZHRVR1J5Uzg4TUpvNHowX2xoVkdTWUhKbXJwQjByTzlXb2I2Z2R6YVIxdmgtOG5MaUdT?oc=5",
+          "date": "Sat, 02 Jan 2027 10:58:24 GMT"
+        },
+        {
+          "title": "تنفيذ إزالات فورية لتعديات على الأراضي الزراعية والمتغيرات المكانية بأربعة مراكز في المنوفية|صور",
+          "src": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Pb3dXZUxsTEQ3WWpqRDgtbW5CaXltc0d5S2xVNzRzQ1U4ZGdZNmFrV1N1VEdWX3NKTzRyOW9sRjIyMjFmLV9MeU1aclRnbkxycXRTdzFn?oc=5",
+          "date": "Sat, 02 Jan 2027 10:40:00 GMT"
+        },
         {
           "title": "انهيار زوجة محمد سلامة المقتول بسبب خلافات على أرض زراعية بالمنوفية: ابني الصغير شاف أبوه وهو بيموت",
           "src": "القاهرة 24",
@@ -205,18 +216,6 @@
           "src": "أهل مصر",
           "url": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxNT280alBGS0xuSExqenZtNFZraXg2Wl9DZkU2djRmQUVyQ19xdnluV3NWNmpPVjR6SHZYeEwzb0FNR3czelFJdnRISUFWZmpXRjlpSlZqcmltTVcyM082b2wza1RWV29PSERoMkhfaHF2aElKbVFGQVlxaVJHTVhCaWk0MWpoV0FlZ2lSTXVsM1hhNGU1TVJHMnhrRkJYWW44SlJ6OXp2cUF0N2lnbEFLYThzdGpoMkNWZjZxZWxQdjBsRU1HZ1NBaTV5T3dYc1E2dHBEdGJJNXhMNHdFci1YMEoxRjYwMXZhYXBfVVFXTWl3eWZocWhxWTZkblZHVWNpX1BHRXlkWHU3cmdaZFBLU2JqMlRyUVVteXcyTWJQSmhfVE9xX2tFZ0w0OTd3VUI4ckpVdGYtU1J6SlVGMHdSQUNwNjZPemFLRUdwSnhJbVhtaG5HUVpBeThZTXRCM1h0N19fQ0Y4dk9FcVdLSmxOMmlKTXdkdGZWUGkyUEZiVEVQanZMNW9oU0ZDRFVkN2lUb3FrY0dPbXhYTFFqb2VJR0xORV9FY3hrWkNDRlE0S0RPbHlpTFZ5NUw3UVBZbzVfLTdmcUZJaklraFlwT2hGRnZmV2hOMU1IWnBILW5OVlR0c0ZRVFZRUlRsY2ZUMklJZi1mZ0ExZHY4RWNHV19ma3pTUmFrdGM2WFFnMDd5UGxLYmp2ZXBqVlA4ZmtSWVNpSGgxc2E1S0N1SUZXaWFNUU1kY1VvX1pYZ3NndDU3M0xJc01MLXpSYXFiZE5DVmNGNGVJWnphYzFMZlRJU2hZWVNEUmlvTjRwcHNJdFloSWNsT1NkcVJaR0c5T3NSZmtSS1VGNWUxcTU1TVNtUnhRVmRWWkFLWmRKeHhQaS1RekE3bndGNk9yNk00bHVoTW9Rd0Z5VmJCN0ROLVVHeDZLcEpTdGR0OEJNdHR6NzJOWjdqVFNHbTlOeGEyV1NyVEFnSGJqVTlTeVF2RHNGWHdkZW5wUEJXbVlfcXdoUVFiX2xtUkZ3OUZMendVXzYxYXFKaW5NbnV2dzhQRzB3TV83TEM2QlNONm1mWXRMQjJrYWtqWTZ2d3NFSWtjSGU2MmNDMlAxVkl6RGk?oc=5",
           "date": "Sat, 02 Jan 2027 09:40:54 GMT"
-        },
-        {
-          "title": "مات قدام ابنه.. القصة الكاملة لوفاة مزارع على يد صاحب الأرض بالمنوفية",
-          "src": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSUN0UGJmLXhLT2JvVlMwRTFTd3BRbGtyMld3VzFmVmdkM1pUckQwejFxWEVrdk5sb1Z6Sk9FMW5IVWlZVWp3NUhVY2VRYWh5LW16YUtRQ1prTDRFV3JkVzFnTGItVWlQTTZOb2FKNnNrbUpFeC1YTmh5SjZDSzh3cmtGOWlBMl9yNXNXQTlwWlRRQmN6a3ZmOHo4Rzl3dUZ5aXc0RlI1RElCTXcxTVB0S09qcUljZkp1UXNUcFRmNEVUblkxbUdfOVNXcjUzZ1VsajMxQ1NtRkNSTTUybFk2UENILXVRMkRQRlp4VnpjcWVvcHZCRHFTVV9OWC1fWWpTS00wcGI4S0xGMlh3RUZqd25lOG8zVzBGVTRKZngzaWV3YU05Qms4dU1sVXc0MTVHTVJPeU9fY1QtUlljbjdmU2lfSnE0S2U2bXpPV1U0RlBzWkNsVUtYUjBETlBBOW4tOEZjUk5USQ?oc=5",
-          "date": "Sat, 02 Jan 2027 09:35:35 GMT"
-        },
-        {
-          "title": "المنوفية.. إزالة تعديات على 1200 متر من الأراضي الزراعية",
-          "src": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNa0VOYW1UZGpWN3VOT25faXlmZ0hpWHFxSGZpbmNqY3lSOUFJOF9LakJ2elhwN2VJZEJSNmZva2ZjcnZSTVNOSXhNZnc2c3JLQVp5cW1OSW1RbGpHSy0zb185RlkwVnZjdWtidGYzNmpBcFAxUmZYdkFsbG1aMm5QOUE5ZnlBTWZxa2JKdFBrOHhrOEZ5OGg0WllJSGYyXzVtWTc4aWF5d1Z6MUJTMjBHaVVrbUYyNHlzVHRUNGJWc0dQVEVTcjh0RzZ0dm5CS1dzbGZlSzJFR3pIVXJ6Rk1ZdTNhNTYxY1ZzVkdKZUdzT3JtdERmTTFHeFJrdE1DMS1uUXJ3bWw1MGU4RDlLRjlFeFQzbEZyWUlnV1l2Nm9IOXl6MU9qVk9LN1dFbllhNEliZXU2dzY2MXBYN0JYYW04U2x0Tm1ZRUJPbDJGbmFCbzdRRU94dm5HVFBGOEdmR29NejVFaFV3d0Z6elhWamJVSHVEQUd4UTAxaWFIeDFFWHh3VExCckJ5d0JSd1FsV0lKM0NxeU1UNkdiT0ZKQkFjTkFHaUh4Y2dtVHJmNERxNA?oc=5",
-          "date": "Sat, 02 Jan 2027 09:05:18 GMT"
         }
       ]
     },
@@ -237,8 +236,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4760.0,
-          "bid": 4743.0
+          "ask": 4764.0,
+          "bid": 4747.0
         }
       ]
     },
