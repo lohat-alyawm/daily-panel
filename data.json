@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:36:27+02:00",
+  "generatedAt": "2027-01-02T21:06:46+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "20:30",
+      "updated": "21:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "13° · صافي تقريبًا"
+          "value": "12° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,9 +89,15 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "20:36",
+      "updated": "21:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "السيارات المستعملة تتصدر شكاوى المستهلكين في Quebec خلال 2026",
+          "src": "arabcanadanews.ca",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSXZUUndfQTRXT0c0RkNHd0h5emYwOEtSY25BUExlQVZZYXdTNkVITlJBaTBtLWk0Nl9hTDJJdUNZeVRYRWtFdTB1TmhETy1TeUo1YU1taEM5QXFqMjg1SmlBZmxXaWFQYWZDYkU1cGoxQkRHMDBqQnhHMGxVNkV2MS0xRW9VZjRIclp2N2FwaHIzWU9sX0RDeTBxeWM?oc=5",
+          "date": "Sat, 02 Jan 2027 18:48:03 GMT"
+        },
         {
           "title": "تنظيم سوق المكملات الغذائية.. شهادة تصنيف إجبارية وتوزيع حصري",
           "src": "الموعد اليومي",
@@ -111,28 +117,22 @@
           "date": "Sat, 02 Jan 2027 08:48:33 GMT"
         },
         {
-          "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
-          "src": "Hespress",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTkNsdVNYWllIOWtKZ2JPM0xDTlFSb3B0Z2JfM1JRZE5hMENSTjhQSERDd1g1Vy01cW1JWV8xdlpvNVJVeUlUb2F2cXhoZWRZXzNpTWUycHRDdG5HUFo1T0gwZ0RqWVdwRHRLemtyTzMyVDdUY0JnSnBscENQTk9mcW5PZjNIeVdwMF8tY1lHQ2VMeHV5WFN4SFFvelhBbFliSmlKVGo0T1RrWXlUOFRuNnVacnQtS212WkJMaTA3dE15bmxZTlk1UlVSbkxKdE1sQjRjZnNQZ0hSLVZCMXZKQW1aMjhoWjk4M1hidzBxNUh0NHBfcFd5Z2IwNno4eU1rb2JkZ3ExNmtiYy1tUFZDY05xMjl1R1FybnBfZUx3dHVTR3hJOE5wdTZPTm4tck1mZ21NTDVfUzFhZzd3Z0M3NU9GeDdjRFFWVmNES193?oc=5",
-          "date": "Fri, 01 Jan 2027 20:10:04 GMT"
+          "title": "مفهومان لحماية المستهلك",
+          "src": "صحيفة مال",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnUE9sSV9Xb0E3WjgxR21ZMEo1OW9HV2twRXdlMXREM0JUaURfVDVFYmt1X1pUdzhJRE80c1NpODZuS1hueHFGVzVtSm5oTFNUYXc?oc=5",
+          "date": "Sat, 02 Jan 2027 07:39:12 GMT"
         },
         {
-          "title": "علّان: تنظيم التجارة الإلكترونية وإلزام المنصات الخارجية بوكيل محلي ضرورة لحماية المستهلك والتاجر الأردني",
-          "src": "الوقائع الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lX0tmUlV0eElwVzd1Y2hhNnlhd0RzMUgweVVGVGU1akdKNVgwN3lncFp6R1lsUUVnRmNfRmRBaTFRYzhmcVNrOWtSWQ?oc=5",
-          "date": "Fri, 01 Jan 2027 16:52:38 GMT"
-        },
-        {
-          "title": "الدكتور الصيدلاني ياسر ميرغني عبد الرحمن: من أخلاقيات المهنة إلى ثقافة حماية المستهلك في السودان",
-          "src": "سودانايل",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORHR3NDJxbTMyVjF5UDZuNV9qU1lfRnBFbXNTTXJRRnJBR1lQM1lIeWVqYXJYSzVIbER6ZDgtREFHVWxDQkdsZWdfU1VKVnozWUJyb0V4cWNUckxKMERjTlIxMVM1LVZ2TmdoMVo0VXZ0SmR3eXdTUkxMUFBwUDRzeVcxYk9JN3JWcVRZUnM4b1NLR0lQd0hud3NSY3BidkRmcGJyNmRfVFdhVkZIOU5QMVlOY1RyYmZnU3pOeF9pX0s1RzZlTW1VZndyRTB6NXR4NkczU1hRdk9IeGhGSi1QTVh1WFR0VHVqX1EzcTlVTjRqakk2OXJ5UmY3RlJ0S09jT1JrUThiUEp6cHItTmZpTVRTdXBLVlRvblp1cktpX0V1YkZKbTdXaVV1VElYN3RSQ2d4djJaUDVmOElURVZWMQ?oc=5",
-          "date": "Fri, 01 Jan 2027 12:49:42 GMT"
+          "title": "جمعية حماية المستهلك تؤكد تمسكها بانشاء مرجعية حكومية مستقلة",
+          "src": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOWjAxcGt0UHlTRFBWZUo3SGh2TGpHZHV1UW12RUFqNHFNYkJXR3NuZlM2WDhybG9PczdacDFGeUw0RGdBS05lWXlwWURzbHgyYkFHdkNwRFAxSXlTLTJ4Y3FnZVl5NktKMjdCbS1tMnRqdHVYblJ0bmx0dW1PS3hOV2J1R2x1MUVBNEhLWWRCa1lvYmFHOHhYY3RZdlFpdEs1aUVQcy1NMHJVVDBELTYwMnFwdjNuYnVPazl1MDFyVVI0SzBVN3QxdzFpcXNpQk9RaVRyWFNvNERuQ1Z5QS1RSjdQT1diYk4xRUdKWS1OeDdLZndiY2Jxa2RTRDQyczVxVWRwUkc4UDRxa3FWR3YtRFpzY213OFFVUDVNVzNPdXZTY2E4MXNLVS1vX3FqLWpaWFVaTUs1MmU1dndFeHJwbGc0TFBIVm0tX2VwcDQ4V0xkdXBVMkV1M011djVqN2FKWUdqODdRRE80b1pMLUxUNnVrN2JTbUVxMzVrT3E2UF81M2VLeUFVSDE0bVdkVWhkQjM0RDVtZDhvcGFFVU9SVGdBeW4zUWxIWlNVSEhtUms5OGJhQjM4UzJwSDBudHNVZkNPeFo4RUNwV1EyUFBFT0JfeHZuejFZcWVWMk11TDVLNTFEOU1qX0dPblZZQ1VEWTliREo1YWU1YUdzWHdRV2drNzM?oc=5",
+          "date": "Fri, 01 Jan 2027 23:02:56 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "20:36",
+      "updated": "21:06",
       "source": "Google News",
       "items": [
         {
@@ -181,9 +181,15 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "20:36",
+      "updated": "21:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "القبض على المتهم بإنهاء حياة مزارع في قرية الماي بالمنوفية",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12a254eG5KaDNWTGZHd0FBQmpzUWRBNEV4Q05iQ21RSDJ1Y2FRSjlpWlRoZDZSY0NnakZSYlRLSmlNZnZ5MHc?oc=5",
+          "date": "Sat, 02 Jan 2027 19:04:09 GMT"
+        },
         {
           "title": "ضبط 117 كيلو لحوم فاسدة في أشمون بالمنوفية",
           "src": "بوابة دار المعارف",
@@ -213,12 +219,6 @@
           "src": "بوابة أخبار اليوم الإلكترونية",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPc0J2ZkNHcnJldkxjRVc3MDdIdHZvVFQ2ZGRNSmJkUUdMd1FDekxiSk9PVjQ2VTBIRUlNMkdPaEM0VFo4aFpKSUxlZjMxb3hIVzN0REpCWmxXWUpfWXpqTDUzczRuVDYyamYwM2xNZmgyQUp2aWZWeUVaMjViMk0wYWN0M01hZjMyUDNWUkdmMXFwZDRGTzJad3Q2cUQwa0NibzZ2N241a2JfZGpqNHdPUk50RUgyMGpUamNNdUxXaExyYWl5ZFg2SEwxLXo1Snp0b2hna1hQSHl2OS0zUU5mN3BlZDVZUGJ2Q3NCUVhheENLQk4ybG54NkpGZ2xoc0g3SjhPS0poVUtPaEZGMU94Rmw5ZmFpSlp1X0NBUUVFUlUtaGpGQkkyQXFJMEhxeG4yLW1nMzVVSDlEdER0VlBnRmRXbzhJTlRpZG9taUxkSkhONGVGckg2a0tTY01pNFktemJUZ0N1TDJoNWJoVjBuOG9pUHlnSk0?oc=5",
           "date": "Sat, 02 Jan 2027 16:32:00 GMT"
-        },
-        {
-          "title": "صحة المنوفية تنفذ 49 مشروعًا لتحسين الأداء وسلامة المرضى خلال 2026",
-          "src": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PUjJhYWxwYWRKeHdRTUg3OHhQWnBTdnZnUUlMMk5lb2pralV5QjRZSy1qVWhSdW9jVHo4THdMcUxkQmVkcW9N?oc=5",
-          "date": "Sat, 02 Jan 2027 16:27:00 GMT"
         }
       ]
     },
@@ -234,8 +234,8 @@
         },
         {
           "k": "عيار ٢١",
-          "ask": 5615.0,
-          "bid": 5585.0
+          "ask": 5620.0,
+          "bid": 5590.0
         },
         {
           "k": "عيار ١٨",
