@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:06:46+02:00",
+  "generatedAt": "2027-01-02T17:30:04+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "17:00",
+      "updated": "17:30",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "18° · صافي تقريبًا"
+          "value": "17° · غيوم متفرقة"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "17:06",
+      "updated": "17:30",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,16 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "17:06",
+      "updated": "17:30",
       "source": "Google News",
       "items": [
+        {
+          "title": "الأوراق المطلوبة لتسجيل استمارة البكالوريا المصرية 2027.. جهزها قبل التسجيل",
+          "src": "القاهرة 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aOE5hdHZSMzdOVUFTSkMxemNpNWU4am1VeDdmbE5WTWN2aUg5MUlnV2lKSVpOOVZVRXJhUk84V3ptb3hvOGc?oc=5",
+          "date": "Sat, 02 Jan 2027 15:16:01 GMT",
+          "tag": "بكالوريا"
+        },
         {
           "title": "التعليم تعلن بدء تسجيل الاستمارة الإلكترونية لطلاب الصف الثاني الثانوي بنظام البكالوريا 2027",
           "src": "أهل مصر",
@@ -169,18 +176,12 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94SzFOYjdEcUFXbVhuUzNhMHA3SENzQUp3bXBaRWtXOGtlR19VTDFkZXJ2clZ1RjZidXlkbTl6OWk0V2VMSUp5di1la3BIR3U3QnVBOHh1Wm5ZbjNC?oc=5",
           "date": "Sat, 02 Jan 2027 11:22:08 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "مصر تتوسع عالميًا في التعليم الجامعي لاستقطاب الطلاب الوافدين",
-          "src": "الهيئة الوطنية للإعلام",
-          "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOUXc1WnZUMVFZN3B6OG82dGlUdlRpYTk0bzZtMTZFZ3ZqNUhGbWpOUWxaWUNZNTF4WEwzM1J3cEZSM1hBUzR4LVRWY01WRjVGemNNVzFVR05lNGUxbjhXZGVwUlF4c1g0WXNmbU9IVmxVWVlZMFZDQTd1ZzZYbXYyOVFFS2ZoVndiVE1xV2pGazNYOHdXWlgwb1ZMdnJUUS1qcjFMbkI4S19odTdUcmxOTXZndEwzeFo2YmJqM0d0aXJ0OXlodXFOU3ZLbXdRanFXUXFTVmhTWldSZ2RyQWlhU2l1MDRZZW0ycTNfQUJ3Y1k4amdTN19LbkpuMzFrN2hyX05ialNQVmY5TTVLWUxNZmpDYzFTZ21uVTdIWm44Z0FXS3lSTXBJS0U3LUU0OXpBM3Vtb29YVkI3WHdCblVfY190QnA4SDdRY2FiTWVYWFFZeVdRNlFMTmJmM0pFdzNjYk01bHRZLUVON1JpdnRCVEpQS3ZwcG9EaWNCQXZRcGFQMjJuOVdnSGx2MV9pM2I0N0lVTjJuZzdxSEphVHcwSEhKN1p4dXdtaDN5WDF6cWNhdEN3Z3RnQnRNSGc1cU41RGVWbzZycFlkdU5IY1ZYcDZyWXQwWVk2TEtTNFh1RWZHakJoWlA1emo0dlM2TjhrRGpSQ2RFOXBBVXU4czZHYU1rMnhybGJMWE9udmtaOA?oc=5",
-          "date": "Sat, 02 Jan 2027 10:50:00 GMT"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "17:06",
+      "updated": "17:30",
       "source": "Google News",
       "items": [
         {
