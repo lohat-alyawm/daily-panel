@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T22:28:26+02:00",
+  "generatedAt": "2027-01-02T23:06:50+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,13 +69,13 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "22:15",
+      "updated": "23:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
         {
           "label": "دلوقتي",
-          "value": "12° · صافي تقريبًا"
+          "value": "11° · صافي تقريبًا"
         },
         {
           "label": "النهاردة (عظمى / صغرى)",
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "22:28",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
         {
@@ -132,9 +132,22 @@
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "22:28",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
+        {
+          "title": "التعليم تحسم الجدل بشأن حذف الوحدات الأخيرة الصف الثاني الثانوي بالبكالوريا",
+          "src": "نافذة على العالم",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrMngwaTdGcjRFVmoxNU5DYjBQNTR3U1pxUDhSSE5CaG9tSXE5cXRKME5ZQmJHYVdhb25Cd2NXSFJQLWVyQWM0eXQ5a2cxams4dGg1UXU1VERWcFRVTkHSAWNBVV95cUxQaVVXT2hNa0tLVUR1RzhGN0JUTG1IdzFoT25WYW1PWWlGTlBENlJWUTF0MVNkNVduUGdzb0dOV0xyeUlUYlRSb0NlY2hQZnR0RGNLblR4RFhJQUtMTmZwUHNGZ2c?oc=5",
+          "date": "Sat, 02 Jan 2027 20:30:23 GMT",
+          "tag": "بكالوريا"
+        },
+        {
+          "title": "تشديد مصري على حظر النقاب بين الطالبات في المدارس",
+          "src": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPOFBvTnV6V1hIa2NFczlzNDFBVXY5QXVtbkFNZm1PSkFQNi1IajVfUXduMV9IUTNmY1N1dTE5TTFqbUVpMVdOT01MMTdMRXczQ1I5VmF1SFBzUlRkZzRRU3hrNmYyUEwtVHJqRVdOeG9USmVTajVPYlNlY1E1UU5kdVNrUmlrVkt0aGRGVnl1M1hmNXVmWkhDTWtkVkRPeFVRaldpRzNxSVBwNjdyZWE0bHJWbU1TWW4xY2I0X0J5Q053TmVJaGtocWtNSWFOMGZjb0I5M2hzZ2hGMUxyejdON2VrNU1oaTVRSDlMdWJtT0JoemNhT3ZVSEd1SVI5UUwyMmU2MlRldElJa3hzVFVQMWhSd3o4MG02eFlZcTN2ZVVyanpkWDlULUsxMGd5YldxMElPR19LZG9laDJ0bFJPcHY3Y2VFUGluai1udkYyc3BwSXJvb3Q3TzBHVkV4blE4Tm85ZF9iMFZuTTUzWE5kTmFqdGcycldfREJGLVdHUXI1MG5DUEpVT0JIbmtRTEpRN0s3TUFMU2tvNGZEMEF0QnFxTU1DMTJ0MkY3X2c3dTczVkZzQzRfNXN3Mm83OVZiWmh2d3l3MXp2ZjhabXJ1anpGM2ExZnUyNzRCUi1jYW0xRFhzWGtKU0N2V3Y2MXQ3RHpzbHZVN2JpNUk5M1lCa0hHTWJZZmdlRmFSVFVlbkNORXhIUmg3b2JqNDEyeWNCUElJUWgyNEFVZThmYUw5Sm9xTmlWVHFDT3ZKZG9oMXRFN2pueG9HRTJiQnk2a2Fo?oc=5",
+          "date": "Sat, 02 Jan 2027 16:19:20 GMT"
+        },
         {
           "title": "الأوراق المطلوبة لتسجيل استمارة البكالوريا المصرية 2027.. جهزها قبل التسجيل",
           "src": "القاهرة 24",
@@ -162,26 +175,12 @@
           "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPMl8xVTl4TGZQWV8ta0RRYmY0cTc4bVRmX3JDWmhjaW5QY2RLN1I2NnEwaUM1RGV4RWJGeXVaalBpQUFpUm5fRTNQTDBMcWhOSC1TdnVDMW5EcUhYSzZfSjl4V1hUc2dlSE9ENDlkSHZ2X08wbjJTWjZ4b0lLVWY1cDRRUVVxTXgtVEUyU3VTWVJCR2c5Q1ZCb0tPS3MtMlBxdzFWdFFzdFJjSUk0ZnZHa0Q1b0lyQnMxT19RejZDYU9QbjA1VkJpLUFBS2JRT1h4X3k1VHZBaDc5azFZam5ST09EcGFlR0c0eWJQYVNLazZ2WWlxMzM0YXhaRFE4N0RjS1lwN3o1TTV1Y2NTRi0yVWRUU1BtYVhCZXQ3cUx3Vk11N0NxQzctTWNYZ3dxemk0N0U0UkNPa0ZnMDQ1Zm5NMnQzWjdTamppR2hYUEJ0bW9qLW5SSUpPbzlmYlY0bS1LSlRFczhpblZDTjdicm00V3c5X2FNUU9OOUQweUgxY0ktb29oZDY4Nk5qUQ?oc=5",
           "date": "Sat, 02 Jan 2027 12:28:00 GMT",
           "tag": "بكالوريا"
-        },
-        {
-          "title": "بداية من غدٍ.. رابط تسجيل استمارة الصف الثاني الثانوي البكالوريا 2027 والأوراق المطلوبة",
-          "src": "القاهرة 24",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkSG1NVENpdXJZX0dvQzFtSkNpREJhamNKa0dFYTdBXzRvNkxpYlhuVWNWQ25iTHEyZ216THVoZGtuVlhKeWc?oc=5",
-          "date": "Sat, 02 Jan 2027 11:45:51 GMT",
-          "tag": "بكالوريا"
-        },
-        {
-          "title": "إتاحة تسجيل الاستمارة الإلكترونية نظام البكالوريا للصف الثاني الثانوي",
-          "src": "الوطن",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94SzFOYjdEcUFXbVhuUzNhMHA3SENzQUp3bXBaRWtXOGtlR19VTDFkZXJ2clZ1RjZidXlkbTl6OWk0V2VMSUp5di1la3BIR3U3QnVBOHh1Wm5ZbjNC?oc=5",
-          "date": "Sat, 02 Jan 2027 11:22:08 GMT",
-          "tag": "بكالوريا"
         }
       ]
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "22:28",
+      "updated": "23:06",
       "source": "Google News",
       "items": [
         {
@@ -239,8 +238,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4813.0,
-          "bid": 4787.0
+          "ask": 4821.0,
+          "bid": 4795.0
         }
       ]
     },
