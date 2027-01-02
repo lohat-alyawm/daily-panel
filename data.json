@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T21:34:10+02:00",
+  "generatedAt": "2027-01-02T22:06:47+02:00",
   "sections": {
     "matches": {
       "asOf": "2027-01-02",
@@ -69,7 +69,7 @@
     },
     "weather": {
       "asOf": "2027-01-02",
-      "updated": "21:30",
+      "updated": "22:00",
       "source": "Open-Meteo · شبين الكوم",
       "place": "شبين الكوم",
       "items": [
@@ -89,7 +89,7 @@
     },
     "cpa": {
       "asOf": "2027-01-02",
-      "updated": "21:34",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -123,16 +123,16 @@
           "date": "Fri, 01 Jan 2027 23:02:56 GMT"
         },
         {
-          "title": "\"تفاهمات السائقين\" حول أسعار النقل عبر التطبيقات تثير جدلا بالمغرب",
-          "src": "Hespress",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTkNsdVNYWllIOWtKZ2JPM0xDTlFSb3B0Z2JfM1JRZE5hMENSTjhQSERDd1g1Vy01cW1JWV8xdlpvNVJVeUlUb2F2cXhoZWRZXzNpTWUycHRDdG5HUFo1T0gwZ0RqWVdwRHRLemtyTzMyVDdUY0JnSnBscENQTk9mcW5PZjNIeVdwMF8tY1lHQ2VMeHV5WFN4SFFvelhBbFliSmlKVGo0T1RrWXlUOFRuNnVacnQtS212WkJMaTA3dE15bmxZTlk1UlVSbkxKdE1sQjRjZnNQZ0hSLVZCMXZKQW1aMjhoWjk4M1hidzBxNUh0NHBfcFd5Z2IwNno4eU1rb2JkZ3ExNmtiYy1tUFZDY05xMjl1R1FybnBfZUx3dHVTR3hJOE5wdTZPTm4tck1mZ21NTDVfUzFhZzd3Z0M3NU9GeDdjRFFWVmNES193?oc=5",
-          "date": "Fri, 01 Jan 2027 20:10:04 GMT"
+          "title": "علّان: تنظيم التجارة الإلكترونية وإلزام المنصات الخارجية بوكيل محلي ضرورة لحماية المستهلك والتاجر الأردني",
+          "src": "الوقائع الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lX0tmUlV0eElwVzd1Y2hhNnlhd0RzMUgweVVGVGU1akdKNVgwN3lncFp6R1lsUUVnRmNfRmRBaTFRYzhmcVNrOWtSWQ?oc=5",
+          "date": "Fri, 01 Jan 2027 16:52:38 GMT"
         }
       ]
     },
     "education": {
       "asOf": "2027-01-02",
-      "updated": "21:34",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -181,7 +181,7 @@
     },
     "mn": {
       "asOf": "2027-01-02",
-      "updated": "21:34",
+      "updated": "22:06",
       "source": "Google News",
       "items": [
         {
@@ -239,8 +239,8 @@
         },
         {
           "k": "عيار ١٨",
-          "ask": 4812.0,
-          "bid": 4786.0
+          "ask": 4813.0,
+          "bid": 4787.0
         }
       ]
     },
